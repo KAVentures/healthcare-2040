@@ -1,0 +1,37 @@
+# Healthcare 2040
+
+**An open, evidence-based blueprint for AI-native healthcare.**
+
+Healthcare can become much more accessible, effective, affordable and humane if we redesign it around the availability of increasingly capable artificial intelligence, rather than merely attaching AI to today's fragmented processes.
+
+Healthcare 2040 is a living, independent research and implementation project. Its purpose is to help policymakers, health-system leaders, healthcare professionals and the public understand what is possible, what is already supported by evidence, and how to get there.
+
+**Optimism about the reachable future. Skepticism about every individual claim.**
+
+## Read the blueprint
+
+- [Vision and principles](VISION.md)
+- [Shared blueprint: initial architecture](blueprint/shared-foundation/README.md)
+- [Implementation roadmap: 2026–2040](implementation/ROADMAP.md)
+- [Policymaker edition](blueprint/policymakers/README.md)
+- [Healthcare professionals edition](blueprint/healthcare-professionals/README.md)
+- [Public edition](blueprint/public/README.md)
+- [International adaptation](systems/README.md)
+- [Intervention portfolio](interventions/README.md)
+- [Autonomy and assurance](governance/AUTONOMY.md)
+- [Research agenda and open issues](RESEARCH_AGENDA.md)
+- [Research methodology](METHODOLOGY.md)
+- [Evidence policy](EVIDENCE_POLICY.md) and [initial research bibliography](evidence/SOURCES.md)
+- [Initial reproducible model](research/simulations/README.md)
+
+## Status
+
+Version 0.1 foundation, 29 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
+
+This project welcomes criticism, negative results, replication and perspectives from patients and healthcare workers. It is not committed to AI adoption for its own sake: non-AI improvements and combined interventions are legitimate outcomes. Equally, current limitations should not be assumed permanent.
+
+## How to contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [the research issues](https://github.com/KAVentures/healthcare-2040/issues). AI-assisted drafting and analysis are permitted with transparent provenance and human accountability. No AI-generated claim is considered independently verified merely because another model agrees.
+
+Existing license: [MIT](LICENSE). Third-party works and datasets retain their own licenses.

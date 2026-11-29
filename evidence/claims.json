@@ -1,0 +1,72 @@
+{
+  "version": "0.1",
+  "as_of": "2026-11-29",
+  "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
+  "claims": [
+    {
+      "id": "C001",
+      "type": "observation",
+      "text": "A comparative 2026 study reported general-purpose frontier LLM advantages over two specialized clinical AI tools on selected medical benchmarks and clinician-rated queries.",
+      "sources": [
+        "E001"
+      ],
+      "locator": "Abstract and study design",
+      "setting": "Medical benchmark and de-identified clinician queries",
+      "comparator": "Two specialized tools",
+      "outcome": "Benchmark and clinician-rated performance",
+      "design": "benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter."
+    },
+    {
+      "id": "C002",
+      "type": "observation",
+      "text": "A randomized study involving 70 clinicians evaluated alternative clinician–AI diagnostic reasoning workflows.",
+      "sources": [
+        "E002"
+      ],
+      "locator": "Abstract",
+      "setting": "Diagnostic reasoning tasks",
+      "comparator": "Alternative collaborative workflows and conventional resources",
+      "outcome": "Task diagnostic performance",
+      "design": "randomized task study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Task-level performance cannot establish safety or effectiveness of autonomous clinical care."
+    },
+    {
+      "id": "C003",
+      "type": "observation",
+      "text": "A multisite longitudinal cohort study found associations between AI scribe adoption, lower documentation/EHR time and a modest increase in visits.",
+      "sources": [
+        "E003"
+      ],
+      "locator": "Abstract, findings",
+      "setting": "Five academic medical centers",
+      "comparator": "Adoption-related comparison",
+      "outcome": "EHR time, documentation time and visit quantity",
+      "design": "observational",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Confounding, local implementation and downstream capacity; no causal system-wide guarantee."
+    },
+    {
+      "id": "C004",
+      "type": "proposal",
+      "text": "Deploy interventions in readiness-based phases, increasing task-level autonomy only after appropriate local gates.",
+      "sources": [
+        "E004",
+        "E005"
+      ],
+      "locator": "Project synthesis; policy context only",
+      "setting": "Local health system",
+      "comparator": "Calendar-based or product-based rollout",
+      "outcome": "Access, quality, safety, cost, equity",
+      "design": "proposed framework",
+      "status": "discovery",
+      "certainty": "not assessed",
+      "limitations": "Requires local evidence and independent review."
+    }
+  ]
+}

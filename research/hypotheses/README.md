@@ -1,0 +1,17 @@
+# Candidate hypotheses (not established, not claimed novel)
+
+These are research questions derived from known mechanisms. Review prior art, including operations research and automation literature, before claiming novelty.
+
+**H1: Bottleneck-first sequencing.** Under constrained demand and resources, targeting the binding capacity constraint may produce larger incremental appropriate throughput per unit cost than selecting the greatest percentage task saving. Compare portfolios across different constraints, demand and service distributions. Falsify if task-first strategies consistently outperform after accounting for costs and balancing outcomes.
+
+**H2: Conversion of task savings.** The conversion of time savings to additional appropriate care depends on demand, downstream capacity, staffing, scheduling, rework and incentives. Quantify gross hours saved, net hours released and how they are allocated: additional care, quality, rest, training, cost reduction or idle capacity. Avoid labeling wellbeing gains as waste. Falsify specific conversion predictions with prospective time and outcome data.
+
+**H3: Exception-based allocation.** In selected, validated bounded tasks, independently monitored delegation with timely escalation may improve net benefit versus reviewing every case. Compare human-only, assisted, review-all, and delegation; measure severe error, missed escalation, common-mode failure, rework, latency, quality and equity. Falsify if residual harm exceeds a pre-specified margin or benefits disappear after costs.
+
+**H4: Emergency downstream coordination.** In EDs with admission-related access block, improving downstream capacity or coordination may reduce boarding more than speeding initial assessment. Compare conventional, AI and combined interventions in calibrated discrete-event models, then staged empirical evaluation. Effects may reverse where triage or diagnostics is limiting.
+
+**H5: Transportability.** Mechanism-level effects (e.g. note creation time) may transfer more readily than system-level throughput effects because financing, staffing, room availability, workflows and demand modify the latter. Specify causal estimand and source/target contexts; compare predicted with observed local effects.
+
+**H6: Safety-to-autonomy trajectory.** Capability and assurance may improve sufficiently for progressively broader bounded delegation earlier than conventional organizational forecasts. Compare fast, uneven and slow scenarios on fixed tasks; track severe residual harm, uncertainty, coverage, escalation, recovery, cost and legal authority. Reject the strong claim of near-term general safety if representative clinical evidence does not meet the pre-specified gates. Do not infer safety from capability curves alone.
+
+For each hypothesis, record prior art, protocol, data, assumptions, results, limitations, adverse effects and independent reviewer status. Publish disconfirming results under [negative results](../negative-results/README.md).

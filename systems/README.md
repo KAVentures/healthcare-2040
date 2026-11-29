@@ -1,0 +1,24 @@
+# International implementation and transportability
+
+The blueprint is global, not one-size-fits-all. Countries are internally heterogeneous; compare subnational regions, rural/urban facilities, providers, payers, populations and care settings. The entries below are research hypotheses and starting paths, not completed country assessments.
+
+| Context | Initial investigation | Candidate pathway |
+|---|---|---|
+| Sweden | Regional/municipal roles, access, workforce, national infrastructure and local legal constraints | Shared evaluation standards; region-led pilots; cross-region learning |
+| England (NHS) | National and local procurement, service coordination, infrastructure; distinguish devolved UK systems | Reusable platforms and national scaling of locally evaluated workflows |
+| United States | Payer/provider fragmentation, reimbursement, administrative burden, interoperability | Simplify and automate transactions; study incentives and integrated clinical workflows |
+| Germany | Statutory/private insurance, digital records, sector boundaries, EU context | Interoperability and coordinated care; context-specific financing |
+| Singapore | Shared public infrastructure, care clusters, regulation and prevention | Reusable secure platforms and longitudinal pathways |
+| Japan | Ageing, workforce, care delivery and digital modernization | Workforce augmentation, home/elder care and access |
+| India | State variation, digital public infrastructure, language, urban/rural and public/private differences | Access-oriented, low-cost tools with local validation and referral capacity |
+| Resource-constrained settings | Connectivity, energy, language, health worker roles, supply chains, referral capacity and affordability | Locally led mobile/offline-capable tools, human escalation, diagnostics linked to treatment |
+
+## Context profile
+
+For every geography, record population and date, service coverage, financing/payment, ownership and responsibility, workforce and scope of practice, access and quality, physical constraints, data readiness and language, regulation, patient preferences, baseline outcomes, implementation partners, infrastructure cost, and sources. Separate established laws from proposals.
+
+## Transportability
+
+State the mechanism and effect modifiers, compare the source and target settings, and check whether comparable populations/outcomes and overlapping support exist. Use causal diagrams and weighting/standardization only when assumptions and appropriate data support them. Otherwise use scenario analysis and local evaluation. Do not copy percentage gains across systems without justification.
+
+Official starting points (to be extracted and independently verified in country issues): [Swedish Socialstyrelsen](https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/), [NHS England ambient scribing](https://digital.nhs.uk/services/ambient-scribing), [US health IT HTI-1](https://healthit.gov/regulations/hti-rules/hti-1-final-rule/), [German digitalisation strategy](https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components), [Singapore MOH emerging issues](https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/), [Japan Digital Agency](https://www.digital.go.jp/en/policies/health), [India SAHI/BODH announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1).
