@@ -732,3 +732,75 @@ Indexed primary article; historical relative productivity and expenditure questi
 Shifting Work Patterns with Generative AI (2025). https://www.nber.org/papers/w33795
 
 Working paper, field experiment across 66 firms and 7,137 knowledge workers; indexed source. Nonclinical and disclosed industry participation.
+
+## Access, equity and distributional economics — 2026-11-30
+
+## E155
+WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025
+
+Official page opened, summary of E121 (same report). Separate years and definitions for service coverage and financial hardship.
+
+## E156
+Obermeyer, Powers, Vogeli and Mullainathan, Dissecting racial bias in an algorithm used to manage the health of populations (2019). https://doi.org/10.1126/science.aax2342
+
+Primary PubMed abstract opened (PMID 31649194). US population health algorithm; cost proxy rather than illness. Results are not universal AI bias estimates.
+
+## E157
+Sociodemographic and Socioeconomic Determinants for the Usage of Digital Patient Portals in Hospitals: Systematic Review and Meta-Analysis on the Digital Divide (2025). https://pubmed.ncbi.nlm.nih.gov/40460427/
+
+Indexed abstract consulted; direct retrieval restricted. Detailed study selection and estimates pending.
+
+## E158
+Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies (2026). https://pubmed.ncbi.nlm.nih.gov/41662579/
+
+Indexed abstract consulted; direct retrieval restricted. Observational associations, not an AI causal effect.
+
+## E159
+Artificial intelligence and digital health equity: a post-pandemic evidence synthesis and implementation safeguards framework (2026). https://doi.org/10.3389/fdgth.2026.1785700
+
+Indexed narrative synthesis; not a systematic review or meta-analysis. Implementation mechanisms and gaps.
+
+## E160
+Algorithmic Bias in AI-Based Diagnostic Models: A Systematic Review and Lifecycle Framework for Fairness Auditing and Governance in Healthcare (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13665230/
+
+Indexed primary article; detailed evidence extraction pending.
+
+## E161
+OECD, Health at a Glance 2025: Waiting times. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html
+
+Indexed official chapter; definitions of wait starting points differ between systems.
+
+## E162
+Asaria, Griffin and Cookson, Distributional Cost-Effectiveness Analysis: A Tutorial (2016). https://doi.org/10.1177/0272989X15583266
+
+Indexed primary article; established framework for distributional health-economic evaluation.
+
+## E163
+Asaria et al., Distributional Cost-Effectiveness Analysis of Health Care Programmes: A Methodological Case Study of the UK Bowel Cancer Screening Programme. https://doi.org/10.1002/hec.3058
+
+Indexed primary article; model-based example of intervention-generated inequality. Not clinical AI evidence.
+
+## E164
+WHO, Health inequality monitoring: harnessing data to advance health equity. https://www.who.int/publications/i/item/9789240102606
+
+Official methods publication page; detailed methods review pending.
+
+## E165
+WHO–ITU global standard for accessibility of telehealth services (2022). https://www.who.int/publications/i/item/9789240050464
+
+Official standard listing. Applicability, specific conformance and local legal requirements require review.
+
+## E166
+WHO, Implementation toolkit for accessible telehealth services (2024). https://www.who.int/publications/i/item/9789240094161
+
+Official implementation resource. Not evidence of patient outcome effects.
+
+## E167
+WHO, Health Equity Assessment Toolkit. https://www.who.int/data/inequality-monitor/assessment_toolkit
+
+Official toolkit page; existing disaggregated measurement and summary methods.
+
+## E168
+WHO, Health inequality monitoring atlas: a global mapping of country capacities, resources, policies and practices (2026). https://www.who.int/publications/i/item/9789240125032
+
+Indexed official report description; self-reported country capacities. Full report not appraised.

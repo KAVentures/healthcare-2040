@@ -20,3 +20,6 @@ For each hypothesis, record prior art, protocol, data, assumptions, results, lim
 **H13: Portfolio complementarity.** Under comparable eligibility and budget, explicit joint evaluation of AI and conventional investments may outperform immediate standalone ranking when multiple constraints bind or prerequisites enable later gains. The mathematical counterexamples in WP001 and WP003 establish possibility only. Empirical falsification requires prospective outcomes, costs, harms and equity. See [working papers](../working-papers/README.md).
 
 **H14: Cost and access response.** Falling effective cognitive work costs may increase appropriate care volume rather than reduce expenditure. Estimate actual demand, downstream capacity, financing, patient burden and full costs; do not infer elasticity from synthetic scenarios. See WP002.
+
+
+**H15: Democratization of expertise requires complete access.** Increasing capability and decreasing cognitive cost may expand appropriate care among underserved populations, but effects depend on reach, receiving capacity, affordability and local outcomes. Compare the eligible-population endpoint against conventional and combined interventions. See [review 10](../evidence-reviews/2026-access-and-equity.md) and WP004.

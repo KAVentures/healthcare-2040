@@ -727,6 +727,89 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "No empirical estimate of AI value or appropriate delay."
+    },
+    {
+      "id": "C046",
+      "type": "observation",
+      "text": "WHO's summary of the 2025 UHC monitoring report estimates that 4.6 billion people lacked essential health service coverage in 2023.",
+      "sources": [
+        "E121",
+        "E155"
+      ],
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Service coverage estimate",
+      "design": "official estimate",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same underlying report; revised indicator; not a count of potential AI beneficiaries."
+    },
+    {
+      "id": "C047",
+      "type": "observation",
+      "text": "The same report estimates that 2.1 billion people experienced financial hardship due to out-of-pocket health spending in 2022.",
+      "sources": [
+        "E121",
+        "E155"
+      ],
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Financial hardship estimate",
+      "design": "official estimate",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different reference year and population concept from C046; do not add them."
+    },
+    {
+      "id": "C048",
+      "type": "observation",
+      "text": "A study of a US population health algorithm found that a cost-prediction proxy was associated with racial disparities in assessed health need; its analysis estimated that remedying the disparity would raise the share of Black patients receiving additional help from 17.7% to 46.5%.",
+      "sources": [
+        "E156"
+      ],
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "setting": "One US population health algorithm",
+      "comparator": "Alternative risk assessment in study analysis",
+      "outcome": "Additional-help selection and illness burden",
+      "design": "observational algorithm analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not randomized patient outcomes or an estimate of bias for all systems."
+    },
+    {
+      "id": "C049",
+      "type": "observation",
+      "text": "A systematic review of observational studies of European public healthcare eHealth services reported social gradients in access and use.",
+      "sources": [
+        "E158"
+      ],
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "setting": "European public healthcare systems",
+      "comparator": "Observational comparisons",
+      "outcome": "eHealth access/use",
+      "design": "systematic review of observational studies",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; no causal AI effect or pooled estimate extracted."
+    },
+    {
+      "id": "C050",
+      "type": "observation",
+      "text": "Distributional cost-effectiveness analysis is an established framework for considering inequality in the distribution of health outcomes and opportunity costs.",
+      "sources": [
+        "E162",
+        "E163"
+      ],
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "setting": "Health economic evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Methodological framework",
+      "design": "methodology",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Requires outcome/cost data and explicit normative assumptions; not a clinical AI efficacy estimate."
     }
   ]
 }

@@ -42,6 +42,9 @@ Healthcare 2040 is a living, independent research and implementation project. It
 - [Intervention portfolio](interventions/README.md)
 - [Autonomy and assurance](governance/AUTONOMY.md)
 - [Structural research working papers](research/working-papers/README.md)
+- [Access, equity and distributional economics review](research/evidence-reviews/2026-access-and-equity.md)
+- [Accessible and equitable implementation toolkit](implementation/equity/README.md)
+- [Synthetic access and equity measurement](research/simulations/equity/README.md)
 - [Investment complementarity and economics evidence review](research/evidence-reviews/2026-investment-complementarity.md)
 - [Complementary portfolio investment decision framework](implementation/portfolio/COMPLEMENTARITY.md)
 - [Readiness-gated investment and sequencing models](research/simulations/investment/README.md)
@@ -73,7 +76,7 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Status
 
-Version 0.1.8 research foundation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
+Version 0.1.10 research foundation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
 
 This project welcomes criticism, negative results, replication and perspectives from patients and healthcare workers. It is not committed to AI adoption for its own sake: non-AI improvements and combined interventions are legitimate outcomes. Equally, current limitations should not be assumed permanent.
 

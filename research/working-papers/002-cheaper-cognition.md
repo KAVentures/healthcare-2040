@@ -4,7 +4,7 @@
 
 ## 1. Scope
 
-Assume a homogeneous appropriate service episode with baseline human work h>0, of which fraction f lies within a candidate task envelope. Let a denote actual use among eligible episodes, s successful uses, and r the fraction of eligible work removed when use succeeds. Let v be additional human review and rework hours per use. Define net released human hours per baseline episode
+Assume a homogeneous appropriate service episode with baseline human work h>0, of which fraction f lies within a candidate task envelope. Let a denote the fraction of baseline episodes in which the tool is actually used, s the successful fraction of those uses, and r the fraction of eligible work removed when use succeeds. Here f is a share of work within the representative episode, not a separate fraction of episodes; if eligibility differs across episodes, model those groups separately. Let v be additional human review and rework hours per use. Define net released human hours per baseline episode
 
     delta = a * (s*f*r*h - v).
 
