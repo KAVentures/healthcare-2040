@@ -345,3 +345,40 @@ E-hälsomyndigheten, Förslag till reglering för en nationell digital infrastru
 October 2026 news on regulatory proposal; a proposal is not enacted law.
 
 Indexed official source pages checked through targeted web discovery; full reports, regulations and empirical claims require deeper independent review.
+
+## E080
+NICE, Evidence standards framework for digital health technologies. https://www.nice.org.uk/what-nice-does/digital-health/evidence-standards-framework-esf-for-digital-health-technologies
+
+Official framework and budget impact resource; local applicability and full standards review pending.
+
+## E081
+HL7, SMART App Launch v2.2.0 scopes and launch context. https://hl7.org/fhir/smart-app-launch/scopes-and-launch-context.html
+
+FHIR R4-based authorization profile; OAuth scopes, not a complete clinical authorization or security framework.
+
+## E082
+HL7, FHIR R4 Task resource. https://hl7.org/fhir/R4/task.html
+
+Version-specific technical specification; workflow status semantics require local profiles and conformance.
+
+## E083
+NIST, AI Risk Management Framework 1.0. https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10
+
+2023 cross-sector framework; not healthcare-specific certification.
+
+## E084
+NIST, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile. https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+
+2024 cross-sector profile; use as a risk-management anchor, not proof of safety.
+
+## E085
+European Commission, European action plan on cybersecurity of hospitals and healthcare providers. https://health.ec.europa.eu/ehealth-digital-health-and-care/digital-health-and-care/european-action-plan-cybersecurity-hospitals-and-healthcare-providers_en
+
+Official policy initiative launched January 2025; implementation and legal requirements require separate verification.
+
+## E086
+ISPOR, Consolidated Health Economic Evaluation Reporting Standards 2022 (CHEERS 2022). https://www.ispor.org/heor-resources/good-practices/article/consolidated-health-economic-evaluation-reporting-standards-2022-cheers-2022-statement-updated-reporting-guidance-for-health-economic-evaluations
+
+Reporting standard, not a methodological quality score or substitute for budget impact methods.
+
+Indexed official/standards pages accessed 2026-11-29. Full texts, local profiles, conformance, economic methodology and legal interpretation remain subject to appraisal.

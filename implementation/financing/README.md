@@ -1,0 +1,73 @@
+# Financing AI-native healthcare
+
+**Working chapter and implementation toolkit — #20, #4, #13.** 29 November 2026. A proposed analytical framework, not investment advice, a national funding commitment, or an empirical estimate of AI savings.
+
+## The financing problem
+
+AI may reduce the marginal cost of some knowledge work. The extent to which this becomes affordable healthcare depends on who pays for integration, who benefits from released resources, who pays for additional appropriate care, and whether the system can absorb the demand that better access reveals.
+
+Do not mistake these four different quantities for each other:
+
+1. Technical task efficiency: work minutes or errors avoided per use.
+2. Economic opportunity: resources freed for alternative valuable work, including better care and lower worker burden.
+3. Budget effect: cash changes actually accruing to a specified institution over a specified horizon.
+4. Social value: improvements in health, access, dignity, financial protection and wellbeing relative to societal opportunity cost.
+
+A provider can improve health outcomes without reducing its cash expenditure. It can reduce expenditure while shifting cost to patients. A payer can reduce claims while delaying necessary care. Each perspective must be visible.
+
+WHO's Digital Implementation Investment Guide (E062), financing assessment guidance (E065, E078), WHO Europe's financing pathways brief (E066), and NICE's evidence standards framework (E080) offer established starting points. Healthcare 2040 adds AI-specific questions about uncertainty in model improvement, assurance and review costs, portability, selective task delegation, interaction with physical capacity, and cross-provider cost distribution.
+
+## Minimum economic evaluation
+
+| Question | Required analysis |
+|---|---|
+| What changes? | Define intended-use workflow and conventional or simpler alternative; distinguish gross from incremental effects. |
+| Who pays? | Record integration, licensing, model calls, storage, training, assurance, review, incident recovery, additional downstream care, staffing and exit costs. |
+| Who benefits? | Staff, patients, provider, payer, municipalities or community services; separate cash from noncash value. |
+| When? | Separate upfront investment, adoption ramp, recurring costs, upgrades and end-of-contract transition. |
+| At what scale? | Eligible episodes, actual use, task coverage, effective adoption, fixed costs, marginal costs and available capacity. |
+| What if assumptions fail? | Sensitivity to cost, adoption, correction burden, safety, demand, data readiness, competing alternatives and vendor change. |
+| What must remain protected? | Clinical quality, severe harms, financial protection, equality of access, accessibility, dignity, continuity and patient choice. |
+
+## Three evaluation perspectives
+
+**Budget impact.** Calculate cash flows from the perspective of the entity that must fund implementation. Include additional care that becomes possible, paid overtime avoided, actual vendor costs and any budget transfers. Use annual undiscounted spending and financing constraints as well as cumulative impact. A favorable discounted net value does not guarantee annual affordability.
+
+**Cost-effectiveness.** Estimate incremental resource use and clinically relevant health outcomes against an appropriate comparator. When validated QALY or other health-utility data exist and local health technology assessment methods support them, use the appropriate decision framework. Do not invent health utilities or apply a universal threshold to all countries.
+
+**Societal and distributional impact.** Examine patient time, travel and out-of-pocket costs, caregivers, health workers, equity and financial protection. Use an explicit perspective to avoid double counting monetary transfers and the same released labor hour as both cost saving and additional capacity.
+
+## Payment and incentives
+
+A payment change is a hypothesis about incentives, not a guarantee of improved care.
+
+- In tax-funded systems, a shared platform or cross-provider budget may reduce duplicated integration and align investment with outcomes. It can also conceal local costs unless transparent.
+- In insurance-based systems, payment for validated services, appropriately bundled pathways or other arrangements may enable useful deployment. The exact reimbursement and regulatory structure is jurisdiction-specific.
+- Fee-for-service incentives may reward additional encounters rather than appropriate prevention or simplification. Conversely, fixed budgets or capitation may create incentives to reduce necessary access. Monitor clinical outcomes and patient experience under either arrangement.
+- Pay-for-performance metrics can be gamed. Use balancing outcomes, independent audit, appropriate risk adjustment and mechanisms for reporting unmet need.
+- Avoid paying simply for AI use, model calls, automation rate or generated notes. Such measures can be useful diagnostics but are not patient benefit.
+
+## Capacity dividend and cost allocation
+
+For each service, agree in advance how verified released capacity should be used. The workforce and patients should participate. Additional appropriate visits, improved quality, training, better follow-up, reduced overtime and recovery time may all be legitimate. Count cash savings only when expenditure actually changes or an incremental expenditure is demonstrably avoided.
+
+Where one organization pays and another benefits, document the mechanism and evaluate a shared investment, transfer or joint budget arrangement if appropriate. For example, a hospital may reduce boarding through better community discharge coordination while municipal services incur additional costs. Do not call the hospital's saving a net system saving until community costs and patient outcomes are included.
+
+## Costed implementation phases
+
+Near term: fund baseline measurement, integration, prospective evaluation and low-consequence use cases through modular contracts. Separate an evaluation budget from scale commitments. Publish unit-cost assumptions and actual results.
+
+Medium term: reuse interoperable integrations and shared independent evaluation. Finance bounded workflows where demonstrated benefit exceeds full incremental cost, with proportionate safeguards. Update the workforce plan and receiving capacity when the pathway changes.
+
+Later phases: move toward pathway-level financing and adaptable platforms that permit replacement of model providers and components. Reinvest gains where appropriate to expand access, quality and workforce wellbeing. Reassess the opportunity cost of delay and the cost of premature deployment.
+
+## How to use this toolkit
+
+- [Cost and benefit register](COST_REGISTER.md)
+- [Financing decision and distribution template](DECISION_TEMPLATE.md)
+- [Synthetic budget model](../../research/simulations/finance/README.md)
+- [International profiles](../../systems/README.md)
+- [Portfolio toolkit](../portfolio/README.md)
+- [Procurement guide](../deployment/PROCUREMENT.md)
+
+The model is deliberately illustrative; local parameter extraction, validation, independent appraisal and legal review are still required.

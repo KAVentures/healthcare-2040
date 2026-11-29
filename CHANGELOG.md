@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.4 — 2026-11-29
+
+Added financing and cost accounting toolkit, synthetic annual/multi-year budget and capacity-dividend model with unit test definitions, reference architecture, interoperability and workflow action lifecycle, security/continuity, deployment patterns and acceptance record, three connected-care audience chapters and seven official/technical source anchors (E080–E086). Models are not execution-tested or empirically calibrated; no clinical or regulatory approval implied.
+
 ## Research increment 0.1.3 — 2026-11-29
 
 Added eight jurisdiction/setting profiles, a comparative transportability framework, context profile template, targeted review of official digital infrastructure initiatives, 35 source records E045–E079, and nine structured claims C015–C023. Legal scope, quantitative baselines, full-text critical appraisal and independent review remain outstanding. Roadmaps are proposed scenarios.
