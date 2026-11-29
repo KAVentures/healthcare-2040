@@ -662,6 +662,71 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not clinical efficacy evidence or a universal mandatory schedule."
+    },
+    {
+      "id": "C042",
+      "type": "observation",
+      "text": "The task-based framework of Acemoglu and Restrepo distinguishes automation of tasks from creation of new tasks and other effects on labor demand.",
+      "sources": [
+        "E141",
+        "E142"
+      ],
+      "locator": "Indexed publisher/primary record; review 09",
+      "setting": "General economic theory",
+      "comparator": "Not applicable",
+      "outcome": "Mechanisms of task allocation",
+      "design": "economic theory",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No clinical or physician employment estimate."
+    },
+    {
+      "id": "C043",
+      "type": "observation",
+      "text": "A systematic review of Theory of Constraints applications in healthcare predates contemporary generative AI.",
+      "sources": [
+        "E143"
+      ],
+      "locator": "Indexed publisher/primary record; review 09",
+      "setting": "Healthcare operations literature",
+      "comparator": "Varied interventions",
+      "outcome": "Constraint-based improvement",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No quantitative causal synthesis extracted; full appraisal pending."
+    },
+    {
+      "id": "C044",
+      "type": "observation",
+      "text": "A 2025 study of 5,172 customer-support agents reported a 15% average increase in issues resolved per hour with access to generative AI assistance.",
+      "sources": [
+        "E150"
+      ],
+      "locator": "Indexed publisher/primary record; review 09",
+      "setting": "Customer support",
+      "comparator": "No AI assistance under staggered introduction",
+      "outcome": "Issues resolved per hour",
+      "design": "field study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Nonclinical setting; heterogeneous effects; cannot transport numerical estimate to patient care."
+    },
+    {
+      "id": "C045",
+      "type": "observation",
+      "text": "A scoping review identifies methods incorporating implementation considerations into health economic evaluation, including value-of-information and value-of-implementation approaches.",
+      "sources": [
+        "E147"
+      ],
+      "locator": "Indexed publisher/primary record; review 09",
+      "setting": "Health technology evaluation literature",
+      "comparator": "Not applicable",
+      "outcome": "Methods",
+      "design": "scoping review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No empirical estimate of AI value or appropriate delay."
     }
   ]
 }

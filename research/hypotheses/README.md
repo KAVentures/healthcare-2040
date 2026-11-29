@@ -15,3 +15,8 @@ These are research questions derived from known mechanisms. Review prior art, in
 **H6: Safety-to-autonomy trajectory.** Capability and assurance may improve sufficiently for progressively broader bounded delegation earlier than conventional organizational forecasts. Compare fast, uneven and slow scenarios on fixed tasks; track severe residual harm, uncertainty, coverage, escalation, recovery, cost and legal authority. Reject the strong claim of near-term general safety if representative clinical evidence does not meet the pre-specified gates. Do not infer safety from capability curves alone.
 
 For each hypothesis, record prior art, protocol, data, assumptions, results, limitations, adverse effects and independent reviewer status. Publish disconfirming results under [negative results](../negative-results/README.md).
+
+
+**H13: Portfolio complementarity.** Under comparable eligibility and budget, explicit joint evaluation of AI and conventional investments may outperform immediate standalone ranking when multiple constraints bind or prerequisites enable later gains. The mathematical counterexamples in WP001 and WP003 establish possibility only. Empirical falsification requires prospective outcomes, costs, harms and equity. See [working papers](../working-papers/README.md).
+
+**H14: Cost and access response.** Falling effective cognitive work costs may increase appropriate care volume rather than reduce expenditure. Estimate actual demand, downstream capacity, financing, patient burden and full costs; do not infer elasticity from synthetic scenarios. See WP002.

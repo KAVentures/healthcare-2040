@@ -660,3 +660,75 @@ Official evidence translation and rapid response context.
 Lane et al., Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026), PubMed record. https://pubmed.ncbi.nlm.nih.gov/41514451/
 
 Primary abstract opened. This is the same study as E128, not independent evidence; cite E128 as canonical study ID.
+
+## Investment complementarity and economics — 2026-11-30
+
+## E141
+Acemoglu and Restrepo, Automation and New Tasks: How Technology Displaces and Reinstates Labor (2019). https://doi.org/10.1257/jep.33.2.3
+
+Task-based economic framework. Indexed publisher and NBER records; no healthcare-specific effect size inferred.
+
+## E142
+Acemoglu, Kong and Restrepo, Tasks at Work: Comparative Advantage, Technology and Labor Demand (2024). https://www.nber.org/papers/w32872
+
+NBER working paper; task allocation and substitution. Indexed record; separate theory from clinical evidence and note disclosed industry advisory relationship.
+
+## E143
+Outcomes of managing healthcare services using the Theory of Constraints: A systematic review (2020). https://doi.org/10.1080/20476965.2020.1813056
+
+Indexed primary article; describes healthcare bottleneck interventions. Full design and bias appraisal pending; do not infer general causal magnitude.
+
+## E144
+Multi-resource allocation and care sequence assignment in patient management: a stochastic programming approach (2024). https://doi.org/10.1007/s10729-024-09675-6
+
+Indexed primary article; existing healthcare resource and sequence optimization, single facility data; not a new Healthcare 2040 method.
+
+## E145
+Strategic healthcare planning: a systematic literature review of Operations Research and Management Science approaches (2026). https://doi.org/10.3389/fpubh.2026.1907903
+
+Indexed publisher record, recent review. Full screening and conclusions not independently appraised.
+
+## E146
+Assessing the Economic Value of Clinical Artificial Intelligence: Challenges and Opportunities (2022). https://pubmed.ncbi.nlm.nih.gov/35227443/
+
+Indexed primary abstract; emphasizes generalizability and reconfigured workflows. No empirical AI savings estimate.
+
+## E147
+What methods are currently available for incorporating implementation considerations within the economic evaluation of health technologies? A scoping review (2024). https://doi.org/10.1186/s12961-024-01220-9
+
+Indexed primary article; identifies value of information and implementation-adjusted economic methods. Full extraction pending.
+
+## E148
+Systematic Review of Health Economic Evaluations Focused on Artificial Intelligence in Healthcare: The Tortoise and the Cheetah (2022). https://pubmed.ncbi.nlm.nih.gov/35227444/
+
+Indexed primary abstract; methodological and reporting limitations, older technology mix.
+
+## E149
+Economic evaluation of AI-assisted technologies in healthcare: A systematic review. https://pmc.ncbi.nlm.nih.gov/articles/PMC12795340/
+
+Indexed primary text; AI cost reporting heterogeneous. Full extraction, conflicts and risk of bias pending.
+
+## E150
+Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044
+
+Indexed publisher abstract; 5,172 customer-support workers, reported 15% increase in issues resolved per hour. Nonclinical, setting-specific estimate.
+
+## E151
+The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers (2026). https://doi.org/10.1287/mnsc.2025.00535
+
+Indexed publisher abstract; combined experiment estimate in software work; not extrapolated to health.
+
+## E152
+The Value Opportunity from Artificial Intelligence in U.S. Health Care Spending (2026). https://pubmed.ncbi.nlm.nih.gov/42615592/
+
+Indexed abstract; model-based opportunity estimate using expenditure and implementation benchmarks. Industry affiliations; not observed national savings.
+
+## E153
+Does the U.S. health care sector suffer from Baumol's cost disease? Evidence from the 50 states (2013). https://www.sciencedirect.com/science/article/pii/S0167629612001877
+
+Indexed primary article; historical relative productivity and expenditure question. No AI-specific estimates.
+
+## E154
+Shifting Work Patterns with Generative AI (2025). https://www.nber.org/papers/w33795
+
+Working paper, field experiment across 66 firms and 7,137 knowledge workers; indexed source. Nonclinical and disclosed industry participation.

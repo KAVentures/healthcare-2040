@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.9 — 2026-11-30
+
+Added evidence review 09, 14 source records E141–E154 and four claims C042–C045, three mathematical working notes with explicit assumptions and counterexamples, static/robust and sequential portfolio research prototypes, cheap-cognition accounting model, test definitions, prospective protocol and three audience chapters. No novelty, clinical validation, empirical forecasts or independent review claimed. Python execution remains pending.
+
 ## Research increment 0.1.8 — 2026-11-30
 
 Added learning health system evidence review, ten source records (including one duplicate-study locator explicitly identified), three claims, living evidence and knowledge translation methods, recommendation registry and structural validator/test definitions, comparative research protocol, three audience chapters and independently calculated synthetic transition scenario CSV and interpretation. Python execution, independent review, empirical calibration and clinical authorization remain outstanding.
