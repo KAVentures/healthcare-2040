@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.6 — 2026-11-30
+
+Added clinical pathway evidence review, 11 source anchors E107–E117, four structured claims C029–C032, ten intended-use/evaluation cards, prospective detection-to-care protocol concept, synthetic cascade model and unit-test definitions, and three audience chapters. Full appraisal, calibration, execution testing and local authorization remain pending.
+
 ## Research increment 0.1.5 — 2026-11-30
 
 Added targeted autonomy and acceleration review, 20 new source anchors and five claim records, readiness-driven adoption and change-control toolkit, reusable evaluation network, automated assurance and risk/coverage design, prospective protocol concepts, synthetic probability models and test definitions, and three audience chapters. Independent appraisal and model execution pending; no clinical authorization or empirical project safety results.

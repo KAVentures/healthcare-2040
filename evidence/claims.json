@@ -453,6 +453,70 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Scope-specific; not permission for arbitrary upgrades or use outside applicable rules."
+    },
+    {
+      "id": "C029",
+      "type": "observation",
+      "text": "In the ACCESS randomized trial, 81 youth were assigned to point-of-care autonomous diabetic eye examination and 83 to conventional referral/education; reported examination completion was 100% (95% CI 95.5–100) versus 22% (95% CI 14.2–32.4).",
+      "sources": [
+        "E107"
+      ],
+      "locator": "Indexed primary abstract; review 06",
+      "setting": "Academic pediatric diabetes center",
+      "comparator": "Referral and education",
+      "outcome": "Exam completion",
+      "design": "randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Trial-specific access outcome; no long-term visual outcome or universal regulatory indication inferred."
+    },
+    {
+      "id": "C030",
+      "type": "observation",
+      "text": "A meta-analysis of 38 randomized trials reported adenoma detection rate ratio 1.19 (95% CI 1.14–1.25) for AI-assisted versus conventional colonoscopy.",
+      "sources": [
+        "E110"
+      ],
+      "locator": "Indexed primary abstract; review 06",
+      "setting": "Colonoscopy trial populations",
+      "comparator": "Conventional colonoscopy",
+      "outcome": "Adenoma detection",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Intermediate endpoint; full bias and heterogeneity assessment pending; no mortality benefit inferred."
+    },
+    {
+      "id": "C031",
+      "type": "observation",
+      "text": "A controlled patient-portal message evaluation reported participants missed an average 2.67 of four deliberately erroneous AI drafts.",
+      "sources": [
+        "E114"
+      ],
+      "locator": "Indexed primary abstract; review 06",
+      "setting": "Controlled clinical message evaluation",
+      "comparator": "Draft review",
+      "outcome": "Detection of seeded errors",
+      "design": "simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an estimate of naturally occurring error prevalence or prospective patient outcomes."
+    },
+    {
+      "id": "C032",
+      "type": "observation",
+      "text": "The PRACTICE randomized noninferiority trial reported an adenoma detection difference of -1.8 percentage points (95% CI -8.9 to 4.9) for its defined AI-assisted optical-diagnosis strategy versus resect-all, with a prespecified 10-point margin.",
+      "sources": [
+        "E112"
+      ],
+      "locator": "Indexed primary abstract; review 06",
+      "setting": "Specified colonoscopy workflow in four Italian centers",
+      "comparator": "Resect-all strategy",
+      "outcome": "Adenoma detection",
+      "design": "randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not long-term oncological safety, universal indication or evidence of other devices."
     }
   ]
 }

@@ -484,3 +484,60 @@ Developer-published source; notes transition from original HealthBench to Health
 Large Language Model Performance and Clinical Reasoning Tasks (2026). https://doi.org/10.1001/jamanetworkopen.2026.4003
 
 Indexed primary abstract: PrIME-LLM longitudinal clinical reasoning benchmark; simulated workflow.
+
+## Clinical pathway discovery — 2026-11-30
+
+## E107
+Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/
+
+Indexed primary abstract, 164 participants randomized in academic pediatric diabetes care; trial-specific screening completion, not a general indication or evidence of improved visual outcomes.
+
+## E108
+ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth (2026). https://pubmed.ncbi.nlm.nih.gov/43069285/
+
+Indexed abstract; full methods and subgroup estimates require appraisal.
+
+## E109
+Artificial Intelligence improves follow-up appointment uptake for diabetic retinal assessment: a systematic review and meta-analysis (2025). https://pubmed.ncbi.nlm.nih.gov/40447778/
+
+Indexed abstract, six studies and 20,108 participants; overlapping studies and bias require assessment.
+
+## E110
+Improving Colorectal Cancer Detection with AI-Assisted Colonoscopy: A Systematic Review and Meta-Analysis of 38 RCTs with GRADE Assessment (2025). https://pubmed.ncbi.nlm.nih.gov/41417282/
+
+Indexed abstract, adenoma and polyp detection endpoints; mortality and long-term benefit not established.
+
+## E111
+COLO-DETECT: multicentre pragmatic randomized controlled trial of CADe-assisted colonoscopy in routine practice (2024). https://pubmed.ncbi.nlm.nih.gov/39153491/
+
+Indexed primary abstract, 2,032 randomized across 12 NHS hospitals; full result extraction pending.
+
+## E112
+Safety of AI-assisted optical diagnosis for leaving colorectal polyps in situ during colonoscopy (PRACTICE): noninferiority randomized trial (2025). https://pubmed.ncbi.nlm.nih.gov/40914178/
+
+Indexed primary abstract; prespecified adenoma detection endpoint and margin; does not establish long-term oncological safety or generalize across products.
+
+## E113
+Impact of AI for detection of precancerous colonic lesions in a FIT-based organized screening program in Italy: randomized trial (2026). https://pubmed.ncbi.nlm.nih.gov/41563802/
+
+Indexed primary abstract; context-specific comparator and results need full extraction; include negative findings in systematic review.
+
+## E114
+Opportunities and risks of artificial intelligence in patient portal messaging in primary care (2025). https://doi.org/10.1038/s41746-025-01586-2
+
+Indexed article reports missed deliberately erroneous drafts; simulation, not natural-error prevalence.
+
+## E115
+Silent evaluation reveals context-dependent validity of automated metrics for AI-generated clinical messages (2026). https://doi.org/10.1038/s41746-026-03211-2
+
+Indexed study, displayed and silent drafts in 30 physicians; metric meaning varies by use; not a randomized outcome comparison.
+
+## E116
+Human-in-the-loop AI predictive digital twin to extend virtual precision diabetes care between visits (2026). https://doi.org/10.1038/s44401-026-00118-8
+
+Indexed primary study, 40 adults and short follow-up; exploratory, not proof of durable clinical outcomes.
+
+## E117
+Artificial intelligence early-warning systems for sepsis: From risk scores to bedside action (2026). https://pubmed.ncbi.nlm.nih.gov/42935182/
+
+Indexed narrative review; alerts require response capacity; not pooled efficacy evidence.

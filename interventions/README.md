@@ -18,3 +18,8 @@ This is an initial portfolio of candidates to evaluate, not a ranking of proven 
 | Bounded longitudinal workflows | Reduce handoffs and cognitive work | Whole-pathway benefit, residual harm, equity | Compounding errors, silent drift, accountability gaps |
 
 Interventions require [structured evidence](../EVIDENCE_POLICY.md), [local gates](../governance/AUTONOMY.md), and comparison against simpler non-AI alternatives. See the [intervention card template](TEMPLATE.md).
+
+
+## Clinical pathway cards
+
+See the [clinical intervention portfolio](clinical/README.md) for ten proposed intended-use and evaluation records. They are research designs, not validated clinical protocols or authorization.
