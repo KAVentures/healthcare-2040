@@ -227,6 +227,152 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Deliberately introduced errors are not an estimate of natural AI error rates; limited sample and setting."
+    },
+    {
+      "id": "C015",
+      "type": "observation",
+      "text": "The Commission describes EHDS first priority data category exchange in March 2029 and second category exchange in March 2031.",
+      "sources": [
+        "E047"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "EU",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Official implementation timeline; verify legal scope and amendments."
+    },
+    {
+      "id": "C016",
+      "type": "observation",
+      "text": "E-hälsomyndigheten describes national infrastructure development including a patient-data index and national care brokerage support.",
+      "sources": [
+        "E049",
+        "E050"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "Sweden",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Assignment descriptions, not evidence of full deployment or effectiveness."
+    },
+    {
+      "id": "C017",
+      "type": "observation",
+      "text": "NHS England announced technology modernization priorities including AI-assisted navigation and notetaking, supported by a broad three-year £10bn technology allocation.",
+      "sources": [
+        "E052"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "England",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Programme statement; not AI-only funding or realized savings."
+    },
+    {
+      "id": "C018",
+      "type": "observation",
+      "text": "CMS-0057-F establishes defined interoperability and prior authorization requirements for specified impacted payers.",
+      "sources": [
+        "E054",
+        "E076"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "United States",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Scope-specific rule; check exact timing and applicability."
+    },
+    {
+      "id": "C019",
+      "type": "observation",
+      "text": "Germany's ministry describes ePA for all and opt-out participation.",
+      "sources": [
+        "E056"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "Germany",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Official information, not evidence of clinical effectiveness."
+    },
+    {
+      "id": "C020",
+      "type": "observation",
+      "text": "Singapore's MOH describes HIA contribution obligations for specified licensed providers and pharmacies.",
+      "sources": [
+        "E057"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Check commencement and transition details."
+    },
+    {
+      "id": "C021",
+      "type": "observation",
+      "text": "Japan's Healthcare DX dashboard tracks electronic records, prescriptions, eligibility and information sharing measures.",
+      "sources": [
+        "E059"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "Japan",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Dashboard update 30 September 2026; no inference of outcome benefit."
+    },
+    {
+      "id": "C022",
+      "type": "observation",
+      "text": "India's Ministry of Health reports launching SAHI and BODH on 17 February 2026.",
+      "sources": [
+        "E060"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "India",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Launch announcement, not evidence of local clinical reliability."
+    },
+    {
+      "id": "C023",
+      "type": "observation",
+      "text": "WHO DIIG provides a process for needs-based, costed digital-health implementation planning.",
+      "sources": [
+        "E062"
+      ],
+      "locator": "Official indexed source summary; see review 04",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Guidance, not intervention efficacy evidence."
     }
   ]
 }

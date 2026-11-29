@@ -22,3 +22,20 @@ For every geography, record population and date, service coverage, financing/pay
 State the mechanism and effect modifiers, compare the source and target settings, and check whether comparable populations/outcomes and overlapping support exist. Use causal diagrams and weighting/standardization only when assumptions and appropriate data support them. Otherwise use scenario analysis and local evaluation. Do not copy percentage gains across systems without justification.
 
 Official starting points (to be extracted and independently verified in country issues): [Swedish Socialstyrelsen](https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/), [NHS England ambient scribing](https://digital.nhs.uk/services/ambient-scribing), [US health IT HTI-1](https://healthit.gov/regulations/hti-rules/hti-1-final-rule/), [German digitalisation strategy](https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components), [Singapore MOH emerging issues](https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/), [Japan Digital Agency](https://www.digital.go.jp/en/policies/health), [India SAHI/BODH announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1).
+
+## Initial jurisdiction roadmaps (2026-11-29)
+
+- [Sweden](sweden/README.md)
+- [England (NHS)](england/README.md)
+- [United States](united-states/README.md)
+- [Germany](germany/README.md)
+- [Singapore](singapore/README.md)
+- [Japan](japan/README.md)
+- [India](india/README.md)
+- [Resource-constrained and rural settings](resource-constrained/README.md)
+
+- [Transportability and comparative research framework](transportability.md)
+- [Shared context profile template](PROFILE_TEMPLATE.md)
+- [International infrastructure evidence review](../research/evidence-reviews/2026-international-infrastructure.md)
+
+All profiles are provisional contextual research roadmaps, not completed country assessments.

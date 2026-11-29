@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.3 — 2026-11-29
+
+Added eight jurisdiction/setting profiles, a comparative transportability framework, context profile template, targeted review of official digital infrastructure initiatives, 35 source records E045–E079, and nine structured claims C015–C023. Legal scope, quantitative baselines, full-text critical appraisal and independent review remain outstanding. Roadmaps are proposed scenarios.
+
 ## Research increment 0.1.2 — 2026-11-29
 
 Added an uncalibrated synthetic ED/inpatient blocking discrete-event prototype with paired replications and test files, a staged deployment playbook, gate and action-contract records, procurement topics, and audience-specific chapters. Execution testing, calibration and independent review remain pending; no clinical deployment claims.

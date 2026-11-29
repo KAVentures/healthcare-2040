@@ -166,3 +166,182 @@ NHS England. Planning and implementing real-world artificial intelligence (AI) e
 Implementation/evaluation guidance, indexed source checked.
 
 For review 02 and 03, E016 and E034, E037–E039 primary abstracts were checked directly. E007 and E003 were checked against publisher/indexed results. Independent critical appraisal and complete source extraction remain outstanding.
+
+## International infrastructure and financing source discovery — 2026-11-29
+
+## E045
+OECD, Health at a Glance 2025: OECD Indicators. https://doi.org/10.1787/8f9e3f98-en
+
+Comparative indicator dashboard; use reference years and definitions per indicator; country comparisons are descriptive.
+
+## E046
+OECD, Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en.html
+
+New edition, November 2026; landing page checked, detailed tables not extracted.
+
+## E047
+European Commission, European Health Data Space Regulation. https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en
+
+Official implementation timeline: March 2029 first priority categories, March 2031 second categories. Legal interpretation requires regulation and implementing acts.
+
+## E048
+European Commission, Navigating the AI Act. https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+
+Official FAQ reporting amended implementation timeline; AI embedded in covered products such as medical devices has a 2 August 2028 high-risk rules application date according to the FAQ. Scope and exceptions require current legal review.
+
+## E049
+E-hälsomyndigheten, Etableringen av en nationell digital infrastruktur i hälso- och sjukvården. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etableringen-av-en-nationell-digital-infrastruktur-i-halso--och-sjukvarden/
+
+Assignment summary updated March 2026; patient-data index under development.
+
+## E050
+E-hälsomyndigheten, Utveckla arbetet med nationell vårdförmedling. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/utveckla-arbetet-med-nationell-vardformedling/
+
+Assignment summary updated March 2026; national referral/care brokerage infrastructure, not proof of deployed capacity.
+
+## E051
+Socialstyrelsen, Lägesbild och statistik – tillgänglighet, väntetider och vårdgaranti. https://www.socialstyrelsen.se/statistik-och-data/statistik/alla-statistikamnen/lagesbild-och-statistik-tillganglighet-vantetider-och-vardgaranti-i-halso-och-sjukvard/
+
+Official statistics, including September 2026; extract definitions and coverage before comparisons.
+
+## E052
+NHS England, NHS accelerates artificial intelligence rollout to cut waiting times and improve care for millions. https://www.england.nhs.uk/2026/07/nhs-accelerates-artificial-intelligence-rollout-to-cut-waiting-times-and-improve-care-for-millions/
+
+July 2026 official announcement; £10bn technology allocation over three years and projected benefits are programme statements, not measured AI savings.
+
+## E053
+NHS England, Medium Term Planning Framework – delivering change together 2026/27 to 2028/29. https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/
+
+Planning commitments and product adoption priorities in England; not the whole UK.
+
+## E054
+CMS, Interoperability and Prior Authorization Final Rule CMS-0057-F. https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f
+
+Official rule summary; API and process requirements for defined impacted payers; do not extend to every payer or service.
+
+## E055
+ASTP/ONC, HTI-1 Final Rule. https://healthit.gov/regulations/hti-rules/hti-1-final-rule
+
+Official health IT certification and interoperability overview, including decision support transparency; scope-specific requirements.
+
+## E056
+German Federal Ministry of Health, Die ePA für alle. https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle
+
+Official electronic record information; opt-out and provider information obligations.
+
+## E057
+Singapore Ministry of Health, Health Information Act. https://www.moh.gov.sg/others/health-regulation/health-information-protection/
+
+Official HIA information updated October 2026; contribution requirements for specified licensed providers/pharmacies. Check commencement and transition details.
+
+## E058
+Singapore Ministry of Health, Becoming a healthier population. https://www.moh.gov.sg/newsroom/becoming-a-healthier-population/
+
+Official programme statement, including Healthier SG and AI-assisted risk prediction; benefits described as aims, not demonstrated outcomes.
+
+## E059
+Japan Digital Agency, Healthcare DX Dashboard. https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx
+
+Official dashboard updated September 30, 2026; tracks electronic prescriptions, records, eligibility and information exchange.
+
+## E060
+India Ministry of Health and Family Welfare, SAHI and BODH launch. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3
+
+Official statement identifies launch on 17 February 2026; strategy and benchmark platform are not clinical effectiveness findings.
+
+## E061
+WHO, Global strategy on digital health 2020–2027. https://www.who.int/publications/i/item/9789240116870
+
+Official strategy, global policy context.
+
+## E062
+WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567
+
+Costed, needs-based, interoperable digital programme planning; existing framework to build on.
+
+## E063
+WHO, Digital adaptation kits: implementation facilitation guide. https://www.who.int/publications/i/item/9789240120280
+
+WHO localization guide, November 2026 publication listing; full text not appraised.
+
+## E064
+WHO, Recommendations on digital interventions for health system strengthening. https://www.who.int/publications/i/item/9789241550505
+
+Evidence-based recommendations balancing benefits, harms, feasibility and equity; not specific to frontier LLMs.
+
+## E065
+WHO, Assessing effects of digital technologies on health financing and UHC objectives. https://www.who.int/publications/i/item/9789240076808
+
+Health financing assessment questions; use to examine distribution and coverage, not just organizational savings.
+
+## E066
+WHO Europe, Building financing pathways for digital health technologies. https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13189-52963-82574
+
+2026 policy brief on coverage policy and payment arrangements.
+
+## E067
+HL7, FHIR R4 Provenance resource. https://hl7.org/fhir/R4/provenance.html
+
+Version-specific technical specification; provenance is not in itself assurance or consent.
+
+## E068
+HL7, FHIR R5 Security. https://hl7.org/fhir/security.html
+
+Technical guidance on authorization, audit and security; does not establish compliance by itself.
+
+## E069
+WHO Europe, Digital technologies for rural health workforce retention. https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13583-53357-83614
+
+September 2026 policy considerations; full report not reviewed.
+
+## E070
+WHO, Health workforce. https://www.who.int/teams/health-workforce/hwf_governance/health-workforce
+
+Official global workforce context; projected shortage, not an estimate of potential AI substitution.
+
+## E071
+OECD, Health at a Glance 2025: Sweden. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/sweden_e51ede07-en.html
+
+Country indicators; extraction and harmonization pending.
+
+## E072
+OECD, Health at a Glance 2025: Germany. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/germany_99d672fb-en.html
+
+Country indicators; extraction and harmonization pending.
+
+## E073
+OECD, Health at a Glance 2025: Japan. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/japan_319bfc39-en.html
+
+Country indicators; extraction and harmonization pending.
+
+## E074
+OECD, Health at a Glance 2025: United States. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/united-states_3517f35e-en.html
+
+Country indicators; extraction and harmonization pending.
+
+## E075
+WHO SMART Guidelines. https://www.who.int/teams/digital-health-and-innovation/smart-guidelines/
+
+Existing approach to computable clinical and operational guideline content; evaluate local adaptation.
+
+## E076
+CMS, Federal Interoperability. https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/federal-interoperability
+
+Milestones, including 2027 for certain prior authorization API requirements; check applicability.
+
+## E077
+European Commission, Certification of EHR systems. https://health.ec.europa.eu/ehealth-digital-health-and-care/certification-ehr-systems_en
+
+Official EHDS EHR scope and phased requirements; not a legal opinion.
+
+## E078
+WHO, Digital technologies for health financing: benefits and risks for UHC. https://www.who.int/publications/i/item/9789240031005
+
+2021 policy framework, emphasizes pooling, prepayment, purchasing and financial protection.
+
+## E079
+E-hälsomyndigheten, Förslag till reglering för en nationell digital infrastruktur. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/forslag-till-reglering-for-en-nationell-digital-infrastruktur-pa-halsodataomradet/
+
+October 2026 news on regulatory proposal; a proposal is not enacted law.
+
+Indexed official source pages checked through targeted web discovery; full reports, regulations and empirical claims require deeper independent review.
