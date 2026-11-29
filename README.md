@@ -30,6 +30,11 @@ Healthcare 2040 is a living, independent research and implementation project. It
 - [Emergency care case study](blueprint/shared-foundation/case-studies/emergency-flow.md)
 - [Primary care case study](blueprint/shared-foundation/case-studies/primary-care.md)
 - [Portfolio and time-release research models](research/simulations/portfolio/README.md)
+- [Emergency flow discrete-event research prototype](research/simulations/emergency/README.md)
+- [Deployment playbook and procurement](implementation/deployment/README.md)
+- [Policymaker implementation sequencing](blueprint/policymakers/implementation-sequencing.md)
+- [Healthcare workforce redesign chapter](blueprint/healthcare-professionals/workflow-redesign.md)
+- [Public chapter: what progress means](blueprint/public/what-progress-means.md)
 - [Initial reproducible model](research/simulations/README.md)
 
 ## Status

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.2 — 2026-11-29
+
+Added an uncalibrated synthetic ED/inpatient blocking discrete-event prototype with paired replications and test files, a staged deployment playbook, gate and action-contract records, procurement topics, and audience-specific chapters. Execution testing, calibration and independent review remain pending; no clinical deployment claims.
+
 ## Research increment 0.1.1 — 2026-11-29
 
 Added targeted evidence reviews on pathway productivity and human–AI allocation, 12 source anchors, five structured claims, decision and workforce templates, emergency and primary-care case studies, two study protocol concepts, and synthetic fixed-mix capacity/portfolio, net time-release and queueing models with test files. All are provisional and independently unreviewed. Model execution and empirical calibration are pending.
