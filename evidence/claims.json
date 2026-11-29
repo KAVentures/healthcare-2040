@@ -373,6 +373,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Guidance, not intervention efficacy evidence."
+    },
+    {
+      "id": "C024",
+      "type": "observation",
+      "text": "A prospective pivotal diabetic-retinopathy detection study enrolled 900 subjects and reported sensitivity 87.2% (95% CI 81.8–91.2), specificity 90.7% (95% CI 88.3–92.7), imageability 96.1% (95% CI 94.6–97.3).",
+      "sources": [
+        "E087"
+      ],
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "setting": "Primary-care offices, defined diabetic retinal screening",
+      "comparator": "Reference center grading",
+      "outcome": "Task diagnostic accuracy",
+      "design": "prospective diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Manufacturer-linked authors; no generalized autonomy or patient outcome claim."
+    },
+    {
+      "id": "C025",
+      "type": "observation",
+      "text": "A randomized clinical reasoning study in a lower-middle-income setting reported 58 completing physicians, adjusted score difference 27.5 percentage points (95% CI 22.8–32.2) with GPT-4o access versus conventional resources.",
+      "sources": [
+        "E089"
+      ],
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "setting": "Controlled physician reasoning tasks",
+      "comparator": "Conventional resources",
+      "outcome": "Diagnostic reasoning score",
+      "design": "randomized task trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; not routine patient outcomes or transportable effect."
+    },
+    {
+      "id": "C026",
+      "type": "observation",
+      "text": "A randomized simulated management-reasoning trial of 92 physicians reported a 6.5-point mean improvement (95% CI 2.7–10.2) with GPT-4 assistance.",
+      "sources": [
+        "E090"
+      ],
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "setting": "Clinical vignettes",
+      "comparator": "Conventional resources",
+      "outcome": "Management reasoning score",
+      "design": "randomized task trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; workflow and model specific; not clinical outcomes."
+    },
+    {
+      "id": "C027",
+      "type": "observation",
+      "text": "BRIDGE describes 87 multilingual clinical-text tasks from 59 data sources across nine languages.",
+      "sources": [
+        "E092"
+      ],
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "setting": "Clinical text benchmark",
+      "comparator": "Not applicable",
+      "outcome": "Benchmark scope",
+      "design": "benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Does not establish representative prospective performance or outcomes."
+    },
+    {
+      "id": "C028",
+      "type": "observation",
+      "text": "FDA published final guidance in August 2025 concerning predetermined change control plans for AI-enabled device software functions.",
+      "sources": [
+        "E099"
+      ],
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "setting": "US medical-device framework",
+      "comparator": "Not applicable",
+      "outcome": "Regulatory guidance",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Scope-specific; not permission for arbitrary upgrades or use outside applicable rules."
     }
   ]
 }

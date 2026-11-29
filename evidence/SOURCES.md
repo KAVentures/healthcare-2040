@@ -382,3 +382,105 @@ ISPOR, Consolidated Health Economic Evaluation Reporting Standards 2022 (CHEERS 
 Reporting standard, not a methodological quality score or substitute for budget impact methods.
 
 Indexed official/standards pages accessed 2026-11-29. Full texts, local profiles, conformance, economic methodology and legal interpretation remain subject to appraisal.
+
+## Capability and assurance discovery — 2026-11-30
+
+## E087
+Abràmoff et al. Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices (2018). https://doi.org/10.1038/s41746-018-0040-6
+
+Primary abstract and disclosed conflicts checked. 900 enrolled; task-specific diagnostic accuracy, not generalized autonomy or patient outcomes.
+
+## E088
+Autonomous AI-assisted diabetic retinopathy screening at primary care is associated with increased presentation to eye care by at risk patients (2026). https://doi.org/10.1038/s41746-026-02460-5
+
+Indexed article checked; observational deployment follow-up, causal limitations and numerical extraction pending.
+
+## E089
+Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial (2026). https://doi.org/10.1038/s44360-025-00007-8
+
+Indexed primary abstract: 58 completers, vignette reasoning; full-text access blocked in this pass.
+
+## E090
+GPT4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/
+
+Indexed primary abstract: 92 physicians, simulated management tasks; direct article access blocked. Check full methods.
+
+## E091
+Conformal selective prediction with cost aware deferral for safe clinical triage under distribution shift (2026). https://doi.org/10.1038/s41598-026-40637-w
+
+Indexed primary study: temporal test splits for early sepsis prediction; not a prospective trial or validation of LLM triage.
+
+## E092
+BRIDGE: benchmarking large language models for understanding real-world clinical practice texts (2026). https://doi.org/10.1038/s41551-026-01719-2
+
+Indexed article abstract, multilingual tasks derived from clinical data. Benchmark, not clinical outcomes.
+
+## E093
+Sequential diagnosis with language models (2026). https://pubmed.ncbi.nlm.nih.gov/42912144/
+
+Indexed abstract and research institution publication listing checked; full text and quantitative results not retrieved.
+
+## E094
+Grounding large language models in clinical diagnostics (2026). https://doi.org/10.1038/s41467-026-70274-w
+
+Indexed primary study; sequential information acquisition and errors. Simulation; not clinical deployment.
+
+## E095
+Quantifying the reasoning abilities of LLMs on clinical cases (2025). https://doi.org/10.1038/s41467-025-64769-1
+
+Indexed MedR-Bench article; reported examination and treatment planning difficulties.
+
+## E096
+The accuracy-safety trade-off of large reasoning models in clinical diagnostics (2026). https://doi.org/10.1038/s41467-026-78520-x
+
+Indexed primary study; full appraisal pending; different accuracy and safety dimensions.
+
+## E097
+METR. Task-completion time horizons of frontier AI models, September 8, 2026. https://metr.org/time-horizons/
+
+Independent general AI capability measurement; software/research task mix, not evidence of clinical reliability.
+
+## E098
+METR. AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure, November 20, 2026. https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+
+Research organization report; task-set and extrapolation limitations. No clinical timeline inferred.
+
+## E099
+FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance August 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
+
+Official US device guidance, scope-specific. Not blanket approval of updates.
+
+## E100
+FDA. Clinical Decision Support Software, final guidance January 2026. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software
+
+Official US classification guidance; exact function and jurisdiction matter.
+
+## E101
+SPIRIT-AI extension (2020). https://doi.org/10.1038/s41591-020-1037-7
+
+Trial protocol reporting guideline, not approval or a prescriptive design.
+
+## E102
+CONSORT-AI extension (2020). https://doi.org/10.1038/s41591-020-1034-x
+
+Trial report guideline.
+
+## E103
+TRIPOD+AI statement (2024). https://doi.org/10.1136/bmj-2023-078378
+
+Prediction model reporting guideline; not a clinical trial standard.
+
+## E104
+Clinical Safety-Effectiveness Dual-Track Benchmark (2026). https://doi.org/10.1038/s41746-025-02277-8
+
+Indexed primary abstract; 30 metrics reported; not a clinical validation.
+
+## E105
+OpenAI, GPT-6.2 in ChatGPT system card: evaluations used to assess high biological capabilities (November 2026). https://deploymentsafety.openai.com/gpt-6-2-chatgpt/evaluations-used-to-assess-high-biological-capabilities
+
+Developer-published source; notes transition from original HealthBench to HealthBench Professional. No independent clinical assurance inferred.
+
+## E106
+Large Language Model Performance and Clinical Reasoning Tasks (2026). https://doi.org/10.1001/jamanetworkopen.2026.4003
+
+Indexed primary abstract: PrIME-LLM longitudinal clinical reasoning benchmark; simulated workflow.

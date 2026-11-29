@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.5 — 2026-11-30
+
+Added targeted autonomy and acceleration review, 20 new source anchors and five claim records, readiness-driven adoption and change-control toolkit, reusable evaluation network, automated assurance and risk/coverage design, prospective protocol concepts, synthetic probability models and test definitions, and three audience chapters. Independent appraisal and model execution pending; no clinical authorization or empirical project safety results.
+
 ## Research increment 0.1.4 — 2026-11-29
 
 Added financing and cost accounting toolkit, synthetic annual/multi-year budget and capacity-dividend model with unit test definitions, reference architecture, interoperability and workflow action lifecycle, security/continuity, deployment patterns and acceptance record, three connected-care audience chapters and seven official/technical source anchors (E080–E086). Models are not execution-tested or empirically calibrated; no clinical or regulatory approval implied.
