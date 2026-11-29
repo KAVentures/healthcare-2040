@@ -517,6 +517,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not long-term oncological safety, universal indication or evidence of other devices."
+    },
+    {
+      "id": "C033",
+      "type": "projection",
+      "text": "OECD's 2025 public-source health spending base projection reaches 8.4% of GDP in 2045, 1.5 percentage points higher; the model assumes up to 10% relative health-sector productivity improvement by 2045.",
+      "sources": [
+        "E118"
+      ],
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "setting": "OECD country averages",
+      "comparator": "Scenario assumptions",
+      "outcome": "Public-source spending share",
+      "design": "official projection",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Projection, not observed expenditure or causal AI effect."
+    },
+    {
+      "id": "C034",
+      "type": "projection",
+      "text": "OECD's 2024 fiscal sustainability report projected public-source health spending at 8.6% of GDP in 2040 in its base scenario (Table 3.2).",
+      "sources": [
+        "E119"
+      ],
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "setting": "OECD average",
+      "comparator": "Model alternatives",
+      "outcome": "Public-source spending share",
+      "design": "official projection",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different baseline, horizon and assumptions from E118; not total health spending."
+    },
+    {
+      "id": "C035",
+      "type": "observation",
+      "text": "The 2026 OECD/European Commission executive summary reports EU health expenditure at 10.2% of GDP in 2024.",
+      "sources": [
+        "E120"
+      ],
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "setting": "European Union",
+      "comparator": "Not applicable",
+      "outcome": "Total health expenditure",
+      "design": "official statistics",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Aggregate, not a country estimate or public-source expenditure projection."
+    },
+    {
+      "id": "C036",
+      "type": "observation",
+      "text": "The 2026 OECD/European Commission report estimates a shortage of nearly 1.2 million doctors, nurses and midwives in the EU in 2024.",
+      "sources": [
+        "E120"
+      ],
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "setting": "European Union",
+      "comparator": "Not applicable",
+      "outcome": "Estimated workforce shortage",
+      "design": "official estimate",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Method-dependent, not a vacancy count or an estimate of AI replacement."
+    },
+    {
+      "id": "C037",
+      "type": "observation",
+      "text": "A 2016 direct observation study of 57 US ambulatory physicians and 430 hours reported 27.0% office-day time in direct clinical face time and 49.2% in EHR/desk work.",
+      "sources": [
+        "E123"
+      ],
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "setting": "Four US ambulatory specialties",
+      "comparator": "Descriptive",
+      "outcome": "Observed time allocation",
+      "design": "observational time-and-motion study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-selected practices, old data; desk work is not necessarily unnecessary or automatable."
+    },
+    {
+      "id": "C038",
+      "type": "observation",
+      "text": "OECD reported self-reported unmet medical needs due to cost, distance or waiting in 3.4% of the population across 28 comparable countries in 2024.",
+      "sources": [
+        "E125"
+      ],
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "setting": "28 OECD countries with comparable data",
+      "comparator": "Not applicable",
+      "outcome": "Self-reported unmet need",
+      "design": "official statistics",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Survey measure, not provider backlog or individual wait duration."
     }
   ]
 }

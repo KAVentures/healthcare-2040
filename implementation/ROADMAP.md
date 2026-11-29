@@ -34,3 +34,8 @@ Before rollout, specify minimum meaningful benefit, maximum acceptable harm, unc
 ## Scenario planning
 
 Accelerated: capability and assurance improve rapidly; move through gates early and scale reusable platforms. Uneven: documentation and workflow automation progress faster than high-risk reasoning; invest in modular infrastructure and keep different task-specific autonomy levels. Slow: high-risk reliability remains limited; retain assistive roles, prioritize conventional redesign and avoid stranded vendor commitments. All scenarios should protect access and continuity.
+
+
+## Operational expansion
+
+See the [transition programme](transition/README.md), [milestones](transition/MILESTONES.md), [first-year plan](transition/FIRST_YEAR.md), [scorecard](transition/SCORECARD.md), and [conditional scenarios](../research/simulations/transition/README.md). These are proposed implementation tools, not approved programmes or clinical permissions.

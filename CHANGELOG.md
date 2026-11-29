@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.7 — 2026-11-30
+
+Added conditional 2040 end-state and three audience chapters, structural baseline review with 13 source records E118–E130 and six structured claims C033–C038, backcasting milestones and first-year plan, balanced scorecard, scenario protocol, and synthetic annual stock-flow model with test definitions. Execution testing, calibration and independent evidence review remain pending. No forecasts or clinical authorization implied.
+
 ## Research increment 0.1.6 — 2026-11-30
 
 Added clinical pathway evidence review, 11 source anchors E107–E117, four structured claims C029–C032, ten intended-use/evaluation cards, prospective detection-to-care protocol concept, synthetic cascade model and unit-test definitions, and three audience chapters. Full appraisal, calibration, execution testing and local authorization remain pending.

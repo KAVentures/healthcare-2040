@@ -541,3 +541,70 @@ Indexed primary study, 40 adults and short follow-up; exploratory, not proof of 
 Artificial intelligence early-warning systems for sepsis: From risk scores to bedside action (2026). https://pubmed.ncbi.nlm.nih.gov/42935182/
 
 Indexed narrative review; alerts require response capacity; not pooled efficacy evidence.
+
+## Structural baseline and transition — 2026-11-30
+
+## E118
+OECD, Health at a Glance 2025: Health spending projections. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html
+
+Opened chapter, definition and comparability and figure discussion. Public-source spending projection, not total expenditure or an AI forecast.
+
+## E119
+OECD, Fiscal Sustainability of Health Systems (2024): Long-term projections. https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html
+
+Opened chapter, Table 3.2 and projection discussion. Older baseline to 2040; not interchangeable with 2025 projections to 2045.
+
+## E120
+OECD/European Commission, Health at a Glance: Europe 2026, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html
+
+Opened official summary, workforce and expenditure sections. Complements E046; shortage is a needs-based estimate, not a vacancy count.
+
+## E121
+WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/
+
+Official report landing page, not full report appraisal. Revised 2025 indicators; preserve coverage and financial protection separately.
+
+## E122
+WHO, Universal health coverage fact sheet. https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-%28uhc%29
+
+Official indexed summary; definitions and trend context.
+
+## E123
+Sinsky et al., Allocation of Physician Time in Ambulatory Practice: A Time and Motion Study in 4 Specialties (2016). https://doi.org/10.7326/M16-0961
+
+Opened primary PubMed abstract (PMID 27595430). 57 physicians, 430 observed hours; self-selected practices, descriptive, not a present-day global workload estimate.
+
+## E124
+ILO, Generative AI and jobs: A 2025 update. https://www.ilo.org/node/706776
+
+Official study summary. Occupational exposure is not realized substitution, job loss or clinical authorization.
+
+## E125
+OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html
+
+Indexed official chapter; self-reported unmet needs due to cost, distance or waiting, comparable countries only.
+
+## E126
+OECD, Health at a Glance 2025: Doctors (overall number and distribution). https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/doctors-overall-number-and-distribution_beb60151.html
+
+Indexed official chapter. Headcount differs from full-time equivalent capacity.
+
+## E127
+Cochrane Handbook, chapter 21: Living systematic reviews. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21
+
+Opened methods chapter. Existing guidance for living reviews; not evidence of clinical AI efficacy.
+
+## E128
+Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026). https://doi.org/10.1186/s13012-025-01482-z
+
+Indexed systematic review. Full methods and framework extraction pending.
+
+## E129
+WHO Alliance for Health Policy and Systems Research, Learning health systems: pathways to progress. https://www.who.int/publications/b/58152
+
+Official report page; institutional learning and investment context, not a causal effect estimate.
+
+## E130
+WHO and World Bank, 2025 UHC monitoring report launch, 6 December 2025. https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds
+
+Opened official announcement. Revised indicators and time series coverage; refer to report for estimates.

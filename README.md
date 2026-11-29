@@ -11,6 +11,13 @@ Healthcare 2040 is a living, independent research and implementation project. It
 ## Read the blueprint
 
 - [Vision and principles](VISION.md)
+- [Healthcare 2040 end-state](blueprint/shared-foundation/healthcare-2040-end-state.md)
+- [Backcasting and transition programme](implementation/transition/README.md)
+- [Structural baseline evidence review](research/evidence-reviews/2026-structural-baseline.md)
+- [Synthetic 2026–2040 transition model](research/simulations/transition/README.md)
+- [Policymaker transition chapter](blueprint/policymakers/2040-transition.md)
+- [Professional future-of-work chapter](blueprint/healthcare-professionals/2040-transition.md)
+- [Public 2040 vision chapter](blueprint/public/healthcare-in-2040.md)
 - [Shared blueprint: initial architecture](blueprint/shared-foundation/README.md)
 - [Implementation roadmap: 2026–2040](implementation/ROADMAP.md)
 - [Policymaker edition](blueprint/policymakers/README.md)
