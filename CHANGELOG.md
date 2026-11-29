@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.1 — 2026-11-29
+
+Added targeted evidence reviews on pathway productivity and human–AI allocation, 12 source anchors, five structured claims, decision and workforce templates, emergency and primary-care case studies, two study protocol concepts, and synthetic fixed-mix capacity/portfolio, net time-release and queueing models with test files. All are provisional and independently unreviewed. Model execution and empirical calibration are pending.
+
 ## 0.1 foundation — 2026-11-29
 
 Initial English-language vision, shared architecture, draft editions, implementation roadmap, autonomy framework, intervention portfolio, international research map, hypotheses, evidence register and synthetic capacity-bound example. Based on AI-assisted discovery and editorial synthesis; independent human review and systematic evidence extraction remain pending. Research issue backlog created.

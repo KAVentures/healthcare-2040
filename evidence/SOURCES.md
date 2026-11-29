@@ -116,3 +116,53 @@ Candidate safety benchmark; search result checked, direct retrieval failed. Full
 ## E032
 Safety and security of large language models in healthcare. Nature (2026). https://doi.org/10.1038/s41586-026-10687-1
 Candidate lifecycle safety/security framework; indexed source checked, full appraisal pending.
+
+## E033
+Interventions to reduce overcrowding in emergency departments: An umbrella review (2025). https://pubmed.ncbi.nlm.nih.gov/41351990/  
+Abstract/indexed record checked; included 20 systematic reviews. Overlap and formal appraisal pending.
+
+## E034
+Patient and staff safety implications of emergency department boarding: a systematic review (2026). https://pubmed.ncbi.nlm.nih.gov/42130677/  
+Primary abstract checked; 21 US-based studies, literature 2014–2024. Associations; heterogeneous definitions and confounding.
+
+## E035
+NHS England. Demand and capacity models. https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/ ; ED model: https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/demand-and-capacity-emergency-department-model/  
+Official service planning tools; accessed 29 November 2026, not intervention efficacy evidence.
+
+## E036
+NHS England. Model discharge pathway. https://www.england.nhs.uk/long-read/model-discharge-pathway/  
+Official implementation guidance; indexed page checked, not causal evidence.
+
+## E037
+Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/  
+Primary abstract checked; 66 practitioners, stepped-wedge design, task/workforce outcomes.
+
+## E038
+Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969  
+Publisher abstract checked; randomized controlled diagnostic case study, 50 physicians; not patient outcomes.
+
+## E039
+Qazi et al. Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. NEJM AI (2026). https://doi.org/10.1056/AIoa2501001 ; https://pubmed.ncbi.nlm.nih.gov/42932681/  
+Primary abstract checked; randomized vignettes with deliberately erroneous suggestions; not real-world error prevalence.
+
+## E040
+Reporting guideline for the early stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI (2022). https://pmc.ncbi.nlm.nih.gov/articles/PMC9116198/  
+Reporting guideline for early live evaluation; not a trial design or proof of efficacy.
+
+## E041
+Implementation frameworks for end-to-end clinical AI: derivation of the SALIENT framework (2023). https://doi.org/10.1093/jamia/ocad088  
+Existing staged implementation framework; indexed source checked.
+
+## E042
+Framework for artificial intelligence implementation research in healthcare: synthesizing current evidence on barriers and facilitators (FAIIR-H, 2026). https://doi.org/10.1038/s41746-026-02705-3  
+Framework synthesis; indexed source checked.
+
+## E043
+A practical framework for appropriate implementation and review of artificial intelligence (FAIR-AI) in healthcare (2025). https://pubmed.ncbi.nlm.nih.gov/40790350/  
+Implementation and monitoring framework; indexed source checked.
+
+## E044
+NHS England. Planning and implementing real-world artificial intelligence (AI) evaluations: lessons from the AI in Health and Care Award. https://www.england.nhs.uk/long-read/planning-and-implementing-real-world-ai-evaluations-lessons-from-the-ai-in-health-and-care-award/  
+Implementation/evaluation guidance, indexed source checked.
+
+For review 02 and 03, E016 and E034, E037–E039 primary abstracts were checked directly. E007 and E003 were checked against publisher/indexed results. Independent critical appraisal and complete source extraction remain outstanding.

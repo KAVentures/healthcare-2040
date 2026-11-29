@@ -147,6 +147,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Full text restricted; no prospective outcomes and no assumption findings generalize to every model or task."
+    },
+    {
+      "id": "C010",
+      "type": "observation",
+      "text": "A 2024 umbrella review of ED patient flow included 39 research syntheses, identified heterogeneous interventions, and noted a relative concentration of studies within the ED rather than pre- and post-ED pathways.",
+      "sources": [
+        "E016"
+      ],
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "setting": "International emergency care literature",
+      "comparator": "Varied interventions",
+      "outcome": "Patient flow and quadruple aim",
+      "design": "umbrella review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Mixed designs and outcomes; overlap and formal appraisal pending."
+    },
+    {
+      "id": "C011",
+      "type": "observation",
+      "text": "A 2026 systematic review of boarding included 21 US-based studies and identified associations between prolonged boarding and worse patient and staff outcomes.",
+      "sources": [
+        "E034"
+      ],
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "setting": "US emergency care 2014–2024",
+      "comparator": "Varying boarding exposure",
+      "outcome": "Patient and staff safety",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Associations, heterogeneous populations and definitions; causal effects uncertain."
+    },
+    {
+      "id": "C012",
+      "type": "observation",
+      "text": "A stepped-wedge randomized trial of 66 ambulatory practitioners reported a 0.44-point decrease in work exhaustion/interpersonal disengagement (95% CI 0.25–0.62 decrease) and 0.36 fewer hours per day spent on notes (95% CI 0.17–0.55 fewer hours) with ambient AI.",
+      "sources": [
+        "E037"
+      ],
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "setting": "Ambulatory clinics in two US states",
+      "comparator": "Usual documentation",
+      "outcome": "Work exhaustion, note time",
+      "design": "randomized stepped-wedge trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not all wellbeing outcomes improved; work-outside-work result sensitive to extreme observations; not throughput or clinical outcome evidence."
+    },
+    {
+      "id": "C013",
+      "type": "observation",
+      "text": "A randomized clinical reasoning case study of 50 physicians found no statistically significant improvement from providing LLM access compared with conventional resources, while the LLM alone performed better than the physician groups.",
+      "sources": [
+        "E038"
+      ],
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "setting": "Controlled clinical reasoning cases",
+      "comparator": "Conventional resources vs LLM assistance",
+      "outcome": "Diagnostic reasoning rubric",
+      "design": "randomized task trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not real-world diagnosis or clinical outcome evidence; specific model, cases and workflow."
+    },
+    {
+      "id": "C014",
+      "type": "observation",
+      "text": "A randomized vignette study of 44 AI-literacy-trained physicians reported an adjusted 14.0-percentage-point reduction in composite diagnostic reasoning accuracy (95% CI 9.1–18.9 points lower) after exposure to deliberately erroneous LLM suggestions versus correct suggestions.",
+      "sources": [
+        "E039"
+      ],
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "setting": "Physicians in Pakistan, controlled vignettes",
+      "comparator": "Correct versus partly deliberately erroneous AI suggestions",
+      "outcome": "Composite diagnostic reasoning accuracy",
+      "design": "randomized task trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Deliberately introduced errors are not an estimate of natural AI error rates; limited sample and setting."
     }
   ]
 }

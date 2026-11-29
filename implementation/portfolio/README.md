@@ -1,0 +1,46 @@
+# Investing in AI-native pathways
+
+Initial decision toolkit for service leaders; linked issues #5, #6, #8 and #20. Use [the research review](../../research/evidence-reviews/2026-pathway-productivity.md) and [the data dictionary](DATA_DICTIONARY.md). This is a decision process, not a clinical algorithm.
+
+## 1. Set the outcome before choosing the tool
+
+Define the population, episode, current unmet need, time period, baseline and decision owner. A 15-minute saving in a visit is not automatically 15 minutes of budget savings, additional appointments or reduced waiting.
+
+Separate the value domains: health outcomes and appropriate access; clinician and patient time; experience; safety; equity; total resource use and resilience. Record trade-offs rather than assigning a single universal score. High-consequence harms and legal/ethical duties remain independent gates.
+
+## 2. Map the real pathway
+
+Use observed timestamps and interviews with patients, staff and neighboring services. Include repeat visits, handoffs, lost results, canceled appointments, unrecorded demand, delays caused by absent community capacity and people excluded by digital access. Distinguish work time from elapsed time. Determine whether the binding resource is a professional, room, test, staffed bed, equipment, discharge destination, supply, funding authorization, information or legal permission.
+
+Use the NHS demand/capacity tools (E035) as a starting point where suitable. The Healthcare 2040 contribution is to compare how AI and conventional redesign change the constraint and task distribution over time.
+
+## 3. Estimate capacity without hiding variability
+
+A simple deterministic upper bound is useful for detecting impossible promises. If each episode requires expected resource demand d[r] hours and resource r has available productive hours H[r] per period, then throughput cannot exceed min(H[r]/d[r]) for resources with positive demand. Demand itself also bounds observed completions. Shared resources require joint constraints across patient classes.
+
+This bound is not an achievable schedule or waiting-time prediction. Time-varying demand, batching, outages, service variability, competing patients, priority rules, blocking, no-shows and rework can lower realized performance. Little's law relates time-average numbers, flow and time in a consistent stable system; it is not a causal model of interventions. M/M/1 is useful as a toy example, not a hospital staffing target.
+
+## 4. Compare intervention portfolios
+
+| Option | Mechanism | Required evidence | Typical reason not to choose |
+|---|---|---|---|
+| Remove a redundant administrative step | Reduce demand on a resource | Workflow audit, legal/clinical check, measured effect | Step has an overlooked safety purpose |
+| Assist an overloaded professional | Reduce work per episode | Local task time and quality evidence | Review burden or downstream bottleneck |
+| Add staffed capacity | Increase available hours or equipment | Demand and workforce feasibility | Unavailable staff, insufficient complementary resources |
+| Reduce avoidable rework | Improve first-time completion | Error, repeat-work and patient outcome evidence | Automation adds new errors |
+| Coordinate handoffs | Reduce elapsed delays and missed actions | Validated integration, acknowledgment and escalation | No receiving capacity or unclear ownership |
+| Joint redesign | Move several constraints | Portfolio and implementation analysis | Coordination cost exceeds benefit |
+
+Always include current care and feasible non-AI alternatives. Estimate uncertain costs and benefits with ranges. Exclude alternatives that fail legal, equity, safety or feasibility constraints rather than compensate for them with estimated savings.
+
+## 5. Capture and reinvest released capacity
+
+Use a gross-to-net time ledger. Define original workload, reduction during successful use, coverage, review and correction time, downtime, integration overhead, shifted workload, and opportunity cost. Report per staff group and period; convert to compatible denominators before comparing.
+
+Agree in advance how time should be used: more appropriate appointments, increased patient-contact time, better quality, reduced unpaid work, training, recovery, or lower staffing spend if feasible and desired. Record realized allocation rather than forcing each minute into throughput.
+
+## 6. Establish evaluation and exit
+
+Choose measures before rollout and validate with baseline data. Use a staged comparative design; measure patient outcomes and safety, not merely process times. Decide who can expand, modify or stop the intervention. Require a budget owner for shared savings and downstream costs. Publish limitations, unintended effects and failures.
+
+See [decision brief](DECISION_BRIEF.md), [synthetic model](../../research/simulations/portfolio/README.md), [ED case](../../blueprint/shared-foundation/case-studies/emergency-flow.md), and [primary care case](../../blueprint/shared-foundation/case-studies/primary-care.md).

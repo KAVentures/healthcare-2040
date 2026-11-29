@@ -1,0 +1,40 @@
+# Workforce transformation and task allocation
+
+Initial proposed operational guide for #7, #18 and #22. See [the evidence review](../../research/evidence-reviews/2026-human-ai-work-allocation.md).
+
+## Design objective
+
+Use scarce clinical expertise where it has the greatest value, expand access and improve working conditions. Neither permanent universal human review nor generalized autonomous medicine is assumed. The future mix will differ by task, model and health system.
+
+## Inventory tasks, not job titles
+
+| Task class | Characteristics | Candidate architecture | What to validate |
+|---|---|---|---|
+| Information retrieval | Source-dependent, usually reversible | Traceable retrieval and citation, clinician access | Evidence accuracy, freshness, missing sources |
+| Documentation | High volume, errors can propagate | Draft, validate and approve according to risk | Omissions, fabricated facts, patient context, time |
+| Coordination | Distributed handoffs, often bounded | Rules and AI orchestration with ownership and acknowledgment | Completion, duplicate/missed actions, fallback |
+| Routine administrative transactions | Defined inputs and permissions | Simplify first; bounded automation where validated | Correctness, legal scope, reversibility |
+| Clinical reasoning | Complex and consequence-dependent | Independent/parallel, assistive or delegated research pathways | Decision quality, uncertainty, errors, patient outcomes |
+| Physical assessment and intervention | Requires physical resources and expertise | Human-led with suitable technological support | Clinical performance and patient experience |
+| Relationship and preference-sensitive care | Communication, consent and value trade-offs | Patient-chosen, appropriately supported human interaction | Comprehension, trust, autonomy, accessibility |
+| Oversight and recovery | New work created by complex systems | Trained accountable team, independent technical controls | Detection, false alarms, latency, recovery, correlated failure |
+
+Scope decisions must be reviewed locally; labels do not imply that a specific task is authorized.
+
+## Workforce redesign cycle
+
+1. Map staff and patient journeys; include unpaid work and cross-team transfers.
+2. Remove unnecessary work, then test assistance, deterministic automation and bounded delegation.
+3. Quantify net time and quality changes per role; include verification and recovery.
+4. Reallocate capacity with staff and patient involvement toward locally chosen priorities.
+5. Protect training, competency and manual continuity; avoid using adoption as a performance quota.
+6. Evaluate wellbeing, access, harm, continuity, distribution of work and long-term retention.
+7. Update responsibilities and learning as systems change; preserve clear ownership for incidents and escalation.
+
+## Competencies
+
+Core training: intended-use boundaries; evidence retrieval and source checking; understanding limitations and error types; patient communication; data protection; human factors; incident response; critical appraisal and outcome measurement. Advanced roles may include clinical AI safety officer, workflow designer, evaluation lead, integration specialist and responsible service owner. These are functions, not mandatory new job titles.
+
+## Research design
+
+Measure actual work across professional groups and shifts. Compare current workflows and candidate designs on prespecified outcomes; involve trainees, staff representatives and patients. Do not interpret reductions in one profession's workload as gains if tasks are moved without resources to others. Study effects by experience, specialty, language and setting. Evaluate whether delegation changes skill retention, escalation behavior and team coordination. No headcount forecast is implied by a task benchmark.

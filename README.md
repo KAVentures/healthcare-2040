@@ -23,6 +23,13 @@ Healthcare 2040 is a living, independent research and implementation project. It
 - [Research methodology](METHODOLOGY.md)
 - [Evidence policy](EVIDENCE_POLICY.md) and [initial research bibliography](evidence/SOURCES.md)
 - [Initial capability and safety evidence review](research/evidence-reviews/2026-capability-and-safety.md)
+- [Pathway productivity evidence review](research/evidence-reviews/2026-pathway-productivity.md)
+- [Human–AI allocation evidence review](research/evidence-reviews/2026-human-ai-work-allocation.md)
+- [Portfolio investment toolkit](implementation/portfolio/README.md)
+- [Workforce transformation toolkit](implementation/workforce/README.md)
+- [Emergency care case study](blueprint/shared-foundation/case-studies/emergency-flow.md)
+- [Primary care case study](blueprint/shared-foundation/case-studies/primary-care.md)
+- [Portfolio and time-release research models](research/simulations/portfolio/README.md)
 - [Initial reproducible model](research/simulations/README.md)
 
 ## Status
