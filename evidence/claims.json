@@ -67,6 +67,86 @@
       "status": "discovery",
       "certainty": "not assessed",
       "limitations": "Requires local evidence and independent review."
+    },
+    {
+      "id": "C005",
+      "type": "observation",
+      "text": "In a five-center observational analysis of 8,581 ambulatory clinicians, AI scribe adoption was associated with 16.0 fewer minutes of documentation per eight scheduled patient hours (95% CI 13.7–18.3) and 0.49 additional weekly visits (95% CI 0.17–0.81).",
+      "sources": [
+        "E003"
+      ],
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "setting": "US ambulatory academic care",
+      "comparator": "Adoption-related difference-in-differences comparison",
+      "outcome": "Documentation time, weekly visits",
+      "design": "observational",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate."
+    },
+    {
+      "id": "C006",
+      "type": "observation",
+      "text": "A pragmatic cluster-randomized primary-care trial in Kenya reported adjusted odds ratio for treatment failure 0.77 (95% CI 0.55–1.08; p=0.13) for LLM-assisted care versus control.",
+      "sources": [
+        "E006"
+      ],
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "setting": "16 Kenyan primary care facilities",
+      "comparator": "Usual clinical officer-led care",
+      "outcome": "14-day treatment failure",
+      "design": "cluster-randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending."
+    },
+    {
+      "id": "C007",
+      "type": "observation",
+      "text": "The Swedish MASAI trial reported noninferior interval cancer rates for AI-supported mammography versus standard double reading, with ratio 0.88 (95% CI 0.65–1.18) and prespecified 20% margin.",
+      "sources": [
+        "E026"
+      ],
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "setting": "Swedish population-based mammography screening",
+      "comparator": "Standard double reading without AI",
+      "outcome": "Interval cancer rate",
+      "design": "randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific workflow and population; no claim of autonomous LLM safety or mortality benefit."
+    },
+    {
+      "id": "C008",
+      "type": "observation",
+      "text": "MedVAL reported mean F1 increasing from 66% to 83% across ten language models after evaluator distillation on its medical-text validation benchmark.",
+      "sources": [
+        "E028"
+      ],
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "setting": "840 physician-annotated outputs across six clinical text use cases",
+      "comparator": "Baseline evaluators",
+      "outcome": "Risk-aware text validation F1",
+      "design": "benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Early-access manuscript; independent replication, clinical integration, rare-error detection, and transfer to new tasks are not established."
+    },
+    {
+      "id": "C009",
+      "type": "observation",
+      "text": "A 2026 frontier-model multimodal robustness study reported sensitivity to input perturbations and shortcut behavior on medical benchmarks.",
+      "sources": [
+        "E027"
+      ],
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "setting": "Medical multimodal benchmark tasks",
+      "comparator": "Perturbed versus baseline inputs",
+      "outcome": "Robustness and reasoning",
+      "design": "benchmark stress test",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Full text restricted; no prospective outcomes and no assumption findings generalize to every model or task."
     }
   ]
 }

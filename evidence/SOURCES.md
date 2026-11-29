@@ -24,7 +24,7 @@ Roadmap policy context; verify detailed roadmap commitments from its source.
 
 ## E006
 Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6  
-Candidate from discovery report; direct article retrieval failed on foundation pass. Verify primary endpoint, confidence interval, safety and setting before extracting results.
+Publisher retrieval initially failed; abstract/primary-source indexed results subsequently checked via https://pubmed.ncbi.nlm.nih.gov/42362867/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC13472850/. See the capability review for adjusted primary outcome and limitations; full-text critical appraisal remains pending.
 
 ## E007
 Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000  
@@ -88,3 +88,31 @@ NHS England. Guidance on the use of AI-enabled ambient scribing products in heal
 FDA. Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations (draft guidance, January 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing
 
 Country-specific source candidates are linked in [systems/README.md](../systems/README.md).
+
+## E026
+Gommers et al. Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study. Lancet (2026). https://doi.org/10.1016/S0140-6736(25)02464-X ; abstract: https://pubmed.ncbi.nlm.nih.gov/41620232/
+Population-based randomized noninferiority screening trial; abstract checked. Supports a particular human-AI screening workflow, not broad clinical autonomy.
+
+## E027
+Evaluating the robustness and readiness of large frontier models in health AI applications. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04501-8
+Abstract checked; full text restricted at time of review. Stress tests of multimodal benchmarks, not patient-outcome evidence. Reproducibility archive: https://doi.org/10.5281/zenodo.20047288
+
+## E028
+Aali et al. Toward expert-level medical text validation with language models. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03084-5
+Abstract checked; publisher page marks manuscript as unedited early access. MedVAL evaluation of medical-text factual consistency; promising assurance research, not a prospective safety trial.
+
+## E029
+OpenAI. Introducing HealthBench (12 May 2025). https://openai.com/index/healthbench/
+Developer-published benchmark; disclosed as interested-party evidence. Useful for longitudinal measurement, not independent clinical validation.
+
+## E030
+Holistic evaluation of large language models for medical tasks with MedHELM. Nature Medicine (2026). https://doi.org/10.1038/s41591-025-04151-2
+Candidate evaluation taxonomy and benchmark suite; indexed source checked, full extraction pending.
+
+## E031
+Assessing safety and trustworthiness of large language models in medicine. Communications Medicine (2026). https://doi.org/10.1038/s43856-026-01881-3
+Candidate safety benchmark; search result checked, direct retrieval failed. Full methods, model versions and results must be independently extracted.
+
+## E032
+Safety and security of large language models in healthcare. Nature (2026). https://doi.org/10.1038/s41586-026-10687-1
+Candidate lifecycle safety/security framework; indexed source checked, full appraisal pending.

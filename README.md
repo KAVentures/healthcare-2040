@@ -22,6 +22,7 @@ Healthcare 2040 is a living, independent research and implementation project. It
 - [Research agenda and open issues](RESEARCH_AGENDA.md)
 - [Research methodology](METHODOLOGY.md)
 - [Evidence policy](EVIDENCE_POLICY.md) and [initial research bibliography](evidence/SOURCES.md)
+- [Initial capability and safety evidence review](research/evidence-reviews/2026-capability-and-safety.md)
 - [Initial reproducible model](research/simulations/README.md)
 
 ## Status
