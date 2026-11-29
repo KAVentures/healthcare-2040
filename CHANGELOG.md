@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.8 — 2026-11-30
+
+Added learning health system evidence review, ten source records (including one duplicate-study locator explicitly identified), three claims, living evidence and knowledge translation methods, recommendation registry and structural validator/test definitions, comparative research protocol, three audience chapters and independently calculated synthetic transition scenario CSV and interpretation. Python execution, independent review, empirical calibration and clinical authorization remain outstanding.
+
 ## Research increment 0.1.7 — 2026-11-30
 
 Added conditional 2040 end-state and three audience chapters, structural baseline review with 13 source records E118–E130 and six structured claims C033–C038, backcasting milestones and first-year plan, balanced scorecard, scenario protocol, and synthetic annual stock-flow model with test definitions. Execution testing, calibration and independent evidence review remain pending. No forecasts or clinical authorization implied.

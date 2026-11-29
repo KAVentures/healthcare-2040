@@ -38,8 +38,11 @@ The model includes annual staff-hour expenditure (based on available staffed hou
 - Demand pressure: accelerated assumptions plus higher growth in demand.
 - High oversight: accelerated assumptions plus larger review/rework burden.
 
-The endpoint assumptions linearly ramp from 2026 to 2040. This is a transparent interpolation, not a learning curve or estimated future model progress. The reference comparator has the same underlying demand and workforce growth except where a scenario explicitly changes them. A scenario difference is a conditional model contrast, not an observed causal effect.
+Adoption and fixed programme cost linearly ramp from 2026 to 2040; conditional per-use performance, overhead and unit cost are held constant within each scenario. This is a transparent interpolation, not a learning curve or estimated future model progress. The reference comparator has the same underlying demand and workforce growth except where a scenario explicitly changes them. A scenario difference is a conditional model contrast, not an observed causal effect.
 
 ## Next steps
 
 Run and independently verify the code; replace synthetic inputs with locally sourced ranges; model multiple workforce roles and physical constraints; include stage-specific adoption, costs and quality; use validated queue models for wait distributions; study subgroup effects and patient outcomes; perform uncertainty and alternative-model sensitivity analysis. Publish negative findings and avoid presenting projections as fact.
+
+
+See the [worked illustrative results](ILLUSTRATIVE_RESULTS.md) and [CSV](illustrative-results.csv), independently reproduced arithmetically during editorial preparation. Python execution remains pending.

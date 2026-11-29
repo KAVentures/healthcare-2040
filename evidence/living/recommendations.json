@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "as_of": "2026-11-30",
+  "notice": "Proposed project design statements, not clinical or regulatory guidance.",
+  "recommendations": [
+    {
+      "id": "R001",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Invest in reusable, portable evaluation and integration infrastructure before committing to a particular future model generation.",
+      "scope": "Health-system strategy; adapt to local infrastructure, law and capacity.",
+      "sources": [
+        "E040",
+        "E041",
+        "E047",
+        "E128",
+        "E131"
+      ],
+      "claims": [],
+      "uncertainty": "No comparative effect estimate for this combined strategy.",
+      "decision_owner": "Local health-system leadership and independent evaluation governance",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals"
+      ],
+      "review": "Independent appraisal pending"
+    },
+    {
+      "id": "R002",
+      "version": 1,
+      "status": "candidate",
+      "type": "implementation_design",
+      "statement": "Measure the full care pathway and allocate verified released time explicitly rather than infer payroll savings from task-level time reductions.",
+      "scope": "Service investment and workforce planning.",
+      "sources": [
+        "E123",
+        "E126"
+      ],
+      "claims": [
+        "C037"
+      ],
+      "uncertainty": "Local task mix, uptake and downstream capacity determine effects.",
+      "decision_owner": "Service, finance and workforce leadership with patient/staff participation",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals"
+      ],
+      "review": "Independent appraisal pending"
+    },
+    {
+      "id": "R003",
+      "version": 1,
+      "status": "candidate",
+      "type": "research_design",
+      "statement": "Compare conventional, AI-assisted and bounded delegated architectures using task-specific evidence and actual escalation performance.",
+      "scope": "Offline-first research and appropriately authorized local evaluation; not permission for delegation.",
+      "sources": [
+        "E087",
+        "E101",
+        "E102"
+      ],
+      "claims": [
+        "C024"
+      ],
+      "uncertainty": "Evidence and risks vary by task, model and population.",
+      "decision_owner": "Independent evaluator and authorized clinical owner",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending"
+    },
+    {
+      "id": "R004",
+      "version": 1,
+      "status": "candidate",
+      "type": "editorial_design",
+      "statement": "Maintain versioned evidence questions and recommendations, with predeclared update triggers and visible corrections across all editions.",
+      "scope": "Healthcare 2040 publication and proposed learning infrastructure.",
+      "sources": [
+        "E127",
+        "E128",
+        "E131",
+        "E134",
+        "E136"
+      ],
+      "claims": [],
+      "uncertainty": "Established methodological precedent; project-specific process not yet evaluated.",
+      "decision_owner": "Project editorial and independent methods reviewers",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending"
+    },
+    {
+      "id": "R005",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Preserve accessible alternatives, financial protection and human escalation when redesigning access and coordination.",
+      "scope": "Patient-facing services; jurisdiction-specific rights and duties apply.",
+      "sources": [
+        "E121",
+        "E122",
+        "E125"
+      ],
+      "claims": [
+        "C038"
+      ],
+      "uncertainty": "Local access effects and implementation requirements require evaluation.",
+      "decision_owner": "Local service and patient governance",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending"
+    }
+  ]
+}

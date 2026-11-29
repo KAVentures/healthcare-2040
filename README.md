@@ -15,6 +15,13 @@ Healthcare 2040 is a living, independent research and implementation project. It
 - [Backcasting and transition programme](implementation/transition/README.md)
 - [Structural baseline evidence review](research/evidence-reviews/2026-structural-baseline.md)
 - [Synthetic 2026–2040 transition model](research/simulations/transition/README.md)
+- [Worked synthetic scenario comparison](research/simulations/transition/ILLUSTRATIVE_RESULTS.md)
+- [AI-enabled learning healthcare system](implementation/learning/README.md)
+- [Learning healthcare evidence review](research/evidence-reviews/2026-learning-healthcare.md)
+- [Living evidence and recommendation registry](evidence/living/README.md)
+- [Policymaker learning healthcare chapter](blueprint/policymakers/learning-healthcare.md)
+- [Professional learning healthcare chapter](blueprint/healthcare-professionals/learning-healthcare.md)
+- [Public learning healthcare chapter](blueprint/public/healthcare-that-learns.md)
 - [Policymaker transition chapter](blueprint/policymakers/2040-transition.md)
 - [Professional future-of-work chapter](blueprint/healthcare-professionals/2040-transition.md)
 - [Public 2040 vision chapter](blueprint/public/healthcare-in-2040.md)
@@ -61,7 +68,7 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Status
 
-Version 0.1 foundation, 29 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
+Version 0.1.8 research foundation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
 
 This project welcomes criticism, negative results, replication and perspectives from patients and healthcare workers. It is not committed to AI adoption for its own sake: non-AI improvements and combined interventions are legitimate outcomes. Equally, current limitations should not be assumed permanent.
 

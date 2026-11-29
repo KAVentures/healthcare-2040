@@ -613,6 +613,55 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Survey measure, not provider backlog or individual wait duration."
+    },
+    {
+      "id": "C039",
+      "type": "observation",
+      "text": "A 2026 systematic synthesis of learning health system guidance identified six infrastructure pillars and ten improvement steps across knowledge-to-practice, practice-to-data and data-to-knowledge phases.",
+      "sources": [
+        "E128",
+        "E140"
+      ],
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "setting": "Implementation-focused learning health systems",
+      "comparator": "Not applicable",
+      "outcome": "Consolidated guidance",
+      "design": "systematic review of guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same study represented by two source records; not a causal effect estimate."
+    },
+    {
+      "id": "C040",
+      "type": "observation",
+      "text": "A digital health transformation review published online October 6, 2026 included 46 reports; the primary empirical synthesis reported sparse evidence on population health, cost, safety and equity.",
+      "sources": [
+        "E135"
+      ],
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "setting": "Global digital health literature",
+      "comparator": "Not applicable",
+      "outcome": "Evidence distribution and implementation conditions",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous qualitative/observational evidence; issue date January 2027; no pooled causal estimate."
+    },
+    {
+      "id": "C041",
+      "type": "observation",
+      "text": "NHMRC living evidence guidance recommends a prioritized, iterative surveillance and update approach, with search frequency depending on topic priority, activity and resources.",
+      "sources": [
+        "E134"
+      ],
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "setting": "Guideline development",
+      "comparator": "Not applicable",
+      "outcome": "Methodological guidance",
+      "design": "official methods guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical efficacy evidence or a universal mandatory schedule."
     }
   ]
 }

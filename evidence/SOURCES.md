@@ -608,3 +608,55 @@ Official report page; institutional learning and investment context, not a causa
 WHO and World Bank, 2025 UHC monitoring report launch, 6 December 2025. https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds
 
 Opened official announcement. Revised indicators and time series coverage; refer to report for estimates.
+
+## Learning health systems and living evidence — 2026-11-30
+
+## E131
+WHO, Evidence, policy, impact: WHO guide for evidence-informed decision-making. https://www.who.int/publications/i/item/9789240039872
+
+Official guide landing page, not an intervention efficacy estimate.
+
+## E132
+WHO, Global research agenda on knowledge translation and evidence-informed policy-making (2026). https://www.who.int/publications/i/item/9789240118867
+
+Official publication page; detailed agenda extraction pending.
+
+## E133
+WHO, Supporting the routine use of evidence during the policy-making process: a WHO checklist. https://www.who.int/publications/i/item/9789240056145
+
+Official EVIPNet institutionalization resource.
+
+## E134
+Australian NHMRC, Living evidence and guidelines. https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines
+
+Opened methods guidance, including prioritization, surveillance and predeclared update thresholds.
+
+## E135
+Alhazmi, From digital adoption to health-system transformation: A systematic review of outcomes, implementation barriers, and conditions for scale across global health systems. https://doi.org/10.1016/j.ijmedinf.2026.106756
+
+Online October 6, 2026; January 2027 issue. Opened primary abstract; qualitative synthesis, not a pooled causal estimate.
+
+## E136
+Methods for living guidelines: early guidance based on practical experience. Paper 1: Introduction (2023). https://pubmed.ncbi.nlm.nih.gov/36639038/
+
+Indexed primary abstract; established guideline-development methods.
+
+## E137
+Kwan et al., Computerised clinical decision support systems and absolute improvements in care: meta-analysis of controlled clinical trials (2020). https://doi.org/10.1136/bmj.m3962
+
+Indexed abstract; direct PubMed retrieval unavailable on this pass. Earlier non-LLM decision support; do not infer frontier AI effects.
+
+## E138
+WHO, The art and science of promoting evidence-informed decision-making: a global living evidence map. https://www.who.int/publications/i/item/9789240098862
+
+Official publication page; geography and evidence-distribution limitations require detailed extraction.
+
+## E139
+WHO, Evidence-informed Policy Network: approach. https://www.who.int/initiatives/evidence-informed-policy-network/the-evipnet-approach
+
+Official evidence translation and rapid response context.
+
+## E140
+Lane et al., Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026), PubMed record. https://pubmed.ncbi.nlm.nih.gov/41514451/
+
+Primary abstract opened. This is the same study as E128, not independent evidence; cite E128 as canonical study ID.
