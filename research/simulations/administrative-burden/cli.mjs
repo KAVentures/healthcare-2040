@@ -1,0 +1,3 @@
+import {model,principal,grid,verify,csv} from "./model.mjs";
+const mode=process.argv[2]||"summary";
+if(mode==="verify"){console.log(verify());}else{const runs=[...principal(),...grid()].map(({id,p})=>({id,p,...model(p)}));if(mode==="roles")process.stdout.write(csv(runs.flatMap(r=>r.rows.map(x=>({scenario:r.id,...x})))));else if(mode==="summary")process.stdout.write(csv(runs.map(r=>({scenario:r.id,remove:r.p.remove??0,adopt:r.p.adopt??0,automation:r.p.automation??0,error:r.p.error??0,shift:r.p.shift??0,cash:r.p.cash??0,transfer:r.p.transfer??0,...r.summary}))));else throw Error("Expected summary, roles or verify");}

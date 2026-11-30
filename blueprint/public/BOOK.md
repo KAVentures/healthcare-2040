@@ -271,6 +271,10 @@ Healthcare sometimes involves several steps: a result, a conversation, a further
 
 People who do not use digital services should remain visible in research and planning. A good relationship, accurate information and reliable coordination are different things; the goal is to improve all three where they matter.
 
+## Less paperwork, reliable care
+
+Better technology could make it easier for healthcare professionals to complete necessary paperwork and spend more attention on people. Research on existing tools has found improvements in some tasks but not every measure of time or quality. A good system should remove unnecessary paperwork, check that important records are accurate and ensure people can correct mistakes. It should not create new barriers to needed care, force people to use a digital route or treat more billing as better health. These goals need careful evaluation.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

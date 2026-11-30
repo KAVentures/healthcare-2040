@@ -2429,6 +2429,90 @@
         "T12"
       ],
       "recommendations": []
+    },
+    {
+      "claim": "C169",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E341"
+      ],
+      "theme_ids": [
+        "T13"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary HTML or indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C170",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E342"
+      ],
+      "theme_ids": [
+        "T13"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary HTML or indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C171",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E343"
+      ],
+      "theme_ids": [
+        "T13"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary HTML or indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C172",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E344"
+      ],
+      "theme_ids": [
+        "T13"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary HTML or indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C173",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E345"
+      ],
+      "theme_ids": [
+        "T13"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary HTML or indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C174",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E346"
+      ],
+      "theme_ids": [
+        "T13"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary HTML or indexed extraction; independent review pending."
     }
   ]
 }

@@ -299,6 +299,10 @@ A generated reminder is not care. A team should know which clinically establishe
 
 A person who has not used a portal remains part of the service population. A patient who declines an intervention is not a completed treatment, and a missing record is not proof of failure. Report missing information and sample both flagged and unflagged opportunities independently. Distinguish relational, informational and management continuity. No administrative index determines clinical quality.
 
+## Less administrative work
+
+AI may reduce some documentation and coding tasks, but accuracy, review and correction still matter. A reduction in note-writing time does not establish shorter encounters or better clinical outcomes (C169–C174). Measure active work and consequences across roles, and do not assume administrative work disappears when it moves to another person. Use only locally authorized workflows, preserve patient choice about recording, and correct erroneous documentation or coding. Compare ordinary process simplification and candidate assistance; [administrative cards](../../implementation/administration-2040/INTERVENTIONS.md) provide research examples.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

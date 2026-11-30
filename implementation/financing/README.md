@@ -83,3 +83,8 @@ See [WP017](../../research/working-papers/017-robust-investment-portfolio.md) an
 ## Annual projection companion
 
 Use the [projection framework](PROJECTION_FRAMEWORK.md), WP019 and the [fictional annual laboratory](../../research/simulations/projection-2040/README.md). Separate paid stock, required resources, backlog, unit cost and actual expenditure. No national calibration or patient outcome forecast is claimed.
+
+
+## Administrative transactions
+
+The [administration programme](../administration-2040/README.md) and WP028 distinguish role work, opportunity value, actual institutional expenditure and transfers between institutions.

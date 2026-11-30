@@ -47,3 +47,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP026 — Accessible regional capacity, cut certificates and service floors](026-regional-access-cuts.md)
 
 - [WP027 — Longitudinal panel denominators and independent reference audits](027-panel-denominators.md)
+
+- [WP028 — Administrative work conservation, reallocation and financial transfers](028-administrative-burden.md)

@@ -415,6 +415,12 @@ An increasingly capable intelligence layer could help services identify outstand
 
 A better institution should distinguish the person roster, established eligible obligations, contact, actual completion, uncertainty and patient choice. Evaluate missed opportunities using independent reference sampling of both flagged and unflagged records, not merely the accuracy of generated reminders. Measure meaningful health outcomes, actual receiving services and access including nonusers. Relational, informational and management continuity are distinct. The [methodological working note](../../research/working-papers/027-panel-denominators.md) illustrates the limits of incomplete denominators and flag-only review.
 
+## Administrative redesign
+
+Remove unnecessary requirements before automating them. Evidence illustrates why documentation minutes and complete service outcomes must remain distinct: a Singapore observational study found less documentation time but no significant total cycle-time reduction, and a small Scandinavian crossover coding trial found shorter coding time for longer texts without a statistically significant accuracy improvement (C169–C170). Other administrative evaluations are configuration-specific (C171–C174).
+
+Compare actual work across clinicians, nurses, administrative staff, payers and patients. A provider's increased reimbursement is not necessarily a societal saving, and released time need not reduce budgets. Invest in accurate and accessible workflows, independently evaluate clinical and financial consequences and retain accountable alternatives. The [administration programme](../../implementation/administration-2040/README.md) and WP028 provide proposed evaluation tools, not empirical fiscal forecasts.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

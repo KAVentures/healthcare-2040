@@ -23,3 +23,8 @@ Interventions require [structured evidence](../EVIDENCE_POLICY.md), [local gates
 ## Clinical pathway cards
 
 See the [clinical intervention portfolio](clinical/README.md) for ten proposed intended-use and evaluation records. They are research designs, not validated clinical protocols or authorization.
+
+
+## Administrative redesign companion
+
+See the [administrative intervention cards](../implementation/administration-2040/INTERVENTIONS.md) for documentation, coding, claims, authorization, referral, scheduling and patient administration. No clinical or payment authorization.

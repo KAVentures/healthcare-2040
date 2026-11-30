@@ -310,6 +310,25 @@
       ],
       "qualification": "Conventional service evidence and official descriptive reports; no demonstrated AI efficacy. WP026 synthetic exact flow, not clinical allocation.",
       "review_status": "pending"
+    },
+    {
+      "id": "T13",
+      "title": "Administrative redesign and financial workflow",
+      "chapters": {
+        "policymakers": "Administrative redesign (before implementation appendix)",
+        "healthcare-professionals": "Less administrative work (before practical implementation companion)",
+        "public": "Less paperwork, reliable care (before Learn more)"
+      },
+      "claims": [
+        "C169",
+        "C170",
+        "C171",
+        "C172",
+        "C173",
+        "C174"
+      ],
+      "qualification": "Task-time, simulated error and process outcomes are not clinical effectiveness or budget savings. WP028 synthetic.",
+      "review_status": "pending"
     }
   ]
 }

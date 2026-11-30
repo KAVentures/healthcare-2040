@@ -105,3 +105,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H68–H69: Whole-panel follow-up and reference validation.** Compare complete independently reviewed follow-up with enhanced conventional outreach; test denominator and flag-only measurement limitations. See [protocol](../protocols/longitudinal-panel-accountability.md) and WP027. Untested hypotheses.
+
+
+**H70–H72: Administrative redesign.** Test simplification before assistance, full-perimeter work accounting and appropriate access under independently evaluated financial workflows. See [protocol](../protocols/administrative-redesign.md) and WP028. No empirical advantage established.

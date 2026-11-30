@@ -32,3 +32,8 @@ The default check is read-only and fails if a generated output differs, includin
 ## Structured reviewer intake
 
 [Review intake](REVIEW_INTAKE.md) adds a separate read-only validator for a proposed reviewer record, with stale-claim, partial-access and non-promotion checks. It is not a substitute for human appraisal.
+
+
+## Administrative increment snapshot status
+
+E341–E346, C169–C174 and T13 have been added to the canonical registers and proposed assignments. Generated snapshots and reviewer packets must be refreshed with the release CLI; existing generated files predate this increment. No independent review completed.

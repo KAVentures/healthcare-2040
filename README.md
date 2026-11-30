@@ -195,3 +195,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Whole-panel follow-up and independent validation
 
 [Panel accountability](implementation/primary-community-2040/panel-audit/README.md) · [WP027](research/working-papers/027-panel-denominators.md) · [Reference audit laboratory](research/simulations/panel-reference-validation/README.md) · [Protocol](research/protocols/longitudinal-panel-accountability.md). Four supplemental references await canonical extraction; existing evidence release packets preserved.
+
+
+## AI-native administration and financial workflows
+
+[Issue #12](https://github.com/KAVentures/healthcare-2040/issues/12) · [Programme](implementation/administration-2040/README.md) · [Evidence update](research/evidence-reviews/2026-administrative-redesign.md) · [Comparative protocol](research/protocols/administrative-redesign.md) · [Synthetic burden laboratory](research/simulations/administrative-burden/README.md) · [WP028](research/working-papers/028-administrative-burden.md).

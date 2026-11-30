@@ -94,3 +94,8 @@ C159–C163 register the mixed transition-service literature, including positive
 ## Regional network access
 
 C164, C165, C166, C167, C168 describe pooled intake, heterogeneous planning reforms and geographic/digital disparities. These are not frontier AI effects. WP026 is a mathematical mechanism; actual suitability, clinical outcomes and access must be independently assessed. T12 is pending review.
+
+
+## Administrative redesign
+
+C169–C174 distinguish direct task time, complete cycle time, coding accuracy, simulated errors and authorization process measures. No generalized clinical efficacy or fiscal saving. T13 and WP028 require independent appraisal.

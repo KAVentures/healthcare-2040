@@ -1708,3 +1708,35 @@ Are differences in travel time or distance to healthcare for adults in global no
 Impact of distance and/or travel time on healthcare service access in rural and remote areas: A scoping review. https://doi.org/10.1016/j.jth.2024.101819
 
 2024 scoping review; indexed publisher excerpts discuss heterogeneous service-specific distance associations. No universal distance threshold inferred. Indexed excerpts consulted; independent appraisal pending.
+
+## Administrative redesign — 2026-11-30
+
+## E341
+Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580
+
+Publisher HTML opened, abstract and Table 3. Nine clinicians and 169 consultations; adjusted documentation difference -0.8 minutes (95% CI -1.5 to -0.05); total cycle difference -0.6 (95% CI -2.6 to 1.4). Observational QI, selection possible. Independent appraisal pending.
+
+## E342
+Artificial Intelligence to Improve Clinical Coding Practice in Scandinavia: Crossover Randomized Controlled Trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12244276/
+
+PMC HTML opened, abstract and results. 15 analyzed participants, 300 notes; longer texts median coding time difference 123 seconds, 95% CI 81–164; short texts and accuracy differences not significant. Web-based, small study. Independent appraisal pending.
+
+## E343
+Ambient artificial intelligence scribe implementation in inpatient setting. https://pubmed.ncbi.nlm.nih.gov/42734144/
+
+Indexed primary abstract; inpatient pre/post QI, mean daily note time 41.9 versus 41.6 minutes, p=.77. Not a randomized comparison. Independent appraisal pending.
+
+## E344
+Integrating Prior Authorization Into Clinical Workflows for Care Access and Practitioner Experience. https://pubmed.ncbi.nlm.nih.gov/41632136/
+
+Indexed primary abstract and publisher excerpt; 6,551 radiation oncology cases; integrated workflow associated with lower denials and authorization times. QI, not frontier AI trial. Independent appraisal pending.
+
+## E345
+Evaluating the Quality and Safety of Ambient Digital Scribe Platforms Using Simulated Ambulatory Encounters. https://pubmed.ncbi.nlm.nih.gov/41234546/
+
+Indexed primary abstract; simulated encounters and platform-dependent note errors. No clinical outcome or patient-level error rate inferred. Independent appraisal pending.
+
+## E346
+Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout. https://pubmed.ncbi.nlm.nih.gov/41729180/
+
+Indexed primary abstract; open-label crossover of 160 outpatient clinicians; no meaningful differences between tools in after-hours documentation or patient-related burnout. Not a no-AI comparison. Independent appraisal pending.

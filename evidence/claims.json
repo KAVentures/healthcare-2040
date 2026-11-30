@@ -2714,6 +2714,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Percentage of studies, not patient-level effect; heterogeneous settings and confounding."
+    },
+    {
+      "id": "C169",
+      "type": "observation",
+      "text": "A Singapore within-clinician observational time-motion study of 169 consultations reported an adjusted documentation-time difference of -0.8 minutes (95% CI -1.5 to -0.05) with an ambient scribe, and no significant total-cycle-time difference (-0.6 minutes, 95% CI -2.6 to 1.4).",
+      "sources": [
+        "E341"
+      ],
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "setting": "Nine outpatient clinicians in one Singapore center",
+      "comparator": "Sessions without scribe",
+      "outcome": "Documentation and total cycle time",
+      "design": "prospective observational QI",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Publisher HTML Table 3; nonrandom allocation and small clinician sample; not proof of no total-cycle effect."
+    },
+    {
+      "id": "C170",
+      "type": "observation",
+      "text": "A web-based randomized crossover coding trial in Sweden and Norway analyzed 15 participants and 300 notes; for longer notes, the reported median coding-time difference was 123 seconds (95% CI 81–164), whereas shorter-note time and accuracy differences were not statistically significant.",
+      "sources": [
+        "E342"
+      ],
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "setting": "Scandinavian coding participants, selected texts",
+      "comparator": "Coding without tool",
+      "outcome": "Coding time and accuracy",
+      "design": "randomized crossover trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "PMC HTML abstract and results; small selected sample, web task not full hospital workflow; no equivalence claim."
+    },
+    {
+      "id": "C171",
+      "type": "observation",
+      "text": "An inpatient ambient-scribe pre/post quality improvement evaluation reported daily note time of 41.9 versus 41.6 minutes (p=.77).",
+      "sources": [
+        "E343"
+      ],
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "setting": "Participating acute care facilities",
+      "comparator": "Before implementation",
+      "outcome": "Daily time in notes",
+      "design": "pre/post QI",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; uncontrolled comparison and no equivalence claim."
+    },
+    {
+      "id": "C172",
+      "type": "observation",
+      "text": "A multicenter radiation oncology quality improvement study of 6,551 cases associated integrated prior-authorization workflow with lower denial rates and shorter authorization times.",
+      "sources": [
+        "E344"
+      ],
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "setting": "Participating radiation oncology practice",
+      "comparator": "Before software implementation",
+      "outcome": "Denials and authorization time",
+      "design": "quality improvement study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstract and publisher excerpt; no isolated AI causal effect; clinical access and safety need separate evaluation."
+    },
+    {
+      "id": "C173",
+      "type": "observation",
+      "text": "An evaluation of ambient digital scribes using simulated ambulatory encounters reported differences in note errors across platforms.",
+      "sources": [
+        "E345"
+      ],
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "setting": "Simulated ambulatory encounters",
+      "comparator": "Alternative platforms",
+      "outcome": "Note errors",
+      "design": "simulation evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; no patient-level clinical harm rate or actual deployment effect."
+    },
+    {
+      "id": "C174",
+      "type": "observation",
+      "text": "An open-label randomized crossover trial of two ambient scribe tools involving 160 outpatient clinicians reported no meaningful between-tool differences in after-hours documentation or patient-related burnout.",
+      "sources": [
+        "E346"
+      ],
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "setting": "Outpatient clinicians at a tertiary center",
+      "comparator": "Alternative ambient scribe",
+      "outcome": "After-hours documentation and patient-related burnout",
+      "design": "randomized crossover trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; not a comparison with no AI; no equivalence claim."
     }
   ]
 }

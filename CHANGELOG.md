@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — administrative redesign — 2026-11-30
+
+Issue #12: added WP028, H70–H72, E341–E346, C169–C174, T13, seven intervention cards, cost/benefit worksheet, deployment and audit methods, comparative protocol, all three manuscript updates and role-based accounting laboratory. 876 configurations, 5256 role records, 1744 explicit assertions and 16644 internal checks executed. Generated evidence packets/snapshots require refresh. Independent appraisal, calibration and Node CLI execution pending.
+
 ## Research increment — whole-panel follow-up and reference validation — 2026-11-30
 
 Added synthetic panel accountability audit, four supplemental evidence references, WP027, H68–H69, reference-sampling model, 336 sensitivity configurations across the two laboratories, comparative protocol and all three manuscript updates. Executed panel fixture, interval enumeration and sensitivity checks in JavaScript. No canonical claim changes, independent appraisal, Node filesystem reproduction or clinical validation. Preserved concurrent evidence-release preparation.
