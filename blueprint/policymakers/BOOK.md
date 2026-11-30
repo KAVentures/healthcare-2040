@@ -159,6 +159,16 @@ The new multi-resource synthetic model follows an invented service through 2040.
 
 Additional completed care is not a health outcome in itself. An evaluation must follow the eligible cohort including nonusers, people whose care remains incomplete and alternative care routes. Use clinical evidence rather than assigning health gains to each additional episode. The [multi-resource transition laboratory](../../research/simulations/multiresource-2040/README.md) and [quantitative decision framework](../../implementation/transition/QUANTITATIVE_DECISIONS.md) provide a starting point for locally calibrated research.
 
+### Shift healthcare earlier, not merely faster
+
+There is a compelling opportunity to make evidence-supported preventive services accessible at scale. In a randomized trial of 368 adults referred to diabetes prevention, a fully automated AI-led programme met the prespecified noninferiority criterion for a 12-month composite outcome compared with human coaching (C085). This is concrete evidence for studying scalable support, not equivalence on diabetes incidence or all patient outcomes. The 15-percentage-point margin requires appraisal. Patient preference and viable alternatives matter.
+
+Earlier detection also has important counterexamples. A 2026 randomized chest radiograph prioritization trial did not significantly shorten time to CT or lung cancer diagnosis (C081). The LOOP monitoring trial increased atrial fibrillation detection without demonstrating a significant reduction in stroke or systemic embolism (C083). Such results are reasons to invest in the complete diagnostic and treatment pathway, not to assume that more detection necessarily improves health.
+
+Fund appropriate prevention, confirmation, treatment and longitudinal response together. Evaluate the eligible population and actual patient outcomes rather than numbers of alerts or tests. The [prevention programme](../../implementation/prevention/README.md) includes research proposals for screening, monitoring and preventive support. The [screening workload model](../../research/simulations/screening-capacity/README.md) shows why even better access can create unresolved results if confirmation capacity is fixed.
+
+The learning infrastructure should also help relevant clinical research reach patients. AI-assisted trial prescreening has promising time and retrieval evidence (C088–C089), but eligibility and consent remain with qualified study teams. Evaluate actual offers, formal screening and enrollment rather than search scores.
+
 ## 10. The learning healthcare system
 
 A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.

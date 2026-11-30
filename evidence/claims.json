@@ -1297,6 +1297,151 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "No endorsement or validation of the project's models."
+    },
+    {
+      "id": "C081",
+      "type": "observation",
+      "text": "The 2026 LungIMPACT randomized trial did not demonstrate significant shortening of time to CT or lung cancer diagnosis using immediate AI chest X-ray prioritization.",
+      "sources": [
+        "E234"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Primary-care-requested chest radiographs, UK",
+      "comparator": "Standard reporting workflow",
+      "outcome": "Time to CT and diagnosis",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary article; no universal conclusion about AI diagnostic assistance."
+    },
+    {
+      "id": "C082",
+      "type": "observation",
+      "text": "A 2026 randomized single-centre low-dose CT study reported more Lung-RADS-positive nodules (16.9% versus 10.3%) and more follow-up CT recommendations (15.3% versus 7.4%) with AI-assisted interpretation.",
+      "sources": [
+        "E235"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Asymptomatic health-check participants",
+      "comparator": "Conventional interpretation",
+      "outcome": "Nodule detection and follow-up recommendations",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; not evidence of mortality benefit or estimate of overdiagnosis."
+    },
+    {
+      "id": "C083",
+      "type": "observation",
+      "text": "LOOP reported AF detection of 31.8% with implantable monitoring versus 12.2% with usual care but no significant reduction in stroke or systemic arterial embolism.",
+      "sources": [
+        "E236"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Older adults with stroke risk factors",
+      "comparator": "Usual care",
+      "outcome": "AF detection and clinical events",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence."
+    },
+    {
+      "id": "C084",
+      "type": "observation",
+      "text": "TIM-HF2 reported mean days lost per year of 17.8 versus 24.2 with structured remote management versus usual care in its defined heart-failure population.",
+      "sources": [
+        "E237"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Selected heart-failure patients in Germany",
+      "comparator": "Usual care",
+      "outcome": "Days lost to cardiovascular admission or death",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Full analysis set, composite endpoint; not AI-specific or general remote-monitoring effect."
+    },
+    {
+      "id": "C085",
+      "type": "observation",
+      "text": "In a 368-participant randomized trial, referral to an AI-led diabetes prevention programme achieved a prespecified 12-month composite outcome in 31.7%, versus 31.9% for human-led programme referral, meeting the trial's 15-percentage-point noninferiority margin.",
+      "sources": [
+        "E239"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Adults with prediabetes and overweight or obesity",
+      "comparator": "Human-coach-led programme referral",
+      "outcome": "Composite lifestyle/HbA1c endpoint",
+      "design": "randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not equivalence on diabetes incidence, mortality or all forms of coaching; margin needs independent appraisal."
+    },
+    {
+      "id": "C086",
+      "type": "observation",
+      "text": "A secondary report of the same diabetes prevention trial described earlier initiation with AI-led referral, while preference responses indicated substantial interest in human coaching.",
+      "sources": [
+        "E240",
+        "E239"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Same 368-person randomized cohort",
+      "comparator": "Human-coach-led programme",
+      "outcome": "Initiation and preference",
+      "design": "secondary analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not independent replication; preference and engagement are not clinical effectiveness."
+    },
+    {
+      "id": "C087",
+      "type": "observation",
+      "text": "The 2025 Cochrane audit-and-feedback review reported a mean absolute 6.2-percentage-point increase in desired professional practice (95% CI 4.1–8.2; review-rated moderate certainty).",
+      "sources": [
+        "E242"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Healthcare professional practice",
+      "comparator": "Varied controls",
+      "outcome": "Desired practice",
+      "design": "systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous effects; not an AI-specific estimate or patient outcome; certainty not independently assessed here."
+    },
+    {
+      "id": "C088",
+      "type": "observation",
+      "text": "The 2024 TrialGPT study reported 42.6% shorter screening time in its user study.",
+      "sources": [
+        "E243"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Clinical-trial matching tasks",
+      "comparator": "Unaided screening",
+      "outcome": "Screening time",
+      "design": "technical evaluation and user study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not evidence of enrollment, final eligibility or patient benefit."
+    },
+    {
+      "id": "C089",
+      "type": "observation",
+      "text": "A 2026 multicentre retrospective TrialGPT 2.0 evaluation reported at least one clinician-recommended trial in the top ten for approximately 91% of 288 cases and a 55% screening-time reduction.",
+      "sources": [
+        "E245"
+      ],
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "setting": "Retrospective multicentre cases",
+      "comparator": "Study comparator",
+      "outcome": "Retrieval and screening time",
+      "design": "retrospective evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; not prospective recruitment or complete eligibility assessment."
     }
   ]
 }

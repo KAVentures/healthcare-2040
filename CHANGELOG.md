@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.6 — 2026-11-30
+
+Added targeted prevention and translation review 17, E233–E247 and C081–C089, programme and operational dossiers, five comparative protocol concepts, WP010, 81 synthetic screening-capacity scenarios, test definitions and separately calculated results, H27–H30 and updates to all three manuscripts. Direct retrieval blocked for several indexed records. No empirical model calibration, Python execution or independent scientific appraisal.
+
 ## Research increment 0.2-draft.5 — 2026-11-30
 
 Added WP009, a conditional inverse-capacity proof and workload ceiling, 72-combination deterministic sensitivity grid, 18 threshold cases, reproducible CSVs, Python definitions and tests, H26 and implementation guidance. JavaScript scenario arithmetic performed independently; Python execution, calibration and review remain pending. No probabilities, clinical outcomes or policy investment rates estimated.

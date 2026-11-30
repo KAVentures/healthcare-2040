@@ -1136,3 +1136,80 @@ Indexed primary abstract. Established health state modeling; no patient transiti
 OECD. Health at a Glance 2025, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/executive-summary_08b42a36.html
 
 Indexed official summary; newer expenditure horizon differs from E229. Not a forecast of the effect of AI.
+
+## Prevention, earlier diagnosis and evidence translation — 2026-11-30
+
+## E233
+WHO Europe. Screening programmes: a short guide. Increase effectiveness, maximize benefits and minimize harm (2020). https://www.who.int/publications/i/item/9789289054782
+
+Official indexed summary; screening programme design and monitoring, not AI effect evidence.
+
+## E234
+AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial (2026). https://doi.org/10.1038/s41591-026-04253-5
+
+Indexed primary article; direct PubMed and PMC retrieval restricted. No significant shortening of time to CT or diagnosis under the tested prioritization workflow.
+
+## E235
+Artificial Intelligence-Assisted Lung Nodule Evaluation on Low-Dose Chest CT in Asymptomatic Individuals: A Prospective Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/41848489/
+
+Indexed primary abstract; single-centre health-check population, detection and follow-up recommendations. Not mortality evidence.
+
+## E236
+Svendsen et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial (2021). https://pubmed.ncbi.nlm.nih.gov/34469766/
+
+Indexed primary abstract; direct retrieval restricted. Continuous monitoring, not a generative AI trial.
+
+## E237
+Koehler et al. Efficacy of telemedical interventional management in patients with heart failure (TIM-HF2): a randomised, controlled, parallel-group, unmasked trial (2018). https://pubmed.ncbi.nlm.nih.gov/30153985/
+
+Opened primary abstract, randomized 1571, full analysis set 1538. Structured service, not a generative AI intervention.
+
+## E238
+Mortality and morbidity 1 year after stopping a remote patient management intervention: extended follow-up results from TIM-HF2 (2020). https://pubmed.ncbi.nlm.nih.gov/33328035/
+
+Indexed follow-up abstract; same original trial, not independent evidence. No significant difference in follow-up primary measure.
+
+## E239
+An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563
+
+Indexed primary publisher abstract and results; prespecified noninferiority margin 15 percentage points for composite endpoint. Direct PubMed retrieval restricted.
+
+## E240
+Patient engagement, acceptability, and preference of artificial intelligence versus human coaching for diabetes prevention (2026). https://pubmed.ncbi.nlm.nih.gov/42982853/
+
+Indexed secondary report from the same N=368 trial as E239; do not treat as independent replication.
+
+## E241
+Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422
+
+Indexed abstract and publisher text; clinical endpoints exploratory, exact estimates and appraisal outstanding. Do not equate predictive ability with patient benefit.
+
+## E242
+Ivers et al. Audit and feedback: effects on professional practice (Cochrane, 2025). https://doi.org/10.1002/14651858.CD000259.pub4
+
+Indexed full article excerpts; review reports moderate certainty for desired-practice endpoint. Not an AI-specific review or patient-outcome effect.
+
+## E243
+Matching patients to clinical trials with large language models (2024). https://doi.org/10.1038/s41467-024-53081-z
+
+Indexed primary article; TrialGPT user study screening time, not trial enrollment or clinical outcomes.
+
+## E244
+Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials: a randomized evaluation trial using retrospective electronic health records (2026). https://doi.org/10.1038/s41467-026-68873-8
+
+Indexed primary article; retrospective charts from 355 patients. Prescreening evaluation not prospective enrollment; numerical extraction pending.
+
+## E245
+Towards AI-Assisted Clinical Trial Matching: Practical Considerations, Multicenter Evaluation, and Real-World Deployment (2026). https://pubmed.ncbi.nlm.nih.gov/43067846/
+
+Indexed primary abstract; retrospective 288 cases, retrieval and time endpoints. Publication type and complete methods require review.
+
+## E246
+NIH/NLM TrialGPT FAQ. https://www.ncbi.nlm.nih.gov/research/trialgpt/faq/
+
+Indexed official description; experimental research tool, final eligibility determined by study team.
+
+## E247
+Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/
+
+Indexed abstract; uptake endpoint, not cancer mortality or evidence that generative AI is required.

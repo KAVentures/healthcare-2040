@@ -1,14 +1,14 @@
 {
-  "source_records": 232,
-  "claim_records": 80,
+  "source_records": 247,
+  "claim_records": 89,
   "recommendation_records": 6,
   "theme_records": 10,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 79
+    "extracted": 88
   },
   "claim_certainty": {
-    "not assessed": 80
+    "not assessed": 89
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],

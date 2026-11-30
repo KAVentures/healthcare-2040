@@ -30,3 +30,7 @@ The remaining detailed research files are not automatically reconciled by this m
 ## Country implementation update
 
 Review 15 records the official Swedish expenditure and policy anchors, England's existing reform plans, and the US proposed drug-related prior authorization rule. The new country-specific examples distinguish policy context from measured AI effects. The cross-boundary payment example is entirely synthetic. See [review 15](../../research/evidence-reviews/2026-sweden-and-comparative-implementation.md).
+
+## Prevention and evidence translation update
+
+Review 17 and C081–C089 support the new prevention and learning chapters. These include the null LungIMPACT and LOOP clinical findings, the selected TIM-HF2 programme, a defined AI-led diabetes prevention noninferiority trial, conventional audit/feedback and trial-prescreening studies. E239 and E240 describe the same randomized cohort. New sections occur in the transition/future chapters of all three books; the chapter registry records evidence themes T02 and T10. No patient outcome benefit is inferred from detection, screening-time or uptake alone.

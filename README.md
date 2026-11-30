@@ -26,6 +26,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Multi-resource 2040 scenario laboratory](research/simulations/multiresource-2040/README.md) · [Inverse capacity and sensitivity analysis](research/simulations/multiresource-2040/SENSITIVITY.md) · [Quantitative decision framework](implementation/transition/QUANTITATIVE_DECISIONS.md) · [Workforce and transition evidence review](research/evidence-reviews/2026-workforce-and-quantitative-transition.md)
 
+[Prevention and longitudinal care](implementation/prevention/README.md) · [Evidence-to-practice](implementation/learning/EVIDENCE_TO_PRACTICE.md) · [Screening capacity research](research/simulations/screening-capacity/README.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

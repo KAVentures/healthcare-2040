@@ -45,3 +45,10 @@ The unit of update is a specific question, claim or recommendation, not an entir
 - [Prospective comparative protocol](../../research/protocols/evidence-to-practice.md)
 
 Success is independently reviewed evidence that changes care appropriately and improves patient outcomes, not simply higher search throughput.
+
+
+## Expanded operational modules
+
+- [Evidence-to-practice acceleration](EVIDENCE_TO_PRACTICE.md)
+- [Clinical research access and trial prescreening](TRIAL_ACCESS.md)
+- [Prevention and longitudinal programme](../prevention/README.md)

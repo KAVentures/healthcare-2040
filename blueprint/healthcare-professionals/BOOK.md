@@ -123,6 +123,14 @@ A physician may gain substantial time from better information processing, yet a 
 
 The project's [synthetic multi-resource model](../../research/simulations/multiresource-2040/README.md) demonstrates these dependencies. It is not a staffing tool. Appropriate patient care, professional competence, meaningful outcomes and reliable escalation must be evaluated directly.
 
+### Earlier care and a learning clinical service
+
+A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported comparable composite outcome rates under its prespecified noninferiority criterion (C085). The study concerns particular programmes and outcomes, not every patient or automated lifestyle tool. Keep meaningful patient choices and evaluate sustained health outcomes.
+
+More detection is not necessarily better care. A positive test needs the right confirmation and action; a remote signal needs a responsible clinical team. A system that sends more alerts without response capacity can add work and leave patients waiting. Evaluate actual response, clinical outcomes, missed cases, unnecessary workups and patient burden. The [prevention and monitoring companion](../../implementation/prevention/README.md) offers evaluation designs, not clinical instructions.
+
+AI may also help find relevant research, compare source versions and prepare evidence summaries. A new article is not an approved change to patient care. Help evaluate the applicability, independent review, actual implementation and outcomes of proposed changes. Formal clinical trial eligibility and consent remain separate from any automated search.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

@@ -47,3 +47,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H26: Inverse capacity planning.** A service that appears to need physical expansion may have a role-specific workload or workforce ceiling that precludes its desired throughput even with abundant physical capacity. Test with actual resource and pathway data, and compare the predictions of WP009 with observed bottlenecks. The mathematical result is conditional; the empirical value of using it is unresolved.
+
+
+**H27–H30: Prevention and scientific translation.** Test confirmation capacity and earlier detection, scalable preventive support with patient choice, faster independently reviewed evidence-to-practice, and equitable trial prescreening with actual research access. See [review 17](../evidence-reviews/2026-prevention-and-translation.md), WP010 and [comparative protocols](../protocols/prevention-and-translation.md). No assumed clinical effect.

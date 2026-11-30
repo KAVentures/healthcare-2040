@@ -42,9 +42,15 @@
         "C002",
         "C006",
         "C007",
-        "C069"
+        "C069",
+        "C081",
+        "C082",
+        "C083",
+        "C084",
+        "C085",
+        "C086"
       ],
-      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy. Include published methodological debate and null patient-outcome evidence; compare actual configurations rather than model categories.",
+      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy. Include published methodological debate and null patient-outcome evidence; compare actual configurations rather than model categories. New prevention and monitoring findings concern defined programmes and endpoints; no generalized prevention effect.",
       "review_status": "pending"
     },
     {
@@ -183,9 +189,12 @@
       "claims": [
         "C039",
         "C040",
-        "C041"
+        "C041",
+        "C087",
+        "C088",
+        "C089"
       ],
-      "qualification": "Guidance synthesis and methods; no evidence of an already validated integrated learning system.",
+      "qualification": "Guidance synthesis and methods; no evidence of an already validated integrated learning system. Audit and feedback and trial prescreening are distinct from demonstrated patient benefit.",
       "review_status": "pending"
     }
   ]

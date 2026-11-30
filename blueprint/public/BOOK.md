@@ -113,6 +113,14 @@ A future medical assistant might save a great deal of a doctor's time. If a pati
 
 Researchers can test different possibilities with simplified models, but the numbers are not predictions of what will happen in your healthcare system. They help identify where investment may be needed. Ultimately we need to see whether people actually receive appropriate care and experience better health.
 
+### Helping people stay well
+
+More accessible intelligence may make useful preventive support available to people who cannot easily attend a regular programme. One randomized study of adults at risk of diabetes found promising results for a particular automated lifestyle programme compared with human coaching, on a defined set of outcomes. It does not establish that every automated programme works or prevents diabetes over the long term.
+
+A future service might also help identify problems earlier and connect people with appropriate care. But finding more abnormalities is not automatically a benefit. People need access to the next examination and treatment when appropriate, and unnecessary tests can cause burden. Continuous monitoring should be used for a meaningful purpose, with appropriate privacy, choice and a reliable response service.
+
+Researchers can also investigate how new medical discoveries could reach patients sooner, including helping people find relevant clinical studies. A study team still needs to confirm eligibility, explain participation and obtain appropriate consent. The goal is more meaningful opportunities for good health, not constant surveillance or endless testing.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.
