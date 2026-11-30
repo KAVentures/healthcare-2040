@@ -123,3 +123,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H85–H87: Therapeutic innovation and translation.** Test whole-portfolio independent validation productivity against conventional research, complementary stage capacity against isolated discovery acceleration, and reusable infrastructure for appropriately evaluated personalized therapy. See [protocol](../protocols/therapeutic-translation.md) and WP032. Untested hypotheses.
+
+
+**H88–H90: Mental healthcare continuity.** Compare voluntarily selected validated support with strengthened ordinary and established guided care on whole-cohort meaningful outcomes; test whether actual support and receiving capacity alter realized service performance; compare complete-cohort measurement including nonuse, withdrawal and missingness against engagement-only measures. See [protocol](../protocols/mental-health-continuity.md) and WP033. Untested hypotheses; no clinical authorization.

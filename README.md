@@ -222,3 +222,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-accelerated therapeutic innovation and translation
 
 [Therapeutic programme](implementation/therapeutics-2040/README.md) · [Evidence note](research/evidence-reviews/2026-therapeutic-innovation.md) · [Research protocol](research/protocols/therapeutic-translation.md) · [Quantitative laboratory](research/simulations/therapeutic-translation/README.md) · [WP032](research/working-papers/032-therapeutic-translation.md). Supplemental sources pending canonical extraction; no clinical authority or forecast.
+
+
+## Mental healthcare continuity and voluntary access
+
+[Issue #11](https://github.com/KAVentures/healthcare-2040/issues/11) · [Programme](implementation/mental-health-2040/README.md) · [Evidence update](research/evidence-reviews/2026-mental-health-continuity.md) · [Protocol](research/protocols/mental-health-continuity.md) · [Laboratory](research/simulations/mental-health-continuity/README.md) · [WP033](research/working-papers/mental-health-continuity.md). Research proposals and synthetic service accounting, not clinical advice or treatment authorization.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — mental healthcare continuity — 2026-11-30
+
+Issue #11: voluntary digital and ordinary care pathways, human support, choice/privacy, outcomes/equity, comparative protocol, six registered sources, five claims, WP033 and H88–H90. Calculated 576 synthetic configurations and 59,904 weekly group records; committed full summary and representative traces, with all other traces reproducible by CLI. Executed 1,163 explicit assertions and 778,752 internal checks. Direct PubMed access limited; indexed excerpts only, independent appraisal and Node CLI reproduction pending. No clinical safety or efficacy established.
+
 ## Research increment — therapeutic innovation and translation — 2026-11-30
 
 Added therapeutic programme, supplemental source note, comparative protocol, WP032, H85–H87, three manuscript updates and a fixed-duration five-stage resource model. Committed 720 trajectory records, 576 sensitivity records and 60 stage-bound records. Executed 69 explicit assertions and 811,440 internal checks across named and grid runs; Node filesystem reproduction and empirical validation outstanding. No biological design instructions, clinical efficacy claims or real drug-approval forecasts. Canonical source extraction and independent appraisal pending.

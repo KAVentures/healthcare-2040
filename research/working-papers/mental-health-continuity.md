@@ -1,6 +1,6 @@
-# Mental healthcare continuity with voluntary access and return pathways
+# WP033 — Mental healthcare continuity with voluntary access and return pathways
 
-Preliminary mathematical note for issue #11. Established prior art: fluid networks, service operations, stepped and collaborative care, treatment engagement and intention-to-treat measurement. No mathematical novelty or empirical claim. Numbered paper registration is performed separately after checking concurrent work.
+Preliminary mathematical note for issue #11. Established prior art: fluid networks, service operations, stepped and collaborative care, treatment engagement and intention-to-treat measurement. No mathematical novelty or empirical claim. Number assigned after integrating concurrent research.
 
 ## Model
 

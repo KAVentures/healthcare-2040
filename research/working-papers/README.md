@@ -58,3 +58,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP031 — Rural service capacity under connectivity disruption and receiving constraints](rural-service-capacity.md)
 
 - [WP032 — Capacity, attrition and time in therapeutic translation](032-therapeutic-translation.md)
+
+- [WP033 — Mental healthcare continuity with voluntary access and return pathways](mental-health-continuity.md)
