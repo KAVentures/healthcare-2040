@@ -2597,6 +2597,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
+    },
+    {
+      "claim": "C181",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E354"
+      ],
+      "theme_ids": [
+        "T15"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed abstract only; full-text appraisal and verification pending."
+    },
+    {
+      "claim": "C182",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E355"
+      ],
+      "theme_ids": [
+        "T15"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed abstract only; full-text appraisal and verification pending."
+    },
+    {
+      "claim": "C183",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E356"
+      ],
+      "theme_ids": [
+        "T15"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed abstract only; full-text appraisal and verification pending."
+    },
+    {
+      "claim": "C184",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E357"
+      ],
+      "theme_ids": [
+        "T15"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed abstract only; full-text appraisal and verification pending."
+    },
+    {
+      "claim": "C185",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E358"
+      ],
+      "theme_ids": [
+        "T15"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed abstract only; full-text appraisal and verification pending."
     }
   ]
 }

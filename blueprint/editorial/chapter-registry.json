@@ -348,6 +348,24 @@
       ],
       "qualification": "Bundled conventional/digital service evidence is configuration-specific; uptake and prescribing are not clinical outcomes. WP031 synthetic. Independent appraisal pending.",
       "review_status": "pending"
+    },
+    {
+      "id": "T15",
+      "title": "Mental healthcare continuity and voluntary access",
+      "chapters": {
+        "policymakers": "Mental healthcare and continuity (before implementation appendix)",
+        "healthcare-professionals": "Supporting mental healthcare (before practical implementation companion)",
+        "public": "Choice and support in mental healthcare (before Learn more)"
+      },
+      "claims": [
+        "C181",
+        "C182",
+        "C183",
+        "C184",
+        "C185"
+      ],
+      "qualification": "Established collaborative care and guided digital CBT differ from generative AI. Engagement, administrative closure, symptoms and safety are separate; independent review pending.",
+      "review_status": "pending"
     }
   ]
 }

@@ -41,3 +41,7 @@ E341–E346, C169–C174 and T13 have been added to the canonical registers and 
 ## Rural increment snapshot status
 
 E347–E353, C175–C180 and T14 are registered, with all new claims assigned to proposed review packages. E300 is reused for the WHO integration guide. Generated snapshots remain stale until the release generator is run. No independent review completed.
+
+## Mental healthcare increment snapshot status
+
+E354–E359, C181–C185 and T15 are registered; E189/C060 reused for Therabot. Generated snapshots remain stale until the release generator is run. Indexed-only access and independent review limitations recorded.
