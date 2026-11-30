@@ -1,0 +1,11 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {simulate,summarize,grid,csv,verify} from "./model.mjs";
+const read=name=>readFileSync(new URL(name,import.meta.url),"utf8");
+const c=JSON.parse(read("./inputs.json"));
+assert.ok(verify(c)>0);
+const runs=c.scenarios.map(s=>simulate(c,s));
+assert.equal(csv(runs.map(summarize)),read("./summary.csv"));
+assert.equal(csv(runs.flat()),read("./weekly.csv"));
+assert.equal(csv(grid(c)),read("./sensitivity.csv"));
+console.log("Conservation, boundary checks and staged CSV reproduction passed");

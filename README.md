@@ -176,3 +176,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-native primary and community care of 2040
 
 [Primary and community blueprint](implementation/primary-community-2040/README.md) · [Evidence update](research/evidence-reviews/2026-primary-community-transformation.md) · [Comparative protocol](research/protocols/primary-community-2040.md). Independent proposals, not clinical protocols or approved deployments.
+
+[Primary-care weekly flow laboratory](research/simulations/primary-community-flow/README.md) · [WP024](research/working-papers/024-primary-care-route-capacity.md).

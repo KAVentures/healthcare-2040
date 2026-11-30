@@ -39,3 +39,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP022 — Discovery throughput, selection and independent verification](022-discovery-verification.md)
 
 - [WP023 — Hospital flow conservation and migration of bottlenecks](023-hospital-flow-conservation.md)
+
+- [WP024 — Multi-route access, repeat work and downstream capacity](024-primary-care-route-capacity.md)

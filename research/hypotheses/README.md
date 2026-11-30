@@ -93,3 +93,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H59–H61: Longitudinal primary and community care.** Compare complete pathways with isolated assistance, test distinct continuity mechanisms, and assess complementary specialist and community resources. See [protocol](../protocols/primary-community-2040.md). Untested hypotheses.
+
+
+**H62: Complete multi-route flow.** Explicit measurement of repeat work, route capacity and receiving services may improve primary-care access and resource decisions compared with isolated contact metrics. Test on independent reconciled data with clinical outcomes. WP024 is a hypothetical mechanism model.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — multi-route primary care flow — 2026-11-30
+
+Added WP024, H62, weekly primary/community flow model with explicit repeat review, two fictional groups, eight scenarios, 832 weekly records, 162 sensitivity combinations, executed JavaScript verification and a decision worksheet. The earlier cohort-list approach timed out and was replaced by aggregate group/stage accounting. Node wrapper and independent validation remain unexecuted. No clinical effects or forecasts.
+
 ## Research increment — primary and community care — 2026-11-30
 
 Added 15 primary/community design modules, E321–E327, C151–C158, targeted evidence review, comparative protocol and H59–H61. Expanded three manuscripts and refreshed review and dependency registries. No independent appraisal, clinical validation or deployment.

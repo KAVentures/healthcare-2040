@@ -22,3 +22,7 @@ The institution does not assume every person needs constant monitoring, a digita
 | Medicines | Reconciliation and appropriate authorized workflow | Actual discrepancies resolved and harms |
 
 See [access](ACCESS.md), [continuity](CONTINUITY.md), [prevention](PREVENTION.md), [chronic care](CHRONIC.md), [specialist network](SPECIALISTS.md), [community services](COMMUNITY.md), [home alternatives](HOME.md), [medicines](MEDICINES.md), [workforce](WORKFORCE.md), [financing](FINANCING.md), [architecture](ARCHITECTURE.md), [equity](EQUITY.md), [programme](PROGRAMME.md), [measurement](MEASUREMENT.md) and [acceptance](ACCEPTANCE.md). Read the [evidence update](../../research/evidence-reviews/2026-primary-community-transformation.md). No new clinical permissions follow.
+
+## Quantitative companion
+
+[Weekly flow laboratory](../../research/simulations/primary-community-flow/README.md) · [WP024](../../research/working-papers/024-primary-care-route-capacity.md) · [Decision worksheet](QUANTITATIVE_DECISIONS.md). Invented service assumptions, not clinical forecasts.
