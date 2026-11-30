@@ -103,3 +103,7 @@ C169–C174 distinguish direct task time, complete cycle time, coding accuracy, 
 ## Resource-constrained and rural care
 
 C175–C180 distinguish bundled rural hypertension and HIV service findings, specific digital uptake, and prescribing measures. The noninferiority result in C176 concerns treated controlled hypertension and a defined human-delivered package; no universal autonomous AI efficacy, safety or clinical authority follows. Related ePOCT+ reports may overlap. WP031 is a synthetic capacity model; all new claims await independent appraisal.
+
+## Mental healthcare continuity
+
+C181–C185 distinguish collaborative care, guided digital CBT, levels of support, engagement and uncertain generative AI evidence. E189/C060 is reused rather than counted as an independent trial. No broad safety, equivalence, clinical authority or health effect follows from the synthetic model. Independent appraisal pending.

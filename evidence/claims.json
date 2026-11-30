@@ -2906,6 +2906,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed abstract; no causal treatment effect extracted. Verify denominator, variation, methods and applicability."
+    },
+    {
+      "id": "C181",
+      "type": "observation",
+      "text": "The indexed Cochrane review abstract reports greater short-term improvement in depression with collaborative care (SMD −0.34, 95% CI −0.41 to −0.27) and favorable medium- and long-term results.",
+      "sources": [
+        "E354"
+      ],
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "setting": "Adults with depression in included studies",
+      "comparator": "Study comparators",
+      "outcome": "Depression outcomes",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstract excerpt; variable risk of bias, exact outcome definitions and applicability require appraisal; conventional comparator not AI."
+    },
+    {
+      "id": "C182",
+      "type": "observation",
+      "text": "The indexed individual participant data network meta-analysis conclusion reports greater effectiveness for guided than unguided internet CBT for depression, with more substantial benefit in moderate-to-severe depression.",
+      "sources": [
+        "E355"
+      ],
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "setting": "Participants in included depression trials",
+      "comparator": "Unguided internet CBT",
+      "outcome": "Depressive symptoms",
+      "design": "individual participant data network meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed excerpt; full design, modifiers, comparator and overlap pending; not a frontier AI trial."
+    },
+    {
+      "id": "C183",
+      "type": "observation",
+      "text": "A 2026 network meta-analysis conclusion suggests that lower-intensity supported internet CBT may achieve similar effectiveness to therapist-guided internet CBT when initial human contact is present.",
+      "sources": [
+        "E356"
+      ],
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "setting": "Internet CBT depression trials",
+      "comparator": "Different levels of support",
+      "outcome": "Effectiveness and dropout",
+      "design": "network meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed conclusion only; verify effect intervals and comparison design; similarity does not establish equivalence or justify eliminating support."
+    },
+    {
+      "id": "C184",
+      "type": "observation",
+      "text": "The indexed randomized trial abstract reports more frequent and longer engagement in the generative-AI intervention arm, with similar measured symptom and safety outcomes across groups.",
+      "sources": [
+        "E357"
+      ],
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "setting": "Participants in the defined trial",
+      "comparator": "Trial comparison arm",
+      "outcome": "Engagement, symptoms and safety measures",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed excerpt; direct HTML blocked. Verify sample, comparator, estimates and harms; no equivalence or safety guarantee."
+    },
+    {
+      "id": "C185",
+      "type": "observation",
+      "text": "A November 2026 systematic review and narrative synthesis abstract describes variable trial design and quality and calls for more rigorous evaluation of meaningful benefit, safety, acceptability and effectiveness in clinical populations.",
+      "sources": [
+        "E358"
+      ],
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "setting": "Trials with clinically significant baseline symptoms",
+      "comparator": "Trial-specific comparators",
+      "outcome": "Mental health intervention outcomes",
+      "design": "systematic review and narrative synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed excerpt; no pooled estimate, full-text critical appraisal or certainty grade; trial overlap pending."
     }
   ]
 }

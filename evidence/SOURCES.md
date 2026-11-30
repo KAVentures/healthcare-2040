@@ -1777,3 +1777,35 @@ Indexed primary abstract. Clinical decision-support package with point-of-care t
 Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. https://pubmed.ncbi.nlm.nih.gov/41746877/
 
 Indexed primary abstract. Geographical allocation and heterogeneous uptake. No treatment-effect estimate extracted.
+
+## Mental healthcare continuity — 2026-11-30
+
+## E354
+Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/
+
+Indexed primary abstract excerpt; direct HTML returned only HHS disclosure. Independent appraisal pending.
+
+## E355
+Karyotaki et al. Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021). https://pubmed.ncbi.nlm.nih.gov/33471111/
+
+Indexed primary abstract excerpt; direct HTML blocked. Overlap with other iCBT reviews requires appraisal.
+
+## E356
+Impact of support levels on effectiveness and drop-out of internet-based interventions for depression: network meta-analysis (2026). https://pubmed.ncbi.nlm.nih.gov/42169099/
+
+Indexed conclusion only; direct HTML blocked. Verify network contrasts, uncertainty and support definitions.
+
+## E357
+Increasing engagement with cognitive-behavioral therapy (CBT) using generative AI: a randomized controlled trial (RCT) (2026). https://pubmed.ncbi.nlm.nih.gov/41540194/
+
+Indexed abstract excerpt; direct HTML blocked. Verify trial endpoints and comparator; no equivalence claim.
+
+## E358
+Randomized controlled trials evaluating generative artificial intelligence-enabled mental health interventions among samples with clinically significant baseline symptoms: a systematic review and narrative synthesis (2026). https://pubmed.ncbi.nlm.nih.gov/43067149/
+
+Indexed abstract excerpt; direct HTML blocked. Variable trial quality and further safety research needed; no pooled estimate extracted.
+
+## E359
+Commercial AI-Based Mental Health Chatbots as Low-Intensity Adjuncts to Psychotherapy: Effectiveness, Adherence, and Safety - A Systematic Review and Meta-Analysis (2026). https://pubmed.ncbi.nlm.nih.gov/42113705/
+
+Indexed excerpt; no full text or effect estimate extracted. Independent review and overlap check pending.
