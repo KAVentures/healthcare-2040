@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — synthetic migration semantic audit — 2026-11-30
+
+Issue #19: read-only record, obligation and permission comparison with 19 negative fixtures and 40 executed assertions. No real FHIR conformance or clinical release claim; filesystem wrapper pending.
+
 ## Research increment — vendor portability and shared dependency resilience — 2026-11-30
 
 Issue #19: WP029, H73–H75, vendor exit acceptance, dependency mapping, migration and procurement, official standards update, comparative protocol and exact finite-state reliability laboratory. 4920 architecture/configuration runs and 5120 selected state records, 58 explicit and 2587920 internal assertions executed. No measured reliability, regulatory compliance, clinical effect or independent appraisal. Node wrapper and canonical source deduplication pending.

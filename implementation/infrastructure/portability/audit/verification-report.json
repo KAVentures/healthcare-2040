@@ -1,0 +1,303 @@
+{
+  "checks": 40,
+  "results": [
+    {
+      "name": "missing record",
+      "expectedCode": "MISSING_TARGET_ROW",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "MISSING_TARGET_ROW",
+            "path": "records.r2"
+          }
+        ]
+      }
+    },
+    {
+      "name": "unexpected record",
+      "expectedCode": "UNEXPECTED_TARGET_ROW",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "UNEXPECTED_TARGET_ROW",
+            "path": "records.r3"
+          }
+        ]
+      }
+    },
+    {
+      "name": "duplicate",
+      "expectedCode": "DUPLICATE_ID",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "DUPLICATE_ID",
+            "path": "target.records.r1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "unit",
+      "expectedCode": "SEMANTIC_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "records.r1.unit"
+          }
+        ]
+      }
+    },
+    {
+      "name": "status",
+      "expectedCode": "SEMANTIC_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "records.r1.status"
+          }
+        ]
+      }
+    },
+    {
+      "name": "provenance",
+      "expectedCode": "MISSING_FIELD",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "records.r1.provenance"
+          },
+          {
+            "code": "INVALID_FIELD",
+            "path": "target.records[0].provenance"
+          },
+          {
+            "code": "MISSING_FIELD",
+            "path": "target.records[0].provenance"
+          }
+        ]
+      }
+    },
+    {
+      "name": "version",
+      "expectedCode": "SEMANTIC_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "records.r1.version"
+          }
+        ]
+      }
+    },
+    {
+      "name": "subject",
+      "expectedCode": "CROSS_SUBJECT_REFERENCE",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "records.r1.subject"
+          },
+          {
+            "code": "CROSS_SUBJECT_REFERENCE",
+            "path": "target.obligations.t1.r1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "dangling",
+      "expectedCode": "DANGLING_REFERENCE",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "obligations.t1.recordIds"
+          },
+          {
+            "code": "DANGLING_REFERENCE",
+            "path": "target.obligations.t1.r9"
+          }
+        ]
+      }
+    },
+    {
+      "name": "owner",
+      "expectedCode": "SEMANTIC_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "obligations.t1.owner"
+          }
+        ]
+      }
+    },
+    {
+      "name": "status sent versus accepted",
+      "expectedCode": "SEMANTIC_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "obligations.t1.status"
+          }
+        ]
+      }
+    },
+    {
+      "name": "privilege expanded",
+      "expectedCode": "PERMISSION_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "PERMISSION_MISMATCH",
+            "path": "grants.g1.operations"
+          }
+        ]
+      }
+    },
+    {
+      "name": "revoked grant reactivated",
+      "expectedCode": "PERMISSION_MISMATCH",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "PERMISSION_MISMATCH",
+            "path": "grants.g2.active"
+          }
+        ]
+      }
+    },
+    {
+      "name": "duplicate operation",
+      "expectedCode": "INVALID_SET",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "PERMISSION_MISMATCH",
+            "path": "grants.g1.operations"
+          },
+          {
+            "code": "INVALID_SET",
+            "path": "target.grants[0].operations"
+          }
+        ]
+      }
+    },
+    {
+      "name": "new grant",
+      "expectedCode": "UNEXPECTED_TARGET_ROW",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "UNEXPECTED_TARGET_ROW",
+            "path": "grants.g3"
+          }
+        ]
+      }
+    },
+    {
+      "name": "unmapped field",
+      "expectedCode": "UNMAPPED_FIELD",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "UNMAPPED_FIELD",
+            "path": "target.records[0].extra"
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing collection",
+      "expectedCode": "MISSING_COLLECTION",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "MISSING_TARGET_ROW",
+            "path": "obligations.t1"
+          },
+          {
+            "code": "MISSING_COLLECTION",
+            "path": "target.obligations"
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid version",
+      "expectedCode": "INVALID_VERSION",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_MISMATCH",
+            "path": "obligations.t1.version"
+          },
+          {
+            "code": "INVALID_VERSION",
+            "path": "target.obligations[0]"
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid grant flag",
+      "expectedCode": "INVALID_ACTIVE_FLAG",
+      "report": {
+        "notice": "Synthetic semantic contract only; no FHIR conformance, clinical safety, legal compliance or release decision.",
+        "passed": false,
+        "findings": [
+          {
+            "code": "PERMISSION_MISMATCH",
+            "path": "grants.g1.active"
+          },
+          {
+            "code": "INVALID_ACTIVE_FLAG",
+            "path": "target.grants[0]"
+          }
+        ]
+      }
+    }
+  ]
+}

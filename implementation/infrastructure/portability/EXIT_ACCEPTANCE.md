@@ -15,3 +15,5 @@ Proposed acceptance worksheet. Every requirement is scoped to the intended servi
 | Costs | Contract, migration, dual running, support, retention and exit | License price treated as total cost |
 
 Do not treat schema conformance as clinical equivalence. Establish who can authorize the switch, who can stop it, what remains unresolved, and how material discrepancies are reconciled. A mandatory control cannot be bypassed merely to preserve service uptime. Preserve approved fallback and ordinary care arrangements.
+
+The [synthetic audit](audit/README.md) demonstrates exact contract comparison only. Apply real local profiles, terminology, identity and authorization tests separately.

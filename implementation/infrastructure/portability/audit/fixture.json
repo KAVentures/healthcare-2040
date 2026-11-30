@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "id": "r1",
+      "subject": "fiction-a",
+      "codeSystem": "fictional",
+      "code": "X1",
+      "unit": "unit-a",
+      "value": 12,
+      "status": "final",
+      "effectiveTime": "2030-01-01T10:00:00Z",
+      "version": 2,
+      "provenance": "fiction-source-v2"
+    },
+    {
+      "id": "r2",
+      "subject": "fiction-b",
+      "codeSystem": "fictional",
+      "code": "X2",
+      "unit": "unit-b",
+      "value": "unknown",
+      "status": "amended",
+      "effectiveTime": "2030-01-01T11:00:00Z",
+      "version": 3,
+      "provenance": "fiction-source-v3"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "t1",
+      "subject": "fiction-a",
+      "owner": "fiction-team",
+      "status": "accepted",
+      "version": 1,
+      "recordIds": [
+        "r1"
+      ]
+    }
+  ],
+  "grants": [
+    {
+      "id": "g1",
+      "role": "fiction-reviewer",
+      "purpose": "fiction-care",
+      "subject": "fiction-a",
+      "operations": [
+        "read"
+      ],
+      "active": true
+    },
+    {
+      "id": "g2",
+      "role": "fiction-reviewer",
+      "purpose": "fiction-care",
+      "subject": "fiction-b",
+      "operations": [
+        "read"
+      ],
+      "active": false
+    }
+  ]
+}
