@@ -17,3 +17,6 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP010 — Detection, prevalence and the capacity ceiling](010-detection-capacity.md)
 
 - [WP011 — Net value of verification and induced error](011-verification-value.md)
+
+- [WP012 — The access-financing frontier](012-access-affordability.md)
+- [WP013 — Allocating the productivity dividend without double counting](013-portfolio-dividend.md)

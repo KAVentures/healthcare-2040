@@ -38,3 +38,7 @@ Review 17 and C081–C089 support the new prevention and learning chapters. Thes
 ## Clinical agent update
 
 Review 18 and C090–C097 anchor the new agent sections in all three books. The final Science publication is distinguished from the earlier preprint. The MIRA/AMIE simulations and administrative benchmarks measure different outcomes; do not rank clinical capabilities across them. WP011 is a hypothetical mathematical mechanism. No clinical authorization or safety timeline inferred.
+
+## Abundant intelligence and financing update
+
+Review 19 and C098–C103 anchor the economics and access additions. E265–E267 are overlapping economic reviews; E269 is a historical general benchmark price comparison, not medical equivalence. E270–E273 provide established non-AI financing context. WP012–WP013 and all scenario quantities are conditional mathematical accounting. Independent appraisal pending.

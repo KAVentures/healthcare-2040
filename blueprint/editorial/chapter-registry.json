@@ -85,9 +85,13 @@
         "C005",
         "C037",
         "C042",
-        "C043"
+        "C043",
+        "C098",
+        "C099",
+        "C100",
+        "C101"
       ],
-      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects.",
+      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect.",
       "review_status": "pending"
     },
     {
@@ -163,9 +167,11 @@
         "C073",
         "C074",
         "C075",
-        "C076"
+        "C076",
+        "C102",
+        "C103"
       ],
-      "qualification": "No universal fairness threshold; country proposals provisional. Swedish SHA and regional net costs are distinct accounting perimeters; country policy descriptions are not evaluated effects.",
+      "qualification": "No universal fairness threshold; country proposals provisional. Swedish SHA and regional net costs are distinct accounting perimeters; country policy descriptions are not evaluated effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect.",
       "review_status": "pending"
     },
     {

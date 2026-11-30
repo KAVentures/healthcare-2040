@@ -1300,3 +1300,50 @@ Indexed primary abstract; challenge-induced instability varies by model and case
 MPIB: A Benchmark for Medical Prompt Injection Attacks and Clinical Safety in LLMs (2026). https://aclanthology.org/2026.findings-emnlp.1670/
 
 Indexed conference paper, defensive evaluation of direct and retrieved-content attacks; not proof of deployed security. No attack instructions reproduced.
+
+## Abundant intelligence, economic evidence and financial protection — 2026-11-30
+
+## E265
+Schmidt J et al. A systematic review of economic evidence of artificial intelligence in healthcare. Health Policy 2026;172:105715. https://doi.org/10.1016/j.healthpol.2026.105715
+
+Opened PubMed abstract PMID 42501469. 91 records, 98 unique evaluations. Review-defined economic preference, not probability of savings for a new intervention.
+
+## E266
+Technological Maturity and Cost-Effectiveness of Medical Artificial Intelligence: A Systematic Review of Health Economic Evaluations. Value in Health (2026). https://doi.org/10.1016/j.jval.2026.01.014
+
+Indexed publisher and ISPOR abstract. 117 studies through April 2025; implementation and operational cost reporting incomplete. Full study-level appraisal pending.
+
+## E267
+Economic evaluation of AI-assisted technologies in healthcare: A systematic review (2026). https://pubmed.ncbi.nlm.nih.gov/41525195/
+
+Indexed primary abstract and PMC12795340. Search through March 2025. Review overlap with E265–E266 likely; do not aggregate counts.
+
+## E268
+Consolidated Health Economic Evaluation Reporting Standards for Interventions That Use Artificial Intelligence (CHEERS-AI), 2024. https://doi.org/10.1016/j.jval.2024.05.006
+
+Indexed publisher and EQUATOR records; established reporting guideline, not evidence that an intervention is cost-effective.
+
+## E269
+Stanford HAI. The 2025 AI Index Report: Research and Development. https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development
+
+Indexed official HTML chapter. Fixed general MMLU performance price comparison, not clinical capability, total deployment cost or projected rate of decline.
+
+## E270
+Baicker K et al. The Oregon Experiment — Effects of Medicaid on Clinical Outcomes. NEJM 2013. https://doi.org/10.1056/NEJMsa1212321
+
+Indexed primary article and PubMed 23635051. Historical randomized insurance expansion, not AI; population and follow-up matter.
+
+## E271
+RAND. The Health Insurance Experiment: A Classic RAND Study Speaks to the Current Health Care Reform Debate (2006). https://doi.org/10.7249/RB9174
+
+Indexed RAND research brief summarizing historical randomized cost-sharing experiment. No contemporary AI demand elasticity inferred.
+
+## E272
+WHO. Purchasing health services for universal health coverage: how to make it more strategic? (2019). https://www.who.int/publications/i/item/WHO-UCH-HGF-PolicyBrief-19.6
+
+Indexed official policy brief. Established strategic purchasing prior art.
+
+## E273
+European Observatory on Health Systems and Policies. Payment mechanisms. https://eurohealthobservatory.who.int/themes/health-system-functions/financing-and-payment/payment-mechanisms
+
+Indexed official overview. Mixed payment methods and differing incentives; not a universal payment recommendation.

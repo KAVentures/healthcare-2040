@@ -137,6 +137,14 @@ A 2026 published benchmark of sequential diagnosis reports strong performance fr
 
 In future workflows, distinguish a recommendation from an actual action. An order described in a note is not necessarily an order placed; an acknowledged referral is not necessarily care completed. Review systems should be tested for errors they correct and errors they introduce. A second opinion is not independent simply because it comes from another model. The [clinical-agent programme](../../implementation/clinical-agents/README.md) proposes comparative evaluations and accountable recovery. It does not change professional authority or clinical protocols.
 
+### When expertise becomes much less expensive
+
+As medical intelligence becomes more capable, some work may be reorganized substantially rather than merely assisted. No diagnostic benchmark tells us the future number of doctors or nurses needed. A defined task may become suitable for delegation while other parts of the same patient journey require clinical attention, physical services or a trusted relationship.
+
+A workforce agreement should specify where released time actually goes. A service cannot count the same hour as both more patient care and a reduction in paid work. Training, independent competence, complex exceptions and reliable response may require new resources. Assess real work by profession and include those who receive work from your team.
+
+The [professional transition dossier](../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md) provides a design for evaluating changing work, training and actual capacity. It is not a change to professional scope or an employment prediction.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

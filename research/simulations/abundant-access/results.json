@@ -1,0 +1,263 @@
+{
+  "warning": "synthetic",
+  "results": [
+    {
+      "name": "ordinary_capacity",
+      "eligible": 10000,
+      "starts": 0,
+      "digital_completed": 0,
+      "human_requests": 10000,
+      "human_completed": 6000,
+      "completed": 6000,
+      "unresolved": 4000,
+      "cost": 820000,
+      "receipts": 60000,
+      "external_funding": 760000,
+      "excess_receipts": 0,
+      "cost_per_completion": 136.66666666666666,
+      "groups": [
+        {
+          "name": "A",
+          "eligible": 6000,
+          "starts": 0,
+          "digital": 0,
+          "human_requests": 6000,
+          "human_completed": 3600,
+          "completed": 3600,
+          "completion_rate": 0.6,
+          "minimum_completed": 2000,
+          "maximum_completed": 6000,
+          "receipts": 36000
+        },
+        {
+          "name": "B",
+          "eligible": 4000,
+          "starts": 0,
+          "digital": 0,
+          "human_requests": 4000,
+          "human_completed": 2400,
+          "completed": 2400,
+          "completion_rate": 0.6,
+          "minimum_completed": 0,
+          "maximum_completed": 4000,
+          "receipts": 24000
+        }
+      ]
+    },
+    {
+      "name": "low_cost_unequal_access",
+      "eligible": 10000,
+      "starts": 6000,
+      "digital_completed": 4320,
+      "human_requests": 5680,
+      "human_completed": 5680,
+      "completed": 10000,
+      "unresolved": 0,
+      "cost": 907600,
+      "receipts": 56800,
+      "external_funding": 850800,
+      "excess_receipts": 0,
+      "cost_per_completion": 90.76,
+      "groups": [
+        {
+          "name": "A",
+          "eligible": 6000,
+          "starts": 4800,
+          "digital": 3600,
+          "human_requests": 2400,
+          "human_completed": 2400,
+          "completed": 6000,
+          "completion_rate": 1,
+          "minimum_completed": 6000,
+          "maximum_completed": 6000,
+          "receipts": 24000
+        },
+        {
+          "name": "B",
+          "eligible": 4000,
+          "starts": 1200,
+          "digital": 720,
+          "human_requests": 3280,
+          "human_completed": 3280,
+          "completed": 4000,
+          "completion_rate": 1,
+          "minimum_completed": 4000,
+          "maximum_completed": 4000,
+          "receipts": 32800
+        }
+      ]
+    },
+    {
+      "name": "supported_access",
+      "eligible": 10000,
+      "starts": 7600,
+      "digital_completed": 5700,
+      "human_requests": 4300,
+      "human_completed": 4300,
+      "completed": 10000,
+      "unresolved": 0,
+      "cost": 901800,
+      "receipts": 0,
+      "external_funding": 901800,
+      "excess_receipts": 0,
+      "cost_per_completion": 90.18,
+      "groups": [
+        {
+          "name": "A",
+          "eligible": 6000,
+          "starts": 4800,
+          "digital": 3600,
+          "human_requests": 2400,
+          "human_completed": 2400,
+          "completed": 6000,
+          "completion_rate": 1,
+          "minimum_completed": 6000,
+          "maximum_completed": 6000,
+          "receipts": 0
+        },
+        {
+          "name": "B",
+          "eligible": 4000,
+          "starts": 2800,
+          "digital": 2100,
+          "human_requests": 1900,
+          "human_completed": 1900,
+          "completed": 4000,
+          "completion_rate": 1,
+          "minimum_completed": 4000,
+          "maximum_completed": 4000,
+          "receipts": 0
+        }
+      ]
+    },
+    {
+      "name": "supported_with_capacity",
+      "eligible": 10000,
+      "starts": 7600,
+      "digital_completed": 5700,
+      "human_requests": 4300,
+      "human_completed": 4300,
+      "completed": 10000,
+      "unresolved": 0,
+      "cost": 1001800,
+      "receipts": 0,
+      "external_funding": 1001800,
+      "excess_receipts": 0,
+      "cost_per_completion": 100.18,
+      "groups": [
+        {
+          "name": "A",
+          "eligible": 6000,
+          "starts": 4800,
+          "digital": 3600,
+          "human_requests": 2400,
+          "human_completed": 2400,
+          "completed": 6000,
+          "completion_rate": 1,
+          "minimum_completed": 6000,
+          "maximum_completed": 6000,
+          "receipts": 0
+        },
+        {
+          "name": "B",
+          "eligible": 4000,
+          "starts": 2800,
+          "digital": 2100,
+          "human_requests": 1900,
+          "human_completed": 1900,
+          "completed": 4000,
+          "completion_rate": 1,
+          "minimum_completed": 4000,
+          "maximum_completed": 4000,
+          "receipts": 0
+        }
+      ]
+    },
+    {
+      "name": "high_review_cost",
+      "eligible": 10000,
+      "starts": 7600,
+      "digital_completed": 5700,
+      "human_requests": 4300,
+      "human_completed": 4300,
+      "completed": 10000,
+      "unresolved": 0,
+      "cost": 1107000,
+      "receipts": 0,
+      "external_funding": 1107000,
+      "excess_receipts": 0,
+      "cost_per_completion": 110.7,
+      "groups": [
+        {
+          "name": "A",
+          "eligible": 6000,
+          "starts": 4800,
+          "digital": 3600,
+          "human_requests": 2400,
+          "human_completed": 2400,
+          "completed": 6000,
+          "completion_rate": 1,
+          "minimum_completed": 6000,
+          "maximum_completed": 6000,
+          "receipts": 0
+        },
+        {
+          "name": "B",
+          "eligible": 4000,
+          "starts": 2800,
+          "digital": 2100,
+          "human_requests": 1900,
+          "human_completed": 1900,
+          "completed": 4000,
+          "completion_rate": 1,
+          "minimum_completed": 4000,
+          "maximum_completed": 4000,
+          "receipts": 0
+        }
+      ]
+    },
+    {
+      "name": "ordinary_expansion",
+      "eligible": 10000,
+      "starts": 0,
+      "digital_completed": 0,
+      "human_requests": 10000,
+      "human_completed": 10000,
+      "completed": 10000,
+      "unresolved": 0,
+      "cost": 1350000,
+      "receipts": 0,
+      "external_funding": 1350000,
+      "excess_receipts": 0,
+      "cost_per_completion": 135,
+      "groups": [
+        {
+          "name": "A",
+          "eligible": 6000,
+          "starts": 0,
+          "digital": 0,
+          "human_requests": 6000,
+          "human_completed": 6000,
+          "completed": 6000,
+          "completion_rate": 1,
+          "minimum_completed": 6000,
+          "maximum_completed": 6000,
+          "receipts": 0
+        },
+        {
+          "name": "B",
+          "eligible": 4000,
+          "starts": 0,
+          "digital": 0,
+          "human_requests": 4000,
+          "human_completed": 4000,
+          "completed": 4000,
+          "completion_rate": 1,
+          "minimum_completed": 4000,
+          "maximum_completed": 4000,
+          "receipts": 0
+        }
+      ]
+    }
+  ]
+}

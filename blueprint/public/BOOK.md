@@ -127,6 +127,14 @@ Researchers are developing AI that can ask further questions, seek information a
 
 A future service should be able to do more than write a convincing plan. It needs to know whether an appropriate appointment or test has actually been arranged, who will respond and what happens if a step fails. A useful technology should make care more reliable, not leave patients to check whether a computer followed through. The project proposes investigating these systems carefully so that genuinely beneficial capabilities can reach people sooner.
 
+### Medical knowledge that everyone can reach
+
+If useful medical intelligence becomes much less expensive, it may be possible to offer appropriate information and some carefully evaluated services to many more people, regardless of where they live or how much they earn. This is a possibility worth preparing for, not a promise that a chatbot can provide all healthcare.
+
+A service that is free to use still needs people, equipment, reliable systems and funding. Patients should be able to reach appropriate human and physical care, including if they cannot use a digital service. Research should examine whether people actually receive the care they need, not just how many questions a system answers. Governments could investigate ways to fund useful core services fairly while preserving choice and protecting patients from financial hardship.
+
+The hope is that better medical knowledge can become a widely available resource and that professionals can spend their time where it makes the most difference. The precise future depends on research, decisions about financing and whether the complete service works.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.

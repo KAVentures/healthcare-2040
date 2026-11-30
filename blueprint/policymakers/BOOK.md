@@ -73,6 +73,16 @@ Even when unit cost falls, expenditure can rise if appropriate volume increases 
 
 See [WP001](../../research/working-papers/001-investment-complementarity.md), [WP002](../../research/working-papers/002-cheaper-cognition.md) and the [financing toolkit](../../implementation/financing/README.md).
 
+### When useful medical intelligence becomes abundant
+
+The price-performance trajectory of general-purpose AI has already been striking. Stanford's 2025 AI Index reports a fall from $20 to $0.07 per million tokens for a comparable MMLU benchmark score between November 2022 and October 2024 (C101). This is not a medical performance comparison or a forecast of the cost of clinical agents. It illustrates why health systems should make their infrastructure adaptable to large improvements rather than optimize permanently around one model generation.
+
+The actual economic evidence is promising but still incomplete. A 2026 systematic review classified 36% of 98 evaluations as clearly favoring AI economically, increasing to 44% among higher-quality evaluations (C098). A separate review found that only 28% of 117 evaluations included implementation costs, and 57% included operational costs (C099). These reviews overlap in scope and cannot be combined as independent evidence of savings. They motivate full-cost assessment under CHEERS-AI and independent clinical evidence.
+
+A more ambitious policy goal is universal access to suitable, evaluated medical intelligence, not unrestricted clinical autonomy. A core service could be financed through pooled funding rather than individual query charges, with accessible alternatives, appropriate clinical authority and actual receiving services. Compare different financing arrangements and conventional improvements. Cheap information is valuable only if the patient can obtain the next appropriate step. Historical insurance research demonstrates that expanded access and financial protection can have meaningful effects without immediate improvement on all clinical endpoints (C102); it does not establish the effect of AI.
+
+Reinvest the productivity dividend according to measured local need: expanded appropriate access, better care, improved professional working conditions, or actual lower expenditure. Distinguish resources, cash and outcomes. The [access-financing laboratory](../../research/simulations/abundant-access/README.md) and [dividend working note](../../research/working-papers/013-portfolio-dividend.md) show conditional accounting constraints; they do not forecast national budgets. The [abundant intelligence programme](../../implementation/abundant-intelligence/README.md) proposes comparative evaluations, funding, workforce transition and public-interest infrastructure.
+
 ## 5. Safety and capability should advance together
 
 The most important long-term question is whether advancing AI systems and verification methods will reduce the cost of establishing and maintaining safe clinical performance. An optimistic trajectory is plausible: better generators may make fewer material mistakes, better checkers may detect more of those that remain, and reliable action infrastructure may prevent or contain execution errors. A less favorable trajectory is also plausible in some tasks: persuasive errors, shared failure modes, longer sequences of actions and increasing reliance can offset gains.

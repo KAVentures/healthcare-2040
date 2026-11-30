@@ -30,6 +30,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Clinical-agent architecture](implementation/clinical-agents/README.md) · [Clinical agent evidence review](research/evidence-reviews/2026-clinical-agents.md) · [Verification-value research](research/simulations/verification-value/README.md)
 
+[Abundant medical intelligence programme](implementation/abundant-intelligence/README.md) · [Economic evidence review](research/evidence-reviews/2026-abundant-intelligence-economics.md) · [Access-financing laboratory](research/simulations/abundant-access/README.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

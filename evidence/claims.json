@@ -1571,6 +1571,103 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Simulated patient and judge behavior may influence results; no population-level clinical inference."
+    },
+    {
+      "id": "C098",
+      "type": "observation",
+      "text": "A 2026 systematic review found 98 unique medical-AI economic evaluations across 91 included records; 36% clearly favored AI economically, rising to 44% among 51 evaluations classified as high quality.",
+      "sources": [
+        "E265"
+      ],
+      "locator": "Opened PubMed abstract PMID 42501469",
+      "setting": "Included economic evaluations across varied settings",
+      "comparator": "Study-specific alternatives",
+      "outcome": "Review-classified economic preference",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Opened abstract; classification and case mix matter; no pooled savings or prediction for a new tool."
+    },
+    {
+      "id": "C099",
+      "type": "observation",
+      "text": "A 2026 review of 117 medical-AI economic evaluations reported implementation costs in 28% and operational costs in 57% of included studies.",
+      "sources": [
+        "E266"
+      ],
+      "locator": "Indexed primary or official record; review 19",
+      "setting": "Economic evaluations searched through April 2025",
+      "comparator": "Not applicable",
+      "outcome": "Completeness of cost reporting",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary record; no estimate of the size or direction of individual omitted costs; overlapping reviews likely."
+    },
+    {
+      "id": "C100",
+      "type": "observation",
+      "text": "CHEERS-AI extends economic evaluation reporting guidance for interventions using AI.",
+      "sources": [
+        "E268"
+      ],
+      "locator": "Indexed primary or official record; review 19",
+      "setting": "Health economic evaluation reporting",
+      "comparator": "CHEERS framework",
+      "outcome": "Reporting standards",
+      "design": "methods guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an economic-effect estimate or methodological certification."
+    },
+    {
+      "id": "C101",
+      "type": "observation",
+      "text": "The Stanford 2025 AI Index reports that the price of inference at a GPT-3.5-equivalent MMLU score fell from $20 to $0.07 per million tokens between November 2022 and October 2024.",
+      "sources": [
+        "E269"
+      ],
+      "locator": "Indexed primary or official record; review 19",
+      "setting": "Historical general-language benchmark price comparison",
+      "comparator": "Different systems at comparable MMLU score",
+      "outcome": "Price per million tokens",
+      "design": "descriptive benchmark-price analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not equal clinical performance, equivalent agent task cost, total service cost, or future price trend."
+    },
+    {
+      "id": "C102",
+      "type": "observation",
+      "text": "The Oregon randomized insurance expansion study reported increased service use, reduced financial strain and lower depression rates but no significant improvement in its measured physical health outcomes over two years.",
+      "sources": [
+        "E270"
+      ],
+      "locator": "Indexed primary or official record; review 19",
+      "setting": "Low-income uninsured adults in Oregon, historical lottery",
+      "comparator": "Control",
+      "outcome": "Use, financial and health outcomes",
+      "design": "randomized insurance experiment",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an AI study; no general inference about contemporary access expansions or long-term effects."
+    },
+    {
+      "id": "C103",
+      "type": "observation",
+      "text": "WHO strategic purchasing guidance links purchasing decisions to population health needs and provider performance.",
+      "sources": [
+        "E272",
+        "E273"
+      ],
+      "locator": "Indexed primary or official record; review 19",
+      "setting": "Health financing systems",
+      "comparator": "Not applicable",
+      "outcome": "Purchasing framework",
+      "design": "official methods guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Policy and institutional context determine applicability; not evidence for a specific AI payment model."
     }
   ]
 }

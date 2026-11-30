@@ -1,0 +1,161 @@
+{
+  "status": "invented inputs; no clinical authorization or empirical estimate",
+  "scenarios": [
+    {
+      "name": "ordinary_capacity",
+      "fixed": 0,
+      "availability": 400000,
+      "perStart": 0,
+      "perHuman": 70,
+      "slots": 6000,
+      "groups": [
+        {
+          "name": "A",
+          "n": 6000,
+          "uptake": 0,
+          "completion": 0,
+          "digitalFee": 0,
+          "humanFee": 10
+        },
+        {
+          "name": "B",
+          "n": 4000,
+          "uptake": 0,
+          "completion": 0,
+          "digitalFee": 0,
+          "humanFee": 10
+        }
+      ]
+    },
+    {
+      "name": "low_cost_unequal_access",
+      "fixed": 80000,
+      "availability": 400000,
+      "perStart": 5,
+      "perHuman": 70,
+      "slots": 6000,
+      "groups": [
+        {
+          "name": "A",
+          "n": 6000,
+          "uptake": 0.8,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 10
+        },
+        {
+          "name": "B",
+          "n": 4000,
+          "uptake": 0.3,
+          "completion": 0.6,
+          "digitalFee": 0,
+          "humanFee": 10
+        }
+      ]
+    },
+    {
+      "name": "supported_access",
+      "fixed": 140000,
+      "availability": 400000,
+      "perStart": 8,
+      "perHuman": 70,
+      "slots": 6000,
+      "groups": [
+        {
+          "name": "A",
+          "n": 6000,
+          "uptake": 0.8,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 0
+        },
+        {
+          "name": "B",
+          "n": 4000,
+          "uptake": 0.7,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 0
+        }
+      ]
+    },
+    {
+      "name": "supported_with_capacity",
+      "fixed": 140000,
+      "availability": 500000,
+      "perStart": 8,
+      "perHuman": 70,
+      "slots": 8000,
+      "groups": [
+        {
+          "name": "A",
+          "n": 6000,
+          "uptake": 0.8,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 0
+        },
+        {
+          "name": "B",
+          "n": 4000,
+          "uptake": 0.7,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 0
+        }
+      ]
+    },
+    {
+      "name": "high_review_cost",
+      "fixed": 140000,
+      "availability": 400000,
+      "perStart": 35,
+      "perHuman": 70,
+      "slots": 6000,
+      "groups": [
+        {
+          "name": "A",
+          "n": 6000,
+          "uptake": 0.8,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 0
+        },
+        {
+          "name": "B",
+          "n": 4000,
+          "uptake": 0.7,
+          "completion": 0.75,
+          "digitalFee": 0,
+          "humanFee": 0
+        }
+      ]
+    },
+    {
+      "name": "ordinary_expansion",
+      "fixed": 0,
+      "availability": 650000,
+      "perStart": 0,
+      "perHuman": 70,
+      "slots": 10000,
+      "groups": [
+        {
+          "name": "A",
+          "n": 6000,
+          "uptake": 0,
+          "completion": 0,
+          "digitalFee": 0,
+          "humanFee": 0
+        },
+        {
+          "name": "B",
+          "n": 4000,
+          "uptake": 0,
+          "completion": 0,
+          "digitalFee": 0,
+          "humanFee": 0
+        }
+      ]
+    }
+  ]
+}

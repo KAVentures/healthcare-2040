@@ -71,3 +71,7 @@ Later phases: move toward pathway-level financing and adaptable platforms that p
 - [Procurement guide](../deployment/PROCUREMENT.md)
 
 The model is deliberately illustrative; local parameter extraction, validation, independent appraisal and legal review are still required.
+
+## Abundant intelligence extension
+
+See [universal access and payment design](../abundant-intelligence/README.md), [economic review 19](../../research/evidence-reviews/2026-abundant-intelligence-economics.md), WP012–WP013 and the [synthetic financing model](../../research/simulations/abundant-access/README.md). CHEERS-AI E268 complements CHEERS 2022. Full implementation and operational costs should be measured; the new economic reviews do not establish aggregate national savings.

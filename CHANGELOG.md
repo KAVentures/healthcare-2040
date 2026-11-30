@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.8 — 2026-11-30
+
+Added economic review 19, E265–E273, C098–C103, universal-access, payment, workforce, infrastructure and roadmap dossiers, productivity-dividend worksheet, WP012–WP013, H34–H37, comparative protocol, six synthetic access-financing scenarios and 81 sensitivity cases, Python definitions and tests. Updated all three books and structural audit. E265 abstract opened; other sources indexed; independent appraisal, empirical calibration and Python execution pending. No clinical authorization, national savings or workforce forecast claimed.
+
 ## Research increment 0.2-draft.7 — 2026-11-30
 
 Added clinical-agent review 18, E248–E264, C090–C097, reference architecture, evaluation and execution contracts, comparative protocol, H31–H33, WP011, 54 synthetic verification cases, isolated stateful administrative-marker fixture, and updates to three manuscripts and structural register audit. Final Science abstract checked; other records mainly indexed; some full-text access blocked. Preprints explicitly marked. No Python execution, independent appraisal or clinical authorization.

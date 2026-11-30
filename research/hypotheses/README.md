@@ -57,3 +57,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 **H32: Verification frontier.** A reviewer may improve weaker generators while degrading stronger ones if induced errors outweigh corrections. Test conditional transitions by severity and version; WP011 is conditional arithmetic, not empirical proof.
 
 **H33: Verified execution.** Independent postcondition checks and accountable recovery may reduce silent incomplete actions and duplicate work compared with output-only scoring. Test actual state, cost, receiving capacity and clinical outcomes. See [review 18](../evidence-reviews/2026-clinical-agents.md) and [protocol](../protocols/clinical-agent-architectures.md).
+
+
+**H34–H37: Abundant intelligence and societal value.** Test meaningful access under complementary receiving capacity and financing; payment designs that protect appropriate completion; explicit time allocation and avoidance of double counting; and portable shared services for smaller providers. These are untested empirical hypotheses, not forecasts. See [protocol](../protocols/abundant-intelligence.md) and WP012–WP013.
