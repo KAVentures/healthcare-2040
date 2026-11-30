@@ -383,9 +383,12 @@
         "C190",
         "C191",
         "C192",
-        "C193"
+        "C193",
+        "C194",
+        "C195",
+        "C196"
       ],
-      "qualification": "Seasonal forecasting evaluations, a preprint, methods and descriptive guidance are not causal evidence of patient outcomes. WP038 synthetic models use generic counts; no real disease forecast, action threshold or staffing advice.",
+      "qualification": "Seasonal forecasting evaluations, a preprint, methods and descriptive guidance are not causal evidence of patient outcomes. WP038 synthetic models use generic counts; no real disease forecast, action threshold or staffing advice. New surveillance ethics and causal evaluation guidance is methodological or normative, not empirical evidence of AI benefit.",
       "review_status": "pending"
     }
   ]

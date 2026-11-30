@@ -1876,3 +1876,26 @@ Indexed official guidance excerpt on limitations of estimating numbers ill. Inde
 Retrospective evaluation of trained and untrained probabilistic influenza hospital admission ensembles, US 2022–2025 (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13091824/
 
 Indexed primary article excerpt; overlapping forecast submissions with CDC seasonal evaluations; no independent intervention effect. Independent appraisal pending.
+
+
+### Representative observation and intervention evaluation — 2026-11-30
+
+## E373
+CDC. Updated Guidelines for Evaluating Public Health Surveillance Systems (2001). https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm
+
+Official HTML opened, summary and evaluation attributes. Historical US guidance, not an AI intervention study.
+
+## E374
+WHO. Ethics in public health surveillance (2024). https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance
+
+Official HTML opened; community participation, harms, data sharing and oversight. Guidance, not clinical or causal evidence.
+
+## E375
+Bernal, Cummins and Gasparrini. Interrupted time series regression for the evaluation of public health interventions: a tutorial (2017). https://doi.org/10.1093/ije/dyw098
+
+Indexed primary article excerpt; direct PMC access blocked. Methods orientation, not evidence for a specific AI programme.
+
+## E376
+Bernal, Cummins and Gasparrini. The use of controls in interrupted time series studies of public health interventions (2018). https://doi.org/10.1093/ije/dyy135
+
+Indexed primary article excerpt; publisher direct retrieval failed. Design guidance, not assurance that controls eliminate confounding.

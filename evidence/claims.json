@@ -3115,6 +3115,55 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not a quantitative incidence estimate or an individual inference."
+    },
+    {
+      "id": "C194",
+      "type": "observation",
+      "text": "CDC surveillance evaluation guidance identifies representativeness, timeliness, data quality, sensitivity and other attributes as distinct considerations and notes possible tradeoffs among attributes.",
+      "sources": [
+        "E373"
+      ],
+      "locator": "Official HTML, introduction and Task D",
+      "setting": "Surveillance system evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Guidance on system attributes",
+      "design": "official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Historical guidance; not evidence that a specific AI service improves health."
+    },
+    {
+      "id": "C195",
+      "type": "observation",
+      "text": "WHO surveillance ethics guidance emphasizes community engagement, oversight of harms and appropriate limitations on secondary data use.",
+      "sources": [
+        "E374"
+      ],
+      "locator": "Official HTML, community engagement, harms, sharing and oversight",
+      "setting": "Public-health surveillance ethics",
+      "comparator": "Not applicable",
+      "outcome": "Governance considerations",
+      "design": "official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Normative guidance; local legal requirements and actual effects need separate review."
+    },
+    {
+      "id": "C196",
+      "type": "observation",
+      "text": "Interrupted time-series methodology addresses population-level interventions introduced at defined times; model specification and time-varying confounding can threaten validity, and a suitable comparison series may help address concurrent events.",
+      "sources": [
+        "E375",
+        "E376"
+      ],
+      "locator": "Indexed primary article excerpts; direct full retrieval limited",
+      "setting": "Population-level intervention evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Study-design validity",
+      "design": "methodological articles",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a guarantee of causal identification; no effect estimate or AI evaluation."
     }
   ]
 }
