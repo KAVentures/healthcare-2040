@@ -32,3 +32,8 @@ Tests and execution validation are pending. Manual review remains essential.
 ## Correction impact prototype
 
 The [read-only dependency graph](impact/README.md) traverses the canonical source, claim, recommendation and theme links to identify registered review candidates. It does not decide whether a record is incorrect or change a clinical workflow. The snapshot reports registered coverage gaps and is not independent appraisal.
+
+
+## Release freshness
+
+Use the [reproducible release audit](../audit/README.md) for stale snapshot checks, review assignments and reviewer packets. It does not update scientific status or authorize care.

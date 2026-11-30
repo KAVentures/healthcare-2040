@@ -1,0 +1,13 @@
+# Targeted citation recheck: cross-setting and regional transition anchors
+
+30 November 2026. Issue #1 and #25. This is AI-assisted limited rechecking of registered citations, not independent review, systematic searching or full-text appraisal. Searches used indexed PubMed results for the following exact search strings (no date filters): `site:pubmed.ncbi.nlm.nih.gov single entry intake system access outpatient visits specialist physicians systematic review 33863800`; `site:pubmed.ncbi.nlm.nih.gov 42579955 hospital planning reforms access costs efficiency quality care`; `site:pubmed.ncbi.nlm.nih.gov 37126338 TARGET READ randomized clinical trial`; `site:pubmed.ncbi.nlm.nih.gov 38032642 transitional care interventions hospital community network meta analysis`; `site:pubmed.ncbi.nlm.nih.gov 38147502 patient family centred care transition interventions`. Include only matches to the specified PMID; other returned studies not screened or counted. No PDFs or full texts examined.
+
+| Source | Rechecked observation | Remaining work |
+|---|---|---|
+| [E328](https://pubmed.ncbi.nlm.nih.gov/38032642/) | Indexed abstract confirms network meta-analysis of hospital-to-community interventions with low/medium complexity associated with reduced utilization | Verify exact endpoint-specific estimates, 126 trial count and participant denominator against full text |
+| [E329](https://pubmed.ncbi.nlm.nih.gov/38147502/) | Indexed abstract confirms patient/family-centred transition intervention review and favorable readmission findings for some component subgroups | Recheck overall IRR and heterogeneity separately; do not substitute subgroup estimate |
+| [E330](https://pubmed.ncbi.nlm.nih.gov/37126338/) | Indexed abstract conclusion confirms no significant reduction in composite unplanned readmission/death at 30 days in TARGET-READ | Verify exact sample, sites, effect estimate and trial methods |
+| [PMID 33863800](https://pubmed.ncbi.nlm.nih.gov/33863800/) | Indexed abstract confirms the single-entry review endpoint is referral to first specialist or allied health assessment | Verify results and study designs; not time to treatment |
+| [PMID 42579955](https://pubmed.ncbi.nlm.nih.gov/42579955/) | Indexed abstract confirms identity and objective of hospital planning reform review | Verify numerical length-of-stay estimate and direction/magnitude of travel effects before relying on them |
+
+The positive pooled findings and null randomized result are compatible with differing interventions and populations. None demonstrates frontier AI effectiveness. No certainty grade or claim status promoted. Preserve exact prior wording pending qualified source appraisal; the publication candidate should not use unverified numerical details as definitive evidence.

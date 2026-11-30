@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — living evidence and review preparation — 2026-11-30
+
+Addresses issues #25 and #26, supports #1. Refreshed audit and dependency snapshots, assigned all 168 claims to five packages, generated claim-level packets, added deterministic freshness and negative-case checks (716 executed assertions), external review protocol, correction policy, release checklist and five limited indexed citation rechecks. No source or claim promoted; independent review, full primary extraction and Node filesystem wrapper execution pending.
+
 ## Research increment — regional service networks — 2026-11-30
 
 Added WP026, H65–H67, regional operating design, comparative protocol, 6 new evidence anchors and five claims, all three manuscript updates and an exact synthetic flow laboratory. 486 sensitivity configurations and 14 principal cases; 1500 group records and 2000 site records. Executed 487 verification assertions plus internal conservation/cut checks. Independent appraisal, calibration, Node CLI reproduction and audit snapshot refresh pending. No clinical allocation or forecast.

@@ -1,0 +1,19 @@
+# Release checklist
+
+Status: working draft. No final publication or independent review completed.
+
+| Gate | Required evidence | Current status |
+|---|---|---|
+| Canonical register integrity | Reproducible structural validation; no stale generated outputs | Structural generator and executed function checks available; independent reproduction pending |
+| Primary evidence | Exact locators, extraction and contrary evidence | Selected rechecks; full appraisal pending |
+| Review coverage | Every claim assigned, reviewer scope and completed appraisals | Assignments prepared; reviewers not recruited |
+| Scientific certainty | Outcome-specific appraisal and applicability | Not established by structural checks |
+| Mathematical research | Independent proof review, executable model and replication | Independent review pending |
+| Editorial consistency | Material claims and qualifications matched across editions | Passage-level review pending |
+| Country context | Local qualified legal, institutional and clinical review | Pending |
+| Patient and workforce participation | Comprehension, accessibility and relevance testing | Pending |
+| Provenance | Version, authorship, AI use, funding/conflicts and consent | Final record pending |
+| Correction readiness | Public policy and accountable editorial owner | Proposed policy; operational arrangements pending |
+| Distribution | Accessible export, stable links and editorial approval | Pending |
+
+Before a candidate is promoted, resolve material blockers, document noncritical limitations and preserve negative findings. A passing generator does not validate scientific claims or authorize clinical deployment. The owner must explicitly approve the release and publish the exact revision and unresolved limitations.

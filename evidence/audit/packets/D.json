@@ -1,0 +1,831 @@
+{
+  "package": "D",
+  "title": "Institutions, jurisdiction and infrastructure",
+  "owners": "Local health-system experts, legal/regulatory experts and informatics reviewers",
+  "deliverable": "Verify dates, exact scope, primary legal sources where applicable, policy versus enacted obligations, local responsibilities, procurement and institutional feasibility. Do not treat readiness surveys as clinical outcomes.",
+  "notice": "Proposed work; not independent review or a completed extraction.",
+  "claims": [
+    {
+      "claim": "C015",
+      "priority": "standard",
+      "proposition": "The Commission describes EHDS first priority data category exchange in March 2029 and second category exchange in March 2031.",
+      "design": "official policy",
+      "setting": "EU",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Official implementation timeline; verify legal scope and amendments.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E047",
+          "locator": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C016",
+      "priority": "standard",
+      "proposition": "E-hälsomyndigheten describes national infrastructure development including a patient-data index and national care brokerage support.",
+      "design": "official policy",
+      "setting": "Sweden",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Assignment descriptions, not evidence of full deployment or effectiveness.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E049",
+          "locator": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etableringen-av-en-nationell-digital-infrastruktur-i-halso--och-sjukvarden/"
+        },
+        {
+          "id": "E050",
+          "locator": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/utveckla-arbetet-med-nationell-vardformedling/"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C017",
+      "priority": "standard",
+      "proposition": "NHS England announced technology modernization priorities including AI-assisted navigation and notetaking, supported by a broad three-year £10bn technology allocation.",
+      "design": "official policy",
+      "setting": "England",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Programme statement; not AI-only funding or realized savings.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E052",
+          "locator": "https://www.england.nhs.uk/2026/07/nhs-accelerates-artificial-intelligence-rollout-to-cut-waiting-times-and-improve-care-for-millions/"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C018",
+      "priority": "standard",
+      "proposition": "CMS-0057-F establishes defined interoperability and prior authorization requirements for specified impacted payers.",
+      "design": "official policy",
+      "setting": "United States",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Scope-specific rule; check exact timing and applicability.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E054",
+          "locator": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f"
+        },
+        {
+          "id": "E076",
+          "locator": "https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/federal-interoperability"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C019",
+      "priority": "standard",
+      "proposition": "Germany's ministry describes ePA for all and opt-out participation.",
+      "design": "official policy",
+      "setting": "Germany",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Official information, not evidence of clinical effectiveness.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E056",
+          "locator": "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C020",
+      "priority": "standard",
+      "proposition": "Singapore's MOH describes HIA contribution obligations for specified licensed providers and pharmacies.",
+      "design": "official policy",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Check commencement and transition details.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E057",
+          "locator": "https://www.moh.gov.sg/others/health-regulation/health-information-protection/"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C021",
+      "priority": "standard",
+      "proposition": "Japan's Healthcare DX dashboard tracks electronic records, prescriptions, eligibility and information sharing measures.",
+      "design": "official policy",
+      "setting": "Japan",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Dashboard update 30 September 2026; no inference of outcome benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E059",
+          "locator": "https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C022",
+      "priority": "standard",
+      "proposition": "India's Ministry of Health reports launching SAHI and BODH on 17 February 2026.",
+      "design": "official policy",
+      "setting": "India",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Launch announcement, not evidence of local clinical reliability.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E060",
+          "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C023",
+      "priority": "standard",
+      "proposition": "WHO DIIG provides a process for needs-based, costed digital-health implementation planning.",
+      "design": "official policy",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "existing_locator": "Official indexed source summary; see review 04",
+      "existing_limitations": "Guidance, not intervention efficacy evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E062",
+          "locator": "https://www.who.int/publications-detail-redirect/9789240010567"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C028",
+      "priority": "standard",
+      "proposition": "FDA published final guidance in August 2025 concerning predetermined change control plans for AI-enabled device software functions.",
+      "design": "official policy",
+      "setting": "US medical-device framework",
+      "comparator": "Not applicable",
+      "outcome": "Regulatory guidance",
+      "existing_locator": "Primary abstract or indexed official guidance; review 05",
+      "existing_limitations": "Scope-specific; not permission for arbitrary upgrades or use outside applicable rules.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E099",
+          "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C065",
+      "priority": "standard",
+      "proposition": "WHO Europe announced on 29 October 2026 that all 53 member states adopted a regional roadmap for AI in health covering 2026–2033.",
+      "design": "official announcement",
+      "setting": "WHO European Region",
+      "comparator": "Not applicable",
+      "outcome": "Policy adoption",
+      "existing_locator": "Opened official source; review 13",
+      "existing_limitations": "Same roadmap; not clinical outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E207",
+          "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care"
+        },
+        {
+          "id": "E208",
+          "locator": "https://www.who.int/europe/news-room/events/item/2026/11/27/default-calendar/introducing-roadmap-for-action-on-ai-in-health-in-the-who-european-region-2026-2033"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C066",
+      "priority": "standard",
+      "proposition": "The 2026 OECD/European Commission chapter reports that five of 24 surveyed EU/EEA countries had a dedicated health-AI strategy, seven an approach to adapting HTA, two AI-specific procurement guidance, and five an approach to health-AI regulatory sandboxes.",
+      "design": "official survey synthesis",
+      "setting": "24 surveyed EU/EEA countries",
+      "comparator": "Not applicable",
+      "outcome": "Reported national readiness arrangements",
+      "existing_locator": "Opened official source; review 13",
+      "existing_limitations": "Survey and definitions; not measured implementation or clinical outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E206",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C067",
+      "priority": "standard",
+      "proposition": "OECD reported 3.19 per 1,000 EU health-sector competition notices explicitly mentioning AI in 2025 and 3.41 per 1,000 during 1 January–15 October 2026.",
+      "design": "official administrative analysis",
+      "setting": "EU major procurement notices",
+      "comparator": "Descriptive",
+      "outcome": "AI visibility in competition notices",
+      "existing_locator": "Opened official source; review 13",
+      "existing_limitations": "Not actual adoption or expenditure; explicitly named AI only; incomplete 2026 period.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E206",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C068",
+      "priority": "standard",
+      "proposition": "The OECD/WHO TArGET Health governance discussion tool was piloted in a Ghana workshop in May 2026; the authors state the workshop did not formally validate the tool.",
+      "design": "official methods resource",
+      "setting": "Facilitated emerging-technology governance workshop",
+      "comparator": "Not applicable",
+      "outcome": "Development and pilot usability feedback",
+      "existing_locator": "Opened official source; review 13",
+      "existing_limitations": "Pilot concerned genetic biocontrol, not healthcare AI outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E210",
+          "locator": "https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health"
+        }
+      ],
+      "themes": [],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C072",
+      "priority": "standard",
+      "proposition": "Socialstyrelsen describes amendments effective 1 July 2026 clarifying region–municipality cooperation, primary-care responsibilities and access when needed to physician and nurse medical assessment around the clock in municipal healthcare.",
+      "design": "official legal guidance",
+      "setting": "Sweden, 2026",
+      "comparator": "Not applicable",
+      "outcome": "Official explanation of statutory amendments",
+      "existing_locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "existing_limitations": "Specific legal application requires primary legislation and local review; no AI delegation authority implied.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E218",
+          "locator": "https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C073",
+      "priority": "standard",
+      "proposition": "Socialstyrelsen published a 2026 report on projected primary-care staffing benchmarks through 2040 under current work patterns.",
+      "design": "official projection context",
+      "setting": "Sweden, primary care",
+      "comparator": "Not applicable",
+      "outcome": "Workforce planning",
+      "existing_locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "existing_limitations": "No specific staffing numbers extracted; not an AI-adjusted forecast or fixed staffing requirement.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E219",
+          "locator": "https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C075",
+      "priority": "standard",
+      "proposition": "England's 10 Year Health Plan prioritizes shifts from hospital to community, analogue to digital, and sickness to prevention; the 2026 neighbourhood framework further describes planned community service changes.",
+      "design": "official policy",
+      "setting": "England",
+      "comparator": "Not applicable",
+      "outcome": "Policy priorities",
+      "existing_locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "existing_limitations": "Planned changes rather than measured effects; not UK-wide.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E222",
+          "locator": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary"
+        },
+        {
+          "id": "E223",
+          "locator": "https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C076",
+      "priority": "standard",
+      "proposition": "CMS released a proposed rule in April 2026 addressing interoperability and prior authorization for drugs, extending beyond the non-drug focus of the 2024 final rule.",
+      "design": "official proposal",
+      "setting": "United States, specified proposed scope",
+      "comparator": "Existing final rule",
+      "outcome": "Proposed regulatory change",
+      "existing_locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "existing_limitations": "Do not treat as enacted; check current final rule, covered payer and service, and legal requirements.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E224",
+          "locator": "https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C104",
+      "priority": "standard",
+      "proposition": "OECD strategic foresight guidance describes backcasting from a desired future and stress-testing policies across multiple scenarios.",
+      "design": "official methodological guidance",
+      "setting": "Public policy planning",
+      "comparator": "Not applicable",
+      "outcome": "Planning methodology",
+      "existing_locator": "Official indexed source overview; 2026-11-30",
+      "existing_limitations": "No evidence that a specific healthcare transformation will succeed.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E274",
+          "locator": "https://doi.org/10.1787/bcdd9304-en"
+        },
+        {
+          "id": "E275",
+          "locator": "https://www.oecd.org/en/about/programmes/strategic-foresight.html"
+        },
+        {
+          "id": "E276",
+          "locator": "https://www.undp.org/future-development/publications/undps-foresight-strategic-planning-toolkit"
+        }
+      ],
+      "themes": [
+        "T09"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C105",
+      "priority": "standard",
+      "proposition": "The World Health Assembly adopted WHO's Framework on Integrated People-Centred Health Services in May 2016.",
+      "design": "official policy",
+      "setting": "Global health policy",
+      "comparator": "Not applicable",
+      "outcome": "Policy framework adoption",
+      "existing_locator": "Official indexed source overview; 2026-11-30",
+      "existing_limitations": "Same underlying framework; implementation and effects differ locally.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E277",
+          "locator": "https://www.who.int/health-topics/integrated-people-centered-care"
+        },
+        {
+          "id": "E278",
+          "locator": "https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services"
+        }
+      ],
+      "themes": [
+        "T06"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C106",
+      "priority": "standard",
+      "proposition": "The National Academies' 2021 Future of Nursing report considers workforce, education, technology and equity together.",
+      "design": "expert consensus report",
+      "setting": "US nursing and health policy",
+      "comparator": "Not applicable",
+      "outcome": "Consensus recommendations",
+      "existing_locator": "Official indexed source overview; 2026-11-30",
+      "existing_limitations": "Not an estimate of AI substitution or global staffing requirements.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E279",
+          "locator": "https://doi.org/10.17226/25982"
+        }
+      ],
+      "themes": [
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C112",
+      "priority": "standard",
+      "proposition": "The FDA's August 2025 final PCCP guidance describes planned device modifications, validation and implementation methodology and impact assessment, reviewed within applicable marketing submissions.",
+      "design": "official guidance",
+      "setting": "US AI-enabled device submission pathways",
+      "comparator": "Not applicable",
+      "outcome": "Change control guidance",
+      "existing_locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "existing_limitations": "Not authorization of arbitrary model changes or clinical workflows; confirm applicability.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E288",
+          "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+        }
+      ],
+      "themes": [
+        "T05"
+      ],
+      "recommendations": [
+        "R009"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C114",
+      "priority": "first-pass",
+      "proposition": "Among 24 surveyed EU/EEA countries, the OECD's November 2026 report describes five with a dedicated health-AI strategy, seven with a national approach to AI health technology assessment, two with AI-specific procurement guidance and five with a national approach to a health-AI regulatory sandbox.",
+      "design": "official descriptive synthesis",
+      "setting": "24 EU/EEA countries in OECD survey",
+      "comparator": "Not applicable",
+      "outcome": "Reported national readiness approaches",
+      "existing_locator": "Official HTML chapter, Box 1.4 and section 1.6.4; accessed 2026-11-30",
+      "existing_limitations": "Self-reported/compiled policy status, not effective implementation, clinical performance or comprehensive country ranking; draws on the same OECD survey as E004.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E291",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [
+        "R007",
+        "R009",
+        "R012"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C115",
+      "priority": "first-pass",
+      "proposition": "The same report describes seven of 24 surveyed EU/EEA countries with a national approach to health workforce AI competency or awareness and ten reporting partial steps.",
+      "design": "official descriptive synthesis",
+      "setting": "24 EU/EEA countries in OECD survey",
+      "comparator": "Not applicable",
+      "outcome": "Reported national workforce preparation",
+      "existing_locator": "Official HTML chapter, Box 1.4 and section 1.6.4; accessed 2026-11-30",
+      "existing_limitations": "No direct competency assessment or estimate of training effectiveness; same underlying survey as C114.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E291",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C118",
+      "priority": "standard",
+      "proposition": "OECD Health at a Glance 2025 country notes report hospital bed counts per 1,000 inhabitants of 7.7 in Germany, 12.5 in Japan and 1.9 in Sweden, compared with an OECD average of 4.2.",
+      "design": "official descriptive source or guidance",
+      "setting": "OECD country comparison; 2023 or nearest applicable year",
+      "comparator": "Not applicable",
+      "outcome": "National hospital bed density",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "Not directly comparable with available staffed acute beds, service quality, occupancy or a local marginal capacity estimate. Check exact indicator year and definitions.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E071",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/sweden_e51ede07-en.html"
+        },
+        {
+          "id": "E072",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/germany_99d672fb-en.html"
+        },
+        {
+          "id": "E073",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/japan_319bfc39-en.html"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C119",
+      "priority": "standard",
+      "proposition": "The German health ministry's FAQ reports Bundestag passage of emergency-care reform on 15 October 2026 and describes plans for closer ambulatory, hospital and emergency-service coordination.",
+      "design": "official descriptive source or guidance",
+      "setting": "Germany",
+      "comparator": "Not applicable",
+      "outcome": "Legislative and policy status",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "Passage by Bundestag is not verification of commencement of each obligation, local implementation or clinical outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E293",
+          "locator": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/notfallreform/faq-notfallreform"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C120",
+      "priority": "standard",
+      "proposition": "The German health ministry describes statutory ambulatory physician remuneration using the EBM and morbidity-related overall remuneration negotiated between insurers and physician associations.",
+      "design": "official descriptive source or guidance",
+      "setting": "German statutory ambulatory care",
+      "comparator": "Not applicable",
+      "outcome": "Payment mechanism",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "Not the complete remuneration system, all services or an AI-specific reimbursement entitlement.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E294",
+          "locator": "https://www.bundesgesundheitsministerium.de/aerztliche-verguetung/seite"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C121",
+      "priority": "standard",
+      "proposition": "Singapore's Healthier SG white paper describes family-doctor enrolment and an annual service fee for participating private family doctors; a later ministry statement describes a Health Plan AI beta on HealthHub from 27 July 2026 to 27 January 2027.",
+      "design": "official descriptive source or guidance",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Programme design and reported beta period",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "No clinical outcome or safety effect of the beta established; verify actual current participation, eligibility, scope and payments locally.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E295",
+          "locator": "https://www.moh.gov.sg/newsroom/white-paper-on-healthier-sg/"
+        },
+        {
+          "id": "E296",
+          "locator": "https://www.moh.gov.sg/newsroom/national-health-surveys-show-singaporeans-are-embracing-healthier-lifestyles--with-a-need-to-improve-our-diet-quality-/"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C122",
+      "priority": "standard",
+      "proposition": "Singapore's Ministry of Health announced up to S$45 million over four years for its NEHR Connect Grant, with rollout from July 2026.",
+      "design": "official descriptive source or guidance",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Announced infrastructure funding",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "Upper announced allocation, not money already paid, full programme cost or benefit estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E297",
+          "locator": "https://www.moh.gov.sg/newsroom/enhancing-quality-and-coordination-of-care/"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C123",
+      "priority": "standard",
+      "proposition": "India's Press Information Bureau reported over 97.61 crore ABHA IDs and over 119.95 crore linked health records as of 17 September 2026.",
+      "design": "official descriptive source or guidance",
+      "setting": "India, administrative digital-health reporting",
+      "comparator": "Not applicable",
+      "outcome": "Account and linked-record counts",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "Over 976.1 million IDs and 1.1995 billion records; record count is not people, active use, completeness, access to care or clinical outcome.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E299",
+          "locator": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160081&id=160081&lang=3&reg=3"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C124",
+      "priority": "standard",
+      "proposition": "WHO provides a stepwise policy implementation guide for integrating community health workers into health systems.",
+      "design": "official descriptive source or guidance",
+      "setting": "National and subnational health systems",
+      "comparator": "Not applicable",
+      "outcome": "Implementation guidance",
+      "existing_locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "existing_limitations": "Not a comparative evaluation of AI-assisted community health work.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E300",
+          "locator": "https://www.who.int/publications/i/item/9789240110298"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C158",
+      "priority": "standard",
+      "proposition": "A 2026 systematic review of telemedicine in primary health care included 22 heterogeneous studies and described acceptability alongside technical, workload and digital-equity concerns.",
+      "design": "systematic review",
+      "setting": "Universal health system primary care studies",
+      "comparator": "Study-specific alternatives",
+      "outcome": "Implementation and outcomes",
+      "existing_locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "existing_limitations": "Indexed abstract; intervention-specific evidence and independent appraisal needed.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E326",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42201879/"
+        }
+      ],
+      "themes": [
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C167",
+      "priority": "standard",
+      "proposition": "OECD's Europe 2026 digital implementation chapter reports higher chronic-condition prevalence with low versus tertiary education in 2024, alongside lower recent EHR uptake among people with low education.",
+      "design": "official descriptive report",
+      "setting": "EU population; EHR uptake ages 16–74",
+      "comparator": "Education groups",
+      "outcome": "Chronic conditions and EHR uptake",
+      "existing_locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "existing_limitations": "Distinct denominators; cannot infer individual causation or AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E206",
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+        }
+      ],
+      "themes": [
+        "T12"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    }
+  ]
+}

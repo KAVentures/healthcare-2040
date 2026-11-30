@@ -37,3 +37,8 @@ No identifiable patient information belongs in this repository.
 ## Complete review assignment for version 0.3-draft
 
 See [review assignments](REVIEW_ASSIGNMENTS.md) and [machine-readable index](REVIEW_ASSIGNMENTS.json). All 115 claims are assigned exactly once to a primary package; this is work planning only, not independent review or confirmation of manuscript coverage. The [targeted anchor recheck](../../research/evidence-reviews/2026-publication-anchor-recheck.md) records successful and blocked retrievals. Previously registered limitations remain in force.
+
+
+## Superseding complete allocation
+
+The previous 115-claim count is historical. The regenerated assignment index now includes 168 claims exactly once; see [review packets](packets/README.md) and [external review protocol](../../blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md). No reviewers recruited or completed appraisal.

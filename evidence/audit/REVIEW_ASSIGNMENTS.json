@@ -976,9 +976,9 @@
       "package": "A",
       "priority": "first-pass",
       "sources": [
+        "E001",
         "E214",
-        "E215",
-        "E001"
+        "E215"
       ],
       "theme_ids": [
         "T02"
@@ -1234,8 +1234,8 @@
       "package": "B",
       "priority": "standard",
       "sources": [
-        "E240",
-        "E239"
+        "E239",
+        "E240"
       ],
       "theme_ids": [
         "T02"
@@ -2289,6 +2289,146 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C159",
+      "package": "B",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E328"
+      ],
+      "theme_ids": [
+        "T11"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C160",
+      "package": "B",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E329"
+      ],
+      "theme_ids": [
+        "T11"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C161",
+      "package": "B",
+      "priority": "first-pass",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E330"
+      ],
+      "theme_ids": [
+        "T11"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C162",
+      "package": "B",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E332"
+      ],
+      "theme_ids": [
+        "T11"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C163",
+      "package": "E",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E333"
+      ],
+      "theme_ids": [
+        "T11"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C164",
+      "package": "B",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E335"
+      ],
+      "theme_ids": [
+        "T12"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C165",
+      "package": "C",
+      "priority": "first-pass",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E336"
+      ],
+      "theme_ids": [
+        "T12"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C166",
+      "package": "B",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E337"
+      ],
+      "theme_ids": [
+        "T12"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C167",
+      "package": "D",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E206"
+      ],
+      "theme_ids": [
+        "T12"
+      ],
+      "recommendations": []
+    },
+    {
+      "claim": "C168",
+      "package": "B",
+      "priority": "standard",
+      "status": "independent review pending",
+      "scope": "Indexed evidence extraction; independent review pending.",
+      "sources": [
+        "E339"
+      ],
+      "theme_ids": [
+        "T12"
+      ],
+      "recommendations": []
     }
   ]
 }

@@ -1,0 +1,505 @@
+{
+  "package": "E",
+  "title": "Learning, programme and publication accountability",
+  "owners": "Independent methods, editorial, research-access and service governance reviewers",
+  "deliverable": "Verify methodological and execution claims, trial-access metrics, audit and feedback, publication context and actual accountability. Confirm every assertion affected by editorial or version changes.",
+  "notice": "Proposed work; not independent review or a completed extraction.",
+  "claims": [
+    {
+      "claim": "C004",
+      "priority": "standard",
+      "proposition": "Deploy interventions in readiness-based phases, increasing task-level autonomy only after appropriate local gates.",
+      "design": "proposed framework",
+      "setting": "Local health system",
+      "comparator": "Calendar-based or product-based rollout",
+      "outcome": "Access, quality, safety, cost, equity",
+      "existing_locator": "Project synthesis; policy context only",
+      "existing_limitations": "Requires local evidence and independent review.",
+      "evidence_status": "discovery",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E004",
+          "locator": "https://doi.org/10.1787/a436e12d-en"
+        },
+        {
+          "id": "E005",
+          "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care"
+        }
+      ],
+      "themes": [
+        "T09"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C051",
+      "priority": "standard",
+      "proposition": "WHO's integrated people-centred services framework and WHO–UNICEF primary health care operational framework provide existing foundations for coordinated longitudinal services.",
+      "design": "official guidance",
+      "setting": "Global health-system design",
+      "comparator": "Not applicable",
+      "outcome": "Policy framework",
+      "existing_locator": "Official summary or indexed primary record; review 11",
+      "existing_limitations": "Not clinical AI efficacy evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E169",
+          "locator": "https://www.who.int/publications/i/item/9789240017832"
+        },
+        {
+          "id": "E171",
+          "locator": "https://www.who.int/health-topics/integrated-people-centered-care"
+        }
+      ],
+      "themes": [
+        "T06"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C087",
+      "priority": "standard",
+      "proposition": "The 2025 Cochrane audit-and-feedback review reported a mean absolute 6.2-percentage-point increase in desired professional practice (95% CI 4.1–8.2; review-rated moderate certainty).",
+      "design": "systematic review of randomized trials",
+      "setting": "Healthcare professional practice",
+      "comparator": "Varied controls",
+      "outcome": "Desired practice",
+      "existing_locator": "Indexed primary record or opened abstract; review 17",
+      "existing_limitations": "Heterogeneous effects; not an AI-specific estimate or patient outcome; certainty not independently assessed here.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E242",
+          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C088",
+      "priority": "standard",
+      "proposition": "The 2024 TrialGPT study reported 42.6% shorter screening time in its user study.",
+      "design": "technical evaluation and user study",
+      "setting": "Clinical-trial matching tasks",
+      "comparator": "Unaided screening",
+      "outcome": "Screening time",
+      "existing_locator": "Indexed primary record or opened abstract; review 17",
+      "existing_limitations": "Not evidence of enrollment, final eligibility or patient benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E243",
+          "locator": "https://doi.org/10.1038/s41467-024-53081-z"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C089",
+      "priority": "standard",
+      "proposition": "A 2026 multicentre retrospective TrialGPT 2.0 evaluation reported at least one clinician-recommended trial in the top ten for approximately 91% of 288 cases and a 55% screening-time reduction.",
+      "design": "retrospective evaluation",
+      "setting": "Retrospective multicentre cases",
+      "comparator": "Study comparator",
+      "outcome": "Retrieval and screening time",
+      "existing_locator": "Indexed primary record or opened abstract; review 17",
+      "existing_limitations": "Indexed abstract only; not prospective recruitment or complete eligibility assessment.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E245",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/43067846/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C095",
+      "priority": "first-pass",
+      "proposition": "HealthAdminBench reports best end-to-end task success of 36.3% among tested configurations in its 135-task simulated administrative benchmark.",
+      "design": "preprint benchmark",
+      "setting": "Simulated EHR, payer and fax workflows",
+      "comparator": "Alternative computer-use configurations",
+      "outcome": "End-to-end task success",
+      "existing_locator": "Indexed primary or institutional records, review 18",
+      "existing_limitations": "Not actual payer decisions, clinical care or permanent capability ceiling.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E260",
+          "locator": "https://arxiv.org/abs/2604.09937"
+        }
+      ],
+      "themes": [
+        "T05"
+      ],
+      "recommendations": [
+        "R009"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C096",
+      "priority": "first-pass",
+      "proposition": "Stanford's account of PhysicianBench reports that 62% of GPT-5.5 and 73% of Claude Opus 4.6 action-execution failures involved recording the intended action in a note without executing it in the EHR.",
+      "design": "institutional report of benchmark",
+      "setting": "Long-horizon EHR benchmark",
+      "comparator": "Specified model configurations",
+      "outcome": "Failure subtype among action-execution failures",
+      "existing_locator": "Indexed primary or institutional records, review 18",
+      "existing_limitations": "Subset denominator; not percentage of all tasks. Primary detailed extraction outstanding.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E258",
+          "locator": "https://arxiv.org/abs/2605.02240"
+        },
+        {
+          "id": "E259",
+          "locator": "https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do"
+        }
+      ],
+      "themes": [
+        "T05"
+      ],
+      "recommendations": [
+        "R009"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C134",
+      "priority": "standard",
+      "proposition": "An October 2026 living rapid review of biomedical evidence synthesis tools reported poor median recall (17%) for search automation, while tools identifying randomized trials had median recall 98% and precision 92%.",
+      "design": "evidence synthesis",
+      "setting": "Heterogeneous evidence synthesis tool evaluations, literature searched through October 2025",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Study retrieval and design identification",
+      "existing_locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "existing_limitations": "Task medians are from different evaluations; no common denominator or current frontier estimate. Direct publisher HTML blocked; indexed abstract only.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E307",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42847473/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C135",
+      "priority": "standard",
+      "proposition": "The same review reported median agreement with human reviewers of 71% for tools assessing risk of bias using Cochrane RoB version 1.",
+      "design": "evidence synthesis",
+      "setting": "Evidence synthesis tool evaluations",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Risk-of-bias assessment agreement",
+      "existing_locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "existing_limitations": "Agreement is not correctness or clinical benefit; other bias tools performed less well. Same review as C134.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E307",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42847473/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C136",
+      "priority": "standard",
+      "proposition": "The 2025 Cochrane audit-and-feedback review included 292 studies with 678 arms and reported a mean absolute increase in desired practice of 6.2 percentage points (95% CI 4.1–8.2; review-rated moderate certainty).",
+      "design": "evidence synthesis",
+      "setting": "Audit and feedback in heterogeneous professional practice settings",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Desired professional practice",
+      "existing_locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "existing_limitations": "Not AI-specific, not a patient health outcome, and variable effects across studies; review-rated certainty not independent project appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E242",
+          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C137",
+      "priority": "standard",
+      "proposition": "A recent implementation-focused learning-health-system review synthesized guidance into six pillars and ten steps for implementation, scale-up and sustainment.",
+      "design": "evidence synthesis",
+      "setting": "Learning health system guidance",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Framework synthesis",
+      "existing_locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "existing_limitations": "Indexed publisher record; no measured effect of following the framework.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E308",
+          "locator": "https://doi.org/10.1186/s13012-025-01482-z"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C138",
+      "priority": "standard",
+      "proposition": "A proposed pragmatic clinical trial prioritization framework considers importance and timeliness, institutional feasibility, and willingness to act on findings.",
+      "design": "methodological framework",
+      "setting": "Health system pragmatic trial participation",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Proposed decision criteria",
+      "existing_locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "existing_limitations": "Conceptual framework, not tested effectiveness or trial authorization.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E309",
+          "locator": "https://doi.org/10.1002/lrh2.70016"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C139",
+      "priority": "standard",
+      "proposition": "AlphaFold 3 authors reported improved predictive accuracy on several molecular interaction benchmark tasks compared with specialized prior tools.",
+      "design": "Computational benchmark",
+      "setting": "Biomolecular structure prediction",
+      "comparator": "Prior task-specific tools",
+      "outcome": "Predictive accuracy",
+      "existing_locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "existing_limitations": "Structural predictions are not experimental confirmation of mechanism, safety, treatment efficacy or drug development productivity.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E310",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38718835/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C140",
+      "priority": "standard",
+      "proposition": "A 71-participant randomized phase 2a trial evaluated the AI-discovered drug candidate rentosertib in idiopathic pulmonary fibrosis; the primary endpoint was the proportion with at least one treatment-emergent adverse event.",
+      "design": "Early phase randomized trial",
+      "setting": "Selected IPF trial population",
+      "comparator": "Placebo and study-specific treatment groups",
+      "outcome": "Treatment-emergent adverse events",
+      "existing_locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "existing_limitations": "Small, short trial; 16 of 71 participants withdrew across groups. No established definitive safety, efficacy, approval or comparative AI discovery success rate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E311",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40461817/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C141",
+      "priority": "standard",
+      "proposition": "The November 2026 OpenScientist paper reports agentic biomedical analyses including evaluation in a hidden survival cohort, external cohort hypothesis checks and comparison with independent human analysis.",
+      "design": "Computational and biomedical research evaluation",
+      "setting": "Selected clinical and biomedical research tasks",
+      "comparator": "Study-specific references, external data and independent analysis",
+      "outcome": "Research output and validation tasks",
+      "existing_locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "existing_limitations": "Not a randomized evaluation of research productivity across institutions or prospective evidence of improved care. Selection, leakage, reproducibility and generalizability require independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E312",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/43039361/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C142",
+      "priority": "standard",
+      "proposition": "The AI Scientist paper reports an automated workflow for generating machine-learning research ideas, executing experiments, analyzing results and preparing manuscripts.",
+      "design": "Computer science research evaluation",
+      "setting": "AI research tasks",
+      "comparator": "Study-specific evaluation designs",
+      "outcome": "Automated research outputs",
+      "existing_locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "existing_limitations": "Not clinical research efficacy, scientific truth, independent replication or evidence of safe autonomous medical discovery.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E313",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41882133/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C143",
+      "priority": "standard",
+      "proposition": "The TARGET reporting guideline calls for explicit target trial specification, mapping to observational data, causal estimands, identifying assumptions, uncertainty and sensitivity analyses.",
+      "design": "Consensus reporting guideline",
+      "setting": "Observational emulation of a target trial",
+      "comparator": "Not applicable",
+      "outcome": "Reporting transparency",
+      "existing_locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "existing_limitations": "Reporting compliance cannot eliminate unmeasured confounding, measurement bias, positivity violations or other identification problems.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E314",
+          "locator": "https://doi.org/10.1136/bmj-2025-087179"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C144",
+      "priority": "standard",
+      "proposition": "A 2026 review of target trial emulation studies reported 134 studies (56.5%) with a prespecified protocol and 127 (53.6%) that did not review existing randomized trials.",
+      "design": "Methodological review",
+      "setting": "Published observational target trial emulations",
+      "comparator": "Not applicable",
+      "outcome": "Reported methodological practices",
+      "existing_locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "existing_limitations": "Review-specific selection and extraction; not a measured error rate for all observational research or AI-generated studies.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E315",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41712213/"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C148",
+      "priority": "standard",
+      "proposition": "A cluster randomized trial involving 66 physicians and 301 patients reported a 13.0 percentage-point adjusted improvement in SEP-1 compliance (95% CI 2.5–23.4) using AI-enabled chart abstraction and targeted feedback.",
+      "design": "cluster randomized trial",
+      "setting": "Two academic emergency departments in one US health system",
+      "comparator": "Study-specific control",
+      "outcome": "Process measure compliance",
+      "existing_locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "existing_limitations": "Not a patient outcome or validation of autonomous sepsis treatment; local metric, clustering and implementation details require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E318",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850785"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C163",
+      "priority": "standard",
+      "proposition": "A systematic review of health-information-technology-based discharge transition interventions identified gaps in available research and called for theory-driven design and evaluation.",
+      "design": "systematic review",
+      "setting": "HIT-supported discharge transitions",
+      "comparator": "Study-specific comparators",
+      "outcome": "Research design and outcomes",
+      "existing_locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "existing_limitations": "No pooled effect extracted; technology-specific findings cannot be transported to a frontier AI-enabled service.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E333",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/35167689/"
+        }
+      ],
+      "themes": [
+        "T11"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    }
+  ]
+}

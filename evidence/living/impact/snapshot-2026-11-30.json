@@ -1,13 +1,13 @@
 {
-  "notice": "Registered graph after primary-care increment; no scientific appraisal. Computed in JavaScript from staged canonical registers.",
+  "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 507,
-    "edges": 404,
-    "sources": 327,
-    "claims": 158,
+    "nodes": 532,
+    "edges": 424,
+    "sources": 340,
+    "claims": 168,
     "recommendations": 12,
-    "themes": 10,
-    "sources_without_registered_dependents": 153,
+    "themes": 12,
+    "sources_without_registered_dependents": 157,
     "claims_without_registered_downstream": 23
   },
   "source_impact": [
@@ -1685,13 +1685,15 @@
     },
     {
       "source": "E206",
-      "claims": 2,
+      "claims": 3,
       "recommendations": 0,
-      "themes": 1,
+      "themes": 2,
       "affected_ids": [
         "C066",
         "C067",
-        "T07"
+        "C167",
+        "T07",
+        "T12"
       ]
     },
     {
@@ -2851,6 +2853,124 @@
         "C156",
         "T02"
       ]
+    },
+    {
+      "source": "E328",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C159",
+        "T11"
+      ]
+    },
+    {
+      "source": "E329",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C160",
+        "T11"
+      ]
+    },
+    {
+      "source": "E330",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C161",
+        "T11"
+      ]
+    },
+    {
+      "source": "E331",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E332",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C162",
+        "T11"
+      ]
+    },
+    {
+      "source": "E333",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C163",
+        "T11"
+      ]
+    },
+    {
+      "source": "E334",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E335",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C164",
+        "T12"
+      ]
+    },
+    {
+      "source": "E336",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C165",
+        "T12"
+      ]
+    },
+    {
+      "source": "E337",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C166",
+        "T12"
+      ]
+    },
+    {
+      "source": "E338",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E339",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C168",
+        "T12"
+      ]
+    },
+    {
+      "source": "E340",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
     }
   ]
 }

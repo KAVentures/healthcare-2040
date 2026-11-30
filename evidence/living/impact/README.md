@@ -29,3 +29,8 @@ Track accountable review, evidence, uncertainty, independent appraisal and actua
 ## Snapshot
 
 [Inventory and source-level impact counts](snapshot-2026-11-30.json) were computed separately in JavaScript from the current canonical register files. They report registered graph structure, not truth or clinical effect. Python code and test definitions were authored; Python execution was not performed in this increment. A fresh run is necessary after registry changes.
+
+
+## Release audit integration
+
+The current inventory and source impacts are generated from live canonical registers by the [release audit](../../audit/README.md). This supersedes the earlier snapshot status; the Python graph implementation remains available. Neither implementation determines factual correctness or actual clinical deployment effects.

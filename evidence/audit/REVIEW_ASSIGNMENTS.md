@@ -1,14 +1,14 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 158 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+30 November 2026. Editorial triage only. 168 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 35 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 34 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 38 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 32 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 19 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 41 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 39 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 33 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 20 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@
 | C066 | D | standard | E206 | T07 | — |
 | C067 | D | standard | E206 | Not mapped | — |
 | C068 | D | standard | E210 | Not mapped | — |
-| C069 | A | first-pass | E214, E215, E001 | T02 | — |
+| C069 | A | first-pass | E001, E214, E215 | T02 | — |
 | C070 | C | standard | E216 | T08 | R006 |
 | C071 | C | standard | E217 | T08 | R006 |
 | C072 | D | standard | E218 | T08 | R006 |
@@ -97,7 +97,7 @@
 | C083 | B | standard | E236 | T02 | R008 |
 | C084 | B | standard | E237 | T02 | R008 |
 | C085 | B | first-pass | E239 | T02 | — |
-| C086 | B | standard | E240, E239 | T02 | — |
+| C086 | B | standard | E239, E240 | T02 | — |
 | C087 | E | standard | E242 | T10 | — |
 | C088 | E | standard | E243 | T10 | — |
 | C089 | E | standard | E245 | T10 | — |
@@ -170,5 +170,15 @@
 | C156 | B | standard | E327 | T02 | — |
 | C157 | B | standard | E325 | T03 | — |
 | C158 | D | standard | E326 | T08 | — |
+| C159 | B | standard | E328 | T11 | — |
+| C160 | B | standard | E329 | T11 | — |
+| C161 | B | first-pass | E330 | T11 | — |
+| C162 | B | standard | E332 | T11 | — |
+| C163 | E | standard | E333 | T11 | — |
+| C164 | B | standard | E335 | T12 | — |
+| C165 | C | first-pass | E336 | T12 | — |
+| C166 | B | standard | E337 | T12 | — |
+| C167 | D | standard | E206 | T12 | — |
+| C168 | B | standard | E339 | T12 | — |
 
-See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify study, proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document corrections and independent appraisal. Assignment is not peer review or endorsement.
+[Review packets](packets/README.md). Assignment is not completed review.

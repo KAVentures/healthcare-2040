@@ -186,3 +186,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-native regional healthcare networks
 
 [Regional programme](implementation/regional-networks-2040/README.md) · [Targeted evidence update](research/evidence-reviews/2026-regional-network-access.md) · [Comparative protocol](research/protocols/regional-network-access.md) · [Regional capacity laboratory](research/simulations/regional-access/README.md) · [WP026](research/working-papers/026-regional-access-cuts.md). Synthetic service mechanism, not allocation guidance or forecasts.
+
+
+## Evidence release infrastructure and external review
+
+[Issue #25](https://github.com/KAVentures/healthcare-2040/issues/25) · [Issue #26](https://github.com/KAVentures/healthcare-2040/issues/26) · [Reproducible release audit](evidence/audit/README.md) · [Five review packets](evidence/audit/packets/README.md) · [External review protocol](blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md) · [Public correction policy](blueprint/editorial/PUBLIC_CORRECTIONS.md) · [Release checklist](blueprint/editorial/RELEASE_CHECKLIST.md). Working draft; no independent approval.

@@ -49,3 +49,8 @@ Every registered claim now has a proposed primary review package in the [complet
 ## 0.3-draft.2 update
 
 The three manuscripts were expanded with the acceleration argument, financing compact, institutional and professional redesign, specialty comparisons and public accountability. The policy case and specialty decision playbook are linked companions. C116–C117 were added after a primary abstract recheck; all 117 claims have primary review assignments, and 24 remain without chapter-theme links. This count supersedes prior snapshots. No independent review, full-text critical appraisal, audience testing or final publication completed.
+
+
+## Evidence release and reviewer preparation update
+
+The prior claim counts above describe earlier revisions. Current structural inventory is 340 sources, 168 claims, 12 recommendations and 12 themes, with 24 unmapped claims. Every claim has a proposed primary review package. [External review protocol](EXTERNAL_REVIEW_PROTOCOL.md), [public corrections](PUBLIC_CORRECTIONS.md), [release checklist](RELEASE_CHECKLIST.md), [review packets](../../evidence/audit/packets/README.md) and [limited anchor recheck](../../research/evidence-reviews/2026-transition-regional-anchor-recheck.md) are ready for review. No external reviewers appointed, independent scientific appraisal completed or final release approved.

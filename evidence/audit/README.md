@@ -17,3 +17,14 @@ See [review queue](REVIEW_QUEUE.md) for substantive verification priorities.
 After the cross-setting transition increment E328–E334, C159–C163 and T11 were added to the live registers. Previously committed review-assignment and dependency snapshots predate those additions; they must not be interpreted as complete coverage of the updated live registers. Independent review remains pending.
 
 The regional network increment added E335, E336, E337, E338, E339, E340, C164, C165, C166, C167, C168 and T12. Dated audit, assignment and dependency snapshots remain stale until independently regenerated; live registers are the source of record.
+
+
+## Reproducible release snapshot generation
+
+The release generator now refreshes structural audit, source-impact inventory, assignment index and five reviewer packets from live canonical registers, replacing the stale snapshots described above. Run from repository root with Node.js:
+
+    node evidence/audit/release-cli.mjs check
+    node evidence/audit/release-cli.mjs verify
+    node evidence/audit/release-cli.mjs generate
+
+The default check is read-only and fails if a generated output differs, including changed claim text in packets. Generate writes only generated artifacts, not canonical sources, claims or assignments; update assignments explicitly before generation when links change. The exact pure functions were executed during preparation (716 structural assertions), including negative cases for stale links and missing assignments. The filesystem CLI and independent reproduction have not been executed. A valid snapshot is not independent appraisal. [Review packets](packets/README.md) · [Appraisal form](APPRAISAL_FORM.md). Current inventory: 340 sources, 168 claims, 12 recommendations, 12 themes. 24 claims lack a theme link and 7 repeated locator groups require editorial review.
