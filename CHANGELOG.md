@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — structured review intake — 2026-11-30
+
+Added a read-only reviewer-record validator and documented intake contract, with 26 executed synthetic assertions. No reviewer identities created or scientific statuses changed. Node filesystem wrapper execution remains pending.
+
 ## Research increment — living evidence and review preparation — 2026-11-30
 
 Addresses issues #25 and #26, supports #1. Refreshed audit and dependency snapshots, assigned all 168 claims to five packages, generated claim-level packets, added deterministic freshness and negative-case checks (716 executed assertions), external review protocol, correction policy, release checklist and five limited indexed citation rechecks. No source or claim promoted; independent review, full primary extraction and Node filesystem wrapper execution pending.

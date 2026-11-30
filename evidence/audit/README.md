@@ -28,3 +28,7 @@ The release generator now refreshes structural audit, source-impact inventory, a
     node evidence/audit/release-cli.mjs generate
 
 The default check is read-only and fails if a generated output differs, including changed claim text in packets. Generate writes only generated artifacts, not canonical sources, claims or assignments; update assignments explicitly before generation when links change. The exact pure functions were executed during preparation (716 structural assertions), including negative cases for stale links and missing assignments. The filesystem CLI and independent reproduction have not been executed. A valid snapshot is not independent appraisal. [Review packets](packets/README.md) · [Appraisal form](APPRAISAL_FORM.md). Current inventory: 340 sources, 168 claims, 12 recommendations, 12 themes. 24 claims lack a theme link and 7 repeated locator groups require editorial review.
+
+## Structured reviewer intake
+
+[Review intake](REVIEW_INTAKE.md) adds a separate read-only validator for a proposed reviewer record, with stale-claim, partial-access and non-promotion checks. It is not a substitute for human appraisal.
