@@ -1,0 +1,77 @@
+{
+  "notice": "Invented binary correctness, no diagnostic or clinical thresholds; missingness independent within groups by assumption.",
+  "groups": [
+    {
+      "id": "A",
+      "weight": 0.65,
+      "baseline": 0.78,
+      "augmented": 0.87,
+      "coverage": 0.9
+    },
+    {
+      "id": "B",
+      "weight": 0.35,
+      "baseline": 0.74,
+      "augmented": 0.84,
+      "coverage": 0.5
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "ordinary_augmented",
+      "coverage_multiplier": 1,
+      "overlap": 0.5,
+      "capacity": 0,
+      "resolution": 0.8
+    },
+    {
+      "id": "high_overlap",
+      "coverage_multiplier": 1,
+      "overlap": 1,
+      "capacity": 0,
+      "resolution": 0.8
+    },
+    {
+      "id": "low_overlap",
+      "coverage_multiplier": 1,
+      "overlap": 0,
+      "capacity": 0,
+      "resolution": 0.8
+    },
+    {
+      "id": "partial_review",
+      "coverage_multiplier": 1,
+      "overlap": 0.5,
+      "capacity": 0.5,
+      "resolution": 0.8
+    },
+    {
+      "id": "ideal_review",
+      "coverage_multiplier": 1,
+      "overlap": 0.5,
+      "capacity": 1,
+      "resolution": 1
+    },
+    {
+      "id": "limited_access",
+      "coverage_multiplier": 0.5,
+      "overlap": 0.5,
+      "capacity": 0,
+      "resolution": 0.8
+    },
+    {
+      "id": "no_access",
+      "coverage_multiplier": 0,
+      "overlap": 0.5,
+      "capacity": 0,
+      "resolution": 0.8
+    },
+    {
+      "id": "weak_review",
+      "coverage_multiplier": 1,
+      "overlap": 0.5,
+      "capacity": 0.5,
+      "resolution": 0.2
+    }
+  ]
+}
