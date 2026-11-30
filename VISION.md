@@ -30,3 +30,8 @@ A rapid decrease in the cost of cognitive work may enable a structural redesign 
 The design target for 2040 is an adaptable learning healthcare system in which tasks are assigned to the resources that can deliver safe, effective, equitable and humane care. Some tasks may become substantially autonomous. Others may remain human-led because of clinical risk, physical requirements or the value of the relationship itself.
 
 The opportunity cost of delay matters, too. Compare the harms of an intervention against the harms of current care and feasible alternatives. This is not a rationale to bypass evidence or legal requirements.
+
+
+## Conditional high-capability end state
+
+If AI becomes demonstrably superior to existing clinical workflows across substantial cognitive tasks, the system should be able to reorganize rather than indefinitely reproduce inherited scarcity. Prepare accessible intelligence services, verified execution, actual physical and human care, and independently reviewed learning. Test more extensive delegation when evidence supports it. The [end-state design and backcast](implementation/end-state/README.md) set out this ambitious scenario alongside uneven, constrained and common-failure futures. No broad clinical capability or calendar-based permission is assumed.

@@ -42,3 +42,7 @@ Review 18 and C090–C097 anchor the new agent sections in all three books. The 
 ## Abundant intelligence and financing update
 
 Review 19 and C098–C103 anchor the economics and access additions. E265–E267 are overlapping economic reviews; E269 is a historical general benchmark price comparison, not medical equivalence. E270–E273 provide established non-AI financing context. WP012–WP013 and all scenario quantities are conditional mathematical accounting. Independent appraisal pending.
+
+## Backcasting and end-state update
+
+Review 20 and C104–C106 support planning methodology, integrated care and workforce context. The high-capability premise is not an empirical assertion. WP014 uses established deterministic precedence scheduling; the scenario durations are invented. All three manuscripts now discuss the conditional end state and necessary prerequisites.

@@ -1668,6 +1668,57 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Policy and institutional context determine applicability; not evidence for a specific AI payment model."
+    },
+    {
+      "id": "C104",
+      "type": "observation",
+      "text": "OECD strategic foresight guidance describes backcasting from a desired future and stress-testing policies across multiple scenarios.",
+      "sources": [
+        "E274",
+        "E275",
+        "E276"
+      ],
+      "locator": "Official indexed source overview; 2026-11-30",
+      "setting": "Public policy planning",
+      "comparator": "Not applicable",
+      "outcome": "Planning methodology",
+      "design": "official methodological guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No evidence that a specific healthcare transformation will succeed."
+    },
+    {
+      "id": "C105",
+      "type": "observation",
+      "text": "The World Health Assembly adopted WHO's Framework on Integrated People-Centred Health Services in May 2016.",
+      "sources": [
+        "E277",
+        "E278"
+      ],
+      "locator": "Official indexed source overview; 2026-11-30",
+      "setting": "Global health policy",
+      "comparator": "Not applicable",
+      "outcome": "Policy framework adoption",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same underlying framework; implementation and effects differ locally."
+    },
+    {
+      "id": "C106",
+      "type": "observation",
+      "text": "The National Academies' 2021 Future of Nursing report considers workforce, education, technology and equity together.",
+      "sources": [
+        "E279"
+      ],
+      "locator": "Official indexed source overview; 2026-11-30",
+      "setting": "US nursing and health policy",
+      "comparator": "Not applicable",
+      "outcome": "Consensus recommendations",
+      "design": "expert consensus report",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an estimate of AI substitution or global staffing requirements."
     }
   ]
 }

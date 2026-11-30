@@ -1,0 +1,933 @@
+{
+  "warning": "Synthetic arithmetic",
+  "results": [
+    {
+      "name": "prepared_rapid",
+      "target": "outcomes",
+      "target_finish": 36,
+      "critical_path": [
+        "baseline",
+        "context",
+        "offline",
+        "local",
+        "decision",
+        "implementation",
+        "outcomes"
+      ],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 3,
+          "finish": 11,
+          "path": [
+            "baseline",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 3,
+          "finish": 14,
+          "path": [
+            "baseline",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 10,
+          "finish": 10,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 11,
+          "finish": 15,
+          "path": [
+            "baseline",
+            "context",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": 15,
+          "finish": 23,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "decision",
+          "start": 23,
+          "finish": 26,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "implementation",
+          "start": 26,
+          "finish": 30,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "outcomes",
+          "start": 30,
+          "finish": 36,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation",
+            "outcomes"
+          ],
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "name": "wait_rapid",
+      "target": "outcomes",
+      "target_finish": 43,
+      "critical_path": [
+        "model",
+        "context",
+        "offline",
+        "local",
+        "decision",
+        "implementation",
+        "outcomes"
+      ],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 10,
+          "finish": 10,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 10,
+          "finish": 18,
+          "path": [
+            "model",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 10,
+          "finish": 15,
+          "path": [
+            "model",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 10,
+          "finish": 21,
+          "path": [
+            "model",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 10,
+          "finish": 15,
+          "path": [
+            "model",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 18,
+          "finish": 22,
+          "path": [
+            "model",
+            "context",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": 22,
+          "finish": 30,
+          "path": [
+            "model",
+            "context",
+            "offline",
+            "local"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "decision",
+          "start": 30,
+          "finish": 33,
+          "path": [
+            "model",
+            "context",
+            "offline",
+            "local",
+            "decision"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "implementation",
+          "start": 33,
+          "finish": 37,
+          "path": [
+            "model",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "outcomes",
+          "start": 37,
+          "finish": 43,
+          "path": [
+            "model",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation",
+            "outcomes"
+          ],
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "name": "prepared_early_model",
+      "target": "outcomes",
+      "target_finish": 36,
+      "critical_path": [
+        "baseline",
+        "context",
+        "offline",
+        "local",
+        "decision",
+        "implementation",
+        "outcomes"
+      ],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 3,
+          "finish": 11,
+          "path": [
+            "baseline",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 3,
+          "finish": 14,
+          "path": [
+            "baseline",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 2,
+          "finish": 2,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 11,
+          "finish": 15,
+          "path": [
+            "baseline",
+            "context",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": 15,
+          "finish": 23,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "decision",
+          "start": 23,
+          "finish": 26,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "implementation",
+          "start": 26,
+          "finish": 30,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "outcomes",
+          "start": 30,
+          "finish": 36,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation",
+            "outcomes"
+          ],
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "name": "prepared_delayed_model",
+      "target": "outcomes",
+      "target_finish": 49,
+      "critical_path": [
+        "model",
+        "offline",
+        "local",
+        "decision",
+        "implementation",
+        "outcomes"
+      ],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 3,
+          "finish": 11,
+          "path": [
+            "baseline",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 3,
+          "finish": 14,
+          "path": [
+            "baseline",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 24,
+          "finish": 24,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 24,
+          "finish": 28,
+          "path": [
+            "model",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": 28,
+          "finish": 36,
+          "path": [
+            "model",
+            "offline",
+            "local"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "decision",
+          "start": 36,
+          "finish": 39,
+          "path": [
+            "model",
+            "offline",
+            "local",
+            "decision"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "implementation",
+          "start": 39,
+          "finish": 43,
+          "path": [
+            "model",
+            "offline",
+            "local",
+            "decision",
+            "implementation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "outcomes",
+          "start": 43,
+          "finish": 49,
+          "path": [
+            "model",
+            "offline",
+            "local",
+            "decision",
+            "implementation",
+            "outcomes"
+          ],
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "name": "prepared_capacity_delay",
+      "target": "outcomes",
+      "target_finish": 49,
+      "critical_path": [
+        "baseline",
+        "capacity",
+        "local",
+        "decision",
+        "implementation",
+        "outcomes"
+      ],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 3,
+          "finish": 11,
+          "path": [
+            "baseline",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 3,
+          "finish": 28,
+          "path": [
+            "baseline",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 10,
+          "finish": 10,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 11,
+          "finish": 15,
+          "path": [
+            "baseline",
+            "context",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": 28,
+          "finish": 36,
+          "path": [
+            "baseline",
+            "capacity",
+            "local"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "decision",
+          "start": 36,
+          "finish": 39,
+          "path": [
+            "baseline",
+            "capacity",
+            "local",
+            "decision"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "implementation",
+          "start": 39,
+          "finish": 43,
+          "path": [
+            "baseline",
+            "capacity",
+            "local",
+            "decision",
+            "implementation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "outcomes",
+          "start": 43,
+          "finish": 49,
+          "path": [
+            "baseline",
+            "capacity",
+            "local",
+            "decision",
+            "implementation",
+            "outcomes"
+          ],
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "name": "prepared_evaluation_delay",
+      "target": "outcomes",
+      "target_finish": 48,
+      "critical_path": [
+        "baseline",
+        "context",
+        "offline",
+        "local",
+        "decision",
+        "implementation",
+        "outcomes"
+      ],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 3,
+          "finish": 11,
+          "path": [
+            "baseline",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 3,
+          "finish": 14,
+          "path": [
+            "baseline",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 10,
+          "finish": 10,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 11,
+          "finish": 19,
+          "path": [
+            "baseline",
+            "context",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": 19,
+          "finish": 35,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "decision",
+          "start": 35,
+          "finish": 38,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "implementation",
+          "start": 38,
+          "finish": 42,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "outcomes",
+          "start": 42,
+          "finish": 48,
+          "path": [
+            "baseline",
+            "context",
+            "offline",
+            "local",
+            "decision",
+            "implementation",
+            "outcomes"
+          ],
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "name": "failed_evidence_gate",
+      "target": "outcomes",
+      "target_finish": null,
+      "critical_path": [],
+      "activities": [
+        {
+          "id": "baseline",
+          "start": 0,
+          "finish": 3,
+          "path": [
+            "baseline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "context",
+          "start": 3,
+          "finish": 11,
+          "path": [
+            "baseline",
+            "context"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "permissions",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "permissions"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "capacity",
+          "start": 3,
+          "finish": 14,
+          "path": [
+            "baseline",
+            "capacity"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "participation",
+          "start": 3,
+          "finish": 8,
+          "path": [
+            "baseline",
+            "participation"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "model",
+          "start": 10,
+          "finish": 10,
+          "path": [
+            "model"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "offline",
+          "start": 11,
+          "finish": 15,
+          "path": [
+            "baseline",
+            "context",
+            "offline"
+          ],
+          "status": "scheduled"
+        },
+        {
+          "id": "local",
+          "start": null,
+          "finish": null,
+          "path": [],
+          "status": "blocked"
+        },
+        {
+          "id": "decision",
+          "start": null,
+          "finish": null,
+          "path": [],
+          "status": "blocked"
+        },
+        {
+          "id": "implementation",
+          "start": null,
+          "finish": null,
+          "path": [],
+          "status": "blocked"
+        },
+        {
+          "id": "outcomes",
+          "start": null,
+          "finish": null,
+          "path": [],
+          "status": "blocked"
+        }
+      ]
+    }
+  ]
+}

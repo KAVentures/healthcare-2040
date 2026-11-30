@@ -145,6 +145,12 @@ A workforce agreement should specify where released time actually goes. A servic
 
 The [professional transition dossier](../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md) provides a design for evaluating changing work, training and actual capacity. It is not a change to professional scope or an employment prediction.
 
+### Designing work for a more radical future
+
+If AI eventually demonstrates superior performance in substantial cognitive clinical tasks, the right response may be more extensive redesign than improving documentation. Appropriate delegated services could perform validated work without unnecessary duplication, while professionals focus on physical care, complex exceptions, relationships, and other tasks where their contribution matters. The precise allocation should be based on actual outcomes, competence and authority, not professional titles alone.
+
+A remaining exception queue may need substantial expertise and capacity. Education and independent clinical competence remain important, and nursing and allied professions must participate in the design. The [task authority and institutional design](../../implementation/end-state/README.md) outlines how to investigate this future without assuming any particular task is presently authorized.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

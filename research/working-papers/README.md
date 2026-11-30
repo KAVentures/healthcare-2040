@@ -20,3 +20,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 
 - [WP012 — The access-financing frontier](012-access-affordability.md)
 - [WP013 — Allocating the productivity dividend without double counting](013-portfolio-dividend.md)
+
+- [WP014 — Backcasting, readiness gates and the critical path to benefit](014-backcasting-critical-path.md)

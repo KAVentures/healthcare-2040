@@ -60,3 +60,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H34–H37: Abundant intelligence and societal value.** Test meaningful access under complementary receiving capacity and financing; payment designs that protect appropriate completion; explicit time allocation and avoidance of double counting; and portable shared services for smaller providers. These are untested empirical hypotheses, not forecasts. See [protocol](../protocols/abundant-intelligence.md) and WP012–WP013.
+
+
+**H38–H40: Anticipatory transformation.** Test whether early durable preparation reduces time to actual benefit, whether validated high-capability task configurations reduce routine duplication without inferior outcomes, and whether modular investments are robust across divergent capability trajectories. See [protocol](../protocols/end-state-backcasting.md) and WP014. These are empirical research questions, not established effects.

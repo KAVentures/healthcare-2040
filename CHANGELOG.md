@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.9 — 2026-11-30
+
+Added end-state and backcasting review 20, E274–E281, C104–C106, eight end-state design documents, four conditional future scenarios, patient journeys, task and institutional redesign, accountability, first-year charter, comparative protocol, H38–H40, WP014 and a synthetic dependency scheduling laboratory with seven examples and 72 sensitivity rows. Updated vision, roadmap, all three manuscripts and structural audit. Indexed source overviews only; Python tests, independent appraisal and empirical calibration pending. No clinical authorization or readiness forecast.
+
 ## Research increment 0.2-draft.8 — 2026-11-30
 
 Added economic review 19, E265–E273, C098–C103, universal-access, payment, workforce, infrastructure and roadmap dossiers, productivity-dividend worksheet, WP012–WP013, H34–H37, comparative protocol, six synthetic access-financing scenarios and 81 sensitivity cases, Python definitions and tests. Updated all three books and structural audit. E265 abstract opened; other sources indexed; independent appraisal, empirical calibration and Python execution pending. No clinical authorization, national savings or workforce forecast claimed.

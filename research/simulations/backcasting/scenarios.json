@@ -1,0 +1,753 @@
+{
+  "warning": "Invented durations in months; not forecast or authority",
+  "scenarios": [
+    {
+      "name": "prepared_rapid",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 11,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 10
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 4,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 8,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [],
+      "target": "outcomes"
+    },
+    {
+      "name": "wait_rapid",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline",
+            "model"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline",
+            "model"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 11,
+          "deps": [
+            "baseline",
+            "model"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline",
+            "model"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 10
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 4,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 8,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [],
+      "target": "outcomes"
+    },
+    {
+      "name": "prepared_early_model",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 11,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 2
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 4,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 8,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [],
+      "target": "outcomes"
+    },
+    {
+      "name": "prepared_delayed_model",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 11,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 24
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 4,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 8,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [],
+      "target": "outcomes"
+    },
+    {
+      "name": "prepared_capacity_delay",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 25,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 10
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 4,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 8,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [],
+      "target": "outcomes"
+    },
+    {
+      "name": "prepared_evaluation_delay",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 11,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 10
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 8,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 16,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [],
+      "target": "outcomes"
+    },
+    {
+      "name": "failed_evidence_gate",
+      "nodes": [
+        {
+          "id": "baseline",
+          "label": "Baseline and priority",
+          "duration": 3,
+          "deps": [],
+          "release": 0
+        },
+        {
+          "id": "context",
+          "label": "Context integration",
+          "duration": 8,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "permissions",
+          "label": "Permission and action contract",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "capacity",
+          "label": "Receiving service capacity",
+          "duration": 11,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "participation",
+          "label": "Patient and workforce participation",
+          "duration": 5,
+          "deps": [
+            "baseline"
+          ],
+          "release": 0
+        },
+        {
+          "id": "model",
+          "label": "Candidate capability available",
+          "duration": 0,
+          "deps": [],
+          "release": 10
+        },
+        {
+          "id": "offline",
+          "label": "Comparative offline evaluation",
+          "duration": 4,
+          "deps": [
+            "model",
+            "context",
+            "permissions"
+          ],
+          "release": 0
+        },
+        {
+          "id": "local",
+          "label": "Local comparative evidence",
+          "duration": 8,
+          "deps": [
+            "offline",
+            "capacity",
+            "participation"
+          ],
+          "release": 0
+        },
+        {
+          "id": "decision",
+          "label": "Independent review and applicable decision",
+          "duration": 3,
+          "deps": [
+            "local"
+          ],
+          "release": 0
+        },
+        {
+          "id": "implementation",
+          "label": "Reviewed service implementation",
+          "duration": 4,
+          "deps": [
+            "decision"
+          ],
+          "release": 0
+        },
+        {
+          "id": "outcomes",
+          "label": "Observed outcome follow-up",
+          "duration": 6,
+          "deps": [
+            "implementation"
+          ],
+          "release": 0
+        }
+      ],
+      "blocked": [
+        "local"
+      ],
+      "target": "outcomes"
+    }
+  ]
+}

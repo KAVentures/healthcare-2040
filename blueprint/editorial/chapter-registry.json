@@ -126,9 +126,11 @@
         "C053",
         "C054",
         "C055",
-        "C056"
+        "C056",
+        "C105",
+        "C106"
       ],
-      "qualification": "Existing service-model and educational evidence; not proof of proposed AI integration.",
+      "qualification": "Existing service-model and educational evidence; not proof of proposed AI integration. Backcasting and existing integrated-care frameworks are methodological prior art; the high-capability end state is conditional, not a forecast.",
       "review_status": "pending"
     },
     {
@@ -187,9 +189,10 @@
         "C077",
         "C078",
         "C079",
-        "C080"
+        "C080",
+        "C104"
       ],
-      "qualification": "Planning horizons and model scenarios, not forecasts or authorization. Multi-resource synthetic model is a fluid bound, not a national forecast; OECD public-spending projection is a distinct scenario.",
+      "qualification": "Planning horizons and model scenarios, not forecasts or authorization. Multi-resource synthetic model is a fluid bound, not a national forecast; OECD public-spending projection is a distinct scenario. Backcasting and existing integrated-care frameworks are methodological prior art; the high-capability end state is conditional, not a forecast.",
       "review_status": "pending"
     },
     {

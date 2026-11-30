@@ -1,14 +1,14 @@
 {
-  "source_records": 273,
-  "claim_records": 103,
+  "source_records": 281,
+  "claim_records": 106,
   "recommendation_records": 6,
   "theme_records": 10,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 102
+    "extracted": 105
   },
   "claim_certainty": {
-    "not assessed": 103
+    "not assessed": 106
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -35,6 +35,13 @@
       "source_ids": [
         "E005",
         "E207"
+      ]
+    },
+    {
+      "locator": "https://www.who.int/health-topics/integrated-people-centered-care",
+      "source_ids": [
+        "E171",
+        "E277"
       ]
     }
   ],

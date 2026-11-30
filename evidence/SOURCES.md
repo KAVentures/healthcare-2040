@@ -1347,3 +1347,45 @@ Indexed official policy brief. Established strategic purchasing prior art.
 European Observatory on Health Systems and Policies. Payment mechanisms. https://eurohealthobservatory.who.int/themes/health-system-functions/financing-and-payment/payment-mechanisms
 
 Indexed official overview. Mixed payment methods and differing incentives; not a universal payment recommendation.
+
+## Backcasting and the AI-native end state — 2026-11-30
+
+## E274
+OECD. Strategic Foresight Toolkit for Resilient Public Policy (2025). https://doi.org/10.1787/bcdd9304-en
+
+Official indexed publication overview. Established scenario stress-testing and actionable planning methodology; no AI-healthcare effect estimate.
+
+## E275
+OECD. Strategic Foresight. https://www.oecd.org/en/about/programmes/strategic-foresight.html
+
+Official indexed programme page, including visioning and backcasting.
+
+## E276
+UNDP. Foresight for Strategic Planning Toolkit. https://www.undp.org/future-development/publications/undps-foresight-strategic-planning-toolkit
+
+Official indexed overview. Established horizon scanning, backcasting and stress-testing methods.
+
+## E277
+WHO. Integrated people-centred care. https://www.who.int/health-topics/integrated-people-centered-care
+
+Official indexed topic page describing the framework adopted in May 2016. Locator already appears in the register; same underlying source.
+
+## E278
+WHO. World Health Assembly adopts Framework on Integrated People-Centred Health Services (28 May 2016). https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services
+
+Official indexed announcement; same framework as E277.
+
+## E279
+National Academies of Sciences, Engineering, and Medicine. The Future of Nursing 2020–2030: Charting a Path to Achieve Health Equity (2021). https://doi.org/10.17226/25982
+
+Indexed consensus report overview; US context, not a forecast of generative AI workforce effects.
+
+## E280
+AI alone will not transform healthcare: Learning Health Systems as the framework for responsible AI implementation (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13746506/
+
+Indexed article excerpts. Conceptual implementation argument; full methods and publication type appraisal pending.
+
+## E281
+Accountability for large language models in health care (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13626524/
+
+Indexed article excerpts; responsibility allocation and governance discussion, not a binding legal rule or outcome estimate.

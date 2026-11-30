@@ -39,3 +39,8 @@ Accelerated: capability and assurance improve rapidly; move through gates early 
 ## Operational expansion
 
 See the [transition programme](transition/README.md), [milestones](transition/MILESTONES.md), [first-year plan](transition/FIRST_YEAR.md), [scorecard](transition/SCORECARD.md), and [conditional scenarios](../research/simulations/transition/README.md). These are proposed implementation tools, not approved programmes or clinical permissions.
+
+
+## Backcasting companion
+
+The [end-state programme](end-state/README.md) works backwards from the conditional high-capability future and tests it against divergent scenarios. Use the [first-year charter](end-state/FIRST_YEAR_CHARTER.md) and [dependency map](end-state/BACKCAST.md) to identify parallel preparation and indispensable gates. Do not infer readiness dates from the synthetic model.

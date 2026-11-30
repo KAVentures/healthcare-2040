@@ -32,6 +32,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Abundant medical intelligence programme](implementation/abundant-intelligence/README.md) · [Economic evidence review](research/evidence-reviews/2026-abundant-intelligence-economics.md) · [Access-financing laboratory](research/simulations/abundant-access/README.md)
 
+[Conditional AI-native end state and backcasting programme](implementation/end-state/README.md) · [Four future scenarios](implementation/end-state/STRESS_TESTS.md) · [Dependency laboratory](research/simulations/backcasting/README.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

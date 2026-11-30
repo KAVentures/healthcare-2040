@@ -135,6 +135,12 @@ A service that is free to use still needs people, equipment, reliable systems an
 
 The hope is that better medical knowledge can become a widely available resource and that professionals can spend their time where it makes the most difference. The precise future depends on research, decisions about financing and whether the complete service works.
 
+### Imagine a health system that follows through
+
+If medical AI becomes considerably more capable, healthcare may change more deeply than adding a chatbot to today's services. A person could reach appropriate information through a local team or an accessible digital route, with important next steps coordinated instead of left for the person to chase.
+
+This possibility depends on whether the service is shown to work for real patients. It still needs appropriate examination, treatment, people to help when needed, clear responsibility, privacy and choice. The aim is that useful medical knowledge becomes widely available and care becomes easier to reach, not that everyone must use an automated service. Different countries can move at different speeds and learn from what succeeds or fails.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.

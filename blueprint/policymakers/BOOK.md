@@ -187,6 +187,14 @@ The technical capability to complete an action remains distinct. HealthAdminBenc
 
 An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
 
+### Work backwards from abundant cognitive capability
+
+Consider a more ambitious conditional future: medical AI outperforms current care on substantial defined cognitive tasks, with reliable execution and substantially lower total costs. A health system should then be able to reorganize its work, rather than permanently require all of today's manual cognitive processes. The evidence needed for this premise is prospective and task-specific; benchmark superiority alone is insufficient.
+
+Start at the destination: a patient can reach suitable medical intelligence through an accessible service, the next appropriate action has an owner, physical care is available, and the system continuously improves through independently reviewed outcomes. Work backwards from those functions to identify the prerequisites in information, evaluation, authority, financing, workforce, procurement and capacity. This is the established foresight technique of backcasting (C104), applied here to healthcare transformation. The patient-oriented goal also builds on WHO's 2016 integrated care framework (C105).
+
+Early preparation can be valuable even if the strongest clinical capabilities arrive later. Conversely, premature purchases can become obsolete. The project's [end-state programme](../../implementation/end-state/README.md) compares rapid, uneven, constrained and shared-component failure scenarios. Its dependency model illustrates why reducing a noncritical technical delay need not accelerate the overall service. Use these conditional mechanisms to guide local research and preparation, not to promise a date for clinical autonomy.
+
 ## 10. The learning healthcare system
 
 A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.
