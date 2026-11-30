@@ -409,6 +409,12 @@ An apparent regional surplus can coexist with inaccessible care for a specific c
 
 [Regional implementation programme](../../implementation/regional-networks-2040/README.md).
 
+## Closing the longitudinal follow-up gap
+
+An increasingly capable intelligence layer could help services identify outstanding work, prepare context and make it easier for a responsible team to act. A conventional randomized study of 11,980 people with overdue abnormal screening results reported adjusted 120-day follow-up of 22.9% in usual care, 22.7% with reminders alone, and about 31% with outreach-containing interventions. A separate quality-improvement collaborative did not demonstrate improvement. These supplemental sources are linked in the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md), pending canonical extraction and independent review. They do not establish an AI effect.
+
+A better institution should distinguish the person roster, established eligible obligations, contact, actual completion, uncertainty and patient choice. Evaluate missed opportunities using independent reference sampling of both flagged and unflagged records, not merely the accuracy of generated reminders. Measure meaningful health outcomes, actual receiving services and access including nonusers. Relational, informational and management continuity are distinct. The [methodological working note](../../research/working-papers/027-panel-denominators.md) illustrates the limits of incomplete denominators and flag-only review.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

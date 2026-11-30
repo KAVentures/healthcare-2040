@@ -102,3 +102,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H65–H67: Regional access and resilience.** Test optional pooling against strengthened conventional referral, explicit accessible capacity versus aggregate resource metrics, and distributed physical care with shared intelligence. Evaluate actual clinical outcomes, travel, continuity, costs and equity. See [protocol](../protocols/regional-network-access.md) and WP026. No empirical advantage established.
+
+
+**H68–H69: Whole-panel follow-up and reference validation.** Compare complete independently reviewed follow-up with enhanced conventional outreach; test denominator and flag-only measurement limitations. See [protocol](../protocols/longitudinal-panel-accountability.md) and WP027. Untested hypotheses.

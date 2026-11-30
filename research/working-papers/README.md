@@ -45,3 +45,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP025 — Cross-setting transitions, feedback and the receiving-capacity frontier](025-cross-setting-interface.md)
 
 - [WP026 — Accessible regional capacity, cut certificates and service floors](026-regional-access-cuts.md)
+
+- [WP027 — Longitudinal panel denominators and independent reference audits](027-panel-denominators.md)

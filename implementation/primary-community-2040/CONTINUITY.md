@@ -19,3 +19,7 @@ A person with complex needs may benefit from a familiar team; other tasks may be
 ## Evaluation
 
 Compare ordinary continuity improvement, information preparation and integrated owned follow-up. Measure appropriate completed care, health, relational continuity where desired, time, burden, costs, repeat contacts and missed obligations. C054 motivates the question but does not establish a specific causal benefit. Independently assess whether delegation preserves or improves the relationship.
+
+## Whole-panel measurement
+
+The [panel audit](panel-audit/README.md) separates noncontact, known obligations, declared completion and missing provider information. [WP027](../../research/working-papers/027-panel-denominators.md) distinguishes person and encounter weighting and independent reference sampling. No target continuity score or clinical rule supplied.

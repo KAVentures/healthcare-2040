@@ -191,3 +191,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Evidence release infrastructure and external review
 
 [Issue #25](https://github.com/KAVentures/healthcare-2040/issues/25) · [Issue #26](https://github.com/KAVentures/healthcare-2040/issues/26) · [Reproducible release audit](evidence/audit/README.md) · [Five review packets](evidence/audit/packets/README.md) · [External review protocol](blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md) · [Public correction policy](blueprint/editorial/PUBLIC_CORRECTIONS.md) · [Release checklist](blueprint/editorial/RELEASE_CHECKLIST.md). Working draft; no independent approval.
+
+## Whole-panel follow-up and independent validation
+
+[Panel accountability](implementation/primary-community-2040/panel-audit/README.md) · [WP027](research/working-papers/027-panel-denominators.md) · [Reference audit laboratory](research/simulations/panel-reference-validation/README.md) · [Protocol](research/protocols/longitudinal-panel-accountability.md). Four supplemental references await canonical extraction; existing evidence release packets preserved.

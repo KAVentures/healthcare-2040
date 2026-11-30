@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — whole-panel follow-up and reference validation — 2026-11-30
+
+Added synthetic panel accountability audit, four supplemental evidence references, WP027, H68–H69, reference-sampling model, 336 sensitivity configurations across the two laboratories, comparative protocol and all three manuscript updates. Executed panel fixture, interval enumeration and sensitivity checks in JavaScript. No canonical claim changes, independent appraisal, Node filesystem reproduction or clinical validation. Preserved concurrent evidence-release preparation.
+
 ## Research increment — structured review intake — 2026-11-30
 
 Added a read-only reviewer-record validator and documented intake contract, with 26 executed synthetic assertions. No reviewer identities created or scientific statuses changed. Node filesystem wrapper execution remains pending.

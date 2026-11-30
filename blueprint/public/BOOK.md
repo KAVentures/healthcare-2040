@@ -265,6 +265,12 @@ In a better-connected healthcare system, professionals could more easily ask for
 
 Existing research suggests that shared referral systems can sometimes shorten waits, but moving services farther away can make access harder. People should have appropriate choices, including accessible alternatives if digital care is not suitable. A good system measures whether people receive the care they need, not merely how many messages or appointments it produces.
 
+## Follow-up that reaches the patient
+
+Healthcare sometimes involves several steps: a result, a conversation, a further appointment or treatment. A better system should help the responsible team know whether those steps actually happened, while respecting your choice and privacy. A reminder may help, but it does not create an appointment or make treatment available. Some ordinary outreach programmes have improved follow-up, while other approaches have not demonstrated improvement. AI should be studied against these services, not assumed to be better.
+
+People who do not use digital services should remain visible in research and planning. A good relationship, accurate information and reliable coordination are different things; the goal is to improve all three where they matter.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

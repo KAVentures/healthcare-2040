@@ -293,6 +293,12 @@ Research on shared specialist intake suggests shorter initial waiting in some co
 
 The [regional service design](../../implementation/regional-networks-2040/README.md) is a proposed research architecture, not local routing instructions.
 
+## Make follow-up a real responsibility
+
+A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach.
+
+A person who has not used a portal remains part of the service population. A patient who declines an intervention is not a completed treatment, and a missing record is not proof of failure. Report missing information and sample both flagged and unflagged opportunities independently. Distinguish relational, informational and management continuity. No administrative index determines clinical quality.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |
