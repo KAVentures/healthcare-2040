@@ -27,3 +27,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP016 — Opportunity cost of delay and asymmetric uncertainty](016-delay-and-exposure.md)
 
 - [WP017 — Robust transformation portfolios under uncertain capability](017-robust-investment-portfolio.md)
+
+- [WP018 — Bounded transportability when clinical evidence does not cover the target system](018-transportability-bounds.md)

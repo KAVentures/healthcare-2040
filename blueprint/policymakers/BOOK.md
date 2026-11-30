@@ -267,6 +267,10 @@ Japan's digital-health dashboards identify implementation measures that can be u
 
 The expanded [eight-context implementation matrix](../../systems/COMPARATIVE_IMPLEMENTATION_2040.md) connects each proposal to institutions, financing, ordinary comparators and counterexamples. Countries can reuse evaluation and technical methods without assuming identical effects. A successful local study supplies a mechanism and evidence with boundaries, not a global authorization.
 
+### Quantify what cannot yet be transferred
+
+An intervention can have a favorable effect in a source study and an uncertain effect in a new setting because some patients or service conditions were absent from the source. It would be misleading to assume those patients have the same benefit, or no benefit. The project's [transportability working note](../../research/working-papers/018-transportability-bounds.md) illustrates how explicit assumptions about conditional effects and unsupported target groups can yield a range rather than an unjustified point estimate. The example uses entirely invented values and does not provide confidence intervals or actual national effects. Clinical decisions still require independent evidence, appropriate outcomes, subgroup and safety assessment, and local authority. The purpose is to make the limits of existing evidence visible and direct further research to real gaps.
+
 ## 9. A programme from the first budget to 2040
 
 The first 100 days should establish the institution's capacity to make better decisions. Nominate a small number of high-value service problems; establish the baseline, owners and comparators; agree evidence and integration requirements; fund evaluation and actual pathway capacity; review initial results and blockers. The programme need not deliver a high-risk clinical deployment within 100 days to succeed.

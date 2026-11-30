@@ -47,3 +47,7 @@ Create matched setting-pairs within and across jurisdictions. Begin with a narro
 A second study can compare common evaluation infrastructure across settings, asking whether standardization reduces duplication without obscuring subgroup, language and local workflow differences. Do not claim that cross-country generalization is established by similar benchmark scores.
 
 The [international profile template](PROFILE_TEMPLATE.md) is the common input.
+
+## Quantitative and operational companion
+
+Use the [source-to-target dossier](TRANSFER_DOSSIER.md), [WP018](../research/working-papers/018-transportability-bounds.md) and [synthetic interval laboratory](../research/simulations/transportability-bounds/README.md) to make unsupported target strata and assumed conditional-effect deviations explicit. The bounds are assumption-conditioned, not confidence intervals or clinical eligibility criteria. No unsupported population is assigned zero effect by default. Local clinical and methods appraisal remains indispensable.

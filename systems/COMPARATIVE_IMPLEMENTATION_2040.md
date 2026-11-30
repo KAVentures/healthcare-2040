@@ -24,3 +24,7 @@ Use common methods and outcome definitions only when clinically meaningful. An a
 ## Research commitments
 
 Track failures and nonadoption, not only selected successful sites. Use local experts and patients, independent comparative evaluation, actual costs and resource allocation, and current legal verification. Publish aggregate results and methodological limitations. Compare conventional improvements and combined designs. The [field-study protocol](../research/protocols/international-field-studies.md) specifies how to test institutional mechanisms without asserting universal effect sizes.
+
+## Transfer decisions and quantitative uncertainty
+
+For each candidate use the [transfer dossier](TRANSFER_DOSSIER.md) and, where meaningful, the conditional uncertainty analysis in [WP018](../research/working-papers/018-transportability-bounds.md). Do not report a national effect when a source study covers only some relevant target groups or service conditions. A local study can reduce uncertainty, but its feasibility, clinical significance and applicability must be assessed separately.

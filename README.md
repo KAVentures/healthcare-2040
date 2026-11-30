@@ -136,3 +136,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Expanded international implementation programmes
 
 [Comparative eight-context matrix](systems/COMPARATIVE_IMPLEMENTATION_2040.md) · [Germany](systems/germany/IMPLEMENTATION_2040.md) · [Singapore](systems/singapore/IMPLEMENTATION_2040.md) · [Japan](systems/japan/IMPLEMENTATION_2040.md) · [India](systems/india/IMPLEMENTATION_2040.md) · [Resource-constrained settings](systems/resource-constrained/IMPLEMENTATION_2040.md). These are independent working proposals; local legal, financing and clinical appraisal remains pending.
+
+[Source-to-target implementation dossier](systems/TRANSFER_DOSSIER.md) · [Transportability sensitivity laboratory](research/simulations/transportability-bounds/README.md) · [WP018](research/working-papers/018-transportability-bounds.md).

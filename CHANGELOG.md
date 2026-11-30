@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.3-draft.5 — 2026-11-30
+
+Added WP018, source-to-target implementation dossier, conditional transportability interval model, 70 synthetic scenarios and test definitions; expanded international framework and policymaker manuscript. JavaScript scenario arithmetic executed; Python tests, independent appraisal and empirical validation pending. No new clinical effects or country-level estimates.
+
 ## Research increment 0.3-draft.4 — 2026-11-30
 
 Added five detailed country/context dossiers (Germany, Singapore, Japan, India and resource-constrained settings), eight-context comparative matrix, field-study protocol and H46; updated all three books, source register E293–E300, C118–C124, review assignments and structural audit. Targeted official indexed HTML discovery only; no complete legal appraisal, local participation, independent review or empirical intervention evaluation claimed.

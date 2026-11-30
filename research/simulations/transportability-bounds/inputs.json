@@ -1,0 +1,24 @@
+{
+  "notice": "Invented risk-difference ranges and population weights for a fictional common binary outcome; not estimates of clinical effects.",
+  "strata": [
+    {
+      "id": "A",
+      "target_weight": 0.5,
+      "source_effect": 0.08,
+      "deviation": 0.02
+    },
+    {
+      "id": "B",
+      "target_weight": 0.3,
+      "source_effect": 0.03,
+      "deviation": 0.02
+    },
+    {
+      "id": "C",
+      "target_weight": 0.2,
+      "source_effect": null,
+      "deviation": null
+    }
+  ],
+  "local_evidence": []
+}
