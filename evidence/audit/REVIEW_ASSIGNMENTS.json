@@ -65,423 +65,45 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C008",
-      "package": "A",
+      "claim": "C003",
+      "package": "C",
       "priority": "standard",
       "sources": [
-        "E028"
+        "E003"
       ],
       "theme_ids": [
-        "T05"
+        "T04"
       ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C009",
-      "package": "A",
+      "claim": "C004",
+      "package": "E",
       "priority": "standard",
       "sources": [
-        "E027"
+        "E004",
+        "E005"
       ],
       "theme_ids": [
-        "T05"
+        "T09"
       ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C013",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E038"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R010"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C014",
-      "package": "A",
+      "claim": "C005",
+      "package": "C",
       "priority": "standard",
       "sources": [
-        "E039"
+        "E003"
       ],
       "theme_ids": [
-        "T05"
+        "T04"
       ],
       "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C024",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E087"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R003"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C025",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E089"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C026",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E090"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C027",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E092"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C030",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E110"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C031",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E114"
-      ],
-      "theme_ids": [
-        "T05"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C032",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E112"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C057",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E186"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C058",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E187"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C059",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E191"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C061",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E193"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C062",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E199"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C063",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E196"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C069",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E214",
-        "E215",
-        "E001"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C090",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E248"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R007",
-        "R010"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C091",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E250"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C092",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E252"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C093",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E253"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C094",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E254"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C097",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E255"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C107",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E282"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R007"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C108",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E283"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R010"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C109",
-      "package": "A",
-      "priority": "first-pass",
-      "sources": [
-        "E283"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R010"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C110",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E284"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C111",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E285"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C113",
-      "package": "A",
-      "priority": "standard",
-      "sources": [
-        "E286"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R010"
-      ],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
@@ -516,250 +138,28 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C029",
-      "package": "B",
-      "priority": "first-pass",
-      "sources": [
-        "E107"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R008"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C038",
-      "package": "B",
+      "claim": "C008",
+      "package": "A",
       "priority": "standard",
       "sources": [
-        "E125"
-      ],
-      "theme_ids": [],
-      "recommendations": [
-        "R005"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C046",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E121",
-        "E155"
+        "E028"
       ],
       "theme_ids": [
-        "T01",
-        "T08"
-      ],
-      "recommendations": [
-        "R012"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C047",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E121",
-        "E155"
-      ],
-      "theme_ids": [
-        "T01",
-        "T08"
-      ],
-      "recommendations": [
-        "R012"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C048",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E156"
-      ],
-      "theme_ids": [
-        "T08"
+        "T05"
       ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C049",
-      "package": "B",
+      "claim": "C009",
+      "package": "A",
       "priority": "standard",
       "sources": [
-        "E158"
+        "E027"
       ],
       "theme_ids": [
-        "T08"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C050",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E162",
-        "E163"
-      ],
-      "theme_ids": [
-        "T08"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C060",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E189"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C064",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E204"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C081",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E234"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R008"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C082",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E235"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C083",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E236"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R008"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C084",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E237"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [
-        "R008"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C085",
-      "package": "B",
-      "priority": "first-pass",
-      "sources": [
-        "E239"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C086",
-      "package": "B",
-      "priority": "standard",
-      "sources": [
-        "E240",
-        "E239"
-      ],
-      "theme_ids": [
-        "T02"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C003",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E003"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C005",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E003"
-      ],
-      "theme_ids": [
-        "T04"
+        "T05"
       ],
       "recommendations": [],
       "status": "independent review pending",
@@ -772,7 +172,9 @@
       "sources": [
         "E016"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T03"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -784,7 +186,9 @@
       "sources": [
         "E034"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T03"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -796,127 +200,6 @@
       "sources": [
         "E037"
       ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C033",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E118"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C034",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E119"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C035",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E120"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C036",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E120"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C037",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E123"
-      ],
-      "theme_ids": [
-        "T04"
-      ],
-      "recommendations": [
-        "R002",
-        "R011"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C039",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E128",
-        "E140"
-      ],
-      "theme_ids": [
-        "T10"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C040",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E135"
-      ],
-      "theme_ids": [
-        "T10"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C041",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E134"
-      ],
-      "theme_ids": [
-        "T10"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C042",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E141",
-        "E142"
-      ],
       "theme_ids": [
         "T04"
       ],
@@ -925,306 +208,30 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C043",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E143"
-      ],
-      "theme_ids": [
-        "T04"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C044",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E150"
-      ],
-      "theme_ids": [],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C045",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E147"
-      ],
-      "theme_ids": [],
-      "recommendations": [
-        "R006"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C052",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E173"
-      ],
-      "theme_ids": [
-        "T03"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C053",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E177"
-      ],
-      "theme_ids": [
-        "T06"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C054",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E178"
-      ],
-      "theme_ids": [
-        "T06"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C055",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E183"
-      ],
-      "theme_ids": [
-        "T06"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C056",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E184"
-      ],
-      "theme_ids": [
-        "T06"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C070",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E216"
-      ],
-      "theme_ids": [
-        "T08"
-      ],
-      "recommendations": [
-        "R006"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C071",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E217"
-      ],
-      "theme_ids": [
-        "T08"
-      ],
-      "recommendations": [
-        "R006"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C074",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E220",
-        "E221"
-      ],
-      "theme_ids": [
-        "T08"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C077",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E225"
-      ],
-      "theme_ids": [
-        "T09"
-      ],
-      "recommendations": [
-        "R011"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C078",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E226"
-      ],
-      "theme_ids": [
-        "T09"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C079",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E229",
-        "E230"
-      ],
-      "theme_ids": [
-        "T09"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C080",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E228"
-      ],
-      "theme_ids": [
-        "T09"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C098",
-      "package": "C",
+      "claim": "C013",
+      "package": "A",
       "priority": "first-pass",
       "sources": [
-        "E265"
+        "E038"
       ],
       "theme_ids": [
-        "T04"
+        "T02"
       ],
       "recommendations": [
-        "R012"
+        "R010"
       ],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C099",
-      "package": "C",
-      "priority": "first-pass",
-      "sources": [
-        "E266"
-      ],
-      "theme_ids": [
-        "T04"
-      ],
-      "recommendations": [
-        "R009",
-        "R012"
-      ],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C100",
-      "package": "C",
+      "claim": "C014",
+      "package": "A",
       "priority": "standard",
       "sources": [
-        "E268"
+        "E039"
       ],
       "theme_ids": [
-        "T04"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C101",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E269"
-      ],
-      "theme_ids": [
-        "T04"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C102",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E270"
-      ],
-      "theme_ids": [
-        "T08"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C103",
-      "package": "C",
-      "priority": "standard",
-      "sources": [
-        "E272",
-        "E273"
-      ],
-      "theme_ids": [
-        "T08"
+        "T05"
       ],
       "recommendations": [],
       "status": "independent review pending",
@@ -1341,6 +348,62 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
+      "claim": "C024",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E087"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R003"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C025",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E089"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C026",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E090"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C027",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E092"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
       "claim": "C028",
       "package": "D",
       "priority": "standard",
@@ -1350,6 +413,507 @@
       "theme_ids": [
         "T07"
       ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C029",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E107"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C030",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E110"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C031",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E114"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C032",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E112"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C033",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E118"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C034",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E119"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C035",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E120"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C036",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E120"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C037",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E123"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [
+        "R002",
+        "R011"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C038",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E125"
+      ],
+      "theme_ids": [],
+      "recommendations": [
+        "R005"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C039",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E128",
+        "E140"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C040",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E135"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C041",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E134"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C042",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E141",
+        "E142"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C043",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E143"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C044",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E150"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C045",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E147"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C046",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E121",
+        "E155"
+      ],
+      "theme_ids": [
+        "T01",
+        "T08"
+      ],
+      "recommendations": [
+        "R012"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C047",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E121",
+        "E155"
+      ],
+      "theme_ids": [
+        "T01",
+        "T08"
+      ],
+      "recommendations": [
+        "R012"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C048",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E156"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C049",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E158"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C050",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E162",
+        "E163"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C051",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E169",
+        "E171"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C052",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E173"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C053",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E177"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C054",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E178"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C055",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E183"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C056",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E184"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C057",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E186"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C058",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E187"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C059",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E191"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C060",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E189"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C061",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E193"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C062",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E199"
+      ],
+      "theme_ids": [],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C063",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E196"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C064",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E204"
+      ],
+      "theme_ids": [],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -1408,6 +972,54 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
+      "claim": "C069",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E214",
+        "E215",
+        "E001"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C070",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E216"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C071",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E217"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
       "claim": "C072",
       "package": "D",
       "priority": "standard",
@@ -1438,6 +1050,21 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
+      "claim": "C074",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E220",
+        "E221"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
       "claim": "C075",
       "package": "D",
       "priority": "standard",
@@ -1458,6 +1085,409 @@
       "priority": "standard",
       "sources": [
         "E224"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C077",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E225"
+      ],
+      "theme_ids": [
+        "T09"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C078",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E226"
+      ],
+      "theme_ids": [
+        "T06",
+        "T09"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C079",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E229",
+        "E230"
+      ],
+      "theme_ids": [
+        "T09"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C080",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E228"
+      ],
+      "theme_ids": [
+        "T09"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C081",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E234"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C082",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E235"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C083",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E236"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C084",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E237"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C085",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E239"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C086",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E240",
+        "E239"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C087",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E242"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C088",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E243"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C089",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E245"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C090",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E248"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R007",
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C091",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E250"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C092",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E252"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C093",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E253"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C094",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E254"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C095",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E260"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "recommendations": [
+        "R009"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C096",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E258",
+        "E259"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "recommendations": [
+        "R009"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C097",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E255"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C098",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E265"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [
+        "R012"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C099",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E266"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [
+        "R009",
+        "R012"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C100",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E268"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C101",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E269"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C102",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E270"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C103",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E272",
+        "E273"
       ],
       "theme_ids": [
         "T08"
@@ -1514,6 +1544,82 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
+      "claim": "C107",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E282"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R007"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C108",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E283"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C109",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E283"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C110",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E284"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C111",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E285"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
       "claim": "C112",
       "package": "D",
       "priority": "standard",
@@ -1525,6 +1631,22 @@
       ],
       "recommendations": [
         "R009"
+      ],
+      "status": "independent review pending",
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C113",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E286"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [
+        "R010"
       ],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -1564,107 +1686,30 @@
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C004",
-      "package": "E",
-      "priority": "standard",
-      "sources": [
-        "E004",
-        "E005"
-      ],
-      "theme_ids": [
-        "T09"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C051",
-      "package": "E",
-      "priority": "standard",
-      "sources": [
-        "E169",
-        "E171"
-      ],
-      "theme_ids": [
-        "T06"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C087",
-      "package": "E",
-      "priority": "standard",
-      "sources": [
-        "E242"
-      ],
-      "theme_ids": [
-        "T10"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C088",
-      "package": "E",
-      "priority": "standard",
-      "sources": [
-        "E243"
-      ],
-      "theme_ids": [
-        "T10"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C089",
-      "package": "E",
-      "priority": "standard",
-      "sources": [
-        "E245"
-      ],
-      "theme_ids": [
-        "T10"
-      ],
-      "recommendations": [],
-      "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
-    },
-    {
-      "claim": "C095",
-      "package": "E",
+      "claim": "C116",
+      "package": "A",
       "priority": "first-pass",
       "sources": [
-        "E260"
+        "E292"
       ],
       "theme_ids": [
-        "T05"
+        "T02"
       ],
-      "recommendations": [
-        "R009"
-      ],
+      "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     },
     {
-      "claim": "C096",
-      "package": "E",
+      "claim": "C117",
+      "package": "A",
       "priority": "first-pass",
       "sources": [
-        "E258",
-        "E259"
+        "E292"
       ],
       "theme_ids": [
-        "T05"
+        "T02"
       ],
-      "recommendations": [
-        "R009"
-      ],
+      "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
     }

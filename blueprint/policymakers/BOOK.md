@@ -1,7 +1,7 @@
 # Healthcare 2040
 ## A blueprint for policymakers and health-system leaders
 
-**Working manuscript, 30 November 2026 | Editorial version 0.3-draft**
+**Working manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is an independent, AI-assisted policy design and research project, not adopted government policy, a clinical guideline or a forecast. The empirical foundation is the project's [source register](../../evidence/SOURCES.md) and [claim ledger](../../evidence/claims.json). The material has not received independent scientific review. Quantitative scenarios are explicitly hypothetical. Country-specific legal and financial decisions require local expertise.
 
@@ -35,6 +35,14 @@ The policy choice is therefore between adding tools to today's processes and red
 
 **Decision:** commission a service-level baseline covering unmet need, patient journeys, task time, resource constraints, quality, harms and costs. Require each proposed investment to identify the deficit it addresses, the realistic alternative and who will own the next step.
 
+### The cost of failing to change
+
+There is a tendency to treat existing service arrangements as the neutral baseline and new technology as the only source of risk. That is not a sound basis for health policy. Waiting, missed diagnoses, incomplete follow-up and professional burden already matter. A new service must be compared with the actual alternative, including a feasible ordinary improvement. If a better configuration is independently established and appropriately authorized, avoiding unnecessary delay in its adoption becomes a legitimate objective.
+
+This is not a reason to replace clinical evidence with optimism. There are several different costs of waiting. Necessary research can prevent harmful premature deployment. Preparing interoperable interfaces, evaluation and receiving services in parallel may make a later useful capability available sooner. Repeating unrelated work can consume the same clinical and methods capacity that would otherwise investigate consequential questions. Measure these costs separately.
+
+A health ministry should be able to answer which services are ready, which remain research-only, which institutional constraint prevents progress and which investment might remove it. Do not ask for a percentage of all medical work that AI will replace by a particular date. Ask which task and pathway can be improved, how it is known, and how the improvement can reach patients. The [case for acceleration](ACCELERATION_CASE.md) develops this argument and considers its strongest objections.
+
 ## 2. What the evidence tells us about technological progress
 
 Medical AI has already moved beyond examination questions in a number of narrowly defined contexts. A prospective trial of autonomous diabetic retinopathy detection established diagnostic accuracy in a specified adult primary-care task (C024). In a different randomized pediatric service study, ACCESS, point-of-care screening was completed by all 81 participants assigned to the intervention compared with 22% of 83 assigned to conventional referral and education. This is a striking access outcome in that academic service, not proof of improved long-term vision or authorization for every population (C029; [E107](../../evidence/SOURCES.md#e107), [trial record](https://pubmed.ncbi.nlm.nih.gov/38212308/)).
@@ -60,6 +68,22 @@ The October 2026 Science publication on sequential diagnosis reports 83.2% and 8
 The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation.
 
 An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
+
+### An intervention can work without improving the ultimate endpoint
+
+The literature on AI-assisted colonoscopy provides a useful policy example. Earlier synthesis C030 reported a relative increase in overall adenoma detection. A newer October 2026 synthesis of randomized trials reports overall detection RR 1.16 (95% CI 1.12–1.20) across 63 trials, but advanced adenoma detection RR 1.03 (0.97–1.10) across 25 trials (C116). Advanced colorectal neoplasia detection did not clearly differ in five trials, while non-neoplastic detection increased in a separate subset (C117). The subsets differ; one cannot subtract their relative risks to reconstruct lesion mix in a common population. Nor can the reviews be counted as independent replications of overlapping trials.
+
+The policy response is to evaluate clinically meaningful endpoints and the consequences of downstream work. If a detection aid increases the number of findings, determine what kinds of findings are detected, what assessment and treatment follows, what burdens arise, and whether relevant patient outcomes improve. The result is not an argument against all detection assistance; it is an argument against purchasing a technology on an intermediate performance measure alone.
+
+The evidence also includes direct patient symptom outcomes in a 210-person randomized mental-health intervention (C060), with greater improvement at four and eight weeks against waitlist. Such findings are relevant to the ambition of expanding access to appropriate support. They do not establish equality to active human therapy, durability beyond the observed follow-up or safety of arbitrary chatbots. Design comparative trials that test actual access and clinical outcomes, with meaningful alternatives and appropriate response.
+
+### A portfolio of clinical opportunities, not a universal deployment ladder
+
+The initial strategy should differentiate evidence-rich defined services, promising but unresolved clinical tasks, and operational or administrative changes. A validated narrow device can be worth implementing even while more general agents remain research-only. In parallel, test the strongest sequential reasoning systems rather than assume their role must always be passive. Specialty evaluation should identify the actual information, action, physical resource and receiving services needed.
+
+A radiology programme may require diagnostic confirmation and treatment. A primary-care programme may require reliable follow-up and specialist access. A mental-health programme requires an appropriate clinical service and actual response. A surgical programme is constrained by physical skills, theatre and recovery capacity even if cognitive planning becomes inexpensive. These constraints suggest different investment priorities, not a ranking of which profession becomes obsolete.
+
+The [specialty decision playbook](../../implementation/specialties/DECISION_PLAYBOOK.md) contains twelve candidate pathways and four worked implementation cases. Each is a research or management proposal; no row independently establishes a clinical indication or delegated scope.
 
 ## 3. Design around the patient pathway
 
@@ -117,6 +141,22 @@ The new multi-resource synthetic model follows an invented service through 2040.
 
 Additional completed care is not a health outcome in itself. An evaluation must follow the eligible cohort including nonusers, people whose care remains incomplete and alternative care routes. Use clinical evidence rather than assigning health gains to each additional episode. The [multi-resource transition laboratory](../../research/simulations/multiresource-2040/README.md) and [quantitative decision framework](../../implementation/transition/QUANTITATIVE_DECISIONS.md) provide a starting point for locally calibrated research.
 
+### A financing compact for the transition
+
+A transformation budget is not a software budget. The main financial question is whether a complete service generates sufficient value relative to its opportunity cost, including the cost of making it clinically available. Four accounting ledgers help prevent false conclusions: actual provider cash expenditure; professional and physical resources used; patient and household burden; and clinical outcomes. Transfers between providers can affect each organization's feasibility without changing the total resource cost. The ledgers must be reconciled, not added indiscriminately.
+
+Imagine a fictional hospital that reduces professional documentation time while requiring no fewer paid shifts. The released time can be valuable, for instance by increasing appropriate care or reducing unpaid work. It is not an observed payroll saving. If a community team receives more work as a result, its actual capacity and funding matter. A budget presentation that credits the hospital with a large theoretical salary saving and ignores the receiving team is not an economic evaluation.
+
+A regional or national compact could fund common evaluation and portable integration separately from service implementation. Service payments could cover appropriate availability, defined work and actual receiving costs. Where costs and benefits accrue to different organizations, compare legally feasible joint financing and existing arrangements. Protect quality, patient choice and appropriate access; payment per activity can encourage unnecessary volume, while fixed budgets can create incentives to restrict care. These are candidate mechanisms that need local comparison rather than universal conclusions.
+
+Economic evidence should guide the scale of commitments. C098–C099 show both the presence of favorable evaluations and substantial gaps in cost reporting. A falling model price is a reason to update comparisons, not evidence that the whole service has become inexpensive. Include unsuccessful attempts, verification, outages, switching, workforce training, shared infrastructure and actual clinical response. Evaluate budget impact separately from cost-effectiveness. A service can be cost-effective yet require additional annual funding; a service can lower expenditure and still be undesirable if access or health outcomes worsen.
+
+### Who receives the benefits?
+
+A publicly financed system can explicitly choose to reinvest released resources in previously unmet needs or better working conditions. A multipayer system needs to examine who pays for integration, who receives savings and what incentives shape actual referrals. Neither should presume that a lower per-episode cost automatically benefits patients. Financial protection and accessible alternatives must be part of the evaluation.
+
+The public case for AI-native healthcare should be based on the possibility of better health, more appropriate access and humane care, not a promise that all healthcare spending will shrink. If safe and effective cognitive services become inexpensive, the opportunity may be to deliver valuable care that was previously unavailable. That may increase use and expenditure. The important comparison is benefit, affordability and alternative resource use, with explicit political accountability for the destination of any productivity dividend.
+
 ## 5. Safety and capability should advance together
 
 The most important long-term question is whether advancing AI systems and verification methods will reduce the cost of establishing and maintaining safe clinical performance. An optimistic trajectory is plausible: better generators may make fewer material mistakes, better checkers may detect more of those that remain, and reliable action infrastructure may prevent or contain execution errors. A less favorable trajectory is also plausible in some tasks: persuasive errors, shared failure modes, longer sequences of actions and increasing reliance can offset gains.
@@ -152,6 +192,14 @@ Education is a crucial part of the transition. Future professionals need clinica
 **Decision:** develop workforce plans with professional and patient participation. Support transition and training rather than assume a fixed number of jobs disappears. Protect necessary physical services and viable human care.
 
 See [institutional design](../../implementation/institutions/README.md), [specialties](../../implementation/specialties/README.md) and [workforce](../../implementation/workforce/README.md).
+
+### A different kind of clinical institution
+
+Under the conditional high-capability scenario, increasingly reliable cognitive work need not be routed through a professional simply because that routing was once essential. The institution should retain accountable clinical authority while investigating which tasks can be completed directly, which require verification, and which depend on physical or relational expertise. Professional participation should shape the design, but task allocation should not be frozen by historical job boundaries. Scope and authority are local legal and clinical decisions, not conclusions from benchmark rankings.
+
+A professional receiving only exceptions may face more complex cases and greater uncertainty than before. Training programmes need sufficient opportunities for independent reasoning, procedures, communication and judgment. Workforce plans should consider nursing, allied health, community services and other resources, not just physician time. A service may need more workers in a receiving role even if upstream cognition becomes much cheaper.
+
+Build an explicit transition agreement: which task changes are being tested, who participates, how training and practical competence are protected, where released resources go, and what the organization will do if the assumptions fail. Examine paid and unpaid time, retention and patient experience. The aim is to remove unnecessary work and improve health, not maximize occupational displacement.
 
 ## 7. Infrastructure, procurement and national governance
 

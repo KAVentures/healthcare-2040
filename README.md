@@ -38,6 +38,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Six-decision policy agenda](blueprint/policymakers/POLICY_AGENDA.md) · [National and regional implementation playbook](implementation/national-programme/README.md) · [Country decision cards](systems/NATIONAL_DECISION_CARDS.md) · [Publication readiness](blueprint/editorial/PUBLICATION_READINESS.md) · [Complete evidence review assignment](evidence/audit/REVIEW_ASSIGNMENTS.md)
 
+[Case for acceleration](blueprint/policymakers/ACCELERATION_CASE.md) · [Specialty decision playbook](implementation/specialties/DECISION_PLAYBOOK.md) · [Specialty endpoint evidence update](research/evidence-reviews/2026-specialty-endpoints-update.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

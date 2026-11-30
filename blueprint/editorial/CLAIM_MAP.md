@@ -54,3 +54,7 @@ Review 21 and C107–C113 support the new safety–capability sections. RadSaFE-
 ## Integrated manuscript update — 0.3-draft
 
 Review 22 and C114–C115 anchor the institutional-readiness addition. Prior research subsections have been relocated into relevant chapters rather than deleted. The updated chapter registry supersedes earlier chapter-location notes when sections moved. R007–R012 are candidate policy designs supported by heterogeneous evidence anchors, not independently graded recommendations. All three manuscripts retain shared uncertainty, and no new clinical efficacy estimate is asserted.
+
+## Specialty and acceleration chapter update — 0.3-draft.2
+
+C116–C117 (E292) and rechecks of C030, C060, C063 and C012 support new specialty and endpoint discussions. Additional theme links identify relevant research; a theme link is not a claim that every proposition appears verbatim in every edition. The acceleration and financing arguments are policy proposals and mechanisms, not causal estimates. Existing evidence limitations remain in force.

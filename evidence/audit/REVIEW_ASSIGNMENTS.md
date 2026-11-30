@@ -1,35 +1,31 @@
 # Complete claim-to-review assignment
 
-30 November 2026. This is editorial triage, not scientific appraisal or a record of reviewer appointments.
+30 November 2026. Editorial triage only. Every one of the 117 registered claims is assigned once to a primary review package. 24 claims remain without a chapter-theme link; this is not evidence that they are unimportant or absent from every manuscript. No independent reviewers have been appointed or completed appraisal.
 
-Every one of the 115 registered claim IDs is assigned exactly once to a primary review package. Cross-package expertise is encouraged. An assignment means the claim exists in the research ledger, not that it is quoted in a particular manuscript or supported by an independent study. 32 claims are not associated with a chapter theme in the current registry; these remain research-library material or require editorial reconciliation. Do not silently add them to the manuscripts or claim every proposition has been used.
+| Package | Proposed reviewers | Claims |
+|---|---|---:|
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 34 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 17 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 35 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 24 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 7 |
 
-| Package | Proposed reviewers | Claims | Output |
-|---|---|---:|---|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 32 | Verify actual endpoints and comparators, assess risk of bias, benchmark contamination, clinical severity, source access, population applicability, confidence intervals, and distinguish retrospective/simulated evaluations from prospective care. |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 17 | Verify eligible denominators, intervention uptake, missingness, meaningful endpoints, actual referral/response, alternatives, adverse outcomes and equity. Do not equate screening completion or detection with long-term health improvement. |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 35 | Distinguish time, capacity, cash and outcomes; assess costs, confounding, review overlap, denominator and price year, real staffing and receiving resources. Independently run and inspect associated mathematical and simulation work. |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 24 | Verify dates, exact scope, primary legal sources where applicable, policy versus enacted obligations, local responsibilities, procurement and institutional feasibility. Do not treat readiness surveys as clinical outcomes. |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 7 | Verify methodological and execution claims, trial-access metrics, audit and feedback, publication context and actual accountability. Confirm every assertion affected by editorial or version changes. |
-
-## Claim-level review index
-
-Priority means potential impact on the publication, not that the finding is false. All claims remain independently unreviewed unless a future dated qualified appraisal explicitly documents otherwise.
+## Claim index
 
 | Claim | Package | Priority | Source IDs | Chapter themes | Candidate recommendations |
 |---|---|---|---|---|---|
 | C001 | A | first-pass | E001 | T02 | R007 |
 | C002 | A | standard | E002 | T02 | — |
-| C003 | C | standard | E003 | Not mapped | — |
+| C003 | C | standard | E003 | T04 | — |
 | C004 | E | standard | E004, E005 | T09 | — |
 | C005 | C | standard | E003 | T04 | — |
 | C006 | B | first-pass | E006 | T02 | R008 |
 | C007 | B | first-pass | E026 | T02 | — |
 | C008 | A | standard | E028 | T05 | — |
 | C009 | A | standard | E027 | T05 | — |
-| C010 | C | standard | E016 | Not mapped | — |
-| C011 | C | standard | E034 | Not mapped | — |
-| C012 | C | standard | E037 | Not mapped | — |
+| C010 | C | standard | E016 | T03 | — |
+| C011 | C | standard | E034 | T03 | — |
+| C012 | C | standard | E037 | T04 | — |
 | C013 | A | first-pass | E038 | T02 | R010 |
 | C014 | A | standard | E039 | T05 | — |
 | C015 | D | standard | E047 | Not mapped | — |
@@ -47,7 +43,7 @@ Priority means potential impact on the publication, not that the finding is fals
 | C027 | A | standard | E092 | Not mapped | — |
 | C028 | D | standard | E099 | T07 | — |
 | C029 | B | first-pass | E107 | T02 | R008 |
-| C030 | A | standard | E110 | Not mapped | — |
+| C030 | A | standard | E110 | T02 | — |
 | C031 | A | standard | E114 | T05 | — |
 | C032 | A | standard | E112 | Not mapped | — |
 | C033 | C | standard | E118 | Not mapped | — |
@@ -62,7 +58,7 @@ Priority means potential impact on the publication, not that the finding is fals
 | C042 | C | standard | E141, E142 | T04 | — |
 | C043 | C | standard | E143 | T04 | — |
 | C044 | C | standard | E150 | Not mapped | — |
-| C045 | C | standard | E147 | Not mapped | R006 |
+| C045 | C | standard | E147 | T04 | R006 |
 | C046 | B | standard | E121, E155 | T01, T08 | R012 |
 | C047 | B | standard | E121, E155 | T01, T08 | R012 |
 | C048 | B | standard | E156 | T08 | — |
@@ -77,10 +73,10 @@ Priority means potential impact on the publication, not that the finding is fals
 | C057 | A | first-pass | E186 | Not mapped | — |
 | C058 | A | standard | E187 | Not mapped | — |
 | C059 | A | standard | E191 | T02 | — |
-| C060 | B | standard | E189 | Not mapped | — |
+| C060 | B | standard | E189 | T02 | — |
 | C061 | A | standard | E193 | Not mapped | — |
 | C062 | A | standard | E199 | Not mapped | — |
-| C063 | A | standard | E196 | Not mapped | — |
+| C063 | A | standard | E196 | T02 | — |
 | C064 | B | standard | E204 | Not mapped | — |
 | C065 | D | standard | E207, E208 | T07 | — |
 | C066 | D | standard | E206 | T07 | — |
@@ -95,7 +91,7 @@ Priority means potential impact on the publication, not that the finding is fals
 | C075 | D | standard | E222, E223 | T08 | — |
 | C076 | D | standard | E224 | T08 | — |
 | C077 | C | standard | E225 | T09 | R011 |
-| C078 | C | standard | E226 | T09 | — |
+| C078 | C | standard | E226 | T06, T09 | — |
 | C079 | C | standard | E229, E230 | T09 | — |
 | C080 | C | standard | E228 | T09 | — |
 | C081 | B | standard | E234 | T02 | R008 |
@@ -133,11 +129,7 @@ Priority means potential impact on the publication, not that the finding is fals
 | C113 | A | standard | E286 | T02 | R010 |
 | C114 | D | first-pass | E291 | T07 | R007, R009, R012 |
 | C115 | D | first-pass | E291 | T07 | R011 |
+| C116 | A | first-pass | E292 | T02 | — |
+| C117 | A | first-pass | E292 | T02 | — |
 
-The [machine-readable assignments](REVIEW_ASSIGNMENTS.json) contain the same assignments. The [claim ledger](../claims.json) contains the propositions and limitations; the [source register](../SOURCES.md) contains source locators. The [targeted primary-source recheck](../../research/evidence-reviews/2026-publication-anchor-recheck.md) records new access outcomes. It is not independent peer review.
-
-## Reviewer acceptance
-
-For each claim, independently retrieve and identify the correct study version; verify the exact proposition, numerator, denominator, comparator, endpoint, design and uncertainty; assess limitations, conflicts and applicability; note overlap with related reports; record review scope and unresolved questions. Distinguish correction, confirmation of extraction, assessment of bias and evidence certainty. A verified numerical extraction does not establish a clinically meaningful effect or authorize implementation.
-
-If an assertion changes, identify each affected recommendation, chapter, technical document, figure and translated summary. Preserve a dated correction rather than silently overwrite the prior record. A recommendation may remain a hypothesis even when all its empirical anchors have been correctly extracted.
+See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify the original study, exact proposition, comparator, population, outcome, denominator, uncertainty, limitations, conflicts and applicability; record review scope and any disagreement. A verified extraction is not independent clinical validation. Maintain dated corrections and update affected editions and recommendations. See [specialty endpoint update](../../research/evidence-reviews/2026-specialty-endpoints-update.md) for recent retrieval status.

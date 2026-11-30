@@ -24,3 +24,7 @@ Each plan contains current evidence anchors, a future operating design, comparat
 | Pharmacy | Reconciliation and verification workflow | Incorrect orders, authority and alert burden |
 
 No row ranks a profession or implies current authority. Model evaluation should match exact population, workflow, data and version. See [specialty comparison matrix](COMPARISON.md).
+
+## Decision-oriented companion
+
+See the [specialty decision playbook](DECISION_PLAYBOOK.md) and [endpoint evidence update](../../research/evidence-reviews/2026-specialty-endpoints-update.md), including C116–C117. These distinguish detection, symptoms, professional burden and clinical outcomes. No new clinical permissions are implied.

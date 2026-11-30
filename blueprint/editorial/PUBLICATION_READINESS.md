@@ -44,4 +44,8 @@ The next increment should prioritize the highest-impact missing independent evid
 
 ## Complete review allocation and source recheck
 
-Every registered claim now has a proposed primary review package in the [complete assignment index](../../evidence/audit/REVIEW_ASSIGNMENTS.md). The [anchor recheck](../../research/evidence-reviews/2026-publication-anchor-recheck.md) confirms selected abstract and HTML extractions and records access blockers. Neither is independent appraisal. The 31 currently unmapped claims remain explicitly visible as research-library material or unresolved editorial coverage; no automatic insertion into books is warranted.
+Every registered claim now has a proposed primary review package in the [complete assignment index](../../evidence/audit/REVIEW_ASSIGNMENTS.md). The [anchor recheck](../../research/evidence-reviews/2026-publication-anchor-recheck.md) confirms selected abstract and HTML extractions and records access blockers. Neither is independent appraisal. The 32 previously unmapped claims remain explicitly visible as research-library material or unresolved editorial coverage; no automatic insertion into books is warranted.
+
+## 0.3-draft.2 update
+
+The three manuscripts were expanded with the acceleration argument, financing compact, institutional and professional redesign, specialty comparisons and public accountability. The policy case and specialty decision playbook are linked companions. C116–C117 were added after a primary abstract recheck; all 117 claims have primary review assignments, and 24 remain without chapter-theme links. This count supersedes prior snapshots. No independent review, full-text critical appraisal, audience testing or final publication completed.

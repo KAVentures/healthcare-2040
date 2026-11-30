@@ -1,5 +1,9 @@
 # Changelog
 
+## Research and editorial increment 0.3-draft.2 — 2026-11-30
+
+Expanded all three continuous manuscripts: comparative case for acceleration, financing compact, professional institutions, specialty-specific decisions and accessible public narrative. Added an acceleration argument, twelve-pathway decision playbook, four worked cases and targeted specialty endpoint review. Added E292 and C116–C117, rechecked selected prior abstracts and updated review assignments, claim map and structural audit. No independent appraisal, clinical authority or computational testing claimed.
+
 ## Editorial review increment 0.3-draft.1 — 2026-11-30
 
 Assigned all 115 registered claims to five proposed external review packages, with explicit chapter and recommendation mappings, priority and status. Rechecked selected primary source HTML/abstracts, including Kenyan clinical trial, diabetes prevention trial and economic review, and recorded unsuccessful numerical retrievals. Updated claim limitations and publication-review resources. No independent appraisal, new clinical result or full-text verification of blocked records claimed.

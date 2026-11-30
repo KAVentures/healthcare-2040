@@ -484,7 +484,7 @@
       "design": "systematic review and meta-analysis",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Intermediate endpoint; full bias and heterogeneity assessment pending; no mortality benefit inferred."
+      "limitations": "Intermediate endpoint; full bias and heterogeneity assessment pending; no mortality benefit inferred. Newer synthesis E292/C116–C117 distinguishes advanced and non-neoplastic outcomes; do not infer advanced-lesion or mortality benefit from overall detection."
     },
     {
       "id": "C031",
@@ -970,7 +970,7 @@
       "design": "randomized controlled trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety."
+      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety. PubMed abstract rechecked 2026-11-30: 106 versus 104 randomized; symptom outcomes at 4 and 8 weeks, waitlist control without app access during the study. Self-rated alliance is not a randomized comparison with a human therapist. Full safety and attrition appraisal pending."
     },
     {
       "id": "C061",
@@ -1018,7 +1018,7 @@
       "design": "systematic review and meta-analysis",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed abstract; full subgroup and bias extraction pending."
+      "limitations": "Indexed abstract; full subgroup and bias extraction pending. Indexed abstract PMID 41470188 rechecked; direct full-study subgroup and bias assessment pending."
     },
     {
       "id": "C064",
@@ -1863,6 +1863,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "No direct competency assessment or estimate of training effectiveness; same underlying survey as C114."
+    },
+    {
+      "id": "C116",
+      "type": "observation",
+      "text": "An October 2026 meta-analysis reported higher overall adenoma detection with computer-aided detection (63 trials; RR 1.16, 95% CI 1.12–1.20; I² 61.2%) but no clear increase in advanced adenoma detection (25 trials; RR 1.03, 95% CI 0.97–1.10).",
+      "sources": [
+        "E292"
+      ],
+      "locator": "Published PubMed abstract PMID 42842165, opened 2026-11-30",
+      "setting": "Randomized comparisons of real-time computer-aided detection in colonoscopy",
+      "comparator": "Colonoscopy without computer-aided detection",
+      "outcome": "Overall and advanced adenoma detection",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different trial subsets, likely overlap with C030; abstract rechecked, independent full-text appraisal pending. No cancer incidence or mortality effect established."
+    },
+    {
+      "id": "C117",
+      "type": "observation",
+      "text": "The same meta-analysis reported no clear difference in advanced colorectal neoplasia detection (5 trials; RR 1.02, 95% CI 0.95–1.09) and higher non-neoplastic lesion detection (9 trials; RR 1.16, 95% CI 1.03–1.31).",
+      "sources": [
+        "E292"
+      ],
+      "locator": "Published PubMed abstract PMID 42842165, opened 2026-11-30",
+      "setting": "Randomized comparisons of real-time computer-aided detection in colonoscopy",
+      "comparator": "Colonoscopy without computer-aided detection",
+      "outcome": "Advanced colorectal neoplasia and non-neoplastic lesion detection",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different outcome-specific trial sets; not proof of equivalence or measured downstream harms. Same review as C116."
     }
   ]
 }

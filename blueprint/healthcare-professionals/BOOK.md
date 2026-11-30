@@ -1,7 +1,7 @@
 # Healthcare 2040
 ## A guide for physicians, nurses and healthcare professionals
 
-**Working manuscript, 30 November 2026 | Editorial version 0.3-draft**
+**Working manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is an independent, AI-assisted design and research guide, not a clinical guideline, medical advice, workforce forecast or authorization to change practice. Its evidence is shared with the policymaker and public editions. Specific clinical tools and workflows require appropriate local evaluation, authority and training.
 
@@ -28,6 +28,16 @@ A large pragmatic primary-care trial in Kenya did not demonstrate improvement in
 The important clinical question is not whether AI is good or bad in general. It is what a particular configuration can accomplish with the actual information, patients and professional resources available. Technical progress is a reason to test newer and more ambitious designs, not permission to change clinical actions without evidence.
 
 Read evidence with the endpoint in mind. A correct answer to a simulated case is not a completed treatment pathway. A diagnostic accuracy study is not a mortality trial. A short-term symptom improvement is not proof of durable benefit. A study showing no statistically significant difference is not necessarily an equivalence study. These distinctions apply equally to favorable and unfavorable research.
+
+### Read the evidence as a clinician
+
+A positive diagnostic study should answer what was detected and in whom. For example, a 2026 synthesis found higher overall adenoma detection with computer-aided colonoscopy, but no clear increase in advanced adenoma detection (C116). The difference matters when considering procedure burden, pathology and follow-up. This does not invalidate the technology or determine its use for your patients; it tells you which clinical questions remain unresolved.
+
+In mental healthcare, a randomized study of a particular generative AI intervention found greater short-term symptom improvements than a waitlist (C060). This is more clinically direct than a test of medical knowledge. It is not a comparison with active psychotherapy or evidence about every general-purpose chatbot. When considering a new service, inspect eligibility, intervention, comparator, outcomes, safety and follow-up. A clinically meaningful result is specific to the tested arrangement.
+
+In documentation, a stepped-wedge randomized study reported less exhaustion and time spent on notes (C012). Not all wellbeing outcomes improved. If a local programme releases time, your organization should ask whether it actually reduces burden, improves continuity or supports more appropriate care. None of those destinations can be inferred from the number of generated notes.
+
+The skill is not to become an expert on every model benchmark. It is to identify the clinical question the evidence actually answers, and what additional evidence your service needs.
 
 ## 3. Work effectively with a capable assistant
 
@@ -127,6 +137,18 @@ In each case, choose the outcome before choosing the tool. Ask the people who re
 
 These are research examples rather than clinical protocols. The appropriate clinical pathways and professional scope remain those established through local authority and evidence.
 
+### What implementation looks like in four clinical settings
+
+**Emergency care.** A department may have excellent initial assessment but long waits for investigations and admission. An information assistant can improve clinical work without resolving boarding. Compare actual time to appropriate assessment and care, outstanding work, patient outcomes and burden across roles. A model that prepares a convincing plan cannot supply a missing examination or staffed bed. The solution may combine stronger reasoning with ordinary flow and receiving capacity improvements.
+
+**Primary care.** A practice can investigate information preparation, documentation and owned follow-up. Measure the actual quality of records, corrections, unresolved results, access and continuity. If a service gives you back time, decide where it is most useful. Less unpaid work may be a meaningful success even if visit counts do not increase. If a better model becomes available, examine whether existing review remains necessary within the appropriate local process.
+
+**Diagnostic and procedural services.** In radiology or endoscopy, better detection can create additional requests for confirmation. In dermatology, evidence summarized in C063 raises concern about differences in performance across skin tones and settings. Assess representative acquisition conditions, clinically relevant endpoints and actual receiving services. A highly capable system may still require different evaluation when used on a new population or with a different device.
+
+**Mental and longitudinal healthcare.** A digital intervention may help people who cannot easily attend a regular programme. It must be evaluated as a defined service, with appropriate clinical eligibility, response, patient preference and alternatives. Measure symptoms, function, duration and actual access rather than chat activity. Continuous monitoring should not be introduced simply because it is technically feasible.
+
+These examples do not change clinical guidance. They show how to propose an evaluation that is useful to your own service. Use the [specialty decision playbook](../../implementation/specialties/DECISION_PLAYBOOK.md) to discuss comparators and outcomes with service leaders.
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.
@@ -154,6 +176,14 @@ The project proposes an educational design that includes ordinary clinical found
 Use synthetic cases and approved educational tools rather than putting patient information into an unapproved system. Compare your reasoning with a verified reference. Notice whether assistance changes your learning process, including whether you can explain a decision without the tool afterward. In formal assessment, independent review and professional competency standards remain necessary.
 
 Workplaces need training for their actual systems: what information they see, what actions are permitted, how exceptions are received and how to continue during an outage. A generic AI course cannot establish competence in a particular clinical workflow. As models and interfaces change, review affected training and evidence.
+
+### Professional competence in a rapidly changing service
+
+If AI eventually performs some information-intensive tasks better than conventional clinical work, training should not simply teach professionals to duplicate them. It should develop the ability to assess uncertain information, understand evidence, use approved systems effectively, recognize when the situation is outside scope, and maintain necessary independent competence. Practical skills and communication require actual experience. A generated answer or competency score cannot establish the ability to care for a patient.
+
+Education teams should observe which cases trainees actually see after a workflow changes. If routine work is delegated, training opportunities may become less frequent or concentrated in complex exceptions. Assess this deliberately. Include other professions whose work changes. Maintain appropriate practice during outages and when information is incomplete.
+
+The aim is not to make every professional a permanent reviewer of machine outputs, or remove people from care without evidence. It is to create roles in which the combination of skills and technology demonstrably benefits patients. Ask for actual evidence when a new review requirement is imposed, and when it is proposed to remove one.
 
 ## 9. Participate in redesign
 

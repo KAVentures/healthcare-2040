@@ -1,7 +1,7 @@
 # Healthcare 2040
 ## Better healthcare for everyone in the age of artificial intelligence
 
-**Working public manuscript, 30 November 2026 | Editorial version 0.3-draft**
+**Working public manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is a vision of what healthcare could become, based on a developing research project. It is not a promise of future services or advice about your own health. The same evidence supports the editions for healthcare professionals and policymakers. Independent scientific review is still needed.
 
@@ -38,6 +38,14 @@ The lesson is bigger than eye screening. If a useful service can be delivered wh
 Other researchers have studied AI-assisted ultrasound measurements using less specialized equipment and novice operators. Some of these defined measurement tasks have shown promising accuracy. It does not mean a machine can perform every part of pregnancy care, or that a complete examination should be replaced. It shows why better information technology may sometimes help bring a specific service closer to people.
 
 There is also research into AI support for healthcare workers' reasoning, documentation and communication. Results vary. For example, a large study in Kenyan primary care did not demonstrate a reduction in its main measure of treatment failure within two weeks (C006). This is why research with actual patients matters alongside tests of medical knowledge. Some tools help; some do not improve the outcome being studied. Some new systems make errors. The future should be shaped by evidence about which arrangements actually work, not by whether a product sounds impressive.
+
+### Why finding more is not always helping more
+
+Suppose a new computer helps doctors notice more findings during an examination. This can be very useful if those findings lead to appropriate care that improves health. Sometimes additional findings are less important, and further tests or procedures create time, expense and worry. A 2026 review of AI-assisted colonoscopy found that more people had adenomas detected overall, but it did not clearly show increased detection of advanced adenomas. Researchers need to examine what those extra findings mean for patients over time.
+
+This is not a reason to dismiss better detection. It is a reason to focus on what happens next. The best future technologies should be judged by whether they help people receive appropriate care and avoid unnecessary burden, not by whether they generate more alerts or identify more abnormalities.
+
+There are also promising studies that measure symptoms directly. A trial of one carefully developed mental-health chatbot reported greater improvement in certain symptoms over a short period than waiting for access. It does not show that general chatbots replace therapists or provide safe crisis care. A future service might offer more people appropriate support, while preserving access to human professionals and testing longer-term results.
 
 ## 3. Why better information can change healthcare
 
@@ -149,6 +157,14 @@ The opposite is also possible. A technology might produce more tests or recommen
 
 Governments should make sure that the benefits of useful innovations reach patients and are not absorbed entirely by administrative costs or inaccessible services. They should compare new designs with ordinary ways of improving healthcare, such as better staffing, coordination or transport.
 
+### What affordable healthcare really means
+
+A service can become much cheaper to operate without making the whole health system less expensive. People who previously could not obtain appropriate care may finally receive it. That could be a very good outcome even if more money is spent. The important questions are what health benefits people receive, whether care is affordable for households, and whether the same resources could achieve more elsewhere.
+
+A cheaper consultation or answer also does not replace a necessary test, medicine or physical treatment. Governments and health organizations should plan the entire service, including people who need further help. If technology frees a healthcare worker's time, the organization should decide whether it will be used to see more patients, give people more time, reduce excessive workloads or support training. These are choices about what healthcare is for.
+
+The project proposes that useful, appropriately evaluated medical intelligence could eventually become widely available, including to people who cannot pay for premium technology. That is an ambition rather than a description of a current universal service. Fair financing, patient choice and actual care must accompany it.
+
 ## 9. How we could get there
 
 A future with better healthcare will not arrive everywhere at once. The project proposes a series of steps.
@@ -170,6 +186,12 @@ Governments and healthcare organizations can begin by choosing a few real proble
 They can also prepare for much more capable technology without committing to a particular product. The goal is to make useful improvements easier to introduce and inferior systems easier to replace. This may require changing payment, training and the way organizations work together, not just buying computers.
 
 Each year, the public should be able to learn what changed, what outcomes improved, what problems remained and how much the service actually cost. A good result could mean more people obtain the care they need, fewer avoidable journeys, more time with healthcare workers or better health. The future should be measured in those terms.
+
+### How fast should change happen?
+
+There are good reasons to be careful when a technology could affect someone's health. There are also good reasons not to make people wait unnecessarily for services that have been shown to help. The solution is to improve the way evidence is gathered, independently checked and acted upon. It is possible to prepare reliable computer systems, train teams and organize follow-up before the next major technological advance arrives.
+
+The future will not be the same in every part of medicine or every country. Some changes can be tested and introduced sooner, while others may remain unsuitable for many years. People should be told what is actually available and what remains research. A useful system should be able to adopt better technology promptly and remove technology that does not work. The speed of change is valuable only when the change makes healthcare better.
 
 ## 10. How will we know whether the future is better?
 

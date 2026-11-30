@@ -1443,3 +1443,10 @@ Indexed official summary; relevance and quality of data matter. US device contex
 OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html
 
 Official HTML chapter, Box 1.4 and sections 1.6–1.7 consulted. Same report family as E225; readiness survey draws on the already registered OECD Scaling Artificial Intelligence in Health report. Not an independent survey replication or estimate of an intervention effect. Confirm current legal requirements using primary legal sources.
+
+## Specialty outcomes and implementation priorities — 2026-11-30
+
+## E292
+Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/
+
+Primary abstract opened. Search through 27 August 2026; 90 eligible trial families, 64 contributing to at least one primary synthesis. Different outcome-specific trial subsets. Likely overlap with E110 and other colonoscopy reviews; not independent replication across all underlying trials. Full-text study-level appraisal pending.
