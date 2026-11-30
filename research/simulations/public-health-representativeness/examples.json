@@ -1,0 +1,107 @@
+[
+  {
+    "id": "imbalanced_coverage",
+    "groups": [
+      {
+        "id": "A",
+        "N": 800,
+        "observed": 720,
+        "positive": 72,
+        "missing_low": 0,
+        "missing_high": 1
+      },
+      {
+        "id": "B",
+        "N": 200,
+        "observed": 40,
+        "positive": 16,
+        "missing_low": 0,
+        "missing_high": 1
+      }
+    ]
+  },
+  {
+    "id": "balanced_coverage",
+    "groups": [
+      {
+        "id": "A",
+        "N": 800,
+        "observed": 640,
+        "positive": 64,
+        "missing_low": 0,
+        "missing_high": 1
+      },
+      {
+        "id": "B",
+        "N": 200,
+        "observed": 160,
+        "positive": 64,
+        "missing_low": 0,
+        "missing_high": 1
+      }
+    ]
+  },
+  {
+    "id": "missing_stratum",
+    "groups": [
+      {
+        "id": "A",
+        "N": 800,
+        "observed": 720,
+        "positive": 72,
+        "missing_low": 0,
+        "missing_high": 1
+      },
+      {
+        "id": "B",
+        "N": 200,
+        "observed": 0,
+        "positive": 0,
+        "missing_low": 0,
+        "missing_high": 1
+      }
+    ]
+  },
+  {
+    "id": "full_observation",
+    "groups": [
+      {
+        "id": "A",
+        "N": 800,
+        "observed": 800,
+        "positive": 80,
+        "missing_low": 0,
+        "missing_high": 1
+      },
+      {
+        "id": "B",
+        "N": 200,
+        "observed": 200,
+        "positive": 80,
+        "missing_low": 0,
+        "missing_high": 1
+      }
+    ]
+  },
+  {
+    "id": "restricted_assumption",
+    "groups": [
+      {
+        "id": "A",
+        "N": 800,
+        "observed": 720,
+        "positive": 72,
+        "missing_low": 0.05,
+        "missing_high": 0.5
+      },
+      {
+        "id": "B",
+        "N": 200,
+        "observed": 40,
+        "positive": 16,
+        "missing_low": 0.05,
+        "missing_high": 0.5
+      }
+    ]
+  }
+]

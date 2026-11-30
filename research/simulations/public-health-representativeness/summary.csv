@@ -1,0 +1,6 @@
+scenario,N,observed,positive,coverage,pooled_observed_rate,standardized_observed_rate,lower,upper,width
+imbalanced_coverage,1000,760,88,0.76,0.1157894737,0.16,0.088,0.328,0.24
+balanced_coverage,1000,800,128,0.8,0.16,0.16,0.128,0.328,0.2
+missing_stratum,1000,720,72,0.72,0.1,,0.072,0.352,0.28
+full_observation,1000,1000,160,1,0.16,0.16,0.16,0.16,0
+restricted_assumption,1000,760,88,0.76,0.1157894737,0.16,0.1,0.208,0.108
