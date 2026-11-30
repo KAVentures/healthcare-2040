@@ -1,0 +1,58 @@
+{
+  "notice": "Fictional example; structural declarations only; no scientific verification or clinical authorization. Separately computed in JavaScript.",
+  "questions": 3,
+  "attempts": 6,
+  "phases": {
+    "confirmation": 1,
+    "exploration": 4,
+    "reproduction": 1
+  },
+  "statuses": {
+    "candidate": 2,
+    "failed": 1,
+    "inconclusive": 1,
+    "no_result": 1,
+    "pending": 1
+  },
+  "per_question": [
+    {
+      "question": "Q1",
+      "status": "closed",
+      "attempts": 3,
+      "statuses": {
+        "candidate": 1,
+        "failed": 1,
+        "inconclusive": 1
+      }
+    },
+    {
+      "question": "Q2",
+      "status": "open",
+      "attempts": 2,
+      "statuses": {
+        "candidate": 1,
+        "pending": 1
+      }
+    },
+    {
+      "question": "Q3",
+      "status": "closed",
+      "attempts": 1,
+      "statuses": {
+        "no_result": 1
+      }
+    }
+  ],
+  "flags": [
+    {
+      "question": "Q2",
+      "attempt": "A4",
+      "reason": "no_completed_confirmation"
+    },
+    {
+      "question": "Q2",
+      "attempt": "A5",
+      "reason": "pending"
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — research attempt bookkeeping — 2026-11-30
+
+Added a research attempt register, schema, fictional example, read-only audit, test definitions and example report; refreshed the canonical evidence dependency snapshot after the discovery increment. Structural bookkeeping only; no actual scientific verification, clinical authorization or Python execution claimed.
+
 ## Research increment — AI-native medical discovery — 2026-11-30
 
 Added E310–E315, C139–C144, discovery evidence review, six research architecture modules, H52–H54, comparative protocol, WP022 and 432 synthetic scenarios. Expanded three manuscripts and updated review assignments and structural evidence checks. Indexed source discovery with publisher access failures; independent appraisal, actual research and Python execution pending.

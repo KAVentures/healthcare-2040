@@ -31,3 +31,7 @@ A research agent may identify a plausible explanation or generate code that exec
 ## Stop and disposition
 
 Stop or escalate when the data cannot answer the question, methods are invalid, scope would be exceeded, resources are exhausted or independent verification cannot be performed. Record no-result, failed replication and inconclusive outcomes. No output is promoted to clinical use by the harness. Research owners retain responsibility for actual decisions.
+
+## Machine-readable prototype
+
+The [research attempt register](../../research/attempt-registry/README.md) demonstrates declared exploration and confirmation separation, pending verification and failure records. It does not establish genuine holdout independence, timing, reviewer independence or clinical research authorization.

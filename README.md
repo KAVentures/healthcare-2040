@@ -160,3 +160,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-native medical research
 
 [Research architecture](implementation/research-native/README.md) · [Evidence review](research/evidence-reviews/2026-ai-native-discovery.md) · [Comparative protocol](research/protocols/ai-native-research.md) · [WP022](research/working-papers/022-discovery-verification.md) · [Synthetic discovery laboratory](research/simulations/discovery-verification/README.md). No empirical programme effect, independent appraisal or clinical authorization asserted.
+
+[Research attempt register](research/attempt-registry/README.md) — a read-only structural audit and fictional example separating exploration, reproduction and confirmation.

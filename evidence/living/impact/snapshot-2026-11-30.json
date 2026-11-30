@@ -1,11 +1,11 @@
 {
   "notice": "Read-only registered structural graph; not independent scientific appraisal or clinical impact. Computed in JavaScript.",
-  "source_commit": "643b925eab1ed5e722143d0908c27b3ff1fb1dad",
+  "source_commit": "63c4870641e97c51d3a1d9baed266eec61e1b6a9",
   "inventory": {
-    "nodes": 469,
-    "edges": 364,
-    "sources": 309,
-    "claims": 138,
+    "nodes": 481,
+    "edges": 376,
+    "sources": 315,
+    "claims": 144,
     "recommendations": 12,
     "themes": 10,
     "sources_without_registered_dependents": 153,
@@ -2668,6 +2668,66 @@
       "themes": 1,
       "affected_ids": [
         "C138",
+        "T10"
+      ]
+    },
+    {
+      "source": "E310",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C139",
+        "T10"
+      ]
+    },
+    {
+      "source": "E311",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C140",
+        "T10"
+      ]
+    },
+    {
+      "source": "E312",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C141",
+        "T10"
+      ]
+    },
+    {
+      "source": "E313",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C142",
+        "T10"
+      ]
+    },
+    {
+      "source": "E314",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C143",
+        "T10"
+      ]
+    },
+    {
+      "source": "E315",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C144",
         "T10"
       ]
     }

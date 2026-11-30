@@ -48,3 +48,5 @@ Identify several concrete decisions that lack evidence; define ordinary research
 - [Mathematical working note](../../research/working-papers/022-discovery-verification.md)
 
 No independent programme evaluation, actual institution participation, clinical authorization or patient data is asserted.
+
+[Research attempt register and audit prototype](../../research/attempt-registry/README.md). The example is fictional and the audit is structural, not scientific verification.

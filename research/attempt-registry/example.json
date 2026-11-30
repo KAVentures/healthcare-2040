@@ -1,0 +1,115 @@
+{
+  "notice": "Fictional research bookkeeping example, not real study or reviewer records.",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Does a fictional planning method improve a prespecified synthetic endpoint?",
+      "status": "closed",
+      "disposition": "inconclusive after independent confirmation attempt"
+    },
+    {
+      "id": "Q2",
+      "question": "Can a fictional workflow statistic be reproduced from synthetic input?",
+      "status": "open",
+      "disposition": "verification pending"
+    },
+    {
+      "id": "Q3",
+      "question": "Is a fictional causal question answerable with available variables?",
+      "status": "closed",
+      "disposition": "not identifiable with stated data"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "A1",
+      "question_id": "Q1",
+      "phase": "exploration",
+      "status": "failed",
+      "started": "2026-11-01",
+      "finished": "2026-11-02",
+      "data_ids": [
+        "synthetic-dev-1"
+      ],
+      "plan_id": null,
+      "parent_attempt": null,
+      "reviewer_relationship": "not_reviewed",
+      "result": "Candidate approach failed specified consistency check."
+    },
+    {
+      "id": "A2",
+      "question_id": "Q1",
+      "phase": "exploration",
+      "status": "candidate",
+      "started": "2026-11-03",
+      "finished": "2026-11-04",
+      "data_ids": [
+        "synthetic-dev-2"
+      ],
+      "plan_id": null,
+      "parent_attempt": null,
+      "reviewer_relationship": "not_reviewed",
+      "result": "Candidate selected for independent confirmation; not a verified finding."
+    },
+    {
+      "id": "A3",
+      "question_id": "Q1",
+      "phase": "confirmation",
+      "status": "inconclusive",
+      "started": "2026-11-06",
+      "finished": "2026-11-08",
+      "data_ids": [
+        "synthetic-holdout-1"
+      ],
+      "plan_id": "fictional-frozen-plan-1",
+      "parent_attempt": "A2",
+      "reviewer_relationship": "declared_independent",
+      "result": "Prespecified confirmation did not resolve the question."
+    },
+    {
+      "id": "A4",
+      "question_id": "Q2",
+      "phase": "exploration",
+      "status": "candidate",
+      "started": "2026-11-09",
+      "finished": "2026-11-10",
+      "data_ids": [
+        "synthetic-dev-3"
+      ],
+      "plan_id": null,
+      "parent_attempt": null,
+      "reviewer_relationship": "not_reviewed",
+      "result": "Candidate statistic; awaiting reproduction."
+    },
+    {
+      "id": "A5",
+      "question_id": "Q2",
+      "phase": "reproduction",
+      "status": "pending",
+      "started": "2026-11-11",
+      "finished": null,
+      "data_ids": [
+        "synthetic-dev-3"
+      ],
+      "plan_id": "fictional-reproduction-plan-1",
+      "parent_attempt": "A4",
+      "reviewer_relationship": "not_reviewed",
+      "result": null
+    },
+    {
+      "id": "A6",
+      "question_id": "Q3",
+      "phase": "exploration",
+      "status": "no_result",
+      "started": "2026-11-12",
+      "finished": "2026-11-12",
+      "data_ids": [
+        "synthetic-schema-1"
+      ],
+      "plan_id": null,
+      "parent_attempt": null,
+      "reviewer_relationship": "not_reviewed",
+      "result": "Necessary identification information unavailable."
+    }
+  ]
+}
