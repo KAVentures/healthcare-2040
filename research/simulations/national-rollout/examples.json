@@ -1,0 +1,120 @@
+[
+  {
+    "id": "balanced",
+    "profile": "balanced",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none"
+  },
+  {
+    "id": "low_capital",
+    "profile": "balanced",
+    "budget_pct": 75,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none"
+  },
+  {
+    "id": "higher_recurrent",
+    "profile": "balanced",
+    "budget_pct": 100,
+    "running_pct": 150,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none"
+  },
+  {
+    "id": "review_limited",
+    "profile": "review_limited",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none"
+  },
+  {
+    "id": "installation_limited",
+    "profile": "installation_limited",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none"
+  },
+  {
+    "id": "recurrent_limited",
+    "profile": "recurrent_limited",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none"
+  },
+  {
+    "id": "early_shock",
+    "profile": "balanced",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "early"
+  },
+  {
+    "id": "late_shock",
+    "profile": "balanced",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "late"
+  },
+  {
+    "id": "B_gate_blocked",
+    "profile": "balanced",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": false,
+    "shock": "none"
+  },
+  {
+    "id": "access_floor",
+    "profile": "recurrent_limited",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": true,
+    "shock": "none",
+    "floor": [
+      0,
+      12
+    ]
+  },
+  {
+    "id": "infeasible_floor",
+    "profile": "balanced",
+    "budget_pct": 100,
+    "running_pct": 100,
+    "review_multiplier": 1,
+    "install_multiplier": 1,
+    "gate_B": false,
+    "shock": "none",
+    "floor": [
+      0,
+      12
+    ]
+  }
+]

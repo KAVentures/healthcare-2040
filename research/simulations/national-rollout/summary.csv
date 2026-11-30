@@ -1,0 +1,12 @@
+id,profile,budget_pct,running_pct,review_multiplier,install_multiplier,gate_B,shock,floor_A,floor_B,feasible,exact_output,exact_cost,myopic_output,dependency_output,myopic_gap,dependency_gap,terminal_running,terminal_A,terminal_B
+balanced,balanced,100,100,1,1,true,none,0,0,true,534,331,140,500,394,34,20,28,16
+low_capital,balanced,75,100,1,1,true,none,0,0,true,394,277,140,360,254,34,17,20,14
+higher_recurrent,balanced,100,150,1,1,true,none,0,0,true,380,378,140,360,240,20,24,28,2
+review_limited,review_limited,100,100,1,1,true,none,0,0,true,534,329,140,500,394,34,20,28,16
+installation_limited,installation_limited,100,100,1,1,true,none,0,0,true,500,312,140,466,360,34,20,28,16
+recurrent_limited,recurrent_limited,100,100,1,1,true,none,0,0,true,380,256,140,360,240,20,15,28,2
+early_shock,balanced,100,100,1,1,true,early,0,0,true,490,321,140,466,350,24,20,28,16
+late_shock,balanced,100,100,1,1,true,late,0,0,true,534,331,140,500,394,34,20,28,16
+B_gate_blocked,balanced,100,100,1,1,false,none,0,0,true,380,261,140,360,240,20,15,28,2
+access_floor,recurrent_limited,100,100,1,1,true,none,0,12,true,308,255,140,294,168,14,15,8,16
+infeasible_floor,balanced,100,100,1,1,false,none,0,12,false,,,,,,,,,
