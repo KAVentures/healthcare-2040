@@ -263,3 +263,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Federated clinical context and interoperability
 
 [Architecture](implementation/infrastructure/federated-context/README.md) · [Standards orientation](research/evidence-reviews/2026-federated-context.md) · [Protocol](research/protocols/federated-context.md) · [Semantic path audit](research/simulations/semantic-path-audit/README.md) · [Source coverage audit](research/simulations/federated-context-coverage/README.md) · [WP042](research/working-papers/042-federated-context.md). All reference fixtures are synthetic, not actual clinical mappings, patient information or conformance certification. Supplemental standards sources await canonical extraction and appraisal.
+
+
+## Federated correction and follow-up accountability
+
+[Design](implementation/infrastructure/federated-context/CORRECTION_ACCOUNTABILITY.md) · [Protocol](research/protocols/federated-correction-accountability.md) · [Synthetic audit](research/simulations/federated-correction-audit/README.md) · [Working note](research/working-papers/federated-correction-accountability.md). 9,000 fictional cases and 27,000 receiver records; no clinical deployment or empirical incidence estimate.

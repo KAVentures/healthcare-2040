@@ -21,3 +21,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Quantitative companions
 
 [Semantic path audit](../../../research/simulations/semantic-path-audit/README.md) · [Federated context coverage audit](../../../research/simulations/federated-context-coverage/README.md) · [WP042](../../../research/working-papers/042-federated-context.md). Published 6,750 finite semantic paths, 6,144 synthetic source-response combinations and 18,432 source-level records. No actual medical concepts, patient records, permissions or clinical validation.
+
+## Correction accountability extension
+
+[Receiving-service follow-through](CORRECTION_ACCOUNTABILITY.md) separates historical reliance, externally assigned responsibilities, matching receipt, review and linked completion. [Synthetic correction audit](../../../research/simulations/federated-correction-audit/README.md). No actual permissions or patient information.
