@@ -1,0 +1,67 @@
+{
+  "notice": "Invented generic weekly service demand, not real forecasts, epidemiological simulation, staffing recommendations or clinical decisions.",
+  "scenarios": [
+    {
+      "id": "stable",
+      "seed": 71,
+      "level": 100,
+      "amplitude": 20,
+      "noise": 8,
+      "step": 0,
+      "trend": 0
+    },
+    {
+      "id": "regime_shift",
+      "seed": 71,
+      "level": 100,
+      "amplitude": 20,
+      "noise": 8,
+      "step": 35,
+      "trend": 0
+    },
+    {
+      "id": "noisy",
+      "seed": 71,
+      "level": 100,
+      "amplitude": 20,
+      "noise": 25,
+      "step": 0,
+      "trend": 0
+    },
+    {
+      "id": "gradual_change",
+      "seed": 71,
+      "level": 85,
+      "amplitude": 20,
+      "noise": 8,
+      "step": 0,
+      "trend": 0.4
+    },
+    {
+      "id": "combined",
+      "seed": 71,
+      "level": 85,
+      "amplitude": 25,
+      "noise": 18,
+      "step": 30,
+      "trend": 0.25
+    }
+  ],
+  "lags": [
+    0,
+    1,
+    3
+  ],
+  "horizons": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "methods": [
+    "recent",
+    "seasonal",
+    "trend",
+    "ensemble"
+  ]
+}
