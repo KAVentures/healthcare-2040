@@ -131,3 +131,8 @@ This project welcomes criticism, negative results, replication and perspectives 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [the research issues](https://github.com/KAVentures/healthcare-2040/issues). AI-assisted drafting and analysis are permitted with transparent provenance and human accountability. No AI-generated claim is considered independently verified merely because another model agrees.
 
 Existing license: [MIT](LICENSE). Third-party works and datasets retain their own licenses.
+
+
+## Expanded international implementation programmes
+
+[Comparative eight-context matrix](systems/COMPARATIVE_IMPLEMENTATION_2040.md) · [Germany](systems/germany/IMPLEMENTATION_2040.md) · [Singapore](systems/singapore/IMPLEMENTATION_2040.md) · [Japan](systems/japan/IMPLEMENTATION_2040.md) · [India](systems/india/IMPLEMENTATION_2040.md) · [Resource-constrained settings](systems/resource-constrained/IMPLEMENTATION_2040.md). These are independent working proposals; local legal, financing and clinical appraisal remains pending.

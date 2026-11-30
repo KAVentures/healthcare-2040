@@ -43,3 +43,8 @@ All profiles are provisional contextual research roadmaps, not completed country
 ## Deeper comparative implementation — 30 November 2026
 
 [Sweden 2040](sweden/IMPLEMENTATION_2040.md) · [England](england/IMPLEMENTATION_2040.md) · [United States](united-states/IMPLEMENTATION_2040.md) · [Comparative pilot matrix](COMPARATIVE_PILOT_MATRIX.md). These are proposals grounded in targeted official sources, not completed evaluations.
+
+
+## Expanded international implementation programmes
+
+[Comparative eight-context matrix](COMPARATIVE_IMPLEMENTATION_2040.md) · [Germany](germany/IMPLEMENTATION_2040.md) · [Singapore](singapore/IMPLEMENTATION_2040.md) · [Japan](japan/IMPLEMENTATION_2040.md) · [India](india/IMPLEMENTATION_2040.md) · [Resource-constrained settings](resource-constrained/IMPLEMENTATION_2040.md). These are independent working proposals; local legal, financing and clinical appraisal remains pending.

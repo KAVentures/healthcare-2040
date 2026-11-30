@@ -257,6 +257,16 @@ A universal research framework can help compare mechanisms without assuming the 
 
 Invest in transferability of evaluation methods and evidence records, not blind replication of numerical gains. The next national decision should be grounded in its own service data.
 
+### Different institutions require different implementation sequences
+
+There is no reason to assume that the same AI investment will be most valuable in every health system. OECD's 2025 country notes describe hospital bed densities of 12.5 per thousand in Japan, 7.7 in Germany and 1.9 in Sweden, compared with an OECD average of 4.2 (C118). These are not available staffed acute beds, a quality ranking or a measurement of marginal capacity. They illustrate why one should investigate actual local resources rather than impose a universal organizational design.
+
+Germany's ePA and emergency-care reforms create a context for evaluating cross-sector continuity; statutory ambulatory payment arrangements must be accounted for (C019, C119–C120). Singapore's Healthier SG family-doctor enrolment and payment design, and the reported Health Plan AI beta, provide an opportunity to study preventive and longitudinal services (C121). The announced NEHR connection grant is an example of financing infrastructure separately from clinical service delivery (C122), not evidence of its return on investment.
+
+Japan's digital-health dashboards identify implementation measures that can be used to select and compare services, but an electronic prescription interface does not by itself establish improved continuity. In India, the September 2026 administrative report describes extensive ABHA account and linked-record counts (C123). A record or account is not a completed care episode. District-level evaluation must include actual receiving capacity, language, affordability and alternative routes. In resource-constrained settings, the most valuable investment might be ordinary transport, medicines or staff, or a combination with validated intelligence.
+
+The expanded [eight-context implementation matrix](../../systems/COMPARATIVE_IMPLEMENTATION_2040.md) connects each proposal to institutions, financing, ordinary comparators and counterexamples. Countries can reuse evaluation and technical methods without assuming identical effects. A successful local study supplies a mechanism and evidence with boundaries, not a global authorization.
+
 ## 9. A programme from the first budget to 2040
 
 The first 100 days should establish the institution's capacity to make better decisions. Nominate a small number of high-value service problems; establish the baseline, owners and comparators; agree evidence and integration requirements; fund evaluation and actual pathway capacity; review initial results and blockers. The programme need not deliver a high-risk clinical deployment within 100 days to succeed.

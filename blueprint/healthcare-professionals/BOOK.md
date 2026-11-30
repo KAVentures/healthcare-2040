@@ -149,6 +149,14 @@ These are research examples rather than clinical protocols. The appropriate clin
 
 These examples do not change clinical guidance. They show how to propose an evaluation that is useful to your own service. Use the [specialty decision playbook](../../implementation/specialties/DECISION_PLAYBOOK.md) to discuss comparators and outcomes with service leaders.
 
+### The same tool can behave differently in another health system
+
+A clinically useful tool in one setting may add work in another if access to records, receiving services, language, staffing or payment differs. A referral that is prepared correctly still needs a service able to accept it. A digital record can omit important information. A locally validated model may require further evaluation on another population or device. Ask how a proposed workflow fits the actual service you work in.
+
+The new country programmes compare these differences explicitly. For example, a hospital-to-community transition involves different institutions in Sweden and Japan, while an enrolled preventive-care pathway in Singapore raises different financing and follow-up questions. In a district service in India, affordable access and local language can be central. These examples are not statements about what every clinician or patient in those countries experiences. They show why local staff and patients should participate in the design.
+
+See the [comparative implementation matrix](../../systems/COMPARATIVE_IMPLEMENTATION_2040.md).
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.

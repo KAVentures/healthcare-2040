@@ -1895,6 +1895,121 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Different outcome-specific trial sets; not proof of equivalence or measured downstream harms. Same review as C116."
+    },
+    {
+      "id": "C118",
+      "type": "observation",
+      "text": "OECD Health at a Glance 2025 country notes report hospital bed counts per 1,000 inhabitants of 7.7 in Germany, 12.5 in Japan and 1.9 in Sweden, compared with an OECD average of 4.2.",
+      "sources": [
+        "E071",
+        "E072",
+        "E073"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "OECD country comparison; 2023 or nearest applicable year",
+      "comparator": "Not applicable",
+      "outcome": "National hospital bed density",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not directly comparable with available staffed acute beds, service quality, occupancy or a local marginal capacity estimate. Check exact indicator year and definitions."
+    },
+    {
+      "id": "C119",
+      "type": "observation",
+      "text": "The German health ministry's FAQ reports Bundestag passage of emergency-care reform on 15 October 2026 and describes plans for closer ambulatory, hospital and emergency-service coordination.",
+      "sources": [
+        "E293"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "Germany",
+      "comparator": "Not applicable",
+      "outcome": "Legislative and policy status",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Passage by Bundestag is not verification of commencement of each obligation, local implementation or clinical outcomes."
+    },
+    {
+      "id": "C120",
+      "type": "observation",
+      "text": "The German health ministry describes statutory ambulatory physician remuneration using the EBM and morbidity-related overall remuneration negotiated between insurers and physician associations.",
+      "sources": [
+        "E294"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "German statutory ambulatory care",
+      "comparator": "Not applicable",
+      "outcome": "Payment mechanism",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not the complete remuneration system, all services or an AI-specific reimbursement entitlement."
+    },
+    {
+      "id": "C121",
+      "type": "observation",
+      "text": "Singapore's Healthier SG white paper describes family-doctor enrolment and an annual service fee for participating private family doctors; a later ministry statement describes a Health Plan AI beta on HealthHub from 27 July 2026 to 27 January 2027.",
+      "sources": [
+        "E295",
+        "E296"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Programme design and reported beta period",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No clinical outcome or safety effect of the beta established; verify actual current participation, eligibility, scope and payments locally."
+    },
+    {
+      "id": "C122",
+      "type": "observation",
+      "text": "Singapore's Ministry of Health announced up to S$45 million over four years for its NEHR Connect Grant, with rollout from July 2026.",
+      "sources": [
+        "E297"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Announced infrastructure funding",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Upper announced allocation, not money already paid, full programme cost or benefit estimate."
+    },
+    {
+      "id": "C123",
+      "type": "observation",
+      "text": "India's Press Information Bureau reported over 97.61 crore ABHA IDs and over 119.95 crore linked health records as of 17 September 2026.",
+      "sources": [
+        "E299"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "India, administrative digital-health reporting",
+      "comparator": "Not applicable",
+      "outcome": "Account and linked-record counts",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Over 976.1 million IDs and 1.1995 billion records; record count is not people, active use, completeness, access to care or clinical outcome."
+    },
+    {
+      "id": "C124",
+      "type": "observation",
+      "text": "WHO provides a stepwise policy implementation guide for integrating community health workers into health systems.",
+      "sources": [
+        "E300"
+      ],
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "setting": "National and subnational health systems",
+      "comparator": "Not applicable",
+      "outcome": "Implementation guidance",
+      "design": "official descriptive source or guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a comparative evaluation of AI-assisted community health work."
     }
   ]
 }

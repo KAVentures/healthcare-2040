@@ -58,3 +58,7 @@ Review 22 and C114–C115 anchor the institutional-readiness addition. Prior res
 ## Specialty and acceleration chapter update — 0.3-draft.2
 
 C116–C117 (E292) and rechecks of C030, C060, C063 and C012 support new specialty and endpoint discussions. Additional theme links identify relevant research; a theme link is not a claim that every proposition appears verbatim in every edition. The acceleration and financing arguments are policy proposals and mechanisms, not causal estimates. Existing evidence limitations remain in force.
+
+## Country implementation update
+
+C118–C124 support international context and implementation planning. Existing E056–E073 and new E293–E300 are official descriptive sources and guidance, not new intervention effects. The country programmes are candidate designs. No legal appraisal or local participation is claimed.

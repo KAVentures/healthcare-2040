@@ -1,18 +1,16 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. Every one of the 117 registered claims is assigned once to a primary review package. 24 claims remain without a chapter-theme link; this is not evidence that they are unimportant or absent from every manuscript. No independent reviewers have been appointed or completed appraisal.
+30 November 2026. Editorial triage only. 124 registered claims assigned once each. 24 have no chapter-theme link; no independent appraisal has been completed.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 34 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 17 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 35 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 24 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 31 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 7 |
 
-## Claim index
-
-| Claim | Package | Priority | Source IDs | Chapter themes | Candidate recommendations |
+| Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
 | C001 | A | first-pass | E001 | T02 | R007 |
 | C002 | A | standard | E002 | T02 | — |
@@ -131,5 +129,12 @@
 | C115 | D | first-pass | E291 | T07 | R011 |
 | C116 | A | first-pass | E292 | T02 | — |
 | C117 | A | first-pass | E292 | T02 | — |
+| C118 | D | standard | E071, E072, E073 | T08 | — |
+| C119 | D | standard | E293 | T08 | — |
+| C120 | D | standard | E294 | T08 | — |
+| C121 | D | standard | E295, E296 | T08 | — |
+| C122 | D | standard | E297 | T08 | — |
+| C123 | D | standard | E299 | T08 | — |
+| C124 | D | standard | E300 | T08 | — |
 
-See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify the original study, exact proposition, comparator, population, outcome, denominator, uncertainty, limitations, conflicts and applicability; record review scope and any disagreement. A verified extraction is not independent clinical validation. Maintain dated corrections and update affected editions and recommendations. See [specialty endpoint update](../../research/evidence-reviews/2026-specialty-endpoints-update.md) for recent retrieval status.
+See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify source, exact proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document independent review and corrections. Country legal and operational status requires qualified local review. Assignment is not peer review or endorsement.

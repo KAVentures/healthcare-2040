@@ -69,3 +69,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H45: Scenario-robust investment.** A portfolio chosen with explicit capability uncertainty, shared prerequisites, actual capacity and budget constraints may be more resilient than standalone product ranking. Test with observed implementation costs, appropriate outcomes and retrospective or prospective decision comparisons. WP017 uses established optimization concepts and synthetic inputs; no empirical advantage is established.
+
+
+**H46: Institutional adaptation and transportability.** A defined service mechanism may transfer better when financing, language, information quality, actual receiving capacity and patient access are explicitly adapted and evaluated. Compare ordinary improvement, local adaptation and feasible alternatives; assess negative findings and actual whole-cohort outcomes. See [field-study protocol](../protocols/international-field-studies.md). No empirical advantage is established.

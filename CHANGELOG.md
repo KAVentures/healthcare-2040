@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.3-draft.4 — 2026-11-30
+
+Added five detailed country/context dossiers (Germany, Singapore, Japan, India and resource-constrained settings), eight-context comparative matrix, field-study protocol and H46; updated all three books, source register E293–E300, C118–C124, review assignments and structural audit. Targeted official indexed HTML discovery only; no complete legal appraisal, local participation, independent review or empirical intervention evaluation claimed.
+
 ## Research increment 0.3-draft.3 — 2026-11-30
 
 Added WP017 and H45, a synthetic robust portfolio laboratory with explicit eligibility, prerequisites, mutual exclusions, complementarity, five budgets and three scenarios, and updated the policy book and financing playbooks. JavaScript scenario arithmetic executed; Python and independent appraisal pending. No new empirical effects or investment recommendations claimed.

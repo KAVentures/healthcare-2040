@@ -129,6 +129,12 @@ A service that is free to use still needs people, equipment, reliable systems an
 
 The hope is that better medical knowledge can become a widely available resource and that professionals can spend their time where it makes the most difference. The precise future depends on research, decisions about financing and whether the complete service works.
 
+### Why the route to better care differs between countries
+
+A country may already have electronic records that can be used to improve care, while another may need to invest more in local services, transport or reliable access to specialists. An electronic record or an online account does not mean the person has received the treatment they need. Governments should compare the full journey, including people who cannot use a particular device or whose nearest clinic has limited resources.
+
+The hope is that countries can learn from each other without copying arrangements that do not fit their communities. A useful technology could make expertise easier to reach, while the actual examinations, treatment and people needed to help remain available. The project now proposes different starting programmes for eight settings. They are possibilities to investigate, not claims that those countries have already adopted the plans.
+
 ## 7. What should patients be able to expect?
 
 The project proposes that people should be able to understand the important ways technology is involved in their care, know who is responsible for important next steps, and obtain appropriate assistance when something goes wrong. Specific legal rights and requirements vary between countries.

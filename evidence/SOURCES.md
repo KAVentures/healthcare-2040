@@ -1450,3 +1450,45 @@ Official HTML chapter, Box 1.4 and sections 1.6–1.7 consulted. Same report fam
 Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/
 
 Primary abstract opened. Search through 27 August 2026; 90 eligible trial families, 64 contributing to at least one primary synthesis. Different outcome-specific trial subsets. Likely overlap with E110 and other colonoscopy reviews; not independent replication across all underlying trials. Full-text study-level appraisal pending.
+
+## Country implementation update — 2026-11-30
+
+## E293
+German Federal Ministry of Health. Questions and answers on emergency-care reform. https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/notfallreform/faq-notfallreform
+
+Official indexed FAQ: Bundestag passage 15 October 2026. Verify enactment, commencement, regulations and local implementation separately.
+
+## E294
+German Federal Ministry of Health. Remuneration of ambulatory medical treatment. https://www.bundesgesundheitsministerium.de/aerztliche-verguetung/seite
+
+Official indexed explanation of statutory insurance, EBM and morbidity-related overall remuneration. Not a complete fee schedule or statement of eligibility for new AI services.
+
+## E295
+Singapore MOH. White Paper on Healthier SG, 2022. https://www.moh.gov.sg/newsroom/white-paper-on-healthier-sg/
+
+Official indexed programme design; annual service fee for participating private family doctors. Not current detailed payment rates or observed clinical impact.
+
+## E296
+Singapore MOH. National health surveys show Singaporeans are embracing healthier lifestyles, with a need to improve our diet quality, 2026. https://www.moh.gov.sg/newsroom/national-health-surveys-show-singaporeans-are-embracing-healthier-lifestyles--with-a-need-to-improve-our-diet-quality-/
+
+Official indexed statement on the Health Plan AI beta (27 July 2026–27 January 2027). No causal effect attributed to AI or Healthier SG from survey trends.
+
+## E297
+Singapore MOH. Enhancing quality and coordination of care, 2026. https://www.moh.gov.sg/newsroom/enhancing-quality-and-coordination-of-care/
+
+Official indexed announcement of up to S$45 million over four years for NEHR Connect Grant, rollout from July 2026. Funding announced, not disbursement or cost-effectiveness.
+
+## E298
+Japan Digital Agency. E-Prescription Adoption Dashboard. https://www.digital.go.jp/en/resources/govdashboard/electronic-prescription
+
+Official indexed description of reported operational start dates. Not actual prescription use or patient outcomes.
+
+## E299
+India Press Information Bureau. Health infrastructure and digital health progress, September 2026. https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160081&id=160081&lang=3&reg=3
+
+Official indexed note: as of 17 September 2026, over 97.61 crore ABHA IDs and over 119.95 crore linked health records. Administrative counts, not unique patients receiving completed care; one crore equals ten million.
+
+## E300
+WHO. Integrating community health workers into health systems: a step-by-step policy implementation guide, 2025. https://www.who.int/publications/i/item/9789240110298
+
+Official indexed guide overview, not an AI efficacy estimate. Full-text appraisal pending.

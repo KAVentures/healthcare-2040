@@ -87,3 +87,8 @@ Eight candidate decision cards, based on the existing country profiles and compa
 Export the task definition, mechanism, evidence, limits and evaluation method, not the source setting's numerical effect. Establish whether the target population, comparator, infrastructure, responsibilities, payment, physical capacity and service outcome are comparable. Use local evaluation where applicability is uncertain.
 
 These cards are proposed starting points. Four jurisdictions and the broad resource-constrained category still require deeper primary-source and local-context analysis. No current country law has been newly verified in this editorial increment.
+
+
+## Expanded dossiers — 30 November 2026
+
+The five additional [implementation programmes](COMPARATIVE_IMPLEMENTATION_2040.md) supersede the earlier statement that these contexts lacked detailed proposals. They remain provisional, with targeted official source discovery rather than comprehensive primary legal or health-system appraisal. No local participation or adoption is asserted.

@@ -1712,6 +1712,107 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+    },
+    {
+      "claim": "C118",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E071",
+        "E072",
+        "E073"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C119",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E293"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C120",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E294"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C121",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E295",
+        "E296"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C122",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E297"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C123",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E299"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C124",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E300"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no claim of independent verification."
     }
   ]
 }
