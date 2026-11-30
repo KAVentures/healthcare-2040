@@ -12,7 +12,7 @@ This map links major themes to the existing structured evidence ledger. A listed
 | T06: Institutions and education | 6 | 6, 8 | 4 | C051, C053, C054, C055, C056 | Existing service-model and educational evidence; not proof of proposed AI integration. |
 | T07: Shared governance and evaluation | 7 | 9 | 9 | C028, C065, C066 | Official guidance and survey, not intervention efficacy. Legal scope requires local review. |
 | T08: Equity and international adaptation | 8 | 5, 9 | 6–7, 9 | C046, C047, C048, C049, C050, C070, C071, C072, C073, C074, C075, C076 | Country proposals provisional; Swedish national and regional expenditure definitions differ. |
-| T09: Transition and scenarios | 9 | 10 | 9 | C004 | Planning horizons and model scenarios, not forecasts or authorization. |
+| T09: Transition and scenarios | 9 | 10 | 9–10 | C004, C077, C078, C079, C080 | Planning horizons and synthetic scenarios, not forecasts; workforce and fiscal context use distinct official definitions. |
 | T10: Learning and accountability | 10 | 7–9 | 10 | C039, C040, C041 | Guidance synthesis and methods; no evidence of an already validated integrated learning system. |
 
 ## Limited recheck on 30 November 2026

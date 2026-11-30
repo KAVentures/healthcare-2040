@@ -1232,6 +1232,71 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Do not treat as enacted; check current final rule, covered payer and service, and legal requirements."
+    },
+    {
+      "id": "C077",
+      "type": "observation",
+      "text": "The OECD/European Commission 2026 executive summary reports a 25% increase in doctor numbers over 2014–2024 and an estimated shortage of nearly 1.2 million doctors, nurses and midwives in the EU in 2024.",
+      "sources": [
+        "E225"
+      ],
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "setting": "EU workforce, 2014–2024",
+      "comparator": "Descriptive change",
+      "outcome": "Workforce supply and estimated shortage",
+      "design": "official descriptive synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Shortage is a modeled estimate; not a count of vacant posts or an estimate of automatable work."
+    },
+    {
+      "id": "C078",
+      "type": "observation",
+      "text": "WHO's WISN method uses activity time standards applied to healthcare workload components to assess staffing needs.",
+      "sources": [
+        "E226"
+      ],
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "setting": "Health workforce planning",
+      "comparator": "Not applicable",
+      "outcome": "Method",
+      "design": "official methodological guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Full manual not extracted; the project's synthetic model is not a WISN implementation."
+    },
+    {
+      "id": "C079",
+      "type": "observation",
+      "text": "The OECD 2024 long-term fiscal chapter projects public-source health expenditure reaching 8.6% of GDP in 2040 under its base policy scenario.",
+      "sources": [
+        "E229",
+        "E230"
+      ],
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "setting": "OECD country average, conditional projection",
+      "comparator": "2018 baseline",
+      "outcome": "Public-source expenditure share of GDP",
+      "design": "official model-based projection",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Source chapter's assumptions and aggregation matter; not total health spending, a realized outcome or an AI forecast."
+    },
+    {
+      "id": "C080",
+      "type": "observation",
+      "text": "ISPOR-SMDM modeling guidance distinguishes parameter uncertainty, stochastic uncertainty, heterogeneity and structural uncertainty.",
+      "sources": [
+        "E228"
+      ],
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "setting": "Health decision modeling",
+      "comparator": "Not applicable",
+      "outcome": "Methodological guidance",
+      "design": "expert task force report",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No endorsement or validation of the project's models."
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "source_records": 224,
-  "claim_records": 76,
+  "source_records": 232,
+  "claim_records": 80,
   "recommendation_records": 6,
   "theme_records": 10,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 75
+    "extracted": 79
   },
   "claim_certainty": {
-    "not assessed": 76
+    "not assessed": 80
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -16,6 +16,20 @@
   "duplicate_theme_ids": [],
   "sources_without_primary_locator": [],
   "duplicate_primary_locator_strings": [
+    {
+      "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html",
+      "source_ids": [
+        "E119",
+        "E230"
+      ]
+    },
+    {
+      "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html",
+      "source_ids": [
+        "E120",
+        "E225"
+      ]
+    },
     {
       "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care",
       "source_ids": [

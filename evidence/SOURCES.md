@@ -1094,3 +1094,45 @@ Indexed official framework; delivery ambitions and community pathways, not obser
 CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule
 
 Indexed official proposal dated April 2026; explicitly proposed, not treated as finalized. Verify subsequent rulemaking before operational use.
+
+## Workforce and quantitative transition methods — 2026-11-30
+
+## E225
+OECD/European Commission. Health at a Glance: Europe 2026, executive summary, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html
+
+Opened official HTML summary; same report as E012/E206, not independent evidence. Workforce shortage is an estimate, not observed vacant posts. Locator already appears in the register; same underlying source.
+
+## E226
+WHO. Workload Indicators of Staffing Need (WISN): user's manual, revised edition. https://www.who.int/publications/i/item/9789240070066
+
+Opened official publication overview; activity time standards and workload planning. Full manual not examined.
+
+## E227
+NHS England. System level demand and capacity planning. https://www.england.nhs.uk/ourwork/demand-and-capacity/system-level-demand-and-capacity-planning/
+
+Indexed official text; direct retrieval returned limited content. Stock/flow and capacity planning are established methods; no effect size.
+
+## E228
+Briggs et al. Model parameter estimation and uncertainty analysis: ISPOR-SMDM Modeling Good Research Practices Task Force-6 (2012). https://www.ispor.org/heor-resources/good-practices/article/model-parameter-estimation-and-uncertainty-analysis
+
+Opened official article abstract. Distinguishes parameter, stochastic, heterogeneity and structural uncertainty.
+
+## E229
+OECD. Fiscal Sustainability of Health Systems: How to Finance More Resilient Health Systems When Money Is Tight? (2024). https://doi.org/10.1787/880f3195-en
+
+Indexed official report summary; conditional macroeconomic projections through 2040. Not an AI effect estimate.
+
+## E230
+OECD. Long-term projections: Different paths to fiscal sustainability of health systems (2024). https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html
+
+Indexed official chapter; same report as E229, distinct public-source spending scenario. Do not mix with total expenditure. Locator already appears in the register; same underlying source.
+
+## E231
+Siebert et al. State-transition modeling: ISPOR-SMDM Modeling Good Research Practices Task Force-3 (2012). https://pubmed.ncbi.nlm.nih.gov/22999130/
+
+Indexed primary abstract. Established health state modeling; no patient transition probabilities extracted.
+
+## E232
+OECD. Health at a Glance 2025, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/executive-summary_08b42a36.html
+
+Indexed official summary; newer expenditure horizon differs from E229. Not a forecast of the effect of AI.

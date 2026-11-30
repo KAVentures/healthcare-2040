@@ -151,6 +151,14 @@ A synthetic transition model in the repository compares six trajectories. Its ac
 
 **Decision:** use the [first-100-days plan](../../implementation/national-programme/FIRST_100_DAYS.md), [roadmap](../../implementation/ROADMAP.md) and [scorecard](../../implementation/transition/SCORECARD.md) as planning resources. Revisit priorities as observed evidence changes. Do not grant authorization by calendar or buy an irreversible technology commitment based on a speculative forecast.
 
+### A more demanding quantitative test
+
+The November 2026 OECD/European Commission summary reports an estimated EU shortage of nearly 1.2 million doctors, nurses and midwives in 2024 despite a 25% increase in doctor numbers over the preceding decade (C077). This is a workforce planning estimate, not an estimate of jobs AI can replace. Workforce stock, skill mix, productive hours and receiving capacity need separate measurement. WHO workload-based staffing methods provide a useful existing foundation (C078).
+
+The new multi-resource synthetic model follows an invented service through 2040. It starts with 100 physician FTE, 180 nursing FTE and 120,000 physical slots. Under its reference assumptions the terminal-year completion bound is 132,310 episodes. Stronger cognitive work savings alone give 132,310 because another resource limits completions. A joint scenario with greater physical capacity reaches 166,026; if demand is also higher, its backlog is 169,065. These are arithmetic illustrations, not forecasts or measured AI effects. A real workforce plan must establish actual time, roles, training, entry/exit, quality and service constraints.
+
+Additional completed care is not a health outcome in itself. An evaluation must follow the eligible cohort including nonusers, people whose care remains incomplete and alternative care routes. Use clinical evidence rather than assigning health gains to each additional episode. The [multi-resource transition laboratory](../../research/simulations/multiresource-2040/README.md) and [quantitative decision framework](../../implementation/transition/QUANTITATIVE_DECISIONS.md) provide a starting point for locally calibrated research.
+
 ## 10. The learning healthcare system
 
 A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.

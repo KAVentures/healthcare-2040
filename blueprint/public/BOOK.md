@@ -107,6 +107,12 @@ In Sweden, one opportunity is to help hospitals, local medical teams and municip
 
 In England, a similar idea could support local community services. In the United States, better information exchange might reduce unnecessary administrative delays. Each country would need to choose the changes that fit its own healthcare system. The shared aim is that people receive appropriate care rather than being left to navigate organizational boundaries themselves.
 
+### Why better technology and more capacity can work together
+
+A future medical assistant might save a great deal of a doctor's time. If a patient still needs a nurse, a test or a treatment that is unavailable, the benefit may be limited. More people might also seek care once it becomes easier to access. That could be a good thing even if waiting lists do not immediately fall.
+
+Researchers can test different possibilities with simplified models, but the numbers are not predictions of what will happen in your healthcare system. They help identify where investment may be needed. Ultimately we need to see whether people actually receive appropriate care and experience better health.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.

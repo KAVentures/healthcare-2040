@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.4 — 2026-11-30
+
+Added workforce and fiscal context review 16, E225–E232 and C077–C080, multi-resource workforce and capacity transition prototype, 8 synthetic scenarios/120 annual results, outcome-denominator accounting, two mathematical notes WP007–WP008, test definitions, comparative calibration protocol, quantitative implementation companion and H24–H25. All three manuscripts and evidence audit updated. Synthetic calculations performed separately in JavaScript; Python execution and independent appraisal pending. No clinical effects or national spending forecasts claimed.
+
 ## Research increment 0.2-draft.3 — 2026-11-30
 
 Added Swedish funding decision dossier, synthetic 27-scenario cross-boundary financing sensitivity, fixed-transfer interval check, test definitions and separately calculated CSV; linked WP006 and R006, synchronized chapter map and structural audit. Corrected the description of the two-million-SEK difference between displayed regional subcategory sum and published total. Cause not established. No empirical AI effects, clinical authorization or Python execution claimed.

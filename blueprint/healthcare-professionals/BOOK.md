@@ -117,6 +117,12 @@ When a new tool is proposed, ask the implementation lead for the intended use an
 
 If a pilot fails to produce its intended benefit, report it. An unsuccessful tool is not necessarily evidence that AI in general is useless; it may reveal a constraint, implementation problem or inappropriate task. Likewise, a successful pilot is not authorization for every other application. Both positive and negative outcomes are useful to the next iteration.
 
+### Why different professional resources matter
+
+A physician may gain substantial time from better information processing, yet a service may still be unable to complete more care because nursing, physical treatment, diagnostics or follow-up are constrained. A workforce plan should separately measure time and capacity for each role, including additional checking, work moved to colleagues, training, and reserve capacity. Do not assume released time is a reason to reduce staffing.
+
+The project's [synthetic multi-resource model](../../research/simulations/multiresource-2040/README.md) demonstrates these dependencies. It is not a staffing tool. Appropriate patient care, professional competence, meaningful outcomes and reliable escalation must be evaluated directly.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

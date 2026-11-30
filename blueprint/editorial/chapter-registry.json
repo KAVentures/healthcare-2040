@@ -160,12 +160,16 @@
       "chapters": {
         "policymakers": "9",
         "healthcare-professionals": "10",
-        "public": "9"
+        "public": "9–10"
       },
       "claims": [
-        "C004"
+        "C004",
+        "C077",
+        "C078",
+        "C079",
+        "C080"
       ],
-      "qualification": "Planning horizons and model scenarios, not forecasts or authorization.",
+      "qualification": "Planning horizons and model scenarios, not forecasts or authorization. Multi-resource synthetic model is a fluid bound, not a national forecast; OECD public-spending projection is a distinct scenario.",
       "review_status": "pending"
     },
     {

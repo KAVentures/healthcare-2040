@@ -39,3 +39,8 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H23: Cross-boundary incentives.** Joint measurement and appropriately governed financing may enable beneficial pathway redesign when the institution investing in it is not the institution receiving the benefit. Test actual actor-level resources, cash, patient outcomes, access and harms against ordinary arrangements. See WP006 and [comparative protocol](../protocols/cross-boundary-implementation.md). No assumed effect.
+
+
+**H24: Multi-resource transition.** Role-specific workload reductions, retention and physical-capacity changes can produce different binding constraints over time. Test predicted resource bottlenecks and actual completion and costs using locally calibrated data and comparative design.
+
+**H25: Population outcomes and coverage.** An access redesign may change the whole-cohort health outcome differently from its user-only endpoint. Test complete follow-up and alternative routes, including nonusers; no assumption of acceptable clinical inferiority. See WP007–WP008 and [calibration protocol](../protocols/multiresource-transition.md).
