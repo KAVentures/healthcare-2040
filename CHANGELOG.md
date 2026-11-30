@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.13 — 2026-11-30
+
+Added new policy-context review, eight source records E206–E213, four evidence claims C065–C068, national programme with first 100 days, shared evaluation passport, decision clock, pilot portfolio, finance and accountability tools, WP005, synthetic evaluation-reuse model and test definitions, comparative protocol and H22. E213 primary appraisal and Python execution remain outstanding. Proposed national programme complements existing WHO/OECD guidance; no clinical or policy authorization implied.
+
 ## Research increment 0.1.12 — 2026-11-30
 
 Added specialty transformation review, 20 source records E186–E205, eight claims C057–C064, 12 specialty plans and comparison matrix, conditional autonomy scenarios and governance records, prospective protocol, synthetic delegation workload and cost model with test definitions, H20–H21 and three audience chapters. Some direct full-text access was blocked; indexed records used explicitly. No clinical authorization, empirical safety or forecast claimed. Execution testing and independent appraisal pending.

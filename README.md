@@ -25,6 +25,9 @@ Healthcare 2040 is a living, independent research and implementation project. It
 - [Policymaker transition chapter](blueprint/policymakers/2040-transition.md)
 - [Professional future-of-work chapter](blueprint/healthcare-professionals/2040-transition.md)
 - [Public 2040 vision chapter](blueprint/public/healthcare-in-2040.md)
+- [National implementation programme and first 100 days](implementation/national-programme/README.md)
+- [National implementation gap evidence review](research/evidence-reviews/2026-national-implementation-gap.md)
+- [Shared evaluation economics working paper](research/working-papers/005-evaluation-reuse.md)
 - [Specialty transformation portfolio](implementation/specialties/README.md)
 - [Specialty evidence review](research/evidence-reviews/2026-specialty-transformation.md)
 - [Progressive autonomy through 2040](implementation/autonomy-transition/README.md)
@@ -85,7 +88,7 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Status
 
-Version 0.1.12 research foundation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
+Version 0.1.13 research foundation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
 
 This project welcomes criticism, negative results, replication and perspectives from patients and healthcare workers. It is not committed to AI adoption for its own sake: non-AI improvements and combined interventions are legitimate outcomes. Equally, current limitations should not be assumed permanent.
 

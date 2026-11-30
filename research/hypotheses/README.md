@@ -33,3 +33,6 @@ For each hypothesis, record prior art, protocol, data, assumptions, results, lim
 **H21: Assurance economics.** Improvements in generator and conditional verification performance may reduce professional review burden while improving all-case outcomes. Test prospective local evidence, correlated failures, escalation and full cost; no assumed substitution rate.
 
 See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [protocol](../protocols/specialty-autonomy.md).
+
+
+**H22: Shared evaluation acceleration.** Reusable common assessment and integration work, combined with independent local validation, may shorten time to decision and reduce cost at comparable evidence quality. Measure actual transfer, common-mode errors, costs and clinical outcomes; no presumption of effectiveness. See WP005 and [protocol](../protocols/shared-evaluation.md).

@@ -1035,6 +1035,71 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "One process measure; not clinical AI efficacy or pharmacist effect."
+    },
+    {
+      "id": "C065",
+      "type": "observation",
+      "text": "WHO Europe announced on 29 October 2026 that all 53 member states adopted a regional roadmap for AI in health covering 2026–2033.",
+      "sources": [
+        "E207",
+        "E208"
+      ],
+      "locator": "Opened official source; review 13",
+      "setting": "WHO European Region",
+      "comparator": "Not applicable",
+      "outcome": "Policy adoption",
+      "design": "official announcement",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same roadmap; not clinical outcomes."
+    },
+    {
+      "id": "C066",
+      "type": "observation",
+      "text": "The 2026 OECD/European Commission chapter reports that five of 24 surveyed EU/EEA countries had a dedicated health-AI strategy, seven an approach to adapting HTA, two AI-specific procurement guidance, and five an approach to health-AI regulatory sandboxes.",
+      "sources": [
+        "E206"
+      ],
+      "locator": "Opened official source; review 13",
+      "setting": "24 surveyed EU/EEA countries",
+      "comparator": "Not applicable",
+      "outcome": "Reported national readiness arrangements",
+      "design": "official survey synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Survey and definitions; not measured implementation or clinical outcomes."
+    },
+    {
+      "id": "C067",
+      "type": "observation",
+      "text": "OECD reported 3.19 per 1,000 EU health-sector competition notices explicitly mentioning AI in 2025 and 3.41 per 1,000 during 1 January–15 October 2026.",
+      "sources": [
+        "E206"
+      ],
+      "locator": "Opened official source; review 13",
+      "setting": "EU major procurement notices",
+      "comparator": "Descriptive",
+      "outcome": "AI visibility in competition notices",
+      "design": "official administrative analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not actual adoption or expenditure; explicitly named AI only; incomplete 2026 period."
+    },
+    {
+      "id": "C068",
+      "type": "observation",
+      "text": "The OECD/WHO TArGET Health governance discussion tool was piloted in a Ghana workshop in May 2026; the authors state the workshop did not formally validate the tool.",
+      "sources": [
+        "E210"
+      ],
+      "locator": "Opened official source; review 13",
+      "setting": "Facilitated emerging-technology governance workshop",
+      "comparator": "Not applicable",
+      "outcome": "Development and pilot usability feedback",
+      "design": "official methods resource",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Pilot concerned genetic biocontrol, not healthcare AI outcomes."
     }
   ]
 }

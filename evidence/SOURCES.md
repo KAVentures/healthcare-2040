@@ -993,3 +993,45 @@ Indexed article, published 19 November 2026; evaluates alert workflow, not neces
 Effectiveness of Telerehabilitation Versus Conventional Rehabilitation on Motor Function and Activities of Daily Living After Stroke: A Systematic Review of Randomized Controlled Trials (2026). https://pubmed.ncbi.nlm.nih.gov/42610950/
 
 Indexed abstract: four trials, 226 randomized, very low certainty for motor and ADL outcomes. Not a review exclusively of AI.
+
+## National implementation gap and shared evaluation — 2026-11-30
+
+## E206
+OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html
+
+Opened official chapter 30 November 2026; survey, procurement and evidence maturity. Survey responses reflect reported national arrangements, not measured clinical outcomes.
+
+## E207
+WHO Europe. Governments across Europe and Central Asia unanimously adopt new vision for AI in health care (29 October 2026). https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care
+
+Opened official announcement; roadmap adopted by 53 member states. Policy commitment, not clinical or implementation effect. Existing register also contains this locator; same underlying source.
+
+## E208
+WHO Europe. Introducing roadmap for action on AI in health in the WHO European Region 2026–2033 (27 November 2026). https://www.who.int/europe/news-room/events/item/2026/11/27/default-calendar/introducing-roadmap-for-action-on-ai-in-health-in-the-who-european-region-2026-2033
+
+Official webinar listing. Same roadmap as E207, not independent evidence.
+
+## E209
+OECD. Current state of implementation of AI in health across OECD Members. Scaling Artificial Intelligence in Health (2026). https://www.oecd.org/en/publications/scaling-artificial-intelligence-in-health_a436e12d-en/full-report/current-state-of-implementation-of-ai-in-health-across-oecd-members_2deacbc5.html
+
+Opened chapter, including Tables 3.1 and 3.9. Survey scope and missing responses matter; do not combine percentages with the separate 24-country European subset as independent evidence.
+
+## E210
+WHO and OECD. TArGET Health: Tool for the Anticipatory Governance of Emerging Technologies in Health (2026). https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health
+
+Opened official overview; governance discussion tool and pilot workshop, not validation of improved clinical outcomes.
+
+## E211
+WHO. Artificial intelligence and evidence-informed policy: emerging challenges and opportunities (2026). https://www.who.int/publications/i/item/B09667
+
+Official indexed publication listing; discussion paper, not comparative evaluation.
+
+## E212
+European Commission. Artificial intelligence in healthcare. https://health.ec.europa.eu/ehealth-digital-health-and-care/artificial-intelligence-healthcare_en
+
+Indexed official overview; current initiatives, not legal analysis or evidence of measured benefit.
+
+## E213
+Wang et al. A quantitative analysis of global AI medical studies: gaps in randomized controlled trials (2026). https://doi.org/10.1038/s41746-026-02698-z
+
+Discovered via E206 references and summary. Primary full text not independently inspected; do not treat secondary report and primary study as independent evidence.
