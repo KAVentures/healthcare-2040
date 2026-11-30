@@ -1,0 +1,119 @@
+{
+  "notice": "Entirely fictional service. Constant 2026 abstract monetary units, not SEK. No clinical or staffing decision.",
+  "start": 2026,
+  "end": 2040,
+  "baseline": {
+    "annual_arrivals": 10000,
+    "opening_backlog": 1200,
+    "roles": {
+      "clinical": {
+        "fte": 40,
+        "hours": 1350,
+        "work": 5,
+        "annual_cost": 100000,
+        "exit": 0.06,
+        "entrant": 2.4,
+        "eligible_share": 0.6,
+        "review": 0.4
+      },
+      "receiving": {
+        "fte": 30,
+        "hours": 1350,
+        "work": 3.5,
+        "annual_cost": 70000,
+        "exit": 0.07,
+        "entrant": 2.1,
+        "eligible_share": 0.25,
+        "review": 0.15
+      }
+    },
+    "physical": 10500,
+    "physical_fixed_per_slot": 90,
+    "variable_per_completion": 160,
+    "fixed_other": 1000000,
+    "timely_unfavorable": 0.08,
+    "not_timely_unfavorable": 0.12
+  },
+  "scenarios": [
+    {
+      "id": "ordinary",
+      "label": "Ordinary improvement",
+      "demand_growth": 0.018,
+      "adoption_end": 0,
+      "success_end": 0,
+      "removal_end": 0,
+      "usable": 0.75,
+      "physical_growth": 0.02,
+      "entrant_multiplier": 1.04,
+      "exit_multiplier": 1,
+      "wage_growth": 0.008,
+      "transition_annual": 0,
+      "ai_fixed": 0,
+      "ai_variable": 0
+    },
+    {
+      "id": "constrained",
+      "label": "Constrained AI",
+      "demand_growth": 0.018,
+      "adoption_end": 0.35,
+      "success_end": 0.65,
+      "removal_end": 0.35,
+      "usable": 0.6,
+      "physical_growth": 0.02,
+      "entrant_multiplier": 1.04,
+      "exit_multiplier": 1,
+      "wage_growth": 0.008,
+      "transition_annual": 180000,
+      "ai_fixed": 220000,
+      "ai_variable": 12
+    },
+    {
+      "id": "rapid_no_capacity",
+      "label": "Rapid AI, limited receiving investment",
+      "demand_growth": 0.018,
+      "adoption_end": 0.9,
+      "success_end": 0.95,
+      "removal_end": 0.85,
+      "usable": 0.85,
+      "physical_growth": 0.005,
+      "entrant_multiplier": 1.04,
+      "exit_multiplier": 1,
+      "wage_growth": 0.008,
+      "transition_annual": 250000,
+      "ai_fixed": 300000,
+      "ai_variable": 8
+    },
+    {
+      "id": "rapid_integrated",
+      "label": "Rapid AI and complementary capacity",
+      "demand_growth": 0.018,
+      "adoption_end": 0.9,
+      "success_end": 0.95,
+      "removal_end": 0.85,
+      "usable": 0.85,
+      "physical_growth": 0.045,
+      "entrant_multiplier": 1.17,
+      "exit_multiplier": 0.9,
+      "wage_growth": 0.008,
+      "transition_annual": 350000,
+      "ai_fixed": 350000,
+      "ai_variable": 8
+    },
+    {
+      "id": "rapid_expanded_need",
+      "label": "Rapid integrated, more eligible arrivals",
+      "demand_growth": 0.035,
+      "adoption_end": 0.9,
+      "success_end": 0.95,
+      "removal_end": 0.85,
+      "usable": 0.85,
+      "physical_growth": 0.045,
+      "entrant_multiplier": 1.17,
+      "exit_multiplier": 0.9,
+      "wage_growth": 0.008,
+      "transition_annual": 350000,
+      "ai_fixed": 350000,
+      "ai_variable": 8
+    }
+  ]
+}

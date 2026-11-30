@@ -1,12 +1,12 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 124 registered claims assigned once each. 24 have no chapter-theme link; no independent appraisal has been completed.
+30 November 2026. Editorial triage only. 127 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 34 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 17 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 35 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 38 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 31 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 7 |
 
@@ -136,5 +136,8 @@
 | C122 | D | standard | E297 | T08 | — |
 | C123 | D | standard | E299 | T08 | — |
 | C124 | D | standard | E300 | T08 | — |
+| C125 | C | standard | E118 | T04 | — |
+| C126 | C | standard | E219 | T04 | — |
+| C127 | C | standard | E301 | T04 | — |
 
-See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify source, exact proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document independent review and corrections. Country legal and operational status requires qualified local review. Assignment is not peer review or endorsement.
+See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify source, exact proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document independent appraisal and corrections. Projection assumptions and accounting perimeters require explicit review. Assignment is not peer review or endorsement.

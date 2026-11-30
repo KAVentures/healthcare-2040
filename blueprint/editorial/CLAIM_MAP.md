@@ -62,3 +62,7 @@ C116–C117 (E292) and rechecks of C030, C060, C063 and C012 support new special
 ## Country implementation update
 
 C118–C124 support international context and implementation planning. Existing E056–E073 and new E293–E300 are official descriptive sources and guidance, not new intervention effects. The country programmes are candidate designs. No legal appraisal or local participation is claimed.
+
+## Fiscal projection update
+
+C125–C127 register conditional official projections. WP019 and the annual model use entirely fictional service inputs and do not establish national savings, staffing changes, waiting times or patient outcomes. No independent review completed.

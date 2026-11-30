@@ -1813,6 +1813,48 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; no claim of independent verification."
+    },
+    {
+      "claim": "C125",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E118"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Projection extraction; not a verified forecast."
+    },
+    {
+      "claim": "C126",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E219"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Projection extraction; not a verified forecast."
+    },
+    {
+      "claim": "C127",
+      "package": "C",
+      "priority": "standard",
+      "sources": [
+        "E301"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Projection extraction; not a verified forecast."
     }
   ]
 }

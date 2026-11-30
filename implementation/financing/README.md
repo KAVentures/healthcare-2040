@@ -79,3 +79,7 @@ See [universal access and payment design](../abundant-intelligence/README.md), [
 ## Robust investment companion
 
 See [WP017](../../research/working-papers/017-robust-investment-portfolio.md) and the [synthetic robust-investment laboratory](../../research/simulations/robust-investment/README.md). Compare complete portfolios across scenarios after independent eligibility assessment. Shared infrastructure and complementary receiving capacity are explicit; no probabilities or national savings are inferred.
+
+## Annual projection companion
+
+Use the [projection framework](PROJECTION_FRAMEWORK.md), WP019 and the [fictional annual laboratory](../../research/simulations/projection-2040/README.md). Separate paid stock, required resources, backlog, unit cost and actual expenditure. No national calibration or patient outcome forecast is claimed.

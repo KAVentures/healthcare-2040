@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.3-draft.6 — 2026-11-30
+
+Added fiscal projection evidence review, E301, C125–C127, WP019, H47, projection calibration protocol, financing framework and annual synthetic service model (five trajectories, 75 annual records and 81 sensitivity scenarios). Expanded all three manuscripts; updated review assignments and structural checks. Official HTML consulted; no national calibration, clinical outcome estimate, independent appraisal or Python execution testing.
+
 ## Research increment 0.3-draft.5 — 2026-11-30
 
 Added WP018, source-to-target implementation dossier, conditional transportability interval model, 70 synthetic scenarios and test definitions; expanded international framework and policymaker manuscript. JavaScript scenario arithmetic executed; Python tests, independent appraisal and empirical validation pending. No new clinical effects or country-level estimates.

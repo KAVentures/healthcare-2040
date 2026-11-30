@@ -105,9 +105,12 @@
         "C101",
         "C003",
         "C012",
-        "C045"
+        "C045",
+        "C125",
+        "C126",
+        "C127"
       ],
-      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect.",
+      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. C125–C127 are conditional official projections with distinct perimeters, not AI effect estimates.",
       "review_status": "pending"
     },
     {

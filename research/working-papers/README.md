@@ -29,3 +29,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP017 — Robust transformation portfolios under uncertain capability](017-robust-investment-portfolio.md)
 
 - [WP018 — Bounded transportability when clinical evidence does not cover the target system](018-transportability-bounds.md)
+
+- [WP019 — Dynamic affordability and the distinction between workforce need and employment](019-dynamic-affordability.md)

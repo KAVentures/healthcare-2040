@@ -138,3 +138,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 [Comparative eight-context matrix](systems/COMPARATIVE_IMPLEMENTATION_2040.md) · [Germany](systems/germany/IMPLEMENTATION_2040.md) · [Singapore](systems/singapore/IMPLEMENTATION_2040.md) · [Japan](systems/japan/IMPLEMENTATION_2040.md) · [India](systems/india/IMPLEMENTATION_2040.md) · [Resource-constrained settings](systems/resource-constrained/IMPLEMENTATION_2040.md). These are independent working proposals; local legal, financing and clinical appraisal remains pending.
 
 [Source-to-target implementation dossier](systems/TRANSFER_DOSSIER.md) · [Transportability sensitivity laboratory](research/simulations/transportability-bounds/README.md) · [WP018](research/working-papers/018-transportability-bounds.md).
+
+
+## Economic and workforce projections through 2040
+
+[Projection framework](implementation/financing/PROJECTION_FRAMEWORK.md) · [Official baseline review](research/evidence-reviews/2026-economic-projection-foundations.md) · [Annual synthetic laboratory](research/simulations/projection-2040/README.md) · [WP019](research/working-papers/019-dynamic-affordability.md). Fictional service scenarios, not national forecasts.

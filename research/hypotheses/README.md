@@ -72,3 +72,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H46: Institutional adaptation and transportability.** A defined service mechanism may transfer better when financing, language, information quality, actual receiving capacity and patient access are explicitly adapted and evaluated. Compare ordinary improvement, local adaptation and feasible alternatives; assess negative findings and actual whole-cohort outcomes. See [field-study protocol](../protocols/international-field-studies.md). No empirical advantage is established.
+
+
+**H47: Dynamic service projection.** Explicit workforce stocks, usable time, physical capacity, cohort backlog and costs may improve out-of-sample service projection compared with an aggregate automation coefficient. Test against historical and prospective service data; see [validation protocol](../protocols/projection-validation.md). No empirical advantage established.

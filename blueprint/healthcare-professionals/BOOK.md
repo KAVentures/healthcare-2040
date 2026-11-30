@@ -221,6 +221,12 @@ A recent OECD review reported that national approaches to workforce AI competenc
 
 The [national implementation playbook](../../implementation/national-programme/README.md) and [professional transition dossier](../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md) set out the institutional work that should accompany changing clinical tasks.
 
+### A staffing projection is not a destiny
+
+Healthcare workforce forecasts describe expected needs under particular assumptions. Socialstyrelsen's June 2026 Swedish primary-care estimates are based on 2023 staffing and work organization and explicitly exclude future changes in technology that cannot yet be measured. A new task configuration may change how much work is required per episode, while recruitment, retention, training, physical care and unmet needs change how many professionals are employed.
+
+Do not treat a decrease in projected work per episode as an instruction to cut staffing. Actual demand and available receiving services matter. If people previously unable to access care obtain it, a more productive service may still need more staff. Ask your organization to measure the work that changes, independent competence, patient outcomes and paid time, rather than infer a workforce target from a model score.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

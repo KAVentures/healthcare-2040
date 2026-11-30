@@ -1492,3 +1492,10 @@ Official indexed note: as of 17 September 2026, over 97.61 crore ABHA IDs and ov
 WHO. Integrating community health workers into health systems: a step-by-step policy implementation guide, 2025. https://www.who.int/publications/i/item/9789240110298
 
 Official indexed guide overview, not an AI efficacy estimate. Full-text appraisal pending.
+
+## Fiscal and workforce projection update — 2026-11-30
+
+## E301
+OECD/European Commission. Public expenditure projections for health and long-term care. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/public-expenditure-projections-for-health-and-long-term-care_1867f208.html
+
+Official HTML chapter, including definitions and Figure 8.16 discussion, opened. Reproduces the 2024 Ageing Report baseline, not an independent projection. Healthcare and LTC boundaries differ from SHA; EU averages GDP-weighted. The executive summary and detailed chapter present different rounded public healthcare endpoint values (7.4% versus 7.3%); reconcile against the original data before quoting that endpoint. LTC figure agrees. E118 and E219 were also rechecked against official HTML; original Swedish report not opened.

@@ -171,6 +171,12 @@ A cheaper consultation or answer also does not replace a necessary test, medicin
 
 The project proposes that useful, appropriately evaluated medical intelligence could eventually become widely available, including to people who cannot pay for premium technology. That is an ambition rather than a description of a current universal service. Fair financing, patient choice and actual care must accompany it.
 
+### What could change over the next fourteen years?
+
+Better medical intelligence might allow some services to help more people with the same resources. Other services still need examinations, equipment, treatment and people who can respond. The future will depend on whether health systems invest in those resources and how useful the new technology actually becomes.
+
+It is possible for the cost of helping each person to fall while total healthcare spending rises because more people receive valuable care. That need not be a failure. Researchers should compare health, access and costs together. The project is developing hypothetical scenarios through 2040, but these are not promises about what your healthcare will cost or how long you will wait.
+
 ## 9. How we could get there
 
 A future with better healthcare will not arrive everywhere at once. The project proposes a series of steps.
