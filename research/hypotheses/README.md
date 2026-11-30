@@ -87,3 +87,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H55–H57: AI-native hospital.** Compare complete intelligence-enabled pathways with conventional improvement and isolated prediction; investigate verified ownership, resilience and workforce transition. See [protocol](../protocols/hospital-operating-model.md). Untested hypotheses.
+
+
+**H58: Hospital flow accounting.** A model with explicit preassessment, boarding, inpatient and receiving stocks may identify bottleneck migration and recovery limitations better than isolated throughput metrics. Test with actual independently reconciled service data and clinical outcomes; WP023 is an uncalibrated mechanism demonstration.

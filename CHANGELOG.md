@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — hospital flow and recovery — 2026-11-30
+
+Added WP023, H58, a daily fictional ED/ward/discharge stock-flow model, 720 daily records, eight summaries, 192 sensitivity combinations, Python test definitions and decision guidance. JavaScript scenario arithmetic and conservation checks executed; Python execution, independent verification and empirical calibration pending.
+
 ## Research increment — AI-native hospital — 2026-11-30
 
 Added 14 hospital design and implementation modules, targeted evidence review (E316–E320, C145–C150), comparative protocol and H55–H57. Expanded three manuscripts and updated review and dependency registries. Indexed evidence extraction only; independent appraisal, clinical validation and local participation pending.

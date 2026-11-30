@@ -167,3 +167,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-native hospital of 2040
 
 [Hospital operating blueprint](implementation/hospital-2040/README.md) · [Hospital evidence review](research/evidence-reviews/2026-hospital-operating-model.md) · [Comparative protocol](research/protocols/hospital-operating-model.md). Working proposals, not clinical protocols or approved deployments.
+
+[Daily hospital flow laboratory](research/simulations/hospital-flow/README.md) · [WP023](research/working-papers/023-hospital-flow-conservation.md) · [Hospital quantitative decisions](implementation/hospital-2040/QUANTITATIVE_DECISIONS.md).

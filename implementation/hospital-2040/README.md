@@ -28,3 +28,7 @@ Start where a measurable service deficit and a strong comparator exist. Implemen
 Read the detailed modules: [emergency care](EMERGENCY.md), [wards and critical care](WARDS.md), [diagnostics](DIAGNOSTICS.md), [procedures](PROCEDURES.md), [transitions](TRANSITIONS.md), [workforce](WORKFORCE.md), [flow and operations](OPERATIONS.md), [resilience](RESILIENCE.md), [technical architecture](ARCHITECTURE.md), [financing](FINANCING.md), [patient partnership](PATIENTS.md), [implementation and evaluation](PROGRAMME.md), and [acceptance catalogue](ACCEPTANCE.md).
 
 Evidence: [hospital evidence update](../../research/evidence-reviews/2026-hospital-operating-model.md). Existing institutional and specialty plans remain complementary. No actual deployment or clinical permission is claimed.
+
+## Quantitative companion
+
+[Hospital flow laboratory](../../research/simulations/hospital-flow/README.md) · [WP023](../../research/working-papers/023-hospital-flow-conservation.md) · [Quantitative decision worksheet](QUANTITATIVE_DECISIONS.md). Entirely fictional daily scenarios; no clinical or operational forecast.

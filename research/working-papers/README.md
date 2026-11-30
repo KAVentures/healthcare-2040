@@ -37,3 +37,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP021 — Sequential evidence loss and the limits of redundant search](021-learning-pipeline.md)
 
 - [WP022 — Discovery throughput, selection and independent verification](022-discovery-verification.md)
+
+- [WP023 — Hospital flow conservation and migration of bottlenecks](023-hospital-flow-conservation.md)

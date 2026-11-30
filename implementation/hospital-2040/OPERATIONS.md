@@ -28,3 +28,7 @@ For a measured bottleneck, compare information improvement, physical and profess
 ## Evaluation
 
 Use an appropriately controlled design where feasible, with timestamp definitions, case mix, missingness and independent ascertainment. Include external arrivals, appropriate diversions, abandonment, recurrent episodes, waiting outside the system and whole-pathway outcomes in actual studies. The synthetic laboratory deliberately omits many of these; it supplies mechanism tests, not recommendations.
+
+## Daily stock-flow companion
+
+Use [WP023](../../research/working-papers/023-hospital-flow-conservation.md) and the [synthetic laboratory](../../research/simulations/hospital-flow/README.md) to investigate migration of unresolved work and recovery under assumed capacity. The model omits clinical priority, real waiting times and clinical effects. See [decision worksheet](QUANTITATIVE_DECISIONS.md) before considering local calibration.

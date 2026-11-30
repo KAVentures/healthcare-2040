@@ -231,6 +231,10 @@ The [hospital blueprint](../../implementation/hospital-2040/README.md) defines a
 
 A hospital should compare its actual patient outcomes, delays, costs and workforce burden through a learning programme. The right unit of reform is the complete patient journey, including community services and people who cannot use digital routes. A well-designed future hospital may deliver more appropriate care at lower unit cost while requiring additional receiving resources. Decisions about the destination of the productivity dividend should be explicit.
 
+### Improving one hospital queue is not enough
+
+A complete episode can move through assessment, admission, active ward care and a receiving service. Faster assessment may reduce the first queue while increasing boarding. More staffed beds may have limited effect when the actual constraint is discharge to appropriate receiving care. The [hospital flow research](../../research/simulations/hospital-flow/README.md) compares these mechanisms through fictional daily scenarios, including temporary disruption and fallback. It makes no prediction about actual waiting times, treatment outcomes or staffing requirements. The mathematical conservation identity is useful precisely because it requires every internal transfer to have a destination. To use it in a real investment decision, measure the entire perimeter and actual patient outcomes rather than reward the movement of work from one queue to another.
+
 ## 7. Infrastructure, procurement and national governance
 
 The useful life of healthcare integration infrastructure should exceed the useful life of an individual AI model. Procuring a separate closed application for every workflow makes model replacement, independent evaluation and cross-service coordination more difficult. Require portable data and configurations where feasible, defined interfaces, version identifiers, lawful access, monitoring and exit arrangements.
