@@ -23,3 +23,6 @@ For each hypothesis, record prior art, protocol, data, assumptions, results, lim
 
 
 **H15: Democratization of expertise requires complete access.** Increasing capability and decreasing cognitive cost may expand appropriate care among underserved populations, but effects depend on reach, receiving capacity, affordability and local outcomes. Compare the eligible-population endpoint against conventional and combined interventions. See [review 10](../evidence-reviews/2026-access-and-equity.md) and WP004.
+
+
+**H16–H19: Institutional redesign.** Accountable coordination versus visibility-only dashboards; AI-supported specialist consultation and continuity; structured AI education and independent competence; selected AI-supported home-care pathways. See [review 11](../evidence-reviews/2026-institutional-redesign.md) and [comparative protocol](../protocols/institutional-redesign.md). All are empirical hypotheses.

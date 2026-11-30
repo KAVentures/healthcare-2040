@@ -804,3 +804,90 @@ Official toolkit page; existing disaggregated measurement and summary methods.
 WHO, Health inequality monitoring atlas: a global mapping of country capacities, resources, policies and practices (2026). https://www.who.int/publications/i/item/9789240125032
 
 Indexed official report description; self-reported country capacities. Full report not appraised.
+
+## Institutional redesign and education — 2026-11-30
+
+## E169
+WHO and UNICEF. Operational framework for primary health care: transforming vision into action (2020). https://www.who.int/publications/i/item/9789240017832
+
+Official publication listing; existing health-system reform framework, not AI effectiveness evidence.
+
+## E170
+WHO and UNICEF. Primary health care measurement framework and indicators (2022). https://www.who.int/publications/i/item/9789240044210
+
+Official publication page; relevant indicators and local definitions require detailed extraction.
+
+## E171
+WHO. Integrated people-centred care; framework adopted in 2016. https://www.who.int/health-topics/integrated-people-centered-care
+
+Official overview. Existing integrated service delivery concepts, not novel to this project.
+
+## E172
+Use of Hospital Capacity Command Centers to Improve Patient Flow and Safety: A Scoping Review (2022). https://pubmed.ncbi.nlm.nih.gov/35435429/
+
+Indexed abstract, mapping outcomes and reported experience; not a pooled causal estimate.
+
+## E173
+The impact of hospital command centre on patient flow and data quality: findings from the UK National Health Service (2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/
+
+Indexed article text describes time-series pre/post study and no consistent significant improvement across measured outcomes. Full appraisal pending.
+
+## E174
+Application of a Human Factors Systems Approach to Healthcare Control Centres for Managing Patient Flow: A Scoping Review (2024). https://pmc.ncbi.nlm.nih.gov/articles/PMC11189321/
+
+Indexed article text, 73 articles on physical and virtual control structures. Heterogeneous reports, not a causal pooled estimate.
+
+## E175
+Hospital-Level Care at Home for Acutely Ill Adults: A Randomized Controlled Trial (2020). https://pubmed.ncbi.nlm.nih.gov/31842232/
+
+Indexed primary abstract; setting and eligibility specific. Full numerical extraction pending.
+
+## E176
+Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial (2025). https://pubmed.ncbi.nlm.nih.gov/41324962/
+
+Indexed abstract: no demonstrated cost or readmission difference; activity and experience improved. Timing of transfer and setting matter.
+
+## E177
+Cochrane. Admission avoidance hospital at home (2024). https://www.cochrane.org/evidence/CD007491_hospital-home-services-avoid-admission-hospital
+
+Official review summary, older selected patients; outcome-specific certainty and intervals available. This is not a test of generative AI.
+
+## E178
+Personal GP continuity improves healthcare outcomes in primary care populations: a systematic review (2025). https://pubmed.ncbi.nlm.nih.gov/40355250/
+
+Indexed primary abstract; synthesis of associations with mortality, admission and ED use. Residual confounding and definition variation require appraisal.
+
+## E179
+Family Physician–to–Hospital Specialist Electronic Consultation and Access to Hospital Care: A Systematic Review (2024). https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2813916
+
+Indexed primary article; heterogeneous e-consult outcomes and settings, distinguish specialist response from completed care.
+
+## E180
+Electronic consultations (E-consults) and their outcomes: a systematic review (2020). https://pubmed.ncbi.nlm.nih.gov/31621847/
+
+Indexed primary abstract; access, cost, quality and experience. Check overlap with E179.
+
+## E181
+AAMC. AI Competencies Across the Learning Continuum (2026). https://www.aamc.org/about-us/medical-education/cbme/publication/ai-competencies-across-learning-continuum
+
+Official consensus framework; not trial evidence for a specific curriculum.
+
+## E182
+The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials (2026). https://doi.org/10.1186/s12909-026-09320-6
+
+Indexed primary article; short-term outcomes, heterogeneous interventions. Full effect and bias extraction pending.
+
+## E183
+Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study (2026). https://mededu.jmir.org/2026/1/e102908/
+
+Indexed primary results; improved immediate rubric scores, no significant delayed retention difference in primary analysis. Pilot, not clinical competence evidence.
+
+## E184
+Integrating Large Language Models Into Trauma Education for Medical Students: Randomized Controlled Pilot Trial (2026). https://pubmed.ncbi.nlm.nih.gov/41843765/
+
+Indexed primary abstract; unstructured LLM use did not improve simulated performance and may have disrupted group reasoning.
+
+## E185
+Synthesising Generative Artificial Intelligence Competency Domains for Medical Education Faculty (2026). https://pubmed.ncbi.nlm.nih.gov/42802081/
+
+Indexed abstract, narrative review of 24 articles; six proposed competency domains, not validated assessment thresholds.

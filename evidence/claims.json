@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -810,6 +810,103 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Requires outcome/cost data and explicit normative assumptions; not a clinical AI efficacy estimate."
+    },
+    {
+      "id": "C051",
+      "type": "observation",
+      "text": "WHO's integrated people-centred services framework and WHO–UNICEF primary health care operational framework provide existing foundations for coordinated longitudinal services.",
+      "sources": [
+        "E169",
+        "E171"
+      ],
+      "locator": "Official summary or indexed primary record; review 11",
+      "setting": "Global health-system design",
+      "comparator": "Not applicable",
+      "outcome": "Policy framework",
+      "design": "official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical AI efficacy evidence."
+    },
+    {
+      "id": "C052",
+      "type": "observation",
+      "text": "A UK NHS pre/post time-series evaluation of a hospital command centre found no consistent significant measurable improvement across its patient-flow and data-quality indicators.",
+      "sources": [
+        "E173"
+      ],
+      "locator": "Official summary or indexed primary record; review 11",
+      "setting": "One NHS hospital programme",
+      "comparator": "Preimplementation periods",
+      "outcome": "Flow and data quality",
+      "design": "observational time-series study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Limited indicators, secular changes and one setting; no universal causal conclusion."
+    },
+    {
+      "id": "C053",
+      "type": "observation",
+      "text": "The 2024 Cochrane admission avoidance hospital-at-home review reported six-month mortality RR 0.88 (95% CI 0.68–1.13; five trials, 1502 participants) for selected older populations.",
+      "sources": [
+        "E177"
+      ],
+      "locator": "Official summary or indexed primary record; review 11",
+      "setting": "Selected older patients",
+      "comparator": "Inpatient care",
+      "outcome": "Six-month mortality",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Original review moderate certainty; not proof of equivalence or AI benefit."
+    },
+    {
+      "id": "C054",
+      "type": "observation",
+      "text": "A 2025 systematic review reported associations between higher personal GP continuity and lower mortality, admission and ED use.",
+      "sources": [
+        "E178"
+      ],
+      "locator": "Official summary or indexed primary record; review 11",
+      "setting": "Primary care populations",
+      "comparator": "Higher versus lower personal continuity",
+      "outcome": "Mortality and utilization",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Observational associations; residual confounding possible."
+    },
+    {
+      "id": "C055",
+      "type": "observation",
+      "text": "A 2026 randomized crossover educational pilot reported higher immediate self-directed learning rubric performance with curriculum-aligned AI but no significant delayed retention difference in its primary analysis.",
+      "sources": [
+        "E183"
+      ],
+      "locator": "Official summary or indexed primary record; review 11",
+      "setting": "Preclinical pathology learners",
+      "comparator": "Traditional preparation",
+      "outcome": "Learning rubric and retention",
+      "design": "randomized crossover pilot",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Immediate educational performance is not clinical competence; full appraisal pending."
+    },
+    {
+      "id": "C056",
+      "type": "observation",
+      "text": "A 2026 simulated trauma education pilot found no improvement in performance from unstructured LLM use and raised possible group-reasoning disruption.",
+      "sources": [
+        "E184"
+      ],
+      "locator": "Official summary or indexed primary record; review 11",
+      "setting": "Medical student simulation",
+      "comparator": "No LLM assistance",
+      "outcome": "Simulated performance",
+      "design": "randomized pilot",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small pilot and particular instructional design; no general effect inference."
     }
   ]
 }

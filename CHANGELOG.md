@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.1.11 — 2026-11-30
+
+Added institutional redesign evidence review, 17 source records E169–E185, six structured claims C051–C056, H16–H19, nine institutional implementation documents, comparative research protocol and three audience chapters. Source discovery relied on indexed primary and official records; full appraisal and independent review remain outstanding. No clinical or policy authorization implied.
+
 ## Research increment 0.1.10 — 2026-11-30
 
 Added access and equity evidence review, 14 source records E155–E168 (E155 explicitly links the same report as E121), five claim records C046–C050, fourth mathematical working note on denominators and missingness, synthetic measurement model/test definitions, accessibility, distribution, patient participation and measurement tools, prospective protocol and three audience chapters. Clarified task-share versus episode-uptake assumption in WP002. Independent appraisal, execution and empirical validation remain pending.
