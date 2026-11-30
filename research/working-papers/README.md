@@ -43,3 +43,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP024 — Multi-route access, repeat work and downstream capacity](024-primary-care-route-capacity.md)
 
 - [WP025 — Cross-setting transitions, feedback and the receiving-capacity frontier](025-cross-setting-interface.md)
+
+- [WP026 — Accessible regional capacity, cut certificates and service floors](026-regional-access-cuts.md)

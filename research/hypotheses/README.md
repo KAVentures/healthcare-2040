@@ -99,3 +99,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H63–H64: Cross-setting transition reliability and work accounting.** Test complete care with verified ownership and receiving capacity against strong conventional improvement and isolated assistance; compare whole-perimeter work and outcomes against sender-only metrics. See [protocol](../protocols/cross-setting-transition.md) and WP025. No empirical AI effect established.
+
+
+**H65–H67: Regional access and resilience.** Test optional pooling against strengthened conventional referral, explicit accessible capacity versus aggregate resource metrics, and distributed physical care with shared intelligence. Evaluate actual clinical outcomes, travel, continuity, costs and equity. See [protocol](../protocols/regional-network-access.md) and WP026. No empirical advantage established.

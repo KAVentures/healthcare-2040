@@ -13,3 +13,7 @@ The boundary includes transfer between inpatient teams, primary care, specialist
 2029–2032: independently evaluate bounded transition support in selected services, with actual receiving resources, patient outcomes and explicit stopping rules. Expand only where local evidence supports it.
 
 2033–2040: conditional integration of increasingly capable intelligence across accountable organizations, portable evaluation, resilient fallback and measurable whole-pathway outcomes. Dates are scenario milestones, not forecasts or authorization. If capabilities improve faster, retain evidence gates; if they do not, use the conventional service design.
+
+## Regional capacity companion
+
+The [regional network programme](../regional-networks-2040/README.md) addresses actual accessible service capacity, optional pooling and failure of receiving routes. It complements WP025 rather than replacing longitudinal obligations with one-period assignment.

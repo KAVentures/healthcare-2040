@@ -1676,3 +1676,35 @@ Indexed source excerpts consulted; independent appraisal pending. 2022 systemati
 Readmissions and Adverse Events After Discharge. https://psnet.ahrq.gov/primer/readmissions-and-adverse-events-after-discharge
 
 Indexed source excerpts consulted; independent appraisal pending. AHRQ safety primer; context and implementation considerations, not independent trial evidence.
+
+## Regional network access — 2026-11-30
+
+## E335
+Effects of a single-entry intake system on access to outpatient visits to specialist physicians and allied health professionals: a systematic review. https://pubmed.ncbi.nlm.nih.gov/33863800/
+
+2021 systematic review; indexed full-text excerpt reports consistent association with shorter referral-to-first-specialist-assessment waiting. Search through December 2019; independent appraisal of study design, bias, implementation and other endpoints pending. Indexed excerpts consulted; independent appraisal pending.
+
+## E336
+Effects of hospital planning reforms on access, costs, efficiency, and quality of care in OECD countries: Systematic review and meta-analysis. https://pubmed.ncbi.nlm.nih.gov/42579955/
+
+2026 systematic review; indexed abstract reports increased travel distances with centralization and a length-of-stay SMD of -0.09 (95% CI -0.17 to -0.01). Heterogeneity, causal design and endpoint definitions require appraisal. Indexed excerpts consulted; independent appraisal pending.
+
+## E337
+Health at a Glance: Europe 2026 — Accessibility: Affordability, availability and use of services. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/component-55.html
+
+Official indexed report section; describes financial, waiting and geographic barriers and nearly twice as high unmet medical need in the lowest income group compared with the rest of the population on average in the EU in 2025. Descriptive, not intervention efficacy. Indexed excerpts consulted; independent appraisal pending.
+
+## E338
+Health at a Glance: Europe 2026 — Geographic access to doctors and hospitals. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/geographic-access-to-doctors-and-hospitals_ddbd3379.html
+
+Official indexed report section; describes geographic disparities in physician distribution and hospital access. Related report sections are not independent studies. Indexed excerpts consulted; independent appraisal pending.
+
+## E339
+Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/
+
+2016 systematic review; indexed abstract describes mixed results and 77% of included studies reporting distance-decay associations. Study count percentage is not a patient-level effect estimate. Indexed excerpts consulted; independent appraisal pending.
+
+## E340
+Impact of distance and/or travel time on healthcare service access in rural and remote areas: A scoping review. https://doi.org/10.1016/j.jth.2024.101819
+
+2024 scoping review; indexed publisher excerpts discuss heterogeneous service-specific distance associations. No universal distance threshold inferred. Indexed excerpts consulted; independent appraisal pending.

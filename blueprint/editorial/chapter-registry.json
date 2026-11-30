@@ -292,6 +292,24 @@
       ],
       "qualification": "Transition intervention findings are heterogeneous and not frontier AI effectiveness estimates. WP025 uses invented service assumptions. Independent appraisal pending.",
       "review_status": "pending"
+    },
+    {
+      "id": "T12",
+      "title": "Regional network access and capacity",
+      "chapters": {
+        "policymakers": "Regional access and shared capacity (before implementation appendix)",
+        "healthcare-professionals": "Regional coordination (before practical implementation companion)",
+        "public": "Expertise closer to home (before Learn more)"
+      },
+      "claims": [
+        "C164",
+        "C165",
+        "C166",
+        "C167",
+        "C168"
+      ],
+      "qualification": "Conventional service evidence and official descriptive reports; no demonstrated AI efficacy. WP026 synthetic exact flow, not clinical allocation.",
+      "review_status": "pending"
     }
   ]
 }

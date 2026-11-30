@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — regional service networks — 2026-11-30
+
+Added WP026, H65–H67, regional operating design, comparative protocol, 6 new evidence anchors and five claims, all three manuscript updates and an exact synthetic flow laboratory. 486 sensitivity configurations and 14 principal cases; 1500 group records and 2000 site records. Executed 487 verification assertions plus internal conservation/cut checks. Independent appraisal, calibration, Node CLI reproduction and audit snapshot refresh pending. No clinical allocation or forecast.
+
 ## Research increment — cross-setting manuscript and analytic integration — 2026-11-30
 
 Integrated the cross-setting programme into all three manuscripts, registered C159–C163 and editorial theme T11, linked the hospital and primary care modules, and computed necessary fixed-mix capacity ceilings from WP025. Explicitly marked dated evidence audit snapshots as stale relative to live registers. No independent appraisal, clinical effects or deployment claimed.

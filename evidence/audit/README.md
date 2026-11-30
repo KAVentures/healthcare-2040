@@ -15,3 +15,5 @@ See [review queue](REVIEW_QUEUE.md) for substantive verification priorities.
 ## Snapshot freshness
 
 After the cross-setting transition increment E328–E334, C159–C163 and T11 were added to the live registers. Previously committed review-assignment and dependency snapshots predate those additions; they must not be interpreted as complete coverage of the updated live registers. Independent review remains pending.
+
+The regional network increment added E335, E336, E337, E338, E339, E340, C164, C165, C166, C167, C168 and T12. Dated audit, assignment and dependency snapshots remain stale until independently regenerated; live registers are the source of record.

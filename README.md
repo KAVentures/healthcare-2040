@@ -182,3 +182,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-native cross-setting healthcare transitions
 
 [Transition service architecture](implementation/cross-setting-2040/README.md) · [Targeted evidence update](research/evidence-reviews/2026-cross-setting-transitions.md) · [Comparative protocol](research/protocols/cross-setting-transition.md) · [Cross-setting flow laboratory](research/simulations/transition-interface/README.md) · [WP025](research/working-papers/025-cross-setting-interface.md). Synthetic mechanism research, not a clinical protocol or validated effect. New source anchors and five structured claims await independent appraisal and audit snapshot refresh.
+
+## AI-native regional healthcare networks
+
+[Regional programme](implementation/regional-networks-2040/README.md) · [Targeted evidence update](research/evidence-reviews/2026-regional-network-access.md) · [Comparative protocol](research/protocols/regional-network-access.md) · [Regional capacity laboratory](research/simulations/regional-access/README.md) · [WP026](research/working-papers/026-regional-access-cuts.md). Synthetic service mechanism, not allocation guidance or forecasts.

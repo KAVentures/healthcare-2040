@@ -2634,6 +2634,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "No pooled effect extracted; technology-specific findings cannot be transported to a frontier AI-enabled service."
+    },
+    {
+      "id": "C164",
+      "type": "observation",
+      "text": "A systematic review of single-entry specialist intake reported consistent associations with shorter time from referral to first specialist assessment.",
+      "sources": [
+        "E335"
+      ],
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "setting": "Specialist outpatient referrals",
+      "comparator": "Usual referral arrangements",
+      "outcome": "First assessment wait",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not complete care or causal AI effect; study design and bias require appraisal."
+    },
+    {
+      "id": "C165",
+      "type": "observation",
+      "text": "A 2026 systematic review of hospital planning reforms reported increased travel distances with centralization and reduced length of stay (SMD -0.09, 95% CI -0.17 to -0.01).",
+      "sources": [
+        "E336"
+      ],
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "setting": "OECD hospital reforms",
+      "comparator": "Study-specific arrangements",
+      "outcome": "Travel and length of stay",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different outcome populations and designs; does not establish universal centralization benefit."
+    },
+    {
+      "id": "C166",
+      "type": "observation",
+      "text": "OECD's Europe 2026 report describes unmet medical need due to financial, waiting or geographic barriers as nearly twice as high in the lowest income group as the rest of the population on average in the EU in 2025.",
+      "sources": [
+        "E337"
+      ],
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "setting": "EU populations",
+      "comparator": "Lowest income group versus remainder",
+      "outcome": "Reported unmet medical need",
+      "design": "official descriptive report",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Survey definitions and country heterogeneity require review; not causal."
+    },
+    {
+      "id": "C167",
+      "type": "observation",
+      "text": "OECD's Europe 2026 digital implementation chapter reports higher chronic-condition prevalence with low versus tertiary education in 2024, alongside lower recent EHR uptake among people with low education.",
+      "sources": [
+        "E206"
+      ],
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "setting": "EU population; EHR uptake ages 16–74",
+      "comparator": "Education groups",
+      "outcome": "Chronic conditions and EHR uptake",
+      "design": "official descriptive report",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Distinct denominators; cannot infer individual causation or AI effect."
+    },
+    {
+      "id": "C168",
+      "type": "observation",
+      "text": "A systematic review reported that 77% of included studies identified a distance-decay association, while other studies found different or reverse associations.",
+      "sources": [
+        "E339"
+      ],
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "setting": "Adults in global north countries",
+      "comparator": "Study-specific distance or travel contrasts",
+      "outcome": "Health and attendance outcomes",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Percentage of studies, not patient-level effect; heterogeneous settings and confounding."
     }
   ]
 }

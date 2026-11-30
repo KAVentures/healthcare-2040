@@ -90,3 +90,7 @@ C151–C158 describe a community worker trial, post-hoc digital intervention out
 ## Cross-setting transition update
 
 C159–C163 register the mixed transition-service literature, including positive pooled utilization estimates, a null randomized primary outcome and evidence gaps beyond utilization. These are not estimates of frontier AI effectiveness. Reviews may overlap. The proposed responsibility contract, financing arrangements and WP025 are design and mathematical research, not a validated clinical service. Independent appraisal remains pending.
+
+## Regional network access
+
+C164, C165, C166, C167, C168 describe pooled intake, heterogeneous planning reforms and geographic/digital disparities. These are not frontier AI effects. WP026 is a mathematical mechanism; actual suitability, clinical outcomes and access must be independently assessed. T12 is pending review.

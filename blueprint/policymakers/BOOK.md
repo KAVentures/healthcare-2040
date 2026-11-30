@@ -399,6 +399,16 @@ Invest in interoperable responsibility and outcome measurement alongside actual 
 
 The [cross-setting implementation programme](../../implementation/cross-setting-2040/README.md) proposes a service contract and comparative evaluation. The [synthetic model](../../research/simulations/transition-interface/README.md) illustrates feedback and capacity limits; it does not estimate actual staffing, expenditures or patient outcomes. Expand capabilities only when the complete service is supported by independent evidence and accountable local authorization.
 
+## Regional access and shared capacity
+
+The availability of increasingly capable intelligence makes regional coordination more promising, but it does not make physical healthcare abundant by itself. Share evidence infrastructure, preparation, evaluation and specialist expertise where appropriate while preserving accessible physical services and continuity. Optional pooling differs from mandatory centralization. The former may open additional routes; the latter can remove existing routes.
+
+Existing evidence suggests that single-entry specialist intake can shorten initial waits, whereas hospital reconfiguration can increase travel even when selected inpatient measures improve (C164–C165). Official European reports identify uneven geographical and digital access (C166–C167), and travel-outcome studies are heterogeneous (C168). These are not effects of AI. Evaluate complete care, the eligible population including nonusers, travel, outcomes, continuity and costs.
+
+An apparent regional surplus can coexist with inaccessible care for a specific catchment. The [regional model](../../research/simulations/regional-access/README.md) formalizes this distinction with exact capacity cuts and joint service-floor feasibility under fictional assumptions. The result is a diagnostic for inconsistent assumptions, not a clinical allocation rule. Invest in actual receiving resources, accessible alternatives and resilience; independently test changes against strong conventional improvement.
+
+[Regional implementation programme](../../implementation/regional-networks-2040/README.md).
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

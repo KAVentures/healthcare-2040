@@ -259,6 +259,12 @@ Sending a message is not enough. The service you need must be available, and som
 
 People should not need a particular app to receive appropriate care. An ordinary contact route, human help when needed and respect for privacy and preferences should remain part of the service. Technology can help connect care, but it cannot replace unavailable care merely by producing information.
 
+## Expertise closer to home
+
+In a better-connected healthcare system, professionals could more easily ask for specialist advice and find services that can actually help. Some care might be available remotely, while other care still needs an examination, a procedure or a local team. Having access to more medical knowledge does not mean every service should move to a large hospital or an app.
+
+Existing research suggests that shared referral systems can sometimes shorten waits, but moving services farther away can make access harder. People should have appropriate choices, including accessible alternatives if digital care is not suitable. A good system measures whether people receive the care they need, not merely how many messages or appointments it produces.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

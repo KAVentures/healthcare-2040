@@ -1,0 +1,9 @@
+# Comparative protocol: regional network access
+
+Unregistered research proposal. No sites, participants, approvals or patient records. H65 asks whether optional regional pooling improves appropriate access compared with strengthened ordinary referral pathways. H66 asks whether explicit accessibility and resilience constraints improve decisions compared with aggregate capacity alone. H67 examines whether distributed physical services complemented by shared intelligence can improve access without inferior clinical outcomes or continuity.
+
+Select a defined service and eligible population, with patient and workforce participation. Prespecify clinically meaningful primary outcomes, follow-up, comparators, allocation, clustering, sample size, uncertainty, missingness, equity analysis, safety monitoring and stopping criteria. Potential designs include cluster-randomized comparison of service arrangements or carefully justified prospective quasi-experimental evaluation. Account for interference across referral networks.
+
+Compare a strong conventional improvement, optional shared intake, and selected combined configurations; do not intentionally remove necessary local care for research. Distinguish the effect of changes in available staffed capacity from routing software and additional clinical support. Record eligibility, nonuse, actual care, transfer and travel burdens, continuity, workload, costs, quality and adverse outcomes. Evaluate actual receiving services, not merely appointment offers.
+
+Calibrate the service map on independent authorized data. Validate group and site flow accounting and test out-of-sample periods. Model outputs are ancillary mechanisms, not endpoints or clinical decisions. Disconfirm the hypothesis if ordinary improvement performs as well, continuity deteriorates, travel or exclusion worsens, safety declines or resource costs outweigh benefits. Publish negative findings and limitations.

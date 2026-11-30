@@ -285,6 +285,14 @@ When evaluating new workflows, ask whether the receiving team has real capacity,
 
 The [proposed cross-setting service architecture](../../implementation/cross-setting-2040/README.md) is a research companion, not local clinical instructions. Its goal is to support professional accountability, not delegate it by default.
 
+## Regional coordination
+
+An intelligent regional service could help clinicians find appropriate available expertise, prepare information and reconcile referrals. It should not equate directory availability with acceptance, or suggest remote care merely because physical capacity is limited. Patient preferences, continuity, actual staffed resources and clinical suitability matter. Preserve an ordinary route and verify who is responsible for the next step.
+
+Research on shared specialist intake suggests shorter initial waiting in some conventional arrangements. Evidence on centralization and travel is mixed and outcome-specific (C164–C168). Neither establishes clinical effectiveness for a new AI system. Measure actual assessment, treatment and follow-up, not referrals sent. Where local services change, investigate whether people can still access appropriate care and whether work simply moves across organizations.
+
+The [regional service design](../../implementation/regional-networks-2040/README.md) is a proposed research architecture, not local routing instructions.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |
