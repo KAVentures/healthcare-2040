@@ -1,0 +1,79 @@
+{
+  "notice": "Fictional tokens only.",
+  "encounters": [
+    "A",
+    "B"
+  ],
+  "cutoffs": [
+    0,
+    3,
+    5,
+    7,
+    9,
+    10,
+    12,
+    20
+  ],
+  "records": [
+    {
+      "id": "r1",
+      "observation": "O1",
+      "encounter": "A",
+      "source": "S1",
+      "event": 1,
+      "available": 5,
+      "revision": 1,
+      "previous": null,
+      "status": "usable",
+      "token": "alpha"
+    },
+    {
+      "id": "r2",
+      "observation": "O1",
+      "encounter": "A",
+      "source": "S1",
+      "event": 1,
+      "available": 10,
+      "revision": 2,
+      "previous": "r1",
+      "status": "withdrawn",
+      "token": null
+    },
+    {
+      "id": "r3",
+      "observation": "O2",
+      "encounter": "A",
+      "source": "S2",
+      "event": 4,
+      "available": 4,
+      "revision": 1,
+      "previous": null,
+      "status": "usable",
+      "token": "beta"
+    },
+    {
+      "id": "r4",
+      "observation": "O3",
+      "encounter": "B",
+      "source": "S1",
+      "event": 2,
+      "available": 2,
+      "revision": 1,
+      "previous": null,
+      "status": "uncertain",
+      "token": null
+    },
+    {
+      "id": "r5",
+      "observation": "O2",
+      "encounter": "A",
+      "source": "S2",
+      "event": 4,
+      "available": 12,
+      "revision": 2,
+      "previous": "r3",
+      "status": "usable",
+      "token": "corrected"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {compare,makeScenario,grid,csv,fixture,verify} from "./model.mjs";
+const read=n=>readFileSync(new URL(n,import.meta.url),"utf8");
+assert.equal(verify(),741);
+assert.deepEqual(fixture(),JSON.parse(read("fixture.json")));
+assert.equal(csv(compare(fixture())),read("fixture-results.csv"));
+assert.equal(csv(grid()),read("sensitivity.csv"));
+assert.equal(csv(compare(makeScenario({encounters:24,observations:12,delay:6,correction_delay:8,correct_every:3}))),read("example-snapshots.csv"));
+console.log("Synthetic temporal replay reproduction passed");
