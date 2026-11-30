@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — hospital traceability and measurement — 2026-11-30
+
+Added a read-only synthetic obligation event auditor, recovery fixture, 13 Python test definitions, event contract and operational measurement dictionary. No real data, action execution, authenticated authority, clinical validation or Python execution claimed.
+
 ## Research increment — hospital flow and recovery — 2026-11-30
 
 Added WP023, H58, a daily fictional ED/ward/discharge stock-flow model, 720 daily records, eight summaries, 192 sensitivity combinations, Python test definitions and decision guidance. JavaScript scenario arithmetic and conservation checks executed; Python execution, independent verification and empirical calibration pending.

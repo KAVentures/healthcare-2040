@@ -26,3 +26,7 @@ A generic text response is not an authoritative clinical record. Preserve clinic
 ## Evaluation and substitution
 
 Test exact versions and representative environments, including missing context and failed execution. Compare ordinary deterministic software where appropriate; not every coordination task requires an LLM. A model substitution may affect tool behavior even if APIs are unchanged. Evaluate material changes independently, retain rollback and preserve continuity. No component is authorized merely by conforming to this conceptual contract.
+
+## Example event-state audit
+
+The [synthetic traceability contract](traceability/EVENT_CONTRACT.md) implements a restricted administrative obligation lifecycle. It models declared ownership and evidence references, not authority authentication or verified clinical events. No patient data, real integration or clinical execution.

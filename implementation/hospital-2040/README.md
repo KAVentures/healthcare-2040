@@ -32,3 +32,7 @@ Evidence: [hospital evidence update](../../research/evidence-reviews/2026-hospit
 ## Quantitative companion
 
 [Hospital flow laboratory](../../research/simulations/hospital-flow/README.md) · [WP023](../../research/working-papers/023-hospital-flow-conservation.md) · [Quantitative decision worksheet](QUANTITATIVE_DECISIONS.md). Entirely fictional daily scenarios; no clinical or operational forecast.
+
+## Operational traceability
+
+[Read-only synthetic obligation auditor](traceability/README.md) · [Event contract](traceability/EVENT_CONTRACT.md) · [Operational measurement dictionary](OPERATIONAL_MEASUREMENT.md). These are implementation research tools, not real integrations or verified clinical permissions.

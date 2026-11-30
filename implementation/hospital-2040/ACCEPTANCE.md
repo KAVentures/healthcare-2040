@@ -26,3 +26,7 @@ Candidate nonclinical acceptance questions for synthetic or appropriately govern
 | HOSP-20 | Incomplete evidence | Research-only status distinct from clinical permission |
 
 For each case specify fixture, exact configuration, independent reference, observed result, deviations and reviewer. Include negative tests and actual service exercises where appropriate. This catalogue is not an executed acceptance suite. No live clinical system has been tested.
+
+## Executable prototype companion
+
+The [synthetic event auditor](traceability/README.md) checks declared transitions for identical replay, unresolved attempts, acknowledged ownership transfer, corrections and evidence-reference reuse. This is separate from the broader acceptance catalogue. Neither structural passing nor an externally declared reference establishes clinical safety or actual completion. No Python execution or live acceptance exercise is claimed.
