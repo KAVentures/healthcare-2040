@@ -1,0 +1,302 @@
+{
+  "notice": "Fictional generic administrative counts; no infection model or actual observations.",
+  "baseline": {
+    "id": "stable",
+    "periods": 78,
+    "change": 40,
+    "volume_change": 0,
+    "ascertain_before": 0.7,
+    "ascertain_after": 0.7,
+    "assumed_ascertain": 0.7,
+    "delay_before": [
+      0.35,
+      0.65,
+      0.9,
+      1
+    ],
+    "delay_after": [
+      0.35,
+      0.65,
+      0.9,
+      1
+    ],
+    "assumed_delay": [
+      0.35,
+      0.65,
+      0.9,
+      1
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "stable",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.7,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "slower_reporting",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.7,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.15,
+        0.45,
+        0.75,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "faster_reporting",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.7,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.65,
+        0.85,
+        0.96,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "lower_ascertainment",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.4,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "higher_ascertainment",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.9,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "volume_increase",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0.2,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.7,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "volume_decrease",
+      "periods": 78,
+      "change": 40,
+      "volume_change": -0.2,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.7,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "joint_shift",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0.2,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.4,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.15,
+        0.45,
+        0.75,
+        1
+      ],
+      "assumed_delay": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": "wrong_assumption",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.7,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "delay_after": [
+        0.35,
+        0.65,
+        0.9,
+        1
+      ],
+      "assumed_delay": [
+        0.65,
+        0.85,
+        0.96,
+        1
+      ]
+    },
+    {
+      "id": "joint_shift_correct_delay",
+      "periods": 78,
+      "change": 40,
+      "volume_change": 0.2,
+      "ascertain_before": 0.7,
+      "ascertain_after": 0.4,
+      "assumed_ascertain": 0.7,
+      "delay_before": [
+        0.15,
+        0.45,
+        0.75,
+        1
+      ],
+      "delay_after": [
+        0.15,
+        0.45,
+        0.75,
+        1
+      ],
+      "assumed_delay": [
+        0.15,
+        0.45,
+        0.75,
+        1
+      ]
+    }
+  ]
+}
