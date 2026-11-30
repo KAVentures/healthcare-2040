@@ -315,6 +315,14 @@ A community team may benefit from reliable knowledge resources, preparation for 
 
 Offline operation should never silently substitute stale information for current records or expand clinical permissions. Make unresolved obligations visible, reconcile events after restoration and measure the actual work and outcomes, including people who could not access the service. See the [community and rural implementation programme](../../implementation/resource-constrained-2040/README.md). These are research design principles, not clinical instructions.
 
+## What responsibility means as AI takes on more work
+
+A professional may increasingly work alongside an intelligence system that performs some tasks better than ordinary practice. The necessary competence and responsibilities can change as a result, but only through appropriate evidence and authorized processes. Your qualification, the product's status, your service's actual approval and the specific task permission are not interchangeable. A benchmark does not expand clinical scope.
+
+A review requirement should involve the information, competence, time and authority needed to make a meaningful assessment. If these conditions are absent, a signature alone does not ensure patient safety. If a validated alternative could perform a defined task without unnecessary duplication, investigate it through the appropriate service and research channels. Raise safety concerns, preserve ordinary care and use the established recovery and incident routes.
+
+The [responsibility programme](../../implementation/responsibility-2040/README.md) offers a policy and research architecture, not current legal advice or an expansion of clinical permissions.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

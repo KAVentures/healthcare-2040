@@ -42,3 +42,7 @@ The A levels describe action scope, not the L-level organizational arrangements 
 ## Comparative safety frontier extension
 
 The [longitudinal safety programme](../implementation/safety-frontier/README.md) compares actual care and specific AI configurations, conditional verification errors, all-case outcomes and exception capacity. Review 21 registers recent benchmark evidence and human–AI meta-analysis, alongside historical diagnostic harm estimates. Do not compare benchmark error rates with observed clinical harms. No synthetic target or date authorizes promotion.
+
+## Clinical authority and professional responsibility
+
+The [responsibility 2040 programme](../implementation/responsibility-2040/README.md) distinguishes statutory, product, service, actor, patient-specific and operational conditions. The [synthetic scope audit](../implementation/responsibility-2040/scope-audit/README.md) tests exact declared contexts and current records only. Neither defines legal authorization, clinical eligibility or production controls. The A and L taxonomies remain unchanged.

@@ -117,3 +117,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H79–H81: Resource-constrained and rural service continuity.** Compare appropriately authorized offline-capable support against strengthened ordinary services; test the complementarity of actual supervision, supplies and receiving resources; compare whole-cohort access and completion with digital-use metrics. See [protocol](../protocols/resource-constrained-care.md) and WP031. Untested hypotheses.
+
+
+**H82–H84: Clinical authority and responsibility.** Test exact task dossiers and bounded service arrangements against actual approval and care pathways; compare actual oversight and recovery capacity with nominal approval measures; and investigate configuration-aware declaration management. See [protocol](../protocols/clinical-authority.md). Untested hypotheses; no legal or clinical authority.

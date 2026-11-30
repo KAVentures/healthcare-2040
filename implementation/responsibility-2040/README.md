@@ -25,3 +25,7 @@ Separate professional qualification, product conformity or authorization, local 
 | [Acceptance catalogue](ACCEPTANCE.md) | Research-only negative cases and evidence needs |
 
 The existing [A action-scope taxonomy](../../governance/AUTONOMY.md) and [L workflow arrangements](../autonomy-transition/README.md) remain unchanged. No new autonomy ladder is introduced. Read the [legal source note](../../research/evidence-reviews/2026-clinical-authority.md). The [synthetic authorization audit](scope-audit/README.md) is a structural experiment, not a production permission engine.
+
+## Research registration
+
+H82–H84 are registered in the [hypothesis index](../../research/hypotheses/README.md). [Comparative protocol](../../research/protocols/clinical-authority.md). The toy scope audit passed 297 direct JavaScript assertions; no real permissions, clinical outcomes or legal interpretations have been validated.

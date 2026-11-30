@@ -287,6 +287,12 @@ A person should not need a fast internet connection or a smartphone to receive a
 
 Technology should support local teams and respect the language, choices and circumstances of the communities they serve. New services should be tested for actual health outcomes and access, not simply counted by how many messages they produce. An ordinary route to care should remain available.
 
+## Who is responsible for care when AI is involved?
+
+A useful AI system may help provide more timely and accurate care. It does not become a licensed healthcare professional because it can answer medical questions. The service must know which people and organizations have actual responsibility, which tasks the technology is allowed to perform and how to get help if something goes wrong.
+
+Future rules may evolve as technology and evidence improve. Changes should be evaluated carefully, preserve access and give patients understandable information and appropriate routes to correction, complaints and care. A patient should not have to work out whether a particular company or department caused a problem before receiving help. These are proposals for a better future system, not a statement of universal legal rights.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

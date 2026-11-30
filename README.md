@@ -214,3 +214,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Resource-constrained and rural service continuity
 
 [Issue #17](https://github.com/KAVentures/healthcare-2040/issues/17) · [Programme](implementation/resource-constrained-2040/README.md) · [Evidence update](research/evidence-reviews/2026-resource-constrained-care.md) · [Protocol](research/protocols/resource-constrained-care.md) · [Laboratory](research/simulations/rural-service-continuity/README.md) · [WP031](research/working-papers/rural-service-capacity.md). Synthetic research, not a clinical guideline or country forecast.
+
+## Professional licensing and clinical responsibility
+
+[Responsibility 2040 programme](implementation/responsibility-2040/README.md) · [Official legal source orientation](research/evidence-reviews/2026-clinical-authority.md) · [Comparative research protocol](research/protocols/clinical-authority.md) · [Synthetic scope audit](implementation/responsibility-2040/scope-audit/README.md). Proposals and structural research only, not legal advice or clinical authority.

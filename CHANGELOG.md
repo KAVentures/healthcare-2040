@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — professional licensing and clinical responsibility — 2026-11-30
+
+Added responsibility programme, official legal source orientation, H82–H84, comparative protocol, six-gate synthetic scope audit and three manuscript updates. Executed 297 assertions across 71 named cases, 18 malformed-input cases and 64 subsets. Scope audit is a research-only declared-state consistency check, not a permission engine. No independent legal or clinical appraisal, real authorization, Node filesystem reproduction or canonical extraction of new sources claimed.
+
 ## Research increment — rural evidence and manuscript integration — 2026-11-30
 
 Registered E347–E353, C175–C180 and T14; reused E300 for WHO integration guidance. Assigned all new claims for proposed independent review, integrated rural research into three manuscripts and cross-linked regional implementation. Canonical totals: 353 source records and 180 claims. Generated evidence packets/snapshots require regeneration; independent appraisal, calibration and Node CLI reproduction remain pending.

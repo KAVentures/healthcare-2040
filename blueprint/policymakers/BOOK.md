@@ -433,6 +433,14 @@ Cheap intelligence can extend expertise into settings with limited workforce and
 
 Prioritize local ownership, trained and appropriately compensated staff, actual medicines and receiving services, sustainable maintenance, patient choice and ordinary alternatives. Evaluate offline-capable tools in the environments where they will operate, with actual device and power constraints, languages, authorized scope and reconciliation after interruptions. Compare against conventional investment and measure whole-cohort access and outcomes. The [resource-constrained service programme](../../implementation/resource-constrained-2040/README.md) and WP031 describe a testable architecture and invented service-flow model, not a country forecast.
 
+## Professional licensing and clinical authority when medical intelligence improves
+
+A technically superior system is not automatically authorized to practice medicine. Equally, a historical requirement for individual manual work should not be assumed optimal forever. Institutions should examine what actual clinical, practical, relational and recovery competence a role requires, and which work a defined service can reliably perform. Greater delegation should be investigated as evidence and law permit, with explicit responsibility and appropriate patient care.
+
+Separate professional qualifications, product authorization, local service scope, actor permissions, patient-specific requirements and actual resources. Sweden's Patient Safety Act distinguishes personnel duties from provider duties. The EU AI Act has human-oversight requirements for high-risk systems. GMC guidance applies professional judgment and patient-safety principles to AI use. These are starting points, not uniform international answers or blanket authority for a model. See the [official legal source orientation](../../research/evidence-reviews/2026-clinical-authority.md); the project has not obtained independent legal advice.
+
+The [clinical responsibility programme](../../implementation/responsibility-2040/README.md) proposes comparative research, not a new profession or licensing regime. A dossier should specify the exact configuration, intended use, evidence, actual authority, responsible service, patient access, monitoring and recovery. If applicable law prevents a proposed arrangement, seek explicit lawful reform rather than technical circumvention. Evaluate whether existing rules and possible alternatives protect patients and enable beneficial care, including the costs of approval delays and ineffective review. Preserve accessible redress and actual care during disputes. A structured declaration is not proof of permission, and a model score is not a credential.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |
