@@ -107,3 +107,7 @@ C175–C180 distinguish bundled rural hypertension and HIV service findings, spe
 ## Mental healthcare continuity
 
 C181–C185 distinguish collaborative care, guided digital CBT, levels of support, engagement and uncertain generative AI evidence. E189/C060 is reused rather than counted as an independent trial. No broad safety, equivalence, clinical authority or health effect follows from the synthetic model. Independent appraisal pending.
+
+## Public-health intelligence
+
+C186–C193 register season-specific forecast evaluations, provisional European evidence, established scoring methodology, a historical proxy failure, collaborative surveillance guidance and source interpretation limitations. WP038 is synthetic observation and resource accounting. No AI clinical effect, public-health authority or national forecast established. Independent appraisal pending.

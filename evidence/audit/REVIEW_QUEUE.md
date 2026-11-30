@@ -42,3 +42,7 @@ See [review assignments](REVIEW_ASSIGNMENTS.md) and [machine-readable index](REV
 ## Superseding complete allocation
 
 The previous 115-claim count is historical. The regenerated assignment index now includes 168 claims exactly once; see [review packets](packets/README.md) and [external review protocol](../../blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md). No reviewers recruited or completed appraisal.
+
+## Public-health evidence packet — pending external assignment
+
+E360–E372 and C186–C193: independently verify forecast-hub targets, seasonal comparators, common evaluation sets, coverage, preprint publication status, methods and official source context. Distinguish shared forecast submissions and descriptive frameworks from independent intervention evidence. Existing historical review-assignment counts are not current; regenerate the complete assignment index before external review. No reviewer appointed.

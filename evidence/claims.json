@@ -2986,6 +2986,135 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed excerpt; no pooled estimate, full-text critical appraisal or certainty grade; trial overlap pending."
+    },
+    {
+      "id": "C186",
+      "type": "observation",
+      "text": "The CDC 2025–2026 FluSight report ranks its ensemble seventh among 39 evaluated models overall and among twelve consistently outperforming the baseline across jurisdictions.",
+      "sources": [
+        "E360"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "US influenza hospital admissions",
+      "comparator": "Submitted forecast models and baseline",
+      "outcome": "Comparative forecast performance",
+      "design": "official forecasting evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific season and targets; not evidence of health or policy intervention benefit."
+    },
+    {
+      "id": "C187",
+      "type": "observation",
+      "text": "The CDC 2024–2025 evaluation describes declines in forecast performance during rapid changes in influenza trends.",
+      "sources": [
+        "E361"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "US influenza hospital admissions",
+      "comparator": "Forecasts over time",
+      "outcome": "Performance during changing trends",
+      "design": "official forecasting evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Season-specific; no universal ensemble performance."
+    },
+    {
+      "id": "C188",
+      "type": "observation",
+      "text": "The indexed RespiCast preprint reports short-horizon interval reliability and a tendency toward overconfidence at longer horizons.",
+      "sources": [
+        "E364"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "European respiratory syndromic indicators, 2023/24",
+      "comparator": "Ensemble forecasts and later observed targets",
+      "outcome": "Interval coverage",
+      "design": "preprint forecasting evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Peer-review status, complete results and full methods not verified."
+    },
+    {
+      "id": "C189",
+      "type": "observation",
+      "text": "Weighted interval score combines median error and interval scores as an established proper score approximating CRPS.",
+      "sources": [
+        "E365"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "Probabilistic forecasts",
+      "comparator": "Forecasts evaluated against realized targets",
+      "outcome": "Forecast quality",
+      "design": "methodological article",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical or decision utility; target and common evaluation set matter."
+    },
+    {
+      "id": "C190",
+      "type": "observation",
+      "text": "The OECD describes a historical instance in which Google Flu Trends substantially overpredicted the CDC influenza-like illness surveillance target.",
+      "sources": [
+        "E367",
+        "E366"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "US digital proxy surveillance",
+      "comparator": "CDC surveillance reports",
+      "outcome": "Prediction error",
+      "design": "official secondary account",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Historical example, not general modern AI performance; primary article separately registered."
+    },
+    {
+      "id": "C191",
+      "type": "observation",
+      "text": "WHO's collaborative surveillance publication describes multisource and multisector collaboration as a capability for strengthening health emergency preparedness.",
+      "sources": [
+        "E368"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "Public-health surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Conceptual framework",
+      "design": "official guidance landing page",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Descriptive framework, not evaluated efficacy; underlying report not examined."
+    },
+    {
+      "id": "C192",
+      "type": "observation",
+      "text": "The Swedish Public Health Agency describes multiple respiratory-virus surveillance sources including wastewater data and established reporting arrangements.",
+      "sources": [
+        "E370"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "Swedish respiratory surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Observation mechanisms",
+      "design": "official descriptive guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Source description only; no estimate of AI effect or surveillance completeness."
+    },
+    {
+      "id": "C193",
+      "type": "observation",
+      "text": "CDC notes that converting wastewater observations into numbers of ill people is difficult and requires knowledge of varying shedding and other factors.",
+      "sources": [
+        "E371"
+      ],
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "setting": "Wastewater surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Interpretation limits",
+      "design": "official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a quantitative incidence estimate or an individual inference."
     }
   ]
 }

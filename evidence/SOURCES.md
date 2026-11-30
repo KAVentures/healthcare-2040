@@ -1809,3 +1809,70 @@ Indexed abstract excerpt; direct HTML blocked. Variable trial quality and furthe
 Commercial AI-Based Mental Health Chatbots as Low-Intensity Adjuncts to Psychotherapy: Effectiveness, Adherence, and Safety - A Systematic Review and Meta-Analysis (2026). https://pubmed.ncbi.nlm.nih.gov/42113705/
 
 Indexed excerpt; no full text or effect estimate extracted. Independent review and overlap check pending.
+
+## Public-health intelligence and forecasting — 2026-11-30
+
+## E360
+CDC FluSight 2025–2026 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html
+
+Indexed official report excerpt, including overall ensemble ranking and cross-jurisdiction baseline comparison. Not an intervention study. Independent appraisal pending.
+
+## E361
+CDC FluSight 2024–2025 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html
+
+Indexed official report excerpt; performance deterioration during rapid trend changes. Independent appraisal pending.
+
+## E362
+CDC FluSight 2023–2024 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2023-2024-report.html
+
+Indexed official report excerpt. Related programme, distinct season. Independent appraisal pending.
+
+## E363
+ECDC European Respiratory Diseases Forecasting Hub (RespiCast). https://www.ecdc.europa.eu/en/publications-data/european-respiratory-diseases-forecasting-hub-respicast
+
+Indexed official page; institutional description, not efficacy evidence. Independent appraisal pending.
+
+## E364
+Performance evaluation of RespiCast ensemble forecasts, 2023/24 (2025 preprint). https://www.medrxiv.org/content/10.1101/2025.10.30.25339155v1.full
+
+Indexed preprint excerpt. Peer-review status and full methods not independently verified. Independent appraisal pending.
+
+## E365
+Bracher et al. Evaluating epidemic forecasts in an interval format (2021). https://doi.org/10.1371/journal.pcbi.1008618
+
+Indexed primary methodological article; established WIS, not intervention evidence. Independent appraisal pending.
+
+## E366
+Lazer et al. The Parable of Google Flu (2014). https://doi.org/10.1126/science.1248506
+
+Primary locator identified via OECD discussion; direct article not reviewed. Independent appraisal pending.
+
+## E367
+OECD Health in the 21st Century, big data and public health (2019). https://www.oecd.org/en/publications/health-in-the-21st-century_e3b23f8e-en/full-report/big-data-a-new-dawn-for-public-health_af68dc3a.html
+
+Indexed official HTML chapter excerpt discussing the Google Flu Trends counterexample. Independent appraisal pending.
+
+## E368
+WHO Defining collaborative surveillance (2023). https://www.who.int/publications/i/item/9789240074064
+
+Indexed official landing page; report itself not examined. Independent appraisal pending.
+
+## E369
+WHO Public health intelligence competency framework. https://www.who.int/publications/i/item/9789240115408
+
+Indexed official landing page; framework itself not examined. Independent appraisal pending.
+
+## E370
+Folkhälsomyndigheten, description of respiratory virus surveillance sources. https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/
+
+Indexed official source description; descriptive context. Independent appraisal pending.
+
+## E371
+CDC About wastewater data. https://www.cdc.gov/wastewater/about-data/
+
+Indexed official guidance excerpt on limitations of estimating numbers ill. Independent appraisal pending.
+
+## E372
+Retrospective evaluation of trained and untrained probabilistic influenza hospital admission ensembles, US 2022–2025 (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13091824/
+
+Indexed primary article excerpt; overlapping forecast submissions with CDC seasonal evaluations; no independent intervention effect. Independent appraisal pending.

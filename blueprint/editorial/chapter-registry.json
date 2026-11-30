@@ -366,6 +366,27 @@
       ],
       "qualification": "Established collaborative care and guided digital CBT differ from generative AI. Engagement, administrative closure, symptoms and safety are separate; independent review pending.",
       "review_status": "pending"
+    },
+    {
+      "id": "T16",
+      "title": "Population surveillance and forecast-supported planning",
+      "chapters": {
+        "policymakers": "Public-health intelligence and proactive population care (before implementation appendix)",
+        "healthcare-professionals": "Interpreting public-health intelligence (before practical implementation companion)",
+        "public": "Anticipating population needs (before Learn more)"
+      },
+      "claims": [
+        "C186",
+        "C187",
+        "C188",
+        "C189",
+        "C190",
+        "C191",
+        "C192",
+        "C193"
+      ],
+      "qualification": "Seasonal forecasting evaluations, a preprint, methods and descriptive guidance are not causal evidence of patient outcomes. WP038 synthetic models use generic counts; no real disease forecast, action threshold or staffing advice.",
+      "review_status": "pending"
     }
   ]
 }

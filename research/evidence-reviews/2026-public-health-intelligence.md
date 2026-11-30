@@ -27,3 +27,7 @@ CDC wastewater limitations: https://www.cdc.gov/wastewater/about-data/ . Notes d
 ## Interpretation
 
 Predictive evaluation is distinct from a causal study of health or policy outcomes. Preserve report vintages, ascertainment, coverage, independent investigation and actual receiving resources. Compare strong ordinary approaches. Supplemental sources await canonical deduplication and independent appraisal.
+
+## Canonical registration
+
+Sources E360–E372 and claims C186–C193 are now canonically registered. Full independent appraisal remains pending; overlapping reports are not independent efficacy studies.

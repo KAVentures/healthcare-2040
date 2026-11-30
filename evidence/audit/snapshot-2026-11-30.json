@@ -1,14 +1,14 @@
 {
-  "source_records": 340,
-  "claim_records": 168,
+  "source_records": 372,
+  "claim_records": 193,
   "recommendation_records": 12,
-  "theme_records": 12,
+  "theme_records": 16,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 167
+    "extracted": 192
   },
   "claim_certainty": {
-    "not assessed": 168
+    "not assessed": 193
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -96,11 +96,5 @@
     "C064",
     "C067",
     "C068"
-  ],
-  "review_assignment_records": 168,
-  "review_package_count": 5,
-  "unassigned_review_claims": [],
-  "duplicate_review_claims": [],
-  "unknown_review_claims": [],
-  "review_assignment_status": "Proposed assignment; independent review pending"
+  ]
 }

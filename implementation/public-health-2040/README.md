@@ -24,3 +24,7 @@ Use increasingly capable intelligence to strengthen established public-health in
 Complementary to [prevention](../prevention/README.md), [healthy lifespan](../healthy-lifespan-2040/README.md), [acute care](../acute-care-2040/README.md), [regional networks](../regional-networks-2040/README.md) and [national programme](../national-programme/README.md).
 
 [Evidence review](../../research/evidence-reviews/2026-public-health-intelligence.md) · [Research protocol](../../research/protocols/public-health-intelligence.md). Synthetic research only, no real records, site participation or national endorsement.
+
+## Quantitative companions
+
+[Reporting vintages and ascertainment](../../research/simulations/public-health-reporting/README.md) · [Probabilistic forecasting and reserves](../../research/simulations/public-health-demand/README.md) · [WP038](../../research/working-papers/038-public-health-observation-planning.md). All data are fictional. Canonical source and claim registration complete for the listed evidence; independent review pending.
