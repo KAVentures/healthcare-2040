@@ -1,0 +1,280 @@
+{
+  "notice": "Invented nonclinical records and abstract obligations, no actual persons.",
+  "as_of": 100,
+  "people": [
+    {
+      "id": "P1",
+      "group": "A",
+      "joined": 0,
+      "left": null,
+      "usual_provider": "T1"
+    },
+    {
+      "id": "P2",
+      "group": "A",
+      "joined": 0,
+      "left": null,
+      "usual_provider": "T1"
+    },
+    {
+      "id": "P3",
+      "group": "B",
+      "joined": 0,
+      "left": null,
+      "usual_provider": null
+    },
+    {
+      "id": "P4",
+      "group": "B",
+      "joined": 0,
+      "left": null,
+      "usual_provider": "T2"
+    },
+    {
+      "id": "P5",
+      "group": "B",
+      "joined": 0,
+      "left": 80,
+      "usual_provider": "T2"
+    },
+    {
+      "id": "P6",
+      "group": "A",
+      "joined": 90,
+      "left": null,
+      "usual_provider": "T1"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "C0",
+      "person": "P1",
+      "day": 1,
+      "route": "telephone",
+      "eligible": true,
+      "provider": "T1"
+    },
+    {
+      "id": "C1",
+      "person": "P2",
+      "day": 2,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T1"
+    },
+    {
+      "id": "C2",
+      "person": "P2",
+      "day": 3,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T1"
+    },
+    {
+      "id": "C3",
+      "person": "P2",
+      "day": 4,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T1"
+    },
+    {
+      "id": "C4",
+      "person": "P2",
+      "day": 5,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T3"
+    },
+    {
+      "id": "C5",
+      "person": "P2",
+      "day": 6,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T3"
+    },
+    {
+      "id": "C6",
+      "person": "P2",
+      "day": 7,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T3"
+    },
+    {
+      "id": "C7",
+      "person": "P2",
+      "day": 8,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T3"
+    },
+    {
+      "id": "C8",
+      "person": "P2",
+      "day": 9,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T3"
+    },
+    {
+      "id": "C9",
+      "person": "P2",
+      "day": 10,
+      "route": "digital",
+      "eligible": true,
+      "provider": "T3"
+    },
+    {
+      "id": "C10",
+      "person": "P4",
+      "day": 30,
+      "route": "in_person",
+      "eligible": true,
+      "provider": null
+    },
+    {
+      "id": "C11",
+      "person": "P5",
+      "day": 50,
+      "route": "telephone",
+      "eligible": false,
+      "provider": "T2"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "O1",
+      "person": "P1",
+      "status": "completed",
+      "opened": 10,
+      "due": 20,
+      "resolved": 18,
+      "source": "source-O1",
+      "owner": "team-abstract",
+      "evidence": "evidence-O1"
+    },
+    {
+      "id": "O2",
+      "person": "P2",
+      "status": "completed",
+      "opened": 10,
+      "due": 40,
+      "resolved": 45,
+      "source": "source-O2",
+      "owner": "team-abstract",
+      "evidence": "evidence-O2"
+    },
+    {
+      "id": "O3",
+      "person": "P2",
+      "status": "completed",
+      "opened": 10,
+      "due": 40,
+      "resolved": 45,
+      "source": "source-O3",
+      "owner": "team-abstract",
+      "evidence": "evidence-O3"
+    },
+    {
+      "id": "O4",
+      "person": "P2",
+      "status": "completed",
+      "opened": 10,
+      "due": 40,
+      "resolved": 45,
+      "source": "source-O4",
+      "owner": "team-abstract",
+      "evidence": "evidence-O4"
+    },
+    {
+      "id": "O5",
+      "person": "P2",
+      "status": "unknown",
+      "opened": 10,
+      "due": 40,
+      "resolved": null,
+      "source": "source-O5",
+      "owner": "team-abstract",
+      "evidence": null
+    },
+    {
+      "id": "O6",
+      "person": "P2",
+      "status": "declined",
+      "opened": 10,
+      "due": 40,
+      "resolved": 30,
+      "source": "source-O6",
+      "owner": "team-abstract",
+      "evidence": "evidence-O6"
+    },
+    {
+      "id": "O7",
+      "person": "P2",
+      "status": "withdrawn",
+      "opened": 10,
+      "due": 40,
+      "resolved": 30,
+      "source": "source-O7",
+      "owner": "team-abstract",
+      "evidence": "evidence-O7"
+    },
+    {
+      "id": "O8",
+      "person": "P2",
+      "status": "open",
+      "opened": 10,
+      "due": 40,
+      "resolved": null,
+      "source": "source-O8",
+      "owner": "team-abstract",
+      "evidence": null
+    },
+    {
+      "id": "O9",
+      "person": "P2",
+      "status": "open",
+      "opened": 10,
+      "due": 40,
+      "resolved": null,
+      "source": "source-O9",
+      "owner": "team-abstract",
+      "evidence": null
+    },
+    {
+      "id": "O10",
+      "person": "P2",
+      "status": "open",
+      "opened": 10,
+      "due": 120,
+      "resolved": null,
+      "source": "source-O10",
+      "owner": "team-abstract",
+      "evidence": null
+    },
+    {
+      "id": "O11",
+      "person": "P3",
+      "status": "unknown",
+      "opened": 10,
+      "due": 50,
+      "resolved": null,
+      "source": "source-O11",
+      "owner": "team-abstract",
+      "evidence": null
+    },
+    {
+      "id": "O12",
+      "person": "P5",
+      "status": "completed",
+      "opened": 10,
+      "due": 50,
+      "resolved": 55,
+      "source": "source-O12",
+      "owner": "team-abstract",
+      "evidence": "evidence-O12"
+    }
+  ]
+}
