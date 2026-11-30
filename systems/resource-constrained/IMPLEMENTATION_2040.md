@@ -41,3 +41,9 @@ Later phases depend on demonstrated local sustainability, meaningful clinical ou
 ## Accountability
 
 Measure actual eligible people, appropriate completed care, health outcomes, affordability, patient preference, travel, workforce burden, clinical and technical errors, receiving capacity, downtime and recovery. Do not use engagement or model performance alone. Report negative outcomes, unavailable services, nonparticipation and project termination. Maintain local control and publish only appropriately authorized aggregates.
+
+## Annual rollout and recurring obligations
+
+Identify actual locally binding resources before investment: staffing, essential supplies, transport, connectivity, clinical oversight or receiving care. Budget operation and replacement after pilot funding ends. Shared evidence must be locally relevant and cannot substitute for physical capacity.
+
+See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.

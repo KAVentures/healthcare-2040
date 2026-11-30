@@ -80,3 +80,9 @@ These dates are planning windows. No clinical exposure is required to meet a mil
 Report actual time to appropriate care, eligible-population completion, continuity, unresolved handoffs, patient and caregiver burden, clinical outcomes and harms, staff work by role, training and recovery, expenditure by organization, and disparities. Preserve missingness, uncertainty and local denominators. Do not use a model score as a proxy for these outcomes.
 
 The central policy test is whether Swedish healthcare can realize more of the benefit of advancing AI without creating new fragmentation, unaffordable downstream work or inaccessible care. An unfavorable finding is a valuable result, not a reason to conceal the evidence.
+
+## Annual rollout and recurring obligations
+
+Map regional and municipal cash and staffing commitments separately. Verify actual joint planning, receiving assessment and information permissions before starting dependent services; compare ordinary coordination first. The July 2026 reform is relevant context, not a local AI authorization.
+
+See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.

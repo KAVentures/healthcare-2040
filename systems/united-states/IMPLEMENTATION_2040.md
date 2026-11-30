@@ -27,3 +27,9 @@ Record payments separately from real resource use. A provider's increased revenu
 2026–2028: establish actual transaction and care baselines, interoperability and transparent correction. 2029–2032: scale validated preparation and coordination; study expanded bounded actions with appropriate authority. 2033–2036: assess joint clinical and administrative pathways with incentives tied to appropriate care. 2037–2040: maintain portable, continuously evaluated workflows and meaningful access protections.
 
 This is a research agenda. No calendar milestone changes legal scope. Do not treat US payer types, states or safety-net providers as homogeneous. Local evidence and contracts determine feasibility.
+
+## Annual rollout and recurring obligations
+
+Map payer and provider commitments to specific transactions and applicable requirements. Budget independent evidence assessment, integration, appeals and correction as well as recurrent receiving care. Compare deterministic simplification before adding a model. No extension of clinical or coverage authority follows.
+
+See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.

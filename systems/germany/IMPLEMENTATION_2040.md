@@ -41,3 +41,9 @@ Days 61–100: independently assess feasibility and evidence; fund appropriate i
 ## Evaluation and disconfirmation
 
 Measure all eligible transitions, time to appropriate care, incomplete referrals, clinical outcomes, staff work by actor, patient burden, costs, accessibility, data failures and recovery. Independently define clinically important omissions and harms. The proposal fails if work is merely transferred, inappropriate referrals increase, patient choice is lost or benefits do not justify costs. Publish aggregate unfavorable findings. No patient data in the repository.
+
+## Annual rollout and recurring obligations
+
+Map actual ambulatory, hospital, payer and regional dependencies and funding. Treat ePA connectivity and hospital transformation funding as potential enabling conditions, not evidence that local clinical capacity, appropriation or authorization exists.
+
+See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.

@@ -29,3 +29,9 @@ The existing policy calendar does not establish clinical readiness. No stated na
 ## Transfer question
 
 Swedish region–municipality experience may inform ownership and cost sharing; it cannot be copied without checking differences in organizations, funding, populations and data. A common evidence package may reduce duplicate technical work, but local clinical and service evidence remain necessary.
+
+## Annual rollout and recurring obligations
+
+Protect funding for actual neighbourhood and hospital receiving services, not merely a digital front door. Confirm current local commissioning and provider responsibilities. Evaluate ordinary neighbourhood redesign alongside intelligence-enabled options. This applies to England; devolved UK health systems require separate review.
+
+See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.

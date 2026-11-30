@@ -28,3 +28,9 @@ Track failures and nonadoption, not only selected successful sites. Use local ex
 ## Transfer decisions and quantitative uncertainty
 
 For each candidate use the [transfer dossier](TRANSFER_DOSSIER.md) and, where meaningful, the conditional uncertainty analysis in [WP018](../research/working-papers/018-transportability-bounds.md). Do not report a national effect when a source study covers only some relevant target groups or service conditions. A local study can reduce uncertainty, but its feasibility, clinical significance and applicability must be assessed separately.
+
+## Annual rollout and recurring obligations
+
+Use the same decision mechanism across contexts, but not the same costs, output assumptions or implementation dates. Verify local authority, independent evidence, prerequisites, actual annual funds, ongoing obligations and receiving capacity. Compare appropriate conventional alternatives.
+
+See the [national rollout companion](../implementation/national-programme/rollout/README.md) and [WP041](../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
