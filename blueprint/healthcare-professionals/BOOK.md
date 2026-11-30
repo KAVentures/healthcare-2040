@@ -347,6 +347,12 @@ A capable multimodal assistant may help organize relevant information from image
 
 The [precision programme](../../implementation/precision-medicine-2040/README.md) distinguishes incremental information, discordance, actual decision utility and receiving care. Evaluate paired improvements and new errors, including missing inputs and unavailable services. Do not order additional tests merely to complete a model input. No new clinical permission follows.
 
+## Working alongside increasingly capable physical systems
+
+Intelligent assistance may support preparation, perception and some bounded physical functions. Evaluate the exact device, intended use, team, configuration and evidence. A surgeon-controlled robot is not equivalent to an autonomous system. A successful demonstration does not establish clinical competence or authorization.
+
+Maintain actual team competence and appropriately validated recovery arrangements. An uncertain physical action is not permission to repeat it. A model's uptime is not evidence that a complete service is available. The [physical-care programme](../../implementation/physical-care-2040/README.md) provides comparative research and resource accounting, not procedural instructions. Clinical decisions and device-specific procedures remain with the applicable authorized services.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

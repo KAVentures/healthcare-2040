@@ -1,0 +1,5 @@
+id,shared_outage,primary_private_failure,alternative_private_failure,alternative_capacity,shared_reach,primary_available,alternative_available,joint_unavailable,independence_joint_unavailable,fallback_contribution,effective_delivery,unresolved
+shared_full_capacity,0.05,0.03,0.05,1,1,0.9215,0.9025,0.051425,0.00765375,0.027075,0.948575,0.051425
+separate_full_capacity,0.05,0.03,0.05,1,0,0.9215,0.95,0.003925,0.003925,0.074575,0.996075,0.003925
+shared_limited_capacity,0.05,0.03,0.05,0.25,1,0.9215,0.9025,0.051425,0.00765375,0.00676875,0.92826875,0.07173125
+separate_limited_capacity,0.05,0.03,0.05,0.25,0,0.9215,0.95,0.003925,0.003925,0.01864375,0.94014375,0.05985625

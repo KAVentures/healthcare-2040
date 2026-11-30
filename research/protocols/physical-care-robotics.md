@@ -7,3 +7,5 @@ Investigate whether complete robotic or intelligent physical-care services impro
 Define exact intended use and control arrangement, eligible cohort, actual comparator, operator experience, independently reviewed engineering and clinical evidence, meaningful outcomes, study design, uncertainty, harms, receiving resources and costs. Study appropriate offline cases before any human exposure. Applicable regulatory, clinical, ethics and engineering processes remain mandatory.
 
 Report unsuccessful, interrupted and unresolved work, appropriate alternatives, patient choice, actual access, clinical outcomes and resource burden. Compare stronger ordinary services, not an artificially weak baseline. No simulation can authorize clinical deployment. Publish negative and inconclusive results.
+
+Registered H97–H99; see [WP036](../working-papers/036-physical-care-capacity.md). Synthetic models do not test the empirical hypotheses.

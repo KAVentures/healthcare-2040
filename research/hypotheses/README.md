@@ -132,3 +132,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H94–H96: Precision diagnostics.** Test incremental multimodal utility against strong ordinary and single-source care; evaluate paired errors and missingness; assess complementary receiving capacity and actual patient outcomes. See [protocol](../protocols/precision-diagnostics.md) and WP035. Untested hypotheses.
+
+
+**H97–H99: Physical healthcare and robotics.** Compare complete robotic and intelligent services with strengthened conventional care; investigate complementary physical resources and actual recovery capacity; evaluate interruption and recovery measurement against component uptime. See [protocol](../protocols/physical-care-robotics.md) and WP036. Untested hypotheses.

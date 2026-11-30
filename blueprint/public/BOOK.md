@@ -315,6 +315,12 @@ Scientists are studying biological signs of ageing, but changing a laboratory ma
 
 Future tools may help healthcare teams combine relevant information, recognize patterns and identify treatments that suit particular circumstances. But more tests do not always improve care. Some genetic or imaging findings are uncertain, and a useful result still needs interpretation and an available service. Research should compare the whole care process, including whether people receive appropriate treatment and feel better. Your choices, privacy and access to ordinary care remain important.
 
+## Robots and the future of physical healthcare
+
+Robotic systems already assist healthcare professionals in some operations and rehabilitation services. Researchers are also investigating more independent physical actions, but experimental results do not prove that a machine can safely perform surgery on people without appropriate clinical control. The goal is better recovery, meaningful health outcomes and access to care, not more robots for their own sake.
+
+A physical healthcare service needs qualified people, equipment, supplies and appropriate recovery support. Patients should receive understandable information and appropriate alternatives. Future changes should be evaluated carefully and independently.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

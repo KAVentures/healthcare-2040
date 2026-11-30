@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — physical care and robotics — 2026-11-30
+
+Added physical-care programme, evidence review, WP036, H97–H99, resource-flow and dependency laboratories, and three manuscript updates. Executed 66 flow assertions, 1,359,072 internal checks and 4506 dependency assertions. No empirical calibration, clinical authorization, engineering safety case or independent appraisal. Node filesystem reproduction pending.
+
 ## Research increment — precision medicine and multimodal diagnostic information — 2026-11-30
 
 Added precision programme, supplemental evidence, WP035, H94–H96, paired and receiving-flow laboratories and three manuscript updates. Executed 5,946 paired assertions, 45 receiving-flow assertions and 309504 internal flow checks. No independent appraisal, empirical calibration or clinical authority. Node reproduction pending.

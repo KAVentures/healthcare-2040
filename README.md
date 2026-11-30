@@ -235,3 +235,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Precision medicine and multimodal diagnostics
 
 [Programme](implementation/precision-medicine-2040/README.md) · [Evidence](research/evidence-reviews/2026-precision-diagnostics.md) · [Protocol](research/protocols/precision-diagnostics.md) · [Paired laboratory](research/simulations/paired-diagnostic-information/README.md) · [Receiving flow](research/simulations/precision-receiving-flow/README.md) · [WP035](research/working-papers/035-diagnostic-information.md). Supplemental evidence pending independent appraisal.
+
+## Surgery, robotics and physical healthcare
+
+[Programme](implementation/physical-care-2040/README.md) · [Evidence](research/evidence-reviews/2026-physical-care-robotics.md) · [Protocol](research/protocols/physical-care-robotics.md) · [Capacity laboratory](research/simulations/physical-care-capacity/README.md) · [Dependency laboratory](research/simulations/physical-care-dependencies/README.md) · [WP036](research/working-papers/036-physical-care-capacity.md). Supplemental evidence awaits independent appraisal.

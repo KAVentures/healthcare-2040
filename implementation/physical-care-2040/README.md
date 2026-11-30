@@ -18,3 +18,7 @@ The objective is to improve meaningful outcomes and actual access to physical ca
 | [Programme](PROGRAMME.md) | Conditional investment through 2040 |
 
 Complementary to [surgery specialty](../specialties/surgery.md), [clinical responsibility](../responsibility-2040/README.md), and [education](../education-2040/README.md). See the [evidence note](../../research/evidence-reviews/2026-physical-care-robotics.md) and [research protocol](../../research/protocols/physical-care-robotics.md). No actual devices, interventions or participating hospitals.
+
+## Quantitative companions
+
+[Physical-care capacity](../../research/simulations/physical-care-capacity/README.md) · [Shared dependencies](../../research/simulations/physical-care-dependencies/README.md) · [WP036](../../research/working-papers/036-physical-care-capacity.md). No operative instructions or empirical effects.

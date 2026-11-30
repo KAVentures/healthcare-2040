@@ -469,6 +469,12 @@ Increasingly capable medical intelligence may help integrate relevant clinical h
 
 The [precision programme](../../implementation/precision-medicine-2040/README.md) emphasizes reliable acquisition, source identity, missingness, interpretation, actual receiving services and patient outcomes. The [working note](../../research/working-papers/035-diagnostic-information.md) shows why the same net accuracy improvement can conceal different rates of corrected and newly incorrect cases, and why additional information may shift work downstream. These are synthetic illustrations, not clinical forecasts. Evaluate the entire eligible cohort against strong ordinary and simpler alternatives. Protect patient choice, sensitive genomic information and actual physical care.
 
+## Physical care, surgical robotics and intelligent assistance
+
+The next frontier of medical intelligence includes physical work, but text reasoning and safe physical execution are distinct. Robot-assisted surgery already has procedure-specific randomized evidence. iROC reported more days alive and outside hospital after its studied cystectomy arrangement; ROLARR did not establish superiority for conversion to open surgery; REAL reported a favorable three-year recurrence outcome in a different rectal cancer population. Experimental STAR and SRT-H research remains preclinical or ex vivo. See the [supplemental evidence note](../../research/evidence-reviews/2026-physical-care-robotics.md). These studies cannot establish unrestricted autonomous human surgery.
+
+The [physical-care programme](../../implementation/physical-care-2040/README.md) distinguishes surgeon control, bounded assistance, physical resources, team competence, interruption and appropriate recovery. The [working note](../../research/working-papers/036-physical-care-capacity.md) illustrates simultaneous room, staff, device and receiving constraints and common-dependency limitations. More devices alone may not improve actual completed care. Invest in meaningful clinical evidence and complete services, compare stronger ordinary alternatives, and preserve patient choice. No clinical deployment or authorization follows from a synthetic model.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |
