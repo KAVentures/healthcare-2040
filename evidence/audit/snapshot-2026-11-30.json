@@ -1,14 +1,14 @@
 {
-  "source_records": 320,
-  "claim_records": 150,
+  "source_records": 327,
+  "claim_records": 158,
   "recommendation_records": 12,
   "theme_records": 10,
   "claim_statuses": {
-    "extracted": 149,
+    "extracted": 157,
     "discovery": 1
   },
   "claim_certainty": {
-    "not assessed": 150
+    "not assessed": 158
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -97,7 +97,7 @@
     "C067",
     "C068"
   ],
-  "review_assignment_records": 150,
+  "review_assignment_records": 158,
   "review_package_count": 5,
   "unassigned_review_claims": [],
   "duplicate_review_claims": [],

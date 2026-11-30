@@ -1,10 +1,10 @@
 {
-  "notice": "Registered graph after hospital increment; no scientific appraisal. Computed in JavaScript from staged canonical registers.",
+  "notice": "Registered graph after primary-care increment; no scientific appraisal. Computed in JavaScript from staged canonical registers.",
   "inventory": {
-    "nodes": 492,
-    "edges": 388,
-    "sources": 320,
-    "claims": 150,
+    "nodes": 507,
+    "edges": 404,
+    "sources": 327,
+    "claims": 158,
     "recommendations": 12,
     "themes": 10,
     "sources_without_registered_dependents": 153,
@@ -2779,6 +2779,77 @@
       "affected_ids": [
         "C150",
         "T03"
+      ]
+    },
+    {
+      "source": "E321",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C151",
+        "T03"
+      ]
+    },
+    {
+      "source": "E322",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C152",
+        "T03"
+      ]
+    },
+    {
+      "source": "E323",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C153",
+        "C154",
+        "T02"
+      ]
+    },
+    {
+      "source": "E324",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C155",
+        "T02"
+      ]
+    },
+    {
+      "source": "E325",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C157",
+        "T03"
+      ]
+    },
+    {
+      "source": "E326",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C158",
+        "T08"
+      ]
+    },
+    {
+      "source": "E327",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C156",
+        "T02"
       ]
     }
   ]

@@ -173,6 +173,14 @@ A predictive display is not a clinical response. A large randomized inpatient st
 
 A faster assessment cannot create a staffed ward bed. A generated discharge summary cannot provide community care. Measure the work you and colleagues actually perform, the patients who remain waiting, the quality of care and the effect on receiving teams. Avoid accepting new clerical tasks simply because a model can generate them, and maintain necessary independent competence. The [hospital programme](../../implementation/hospital-2040/README.md) provides practical research and organizational examples.
 
+### Work within a genuinely longitudinal service
+
+A primary-care team could use increasingly capable systems to prepare context, reduce duplication and track outstanding work. The aim is to make the patient's actual needs and preferences visible, not force every encounter through an automated channel. An accessible phone or in-person route must have real capacity. A remote consultation may help some patients while requiring an additional physical visit for others.
+
+The evidence includes a favorable randomized community worker intervention (C151) and a null electronic decision-support trial (C153). Neither establishes what your own clinic should delegate. Evaluate the complete pathway against strong ordinary alternatives, including actual examination, communication and follow-up. Treat disagreement with a model as a question for independent clinical evaluation rather than an error by definition.
+
+If reliable technology releases time, the team can use it for complex assessment, continuity, appropriate access or reduced burden. Protect necessary independent competence and measure the actual work transferred to other roles. See the [primary-care programme](../../implementation/primary-community-2040/README.md).
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.

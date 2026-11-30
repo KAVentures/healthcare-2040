@@ -90,3 +90,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H58: Hospital flow accounting.** A model with explicit preassessment, boarding, inpatient and receiving stocks may identify bottleneck migration and recovery limitations better than isolated throughput metrics. Test with actual independently reconciled service data and clinical outcomes; WP023 is an uncalibrated mechanism demonstration.
+
+
+**H59–H61: Longitudinal primary and community care.** Compare complete pathways with isolated assistance, test distinct continuity mechanisms, and assess complementary specialist and community resources. See [protocol](../protocols/primary-community-2040.md). Untested hypotheses.

@@ -2426,6 +2426,134 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Provider response is not randomized; selection and confounding prevent attributing the association to the alert alone."
+    },
+    {
+      "id": "C151",
+      "type": "observation",
+      "text": "A randomized evaluation of IMPaCT community health worker support enrolled 1,230 adults and reported a relative reduction in hospital days at six months of 172.3 days per 1,000 members per month (95% CI reduction 24.53–320.05).",
+      "sources": [
+        "E321"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Adults from low-income ZIP codes in an integrated delivery system",
+      "comparator": "Usual care",
+      "outcome": "Hospital days",
+      "design": "randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Study-specific intervention; not an AI effect, a general savings estimate or proof of lower mortality. Indexed abstract only."
+    },
+    {
+      "id": "C152",
+      "type": "observation",
+      "text": "A cluster randomized study of a digital care-plan nudge in 76 primary-care practices reported a post-hoc 2.8 percentage-point increase in appointment completion (95% CI 1.8–3.8).",
+      "sources": [
+        "E322"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Primary-care practices in four US states",
+      "comparator": "Usual care",
+      "outcome": "Appointment completion",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Post-hoc outcome; not a patient health outcome, general AI result or proof of clinical appropriateness."
+    },
+    {
+      "id": "C153",
+      "type": "observation",
+      "text": "In a Cambodian cluster randomized trial of electronic decision support in 30 primary health centres and 4,752 participants, adjusted antibiotic-prescribing OR was 0.64 (95% CI 0.20–1.99; p=0.44).",
+      "sources": [
+        "E323"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Patients aged at least one year with acute febrile illness in participating centres",
+      "comparator": "Routine care",
+      "outcome": "Antibiotic prescribing",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Wide interval; no statistically significant reduction, not equivalence. Intervention included point-of-care tests, not a frontier LLM."
+    },
+    {
+      "id": "C154",
+      "type": "observation",
+      "text": "The same Cambodian trial reported that 45.6% of participants for whom the algorithm did not recommend antibiotics received a prescription.",
+      "sources": [
+        "E323"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Intervention arm subset",
+      "comparator": "Not applicable",
+      "outcome": "Discordance with recommendation",
+      "design": "descriptive trial subgroup",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Does not establish that each discordant prescription was clinically incorrect. Same study as C153."
+    },
+    {
+      "id": "C155",
+      "type": "observation",
+      "text": "A propensity-weighted cross-sectional study of pediatric respiratory tract infections reported a 12.1 percentage-point lower antibiotic prescribing rate for primary-care telemedicine than in-person visits (95% CI reduction 5.0–19.3).",
+      "sources": [
+        "E324"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Pediatric primary care in participating practices",
+      "comparator": "In-person visits",
+      "outcome": "Antibiotic prescribing",
+      "design": "cross-sectional observational study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Residual confounding and selection; prescribing rate is not alone quality. Not an AI effect."
+    },
+    {
+      "id": "C156",
+      "type": "observation",
+      "text": "An observational study of English primary-care acute respiratory infection consultations estimated adjusted odds of antibiotic prescribing in adults of 1.23 (95% CI 1.18–1.29) for remote versus face-to-face consultation.",
+      "sources": [
+        "E327"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Adult acute respiratory infection consultations, England, 2021–2022",
+      "comparator": "Face-to-face",
+      "outcome": "Antibiotic prescribing",
+      "design": "observational study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different population, exposure, period and methods from C155; no causal cross-study comparison."
+    },
+    {
+      "id": "C157",
+      "type": "observation",
+      "text": "An observational study of primary-care visits in 2022 reported associations between telemedicine and additional antibiotic orders, follow-up primary-care visits and hospital visits versus in-person care.",
+      "sources": [
+        "E325"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Participating adult primary-care service",
+      "comparator": "In-person visits",
+      "outcome": "Subsequent healthcare use",
+      "design": "observational study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection, case mix and confounding; does not establish avoidable use or causal harm."
+    },
+    {
+      "id": "C158",
+      "type": "observation",
+      "text": "A 2026 systematic review of telemedicine in primary health care included 22 heterogeneous studies and described acceptability alongside technical, workload and digital-equity concerns.",
+      "sources": [
+        "E326"
+      ],
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "setting": "Universal health system primary care studies",
+      "comparator": "Study-specific alternatives",
+      "outcome": "Implementation and outcomes",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; intervention-specific evidence and independent appraisal needed."
     }
   ]
 }

@@ -2177,6 +2177,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C151",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E321"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C152",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E322"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C153",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E323"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C154",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E323"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C155",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E324"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C156",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E327"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C157",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E325"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
+    },
+    {
+      "claim": "C158",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E326"
+      ],
+      "theme_ids": [
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary or indexed abstract extraction; independent review pending."
     }
   ]
 }

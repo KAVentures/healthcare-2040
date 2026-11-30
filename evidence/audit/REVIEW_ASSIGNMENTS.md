@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 150 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+30 November 2026. Editorial triage only. 158 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 35 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 27 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 34 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 38 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 31 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 32 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 19 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -162,5 +162,13 @@
 | C148 | E | standard | E318 | T10 | — |
 | C149 | B | standard | E319 | T03 | — |
 | C150 | B | standard | E320 | T03 | — |
+| C151 | B | standard | E321 | T03 | — |
+| C152 | B | standard | E322 | T03 | — |
+| C153 | B | standard | E323 | T02 | — |
+| C154 | B | standard | E323 | T02 | — |
+| C155 | B | standard | E324 | T02 | — |
+| C156 | B | standard | E327 | T02 | — |
+| C157 | B | standard | E325 | T03 | — |
+| C158 | D | standard | E326 | T08 | — |
 
 See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify study, proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document corrections and independent appraisal. Assignment is not peer review or endorsement.

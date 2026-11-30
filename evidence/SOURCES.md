@@ -1602,3 +1602,40 @@ Indexed primary abstract; multisite quality improvement study. No randomized cau
 Prospective, multi-site study of patient outcomes after implementation of the TREWS machine learning-based early warning system for sepsis. Nature Medicine, 2022. https://pubmed.ncbi.nlm.nih.gov/35864252/
 
 Indexed primary abstract; prospective cohort with provider interaction as exposure. Confounding and selection require appraisal; direct PubMed blocked.
+
+## Primary and community care transformation — 2026-11-30
+
+## E321
+Effects of a Standardized Community Health Worker Intervention on Health Care Utilization Within an Integrated Delivery System. 2025. https://pubmed.ncbi.nlm.nih.gov/40216669/
+
+Indexed primary abstract; direct PubMed browser challenge. 1,230 randomized. Independent full study appraisal pending.
+
+## E322
+A Digital Care Plan Nudge to Improve Primary Care Outcomes. 2025. https://pubmed.ncbi.nlm.nih.gov/40423396/
+
+Indexed primary abstract; direct PubMed browser challenge. Cluster randomized; appointment completion result post hoc.
+
+## E323
+Wynberg et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/
+
+Primary abstract opened. DOI 10.1016/j.ijid.2026.108382. Thirty primary health centres, 4,752 participants. Not a frontier LLM trial.
+
+## E324
+Primary Care Telemedicine vs In-Person Antibiotic Prescribing for Pediatric Respiratory Tract Infections. 2026. https://pubmed.ncbi.nlm.nih.gov/42065885/
+
+Indexed primary abstract; cross-sectional propensity-weighted analysis, no randomized effect.
+
+## E325
+Downstream Healthcare Use Associated with Primary Care In-Person and Telemedicine Visits in 2022. 2026. https://pubmed.ncbi.nlm.nih.gov/42082849/
+
+Indexed primary abstract; observational associations, selection and confounding.
+
+## E326
+Effectiveness of Telemedicine-Based Interventions in Primary Health Care: A Systematic Review in a Universal Health System. 2026. https://pubmed.ncbi.nlm.nih.gov/42201879/
+
+Indexed primary abstract, heterogeneous interventions and study designs; no pooled general effect inferred.
+
+## E327
+Antibiotic prescribing in remote versus face-to-face consultations for acute respiratory infections in primary care in England: an observational study using target maximum likelihood estimation. 2023. https://pubmed.ncbi.nlm.nih.gov/37842171/
+
+Indexed primary abstract; observational adjusted estimates, different population and exposure from E324.

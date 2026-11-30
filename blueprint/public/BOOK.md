@@ -143,6 +143,14 @@ A country may already have electronic records that can be used to improve care, 
 
 The hope is that countries can learn from each other without copying arrangements that do not fit their communities. A useful technology could make expertise easier to reach, while the actual examinations, treatment and people needed to help remain available. The project now proposes different starting programmes for eight settings. They are possibilities to investigate, not claims that those countries have already adopted the plans.
 
+### Care that follows you over time
+
+Imagine a primary-care service that knows which team is responsible for your care, can help organize relevant information and makes it easier to reach appropriate expertise. You might need fewer repeated explanations or unnecessary administrative steps. Some people could receive useful support remotely, while others still need a visit, an examination or a familiar healthcare professional.
+
+The system should not assume that everyone needs continuous monitoring or wants to use a computer. You should be able to reach an appropriate alternative. If a specialist or community service is needed, the service should help ensure the next step is actually available rather than simply send a message.
+
+Better healthcare means meaningful health and access, not just more messages, appointments or alerts. Researchers need to compare new services with ordinary improvements and include people who cannot use technology. These are future design proposals, not promises about available healthcare today.
+
 ## 7. What should patients be able to expect?
 
 The project proposes that people should be able to understand the important ways technology is involved in their care, know who is responsible for important next steps, and obtain appropriate assistance when something goes wrong. Specific legal rights and requirements vary between countries.

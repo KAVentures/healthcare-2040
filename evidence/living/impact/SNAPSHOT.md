@@ -1,13 +1,13 @@
-# Structural inventory — hospital increment, 30 November 2026
+# Structural inventory — primary-care increment, 30 November 2026
 
 Computed from staged canonical registries, not a count of clinical effects.
 
 | Quantity | Count |
 |---|---:|
-| nodes | 492 |
-| edges | 388 |
-| sources | 320 |
-| claims | 150 |
+| nodes | 507 |
+| edges | 404 |
+| sources | 327 |
+| claims | 158 |
 | recommendations | 12 |
 | themes | 10 |
 | sources without registered dependents | 153 |

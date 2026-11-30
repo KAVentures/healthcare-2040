@@ -171,3 +171,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 [Daily hospital flow laboratory](research/simulations/hospital-flow/README.md) · [WP023](research/working-papers/023-hospital-flow-conservation.md) · [Hospital quantitative decisions](implementation/hospital-2040/QUANTITATIVE_DECISIONS.md).
 
 [Hospital traceability auditor](implementation/hospital-2040/traceability/README.md) · [Operational measurement dictionary](implementation/hospital-2040/OPERATIONAL_MEASUREMENT.md).
+
+
+## AI-native primary and community care of 2040
+
+[Primary and community blueprint](implementation/primary-community-2040/README.md) · [Evidence update](research/evidence-reviews/2026-primary-community-transformation.md) · [Comparative protocol](research/protocols/primary-community-2040.md). Independent proposals, not clinical protocols or approved deployments.

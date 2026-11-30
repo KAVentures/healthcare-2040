@@ -27,3 +27,7 @@ Use released time according to locally agreed goals: longer complex visits, acce
 ## Failure conditions
 
 Unreachable human fallback, clinically material context errors, missed urgent escalation, worsening continuity, unhandled results, increased inequality or unmanageable staff burden require revision. Do not substitute remote support for clinically required physical care. A digital-first route should not become a digital-only route by default.
+
+## Detailed primary and community care companion
+
+See the [primary and community 2040 package](../primary-community-2040/README.md) and [targeted evidence update](../../research/evidence-reviews/2026-primary-community-transformation.md). Local clinical, legal, economic and empirical review pending.
