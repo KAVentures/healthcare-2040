@@ -73,3 +73,8 @@ Maintain documented interface versions, mapping and tests, separation of clinica
 - [Local versus cloud deployment](DEPLOYMENT_PATTERNS.md)
 - [Architecture acceptance checks](ACCEPTANCE.md)
 - [Deployment playbook](../deployment/README.md)
+
+
+## Vendor exit and dependency-aware fallback
+
+[Portability programme](portability/README.md) provides exit acceptance, dependency inventory, migration and procurement research methods. The synthetic model distinguishes shared prerequisites from independent fallback capacity. No certification or clinical authorization.

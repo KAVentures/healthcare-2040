@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — vendor portability and shared dependency resilience — 2026-11-30
+
+Issue #19: WP029, H73–H75, vendor exit acceptance, dependency mapping, migration and procurement, official standards update, comparative protocol and exact finite-state reliability laboratory. 4920 architecture/configuration runs and 5120 selected state records, 58 explicit and 2587920 internal assertions executed. No measured reliability, regulatory compliance, clinical effect or independent appraisal. Node wrapper and canonical source deduplication pending.
+
 ## Research increment — administrative redesign — 2026-11-30
 
 Issue #12: added WP028, H70–H72, E341–E346, C169–C174, T13, seven intervention cards, cost/benefit worksheet, deployment and audit methods, comparative protocol, all three manuscript updates and role-based accounting laboratory. 876 configurations, 5256 role records, 1744 explicit assertions and 16644 internal checks executed. Generated evidence packets/snapshots require refresh. Independent appraisal, calibration and Node CLI execution pending.
