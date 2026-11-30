@@ -907,6 +907,134 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Small pilot and particular instructional design; no general effect inference."
+    },
+    {
+      "id": "C057",
+      "type": "observation",
+      "text": "A 2026 paired breast screening study reported 63.6% lower reading workload and a relative cancer detection increase of 15.2% (95% CI 6.6–24.4%); recall increased 14.8% (95% CI 9.0–20.6%) and did not meet noninferiority.",
+      "sources": [
+        "E186"
+      ],
+      "locator": "Indexed primary record; review 12",
+      "setting": "Specific mammography and tomosynthesis workflow",
+      "comparator": "Standard reading",
+      "outcome": "Workload, detection and recall",
+      "design": "paired noninferiority study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed publisher record; not patient survival, universal reader substitution or total cost."
+    },
+    {
+      "id": "C058",
+      "type": "observation",
+      "text": "A pragmatic randomized AI-ECG alert trial involved 39 physicians and 15,965 patients.",
+      "sources": [
+        "E187"
+      ],
+      "locator": "Indexed primary record; review 12",
+      "setting": "Hospital ECG alert workflow",
+      "comparator": "Usual care",
+      "outcome": "Clinical outcomes",
+      "design": "pragmatic randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Exact endpoint effects and full appraisal pending; not autonomous treatment."
+    },
+    {
+      "id": "C059",
+      "type": "observation",
+      "text": "In the 2024 gestational-age diagnostic study, 399 paired primary-window results showed mean absolute error 3.19 versus 3.03 days, difference 0.16 (95% CI −0.14 to 0.45), meeting the study equivalence margin.",
+      "sources": [
+        "E191"
+      ],
+      "locator": "Opened JAMA Table 2",
+      "setting": "Selected pregnancies at sites in Zambia and North Carolina, primary window 14–27 weeks",
+      "comparator": "Expert biometry",
+      "outcome": "Gestational-age estimation error",
+      "design": "prospective diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific task and device; no full ultrasound equivalence or maternal/neonatal outcomes."
+    },
+    {
+      "id": "C060",
+      "type": "observation",
+      "text": "A randomized generative mental health tool trial assigned 210 adults to four-week Therabot access or waitlist, reporting greater short-term symptom improvements in the intervention groups.",
+      "sources": [
+        "E189"
+      ],
+      "locator": "Opened PubMed abstract",
+      "setting": "Adults meeting trial symptom or risk criteria",
+      "comparator": "Waitlist",
+      "outcome": "Symptom change",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety."
+    },
+    {
+      "id": "C061",
+      "type": "observation",
+      "text": "The Articulate Pro staged pathology second-read evaluation reported changes to diagnosis or grade group in 21 of 386 cases, with five changes potentially relevant to management.",
+      "sources": [
+        "E193"
+      ],
+      "locator": "Indexed primary record; review 12",
+      "setting": "NHS prostate biopsy reporting",
+      "comparator": "Initial unassisted intended report",
+      "outcome": "Changed decisions",
+      "design": "prospective nonrandomized study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Changes are not independently established clinical benefits; indexed source only."
+    },
+    {
+      "id": "C062",
+      "type": "observation",
+      "text": "A 2026 review of adult intensive-care AI and computerized decision support randomized studies reported mostly inconsistent clinical outcome effects, with mortality reduction reported in two trials.",
+      "sources": [
+        "E199"
+      ],
+      "locator": "Indexed primary record; review 12",
+      "setting": "Adult intensive care",
+      "comparator": "Varied controls",
+      "outcome": "Clinical outcomes",
+      "design": "systematic review of RCTs",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous AI and non-AI tools, indexed abstract only."
+    },
+    {
+      "id": "C063",
+      "type": "observation",
+      "text": "A dermatology diagnostic meta-analysis reported reduced AI performance for darker skin tones and nonspecialist settings.",
+      "sources": [
+        "E196"
+      ],
+      "locator": "Indexed primary record; review 12",
+      "setting": "Skin-lesion diagnostic studies",
+      "comparator": "Reference diagnosis",
+      "outcome": "Diagnostic performance",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; full subgroup and bias extraction pending."
+    },
+    {
+      "id": "C064",
+      "type": "observation",
+      "text": "A 2026 randomized EHR-alert comparison reported use of its embedded pharmacist referral link in 14 of 385 alerts offering the link.",
+      "sources": [
+        "E204"
+      ],
+      "locator": "Indexed primary record; review 12",
+      "setting": "Specified prescribing alert workflow",
+      "comparator": "Alert without link",
+      "outcome": "Referral link uptake",
+      "design": "randomized comparative effectiveness trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "One process measure; not clinical AI efficacy or pharmacist effect."
     }
   ]
 }

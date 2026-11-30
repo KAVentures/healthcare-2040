@@ -891,3 +891,105 @@ Indexed primary abstract; unstructured LLM use did not improve simulated perform
 Synthesising Generative Artificial Intelligence Competency Domains for Medical Education Faculty (2026). https://pubmed.ncbi.nlm.nih.gov/42802081/
 
 Indexed abstract, narrative review of 24 articles; six proposed competency domains, not validated assessment thresholds.
+
+## Specialty transformation and progressive delegation — 2026-11-30
+
+## E186
+AI-based triage and decision support in mammography and digital tomosynthesis for breast cancer screening: a paired, noninferiority trial (2026). https://doi.org/10.1038/s41591-026-04277-x
+
+Indexed publisher record; direct full text blocked. Paired study, workload, detection and recall outcomes; not universal reader replacement.
+
+## E187
+AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial (2024). https://pubmed.ncbi.nlm.nih.gov/38684860/
+
+Indexed primary abstract, 39 physicians and 15,965 patients; alert plus clinical response, not an autonomous treatment trial.
+
+## E188
+Artificial Intelligence-Powered Rapid Identification of ST-Elevation Myocardial Infarction via Electrocardiogram (ARISE): A Pragmatic Randomized Controlled Trial. https://pubmed.ncbi.nlm.nih.gov/42932488/
+
+Indexed primary abstract; all-cause mortality not significantly different. Full methods and subgroup outcomes pending.
+
+## E189
+Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802
+
+Opened PubMed abstract PMID 42932588; 210 adults, waitlist comparator, 4-week intervention and 8-week follow-up. No inference of equivalence to therapists or safety in emergencies.
+
+## E190
+Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials (2026). https://www.jmir.org/2026/1/e108789/
+
+Indexed review published November 2026; methodological limitations reported. Full risk-of-bias appraisal and overlap checks pending.
+
+## E191
+Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770
+
+Opened JAMA article, Table 2 and abstract. Prospective accuracy study, selected population; not maternal or neonatal outcome evidence.
+
+## E192
+Generalization of AI-Based Gestational Age Assessment Using Blind Sweep Ultrasonography (2026). https://pubmed.ncbi.nlm.nih.gov/42424080/
+
+Indexed primary abstract; external diagnostic validation, not clinical outcomes. Check relation to E191.
+
+## E193
+An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8
+
+Indexed primary abstract and publisher text; direct full-text retrieval blocked. Prospective nonrandomized three-centre evaluation, staged second read.
+
+## E194
+Prospective Clinical Implementation of Paige Prostate Detect Artificial Intelligence Assistance in the Detection of Prostate Cancer in Prostate Biopsies: CONFIDENT P Trial (2025). https://doi.org/10.1200/CCI-24-00193
+
+Indexed primary record; immunohistochemistry use and diagnostic safety assessment. Full appraisal pending.
+
+## E195
+Prospective Evidence on Artificial Intelligence-Assisted Melanoma Diagnostics: A Systematic Review and Meta-Analysis (2026). https://pubmed.ncbi.nlm.nih.gov/41879756/
+
+Indexed primary abstract; prospective diagnostic studies, not melanoma morbidity or mortality outcomes.
+
+## E196
+Equity and Generalizability of Artificial Intelligence for Skin-Lesion Diagnosis Using Clinical, Dermoscopic, and Smartphone Images: A Systematic Review and Meta-Analysis (2025). https://pubmed.ncbi.nlm.nih.gov/41470188/
+
+Indexed primary abstract reports reduced performance in darker skin tones and nonspecialist settings.
+
+## E197
+Clinical decision support in hematological malignancies using a case-grounded AI agent (2026). https://doi.org/10.1038/s41591-026-04494-4
+
+Indexed publisher abstract; local modular agent and case memory. Direct publisher retrieval blocked; no prospective patient outcome inferred.
+
+## E198
+A multicentre randomized controlled trial exploring the clinical usefulness of the intraoperative use of an artificial intelligence–based anatomical navigation system (2025). https://doi.org/10.1093/bjs/znaf121
+
+Indexed primary record. AI visual guidance adjunct; outcome-specific extraction and appraisal pending.
+
+## E199
+Artificial intelligence and computerized decision support in adult intensive care: A systematic review of randomized controlled trials (2026). https://pubmed.ncbi.nlm.nih.gov/42048766/
+
+Indexed primary abstract; most studies showed no consistent clinical outcome effect, two reported mortality reductions. Heterogeneous AI and non-AI CDSS.
+
+## E200
+Prospective evaluation of a large language model clinical decision support system in the emergency department (2026). https://pubmed.ncbi.nlm.nih.gov/42618632/
+
+Indexed primary abstract; authors state findings inform trials and do not yet justify clinical deployment.
+
+## E201
+Comparison of the performance of ChatGPT Plus, Gemini Pro, and experienced nurses in pediatric emergency triage using physician reference assessment: A prospective observational study (2026). https://pubmed.ncbi.nlm.nih.gov/42269186/
+
+Indexed primary abstract, single-center observational assessment, not autonomous pediatric triage evidence.
+
+## E202
+AI-driven cognitive telerehabilitation for stroke: a randomized controlled trial (2025). https://pubmed.ncbi.nlm.nih.gov/40895105/
+
+Indexed primary abstract, 63 participants, noninferiority design. Full margin, adherence and outcome extraction pending.
+
+## E203
+Impact of AI assistance on pharmacist and pharmacy trainee accuracy and automation bias during medication order verification: A randomized simulation trial (2026). https://doi.org/10.1093/ajhp/zxag259
+
+Indexed primary record; simulation, not observed medication harm or evidence for autonomous verification.
+
+## E204
+Use of Synchronous, Interruptive Electronic Health Record–Embedded Medication Alerts to Improve Evidence-Based Medication Prescribing: Randomized Comparative Effectiveness Trial of Two Prescriber Alerts (2026). https://www.jmir.org/2026/1/e101057/
+
+Indexed article, published 19 November 2026; evaluates alert workflow, not necessarily AI. Pharmacy referral uptake low in the studied arm.
+
+## E205
+Effectiveness of Telerehabilitation Versus Conventional Rehabilitation on Motor Function and Activities of Daily Living After Stroke: A Systematic Review of Randomized Controlled Trials (2026). https://pubmed.ncbi.nlm.nih.gov/42610950/
+
+Indexed abstract: four trials, 226 randomized, very low certainty for motor and ADL outcomes. Not a review exclusively of AI.

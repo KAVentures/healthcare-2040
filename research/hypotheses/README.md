@@ -26,3 +26,10 @@ For each hypothesis, record prior art, protocol, data, assumptions, results, lim
 
 
 **H16–H19: Institutional redesign.** Accountable coordination versus visibility-only dashboards; AI-supported specialist consultation and continuity; structured AI education and independent competence; selected AI-supported home-care pathways. See [review 11](../evidence-reviews/2026-institutional-redesign.md) and [comparative protocol](../protocols/institutional-redesign.md). All are empirical hypotheses.
+
+
+**H20: Heterogeneous specialty autonomy.** A task-level architecture that permits validated delegation independently of the specialty's most difficult tasks may realize benefits faster than a uniform autonomy policy. Compare actual outcomes, costs, safety and equity; no predetermined pace.
+
+**H21: Assurance economics.** Improvements in generator and conditional verification performance may reduce professional review burden while improving all-case outcomes. Test prospective local evidence, correlated failures, escalation and full cost; no assumed substitution rate.
+
+See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [protocol](../protocols/specialty-autonomy.md).
