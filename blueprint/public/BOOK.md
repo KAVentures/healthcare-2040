@@ -281,6 +281,12 @@ Intelligent tutors could help future doctors, nurses and other healthcare worker
 
 As technology changes the work, some old learning requirements may become less important and new skills may matter more. Training institutions should study what works and preserve the practical and personal care patients need. A good test score alone is not permission to provide medical care.
 
+## Care in remote communities
+
+A person should not need a fast internet connection or a smartphone to receive appropriate healthcare. Better tools might help local workers consult relevant knowledge and communicate with specialists, but people still need access to trained professionals, necessary medicines, transport and follow-up. Some community-based care programmes have shown encouraging results for particular conditions; other digital tools have been used very little despite being made available. Neither result applies automatically to every place or person.
+
+Technology should support local teams and respect the language, choices and circumstances of the communities they serve. New services should be tested for actual health outcomes and access, not simply counted by how many messages they produce. An ordinary route to care should remain available.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

@@ -427,6 +427,12 @@ Medical education should adapt to actual professional roles, not preserve every 
 
 The [education programme](../../implementation/education-2040/README.md) proposes comparative curriculum research, protected clinical placements, specialist skill exposure and continuing development. It explicitly allows changing required competencies when the role changes and evidence justifies revision. The companion [working note](../../research/working-papers/030-competence-retention.md) illustrates how learning transfer and retained skill can diverge from assisted output; it supplies no competence threshold. Regulators and educators should make the actual role, evidence and fallback requirements explicit before changing training length or authorization.
 
+## Rural and resource-constrained service packages
+
+Cheap intelligence can extend expertise into settings with limited workforce and connectivity, but cannot create medicines, transport, examination or receiving capacity by itself. Recent rural hypertension and HIV service studies evaluate defined packages of human-delivered care and digital support, not unrestricted frontier AI (C175–C177). A November 2026 Lesotho cluster trial met its prespecified noninferiority margin in adults with already controlled treated hypertension; it does not justify generalizing task authority to different conditions or jurisdictions. A separate mixed-methods study reported low use of a provided decision-support tool (C178). Pediatric decision-support studies concern specific configurations, prescribing and uptake (C179–C180); these are not interchangeable with patient outcomes.
+
+Prioritize local ownership, trained and appropriately compensated staff, actual medicines and receiving services, sustainable maintenance, patient choice and ordinary alternatives. Evaluate offline-capable tools in the environments where they will operate, with actual device and power constraints, languages, authorized scope and reconciliation after interruptions. Compare against conventional investment and measure whole-cohort access and outcomes. The [resource-constrained service programme](../../implementation/resource-constrained-2040/README.md) and WP031 describe a testable architecture and invented service-flow model, not a country forecast.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

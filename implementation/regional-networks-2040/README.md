@@ -11,3 +11,7 @@ Proposed regional architecture: shared medical intelligence and knowledge infras
 2029–2032: independently compare shared intake and optional routing, with actual receiving services and accessible alternatives. Evaluate complete pathways, including clinical outcomes and continuity; do not reward transfers alone.
 
 2033–2040: conditional regional service coordination, reusable evidence and interoperable responsibility. Retain local and ordinary routes where they are appropriate, and preserve the ability to suspend any unsafe or inequitable configuration. Dates are scenarios, not predictions or clinical authorization.
+
+## Rural and resource-constrained companion
+
+The [resource-constrained service programme](../resource-constrained-2040/README.md) complements the static regional access model with a dynamic service network under connectivity interruption and limited staffing, transport and supplies. No actual regional prediction or allocation policy.

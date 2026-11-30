@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — rural evidence and manuscript integration — 2026-11-30
+
+Registered E347–E353, C175–C180 and T14; reused E300 for WHO integration guidance. Assigned all new claims for proposed independent review, integrated rural research into three manuscripts and cross-linked regional implementation. Canonical totals: 353 source records and 180 claims. Generated evidence packets/snapshots require regeneration; independent appraisal, calibration and Node CLI reproduction remain pending.
+
 ## Research increment — resource-constrained service continuity — 2026-11-30
 
 Issue #17: rural programme, three setting archetypes in the simulation (five design archetypes), workforce, low-bandwidth architecture, supplies/referrals, sustainable economics, comparative protocol, eight supplemental source anchors, WP031 and H79–H81. Executed 432 synthetic configurations, 22,464 weekly group records, 877 explicit assertions and 213,408 internal checks. Preserved concurrent medical education research; no clinical effect, deployment or forecast. Independent appraisal, calibration, canonical evidence integration and Node CLI reproduction pending.

@@ -309,6 +309,12 @@ An excellent AI tutor could make it easier to practice unfamiliar cases and obta
 
 The [education programme](../../implementation/education-2040/README.md) describes structured tutoring, separate assessment constructs and professional development. Which competencies are independently required should depend on your actual responsibilities and applicable professional standards, not an arbitrary score from an AI benchmark.
 
+## Supporting community care
+
+A community team may benefit from reliable knowledge resources, preparation for remote review and coordination. The service must still have real supervision, supplies, patient access and a receiving team. Evidence on specific community-worker and digitally supported packages (C175–C180) is not evidence that a model can safely perform every task or that the legal authority of workers is interchangeable. Define actual local responsibilities, competencies, ordinary fallback and patient choice.
+
+Offline operation should never silently substitute stale information for current records or expand clinical permissions. Make unresolved obligations visible, reconcile events after restoration and measure the actual work and outcomes, including people who could not access the service. See the [community and rural implementation programme](../../implementation/resource-constrained-2040/README.md). These are research design principles, not clinical instructions.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |
