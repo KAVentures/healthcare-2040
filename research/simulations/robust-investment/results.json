@@ -1,0 +1,2643 @@
+{
+  "notice": "Separately computed in JavaScript; synthetic assumptions",
+  "results": [
+    {
+      "budget": 60,
+      "feasible": 12,
+      "scenario_best": [
+        340,
+        340,
+        340
+      ],
+      "maximin": {
+        "ids": "ordinary+response",
+        "cost": [
+          45,
+          45,
+          45
+        ],
+        "value": [
+          340,
+          340,
+          340
+        ],
+        "worst_value": 340,
+        "worst_cost": 45,
+        "regrets": [
+          0,
+          0,
+          0
+        ],
+        "worst_regret": 0
+      },
+      "minimax": {
+        "ids": "ordinary+response",
+        "cost": [
+          45,
+          45,
+          45
+        ],
+        "value": [
+          340,
+          340,
+          340
+        ],
+        "worst_value": 340,
+        "worst_cost": 45,
+        "regrets": [
+          0,
+          0,
+          0
+        ],
+        "worst_regret": 0
+      },
+      "portfolios": [
+        {
+          "ids": "documentation",
+          "cost": [
+            18,
+            25,
+            32
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 32,
+          "regrets": [
+            220,
+            255,
+            300
+          ],
+          "worst_regret": 300
+        },
+        {
+          "ids": "documentation+interface",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 52,
+          "regrets": [
+            220,
+            255,
+            300
+          ],
+          "worst_regret": 300
+        },
+        {
+          "ids": "documentation+ordinary",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 52,
+          "regrets": [
+            40,
+            75,
+            120
+          ],
+          "worst_regret": 120
+        },
+        {
+          "ids": "documentation+response",
+          "cost": [
+            43,
+            50,
+            57
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 57,
+          "regrets": [
+            60,
+            95,
+            140
+          ],
+          "worst_regret": 140
+        },
+        {
+          "ids": "interface",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 20,
+          "regrets": [
+            340,
+            340,
+            340
+          ],
+          "worst_regret": 340
+        },
+        {
+          "ids": "interface+navigation",
+          "cost": [
+            40,
+            42,
+            45
+          ],
+          "value": [
+            180,
+            130,
+            80
+          ],
+          "worst_value": 80,
+          "worst_cost": 45,
+          "regrets": [
+            160,
+            210,
+            260
+          ],
+          "worst_regret": 260
+        },
+        {
+          "ids": "interface+ordinary",
+          "cost": [
+            40,
+            40,
+            40
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 40,
+          "regrets": [
+            160,
+            160,
+            160
+          ],
+          "worst_regret": 160
+        },
+        {
+          "ids": "interface+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 45,
+          "regrets": [
+            180,
+            180,
+            180
+          ],
+          "worst_regret": 180
+        },
+        {
+          "ids": "none",
+          "cost": [
+            0,
+            0,
+            0
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 0,
+          "regrets": [
+            340,
+            340,
+            340
+          ],
+          "worst_regret": 340
+        },
+        {
+          "ids": "ordinary",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 20,
+          "regrets": [
+            160,
+            160,
+            160
+          ],
+          "worst_regret": 160
+        },
+        {
+          "ids": "ordinary+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 45,
+          "regrets": [
+            0,
+            0,
+            0
+          ],
+          "worst_regret": 0
+        },
+        {
+          "ids": "response",
+          "cost": [
+            25,
+            25,
+            25
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 25,
+          "regrets": [
+            180,
+            180,
+            180
+          ],
+          "worst_regret": 180
+        }
+      ]
+    },
+    {
+      "budget": 80,
+      "feasible": 19,
+      "scenario_best": [
+        460,
+        425,
+        380
+      ],
+      "maximin": {
+        "ids": "documentation+ordinary+response",
+        "cost": [
+          63,
+          70,
+          77
+        ],
+        "value": [
+          460,
+          425,
+          380
+        ],
+        "worst_value": 380,
+        "worst_cost": 77,
+        "regrets": [
+          0,
+          0,
+          0
+        ],
+        "worst_regret": 0
+      },
+      "minimax": {
+        "ids": "documentation+ordinary+response",
+        "cost": [
+          63,
+          70,
+          77
+        ],
+        "value": [
+          460,
+          425,
+          380
+        ],
+        "worst_value": 380,
+        "worst_cost": 77,
+        "regrets": [
+          0,
+          0,
+          0
+        ],
+        "worst_regret": 0
+      },
+      "portfolios": [
+        {
+          "ids": "agent+interface",
+          "cost": [
+            45,
+            55,
+            65
+          ],
+          "value": [
+            420,
+            160,
+            20
+          ],
+          "worst_value": 20,
+          "worst_cost": 65,
+          "regrets": [
+            40,
+            265,
+            360
+          ],
+          "worst_regret": 360
+        },
+        {
+          "ids": "documentation",
+          "cost": [
+            18,
+            25,
+            32
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 32,
+          "regrets": [
+            340,
+            340,
+            340
+          ],
+          "worst_regret": 340
+        },
+        {
+          "ids": "documentation+interface",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 52,
+          "regrets": [
+            340,
+            340,
+            340
+          ],
+          "worst_regret": 340
+        },
+        {
+          "ids": "documentation+interface+navigation",
+          "cost": [
+            58,
+            67,
+            77
+          ],
+          "value": [
+            300,
+            215,
+            120
+          ],
+          "worst_value": 120,
+          "worst_cost": 77,
+          "regrets": [
+            160,
+            210,
+            260
+          ],
+          "worst_regret": 260
+        },
+        {
+          "ids": "documentation+interface+ordinary",
+          "cost": [
+            58,
+            65,
+            72
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 72,
+          "regrets": [
+            160,
+            160,
+            160
+          ],
+          "worst_regret": 160
+        },
+        {
+          "ids": "documentation+interface+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 77,
+          "regrets": [
+            180,
+            180,
+            180
+          ],
+          "worst_regret": 180
+        },
+        {
+          "ids": "documentation+ordinary",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 52,
+          "regrets": [
+            160,
+            160,
+            160
+          ],
+          "worst_regret": 160
+        },
+        {
+          "ids": "documentation+ordinary+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 77,
+          "regrets": [
+            0,
+            0,
+            0
+          ],
+          "worst_regret": 0
+        },
+        {
+          "ids": "documentation+response",
+          "cost": [
+            43,
+            50,
+            57
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 57,
+          "regrets": [
+            180,
+            180,
+            180
+          ],
+          "worst_regret": 180
+        },
+        {
+          "ids": "interface",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 20,
+          "regrets": [
+            460,
+            425,
+            380
+          ],
+          "worst_regret": 460
+        },
+        {
+          "ids": "interface+navigation",
+          "cost": [
+            40,
+            42,
+            45
+          ],
+          "value": [
+            180,
+            130,
+            80
+          ],
+          "worst_value": 80,
+          "worst_cost": 45,
+          "regrets": [
+            280,
+            295,
+            300
+          ],
+          "worst_regret": 300
+        },
+        {
+          "ids": "interface+navigation+response",
+          "cost": [
+            65,
+            67,
+            70
+          ],
+          "value": [
+            340,
+            290,
+            240
+          ],
+          "worst_value": 240,
+          "worst_cost": 70,
+          "regrets": [
+            120,
+            135,
+            140
+          ],
+          "worst_regret": 140
+        },
+        {
+          "ids": "interface+ordinary",
+          "cost": [
+            40,
+            40,
+            40
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 40,
+          "regrets": [
+            280,
+            245,
+            200
+          ],
+          "worst_regret": 280
+        },
+        {
+          "ids": "interface+ordinary+response",
+          "cost": [
+            65,
+            65,
+            65
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 65,
+          "regrets": [
+            120,
+            85,
+            40
+          ],
+          "worst_regret": 120
+        },
+        {
+          "ids": "interface+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 45,
+          "regrets": [
+            300,
+            265,
+            220
+          ],
+          "worst_regret": 300
+        },
+        {
+          "ids": "none",
+          "cost": [
+            0,
+            0,
+            0
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 0,
+          "regrets": [
+            460,
+            425,
+            380
+          ],
+          "worst_regret": 460
+        },
+        {
+          "ids": "ordinary",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 20,
+          "regrets": [
+            280,
+            245,
+            200
+          ],
+          "worst_regret": 280
+        },
+        {
+          "ids": "ordinary+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 45,
+          "regrets": [
+            120,
+            85,
+            40
+          ],
+          "worst_regret": 120
+        },
+        {
+          "ids": "response",
+          "cost": [
+            25,
+            25,
+            25
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 25,
+          "regrets": [
+            300,
+            265,
+            220
+          ],
+          "worst_regret": 300
+        }
+      ]
+    },
+    {
+      "budget": 100,
+      "feasible": 24,
+      "scenario_best": [
+        780,
+        425,
+        380
+      ],
+      "maximin": {
+        "ids": "documentation+ordinary+response",
+        "cost": [
+          63,
+          70,
+          77
+        ],
+        "value": [
+          460,
+          425,
+          380
+        ],
+        "worst_value": 380,
+        "worst_cost": 77,
+        "regrets": [
+          320,
+          0,
+          0
+        ],
+        "worst_regret": 320
+      },
+      "minimax": {
+        "ids": "agent+interface+ordinary",
+        "cost": [
+          65,
+          75,
+          85
+        ],
+        "value": [
+          600,
+          340,
+          200
+        ],
+        "worst_value": 200,
+        "worst_cost": 85,
+        "regrets": [
+          180,
+          85,
+          180
+        ],
+        "worst_regret": 180
+      },
+      "portfolios": [
+        {
+          "ids": "agent+documentation+interface",
+          "cost": [
+            63,
+            80,
+            97
+          ],
+          "value": [
+            540,
+            245,
+            60
+          ],
+          "worst_value": 60,
+          "worst_cost": 97,
+          "regrets": [
+            240,
+            180,
+            320
+          ],
+          "worst_regret": 320
+        },
+        {
+          "ids": "agent+interface",
+          "cost": [
+            45,
+            55,
+            65
+          ],
+          "value": [
+            420,
+            160,
+            20
+          ],
+          "worst_value": 20,
+          "worst_cost": 65,
+          "regrets": [
+            360,
+            265,
+            360
+          ],
+          "worst_regret": 360
+        },
+        {
+          "ids": "agent+interface+navigation",
+          "cost": [
+            65,
+            77,
+            90
+          ],
+          "value": [
+            600,
+            290,
+            100
+          ],
+          "worst_value": 100,
+          "worst_cost": 90,
+          "regrets": [
+            180,
+            135,
+            280
+          ],
+          "worst_regret": 280
+        },
+        {
+          "ids": "agent+interface+ordinary",
+          "cost": [
+            65,
+            75,
+            85
+          ],
+          "value": [
+            600,
+            340,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 85,
+          "regrets": [
+            180,
+            85,
+            180
+          ],
+          "worst_regret": 180
+        },
+        {
+          "ids": "agent+interface+response",
+          "cost": [
+            70,
+            80,
+            90
+          ],
+          "value": [
+            780,
+            400,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 90,
+          "regrets": [
+            0,
+            25,
+            200
+          ],
+          "worst_regret": 200
+        },
+        {
+          "ids": "documentation",
+          "cost": [
+            18,
+            25,
+            32
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 32,
+          "regrets": [
+            660,
+            340,
+            340
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+interface",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 52,
+          "regrets": [
+            660,
+            340,
+            340
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+interface+navigation",
+          "cost": [
+            58,
+            67,
+            77
+          ],
+          "value": [
+            300,
+            215,
+            120
+          ],
+          "worst_value": 120,
+          "worst_cost": 77,
+          "regrets": [
+            480,
+            210,
+            260
+          ],
+          "worst_regret": 480
+        },
+        {
+          "ids": "documentation+interface+ordinary",
+          "cost": [
+            58,
+            65,
+            72
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 72,
+          "regrets": [
+            480,
+            160,
+            160
+          ],
+          "worst_regret": 480
+        },
+        {
+          "ids": "documentation+interface+ordinary+response",
+          "cost": [
+            83,
+            90,
+            97
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 97,
+          "regrets": [
+            320,
+            0,
+            0
+          ],
+          "worst_regret": 320
+        },
+        {
+          "ids": "documentation+interface+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 77,
+          "regrets": [
+            500,
+            180,
+            180
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+ordinary",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 52,
+          "regrets": [
+            480,
+            160,
+            160
+          ],
+          "worst_regret": 480
+        },
+        {
+          "ids": "documentation+ordinary+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 77,
+          "regrets": [
+            320,
+            0,
+            0
+          ],
+          "worst_regret": 320
+        },
+        {
+          "ids": "documentation+response",
+          "cost": [
+            43,
+            50,
+            57
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 57,
+          "regrets": [
+            500,
+            180,
+            180
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "interface",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 20,
+          "regrets": [
+            780,
+            425,
+            380
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "interface+navigation",
+          "cost": [
+            40,
+            42,
+            45
+          ],
+          "value": [
+            180,
+            130,
+            80
+          ],
+          "worst_value": 80,
+          "worst_cost": 45,
+          "regrets": [
+            600,
+            295,
+            300
+          ],
+          "worst_regret": 600
+        },
+        {
+          "ids": "interface+navigation+response",
+          "cost": [
+            65,
+            67,
+            70
+          ],
+          "value": [
+            340,
+            290,
+            240
+          ],
+          "worst_value": 240,
+          "worst_cost": 70,
+          "regrets": [
+            440,
+            135,
+            140
+          ],
+          "worst_regret": 440
+        },
+        {
+          "ids": "interface+ordinary",
+          "cost": [
+            40,
+            40,
+            40
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 40,
+          "regrets": [
+            600,
+            245,
+            200
+          ],
+          "worst_regret": 600
+        },
+        {
+          "ids": "interface+ordinary+response",
+          "cost": [
+            65,
+            65,
+            65
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 65,
+          "regrets": [
+            440,
+            85,
+            40
+          ],
+          "worst_regret": 440
+        },
+        {
+          "ids": "interface+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 45,
+          "regrets": [
+            620,
+            265,
+            220
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "none",
+          "cost": [
+            0,
+            0,
+            0
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 0,
+          "regrets": [
+            780,
+            425,
+            380
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "ordinary",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 20,
+          "regrets": [
+            600,
+            245,
+            200
+          ],
+          "worst_regret": 600
+        },
+        {
+          "ids": "ordinary+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 45,
+          "regrets": [
+            440,
+            85,
+            40
+          ],
+          "worst_regret": 440
+        },
+        {
+          "ids": "response",
+          "cost": [
+            25,
+            25,
+            25
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 25,
+          "regrets": [
+            620,
+            265,
+            220
+          ],
+          "worst_regret": 620
+        }
+      ]
+    },
+    {
+      "budget": 120,
+      "feasible": 28,
+      "scenario_best": [
+        960,
+        580,
+        380
+      ],
+      "maximin": {
+        "ids": "documentation+ordinary+response",
+        "cost": [
+          63,
+          70,
+          77
+        ],
+        "value": [
+          460,
+          425,
+          380
+        ],
+        "worst_value": 380,
+        "worst_cost": 77,
+        "regrets": [
+          500,
+          155,
+          0
+        ],
+        "worst_regret": 500
+      },
+      "minimax": {
+        "ids": "agent+interface+ordinary+response",
+        "cost": [
+          90,
+          100,
+          110
+        ],
+        "value": [
+          960,
+          580,
+          360
+        ],
+        "worst_value": 360,
+        "worst_cost": 110,
+        "regrets": [
+          0,
+          0,
+          20
+        ],
+        "worst_regret": 20
+      },
+      "portfolios": [
+        {
+          "ids": "agent+documentation+interface",
+          "cost": [
+            63,
+            80,
+            97
+          ],
+          "value": [
+            540,
+            245,
+            60
+          ],
+          "worst_value": 60,
+          "worst_cost": 97,
+          "regrets": [
+            420,
+            335,
+            320
+          ],
+          "worst_regret": 420
+        },
+        {
+          "ids": "agent+documentation+interface+ordinary",
+          "cost": [
+            83,
+            100,
+            117
+          ],
+          "value": [
+            720,
+            425,
+            240
+          ],
+          "worst_value": 240,
+          "worst_cost": 117,
+          "regrets": [
+            240,
+            155,
+            140
+          ],
+          "worst_regret": 240
+        },
+        {
+          "ids": "agent+interface",
+          "cost": [
+            45,
+            55,
+            65
+          ],
+          "value": [
+            420,
+            160,
+            20
+          ],
+          "worst_value": 20,
+          "worst_cost": 65,
+          "regrets": [
+            540,
+            420,
+            360
+          ],
+          "worst_regret": 540
+        },
+        {
+          "ids": "agent+interface+navigation",
+          "cost": [
+            65,
+            77,
+            90
+          ],
+          "value": [
+            600,
+            290,
+            100
+          ],
+          "worst_value": 100,
+          "worst_cost": 90,
+          "regrets": [
+            360,
+            290,
+            280
+          ],
+          "worst_regret": 360
+        },
+        {
+          "ids": "agent+interface+navigation+response",
+          "cost": [
+            90,
+            102,
+            115
+          ],
+          "value": [
+            960,
+            530,
+            260
+          ],
+          "worst_value": 260,
+          "worst_cost": 115,
+          "regrets": [
+            0,
+            50,
+            120
+          ],
+          "worst_regret": 120
+        },
+        {
+          "ids": "agent+interface+ordinary",
+          "cost": [
+            65,
+            75,
+            85
+          ],
+          "value": [
+            600,
+            340,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 85,
+          "regrets": [
+            360,
+            240,
+            180
+          ],
+          "worst_regret": 360
+        },
+        {
+          "ids": "agent+interface+ordinary+response",
+          "cost": [
+            90,
+            100,
+            110
+          ],
+          "value": [
+            960,
+            580,
+            360
+          ],
+          "worst_value": 360,
+          "worst_cost": 110,
+          "regrets": [
+            0,
+            0,
+            20
+          ],
+          "worst_regret": 20
+        },
+        {
+          "ids": "agent+interface+response",
+          "cost": [
+            70,
+            80,
+            90
+          ],
+          "value": [
+            780,
+            400,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 90,
+          "regrets": [
+            180,
+            180,
+            200
+          ],
+          "worst_regret": 200
+        },
+        {
+          "ids": "documentation",
+          "cost": [
+            18,
+            25,
+            32
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 32,
+          "regrets": [
+            840,
+            495,
+            340
+          ],
+          "worst_regret": 840
+        },
+        {
+          "ids": "documentation+interface",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 52,
+          "regrets": [
+            840,
+            495,
+            340
+          ],
+          "worst_regret": 840
+        },
+        {
+          "ids": "documentation+interface+navigation",
+          "cost": [
+            58,
+            67,
+            77
+          ],
+          "value": [
+            300,
+            215,
+            120
+          ],
+          "worst_value": 120,
+          "worst_cost": 77,
+          "regrets": [
+            660,
+            365,
+            260
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+interface+navigation+response",
+          "cost": [
+            83,
+            92,
+            102
+          ],
+          "value": [
+            460,
+            375,
+            280
+          ],
+          "worst_value": 280,
+          "worst_cost": 102,
+          "regrets": [
+            500,
+            205,
+            100
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+interface+ordinary",
+          "cost": [
+            58,
+            65,
+            72
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 72,
+          "regrets": [
+            660,
+            315,
+            160
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+interface+ordinary+response",
+          "cost": [
+            83,
+            90,
+            97
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 97,
+          "regrets": [
+            500,
+            155,
+            0
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+interface+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 77,
+          "regrets": [
+            680,
+            335,
+            180
+          ],
+          "worst_regret": 680
+        },
+        {
+          "ids": "documentation+ordinary",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 52,
+          "regrets": [
+            660,
+            315,
+            160
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+ordinary+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 77,
+          "regrets": [
+            500,
+            155,
+            0
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+response",
+          "cost": [
+            43,
+            50,
+            57
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 57,
+          "regrets": [
+            680,
+            335,
+            180
+          ],
+          "worst_regret": 680
+        },
+        {
+          "ids": "interface",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 20,
+          "regrets": [
+            960,
+            580,
+            380
+          ],
+          "worst_regret": 960
+        },
+        {
+          "ids": "interface+navigation",
+          "cost": [
+            40,
+            42,
+            45
+          ],
+          "value": [
+            180,
+            130,
+            80
+          ],
+          "worst_value": 80,
+          "worst_cost": 45,
+          "regrets": [
+            780,
+            450,
+            300
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "interface+navigation+response",
+          "cost": [
+            65,
+            67,
+            70
+          ],
+          "value": [
+            340,
+            290,
+            240
+          ],
+          "worst_value": 240,
+          "worst_cost": 70,
+          "regrets": [
+            620,
+            290,
+            140
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "interface+ordinary",
+          "cost": [
+            40,
+            40,
+            40
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 40,
+          "regrets": [
+            780,
+            400,
+            200
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "interface+ordinary+response",
+          "cost": [
+            65,
+            65,
+            65
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 65,
+          "regrets": [
+            620,
+            240,
+            40
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "interface+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 45,
+          "regrets": [
+            800,
+            420,
+            220
+          ],
+          "worst_regret": 800
+        },
+        {
+          "ids": "none",
+          "cost": [
+            0,
+            0,
+            0
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 0,
+          "regrets": [
+            960,
+            580,
+            380
+          ],
+          "worst_regret": 960
+        },
+        {
+          "ids": "ordinary",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 20,
+          "regrets": [
+            780,
+            400,
+            200
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "ordinary+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 45,
+          "regrets": [
+            620,
+            240,
+            40
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "response",
+          "cost": [
+            25,
+            25,
+            25
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 25,
+          "regrets": [
+            800,
+            420,
+            220
+          ],
+          "worst_regret": 800
+        }
+      ]
+    },
+    {
+      "budget": 140,
+      "feasible": 30,
+      "scenario_best": [
+        960,
+        580,
+        380
+      ],
+      "maximin": {
+        "ids": "documentation+ordinary+response",
+        "cost": [
+          63,
+          70,
+          77
+        ],
+        "value": [
+          460,
+          425,
+          380
+        ],
+        "worst_value": 380,
+        "worst_cost": 77,
+        "regrets": [
+          500,
+          155,
+          0
+        ],
+        "worst_regret": 500
+      },
+      "minimax": {
+        "ids": "agent+interface+ordinary+response",
+        "cost": [
+          90,
+          100,
+          110
+        ],
+        "value": [
+          960,
+          580,
+          360
+        ],
+        "worst_value": 360,
+        "worst_cost": 110,
+        "regrets": [
+          0,
+          0,
+          20
+        ],
+        "worst_regret": 20
+      },
+      "portfolios": [
+        {
+          "ids": "agent+documentation+interface",
+          "cost": [
+            63,
+            80,
+            97
+          ],
+          "value": [
+            540,
+            245,
+            60
+          ],
+          "worst_value": 60,
+          "worst_cost": 97,
+          "regrets": [
+            420,
+            335,
+            320
+          ],
+          "worst_regret": 420
+        },
+        {
+          "ids": "agent+documentation+interface+navigation",
+          "cost": [
+            83,
+            102,
+            122
+          ],
+          "value": [
+            720,
+            375,
+            140
+          ],
+          "worst_value": 140,
+          "worst_cost": 122,
+          "regrets": [
+            240,
+            205,
+            240
+          ],
+          "worst_regret": 240
+        },
+        {
+          "ids": "agent+documentation+interface+ordinary",
+          "cost": [
+            83,
+            100,
+            117
+          ],
+          "value": [
+            720,
+            425,
+            240
+          ],
+          "worst_value": 240,
+          "worst_cost": 117,
+          "regrets": [
+            240,
+            155,
+            140
+          ],
+          "worst_regret": 240
+        },
+        {
+          "ids": "agent+documentation+interface+response",
+          "cost": [
+            88,
+            105,
+            122
+          ],
+          "value": [
+            900,
+            485,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 122,
+          "regrets": [
+            60,
+            95,
+            160
+          ],
+          "worst_regret": 160
+        },
+        {
+          "ids": "agent+interface",
+          "cost": [
+            45,
+            55,
+            65
+          ],
+          "value": [
+            420,
+            160,
+            20
+          ],
+          "worst_value": 20,
+          "worst_cost": 65,
+          "regrets": [
+            540,
+            420,
+            360
+          ],
+          "worst_regret": 540
+        },
+        {
+          "ids": "agent+interface+navigation",
+          "cost": [
+            65,
+            77,
+            90
+          ],
+          "value": [
+            600,
+            290,
+            100
+          ],
+          "worst_value": 100,
+          "worst_cost": 90,
+          "regrets": [
+            360,
+            290,
+            280
+          ],
+          "worst_regret": 360
+        },
+        {
+          "ids": "agent+interface+navigation+response",
+          "cost": [
+            90,
+            102,
+            115
+          ],
+          "value": [
+            960,
+            530,
+            260
+          ],
+          "worst_value": 260,
+          "worst_cost": 115,
+          "regrets": [
+            0,
+            50,
+            120
+          ],
+          "worst_regret": 120
+        },
+        {
+          "ids": "agent+interface+ordinary",
+          "cost": [
+            65,
+            75,
+            85
+          ],
+          "value": [
+            600,
+            340,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 85,
+          "regrets": [
+            360,
+            240,
+            180
+          ],
+          "worst_regret": 360
+        },
+        {
+          "ids": "agent+interface+ordinary+response",
+          "cost": [
+            90,
+            100,
+            110
+          ],
+          "value": [
+            960,
+            580,
+            360
+          ],
+          "worst_value": 360,
+          "worst_cost": 110,
+          "regrets": [
+            0,
+            0,
+            20
+          ],
+          "worst_regret": 20
+        },
+        {
+          "ids": "agent+interface+response",
+          "cost": [
+            70,
+            80,
+            90
+          ],
+          "value": [
+            780,
+            400,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 90,
+          "regrets": [
+            180,
+            180,
+            200
+          ],
+          "worst_regret": 200
+        },
+        {
+          "ids": "documentation",
+          "cost": [
+            18,
+            25,
+            32
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 32,
+          "regrets": [
+            840,
+            495,
+            340
+          ],
+          "worst_regret": 840
+        },
+        {
+          "ids": "documentation+interface",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            120,
+            85,
+            40
+          ],
+          "worst_value": 40,
+          "worst_cost": 52,
+          "regrets": [
+            840,
+            495,
+            340
+          ],
+          "worst_regret": 840
+        },
+        {
+          "ids": "documentation+interface+navigation",
+          "cost": [
+            58,
+            67,
+            77
+          ],
+          "value": [
+            300,
+            215,
+            120
+          ],
+          "worst_value": 120,
+          "worst_cost": 77,
+          "regrets": [
+            660,
+            365,
+            260
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+interface+navigation+response",
+          "cost": [
+            83,
+            92,
+            102
+          ],
+          "value": [
+            460,
+            375,
+            280
+          ],
+          "worst_value": 280,
+          "worst_cost": 102,
+          "regrets": [
+            500,
+            205,
+            100
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+interface+ordinary",
+          "cost": [
+            58,
+            65,
+            72
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 72,
+          "regrets": [
+            660,
+            315,
+            160
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+interface+ordinary+response",
+          "cost": [
+            83,
+            90,
+            97
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 97,
+          "regrets": [
+            500,
+            155,
+            0
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+interface+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 77,
+          "regrets": [
+            680,
+            335,
+            180
+          ],
+          "worst_regret": 680
+        },
+        {
+          "ids": "documentation+ordinary",
+          "cost": [
+            38,
+            45,
+            52
+          ],
+          "value": [
+            300,
+            265,
+            220
+          ],
+          "worst_value": 220,
+          "worst_cost": 52,
+          "regrets": [
+            660,
+            315,
+            160
+          ],
+          "worst_regret": 660
+        },
+        {
+          "ids": "documentation+ordinary+response",
+          "cost": [
+            63,
+            70,
+            77
+          ],
+          "value": [
+            460,
+            425,
+            380
+          ],
+          "worst_value": 380,
+          "worst_cost": 77,
+          "regrets": [
+            500,
+            155,
+            0
+          ],
+          "worst_regret": 500
+        },
+        {
+          "ids": "documentation+response",
+          "cost": [
+            43,
+            50,
+            57
+          ],
+          "value": [
+            280,
+            245,
+            200
+          ],
+          "worst_value": 200,
+          "worst_cost": 57,
+          "regrets": [
+            680,
+            335,
+            180
+          ],
+          "worst_regret": 680
+        },
+        {
+          "ids": "interface",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 20,
+          "regrets": [
+            960,
+            580,
+            380
+          ],
+          "worst_regret": 960
+        },
+        {
+          "ids": "interface+navigation",
+          "cost": [
+            40,
+            42,
+            45
+          ],
+          "value": [
+            180,
+            130,
+            80
+          ],
+          "worst_value": 80,
+          "worst_cost": 45,
+          "regrets": [
+            780,
+            450,
+            300
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "interface+navigation+response",
+          "cost": [
+            65,
+            67,
+            70
+          ],
+          "value": [
+            340,
+            290,
+            240
+          ],
+          "worst_value": 240,
+          "worst_cost": 70,
+          "regrets": [
+            620,
+            290,
+            140
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "interface+ordinary",
+          "cost": [
+            40,
+            40,
+            40
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 40,
+          "regrets": [
+            780,
+            400,
+            200
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "interface+ordinary+response",
+          "cost": [
+            65,
+            65,
+            65
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 65,
+          "regrets": [
+            620,
+            240,
+            40
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "interface+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 45,
+          "regrets": [
+            800,
+            420,
+            220
+          ],
+          "worst_regret": 800
+        },
+        {
+          "ids": "none",
+          "cost": [
+            0,
+            0,
+            0
+          ],
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "worst_value": 0,
+          "worst_cost": 0,
+          "regrets": [
+            960,
+            580,
+            380
+          ],
+          "worst_regret": 960
+        },
+        {
+          "ids": "ordinary",
+          "cost": [
+            20,
+            20,
+            20
+          ],
+          "value": [
+            180,
+            180,
+            180
+          ],
+          "worst_value": 180,
+          "worst_cost": 20,
+          "regrets": [
+            780,
+            400,
+            200
+          ],
+          "worst_regret": 780
+        },
+        {
+          "ids": "ordinary+response",
+          "cost": [
+            45,
+            45,
+            45
+          ],
+          "value": [
+            340,
+            340,
+            340
+          ],
+          "worst_value": 340,
+          "worst_cost": 45,
+          "regrets": [
+            620,
+            240,
+            40
+          ],
+          "worst_regret": 620
+        },
+        {
+          "ids": "response",
+          "cost": [
+            25,
+            25,
+            25
+          ],
+          "value": [
+            160,
+            160,
+            160
+          ],
+          "worst_value": 160,
+          "worst_cost": 25,
+          "regrets": [
+            800,
+            420,
+            220
+          ],
+          "worst_regret": 800
+        }
+      ]
+    }
+  ]
+}

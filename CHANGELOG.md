@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.3-draft.3 — 2026-11-30
+
+Added WP017 and H45, a synthetic robust portfolio laboratory with explicit eligibility, prerequisites, mutual exclusions, complementarity, five budgets and three scenarios, and updated the policy book and financing playbooks. JavaScript scenario arithmetic executed; Python and independent appraisal pending. No new empirical effects or investment recommendations claimed.
+
 ## Research and editorial increment 0.3-draft.2 — 2026-11-30
 
 Expanded all three continuous manuscripts: comparative case for acceleration, financing compact, professional institutions, specialty-specific decisions and accessible public narrative. Added an acceleration argument, twelve-pathway decision playbook, four worked cases and targeted specialty endpoint review. Added E292 and C116–C117, rechecked selected prior abstracts and updated review assignments, claim map and structural audit. No independent appraisal, clinical authority or computational testing claimed.

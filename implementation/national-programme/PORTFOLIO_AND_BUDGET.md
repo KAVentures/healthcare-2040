@@ -41,3 +41,7 @@ This arithmetic uses invented costs and does not rank A and B. Outcomes, legal e
 At each allocation meeting, require the service owner to state which dependency has become ready, which evidence has changed, which risks remain, which resources are actually funded and what the next meaningful decision is. A failed gate does not imply future approval. An approved trial is not approved routine clinical use. A model upgrade is not an entitlement to expand the population.
 
 Record rejected proposals and reasons. Reassess an earlier rejection if a relevant model, evidence or workflow improves. Protect the option to accelerate without locking the system into an untested future.
+
+## Scenario-robust decision analysis
+
+When several otherwise eligible projects compete for a budget, compare complete portfolios under explicit capability, uptake, cost and capacity scenarios. Require shared prerequisites and receiving services, avoid double counting and keep research-only clinical candidates outside operational rankings. The [robust investment laboratory](../../research/simulations/robust-investment/README.md) illustrates maximin and minimax-regret criteria for one invented common outcome. These are different decision preferences, not clinical safety standards. Use real evidence, clinical constraints and appropriately justified outcomes before allocation.

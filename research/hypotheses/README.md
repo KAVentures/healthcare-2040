@@ -66,3 +66,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H41–H44: Safety–capability frontier.** Test joint capability and assurance improvements, all-case outcomes under selective delegation, faster independently reviewed upgrades, and comparative clinical superiority on defined tasks. These remain untested general hypotheses. See [protocol](../protocols/safety-capability-frontier.md), WP015–WP016 and review 21.
+
+
+**H45: Scenario-robust investment.** A portfolio chosen with explicit capability uncertainty, shared prerequisites, actual capacity and budget constraints may be more resilient than standalone product ranking. Test with observed implementation costs, appropriate outcomes and retrospective or prospective decision comparisons. WP017 uses established optimization concepts and synthetic inputs; no empirical advantage is established.

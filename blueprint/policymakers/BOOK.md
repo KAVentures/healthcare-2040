@@ -291,6 +291,12 @@ Publish appropriate aggregate outcomes for the whole eligible population: access
 
 Use the [public outcome reporting template](../../implementation/national-programme/OUTCOME_REPORT.md). Assign accountability for each measure and for correction. The annual decision should state which services to expand, which to improve, and which to stop, and what evidence would change that decision.
 
+### Make investment decisions robust to technological uncertainty
+
+A national programme should compare complete portfolios rather than choose isolated products using their most optimistic projected returns. A particular clinical service may require integration and receiving capacity that make its standalone software price misleading. A shared interface can have little immediate value but allow several services to be evaluated and delivered. Some candidates should remain research-only regardless of their theoretical benefit.
+
+The [robust investment example](../../research/simulations/robust-investment/RESULTS.md) considers several hypothetical technology trajectories and budgets. One decision criterion protects the worst modeled outcome; another seeks to limit the loss relative to the best feasible portfolio in each scenario. They need not agree. The numbers are invented, and neither criterion is a clinical safety test or recommendation for national expenditure. Their usefulness is to expose the assumptions behind a choice, including the cost of complementary resources and the consequences of rapid or constrained progress. In practice, health outcomes, patient choice, equity, legal scope and appropriate clinical evidence must be assessed separately; projects with different clinical outcomes cannot simply be summed without justification.
+
 ## 10. The learning healthcare system
 
 A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.

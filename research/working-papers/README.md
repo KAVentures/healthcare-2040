@@ -25,3 +25,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 
 - [WP015 — Selective delegation, exception capacity and all-case outcomes](015-selective-delegation-capacity.md)
 - [WP016 — Opportunity cost of delay and asymmetric uncertainty](016-delay-and-exposure.md)
+
+- [WP017 — Robust transformation portfolios under uncertain capability](017-robust-investment-portfolio.md)

@@ -1,0 +1,146 @@
+{
+  "notice": "Invented scenarios for a fictional common endpoint; not an economic or clinical forecast.",
+  "scenario_names": [
+    "rapid",
+    "uneven",
+    "constrained"
+  ],
+  "budget": 100,
+  "options": [
+    {
+      "id": "ordinary",
+      "label": "Ordinary follow-up improvement",
+      "status": "eligible_assumed",
+      "requires": [],
+      "cost": [
+        20,
+        20,
+        20
+      ],
+      "value": [
+        180,
+        180,
+        180
+      ]
+    },
+    {
+      "id": "documentation",
+      "label": "Documentation workflow",
+      "status": "eligible_assumed",
+      "requires": [],
+      "cost": [
+        18,
+        25,
+        32
+      ],
+      "value": [
+        120,
+        85,
+        40
+      ]
+    },
+    {
+      "id": "interface",
+      "label": "Shared context and action interface",
+      "status": "eligible_assumed",
+      "requires": [],
+      "cost": [
+        20,
+        20,
+        20
+      ],
+      "value": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "Bounded agent service",
+      "status": "eligible_assumed",
+      "requires": [
+        "interface"
+      ],
+      "cost": [
+        25,
+        35,
+        45
+      ],
+      "value": [
+        420,
+        160,
+        20
+      ]
+    },
+    {
+      "id": "response",
+      "label": "Receiving service capacity",
+      "status": "eligible_assumed",
+      "requires": [],
+      "cost": [
+        25,
+        25,
+        25
+      ],
+      "value": [
+        160,
+        160,
+        160
+      ]
+    },
+    {
+      "id": "navigation",
+      "label": "Accessible navigation service",
+      "status": "eligible_assumed",
+      "requires": [
+        "interface"
+      ],
+      "cost": [
+        20,
+        22,
+        25
+      ],
+      "value": [
+        180,
+        130,
+        80
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Unvalidated clinical candidate",
+      "status": "research_only",
+      "requires": [],
+      "cost": [
+        10,
+        10,
+        10
+      ],
+      "value": [
+        900,
+        900,
+        900
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "requires": [
+        "agent",
+        "response"
+      ],
+      "value": [
+        200,
+        80,
+        0
+      ]
+    }
+  ],
+  "exclusive": [
+    [
+      "ordinary",
+      "navigation"
+    ]
+  ]
+}

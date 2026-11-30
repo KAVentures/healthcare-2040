@@ -75,3 +75,7 @@ The model is deliberately illustrative; local parameter extraction, validation, 
 ## Abundant intelligence extension
 
 See [universal access and payment design](../abundant-intelligence/README.md), [economic review 19](../../research/evidence-reviews/2026-abundant-intelligence-economics.md), WP012–WP013 and the [synthetic financing model](../../research/simulations/abundant-access/README.md). CHEERS-AI E268 complements CHEERS 2022. Full implementation and operational costs should be measured; the new economic reviews do not establish aggregate national savings.
+
+## Robust investment companion
+
+See [WP017](../../research/working-papers/017-robust-investment-portfolio.md) and the [synthetic robust-investment laboratory](../../research/simulations/robust-investment/README.md). Compare complete portfolios across scenarios after independent eligibility assessment. Shared infrastructure and complementary receiving capacity are explicit; no probabilities or national savings are inferred.

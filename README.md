@@ -40,6 +40,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Case for acceleration](blueprint/policymakers/ACCELERATION_CASE.md) · [Specialty decision playbook](implementation/specialties/DECISION_PLAYBOOK.md) · [Specialty endpoint evidence update](research/evidence-reviews/2026-specialty-endpoints-update.md)
 
+[Robust investment and uncertainty laboratory](research/simulations/robust-investment/README.md) · [WP017](research/working-papers/017-robust-investment-portfolio.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)
