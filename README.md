@@ -153,3 +153,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Accelerating the medical learning cycle
 
 [Learning acceleration programme](implementation/learning/ACCELERATION_PROGRAMME.md) · [Evidence pipeline evaluation](implementation/learning/EVIDENCE_PIPELINE_EVALUATION.md) · [Research network](implementation/learning/RESEARCH_NETWORK.md) · [Evidence update](research/evidence-reviews/2026-learning-cycle-acceleration.md) · [WP021](research/working-papers/021-learning-pipeline.md). No empirical programme effect or clinical authorization asserted.
+
+[Evidence dependency and correction prototype](evidence/living/impact/README.md) · [Registered graph inventory](evidence/living/impact/SNAPSHOT.md).

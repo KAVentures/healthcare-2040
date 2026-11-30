@@ -30,3 +30,7 @@ Where a reviewed correction changes an actual service, ensure communication and 
 Track correction time, completeness of affected-item discovery, wrong or unnecessary changes, actual service continuity, unresolved actions, and patient outcomes where appropriate. Audit a sample of decisions against the original evidence and local authority. Protect sensitive records. Publish aggregate correction and review performance, including missed triggers.
 
 A living system should make correction routine and visible, not interpret the need for correction as evidence that all progress must stop.
+
+## Research-publication dependency prototype
+
+The [read-only graph](../../evidence/living/impact/README.md) illustrates how source changes can be traced through registered claims and candidate recommendations. The fictional fixture demonstrates decision, workflow and communication links; no real service or patient data is included. This is not a complete operational inventory or automatic correction mechanism.

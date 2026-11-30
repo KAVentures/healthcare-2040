@@ -1,0 +1,2675 @@
+{
+  "notice": "Read-only registered structural graph; not independent scientific appraisal or clinical impact. Computed in JavaScript.",
+  "source_commit": "643b925eab1ed5e722143d0908c27b3ff1fb1dad",
+  "inventory": {
+    "nodes": 469,
+    "edges": 364,
+    "sources": 309,
+    "claims": 138,
+    "recommendations": 12,
+    "themes": 10,
+    "sources_without_registered_dependents": 153,
+    "claims_without_registered_downstream": 23
+  },
+  "source_impact": [
+    {
+      "source": "E001",
+      "claims": 2,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C001",
+        "C069",
+        "R007",
+        "T02"
+      ]
+    },
+    {
+      "source": "E002",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C002",
+        "T02"
+      ]
+    },
+    {
+      "source": "E003",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C003",
+        "C005",
+        "T04"
+      ]
+    },
+    {
+      "source": "E004",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C004",
+        "T09"
+      ]
+    },
+    {
+      "source": "E005",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C004",
+        "T09"
+      ]
+    },
+    {
+      "source": "E006",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C006",
+        "R008",
+        "T02"
+      ]
+    },
+    {
+      "source": "E007",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E008",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E009",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E010",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E011",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E012",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E013",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E014",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E015",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E016",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C010",
+        "T03"
+      ]
+    },
+    {
+      "source": "E017",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E018",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E019",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E020",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E021",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E022",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E023",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E024",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E025",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E026",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C007",
+        "T02"
+      ]
+    },
+    {
+      "source": "E027",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C009",
+        "T05"
+      ]
+    },
+    {
+      "source": "E028",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C008",
+        "T05"
+      ]
+    },
+    {
+      "source": "E029",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E030",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E031",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E032",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E033",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E034",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C011",
+        "T03"
+      ]
+    },
+    {
+      "source": "E035",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E036",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E037",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C012",
+        "T04"
+      ]
+    },
+    {
+      "source": "E038",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C013",
+        "R010",
+        "T02"
+      ]
+    },
+    {
+      "source": "E039",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C014",
+        "T05"
+      ]
+    },
+    {
+      "source": "E040",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R001"
+      ]
+    },
+    {
+      "source": "E041",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R001"
+      ]
+    },
+    {
+      "source": "E042",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E043",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E044",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E045",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E046",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E047",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "C015",
+        "R001"
+      ]
+    },
+    {
+      "source": "E048",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E049",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C016"
+      ]
+    },
+    {
+      "source": "E050",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C016"
+      ]
+    },
+    {
+      "source": "E051",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E052",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C017"
+      ]
+    },
+    {
+      "source": "E053",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E054",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C018"
+      ]
+    },
+    {
+      "source": "E055",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E056",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C019"
+      ]
+    },
+    {
+      "source": "E057",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C020"
+      ]
+    },
+    {
+      "source": "E058",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E059",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C021"
+      ]
+    },
+    {
+      "source": "E060",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C022"
+      ]
+    },
+    {
+      "source": "E061",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E062",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C023"
+      ]
+    },
+    {
+      "source": "E063",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E064",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E065",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E066",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E067",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E068",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E069",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E070",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E071",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C118",
+        "T08"
+      ]
+    },
+    {
+      "source": "E072",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C118",
+        "T08"
+      ]
+    },
+    {
+      "source": "E073",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C118",
+        "T08"
+      ]
+    },
+    {
+      "source": "E074",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E075",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E076",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C018"
+      ]
+    },
+    {
+      "source": "E077",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E078",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E079",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E080",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E081",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E082",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E083",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E084",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E085",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E086",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E087",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C024",
+        "R003",
+        "T02"
+      ]
+    },
+    {
+      "source": "E088",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E089",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C025",
+        "T02"
+      ]
+    },
+    {
+      "source": "E090",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C026",
+        "T02"
+      ]
+    },
+    {
+      "source": "E091",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E092",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C027"
+      ]
+    },
+    {
+      "source": "E093",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E094",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E095",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E096",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E097",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E098",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E099",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C028",
+        "T07"
+      ]
+    },
+    {
+      "source": "E100",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E101",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R003"
+      ]
+    },
+    {
+      "source": "E102",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R003"
+      ]
+    },
+    {
+      "source": "E103",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E104",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E105",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E106",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E107",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C029",
+        "R008",
+        "T02"
+      ]
+    },
+    {
+      "source": "E108",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E109",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E110",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C030",
+        "T02"
+      ]
+    },
+    {
+      "source": "E111",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E112",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C032"
+      ]
+    },
+    {
+      "source": "E113",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E114",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C031",
+        "T05"
+      ]
+    },
+    {
+      "source": "E115",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E116",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E117",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E118",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C033",
+        "C125",
+        "T04"
+      ]
+    },
+    {
+      "source": "E119",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C034"
+      ]
+    },
+    {
+      "source": "E120",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C035",
+        "C036"
+      ]
+    },
+    {
+      "source": "E121",
+      "claims": 2,
+      "recommendations": 2,
+      "themes": 2,
+      "affected_ids": [
+        "C046",
+        "C047",
+        "R005",
+        "R012",
+        "T01",
+        "T08"
+      ]
+    },
+    {
+      "source": "E122",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R005"
+      ]
+    },
+    {
+      "source": "E123",
+      "claims": 1,
+      "recommendations": 2,
+      "themes": 1,
+      "affected_ids": [
+        "C037",
+        "R002",
+        "R011",
+        "T04"
+      ]
+    },
+    {
+      "source": "E124",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E125",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "C038",
+        "R005"
+      ]
+    },
+    {
+      "source": "E126",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R002"
+      ]
+    },
+    {
+      "source": "E127",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R004"
+      ]
+    },
+    {
+      "source": "E128",
+      "claims": 1,
+      "recommendations": 2,
+      "themes": 1,
+      "affected_ids": [
+        "C039",
+        "R001",
+        "R004",
+        "T10"
+      ]
+    },
+    {
+      "source": "E129",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E130",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E131",
+      "claims": 0,
+      "recommendations": 2,
+      "themes": 0,
+      "affected_ids": [
+        "R001",
+        "R004"
+      ]
+    },
+    {
+      "source": "E132",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E133",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E134",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C041",
+        "R004",
+        "T10"
+      ]
+    },
+    {
+      "source": "E135",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C040",
+        "T10"
+      ]
+    },
+    {
+      "source": "E136",
+      "claims": 0,
+      "recommendations": 1,
+      "themes": 0,
+      "affected_ids": [
+        "R004"
+      ]
+    },
+    {
+      "source": "E137",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E138",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E139",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E140",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C039",
+        "T10"
+      ]
+    },
+    {
+      "source": "E141",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C042",
+        "T04"
+      ]
+    },
+    {
+      "source": "E142",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C042",
+        "T04"
+      ]
+    },
+    {
+      "source": "E143",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C043",
+        "T04"
+      ]
+    },
+    {
+      "source": "E144",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E145",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E146",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E147",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C045",
+        "R006",
+        "T04"
+      ]
+    },
+    {
+      "source": "E148",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E149",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E150",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C044"
+      ]
+    },
+    {
+      "source": "E151",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E152",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E153",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E154",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E155",
+      "claims": 2,
+      "recommendations": 1,
+      "themes": 2,
+      "affected_ids": [
+        "C046",
+        "C047",
+        "R012",
+        "T01",
+        "T08"
+      ]
+    },
+    {
+      "source": "E156",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C048",
+        "T08"
+      ]
+    },
+    {
+      "source": "E157",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E158",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C049",
+        "T08"
+      ]
+    },
+    {
+      "source": "E159",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E160",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E161",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E162",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C050",
+        "T08"
+      ]
+    },
+    {
+      "source": "E163",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C050",
+        "T08"
+      ]
+    },
+    {
+      "source": "E164",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E165",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E166",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E167",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E168",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E169",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C051",
+        "T06"
+      ]
+    },
+    {
+      "source": "E170",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E171",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C051",
+        "T06"
+      ]
+    },
+    {
+      "source": "E172",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E173",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C052",
+        "T03"
+      ]
+    },
+    {
+      "source": "E174",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E175",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E176",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E177",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C053",
+        "T06"
+      ]
+    },
+    {
+      "source": "E178",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C054",
+        "T06"
+      ]
+    },
+    {
+      "source": "E179",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E180",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E181",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E182",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E183",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C055",
+        "T06"
+      ]
+    },
+    {
+      "source": "E184",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C056",
+        "T06"
+      ]
+    },
+    {
+      "source": "E185",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E186",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C057"
+      ]
+    },
+    {
+      "source": "E187",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C058"
+      ]
+    },
+    {
+      "source": "E188",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E189",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C060",
+        "T02"
+      ]
+    },
+    {
+      "source": "E190",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E191",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C059",
+        "T02"
+      ]
+    },
+    {
+      "source": "E192",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E193",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C061"
+      ]
+    },
+    {
+      "source": "E194",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E195",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E196",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C063",
+        "T02"
+      ]
+    },
+    {
+      "source": "E197",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E198",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E199",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C062"
+      ]
+    },
+    {
+      "source": "E200",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E201",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E202",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E203",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E204",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C064"
+      ]
+    },
+    {
+      "source": "E205",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E206",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C066",
+        "C067",
+        "T07"
+      ]
+    },
+    {
+      "source": "E207",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C065",
+        "T07"
+      ]
+    },
+    {
+      "source": "E208",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C065",
+        "T07"
+      ]
+    },
+    {
+      "source": "E209",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E210",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": [
+        "C068"
+      ]
+    },
+    {
+      "source": "E211",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E212",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E213",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E214",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C069",
+        "T02"
+      ]
+    },
+    {
+      "source": "E215",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C069",
+        "T02"
+      ]
+    },
+    {
+      "source": "E216",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C070",
+        "R006",
+        "T08"
+      ]
+    },
+    {
+      "source": "E217",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C071",
+        "R006",
+        "T08"
+      ]
+    },
+    {
+      "source": "E218",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C072",
+        "R006",
+        "T08"
+      ]
+    },
+    {
+      "source": "E219",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 2,
+      "affected_ids": [
+        "C073",
+        "C126",
+        "T04",
+        "T08"
+      ]
+    },
+    {
+      "source": "E220",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C074",
+        "T08"
+      ]
+    },
+    {
+      "source": "E221",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C074",
+        "T08"
+      ]
+    },
+    {
+      "source": "E222",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C075",
+        "T08"
+      ]
+    },
+    {
+      "source": "E223",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C075",
+        "T08"
+      ]
+    },
+    {
+      "source": "E224",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C076",
+        "T08"
+      ]
+    },
+    {
+      "source": "E225",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C077",
+        "R011",
+        "T09"
+      ]
+    },
+    {
+      "source": "E226",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 2,
+      "affected_ids": [
+        "C078",
+        "T06",
+        "T09"
+      ]
+    },
+    {
+      "source": "E227",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E228",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C080",
+        "T09"
+      ]
+    },
+    {
+      "source": "E229",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C079",
+        "T09"
+      ]
+    },
+    {
+      "source": "E230",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C079",
+        "T09"
+      ]
+    },
+    {
+      "source": "E231",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E232",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E233",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E234",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C081",
+        "R008",
+        "T02"
+      ]
+    },
+    {
+      "source": "E235",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C082",
+        "T02"
+      ]
+    },
+    {
+      "source": "E236",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C083",
+        "R008",
+        "T02"
+      ]
+    },
+    {
+      "source": "E237",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C084",
+        "R008",
+        "T02"
+      ]
+    },
+    {
+      "source": "E238",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E239",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C085",
+        "C086",
+        "T02"
+      ]
+    },
+    {
+      "source": "E240",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C086",
+        "T02"
+      ]
+    },
+    {
+      "source": "E241",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E242",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C087",
+        "C136",
+        "T10"
+      ]
+    },
+    {
+      "source": "E243",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C088",
+        "T10"
+      ]
+    },
+    {
+      "source": "E244",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E245",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C089",
+        "T10"
+      ]
+    },
+    {
+      "source": "E246",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E247",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E248",
+      "claims": 1,
+      "recommendations": 2,
+      "themes": 1,
+      "affected_ids": [
+        "C090",
+        "R007",
+        "R010",
+        "T02"
+      ]
+    },
+    {
+      "source": "E249",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E250",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C091",
+        "T02"
+      ]
+    },
+    {
+      "source": "E251",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E252",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C092",
+        "T02"
+      ]
+    },
+    {
+      "source": "E253",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C093",
+        "T02"
+      ]
+    },
+    {
+      "source": "E254",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C094",
+        "T02"
+      ]
+    },
+    {
+      "source": "E255",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C097",
+        "T02"
+      ]
+    },
+    {
+      "source": "E256",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E257",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E258",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C096",
+        "R009",
+        "T05"
+      ]
+    },
+    {
+      "source": "E259",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C096",
+        "R009",
+        "T05"
+      ]
+    },
+    {
+      "source": "E260",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C095",
+        "R009",
+        "T05"
+      ]
+    },
+    {
+      "source": "E261",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E262",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E263",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E264",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E265",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C098",
+        "R012",
+        "T04"
+      ]
+    },
+    {
+      "source": "E266",
+      "claims": 1,
+      "recommendations": 2,
+      "themes": 1,
+      "affected_ids": [
+        "C099",
+        "R009",
+        "R012",
+        "T04"
+      ]
+    },
+    {
+      "source": "E267",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E268",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C100",
+        "T04"
+      ]
+    },
+    {
+      "source": "E269",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C101",
+        "T04"
+      ]
+    },
+    {
+      "source": "E270",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C102",
+        "T08"
+      ]
+    },
+    {
+      "source": "E271",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E272",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C103",
+        "T08"
+      ]
+    },
+    {
+      "source": "E273",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C103",
+        "T08"
+      ]
+    },
+    {
+      "source": "E274",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C104",
+        "T09"
+      ]
+    },
+    {
+      "source": "E275",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C104",
+        "T09"
+      ]
+    },
+    {
+      "source": "E276",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C104",
+        "T09"
+      ]
+    },
+    {
+      "source": "E277",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C105",
+        "T06"
+      ]
+    },
+    {
+      "source": "E278",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C105",
+        "T06"
+      ]
+    },
+    {
+      "source": "E279",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C106",
+        "R011",
+        "T06"
+      ]
+    },
+    {
+      "source": "E280",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E281",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E282",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C107",
+        "R007",
+        "T02"
+      ]
+    },
+    {
+      "source": "E283",
+      "claims": 2,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C108",
+        "C109",
+        "R010",
+        "T02"
+      ]
+    },
+    {
+      "source": "E284",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C110",
+        "T02"
+      ]
+    },
+    {
+      "source": "E285",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C111",
+        "T02"
+      ]
+    },
+    {
+      "source": "E286",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C113",
+        "R010",
+        "T02"
+      ]
+    },
+    {
+      "source": "E287",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E288",
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 1,
+      "affected_ids": [
+        "C112",
+        "R009",
+        "T05"
+      ]
+    },
+    {
+      "source": "E289",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E290",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E291",
+      "claims": 2,
+      "recommendations": 4,
+      "themes": 1,
+      "affected_ids": [
+        "C114",
+        "C115",
+        "R007",
+        "R009",
+        "R011",
+        "R012",
+        "T07"
+      ]
+    },
+    {
+      "source": "E292",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C116",
+        "C117",
+        "T02"
+      ]
+    },
+    {
+      "source": "E293",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C119",
+        "T08"
+      ]
+    },
+    {
+      "source": "E294",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C120",
+        "T08"
+      ]
+    },
+    {
+      "source": "E295",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C121",
+        "T08"
+      ]
+    },
+    {
+      "source": "E296",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C121",
+        "T08"
+      ]
+    },
+    {
+      "source": "E297",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C122",
+        "T08"
+      ]
+    },
+    {
+      "source": "E298",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E299",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C123",
+        "T08"
+      ]
+    },
+    {
+      "source": "E300",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C124",
+        "T08"
+      ]
+    },
+    {
+      "source": "E301",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C127",
+        "T04"
+      ]
+    },
+    {
+      "source": "E302",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C128",
+        "T02"
+      ]
+    },
+    {
+      "source": "E303",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C129",
+        "T02"
+      ]
+    },
+    {
+      "source": "E304",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C130",
+        "T02"
+      ]
+    },
+    {
+      "source": "E305",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C131",
+        "C132",
+        "T02"
+      ]
+    },
+    {
+      "source": "E306",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C133",
+        "T02"
+      ]
+    },
+    {
+      "source": "E307",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C134",
+        "C135",
+        "T10"
+      ]
+    },
+    {
+      "source": "E308",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C137",
+        "T10"
+      ]
+    },
+    {
+      "source": "E309",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C138",
+        "T10"
+      ]
+    }
+  ]
+}

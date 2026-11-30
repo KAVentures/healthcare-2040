@@ -1,0 +1,73 @@
+{
+  "notice": "Fictional operational dependencies; no actual clinical service or patient data.",
+  "nodes": [
+    {
+      "id": "S1",
+      "kind": "source",
+      "depends_on": []
+    },
+    {
+      "id": "S2",
+      "kind": "source",
+      "depends_on": []
+    },
+    {
+      "id": "C1",
+      "kind": "claim",
+      "depends_on": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "R1",
+      "kind": "recommendation",
+      "depends_on": [
+        "C1"
+      ]
+    },
+    {
+      "id": "T1",
+      "kind": "theme",
+      "depends_on": [
+        "C1"
+      ]
+    },
+    {
+      "id": "D1",
+      "kind": "decision",
+      "depends_on": [
+        "R1"
+      ]
+    },
+    {
+      "id": "W1",
+      "kind": "workflow",
+      "depends_on": [
+        "D1"
+      ]
+    },
+    {
+      "id": "P1",
+      "kind": "communication",
+      "depends_on": [
+        "W1",
+        "D1"
+      ]
+    },
+    {
+      "id": "D2",
+      "kind": "decision",
+      "depends_on": [
+        "S2"
+      ]
+    },
+    {
+      "id": "W2",
+      "kind": "workflow",
+      "depends_on": [
+        "D2"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — correction traceability prototype — 2026-11-30
+
+Added a read-only dependency graph, canonical registry inventory, multi-trigger review candidate traversal with shortest dependency paths, fictional operational fixture and Python tests. Snapshot calculated separately in JavaScript; no Python execution, automatic clinical changes or independent appraisal.
+
 ## Research increment — learning-cycle acceleration — 2026-11-30
 
 Added E307–E309, C134–C138, learning-cycle evidence update, four operational modules, comparative protocol, H50–H51 and WP021 with 288 synthetic sensitivity scenarios. Updated all three manuscripts, claim registry and review assignments. Indexed source discovery with publisher access failures; independent appraisal, empirical evaluation and Python execution pending.
