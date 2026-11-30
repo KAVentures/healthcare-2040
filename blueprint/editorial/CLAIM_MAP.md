@@ -78,3 +78,7 @@ C134–C138 anchor the new learning-cycle chapters and programme. The 2026 evide
 ## AI-native research update
 
 C139–C144 support discussion of distinct discovery and validation stages. No generalized clinical efficacy, drug approval rate, verified autonomous research productivity or national research dividend established. WP022 uses fictional parameters.
+
+## Hospital operating model
+
+C145–C150 underpin the targeted hospital evidence update; the new service modules are independent design proposals. C145 is a null randomized primary outcome; C146–C147 are outcome-specific synthesis estimates; C148 concerns a process measure; C149–C150 are observational or improvement evidence. No general clinical efficacy or hospital deployment established.

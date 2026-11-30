@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — AI-native hospital — 2026-11-30
+
+Added 14 hospital design and implementation modules, targeted evidence review (E316–E320, C145–C150), comparative protocol and H55–H57. Expanded three manuscripts and updated review and dependency registries. Indexed evidence extraction only; independent appraisal, clinical validation and local participation pending.
+
 ## Research increment — research attempt bookkeeping — 2026-11-30
 
 Added a research attempt register, schema, fictional example, read-only audit, test definitions and example report; refreshed the canonical evidence dependency snapshot after the discovery increment. Structural bookkeeping only; no actual scientific verification, clinical authorization or Python execution claimed.

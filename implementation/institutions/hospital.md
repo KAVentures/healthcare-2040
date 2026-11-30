@@ -40,3 +40,7 @@ Existing command centre evidence E172–E174 is heterogeneous; E173 reports no c
 ## Readiness and exit
 
 Require local authorization, identity and data integrity, real-time capacity definitions, receiving service responsibility, patient protections and rehearsed recovery. Clinical teams must be able to work through infrastructure failure. Scale only when observed benefit, cost, safety and access warrant it. Do not remove essential staffing based solely on a theoretical capacity model.
+
+## Detailed companion
+
+The [hospital 2040 package](../hospital-2040/README.md) expands the operating model into service modules, acceptance scenarios and a comparative programme. See the [hospital evidence update](../../research/evidence-reviews/2026-hospital-operating-model.md). No clinical authorization or deployment is claimed.

@@ -165,6 +165,14 @@ Recent studies illustrate why this distinction matters. A digital heart failure 
 
 Ask your organization how it distinguishes missing information, a notification, a clinically assessed finding, an authorized action and completed care. Who handles exceptions and unavailable contact? What happens when the device or model fails? Does the service create unnecessary work or improve actual outcomes? The [longitudinal service framework](../../implementation/prevention/LONGITUDINAL_SERVICE.md) describes the institutional responsibilities, not a clinical response algorithm.
 
+### A hospital where the next step is not lost
+
+Imagine an emergency department where authorized information is assembled reliably, outstanding investigations are visible, and the team can see which service actually owns the next step. A physician could spend less time reconstructing records and more time examining, communicating and handling uncertain cases. A ward could use the same intelligence to prepare source-linked handovers and identify unresolved work. The benefits require careful evaluation, not just a convincing note.
+
+A predictive display is not a clinical response. A large randomized inpatient study in 2026 found no significant primary-outcome improvement from passive risk display (C145). An AI-assisted feedback study improved a defined sepsis quality measure (C148), but that is not evidence of autonomous treatment or improved mortality. For a service you work in, ask how information, review and actual response interact, and whether the complete service benefits patients.
+
+A faster assessment cannot create a staffed ward bed. A generated discharge summary cannot provide community care. Measure the work you and colleagues actually perform, the patients who remain waiting, the quality of care and the effect on receiving teams. Avoid accepting new clerical tasks simply because a model can generate them, and maintain necessary independent competence. The [hospital programme](../../implementation/hospital-2040/README.md) provides practical research and organizational examples.
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.

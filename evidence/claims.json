@@ -2330,6 +2330,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Review-specific selection and extraction; not a measured error rate for all observational research or AI-generated studies."
+    },
+    {
+      "id": "C145",
+      "type": "observation",
+      "text": "A pragmatic cluster-randomized trial of passive AI risk-trajectory display included 10,422 inpatient visits and found no statistically significant difference in its primary outcome of time free of deterioration events.",
+      "sources": [
+        "E316"
+      ],
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "setting": "Acute cardiology medical-surgical ward",
+      "comparator": "Usual care",
+      "outcome": "Time free of deterioration events",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Passive display without mandated response; null superiority result is not equivalence or evidence against other configurations."
+    },
+    {
+      "id": "C146",
+      "type": "observation",
+      "text": "A review of automated ward deterioration alerts included 18 studies (349,818 participants), of which two were randomized; two before-and-after studies yielded cardiac arrest RR 0.60 (95% CI 0.43–0.85).",
+      "sources": [
+        "E317"
+      ],
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "setting": "Adult general wards",
+      "comparator": "Study-specific usual escalation",
+      "outcome": "In-hospital cardiac arrest",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "The cardiac arrest estimate comes from two nonrandomized studies, not the entire review population; substantial potential confounding."
+    },
+    {
+      "id": "C147",
+      "type": "observation",
+      "text": "In the same review, six studies with 45,287 participants yielded mortality RR 0.80 (95% CI 0.62–1.05), with I² 84%.",
+      "sources": [
+        "E317"
+      ],
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "setting": "Adult general wards",
+      "comparator": "Study-specific comparator",
+      "outcome": "In-hospital mortality",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No statistically significant mortality reduction; substantial heterogeneity; overlapping evidence with C146."
+    },
+    {
+      "id": "C148",
+      "type": "observation",
+      "text": "A cluster randomized trial involving 66 physicians and 301 patients reported a 13.0 percentage-point adjusted improvement in SEP-1 compliance (95% CI 2.5–23.4) using AI-enabled chart abstraction and targeted feedback.",
+      "sources": [
+        "E318"
+      ],
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "setting": "Two academic emergency departments in one US health system",
+      "comparator": "Study-specific control",
+      "outcome": "Process measure compliance",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a patient outcome or validation of autonomous sepsis treatment; local metric, clustering and implementation details require appraisal."
+    },
+    {
+      "id": "C149",
+      "type": "observation",
+      "text": "A multisite quality improvement study of AI-informed emergency triage decision support reported median arrival-to-initial-care-area time changing from 12 to 8 minutes and ED departure time from 311 to 292 minutes.",
+      "sources": [
+        "E319"
+      ],
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "setting": "Participating emergency departments",
+      "comparator": "Preintervention practice",
+      "outcome": "Operational time measures",
+      "design": "quality improvement study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Association; concurrent changes, case mix, clinical outcomes and transferability require review."
+    },
+    {
+      "id": "C150",
+      "type": "observation",
+      "text": "The TREWS prospective multisite cohort examined associations between outcomes and provider interaction with a deployed sepsis alert system.",
+      "sources": [
+        "E320"
+      ],
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "setting": "Participating hospitals",
+      "comparator": "Different provider interaction patterns",
+      "outcome": "Patient outcomes and provider interaction",
+      "design": "prospective cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Provider response is not randomized; selection and confounding prevent attributing the association to the alert alone."
     }
   ]
 }

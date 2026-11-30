@@ -105,6 +105,14 @@ Medical AI can improve not only because models learn more, but because they rece
 
 If a particular new service is shown to be better and can be used responsibly, there is value in making it available without unnecessary delay. If it is not yet reliable, further research or another approach may be better. People whose situation needs additional assessment must still be able to reach it. More automation is not itself the measure of progress.
 
+### What might a hospital look like in 2040?
+
+A better hospital could use intelligent systems to help healthcare workers find relevant information, coordinate investigations and make sure important results are not forgotten. As the technology improves, some tasks might need less repeated human work. The hospital still needs people and facilities to examine, treat, support and care for patients.
+
+Imagine that information follows you reliably when you move from emergency care to a ward or return home. The service should know who is responsible for outstanding care and whether the next appointment or treatment is actually available. A computer saying that something has been arranged is not enough. You should be able to ask questions, correct inaccurate information and obtain appropriate help when a digital system fails.
+
+The future should be measured by whether people receive better and more timely care, not by the number of computers or alerts. Some changes may help quickly; others need substantial research. The proposed hospital programme is a vision to investigate, not a description of a currently available service.
+
 ## 6. Make useful expertise available to more people
 
 According to the WHO and World Bank's 2025 global monitoring report, an estimated 4.6 billion people lacked full coverage for essential services in 2023, and 2.1 billion experienced financial hardship from health spending in 2022. These are separate figures; they do not mean all these people could be helped by a chatbot ([WHO report](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025), C046–C047).

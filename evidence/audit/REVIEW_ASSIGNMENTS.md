@@ -1,14 +1,14 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 144 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+30 November 2026. Editorial triage only. 150 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 35 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 22 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 27 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 38 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 31 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 18 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 19 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -156,5 +156,11 @@
 | C142 | E | standard | E313 | T10 | — |
 | C143 | E | standard | E314 | T10 | — |
 | C144 | E | standard | E315 | T10 | — |
+| C145 | B | standard | E316 | T02 | — |
+| C146 | B | standard | E317 | T02 | — |
+| C147 | B | standard | E317 | T02 | — |
+| C148 | E | standard | E318 | T10 | — |
+| C149 | B | standard | E319 | T03 | — |
+| C150 | B | standard | E320 | T03 | — |
 
-See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify source, exact proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document independent appraisal and corrections. Assignment is not peer review or endorsement.
+See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify study, proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document corrections and independent appraisal. Assignment is not peer review or endorsement.

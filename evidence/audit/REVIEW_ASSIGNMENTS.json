@@ -2093,6 +2093,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Research evidence extraction; no independent appraisal."
+    },
+    {
+      "claim": "C145",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E316"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C146",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E317"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C147",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E317"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C148",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E318"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C149",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E319"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C150",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E320"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Indexed extraction; independent review pending."
     }
   ]
 }

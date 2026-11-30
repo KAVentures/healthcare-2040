@@ -1575,3 +1575,30 @@ Indexed official article and PubMed abstract PMID 40903028; co-publication PMID 
 Design and Implementation of Observational Studies Emulating a Target Trial. JAMA Network Open, 2026. https://pubmed.ncbi.nlm.nih.gov/41712213/
 
 Indexed primary abstract. Review of reported methods; full selection and extraction methods require appraisal.
+
+## Hospital operating model — 2026-11-30
+
+## E316
+A randomized controlled trial of artificial intelligence-based analytics for clinical deterioration. Scientific Reports, 2026. https://www.nature.com/articles/s41598-026-39051-z
+
+Indexed publisher and PMC excerpts; PMID 41644641. Direct PubMed blocked. Passive risk display, cluster randomization; full appraisal pending.
+
+## E317
+Effects of Real-Time Automated Clinical Deterioration Alert and Trigger Systems on Clinical Outcomes in Adult General Ward Patients: A Systematic Review and Meta-Analysis. Critical Care Medicine, 2026. https://doi.org/10.1097/ccm.0000000000006960
+
+Indexed primary abstract and PMC article excerpts, PMID 41222414. Search to April 2024. Outcome-specific subsets; primarily nonrandomized designs.
+
+## E318
+Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence: A Cluster Randomized Trial. JAMA Network Open, 2026. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850785
+
+Indexed publisher and PubMed excerpts; PMID 42348212. Physician feedback and quality measurement, not AI diagnosis or treatment.
+
+## E319
+Impact of Artificial Intelligence-Based Triage Decision Support on Emergency Department Care. 2025. https://pubmed.ncbi.nlm.nih.gov/42932561/
+
+Indexed primary abstract; multisite quality improvement study. No randomized causal effect inferred.
+
+## E320
+Prospective, multi-site study of patient outcomes after implementation of the TREWS machine learning-based early warning system for sepsis. Nature Medicine, 2022. https://pubmed.ncbi.nlm.nih.gov/35864252/
+
+Indexed primary abstract; prospective cohort with provider interaction as exposure. Confounding and selection require appraisal; direct PubMed blocked.

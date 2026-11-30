@@ -84,3 +84,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H52–H54: AI-native research.** Test independently verified contributions per total resource, exploration-confirmation separation and complementary generation/verification capacity. See [protocol](../protocols/ai-native-research.md) and WP022. No empirical advantage or breakthrough forecast established.
+
+
+**H55–H57: AI-native hospital.** Compare complete intelligence-enabled pathways with conventional improvement and isolated prediction; investigate verified ownership, resilience and workforce transition. See [protocol](../protocols/hospital-operating-model.md). Untested hypotheses.

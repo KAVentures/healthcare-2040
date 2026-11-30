@@ -1,11 +1,10 @@
 {
-  "notice": "Read-only registered structural graph; not independent scientific appraisal or clinical impact. Computed in JavaScript.",
-  "source_commit": "63c4870641e97c51d3a1d9baed266eec61e1b6a9",
+  "notice": "Registered graph after hospital increment; no scientific appraisal. Computed in JavaScript from staged canonical registers.",
   "inventory": {
-    "nodes": 481,
-    "edges": 376,
-    "sources": 315,
-    "claims": 144,
+    "nodes": 492,
+    "edges": 388,
+    "sources": 320,
+    "claims": 150,
     "recommendations": 12,
     "themes": 10,
     "sources_without_registered_dependents": 153,
@@ -2729,6 +2728,57 @@
       "affected_ids": [
         "C144",
         "T10"
+      ]
+    },
+    {
+      "source": "E316",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C145",
+        "T02"
+      ]
+    },
+    {
+      "source": "E317",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C146",
+        "C147",
+        "T02"
+      ]
+    },
+    {
+      "source": "E318",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C148",
+        "T10"
+      ]
+    },
+    {
+      "source": "E319",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C149",
+        "T03"
+      ]
+    },
+    {
+      "source": "E320",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C150",
+        "T03"
       ]
     }
   ]
