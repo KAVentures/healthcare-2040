@@ -82,3 +82,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Correction propagation and accountable closure](federated-correction-accountability.md)
 
 - [Working note — Receiving capacity and the correction-resolution frontier](correction-resolution-capacity.md)
+
+- [Working note — Shared staff, correction obligations and displacement of ordinary care](shared-care-overload.md)

@@ -1,0 +1,7 @@
+# Shared clinical capacity and correction work
+
+Research proposal, not a clinical protocol. The capacity extension distinguishes receipt, review and resolution; this extension considers competing ordinary work. An increase in completed corrections can shift workload and delay elsewhere if staff and facilities are shared. A receiving institution should measure actual total work, including correction reconciliation, escalation, patient communication, manual fallback, ordinary service and verification. Avoid equating workload units with patients or staff time without measurement.
+
+Compare workflow simplification, conventional additional capacity, AI-supported work, authorized cross-institution sharing, and combined alternatives. Preserve all eligible obligations in measurement, including unassigned, unresolved and not yet fully observed cases. Record service capacity and ordinary-care outcomes, delays, patient burdens, inequity, privacy and adverse effects. If a scope change or outage disrupts a service, only count an alternative after establishing its actual authority, competence, information and capacity. No synthetic policy or deadline is a clinical priority recommendation.
+
+[Shared-care overload laboratory](../../../research/simulations/shared-care-overload/README.md) · [Research protocol](../../../research/protocols/shared-care-overload.md) · [Working note](../../../research/working-papers/shared-care-overload.md). The model uses a common staff budget and hypothetical job classes; its results are not empirical or legal evidence.

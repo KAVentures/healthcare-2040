@@ -273,3 +273,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Receiving-service correction capacity
 
 [Design](implementation/infrastructure/federated-context/RECEIVING_CAPACITY.md) · [Research protocol](research/protocols/correction-resolution-capacity.md) · [Capacity laboratory](research/simulations/correction-resolution-capacity/README.md) · [Working note](research/working-papers/correction-resolution-capacity.md). 1,800 deterministic configurations and 54,000 period records; no actual clinical timing or deployment authority.
+
+
+## Shared clinical capacity and correction workload
+
+[Implementation design](implementation/infrastructure/federated-context/SHARED_WORKLOAD.md) · [Protocol](research/protocols/shared-care-overload.md) · [Overload laboratory](research/simulations/shared-care-overload/README.md) · [Working note](research/working-papers/shared-care-overload.md). 864 fictional configurations, 86,400 period records and 48 ordinary-only comparator summaries; not clinical staffing guidance.
