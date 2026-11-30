@@ -2,9 +2,9 @@
 
 Unregistered research proposal. No sites, participants, approvals or data.
 
-H73: Structured AI-guided deliberate practice improves delayed independent transfer compared with strong conventional teaching at comparable total educational resources.
-H74: Independent practice and rare-event rehearsal preserve required competence when routine work is increasingly assisted.
-H75: Separating assisted, independent, practical and recovery assessments identifies consequential gaps hidden by a single composite score.
+H76: Structured AI-guided deliberate practice improves delayed independent transfer compared with strong conventional teaching at comparable total educational resources.
+H77: Independent practice and rare-event rehearsal preserve required competence when routine work is increasingly assisted.
+H78: Separating assisted, independent, practical and recovery assessments identifies consequential gaps hidden by a single composite score.
 
 Choose a defined role and curriculum objective, with independent clinical education and methods reviewers. Compare high-quality conventional learning, unstructured AI access and a bounded tutor where appropriate. Randomize individuals or groups using an appropriate design, measure contamination, prespecify baseline skills, case difficulty, primary endpoint, follow-up, sample size, uncertainty, multiplicity and missingness. Assess delayed transfer on genuinely new cases without the training assistant. Evaluate assisted work with exact versions and held-out examples. Include practical and communication assessment when relevant. Avoid patient exposure until separately authorized.
 

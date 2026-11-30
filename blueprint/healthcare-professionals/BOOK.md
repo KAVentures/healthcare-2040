@@ -303,6 +303,12 @@ A person who has not used a portal remains part of the service population. A pat
 
 AI may reduce some documentation and coding tasks, but accuracy, review and correction still matter. A reduction in note-writing time does not establish shorter encounters or better clinical outcomes (C169–C174). Measure active work and consequences across roles, and do not assume administrative work disappears when it moves to another person. Use only locally authorized workflows, preserve patient choice about recording, and correct erroneous documentation or coding. Compare ordinary process simplification and candidate assistance; [administrative cards](../../implementation/administration-2040/INTERVENTIONS.md) provide research examples.
 
+## Develop the competence your future role actually needs
+
+An excellent AI tutor could make it easier to practice unfamiliar cases and obtain feedback. A useful answer does not by itself establish durable learning. Use independent attempts, reviewed feedback, and later transfer to new cases where these match the objective. Distinguish your own work from the tool's contribution. Maintain appropriate practical experience and the skills needed to recognize exceptions and work during technology failure. Avoid redundant manual work merely for its own sake.
+
+The [education programme](../../implementation/education-2040/README.md) describes structured tutoring, separate assessment constructs and professional development. Which competencies are independently required should depend on your actual responsibilities and applicable professional standards, not an arbitrary score from an AI benchmark.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

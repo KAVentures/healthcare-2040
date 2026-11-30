@@ -275,6 +275,12 @@ People who do not use digital services should remain visible in research and pla
 
 Better technology could make it easier for healthcare professionals to complete necessary paperwork and spend more attention on people. Research on existing tools has found improvements in some tasks but not every measure of time or quality. A good system should remove unnecessary paperwork, check that important records are accurate and ensure people can correct mistakes. It should not create new barriers to needed care, force people to use a digital route or treat more billing as better health. These goals need careful evaluation.
 
+## How healthcare professionals might learn in the future
+
+Intelligent tutors could help future doctors, nurses and other healthcare workers explore more examples and learn at their own pace. But getting an answer with a computer is different from knowing how to recognize a mistake, examine a patient or communicate well. Education needs to test those abilities, too.
+
+As technology changes the work, some old learning requirements may become less important and new skills may matter more. Training institutions should study what works and preserve the practical and personal care patients need. A good test score alone is not permission to provide medical care.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

@@ -111,3 +111,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H73–H75: Vendor portability and continuity.** Test semantic/workflow migration, dependency-aware fallback and configuration-specific re-evaluation against strong conventional alternatives. See [protocol](../protocols/vendor-portability.md) and WP029. Untested hypotheses.
+
+
+**H76–H78: Education and retained competence.** Test structured guided practice on delayed independent transfer, protected rare-event practice on role-relevant skills, and separate independent, assisted and practical assessment. See [protocol](../protocols/education-competence.md) and WP030. Untested hypotheses.

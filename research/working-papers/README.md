@@ -52,3 +52,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 
 
 - [WP029 — Shared dependency bounds and finite fallback capacity](029-dependency-resilience.md)
+
+- [WP030 — Assisted performance, retained competence and practice allocation](030-competence-retention.md)

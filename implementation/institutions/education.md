@@ -39,3 +39,7 @@ Build a shared, regularly reviewed curriculum with local workflow modules. Pract
 ## Research
 
 Compare conventional teaching, unstructured AI access and structured deliberate practice with AI. Prespecify immediate performance, delayed unaided transfer, assisted performance, teamwork, error detection and learner burden. Use independent blinded assessment where practical. Report no-benefit or skill-loss findings. No educational benchmark authorizes clinical practice.
+
+## Detailed education programme
+
+The [education 2040 programme](../education-2040/README.md) expands curriculum, tutoring, assessment, placements, specialist training and continuing development. [WP030](../../research/working-papers/030-competence-retention.md) formalizes a hypothetical retention mechanism. No clinical or credentialing authority follows.

@@ -205,3 +205,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Vendor portability and dependency-aware continuity
 
 [Issue #19](https://github.com/KAVentures/healthcare-2040/issues/19) · [Implementation programme](implementation/infrastructure/portability/README.md) · [Standards update](research/evidence-reviews/2026-portability-standards.md) · [Comparative protocol](research/protocols/vendor-portability.md) · [Reliability laboratory](research/simulations/dependency-resilience/README.md) · [WP029](research/working-papers/029-dependency-resilience.md). Synthetic research; no actual supplier or clinical reliability claims.
+
+## Medical education and retained professional competence
+
+[Education programme](implementation/education-2040/README.md) · [Supplemental evidence](research/evidence-reviews/2026-medical-education-retention.md) · [Comparative protocol](research/protocols/education-competence.md) · [Computational laboratory](research/simulations/competence-retention/README.md) · [WP030](research/working-papers/030-competence-retention.md). New references await canonical extraction and independent appraisal.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — education integration and retained competence — 2026-11-30
+
+Integrated education programme and simulation into all three manuscripts, registered WP030 and H76–H78, and resolved numbering overlap with concurrent portability research. Prior simulation executed 2,589 explicit checks and 768 sensitivity configurations; no new execution or empirical effect claimed. Supplemental evidence awaits canonical extraction and independent appraisal.
+
 ## Research increment — synthetic migration semantic audit — 2026-11-30
 
 Issue #19: read-only record, obligation and permission comparison with 19 negative fixtures and 40 executed assertions. No real FHIR conformance or clinical release claim; filesystem wrapper pending.

@@ -421,6 +421,12 @@ Remove unnecessary requirements before automating them. Evidence illustrates why
 
 Compare actual work across clinicians, nurses, administrative staff, payers and patients. A provider's increased reimbursement is not necessarily a societal saving, and released time need not reduce budgets. Invest in accurate and accessible workflows, independently evaluate clinical and financial consequences and retain accountable alternatives. The [administration programme](../../implementation/administration-2040/README.md) and WP028 provide proposed evaluation tools, not empirical fiscal forecasts.
 
+## Education and the competence needed for a changing profession
+
+Medical education should adapt to actual professional roles, not preserve every manual task or remove foundations solely because AI can answer questions. More capable tutors could make personalized instruction and broad deliberate practice inexpensive. Independently retained clinical reasoning, assisted reasoning, practical skills, communication, verification and team recovery are distinct outcomes. Existing educational pilots report configuration-specific benefits and null findings; see the [education evidence note](../../research/evidence-reviews/2026-medical-education-retention.md), whose additional sources await canonical extraction and appraisal.
+
+The [education programme](../../implementation/education-2040/README.md) proposes comparative curriculum research, protected clinical placements, specialist skill exposure and continuing development. It explicitly allows changing required competencies when the role changes and evidence justifies revision. The companion [working note](../../research/working-papers/030-competence-retention.md) illustrates how learning transfer and retained skill can diverge from assisted output; it supplies no competence threshold. Regulators and educators should make the actual role, evidence and fallback requirements explicit before changing training length or authorization.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |
