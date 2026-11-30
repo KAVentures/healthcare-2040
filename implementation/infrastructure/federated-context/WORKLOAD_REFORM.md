@@ -1,0 +1,9 @@
+# Workload reform, reviewed assistance and staffing alternatives
+
+Research proposal under #18, #19, #20 and #25, with relevance to #5 and #6. Extends shared-workload accounting and the existing investment toolkit. The objective is to increase appropriate care and resolution rather than maximize one queue's completion count. No clinical algorithm, procurement rule or authorization is supplied.
+
+Assess actual complete work paths before comparing options: distinguish ordinary service, correction review, independent verification, rework, follow-up, patient communication, manual fallback, and implementation overhead. A reduction in model generation time is not equivalent to a reduction in professional work. Measure whether any avoided administrative work is truly unnecessary and whether resources are released in the same role, service and time window as the bottleneck. Retain appropriate review and action. Additional staff or infrastructure has a cost and may be infeasible, while reciprocal service sharing requires actual authority, competence, information and capacity.
+
+Compare current workflow, strong conventional redesign, reviewed AI assistance, additional staffing and combined alternatives under plausible uncertainty. Require separate clinical safety, patient access, equity, privacy and legal appraisal before any implementation. Use complete denominators including unresolved and censored cases, track ordinary work displaced by correction work, and report costs and work transferred between institutions. A mathematical preservation screen across invented groups is not an equity assessment or safety gate.
+
+[Reproducible laboratory](../../../research/simulations/workload-reform-frontier/README.md) · [Research protocol](../../../research/protocols/workload-reform-frontier.md) · [Working note](../../../research/working-papers/workload-reform-frontier.md). The full grid tests mechanisms with stipulated parameters, not actual effects.

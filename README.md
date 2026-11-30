@@ -278,3 +278,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Shared clinical capacity and correction workload
 
 [Implementation design](implementation/infrastructure/federated-context/SHARED_WORKLOAD.md) · [Protocol](research/protocols/shared-care-overload.md) · [Overload laboratory](research/simulations/shared-care-overload/README.md) · [Working note](research/working-papers/shared-care-overload.md). 864 fictional configurations, 86,400 period records and 48 ordinary-only comparator summaries; not clinical staffing guidance.
+
+
+## Workload reform and robust service preservation
+
+[Implementation design](implementation/infrastructure/federated-context/WORKLOAD_REFORM.md) · [Protocol](research/protocols/workload-reform-frontier.md) · [Reform laboratory](research/simulations/workload-reform-frontier/README.md) · [Working note](research/working-papers/workload-reform-frontier.md). 3,888 fictional configurations and 388,800 reproducible period records; no clinical deployment or staffing recommendation.

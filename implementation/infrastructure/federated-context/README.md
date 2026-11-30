@@ -33,3 +33,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Shared workload extension
 
 [Shared clinical capacity and correction work](SHARED_WORKLOAD.md) · [Synthetic overload laboratory](../../../research/simulations/shared-care-overload/README.md).
+
+## Workload reform extension
+
+[Workload reform, reviewed assistance and staffing alternatives](WORKLOAD_REFORM.md) · [Synthetic frontier laboratory](../../../research/simulations/workload-reform-frontier/README.md).

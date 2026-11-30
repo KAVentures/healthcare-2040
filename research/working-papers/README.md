@@ -84,3 +84,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Receiving capacity and the correction-resolution frontier](correction-resolution-capacity.md)
 
 - [Working note — Shared staff, correction obligations and displacement of ordinary care](shared-care-overload.md)
+
+- [Working note — Workload reform, verification costs and robust service preservation](workload-reform-frontier.md)
