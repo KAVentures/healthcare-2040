@@ -11,7 +11,7 @@ This map links major themes to the existing structured evidence ledger. A listed
 | T05: Safety and progressive delegation | 5 | 3–4, 7 | 5 | C008, C009, C014, C031 | Benchmark and simulated evidence; no claim that safety will be solved by a date. |
 | T06: Institutions and education | 6 | 6, 8 | 4 | C051, C053, C054, C055, C056 | Existing service-model and educational evidence; not proof of proposed AI integration. |
 | T07: Shared governance and evaluation | 7 | 9 | 9 | C028, C065, C066 | Official guidance and survey, not intervention efficacy. Legal scope requires local review. |
-| T08: Equity and international adaptation | 8 | 5, 9 | 6–7 | C046, C047, C048, C049, C050 | No universal fairness threshold; country proposals provisional. |
+| T08: Equity and international adaptation | 8 | 5, 9 | 6–7, 9 | C046, C047, C048, C049, C050, C070, C071, C072, C073, C074, C075, C076 | Country proposals provisional; Swedish national and regional expenditure definitions differ. |
 | T09: Transition and scenarios | 9 | 10 | 9 | C004 | Planning horizons and model scenarios, not forecasts or authorization. |
 | T10: Learning and accountability | 10 | 7–9 | 10 | C039, C040, C041 | Guidance synthesis and methods; no evidence of an already validated integrated learning system. |
 
@@ -26,3 +26,7 @@ The subsequent targeted review rechecked the frontier-comparison paper, the 70-c
 All material empirical claims require appropriate source-level and independent review before a final publication. Check duplicate reports, article versions, conflicts, exact denominators, confidence intervals, endpoints, country policy dates and whether legal statements remain current. Verify the bibliography rather than treat discovery records as established evidence. The current books omit many numerical findings that require further appraisal. The public edition uses the phrase not fully covered to avoid implying that billions of people receive no health services at all.
 
 The remaining detailed research files are not automatically reconciled by this map. Use the [review gates](REVIEW_GATES.md) and record corrections in the ledger and affected editions.
+
+## Country implementation update
+
+Review 15 records the official Swedish expenditure and policy anchors, England's existing reform plans, and the US proposed drug-related prior authorization rule. The new country-specific examples distinguish policy context from measured AI effects. The cross-boundary payment example is entirely synthetic. See [review 15](../../research/evidence-reviews/2026-sweden-and-comparative-implementation.md).

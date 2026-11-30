@@ -7,5 +7,6 @@ These are AI-assisted mathematical and methodological working notes, not peer-re
 - [WP003 — Readiness-gated dynamic investment and the cost of delay](003-readiness-and-delay.md)
 - [WP004 — Coverage, denominators and the illusion of equitable performance](004-access-and-denominators.md)
 - [WP005 — The break-even economics of shared AI evaluation](005-evaluation-reuse.md)
+- [WP006 — Cross-boundary incentives and the capacity dividend](006-cross-boundary-incentives.md)
 
 Each paper identifies established prior art and makes no unverified novelty claim. A mathematical proof of a property of a model is not a proof of patient benefit, clinical safety, or national economic impact. Synthetic experiments are mechanism demonstrations. External peer review, replication and empirical calibration are pending. See [evidence review 09](../evidence-reviews/2026-investment-complementarity.md).

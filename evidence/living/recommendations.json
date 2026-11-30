@@ -119,6 +119,33 @@
         "public"
       ],
       "review": "Independent appraisal pending"
+    },
+    {
+      "id": "R006",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Evaluate full cross-organizational resource and budget effects before scaling a pathway; investigate lawful joint financing when benefits and implementation costs accrue to different organizations.",
+      "scope": "Cross-provider healthcare pathways; no authorization of a transfer, clinical decision or particular payment method.",
+      "sources": [
+        "E216",
+        "E217",
+        "E218",
+        "E147"
+      ],
+      "claims": [
+        "C070",
+        "C071",
+        "C072",
+        "C045"
+      ],
+      "uncertainty": "Official context and accounting identities only; actor-level costs, patient outcomes and comparative effectiveness require measurement.",
+      "decision_owner": "Participating service and financing owners with independent evaluation, patient involvement and legal review",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals"
+      ],
+      "review": "Independent appraisal pending"
     }
   ]
 }

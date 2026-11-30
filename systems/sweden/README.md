@@ -67,3 +67,5 @@ See [comparison and transportability](../transportability.md), [financing](../..
 - [Region–municipality continuity pilot](REGION_MUNICIPAL_PILOT.md)
 - [Baseline and evaluation data dictionary](SCORECARD_AND_DATA.md)
 - [Updated official evidence review](../../research/evidence-reviews/2026-sweden-and-comparative-implementation.md)
+
+- [Cross-boundary funding and decision dossier](FUNDING_DECISION.md)

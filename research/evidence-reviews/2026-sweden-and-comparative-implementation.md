@@ -20,7 +20,7 @@ SCB's corrected regional accounts (E217) report the following costs in 2024, in 
 | Political activities related to healthcare | 1,732 |
 | Healthcare total | 348,711 |
 
-The table excludes medicines covered by the pharmaceutical benefits scheme and defines net cost as gross cost minus gross revenue. The six subcategories sum to the published total. The April 2026 correction matters for reproducibility. Do not add these costs to national health accounts or apply a clinician-time saving percentage to the entire expenditure base.
+The table excludes medicines covered by the pharmaceutical benefits scheme and defines net cost as gross cost minus gross revenue. The displayed six subcategories sum to SEK 348,713 million, two million above the published total of 348,711 million. Preserve the published total rather than silently reconcile this small discrepancy; its cause has not been independently established. The April 2026 correction matters for reproducibility. Do not add these costs to national health accounts or apply a clinician-time saving percentage to the entire expenditure base.
 
 ## 2. Workforce and access
 

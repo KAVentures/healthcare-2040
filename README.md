@@ -22,7 +22,7 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Evidence audit and independent review queue](evidence/audit/README.md) · [Selected evidence recheck](research/evidence-reviews/2026-evidence-recheck.md)
 
-[Sweden 2040 implementation programme](systems/sweden/IMPLEMENTATION_2040.md) · [Comparative country pilot matrix](systems/COMPARATIVE_PILOT_MATRIX.md) · [Cross-boundary economics](research/working-papers/006-cross-boundary-incentives.md)
+[Sweden 2040 implementation programme](systems/sweden/IMPLEMENTATION_2040.md) · [Comparative country pilot matrix](systems/COMPARATIVE_PILOT_MATRIX.md) · [Cross-boundary economics](research/working-papers/006-cross-boundary-incentives.md) · [Financing sensitivity](research/simulations/cross-boundary/SENSITIVITY.md)
 
 ### Research and implementation library
 

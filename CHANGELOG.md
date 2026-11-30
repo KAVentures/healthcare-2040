@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.3 — 2026-11-30
+
+Added Swedish funding decision dossier, synthetic 27-scenario cross-boundary financing sensitivity, fixed-transfer interval check, test definitions and separately calculated CSV; linked WP006 and R006, synchronized chapter map and structural audit. Corrected the description of the two-million-SEK difference between displayed regional subcategory sum and published total. Cause not established. No empirical AI effects, clinical authorization or Python execution claimed.
+
 ## Research increment 0.2-draft.2 — 2026-11-30
 
 Expanded Sweden, England and US implementation companions, Sweden region–municipality pilot and data dictionary, comparative pilot matrix, official evidence review with E216–E224 and C070–C076, H23, WP006, cross-boundary economic prototype, tests and separately calculated worked results. Updated all three audience manuscripts. No empirical AI savings, local legal approval, independent appraisal or Python execution claimed.
