@@ -1,5 +1,7 @@
 # Public edition — Healthcare in 2040
 
+**[Read the complete first working manuscript → BOOK.md](BOOK.md)**. The original short brief below is retained as a quick introduction; the book is the primary continuous reading path. See the [editorial programme](../editorial/README.md) for review status.
+
 Imagine contacting healthcare and being able to explain your situation once, get help finding the right service, understand what your test results mean, and know what happens next. Imagine clinicians having more time to listen because computers do more of the routine paperwork.
 
 That is the future Healthcare 2040 wants to help build.

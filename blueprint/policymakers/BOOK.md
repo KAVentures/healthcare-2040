@@ -1,0 +1,164 @@
+# Healthcare 2040
+## A blueprint for policymakers and health-system leaders
+
+**Working manuscript, 30 November 2026 | Editorial version 0.2-draft**
+
+This is an independent, AI-assisted policy design and research project, not adopted government policy, a clinical guideline or a forecast. The empirical foundation is the project's [source register](../../evidence/SOURCES.md) and [claim ledger](../../evidence/claims.json). The material has not received independent scientific review. Quantitative scenarios are explicitly hypothetical. Country-specific legal and financial decisions require local expertise.
+
+## Executive synthesis
+
+Healthcare is organized partly around the scarcity of skilled cognitive work: the time needed to interpret information, consult expertise, reconcile records, communicate decisions and coordinate services. Advanced artificial intelligence offers the prospect of changing that scarcity. The opportunity is much larger than reducing paperwork, but it does not follow that every clinical task is ready for delegation or every profession is replaceable.
+
+The aim of Healthcare 2040 is to make the benefits of improving intelligence reach patients rapidly and reliably. Governments and health systems can prepare for that opportunity without betting on a precise technological forecast. They can make information interoperable, clinical workflows accountable, evidence reusable, model components replaceable and investments responsive to real constraints. They can build the ability to evaluate new capabilities quickly. Then they can adopt effective changes when evidence and lawful authority support them.
+
+This blueprint proposes five decisions. First, start with unmet need and appropriate completed care, rather than a list of products. Second, establish a shared capability layer for information, reasoning, verification and execution without granting it unrestricted access or authority. Third, make the unit of clinical evaluation the actual action and whole care pathway. Fourth, redesign financing, physical capacity and professional work to realize the benefits. Fifth, treat continuous learning as institutional infrastructure, not an optional research programme.
+
+The point is not to maximize autonomous actions. It is to improve health, access, affordability, continuity, workforce experience and human dignity. Increased expenditure can be justified if it closes valuable care gaps; reduced spending can be undesirable if it restricts access. An improvement in one measure is not a blank cheque to worsen another.
+
+## 1. Why a new operating model is needed
+
+The healthcare problem is not only the price of treatment. It is also whether appropriate care can be reached, whether information follows the patient and whether the system has sufficient resources to complete its responsibilities. WHO's 2025 monitoring report estimates that 4.6 billion people were not fully covered by essential health services in 2023 and 2.1 billion faced financial hardship from out-of-pocket spending in 2022. These are separate measures with potentially overlapping populations, not a count of people for whom a particular technology would work ([C046–C047](../../evidence/claims.json), [E121](../../evidence/SOURCES.md#e121), [WHO summary](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025)).
+
+The needs of an insured patient waiting for an elective procedure are not identical to those of a rural patient unable to reach a qualified practitioner. Nor is the source of inefficiency identical in a tax-financed regional system and a fragmented multipayer system. A national strategy should distinguish deficits of information, professional time, physical capacity, affordability and institutional coordination. Several may interact.
+
+A plausible technological shift is the falling cost of useful cognition. Information preparation, synthesis and certain assessments may become much less dependent on scarce professional time. But an accurate assessment is not a staffed operating theatre, a course of treatment, or an available home-care team. Intelligence can help organize those resources and discover better ways to use them; it does not remove all constraints.
+
+The policy choice is therefore between adding tools to today's processes and redesigning those processes around new capabilities. The first can deliver important immediate gains. The second may yield much larger benefits if coupled to appropriate institutional change. Both need comparative evaluation. Existing integrated-care, primary-care and health technology assessment methods are foundations, not obsolete approaches that AI replaces.
+
+**Decision:** commission a service-level baseline covering unmet need, patient journeys, task time, resource constraints, quality, harms and costs. Require each proposed investment to identify the deficit it addresses, the realistic alternative and who will own the next step.
+
+## 2. What the evidence tells us about technological progress
+
+Medical AI has already moved beyond examination questions in a number of narrowly defined contexts. A prospective trial of autonomous diabetic retinopathy detection established diagnostic accuracy in a specified adult primary-care task (C024). In a different randomized pediatric service study, ACCESS, point-of-care screening was completed by all 81 participants assigned to the intervention compared with 22% of 83 assigned to conventional referral and education. This is a striking access outcome in that academic service, not proof of improved long-term vision or authorization for every population (C029; [E107](../../evidence/SOURCES.md#e107), [trial record](https://pubmed.ncbi.nlm.nih.gov/38212308/)).
+
+The reason for optimism is not simply that a computer can read a retinal image. A diagnostic capability can be placed where patients already receive care. It changes the cost of obtaining expertise and the number of handoffs required. A policy evaluation must still compare the whole service, including a feasible point-of-care human alternative, equipment, ungradable inputs, confirmatory appointments and treatment.
+
+A study of AI-assisted gestational-age measurement using novice-acquired ultrasound sweeps similarly illustrates a potential change in where a defined diagnostic measurement can be obtained (C059; [E191](../../evidence/SOURCES.md#e191)). It does not show that a complete obstetric ultrasound can be delegated or that pregnancy outcomes improve. The narrower result is strategically significant because it identifies a form of expertise that can be delivered differently.
+
+The evidence on general-purpose reasoning is encouraging but more complex. A 50-physician randomized diagnostic-vignette study found that simply providing LLM access did not significantly improve physician scores, although the model alone scored higher than the physician groups on those tasks (C013; [E038](../../evidence/SOURCES.md#e038), [published study](https://pubmed.ncbi.nlm.nih.gov/39466245/)). Other controlled reasoning studies in the register report gains from assistance (C025–C026). These findings suggest that human–AI workflow design is an important independent variable. They do not establish clinical autonomy, and they should not be pooled as one effect.
+
+We should take seriously both the strength of emerging models and their errors. The right response to impressive capability is more realistic and more ambitious evaluation, not automatic acceptance. The right response to a failure is to identify the mechanism and test solutions, not assume all future models will fail in the same way. The model family, retrieval access, context, prompt, checker and action permissions are part of the intervention.
+
+**Decision:** fund a portfolio of independent task-specific and prospective evaluations that includes advanced architectures, not only familiar assistive tools. Maintain fixed regression tasks and refreshed cases; publish negative findings and actual clinical outcomes where available.
+
+## 3. Design around the patient pathway
+
+The patient is the connecting element of the health system. Today a person may pass through a practice, imaging service, specialist clinic and community provider. Each has its own information, responsibilities and constraints. A better system would retain appropriate context and clearly identify ownership of the next action. It need not centralize all clinical records or decisions.
+
+Consider a patient whose investigation indicates a need for additional assessment. A result becomes useful only when communicated appropriately, interpreted in context, linked to a decision, received by the responsible service and acted upon. An automated notification is not completed care. If the receiving service cannot respond, the task remains open and follows an approved escalation route. A system that generates more accurate findings but leaves more patients without follow-up may provide little net benefit.
+
+The same applies to hospital flow. If discharge depends on a staffed community service, faster medical documentation may not increase bed availability. A predictive dashboard can improve visibility without creating authority, personnel or treatment capacity. The NHS command centre evaluation in the evidence register found no consistent significant improvement across its measured flow and data-quality indicators (C052). This is a warning against treating visibility as a substitute for organizational change, not proof that all operational coordination is ineffective.
+
+The proposed architecture has six functions: accessible patient entry, clinical context and reasoning, accountable workflow coordination, capacity management, learning from evidence, and governance. These functions can be supplied by several interoperable organizations. Every consequential action has a scope, owner, completion definition and fallback. An AI system must not grant itself greater permissions because it can produce a plausible plan.
+
+**Decision:** require a complete service pathway design, including receiving capacity and completion evidence, before approving scale. Fund complementary conventional changes when they are necessary. Measure clinically appropriate completion, not message volume.
+
+## 4. The economics of cheap medical intelligence
+
+Lower cognitive work costs can change healthcare economics in several ways. A service may use the same workforce to provide more appropriate care, spend more time on complex patients, reduce unpaid work, improve continuity, or realize actual financial savings. These are different benefits. A budget cannot count one released hour as both additional patient capacity and a reduction in paid hours.
+
+A descriptive physician time study from 2016 found substantial EHR and desk work in the observed practices (C037), but it does not establish how much work is unnecessary in a particular modern system. Some work performed at a computer is essential clinical reasoning. Local studies must distinguish actual tasks, review and correction, interruptions, and work shifted to other staff.
+
+Observational scribe evidence in the project register illustrates this distinction: documentation time decreased while changes in visit counts were modest (C005). That can still be worthwhile if workers benefit or the quality of care improves. Do not define the outcome retrospectively to make a product look successful. Choose the intended benefit with the service and workforce beforehand.
+
+A synthetic capacity calculation makes the complementarity problem concrete. Suppose assessment and downstream care can each handle 100 appropriate episodes. Raising one stage to 160 leaves the capacity bound at 100. Raising both yields a bound of 160 if demand is sufficient. A small project that raises both by one has an immediate benefit, but an investment rule that selects it first can miss the much larger joint gain under a fixed budget. This is a mathematical example, not an estimate of hospital productivity.
+
+Even when unit cost falls, expenditure can rise if appropriate volume increases sufficiently. A provider with 100,000 episodes costing 100 abstract units each spends ten million variable units. A 20% lower unit cost and 25% higher volume leaves variable spending unchanged; additional integration costs would increase total spending. Such a result could be desirable if previously unmet needs are addressed. It could also be undesirable if volume consists of inappropriate care. Measure the distinction.
+
+**Decision:** require an investment case that separates task-time savings, actual capacity, cash flows, patient costs, downstream work, health benefit and distributional effects. Compare combinations under a common budget and monitor where the binding constraint moves.
+
+See [WP001](../../research/working-papers/001-investment-complementarity.md), [WP002](../../research/working-papers/002-cheaper-cognition.md) and the [financing toolkit](../../implementation/financing/README.md).
+
+## 5. Safety and capability should advance together
+
+The most important long-term question is whether advancing AI systems and verification methods will reduce the cost of establishing and maintaining safe clinical performance. An optimistic trajectory is plausible: better generators may make fewer material mistakes, better checkers may detect more of those that remain, and reliable action infrastructure may prevent or contain execution errors. A less favorable trajectory is also plausible in some tasks: persuasive errors, shared failure modes, longer sequences of actions and increasing reliance can offset gains.
+
+The evidence must evaluate the whole configuration. A monitor is useful when it detects the errors that matter and enables correction before harm. Agreement with the original output does not establish independent verification. A human reviewer may detect context errors that a model misses; a checker may identify omissions or inconsistencies that a busy clinician overlooks. Neither resource is perfect.
+
+A strategy of permanent review of every output should not be immune to evaluation. If an alternative architecture produces better outcomes with less routine duplication, appropriate evidence and authority should make it possible to adopt that architecture. But removal of review cannot be justified by benchmark performance alone. Assess accepted and deferred cases, actual response capacity, severe events, subgroup performance, correction, and episode-level failures. New clinical authority needs new evidence.
+
+The appropriate comparator is actual care, including errors, waiting and unavailable services, rather than an impossible zero-error baseline. This does not justify exposure to unvalidated clinical actions. It ensures that the potential cost of delaying a supported intervention is recognized alongside the cost of premature deployment.
+
+**Decision:** establish independent evaluation and assurance infrastructure. Make task-specific permission, version changes, monitoring, recovery and local authorization explicit. Set locally justified clinical criteria before reviewing candidate results. Do not set a national deadline by which a task must be autonomous.
+
+See [autonomy framework](../../governance/AUTONOMY.md), [assurance design](../../governance/assurance/README.md) and [autonomy transition](../../implementation/autonomy-transition/README.md).
+
+## 6. Redesign institutions and professional work
+
+A more capable cognitive layer could make different configurations of care feasible. Primary care can remain a longitudinal base while accessing distributed specialist expertise. Hospitals can concentrate physical and acute services and coordinate more reliably with community teams. Selected care can be provided closer to home where qualified staff, equipment, transport and escalation exist. These designs build on existing integrated-care, e-consultation and hospital-at-home research; they are not inventions of generative AI.
+
+Specialties will change at different rates. Image interpretation, specimen preparation, surgery, mental-health treatment, prescribing and coordination involve different evidence and constraints. Even inside radiology, acquisition, screening, diagnosis and recall are distinct. A national strategy should avoid a single automation ranking for professions or a mandated staffing reduction. A high-performing tool can create a new demand for physical services or specialist confirmation.
+
+The workforce opportunity is to allocate scarce human time to its highest-value uses. As more tasks earn delegation, roles may change substantially. New work in assurance, exception management, service design and evidence translation may also emerge. Measure work across physicians, nurses, allied professions, administrative staff, patients and caregivers. A reduction in one group's workload should not conceal an increase elsewhere.
+
+Education is a crucial part of the transition. Future professionals need clinical foundations, practical skill, independent reasoning, effective AI collaboration, evidence literacy, verification and team recovery. Test assisted performance and independent competence, including delayed retention and performance during outages. An AI-generated learning score does not confer clinical competence.
+
+**Decision:** develop workforce plans with professional and patient participation. Support transition and training rather than assume a fixed number of jobs disappears. Protect necessary physical services and viable human care.
+
+See [institutional design](../../implementation/institutions/README.md), [specialties](../../implementation/specialties/README.md) and [workforce](../../implementation/workforce/README.md).
+
+## 7. Infrastructure, procurement and national governance
+
+The useful life of healthcare integration infrastructure should exceed the useful life of an individual AI model. Procuring a separate closed application for every workflow makes model replacement, independent evaluation and cross-service coordination more difficult. Require portable data and configurations where feasible, defined interfaces, version identifiers, lawful access, monitoring and exit arrangements.
+
+A common evaluation package can potentially reduce duplicated effort. Suppose five institutions each need 40 units of identical assessment, a common package costs 40, shared coordination costs 100, and local adaptation costs ten per institution. Separate common work costs 200 units; shared work costs 190. The ten-unit saving is conditional on equal quality and fully reusable common evidence. With only partial transfer, the shared model can cost more. The source of benefit is actual reuse, not centralization in itself.
+
+Local authority remains local. A shared review of a model's technical performance cannot establish that a different population, workflow or receiving service is appropriate. Create portable evidence passports, local attachments and material-change records. Independently test shared assumptions to reduce common-mode risk.
+
+National leaders should measure time spent waiting for evidence, integration, financing, legal scope, staff and actual capacity. Where a step is duplicated without improving quality, redesign it. Where evidence is missing, fund the needed research. Where a patient pathway lacks receiving capacity, invest in that capacity. Do not classify all unfavorable decisions as bureaucracy.
+
+**Decision:** establish accountable national or regional enabling functions using existing institutions where feasible. Require modular procurement, independent evaluation access, transparent reasons for decisions and safe supplier transition. Do not create a new approval body merely to duplicate existing work.
+
+See [national programme](../../implementation/national-programme/README.md), [technical infrastructure](../../implementation/infrastructure/README.md) and [WP005](../../research/working-papers/005-evaluation-reuse.md).
+
+## 8. International adaptation and equity
+
+Healthcare systems differ in financing, institutional boundaries, workforce distribution, infrastructure, legal authority and service expectations. A useful blueprint has a universal core and locally adapted pathways. The core is patient benefit, evidence, accountable actions, reliable information, feasible resources, accessibility and learning. The actual intervention should reflect the local constraint.
+
+For Sweden, investigate region–municipality transitions, regional availability of expertise, access and waiting; do not assume one national purchasing decision applies uniformly across regions. In England, study pathway coordination, waiting lists and implementation across local services. In the United States, investigate administrative complexity, payer–provider incentives, financial protection and fragmented information. For Germany, Singapore, Japan, India and resource-constrained settings, the existing profiles give starting hypotheses about their different contexts. They are not rankings of national performance or finalized legal assessments.
+
+Equity must be part of the service design. If an intervention makes care more convenient for digital users but reduces reach among others, conditional success may rise while population completion falls. In a synthetic example, reaching 800 of 1,000 people and completing care for 75% of them gives 600 completed episodes. Reaching only 600 but completing care for 90% gives 540. The reached-case rate improved, but fewer eligible people received care.
+
+More capable AI may expand the reach of scarce expertise. This is an opportunity to study accessible language support, affordable validated diagnostic services and remote specialist collaboration. It is not a reason to require everyone to use an app or infer need from past expenditure. Measure nonusers, human alternatives, patient costs, missing outcomes and actual clinical results.
+
+**Decision:** require locally meaningful population denominators, distributional outcomes and accessible alternatives in funded programmes. Support shared learning across jurisdictions while assessing transferability before local deployment.
+
+See [international profiles](../../systems/README.md), [equity toolkit](../../implementation/equity/README.md) and [WP004](../../research/working-papers/004-access-and-denominators.md).
+
+## 9. A programme from the first budget to 2040
+
+The first 100 days should establish the institution's capacity to make better decisions. Nominate a small number of high-value service problems; establish the baseline, owners and comparators; agree evidence and integration requirements; fund evaluation and actual pathway capacity; review initial results and blockers. The programme need not deliver a high-risk clinical deployment within 100 days to succeed.
+
+During 2026–2028, the proposed priority is useful bounded implementation and durable foundations. During 2029–2032, the opportunity is greater delegation where supported, better interoperability and evidence sharing. During 2033–2036, service-level gains can be integrated into cross-provider pathways. During 2037–2040, the aspiration is adaptive, increasingly AI-native care with validated scopes and continuous learning.
+
+These are planning horizons, not predicted capability milestones. A fast trajectory could support much earlier redesign. An uneven trajectory may deliver very large administrative, imaging and coordination benefits while other tasks remain difficult. A constrained trajectory can still justify ordinary service improvements, validated tools and portable infrastructure. Do not tie the entire transformation to its most difficult clinical action.
+
+A synthetic transition model in the repository compares six trajectories. Its accelerated case combines reduced staff work with expanded downstream capacity. The conventional and uneven cases have the same downstream trajectory and can therefore deliver the same modeled throughput despite different cognitive capability. The model is not calibrated to a real service or national spending and does not include clinical outcomes or individual waiting times. Its purpose is to show which assumptions drive a possible result.
+
+**Decision:** use the [first-100-days plan](../../implementation/national-programme/FIRST_100_DAYS.md), [roadmap](../../implementation/ROADMAP.md) and [scorecard](../../implementation/transition/SCORECARD.md) as planning resources. Revisit priorities as observed evidence changes. Do not grant authorization by calendar or buy an irreversible technology commitment based on a speculative forecast.
+
+## 10. The learning healthcare system
+
+A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.
+
+The learning network should share task definitions, study protocols, appropriately authorized aggregates, synthetic fixtures, independently reviewed evidence, failure lessons and material changes. It need not share identifiable records. Review questions according to their importance and evidence velocity; maintain historical claims, negative findings and visible corrections.
+
+Measure time to decision-ready evidence, material extraction and citation errors, independent replication, actual implementation, patient benefit and the cost of the process. Do not measure only the number of generated reports or tool deployments.
+
+The public case for this transition is straightforward. Scientific progress should reach patients sooner, and healthcare workers should be supported by more powerful resources. The obligation of institutions is to organize that progress effectively and fairly. A credible strategy can be optimistic about how much intelligence will improve while being demanding about each particular decision.
+
+**Decision:** make the learning cycle a permanent funded function with independent methodological oversight and patient participation. Publish annual outcomes, negative findings and revisions. Use the three audience editions to communicate the same evidence at different levels of detail.
+
+## Implementation appendix
+
+| Immediate deliverable | Accountable function | Acceptance evidence |
+|---|---|---|
+| Baseline and priority portfolio | Service and programme leadership | Eligible denominator, outcome and resource definition |
+| Evidence and local applicability | Independent reviewer and local owner | Versioned record, comparator, uncertainty and gaps |
+| Technical workflow and continuity | Informatics and safety leads | Scope, acknowledgment, permissions and recovery |
+| Workforce and budget plan | Finance and workforce leads | Actual time allocation, costs, physical capacity |
+| Patient access and participation | Service governance | Tested alternatives and participation record |
+| Prospective evaluation | Independent evaluation network | Prespecified endpoints and balancing outcomes |
+| Decision and monitoring | Authorized local decision body | Reviewed scope, conditions, incidents and corrective actions |
+
+The [implementation library](../../implementation/national-programme/README.md) contains templates and detailed resources. The [research agenda](../../RESEARCH_AGENDA.md) documents unresolved questions. The [editorial claim map](../editorial/CLAIM_MAP.md) identifies important evidence and review gaps for this manuscript.

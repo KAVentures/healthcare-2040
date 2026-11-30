@@ -1,5 +1,7 @@
 # Healthcare professionals edition — initial working guide
 
+**[Read the complete first working manuscript → BOOK.md](BOOK.md)**. The original short brief below is retained as a quick introduction; the book is the primary continuous reading path. See the [editorial programme](../editorial/README.md) for review status.
+
 The future of healthcare need not mean spending less time with patients. It can mean spending less time copying information and searching through disconnected systems, and more time providing the care that needs you.
 
 ## A possible future clinic day

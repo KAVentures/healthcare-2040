@@ -1,0 +1,176 @@
+{
+  "version": "0.2-draft",
+  "as_of": "2026-11-30",
+  "status": "AI-assisted editorial draft; independent review pending",
+  "editions": {
+    "policymakers": "blueprint/policymakers/BOOK.md",
+    "healthcare-professionals": "blueprint/healthcare-professionals/BOOK.md",
+    "public": "blueprint/public/BOOK.md"
+  },
+  "themes": [
+    {
+      "id": "T01",
+      "title": "The opportunity and purpose",
+      "chapters": {
+        "policymakers": "1",
+        "healthcare-professionals": "1–2",
+        "public": "1–2"
+      },
+      "claims": [
+        "C046",
+        "C047"
+      ],
+      "qualification": "Universal coverage and hardship are distinct estimates; neither predicts beneficiaries of AI.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T02",
+      "title": "Capability and clinical evidence",
+      "chapters": {
+        "policymakers": "2",
+        "healthcare-professionals": "2–3",
+        "public": "2"
+      },
+      "claims": [
+        "C024",
+        "C029",
+        "C059",
+        "C013",
+        "C025",
+        "C026"
+      ],
+      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T03",
+      "title": "Full care pathway",
+      "chapters": {
+        "policymakers": "3",
+        "healthcare-professionals": "5",
+        "public": "3"
+      },
+      "claims": [
+        "C052"
+      ],
+      "qualification": "One hospital command-centre study; causal limits. Other examples are proposed mechanisms.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T04",
+      "title": "Economics and work",
+      "chapters": {
+        "policymakers": "4",
+        "healthcare-professionals": "1, 5, 9",
+        "public": "4, 8"
+      },
+      "claims": [
+        "C005",
+        "C037",
+        "C042",
+        "C043"
+      ],
+      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T05",
+      "title": "Safety and progressive delegation",
+      "chapters": {
+        "policymakers": "5",
+        "healthcare-professionals": "3–4, 7",
+        "public": "5"
+      },
+      "claims": [
+        "C008",
+        "C009",
+        "C014",
+        "C031"
+      ],
+      "qualification": "Benchmark and simulated evidence; no claim that safety will be solved by a date.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T06",
+      "title": "Institutions and education",
+      "chapters": {
+        "policymakers": "6",
+        "healthcare-professionals": "6, 8",
+        "public": "4"
+      },
+      "claims": [
+        "C051",
+        "C053",
+        "C054",
+        "C055",
+        "C056"
+      ],
+      "qualification": "Existing service-model and educational evidence; not proof of proposed AI integration.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T07",
+      "title": "Shared governance and evaluation",
+      "chapters": {
+        "policymakers": "7",
+        "healthcare-professionals": "9",
+        "public": "9"
+      },
+      "claims": [
+        "C028",
+        "C065",
+        "C066"
+      ],
+      "qualification": "Official guidance and survey, not intervention efficacy. Legal scope requires local review.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T08",
+      "title": "Equity and international adaptation",
+      "chapters": {
+        "policymakers": "8",
+        "healthcare-professionals": "5, 9",
+        "public": "6–7"
+      },
+      "claims": [
+        "C046",
+        "C047",
+        "C048",
+        "C049",
+        "C050"
+      ],
+      "qualification": "No universal fairness threshold; country proposals provisional.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T09",
+      "title": "Transition and scenarios",
+      "chapters": {
+        "policymakers": "9",
+        "healthcare-professionals": "10",
+        "public": "9"
+      },
+      "claims": [
+        "C004"
+      ],
+      "qualification": "Planning horizons and model scenarios, not forecasts or authorization.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T10",
+      "title": "Learning and accountability",
+      "chapters": {
+        "policymakers": "10",
+        "healthcare-professionals": "7–9",
+        "public": "10"
+      },
+      "claims": [
+        "C039",
+        "C040",
+        "C041"
+      ],
+      "qualification": "Guidance synthesis and methods; no evidence of an already validated integrated learning system.",
+      "review_status": "pending"
+    }
+  ]
+}

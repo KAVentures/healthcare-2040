@@ -32,3 +32,8 @@ Predefine conditions: material increase in severe harm, missed critical escalati
 Track capability and residual harm on fixed and refreshed tasks, after controls, alongside real clinical baselines. Technical progress can justify faster experiments and eventually less routine review where evidence supports it. Safety is a property of a deployed system, not simply the model. Compare constrained tool use, retrieval, independent monitors, selective escalation and ordinary human review in representative tests; check common-mode failure. No assumption that all failures disappear soon or that broad autonomy is inevitably unsafe forever.
 
 Regulatory and policy anchors: [WHO LMM guidance](https://www.who.int/publications/i/item/9789240084759), [FDA lifecycle draft guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing). Check current local legal requirements separately.
+
+
+## Editorial terminology clarification
+
+The A levels describe action scope, not the L-level organizational arrangements in the autonomy transition programme. See the [crosswalk](../blueprint/editorial/AUTONOMY_TERMINOLOGY.md). Neither scheme establishes risk, readiness or legal authorization.

@@ -37,3 +37,8 @@ These are qualitative scenario assumptions, not probabilities or policy targets.
 Create common task definitions, representative evaluations, authorized data interfaces, modular execution and monitoring, incident-learning mechanisms, workforce training, patient participation and adaptable procurement. Invest in physical and receiving resources when needed. The objective is to shorten the time between demonstrable capability and beneficial authorized service, without lowering the quality of evidence.
 
 See [delegation decision record](DELEGATION_RECORD.md), [oversight economics](OVERSIGHT_ECONOMICS.md), [multi-task episode research](EPISODE_COMPOSITION.md) and the [research prototype](../../research/simulations/delegation/README.md).
+
+
+## Editorial terminology clarification
+
+The L levels describe candidate workflow arrangements and do not map one-to-one to the governance A action-scope taxonomy. See the [crosswalk](../../blueprint/editorial/AUTONOMY_TERMINOLOGY.md). Use actual permissions and evidence, not a level number, to assess any task.

@@ -1,0 +1,26 @@
+# Cross-edition evidence map
+
+This map links major themes to the existing structured evidence ledger. A listed claim is a supporting anchor, not an assertion that every edition quotes it. Chapter numbers refer to the current BOOK.md manuscripts. See [claims](../../evidence/claims.json), [sources](../../evidence/SOURCES.md) and [evidence policy](../../EVIDENCE_POLICY.md).
+
+| Theme | Policymaker | Professional | Public | Claim anchors | Required qualification |
+|---|---|---|---|---|---|
+| T01: The opportunity and purpose | 1 | 1–2 | 1–2 | C046, C047 | Universal coverage and hardship are distinct estimates; neither predicts beneficiaries of AI. |
+| T02: Capability and clinical evidence | 2 | 2–3 | 2 | C024, C029, C059, C013, C025, C026 | Task, setting, comparator and endpoint differ; no generalized autonomy. |
+| T03: Full care pathway | 3 | 5 | 3 | C052 | One hospital command-centre study; causal limits. Other examples are proposed mechanisms. |
+| T04: Economics and work | 4 | 1, 5, 9 | 4, 8 | C005, C037, C042, C043 | Observation and theory; synthetic capacity and cost examples are not measured effects. |
+| T05: Safety and progressive delegation | 5 | 3–4, 7 | 5 | C008, C009, C014, C031 | Benchmark and simulated evidence; no claim that safety will be solved by a date. |
+| T06: Institutions and education | 6 | 6, 8 | 4 | C051, C053, C054, C055, C056 | Existing service-model and educational evidence; not proof of proposed AI integration. |
+| T07: Shared governance and evaluation | 7 | 9 | 9 | C028, C065, C066 | Official guidance and survey, not intervention efficacy. Legal scope requires local review. |
+| T08: Equity and international adaptation | 8 | 5, 9 | 6–7 | C046, C047, C048, C049, C050 | No universal fairness threshold; country proposals provisional. |
+| T09: Transition and scenarios | 9 | 10 | 9 | C004 | Planning horizons and model scenarios, not forecasts or authorization. |
+| T10: Learning and accountability | 10 | 7–9 | 10 | C039, C040, C041 | Guidance synthesis and methods; no evidence of an already validated integrated learning system. |
+
+## Limited recheck on 30 November 2026
+
+The indexed primary ACCESS trial abstract (E107; https://pubmed.ncbi.nlm.nih.gov/38212308/) confirms the randomized group sizes and reported screening completion. The WHO 2025 UHC online summary (E155; https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025) confirms the headline figures and distinct reference years. The published Goh diagnostic reasoning trial record (https://pubmed.ncbi.nlm.nih.gov/39466245/) supports the distinction between performance of the model alone and impact of offering physicians LLM access. The Stringer gestational-age study record (https://pubmed.ncbi.nlm.nih.gov/39088200/) was identified again. This is targeted rechecking of selected anchors, not full-text appraisal of the ledger or independent validation.
+
+## Outstanding review
+
+All material empirical claims require appropriate source-level and independent review before a final publication. Check duplicate reports, article versions, conflicts, exact denominators, confidence intervals, endpoints, country policy dates and whether legal statements remain current. Verify the bibliography rather than treat discovery records as established evidence. The current books omit many numerical findings that require further appraisal. The public edition uses the phrase not fully covered to avoid implying that billions of people receive no health services at all.
+
+The remaining detailed research files are not automatically reconciled by this map. Use the [review gates](REVIEW_GATES.md) and record corrections in the ledger and affected editions.

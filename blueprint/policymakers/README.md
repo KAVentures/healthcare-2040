@@ -1,5 +1,7 @@
 # Policymaker edition — initial working brief
 
+**[Read the complete first working manuscript → BOOK.md](BOOK.md)**. The original short brief below is retained as a quick introduction; the book is the primary continuous reading path. See the [editorial programme](../editorial/README.md) for review status.
+
 ## A strategy for better healthcare
 
 A country need not wait for artificial general intelligence to improve healthcare, nor should it build a strategy around the capabilities of a single model generation. The opportunity is to make information, expertise and coordination more available while redesigning capacity, incentives and accountability.

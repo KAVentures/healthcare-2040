@@ -1,0 +1,31 @@
+# Editorial programme: one evidence base, three books
+
+Version 0.2-draft, 30 November 2026. AI-assisted consolidation, not independent review. This directory establishes a publication workflow around three continuous manuscripts:
+
+- [Policymaker blueprint](../policymakers/BOOK.md)
+- [Healthcare professionals guide](../healthcare-professionals/BOOK.md)
+- [Public edition](../public/BOOK.md)
+
+These manuscripts synthesize existing evidence and research rather than replace the detailed technical chapters. The original briefs, evidence reviews, protocols, mathematical working notes, implementation templates and country profiles are preserved.
+
+## Editorial invariants
+
+The three editions share the same empirical claims, uncertainty and distinction between proposals and findings. An accessible explanation must not turn a task result into a clinical outcome, an association into a causal effect, or a scenario into a forecast. A professional edition may offer workflow evaluation examples, not unapproved patient treatment instructions. A policymaker edition must distinguish national policy proposals from existing law and authority.
+
+The project favors rapid realization of benefits. It should test ambitious designs and not assume current capability is permanent. It should also describe adverse evidence, opportunity costs, uncertainty, patient choice and practical alternatives. No requirement to write a favorable conclusion for every intervention.
+
+## Publication process
+
+1. Decide the central audience question and identify affected claim IDs.
+2. Check original sources and exact outcomes; record the retrieval level and limitations.
+3. Independently appraise important evidence and resolve or record disagreement.
+4. Update the shared claim and recommendation records before changing audience-facing conclusions.
+5. Update all affected chapters and their uncertainty language; preserve corrections and previous versions.
+6. Review for audience clarity, factual consistency, accessibility, legal scope, conflicts and provenance.
+7. Publish the dated manuscript and record outstanding issues. Editorial publication is not clinical approval.
+
+## Release status
+
+0.2-draft is a coherent first manuscript set for internal review and iteration. It is not a finished book, a peer-reviewed publication or an externally endorsed guide. The detailed source register includes multiple reports of the same study and candidate discoveries; the count is not a count of independent studies. The mathematical prototypes are uncalibrated unless separately documented.
+
+See [claim map](CLAIM_MAP.md), [editorial review gates](REVIEW_GATES.md), [chapter registry](chapter-registry.json) and [autonomy terminology](AUTONOMY_TERMINOLOGY.md).

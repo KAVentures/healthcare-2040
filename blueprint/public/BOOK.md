@@ -1,0 +1,114 @@
+# Healthcare 2040
+## Better healthcare for everyone in the age of artificial intelligence
+
+**Working public manuscript, 30 November 2026 | Editorial version 0.2-draft**
+
+This is a vision of what healthcare could become, based on a developing research project. It is not a promise of future services or advice about your own health. The same evidence supports the editions for healthcare professionals and policymakers. Independent scientific review is still needed.
+
+## 1. Imagine a better healthcare experience
+
+Imagine being able to explain your situation once rather than repeating the same information at several appointments. Imagine knowing who is responsible for a test result, whether a referral has been received and what happens next. Imagine a healthcare worker having more time to listen because less of the appointment is spent typing and looking for records.
+
+In some places, people struggle to obtain even basic services. In others, people have access to a healthcare system but spend months waiting for a particular kind of care. Technology cannot solve every problem, but it could change some of the reasons people wait or miss out on help.
+
+Artificial intelligence is becoming better at working with information. It can help organize records, search research, recognize some patterns and prepare explanations. In particular healthcare tasks, systems have already been studied that perform work once requiring a specialized reader or interpreter. Future improvements could make useful medical knowledge much easier to access.
+
+The important question is not how many computers healthcare uses. It is whether people receive appropriate care more easily, experience less hardship, and are treated with dignity. This is the future Healthcare 2040 wants to help build.
+
+## 2. What is changing already?
+
+One example comes from a study of eye examinations for young people with diabetes. In that study, an AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people assigned to that service completed the exam, compared with about 22% of the 83 offered the usual referral and education. This is a remarkable difference in access in one study. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029).
+
+The lesson is bigger than eye screening. If a useful service can be delivered where people already go for healthcare, fewer separate journeys and appointments may be necessary. That may be particularly important where expertise is difficult to reach.
+
+Other researchers have studied AI-assisted ultrasound measurements using less specialized equipment and novice operators. Some of these defined measurement tasks have shown promising accuracy. It does not mean a machine can perform every part of pregnancy care, or that a complete examination should be replaced. It shows why better information technology may sometimes help bring a specific service closer to people.
+
+There is also research into AI support for healthcare workers' reasoning, documentation and communication. Results vary. Some tools help; some do not improve the outcome being studied. Some new systems make errors. The future should be shaped by evidence about which arrangements actually work, not by whether a product sounds impressive.
+
+## 3. Why better information can change healthcare
+
+A lot of healthcare work involves information. Professionals need to understand a patient's history, decide what information is missing, interpret findings, read current research, communicate and follow up. A more capable computer can potentially help with many of these activities.
+
+That does not make physical care less important. A patient may need an examination, an operation, a medicine, a nurse, a hospital bed or someone who can provide support at home. If these services are unavailable, even an excellent answer on a screen may be of little help.
+
+Imagine a patient needing a scan. If the scan can be interpreted faster, that is useful. But if there is no available appointment for the next test or treatment, the patient's overall wait may not improve. The best solution might require both new technology and more capacity in the receiving service.
+
+Healthcare 2040 therefore looks at whole journeys rather than individual applications. When we say a service should be more efficient, we mean that people should receive appropriate care with less unnecessary effort and delay. We do not mean that a message has been sent faster while the patient's problem remains unresolved.
+
+## 4. What happens to healthcare workers?
+
+Many people worry that technology will reduce the human side of healthcare. That is a possible consequence of poorly designed systems, but it is not the goal of this project. A better design would use increasingly capable intelligence to make more appropriate human care possible where it matters.
+
+A healthcare worker might spend less time copying information and searching through systems. A local clinician might be able to consult relevant expertise more easily. A patient might be able to receive a carefully tested routine service closer to home. Professionals could have more time for complex problems, physical care, difficult conversations and decisions that require understanding the whole person.
+
+The future mix of work may change substantially as tools improve. Nobody can reliably predict the exact number of healthcare jobs or appointments from a test of a computer's medical knowledge. Some services may need different skills, and new work may appear in checking systems and managing exceptions.
+
+It is important that healthcare workers help design and evaluate changes, rather than simply receive another complicated interface. Patients and staff should be able to report where a technology is not helping. A service that saves time by shifting hidden work onto families or other staff may not be a real improvement.
+
+## 5. Could AI become safe enough to do more?
+
+AI systems can make mistakes, just as people and organizations can make mistakes. The objective is to build services that perform better in real life and are able to find and correct errors.
+
+A more capable system may make fewer mistakes and be better at recognizing uncertainty. Other tools may help check information and detect errors. When a system cannot handle a situation, it should be able to involve the appropriate person or service. These are important possibilities researchers are investigating.
+
+No system should be given responsibility for an important clinical action merely because it is new or sounds confident. It should be evaluated for the actual task, including what happens when information is missing, when something changes or when an error occurs. A person should be able to obtain appropriate help when needed.
+
+There is also a risk in refusing to use a demonstrably helpful technology indefinitely. People may remain without care that could have been available. The project argues for finding ways to evaluate improvements more quickly and reliably, not for ignoring uncertainty or waiting for an imaginary perfect system.
+
+We do not know exactly how quickly every aspect of safety will improve. Different tasks may become suitable for greater responsibility at different times. The goal is to use progress as soon as evidence supports it.
+
+## 6. Make useful expertise available to more people
+
+According to the WHO and World Bank's 2025 global monitoring report, an estimated 4.6 billion people lacked full coverage for essential services in 2023, and 2.1 billion experienced financial hardship from health spending in 2022. These are separate figures; they do not mean all these people could be helped by a chatbot ([WHO report](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025), C046–C047).
+
+More widely available medical intelligence could help local healthcare workers reach useful expertise, assist with communication or make certain validated tests more accessible. This possibility is particularly exciting because it is not limited to people living near a major medical centre.
+
+But there are many ways people can be excluded. They may lack reliable internet, need an interpreter or accessible format, be unable to pay for a treatment, or live too far from a service. A digital service that only works for people who can already reach care may leave others further behind.
+
+A better system should offer routes that work for people with different needs. It should measure who is actually getting care, including people who never use an app. It should make sure a useful test or recommendation can lead to the next appropriate service. Access to information is valuable, but access to treatment and support matters too.
+
+## 7. What should patients be able to expect?
+
+The project proposes that people should be able to understand the important ways technology is involved in their care, know who is responsible for important next steps, and obtain appropriate assistance when something goes wrong. Specific legal rights and requirements vary between countries.
+
+Personal information should be protected and used only appropriately. A person should not have to accept an unnecessary digital barrier to receive appropriate care. Services should be accessible to people with different languages, disabilities, levels of digital experience and preferences.
+
+If a new system makes an important error, patients should have a practical route to report it or correct inaccurate information. Urgent clinical concerns require the appropriate healthcare route, not a generic software feedback form.
+
+Patients should also have a voice in deciding what outcomes matter. Some people may prefer a particular kind of remote service; others may value a familiar clinician or an in-person visit. A good system should learn from these differences. It should not presume that a single way of receiving care is right for everyone.
+
+## 8. Will healthcare become cheaper?
+
+Better technology may reduce the resources required for some tasks. That could make it possible to help more people, improve care or reduce costs. But the total amount spent on healthcare does not automatically fall.
+
+Imagine that a service can provide a useful examination for less money. People who previously could not obtain the examination may now be able to do so. The total spending could stay the same or rise because more people receive care. If that care helps them, it may be a worthwhile use of resources.
+
+The opposite is also possible. A technology might produce more tests or recommendations without improving health, or require expensive extra checking. That is why the project looks at patient outcomes and actual costs, not just the price of a computer or the number of tasks it performs.
+
+Governments should make sure that the benefits of useful innovations reach patients and are not absorbed entirely by administrative costs or inaccessible services. They should compare new designs with ordinary ways of improving healthcare, such as better staffing, coordination or transport.
+
+## 9. How we could get there
+
+A future with better healthcare will not arrive everywhere at once. The project proposes a series of steps.
+
+First, make today's healthcare easier to improve: measure where people have problems accessing care, connect information appropriately, evaluate tools, and establish clear responsibility. Use technologies that already have suitable evidence for the intended service.
+
+Second, as researchers establish which additional tasks can be performed reliably, redesign services to use those capabilities. Make sure patients who need further assessment can reach it and healthcare workers are trained for the changes.
+
+Third, improve the connections between hospitals, local care teams, specialists and community services. Help people move through the system without losing information or responsibility for follow-up.
+
+Finally, make continuous improvement part of ordinary healthcare. A useful discovery should be able to reach patients more quickly, and a failure should lead to learning and correction.
+
+The project uses 2040 as a planning horizon, not a deadline or guarantee. If technology and evidence improve quickly, some changes may happen much earlier. If a service has not been shown to help, it should not be introduced simply to meet a target.
+
+## 10. How will we know whether the future is better?
+
+Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.
+
+Better medical knowledge and more capable AI are reasons to be hopeful. They may allow healthcare to offer services in ways that were not possible before. It is the responsibility of researchers, governments and healthcare organizations to show how those possibilities can become real improvements.
+
+The purpose of technology should be to strengthen the human purpose of healthcare: to relieve suffering, improve health, support people and treat them with dignity. That is the future worth building.
+
+## Learn more
+
+The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

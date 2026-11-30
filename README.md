@@ -10,6 +10,18 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Read the blueprint
 
+Start with the three continuous first-draft manuscripts, then use the detailed research and implementation library below.
+
+| Audience | Working manuscript |
+|---|---|
+| Policymakers and health-system leaders | [Healthcare 2040: policy blueprint](blueprint/policymakers/BOOK.md) |
+| Healthcare professionals | [Healthcare 2040: professional guide](blueprint/healthcare-professionals/BOOK.md) |
+| Public | [Healthcare 2040: better healthcare for everyone](blueprint/public/BOOK.md) |
+
+[Editorial programme and claim map](blueprint/editorial/README.md) · [Review gates](blueprint/editorial/REVIEW_GATES.md). These are drafts, not independently reviewed final books.
+
+### Research and implementation library
+
 - [Vision and principles](VISION.md)
 - [Healthcare 2040 end-state](blueprint/shared-foundation/healthcare-2040-end-state.md)
 - [Backcasting and transition programme](implementation/transition/README.md)
@@ -88,7 +100,7 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Status
 
-Version 0.1.13 research foundation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
+Version 0.2-draft editorial consolidation, 30 November 2026. All editions are preliminary, not clinical or regulatory guidance, and not an endorsed national strategy. The initial bibliography is a targeted discovery set, not a systematic review. Recommendations require independent verification and local evaluation before deployment. No real patient records belong in this public repository.
 
 This project welcomes criticism, negative results, replication and perspectives from patients and healthcare workers. It is not committed to AI adoption for its own sake: non-AI improvements and combined interventions are legitimate outcomes. Equally, current limitations should not be assumed permanent.
 

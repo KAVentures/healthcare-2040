@@ -1,0 +1,131 @@
+# Healthcare 2040
+## A guide for physicians, nurses and healthcare professionals
+
+**Working manuscript, 30 November 2026 | Editorial version 0.2-draft**
+
+This is an independent, AI-assisted design and research guide, not a clinical guideline, medical advice, workforce forecast or authorization to change practice. Its evidence is shared with the policymaker and public editions. Specific clinical tools and workflows require appropriate local evaluation, authority and training.
+
+## 1. A better day at work
+
+Imagine beginning a clinical shift with the relevant records already assembled, source-linked and organized. Missing or contradictory information is visible instead of hidden in a fluent summary. During an encounter, the approved system helps prepare documentation while you concentrate on the patient. Afterward, the outstanding decisions, referrals and tests have clear owners. At the end of the shift, a colleague can see what has actually been completed and what still needs attention.
+
+This is a design target. It is not a description of a currently validated integrated service. Each component may work differently, and the complete pathway needs evaluation. The point is to reduce avoidable work rather than simply replace one series of clicks with another.
+
+For many healthcare workers, a tool that saves time may be valuable even if the number of visits does not increase. It may make it easier to finish work during paid hours, spend time with a patient, teach a junior colleague or recover from a busy shift. The organization should decide what it intends to achieve with the time and measure whether that benefit occurs. Do not assume a staffing reduction is the only meaningful result.
+
+Start by asking what gets in the way of good care in your service. Is it repeated data entry, a poor interface, lack of available beds, unowned results, insufficient interpreter access, or something else? A useful AI proposal should address the real problem. Sometimes the answer is not AI at all.
+
+## 2. What AI is already showing us
+
+The technology is developing across several different classes. Some systems identify a particular feature in an image. Some prepare information from authorized records. Others retrieve evidence and offer reasoning assistance. Increasingly capable models may combine these functions. A device, a general-purpose chatbot and an integrated clinical workflow are not interchangeable.
+
+A good illustration is diabetic eye screening. In a randomized study at a pediatric diabetes centre, point-of-care autonomous testing greatly increased completion compared with conventional referral and education (C029; [trial](https://pubmed.ncbi.nlm.nih.gov/38212308/)). It did not establish the long-term vision benefit or validate all screening systems. It shows why the organization of a service can matter as much as the detector itself.
+
+A diagnostic-vignette randomized study involving physicians found that access to an LLM did not significantly improve their scores, even though the LLM alone performed better than both physician groups on the study tasks (C013). Other controlled studies report beneficial reasoning assistance. The combination of clinician and AI should not be assumed automatically better than either alone. Workflow, access to information, anchoring and verification all matter.
+
+The important clinical question is not whether AI is good or bad in general. It is what a particular configuration can accomplish with the actual information, patients and professional resources available. Technical progress is a reason to test newer and more ambitious designs, not permission to change clinical actions without evidence.
+
+Read evidence with the endpoint in mind. A correct answer to a simulated case is not a completed treatment pathway. A diagnostic accuracy study is not a mortality trial. A short-term symptom improvement is not proof of durable benefit. A study showing no statistically significant difference is not necessarily an equivalence study. These distinctions apply equally to favorable and unfavorable research.
+
+## 3. Work effectively with a capable assistant
+
+A capable clinical assistant may help organize information, retrieve evidence, consider alternative explanations and prepare a structured draft. It may also produce persuasive unsupported details, omit a relevant fact or misunderstand the clinical setting. The correct way to use it depends on the approved workflow, not on generic confidence in or distrust of AI.
+
+For an authorized support task, identify the question and relevant context. Understand what information the system can actually see. A source-linked claim should still be applicable to the patient and decision. The system should make limitations and unavailable information visible. Follow local review requirements, and retain responsibility for actions assigned to you.
+
+When evaluating a reasoning tool, compare different interaction designs. Independent initial assessment may reduce anchoring in some cases. An AI-first draft may be more efficient in others. A second checker may help identify omissions if it can access the underlying information. Whether these architectures improve decisions is an empirical question.
+
+A clinician's review is not inherently independent if the system has already framed the problem, nor is a second model inherently independent because it comes from a different provider. Look at actual conditional error detection and correction. Review should be designed to catch the important mistakes, not just verify that the answer reads well.
+
+Keep practical habits that support safe care: distinguish recorded facts from generated interpretations, check patient identity and timing, recognize missing data, use current applicable evidence, and do not confuse a proposed action with an executed one. If a tool does not have appropriate access or authorization, do not provide it with protected information or use it to bypass the clinical process.
+
+## 4. What greater delegation could mean
+
+The ultimate opportunity is not limited to drafting. As capability and assurance improve, some defined tasks may become suitable for more extensive delegation. A service might no longer require a professional to manually duplicate every routine action if a validated alternative produces better outcomes. This should be evaluated rather than assumed.
+
+There are several distinct forms of work: retrieval, suggestion, action preparation for approval, bounded execution, and management of a multi-step pathway. The consequences of each depend on the task. An appointment reminder and a treatment decision cannot be treated identically. A capable model may be permitted to execute one task and only prepare information for another.
+
+A local delegation decision should identify the exact population and action, what is excluded, the evidence and model version, the responsible service, how uncertainty is managed, where exceptions go, and what happens if the system fails. A model's self-reported confidence is not enough. An exception must reach a person or service that can actually help.
+
+Evaluate the workload of the whole system. Review-all designs can be expensive in professional time. Selective review can reduce that burden but may concentrate difficult cases in the remaining queue. If there are insufficient staff to assess exceptions promptly, accepted-case accuracy may look excellent while patients in the deferred branch suffer. Both branches matter.
+
+Clinical authority should change only through appropriate institutional and legal processes. Do not assume a general model upgrade changes your role or permitted workflow. Conversely, do not assume that today's manual process is the only possible safe design forever. Help your service investigate alternatives with independent evidence.
+
+## 5. The patient journey is your unit of improvement
+
+A patient may move through several teams during a single illness. Even excellent work at one stage can be undermined by an unavailable next service. A useful intervention must be evaluated where its outputs go.
+
+In emergency care, faster documentation or assessment may help a clinician, but if patients cannot move to staffed inpatient beds, throughput may change little. On a ward, a draft discharge summary may reduce work, but the patient still needs the required clinical assessment, appropriate medication information, an available receiving service and reliable follow-up. In primary care, a faster referral process may create additional specialist workload.
+
+Ask whether the new workflow changes the endpoint patients care about. Track appropriate completed care, actual time to the next service, corrections, unresolved exceptions and workload across all affected roles. Include patients who cannot use a digital interface or whose cases are deferred.
+
+Do not confuse administrative state with clinical state. A message sent is not an acknowledged handoff. A result received is not necessarily a result interpreted. A referral accepted is not a procedure completed. An alert is not a response. These distinctions should be built into the software and the working agreements.
+
+The best improvements may involve several changes together. An assistant that prepares specialist requests could be paired with a better consultation agreement and protected specialist capacity. A scheduling tool may work better when cancellation causes and physical resources are addressed. Your practical knowledge of the pathway is essential to identifying these dependencies.
+
+## 6. Your specialty may change differently from another
+
+The project proposes task-specific plans for twelve clinical disciplines. A radiologist, surgeon, psychiatrist and community nurse work with different types of information, physical demands and clinical responsibilities. The same model capability can therefore produce different benefits and risks.
+
+In imaging and pathology, the relevant questions include acquisition and specimen quality, independent interpretation, discordance and follow-up. A lower reading workload may be valuable even if the total pathway requires more confirmation. Evaluate both.
+
+In cardiology, emergency care and intensive care, a signal has value only if an appropriate clinical response occurs in time. Additional alarms may increase burden. Test actual receiving capacity and outcomes, not simply detection scores.
+
+In mental healthcare, accessible support may be useful for selected patients, but the therapeutic relationship, complexity, crisis pathways and choice require careful attention. In obstetrics and pediatrics, specific populations, measurements, developmental factors and appropriate physical assessment matter. In surgery and rehabilitation, practical skills and equipment remain central. In pharmacy, correct identity, units, medication status, discrepancies and action authority are crucial.
+
+These are illustrations of work design, not clinical protocols. A validated narrow task should not be generalized to an entire specialty. Nor should a useful narrow task be prevented from progressing solely because unrelated high-consequence tasks remain difficult.
+
+Explore the [specialty portfolio](../../implementation/specialties/README.md) and discuss which candidate designs address actual patient and staff needs in your own service.
+
+## 7. Make safety useful rather than burdensome
+
+Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.
+
+When something goes wrong, investigate the whole system. Was the wrong patient context supplied? Did the model omit a finding? Was the reviewer rushed? Was a receiving team unavailable? Did the interface make a draft look final? Did a retry duplicate an action? Fixing the last visible error may not fix its cause.
+
+Report recurring failures and near misses in established local systems. Record what the system was doing and its version where appropriate. Do not put protected patient information into public research repositories. A service should learn from corrections and update its tests, permissions, training or workflow when needed.
+
+More sophisticated models may become better at checking their work, identifying uncertainty and detecting errors. Test these improvements on realistic cases. An automated checker may be useful in combination with deterministic rules and professional judgment; it must not be assumed reliable just because it has an impressive general score. Different models may make the same mistake when they receive the same incomplete record.
+
+The goal is not to eliminate professional judgment. It is to make review effective and proportionate. Independent monitoring, available escalation, clear permissions and reliable recovery can support more appropriate delegation when evidence warrants it. When a system fails materially, the service should be able to restrict it and continue providing care.
+
+## 8. Learn and maintain independent competence
+
+AI can potentially provide personalized explanations, practice cases, feedback and help finding research. It may make learning more available throughout a career. But an assisted learning score is not independent clinical competence, and immediate performance is not durable retention.
+
+The project proposes an educational design that includes ordinary clinical foundations, source appraisal, model literacy, independent and assisted reasoning, verification, teamwork, practical skills and system failure exercises. Learners should practice recognizing why a recommendation is incorrect or inappropriate, not just obtaining an answer.
+
+Use synthetic cases and approved educational tools rather than putting patient information into an unapproved system. Compare your reasoning with a verified reference. Notice whether assistance changes your learning process, including whether you can explain a decision without the tool afterward. In formal assessment, independent review and professional competency standards remain necessary.
+
+Workplaces need training for their actual systems: what information they see, what actions are permitted, how exceptions are received and how to continue during an outage. A generic AI course cannot establish competence in a particular clinical workflow. As models and interfaces change, review affected training and evidence.
+
+## 9. Participate in redesign
+
+Healthcare workers should not be passive recipients of technology. You know where unnecessary work, incomplete information, inconvenient processes and patient access barriers appear. A useful implementation programme should involve all affected roles, including those who receive work from your team.
+
+A practical starting exercise is to follow one care episode from first contact to resolution. Record who performs each task, what information is needed, how long work and waiting take, what often fails, and who owns recovery. Use lawful and appropriate observation; do not collect unnecessary patient information. Identify a meaningful outcome and a feasible alternative.
+
+When a new tool is proposed, ask the implementation lead for the intended use and exclusions, source of evidence, local validation plan, actual comparator, privacy and permissions, workflow ownership, patient information, escalation, monitoring and fallback. Ask how time saved will be allocated and how the work of other professions is measured.
+
+If a pilot fails to produce its intended benefit, report it. An unsuccessful tool is not necessarily evidence that AI in general is useless; it may reveal a constraint, implementation problem or inappropriate task. Likewise, a successful pilot is not authorization for every other application. Both positive and negative outcomes are useful to the next iteration.
+
+## 10. What to hope for by 2040
+
+By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.
+
+The exact mix of work cannot be predicted from today's benchmarks. Some tasks may change quickly; others may retain important human and physical requirements. Education, staffing and governance should remain adaptable. A mature system should measure actual health, access, workforce experience and dignity, not only the proportion of tasks performed by machines.
+
+A humane healthcare system should give patients appropriate attention and reliable care. AI could help make this easier. Your role in designing, evaluating and improving the system is part of how that future becomes achievable.
+
+## Practical implementation companion
+
+| When considering a new workflow | Useful record |
+|---|---|
+| What problem does it solve? | Baseline, intended outcome, ordinary alternative |
+| What can it do? | Exact task, version, scope and permissions |
+| What is the evidence? | Comparator, endpoint, limitations and independent review |
+| Who acts when it fails? | Owner, response capacity, escalation and fallback |
+| Who benefits or loses? | Patient access, workload by role, costs and outcomes |
+| How can it improve? | Incident, correction, version and review record |
+
+Read the [workforce toolkit](../../implementation/workforce/README.md), [clinical intervention cards](../../interventions/clinical/README.md), [specialty plans](../../implementation/specialties/README.md) and [education design](../../implementation/institutions/education.md). These are working research materials, not local clinical instructions. See the [editorial claim map](../editorial/CLAIM_MAP.md) for shared evidence and outstanding review.
