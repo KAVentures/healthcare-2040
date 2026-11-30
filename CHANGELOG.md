@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — learning-cycle acceleration — 2026-11-30
+
+Added E307–E309, C134–C138, learning-cycle evidence update, four operational modules, comparative protocol, H50–H51 and WP021 with 288 synthetic sensitivity scenarios. Updated all three manuscripts, claim registry and review assignments. Indexed source discovery with publisher access failures; independent appraisal, empirical evaluation and Python execution pending.
+
 ## Research increment 0.3-draft.7 — 2026-11-30
 
 Added E302–E306, C128–C133, longitudinal prevention review, four implementation documents, WP020, H48–H49, comparative protocol and a synthetic closed-cohort model with 70 annual records and 144 sensitivity combinations. Expanded all three manuscripts, source register, claim map and review assignments. JavaScript arithmetic executed; independent appraisal, Python testing and empirical calibration pending. No clinical guidance or outcome prediction.

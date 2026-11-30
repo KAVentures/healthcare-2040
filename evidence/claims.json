@@ -2154,6 +2154,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not pooled treatment effect, probability of future success, or exclusively patient-outcome trials. Overlap with other reviews possible."
+    },
+    {
+      "id": "C134",
+      "type": "observation",
+      "text": "An October 2026 living rapid review of biomedical evidence synthesis tools reported poor median recall (17%) for search automation, while tools identifying randomized trials had median recall 98% and precision 92%.",
+      "sources": [
+        "E307"
+      ],
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "setting": "Heterogeneous evidence synthesis tool evaluations, literature searched through October 2025",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Study retrieval and design identification",
+      "design": "evidence synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Task medians are from different evaluations; no common denominator or current frontier estimate. Direct publisher HTML blocked; indexed abstract only."
+    },
+    {
+      "id": "C135",
+      "type": "observation",
+      "text": "The same review reported median agreement with human reviewers of 71% for tools assessing risk of bias using Cochrane RoB version 1.",
+      "sources": [
+        "E307"
+      ],
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "setting": "Evidence synthesis tool evaluations",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Risk-of-bias assessment agreement",
+      "design": "evidence synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Agreement is not correctness or clinical benefit; other bias tools performed less well. Same review as C134."
+    },
+    {
+      "id": "C136",
+      "type": "observation",
+      "text": "The 2025 Cochrane audit-and-feedback review included 292 studies with 678 arms and reported a mean absolute increase in desired practice of 6.2 percentage points (95% CI 4.1–8.2; review-rated moderate certainty).",
+      "sources": [
+        "E242"
+      ],
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "setting": "Audit and feedback in heterogeneous professional practice settings",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Desired professional practice",
+      "design": "evidence synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not AI-specific, not a patient health outcome, and variable effects across studies; review-rated certainty not independent project appraisal."
+    },
+    {
+      "id": "C137",
+      "type": "observation",
+      "text": "A recent implementation-focused learning-health-system review synthesized guidance into six pillars and ten steps for implementation, scale-up and sustainment.",
+      "sources": [
+        "E308"
+      ],
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "setting": "Learning health system guidance",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Framework synthesis",
+      "design": "evidence synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed publisher record; no measured effect of following the framework."
+    },
+    {
+      "id": "C138",
+      "type": "observation",
+      "text": "A proposed pragmatic clinical trial prioritization framework considers importance and timeliness, institutional feasibility, and willingness to act on findings.",
+      "sources": [
+        "E309"
+      ],
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "setting": "Health system pragmatic trial participation",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Proposed decision criteria",
+      "design": "methodological framework",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Conceptual framework, not tested effectiveness or trial authorization."
     }
   ]
 }

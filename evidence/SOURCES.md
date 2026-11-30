@@ -1526,3 +1526,20 @@ Indexed publisher results text; 171 analyzed, feasibility study, exploratory cli
 Kunz et al. Artificial intelligence in cardiovascular medicine: systematic review of randomized controlled trials. Eur Heart J Digit Health. 2026;7:ztag164. https://pubmed.ncbi.nlm.nih.gov/42985432/
 
 Opened primary abstract; search through 10 April 2026, 25 trials. Count of favorable trials is not a pooled efficacy estimate; check overlap with earlier registered reviews.
+
+## Learning-cycle acceleration — 2026-11-30
+
+## E307
+Artificial intelligence tools for evidence synthesis in the biomedical field: A living rapid review and evidence map. Research Synthesis Methods, 8 October 2026. https://pubmed.ncbi.nlm.nih.gov/42847473/
+
+Indexed primary abstract and publisher abstract; direct HTML retrieval failed. Literature searched January 2021–October 2025, supplemented by hand searching. Task-specific medians across heterogeneous evaluations, not comparable performance of a single system.
+
+## E308
+Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implementation Science (2026). https://doi.org/10.1186/s13012-025-01482-z
+
+Indexed publisher record. Consolidates implementation guidance into six pillars and ten steps; full retrieval blocked. Methodological prior art, not a clinical AI efficacy estimate. Locator already registered; same underlying source.
+
+## E309
+A framework for health systems to assess and prioritize participation in pragmatic clinical trials. Learning Health Systems (2025). https://doi.org/10.1002/lrh2.70016
+
+Indexed publisher abstract. Proposed framework addresses importance, feasibility and willingness to act on results, not measured effects of the framework.

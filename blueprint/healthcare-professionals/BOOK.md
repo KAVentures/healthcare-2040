@@ -235,6 +235,14 @@ Healthcare workforce forecasts describe expected needs under particular assumpti
 
 Do not treat a decrease in projected work per episode as an instruction to cut staffing. Actual demand and available receiving services matter. If people previously unable to access care obtain it, a more productive service may still need more staff. Ask your organization to measure the work that changes, independent competence, patient outcomes and paid time, rather than infer a workforce target from a model score.
 
+### A clinical workplace that learns more reliably
+
+Imagine a service that can tell you when important evidence relevant to your work has changed, why it matters, and whether your own clinical pathway has actually been reviewed. You should not need to personally read every publication, and you should not have to trust a generated summary with no source or uncertainty.
+
+An AI assistant could prepare comparisons, trace evidence and identify relevant disagreements. It must also be evaluated for missing studies and incorrect interpretation. An evidence alert is not a new clinical instruction. Your organization should explain which decisions have changed, who reviewed them, what scope is affected and what resources or training are available.
+
+Clinical research could become easier to embed in ordinary services when appropriate approvals, patient participation, meaningful outcomes and independent assessment are in place. A negative study is useful if it avoids an ineffective service. A positive study is useful when its findings reach patients. Both require more than publishing a report. As capabilities improve, reassess which research and review work can be reliably delegated, while maintaining independent clinical competence.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

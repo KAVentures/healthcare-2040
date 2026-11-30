@@ -1,6 +1,6 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 133 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+30 November 2026. Editorial triage only. 138 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
@@ -8,7 +8,7 @@
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 22 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 38 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 31 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 7 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 12 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -145,5 +145,10 @@
 | C131 | B | first-pass | E305 | T02 | — |
 | C132 | B | standard | E305 | T02 | — |
 | C133 | A | standard | E306 | T02 | — |
+| C134 | E | standard | E307 | T10 | — |
+| C135 | E | standard | E307 | T10 | — |
+| C136 | E | standard | E242 | T10 | — |
+| C137 | E | standard | E308 | T10 | — |
+| C138 | E | standard | E309 | T10 | — |
 
-See [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify study, precise proposition, endpoint, denominator, comparator, design, uncertainty, conflicts, applicability and overlap. Assignment is not peer review or endorsement. Longitudinal outcomes require appropriate follow-up and competing-risk appraisal.
+See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify source, exact proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document independent appraisal and corrections. Assignment is not peer review or endorsement.

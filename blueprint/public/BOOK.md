@@ -221,6 +221,14 @@ Better medical knowledge and more capable AI are reasons to be hopeful. They may
 
 The purpose of technology should be to strengthen the human purpose of healthcare: to relieve suffering, improve health, support people and treat them with dignity. That is the future worth building.
 
+### A health system that learns from science more quickly
+
+Medical knowledge keeps changing. In the future, AI could help healthcare teams find relevant new research, compare it with earlier findings and identify where better care may be possible. It could also help scientists investigate important questions and learn from what happens in healthcare.
+
+But a new paper does not always mean that care should immediately change. Studies can disagree, apply to different people or turn out to be wrong. A responsible service should independently review important findings, explain relevant changes and correct errors. The goal is to make discoveries that genuinely help patients available sooner, while ensuring people can still ask questions, participate in decisions and reach appropriate care.
+
+A good learning system should also report when a new service fails to improve care. That is how public investment can be redirected towards things that actually help.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

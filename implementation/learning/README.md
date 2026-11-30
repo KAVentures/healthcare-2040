@@ -52,3 +52,7 @@ Success is independently reviewed evidence that changes care appropriately and i
 - [Evidence-to-practice acceleration](EVIDENCE_TO_PRACTICE.md)
 - [Clinical research access and trial prescreening](TRIAL_ACCESS.md)
 - [Prevention and longitudinal programme](../prevention/README.md)
+
+## Learning-cycle acceleration companion
+
+[Programme](ACCELERATION_PROGRAMME.md) · [Pipeline evaluation](EVIDENCE_PIPELINE_EVALUATION.md) · [Research network](RESEARCH_NETWORK.md) · [Decision and correction contract](DECISION_CONTRACT.md) · [WP021](../../research/working-papers/021-learning-pipeline.md) · [Comparative protocol](../../research/protocols/learning-cycle-acceleration.md). No clinical authorization or empirical programme effect is asserted.

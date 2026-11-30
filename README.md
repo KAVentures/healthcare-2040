@@ -148,3 +148,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Longitudinal prevention and durable health
 
 [Prevention programme](implementation/prevention/POLICY_PROGRAMME.md) · [Longitudinal service architecture](implementation/prevention/LONGITUDINAL_SERVICE.md) · [Evidence update](research/evidence-reviews/2026-longitudinal-prevention-outcomes.md) · [Cohort laboratory](research/simulations/longitudinal-prevention/README.md) · [WP020](research/working-papers/020-durable-prevention.md). Synthetic scenarios are not clinical forecasts.
+
+
+## Accelerating the medical learning cycle
+
+[Learning acceleration programme](implementation/learning/ACCELERATION_PROGRAMME.md) · [Evidence pipeline evaluation](implementation/learning/EVIDENCE_PIPELINE_EVALUATION.md) · [Research network](implementation/learning/RESEARCH_NETWORK.md) · [Evidence update](research/evidence-reviews/2026-learning-cycle-acceleration.md) · [WP021](research/working-papers/021-learning-pipeline.md). No empirical programme effect or clinical authorization asserted.

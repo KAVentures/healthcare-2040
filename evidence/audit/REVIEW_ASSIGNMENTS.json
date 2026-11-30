@@ -1939,6 +1939,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C134",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E307"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Extraction and review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C135",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E307"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Extraction and review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C136",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E242"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Extraction and review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C137",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E308"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Extraction and review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C138",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E309"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Extraction and review assignment only; no independent appraisal."
     }
   ]
 }

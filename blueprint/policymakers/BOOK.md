@@ -341,6 +341,18 @@ The public case for this transition is straightforward. Scientific progress shou
 
 **Decision:** make the learning cycle a permanent funded function with independent methodological oversight and patient participation. Publish annual outcomes, negative findings and revisions. Use the three audience editions to communicate the same evidence at different levels of detail.
 
+### From periodic guideline updates to continuous institutional learning
+
+One of the greatest opportunities of abundant medical intelligence is not a faster individual consultation but a faster scientific learning cycle. A health system could continuously identify consequential new evidence, compare it with prior findings, investigate disagreements and prepare local decisions for independent review. The opportunity extends to research design, trial participation and the evaluation of increasingly capable AI itself.
+
+The evidence warrants a differentiated approach. An October 2026 living rapid review reported high median recall and precision for tools identifying randomized trials, but weak recall for search automation and only moderate agreement on one bias-assessment task (C134–C135). These are heterogeneous evaluations of tools studied through October 2025, not a limit on current or future systems. A better classifier cannot recover a paper never found. Test powerful new systems on complete review questions, including omissions, source fidelity, study-family linkage, conflicting findings and independently assessed clinical consequences.
+
+A 2025 Cochrane review of audit and feedback reported a mean absolute improvement in desired professional practice of 6.2 percentage points (C136). That is not an AI effect or a pooled health outcome. It provides an important conventional comparator: improved evidence and feedback may already help. A national programme should compare ordinary improvement with AI-assisted synthesis and integrated implementation. The endpoint is not more generated guidance. It is an appropriate change in real care, or a justified decision not to change.
+
+The [learning acceleration programme](../../implementation/learning/ACCELERATION_PROGRAMME.md) proposes shared evidence functions, locally accountable decisions and a versioned correction process. Embedded research and pragmatic comparative evaluations should address decisions that matter to patients and that institutions can actually act upon. Neither rapid synthesis nor automated analysis replaces appropriate clinical, research and legal authority.
+
+If future AI systems become substantially better at scientific reasoning, institutions should be able to delegate validated parts of the research workflow, reduce unnecessary repetition, and devote independent expertise to consequential judgments, difficult uncertainties and local implementation. That possibility is worth preparing for now. The correct goal is a shorter interval between trustworthy knowledge and meaningful benefit, not instantaneous adoption of every new finding.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

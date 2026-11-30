@@ -33,3 +33,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP019 — Dynamic affordability and the distinction between workforce need and employment](019-dynamic-affordability.md)
 
 - [WP020 — Reach, persistence and waning in preventive services](020-durable-prevention.md)
+
+- [WP021 — Sequential evidence loss and the limits of redundant search](021-learning-pipeline.md)
