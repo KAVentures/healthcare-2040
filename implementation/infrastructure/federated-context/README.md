@@ -1,0 +1,19 @@
+# Federated longitudinal context and semantic exchange
+
+Research design for an intelligence service spanning independent health organizations. Complementary to [reference infrastructure](../README.md), [vendor portability](../portability/README.md), [clinical-agent contracts](../../clinical-agents/README.md) and [time-faithful replay](../../../research/simulations/acute-temporal-replay/README.md). Not a new interoperability standard, clinical system, certification, authorization or legal opinion.
+
+The durable interface is not a particular model's prompt. It is an independently verifiable account of what information was requested, what could be obtained, which semantics were preserved, what was not available, and which versions and limitations apply. Local records remain authoritative within their appropriate scope. No universal patient database or permanent access grant is proposed.
+
+| Workstream | Purpose |
+|---|---|
+| [Context manifest](MANIFEST.md) | Explicit scope and unavailable information |
+| [Semantic transformations](SEMANTICS.md) | Direction, version and loss |
+| [Federated requests](FEDERATION.md) | Actual access and response status |
+| [Corrections](CORRECTIONS.md) | Source ownership and revision visibility |
+| [Model interface](MODEL_INTERFACE.md) | Portable input and output contracts |
+| [Independent conformance](CONFORMANCE.md) | Reference fixtures, missingness and negative cases |
+| [Architecture choices](TOPOLOGIES.md) | Direct, hub and federated alternatives |
+| [Public infrastructure](GOVERNANCE.md) | Accountable stewardship and patient access |
+| [Implementation roadmap](ROADMAP.md) | Conditional progression through 2040 |
+
+See [standards orientation](../../../research/evidence-reviews/2026-federated-context.md) and [research protocol](../../../research/protocols/federated-context.md). The accompanying laboratories use invented tokens and finite sets, never clinical codes or actual patient data.
