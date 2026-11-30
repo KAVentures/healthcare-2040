@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {run,summarize,sensitivity,csv,verify} from "./model.mjs";
+const read=name=>readFileSync(new URL(name,import.meta.url),"utf8");
+const c=JSON.parse(read("inputs.json"));
+assert.equal(verify(c),79);
+const runs=c.scenarios.map(s=>run(c,s).rows);
+assert.equal(csv(runs.map(summarize)),read("summary.csv"));
+assert.equal(runs.flat().length,480);
+assert.equal(sensitivity(c).rows.length,432);
+assert.equal(csv(runs.flat()),read("trajectories.csv"));
+assert.equal(csv(sensitivity(c).rows),read("sensitivity.csv"));
+console.log("Synthetic cohort and staged data reproduction passed");

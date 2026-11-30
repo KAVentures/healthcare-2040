@@ -1,0 +1,182 @@
+{
+  "notice": "Invented functional states, cohort and resource units. Not a forecast, quality-of-life valuation, or clinical decision tool.",
+  "years": 40,
+  "initial": [
+    8000,
+    1600,
+    400,
+    0
+  ],
+  "matrix": [
+    [
+      0.89,
+      0.075,
+      0.015,
+      0.02
+    ],
+    [
+      0.13,
+      0.7,
+      0.11,
+      0.06
+    ],
+    [
+      0.025,
+      0.1,
+      0.735,
+      0.14
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "cost": [
+    1,
+    3,
+    8,
+    0
+  ],
+  "support": [
+    0.1,
+    1,
+    4,
+    0
+  ],
+  "scenarios": [
+    {
+      "id": "ordinary",
+      "decline": 1,
+      "recovery": 1,
+      "mortality": 1,
+      "coverage": 0,
+      "persistence": 1,
+      "program_cost": 0,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "mortality_only",
+      "decline": 1,
+      "recovery": 1,
+      "mortality": 0.6,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 1,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "decline_only",
+      "decline": 0.65,
+      "recovery": 1,
+      "mortality": 1,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 1,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "recovery_only",
+      "decline": 1,
+      "recovery": 1.5,
+      "mortality": 1,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 1,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "integrated",
+      "decline": 0.65,
+      "recovery": 1.5,
+      "mortality": 0.6,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 2,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "integrated_half_reach",
+      "decline": 0.65,
+      "recovery": 1.5,
+      "mortality": 0.6,
+      "coverage": 0.5,
+      "persistence": 1,
+      "program_cost": 2,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "integrated_waning",
+      "decline": 0.65,
+      "recovery": 1.5,
+      "mortality": 0.6,
+      "coverage": 1,
+      "persistence": 0.9,
+      "program_cost": 2,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "ordinary_improvement",
+      "decline": 0.85,
+      "recovery": 1.2,
+      "mortality": 0.85,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 0.8,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "support_efficiency",
+      "decline": 1,
+      "recovery": 1,
+      "mortality": 1,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 0.5,
+      "support_multiplier": 0.75,
+      "start": 1
+    },
+    {
+      "id": "delayed_integration",
+      "decline": 0.65,
+      "recovery": 1.5,
+      "mortality": 0.6,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 2,
+      "support_multiplier": 1,
+      "start": 11
+    },
+    {
+      "id": "mixed_effect",
+      "decline": 1.15,
+      "recovery": 0.85,
+      "mortality": 0.6,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 1,
+      "support_multiplier": 1,
+      "start": 1
+    },
+    {
+      "id": "recovery_and_support",
+      "decline": 1,
+      "recovery": 1.5,
+      "mortality": 1,
+      "coverage": 1,
+      "persistence": 1,
+      "program_cost": 1.5,
+      "support_multiplier": 0.75,
+      "start": 1
+    }
+  ]
+}
