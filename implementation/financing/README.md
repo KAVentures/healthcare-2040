@@ -88,3 +88,7 @@ Use the [projection framework](PROJECTION_FRAMEWORK.md), WP019 and the [fictiona
 ## Administrative transactions
 
 The [administration programme](../administration-2040/README.md) and WP028 distinguish role work, opportunity value, actual institutional expenditure and transfers between institutions.
+
+## Institutional liquidity and transition financing
+
+The [transition-finance programme](transition-finance/README.md) extends the existing budget impact and resource ledger framework with institution-specific affordability, shared financing, jurisdictional differences, reserve constraints and unresolved future cash flows. See [WP040](../../research/working-papers/040-transition-financing.md). No actual budget recommendation.

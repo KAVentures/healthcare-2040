@@ -499,6 +499,14 @@ A programme can improve underlying health while increasing reported illness thro
 
 The [working note WP039](../../research/working-papers/039-public-health-representativeness.md) demonstrates these mechanisms with invented counts and deterministic contrasts. It provides no empirical effect, national forecast or policy threshold. Evaluate actual delivery, conventional alternatives, costs, privacy and community burden, and keep public decisions accountable. No individual surveillance or automated enforcement is proposed.
 
+## Finance the transition, not just the technology
+
+Medical intelligence may become dramatically less expensive while appropriate clinical care remains constrained by professional time, physical capacity and financing. The 2026 OECD European health report describes government and compulsory arrangements financing about four fifths of EU health expenditure; the WHO universal health coverage framework separately monitors service access and financial protection. The European Observatory's 2026 financing review highlights the increasing overlap between traditionally tax-funded and social insurance arrangements. Adapt financing to the actual system, not a simplified country label.
+
+A clinically justified project can be economically attractive and yet unaffordable to the institution that must fund implementation. Sweden's regional and municipal responsibilities illustrate why the location of costs, receiving work and realized benefits matters. Joint investment, authorized transfers and time-limited transition funds deserve empirical investigation alongside ordinary improvements. Separate real resource opportunities, actual institutional cash and health outcomes. An internal transfer changes who can spend but does not reduce consolidated costs.
+
+The [transition finance toolkit](../../implementation/financing/transition-finance/README.md) and [working note](../../research/working-papers/040-transition-financing.md) formalize affordability over time, including common decisions made before future cash-flow uncertainty is resolved. A favorable forecast is not an appropriation, and individually feasible scenarios need not share an implementable initial decision. Use actual independently verified budgets, clinical evidence, opportunity costs and lawful financial authority. Protect access and ordinary care; do not make a clinical decision on synthetic financial results.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

@@ -20,3 +20,7 @@ The existing [financing toolkit](../README.md) distinguishes task efficiency, re
 See [source orientation](../../../research/evidence-reviews/2026-transition-finance.md), [research protocol](../../../research/protocols/transition-finance.md) and [cash feasibility laboratory](../../../research/simulations/transition-liquidity/README.md).
 
 No synthetic result establishes a desirable clinical programme or an entitlement to funds.
+
+## Mathematical companions
+
+[Two-account liquidity](../../../research/simulations/transition-liquidity/README.md) · [Uncertain financing](../../../research/simulations/transition-finance-uncertainty/README.md) · [WP040](../../../research/working-papers/040-transition-financing.md). No real cash flows, clinical effects or fiscal authority.

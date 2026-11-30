@@ -251,3 +251,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Representative surveillance and public-health intervention evaluation
 
 [Observation](implementation/public-health-2040/REPRESENTATIVENESS.md) · [Intervention evaluation](implementation/public-health-2040/INTERVENTION_EVALUATION.md) · [Accountability](implementation/public-health-2040/ACCOUNTABILITY.md) · [Evidence review](research/evidence-reviews/2026-public-health-representativeness.md) · [Protocol](research/protocols/public-health-representativeness.md) · [Representativeness laboratory](research/simulations/public-health-representativeness/README.md) · [Intervention laboratory](research/simulations/public-health-intervention-evaluation/README.md) · [WP039](research/working-papers/039-public-health-representativeness.md). Canonical E373–E376 and C194–C196 registered; independent appraisal pending. No actual causal effect or policy authority.
+
+## Transition financing and institutional affordability
+
+[Programme](implementation/financing/transition-finance/README.md) · [Evidence orientation](research/evidence-reviews/2026-transition-finance.md) · [Protocol](research/protocols/transition-finance.md) · [Liquidity laboratory](research/simulations/transition-liquidity/README.md) · [Uncertainty laboratory](research/simulations/transition-finance-uncertainty/README.md) · [WP040](research/working-papers/040-transition-financing.md). Supplemental sources await independent appraisal and canonical extraction. No actual budget or clinical recommendation.

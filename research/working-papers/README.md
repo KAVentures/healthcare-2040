@@ -72,3 +72,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP038 — Reporting completeness, probabilistic evaluation and advance capacity](038-public-health-observation-planning.md)
 
 - [WP039 — Representative population observation and intervention-effect identification](039-public-health-representativeness.md)
+
+- [WP040 — Institutional liquidity, transfer constraints and nonanticipative financing](040-transition-financing.md)

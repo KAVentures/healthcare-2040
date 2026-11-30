@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — transition financing and contingent affordability — 2026-11-30
+
+Added transition-finance programme, targeted official source orientation, H109–H111, WP040, exact two-account liquidity and finite-tree nonanticipative financing laboratories, and all three manuscript updates. Executed 8,974 liquidity assertions and 9,898 scenario-tree assertions, including independent small-instance enumeration. Published 1,728 liquidity and 7,776 uncertain-financing sensitivity combinations. All financial amounts are invented. No empirical calibration, clinical authority, fiscal commitment, independent appraisal or Node filesystem reproduction claimed.
+
 ## Research increment — representative surveillance and intervention evaluation — 2026-11-30
 
 Extended the existing public-health programme with representative observation, intervention evaluation, accountability and evidence-to-action modules; E373–E376 and C194–C196; WP039; H106–H108; two computational laboratories; and all three manuscript updates. Executed 5,744 representativeness assertions, 650 intervention-contrast assertions and 318,240 internal checks. Published 864 representativeness configurations, 1,620 intervention configurations and 1,152 group-period records. Structural evidence audit reported no broken references. All computations are fictional. No empirical calibration, causal effect, public-health authority, independent appraisal or Node filesystem reproduction claimed.

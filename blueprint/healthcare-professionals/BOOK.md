@@ -371,6 +371,12 @@ A new service may change who is observed, which outcomes are detected and how re
 
 The [public-health evaluation extension](../../implementation/public-health-2040/INTERVENTION_EVALUATION.md) distinguishes measurement, counterfactual validity and actual service outcomes. Support independent evaluation, report meaningful harms and outcomes and preserve appropriate clinical care and privacy. The synthetic models are research illustrations, not clinical or public-health decision rules.
 
+## Why useful clinical technology may still be difficult to fund
+
+A service can reduce some professional work while requiring new staff time, physical resources or receiving capacity elsewhere. A released hour is not automatically cash savings. Document actual work, benefits and harms, and the institution that bears each cost. A favorable consolidated financial estimate may conceal a local funding gap.
+
+The [transition finance toolkit](../../implementation/financing/transition-finance/README.md) proposes research on shared funding, dated cash flows and actual affordability. Compare strengthened ordinary care and preserve clinical authority. Financial constraints must be handled through responsible institutional processes rather than withholding necessary care.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

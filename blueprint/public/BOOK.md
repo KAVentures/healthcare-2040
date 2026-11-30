@@ -339,6 +339,12 @@ If a better system helps identify people who previously lacked access to care, r
 
 Public-health information should have a clear purpose, appropriate safeguards and accountable oversight. Communities should be able to raise concerns and correct misunderstandings. A prediction or computer-generated indicator is not an individual diagnosis or a public-health order.
 
+## How better medical technology could become affordable
+
+Even if powerful medical AI becomes inexpensive, healthcare still needs professionals, examinations, medicines, equipment and follow-up. Sometimes one organisation pays for an improvement while another benefits. Health systems may need to coordinate budgets so useful care can actually reach people.
+
+Researchers should measure whether people receive appropriate care, what they pay, whether access improves and what happens to other services. Technology should not create new barriers for people who cannot use it or afford it. No promise of lower taxes, prices or spending follows from a computer model.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

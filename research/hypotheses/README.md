@@ -144,3 +144,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H106–H108: Representative surveillance and intervention evaluation.** Test explicit population-denominator and incomplete-observation accounting against conventional aggregate indicators; independently evaluate measurement change before attributing recorded-event changes to programmes; assess actual service delivery and meaningful outcomes against prediction-only evaluation. See [protocol](../protocols/public-health-representativeness.md) and WP039. Untested hypotheses.
+
+
+**H109–H111: Transition financing.** Investigate actor-specific resource and cash ledgers, appropriately authorized shared financing and nonanticipative affordability stress testing against consolidated or hindsight-only planning. See [protocol](../protocols/transition-finance.md) and WP040. Untested empirical hypotheses.
