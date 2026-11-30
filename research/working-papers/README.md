@@ -31,3 +31,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP018 — Bounded transportability when clinical evidence does not cover the target system](018-transportability-bounds.md)
 
 - [WP019 — Dynamic affordability and the distinction between workforce need and employment](019-dynamic-affordability.md)
+
+- [WP020 — Reach, persistence and waning in preventive services](020-durable-prevention.md)

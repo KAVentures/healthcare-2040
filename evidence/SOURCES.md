@@ -1499,3 +1499,30 @@ Official indexed guide overview, not an AI efficacy estimate. Full-text appraisa
 OECD/European Commission. Public expenditure projections for health and long-term care. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/public-expenditure-projections-for-health-and-long-term-care_1867f208.html
 
 Official HTML chapter, including definitions and Figure 8.16 discussion, opened. Reproduces the 2024 Ageing Report baseline, not an independent projection. Healthcare and LTC boundaries differ from SHA; EU averages GDP-weighted. The executive summary and detailed chapter present different rounded public healthcare endpoint values (7.4% versus 7.3%); reconcile against the original data before quoting that endpoint. LTC figure agrees. E118 and E219 were also rechecked against official HTML; original Swedish report not opened.
+
+## Longitudinal prevention and closed-loop care — 2026-11-30
+
+## E302
+Knowler et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13:469–481. https://pubmed.ncbi.nlm.nih.gov/40311647/
+
+Primary PubMed abstract opened; 3195 analyzed, extended follow-up with changed interventions and crossover access to lifestyle classes. Erratum listed; consult corrected article before formal appraisal. Not an AI trial.
+
+## E303
+McManus et al. TASMINH4: Efficacy of self-monitored blood pressure, with or without telemonitoring, for titration of antihypertensive medication. Lancet 2018. https://pubmed.ncbi.nlm.nih.gov/29499873/
+
+Indexed abstract consulted, direct retrieval minimal. Ordinary self-monitoring/telemonitoring comparator precedent, not AI or cardiovascular event evidence.
+
+## E304
+Dorsch et al. A Multicenter Randomized Controlled Trial of a Digital Health Intervention for Medication Optimization in Heart Failure: The ENGAGE-HF Trial Outcomes. Circ Heart Fail. 8 November 2026. https://pubmed.ncbi.nlm.nih.gov/42999997/
+
+Opened abstract; 134 randomized, app and clinician dashboard with study coordinators. Not a standalone AI intervention or mortality trial.
+
+## E305
+Sideris et al. Artificial Intelligence–Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial. JACC Heart Failure, 9 October 2026. https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422
+
+Indexed publisher results text; 171 analyzed, feasibility study, exploratory clinical endpoints. Direct PubMed retrieval minimal. Full protocol and prespecified vs post hoc analysis appraisal pending.
+
+## E306
+Kunz et al. Artificial intelligence in cardiovascular medicine: systematic review of randomized controlled trials. Eur Heart J Digit Health. 2026;7:ztag164. https://pubmed.ncbi.nlm.nih.gov/42985432/
+
+Opened primary abstract; search through 10 April 2026, 25 trials. Count of favorable trials is not a pooled efficacy estimate; check overlap with earlier registered reviews.

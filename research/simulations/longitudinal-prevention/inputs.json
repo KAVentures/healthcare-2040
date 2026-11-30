@@ -1,0 +1,49 @@
+{
+  "notice": "Invented homogeneous closed cohort; no clinical effect estimates, allocation or currency.",
+  "cohort": 10000,
+  "years": 14,
+  "annual_incidence": 0.04,
+  "death_disease_free": 0.008,
+  "death_disease": 0.018,
+  "annual_disease_cost": 2000,
+  "annual_program_cost": 180,
+  "setup_cost": 250000,
+  "discount": 0.03,
+  "scenarios": [
+    {
+      "id": "ordinary",
+      "reach": 0.25,
+      "retention": 0.85,
+      "relative_reduction": 0.25,
+      "waning": 0.12
+    },
+    {
+      "id": "digital_low_durability",
+      "reach": 0.65,
+      "retention": 0.65,
+      "relative_reduction": 0.25,
+      "waning": 0.25
+    },
+    {
+      "id": "hybrid_sustained",
+      "reach": 0.55,
+      "retention": 0.92,
+      "relative_reduction": 0.3,
+      "waning": 0.06
+    },
+    {
+      "id": "digital_high_durability",
+      "reach": 0.8,
+      "retention": 0.93,
+      "relative_reduction": 0.3,
+      "waning": 0.04
+    },
+    {
+      "id": "no_effect",
+      "reach": 0.8,
+      "retention": 0.93,
+      "relative_reduction": 0,
+      "waning": 0.04
+    }
+  ]
+}

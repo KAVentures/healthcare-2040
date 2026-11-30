@@ -153,6 +153,14 @@ An online service is only one possible route. Some people prefer talking with a 
 
 The organization should also tell the public whether the new arrangement actually improves care. A successful demonstration or a high computer test score cannot answer that on its own. The people who could not use the technology and those whose care was delayed should be part of the evaluation.
 
+### Helping people stay well, not just find illness sooner
+
+Imagine being able to access useful preventive support in a way that fits your life, with ordinary clinical help available whenever needed. Technology could help coordinate appointments, explain an agreed care plan and make appropriate follow-up easier. Some people may prefer digital help, while others may prefer a person or a combination.
+
+Researchers already know that some preventive programmes can delay disease over many years. New digital ways of delivering such programmes need to demonstrate that their benefits last, and that people who cannot or do not want to use them still receive appropriate care. An early improvement is encouraging, but not a promise of lifelong benefit.
+
+A device may detect a change before a person notices it. That is valuable only if it leads to appropriate assessment and care. More notifications do not necessarily mean better health. The future we should work toward is one where unnecessary investigations and worry are reduced, important care is not missed, and you retain meaningful choice about optional monitoring. Healthcare organizations must measure those outcomes rather than count how often people use an app.
+
 ## 8. Will healthcare become cheaper?
 
 Better technology may reduce the resources required for some tasks. That could make it possible to help more people, improve care or reduce costs. But the total amount spent on healthcare does not automatically fall.

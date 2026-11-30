@@ -143,3 +143,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Economic and workforce projections through 2040
 
 [Projection framework](implementation/financing/PROJECTION_FRAMEWORK.md) · [Official baseline review](research/evidence-reviews/2026-economic-projection-foundations.md) · [Annual synthetic laboratory](research/simulations/projection-2040/README.md) · [WP019](research/working-papers/019-dynamic-affordability.md). Fictional service scenarios, not national forecasts.
+
+
+## Longitudinal prevention and durable health
+
+[Prevention programme](implementation/prevention/POLICY_PROGRAMME.md) · [Longitudinal service architecture](implementation/prevention/LONGITUDINAL_SERVICE.md) · [Evidence update](research/evidence-reviews/2026-longitudinal-prevention-outcomes.md) · [Cohort laboratory](research/simulations/longitudinal-prevention/README.md) · [WP020](research/working-papers/020-durable-prevention.md). Synthetic scenarios are not clinical forecasts.

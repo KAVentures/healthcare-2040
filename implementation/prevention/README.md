@@ -29,3 +29,7 @@ Document locally appropriate eligibility and evidence; define the actual interve
 Measure outcomes for all eligible people, including nonparticipants, ungradable inputs, deferred cases, people with inaccessible follow-up, and alternative service routes. Publish appropriately authorized aggregate results, negative findings and correction. Preserve choice, privacy and human help.
 
 See [comparative protocol](../../research/protocols/prevention-and-translation.md) and [synthetic screening workload model](../../research/simulations/screening-capacity/README.md).
+
+## Longitudinal transformation companion
+
+[Longitudinal service](LONGITUDINAL_SERVICE.md) · [Signal-to-response](RESPONSE_AND_ALERTS.md) · [Durable benefit](DURABLE_BENEFIT.md) · [Policy programme](POLICY_PROGRAMME.md) · [Evidence update](../../research/evidence-reviews/2026-longitudinal-prevention-outcomes.md) · [Cohort laboratory](../../research/simulations/longitudinal-prevention/README.md). These are working research proposals, not clinical guidance. All actual outcome claims remain task-specific and independently unreviewed.

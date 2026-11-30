@@ -157,6 +157,14 @@ The new country programmes compare these differences explicitly. For example, a 
 
 See the [comparative implementation matrix](../../systems/COMPARATIVE_IMPLEMENTATION_2040.md).
 
+### Prevention and continuity: the work after the signal
+
+A useful longitudinal service should help a person receive appropriate care rather than simply generate reminders or a risk score. An existing prevention programme may become easier to reach with better information support. A patient with chronic illness may benefit from reliable follow-up and a clear point of contact. The clinical evidence must establish the benefit of the complete arrangement.
+
+Recent studies illustrate why this distinction matters. A digital heart failure intervention reported better medication optimization, but no significant difference in measured health status over 90 days (C130). An AI monitoring feasibility trial did not demonstrate fewer heart failure hospitalizations; 16 of 108 unique communicated notifications lacked documented successful contact (C131–C132). Neither study establishes what a different, more capable system could achieve. Both indicate the importance of measuring what happens after an alert.
+
+Ask your organization how it distinguishes missing information, a notification, a clinically assessed finding, an authorized action and completed care. Who handles exceptions and unavailable contact? What happens when the device or model fails? Does the service create unnecessary work or improve actual outcomes? The [longitudinal service framework](../../implementation/prevention/LONGITUDINAL_SERVICE.md) describes the institutional responsibilities, not a clinical response algorithm.
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.

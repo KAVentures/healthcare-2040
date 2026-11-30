@@ -66,3 +66,7 @@ C118–C124 support international context and implementation planning. Existing 
 ## Fiscal projection update
 
 C125–C127 register conditional official projections. WP019 and the annual model use entirely fictional service inputs and do not establish national savings, staffing changes, waiting times or patient outcomes. No independent review completed.
+
+## Durable prevention and longitudinal care
+
+C128–C133 (E302–E306) support the new prevention sections, with explicit differences in technology, duration, outcomes and study design. WP020 and cohort calculations use entirely invented inputs; no clinical effect is transported from DPP, ENGAGE-HF or LINK-HF2. Independent review remains pending.

@@ -2058,6 +2058,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Long-term care includes medical and social components under this definition; not the System of Health Accounts total or an AI forecast. Coverage changes could alter the projection."
+    },
+    {
+      "id": "C128",
+      "type": "observation",
+      "text": "The DPP/DPPOS 2025 analysis reported diabetes incidence hazard ratio 0.76 (95% CI 0.68–0.85) for the original intensive lifestyle group versus placebo, and 0.83 (0.74–0.93) for the original metformin group, over approximately 21 years of follow-up.",
+      "sources": [
+        "E302"
+      ],
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "setting": "US DPP cohort, 3195 participants in analysis",
+      "comparator": "Original placebo assignment",
+      "outcome": "Diabetes incidence",
+      "design": "Randomized trial and extended follow-up",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Interventions changed during follow-up, all groups offered lifestyle classes; not an AI trial or constant annual effect. Erratum listed; independent appraisal pending."
+    },
+    {
+      "id": "C129",
+      "type": "observation",
+      "text": "TASMINH4 reported adjusted 12-month systolic blood pressure differences versus usual care of −3.5 mm Hg (95% CI −5.8 to −1.2) with self-monitoring and −4.7 mm Hg (−7.0 to −2.4) with telemonitoring.",
+      "sources": [
+        "E303"
+      ],
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "setting": "UK hypertension management trial",
+      "comparator": "Usual care",
+      "outcome": "Systolic blood pressure",
+      "design": "Open randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; not AI or direct evidence of fewer cardiovascular events. Do not compare intervention arms by subtracting separate confidence intervals."
+    },
+    {
+      "id": "C130",
+      "type": "observation",
+      "text": "ENGAGE-HF randomized 134 participants; adjusted 90-day medication optimization score was 83.7% versus 74.0% (p=0.010), while KCCQ clinical summary score difference was not statistically significant (p=0.40).",
+      "sources": [
+        "E304"
+      ],
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "setting": "Three academic centers, selected recently hospitalized HF population",
+      "comparator": "Usual care",
+      "outcome": "Medication optimization and health status",
+      "design": "Open randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Coordinated app/dashboard intervention, not isolated AI. Short follow-up, no inference of mortality reduction or clinical equivalence."
+    },
+    {
+      "id": "C131",
+      "type": "observation",
+      "text": "In LINK-HF2, heart failure hospitalization exploratory HR was 0.90 (95% CI 0.43–1.84; p=0.76) and composite unplanned hospitalization, emergency visit or death HR 1.03 (0.63–1.70; p=0.89).",
+      "sources": [
+        "E305"
+      ],
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "setting": "Five US VA centers; 171 analyzed over approximately 90 days",
+      "comparator": "Monitoring without shared notifications",
+      "outcome": "Exploratory clinical events",
+      "design": "Randomized feasibility trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Imprecise, no demonstrated reduction or equivalence. Publisher indexed results; protocol and participant flow require full appraisal."
+    },
+    {
+      "id": "C132",
+      "type": "observation",
+      "text": "LINK-HF2 reported median monitoring adherence of 72.4% of follow-up days; among 108 unique communicated notifications, 16 (14.8%) lacked documented successful patient contact.",
+      "sources": [
+        "E305"
+      ],
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "setting": "Same LINK-HF2 study as C131",
+      "comparator": "Not applicable",
+      "outcome": "Adherence and notification response",
+      "design": "Trial process outcomes",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Notification denominator, not patients or independent clinical events. Does not estimate all missed deterioration or clinical harms."
+    },
+    {
+      "id": "C133",
+      "type": "observation",
+      "text": "The 2026 cardiovascular AI randomized-trial review included 25 trials; 17 were classified as favorable (superiority or noninferiority), and 84% were judged high risk of bias or some concerns.",
+      "sources": [
+        "E306"
+      ],
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "setting": "Cardiovascular AI trials searched through 10 April 2026",
+      "comparator": "Study-specific usual care",
+      "outcome": "Review classifications",
+      "design": "Systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not pooled treatment effect, probability of future success, or exclusively patient-outcome trials. Overlap with other reviews possible."
     }
   ]
 }

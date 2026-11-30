@@ -1855,6 +1855,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Projection extraction; not a verified forecast."
+    },
+    {
+      "claim": "C128",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E302"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C129",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E303"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C130",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E304"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C131",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E305"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C132",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E305"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C133",
+      "package": "A",
+      "priority": "standard",
+      "sources": [
+        "E306"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review assignment only; no independent appraisal."
     }
   ]
 }

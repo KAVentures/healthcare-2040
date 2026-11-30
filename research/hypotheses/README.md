@@ -75,3 +75,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H47: Dynamic service projection.** Explicit workforce stocks, usable time, physical capacity, cohort backlog and costs may improve out-of-sample service projection compared with an aggregate automation coefficient. Test against historical and prospective service data; see [validation protocol](../protocols/projection-validation.md). No empirical advantage established.
+
+
+**H48–H49: Durable prevention and closed-loop response.** Evaluate whether scalable preventive delivery improves whole-cohort outcomes over meaningful follow-up and whether verified clinical response adds benefit beyond detection. Both remain empirical hypotheses; see [protocol](../protocols/durable-prevention-evaluation.md) and WP020.
