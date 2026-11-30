@@ -1,0 +1,7 @@
+id,initialA,initialB,upfront,shockA,shockB,earlyCap,lateCap,reserve,recovery,robust_feasible,each_path_feasible,feasible_paths,reason,root_lower,root_upper,root_transfer
+hindsight_only,5,5,0,8,8,5,0,0,0,false,true,2,incompatible_branch_requirements,3,-3,
+contingent_transfers,5,5,0,8,8,5,3,0,0,true,true,2,,0,0,0
+extra_reserves,8,8,0,8,8,5,0,0,0,true,true,2,,0,0,0
+upfront_commitment,5,5,2,8,8,5,0,0,0,false,true,2,incompatible_branch_requirements,5,-3,
+one_sided_risk,5,5,0,8,1,5,0,0,0,true,true,2,,3,4,3
+stronger_reserve_floor,5,5,0,8,8,5,3,1,0,false,true,2,incompatible_branch_requirements,1,-1,

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "hindsight_only",
+    "feasible": false,
+    "reason": "incompatible_branch_requirements",
+    "tree": {
+      "id": "commit",
+      "feasible": false,
+      "reason": "incompatible_branch_requirements",
+      "localLo": -5,
+      "localHi": 5,
+      "lo": 3,
+      "hi": -3,
+      "a": 5,
+      "b": 5,
+      "children": [
+        {
+          "id": "shock_A",
+          "feasible": true,
+          "reason": null,
+          "localLo": 3,
+          "localHi": 5,
+          "lo": 3,
+          "hi": 5,
+          "a": -3,
+          "b": 5,
+          "children": [
+            {
+              "id": "recover_A",
+              "feasible": true,
+              "reason": null,
+              "localLo": 3,
+              "localHi": 5,
+              "lo": 3,
+              "hi": 5,
+              "a": -3,
+              "b": 5,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "feasible": true,
+          "reason": null,
+          "localLo": -5,
+          "localHi": -3,
+          "lo": -5,
+          "hi": -3,
+          "a": 5,
+          "b": -3,
+          "children": [
+            {
+              "id": "recover_B",
+              "feasible": true,
+              "reason": null,
+              "localLo": -5,
+              "localHi": -3,
+              "lo": -5,
+              "hi": -3,
+              "a": 5,
+              "b": -3,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "witness": null
+  },
+  {
+    "id": "contingent_transfers",
+    "feasible": true,
+    "reason": null,
+    "tree": {
+      "id": "commit",
+      "feasible": true,
+      "reason": null,
+      "localLo": -5,
+      "localHi": 5,
+      "lo": 0,
+      "hi": 0,
+      "a": 5,
+      "b": 5,
+      "children": [
+        {
+          "id": "shock_A",
+          "feasible": true,
+          "reason": null,
+          "localLo": 3,
+          "localHi": 5,
+          "lo": 3,
+          "hi": 5,
+          "a": -3,
+          "b": 5,
+          "children": [
+            {
+              "id": "recover_A",
+              "feasible": true,
+              "reason": null,
+              "localLo": 3,
+              "localHi": 5,
+              "lo": 3,
+              "hi": 5,
+              "a": -3,
+              "b": 5,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "feasible": true,
+          "reason": null,
+          "localLo": -5,
+          "localHi": -3,
+          "lo": -5,
+          "hi": -3,
+          "a": 5,
+          "b": -3,
+          "children": [
+            {
+              "id": "recover_B",
+              "feasible": true,
+              "reason": null,
+              "localLo": -5,
+              "localHi": -3,
+              "lo": -5,
+              "hi": -3,
+              "a": 5,
+              "b": -3,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "id": "commit",
+      "transfer_B_to_A": 0,
+      "cumulative_transfer": 0,
+      "balance_A": 5,
+      "balance_B": 5,
+      "children": [
+        {
+          "id": "shock_A",
+          "transfer_B_to_A": 3,
+          "cumulative_transfer": 3,
+          "balance_A": 0,
+          "balance_B": 2,
+          "children": [
+            {
+              "id": "recover_A",
+              "transfer_B_to_A": 0,
+              "cumulative_transfer": 3,
+              "balance_A": 0,
+              "balance_B": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "transfer_B_to_A": -3,
+          "cumulative_transfer": -3,
+          "balance_A": 2,
+          "balance_B": 0,
+          "children": [
+            {
+              "id": "recover_B",
+              "transfer_B_to_A": 0,
+              "cumulative_transfer": -3,
+              "balance_A": 2,
+              "balance_B": 0,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "extra_reserves",
+    "feasible": true,
+    "reason": null,
+    "tree": {
+      "id": "commit",
+      "feasible": true,
+      "reason": null,
+      "localLo": -8,
+      "localHi": 8,
+      "lo": 0,
+      "hi": 0,
+      "a": 8,
+      "b": 8,
+      "children": [
+        {
+          "id": "shock_A",
+          "feasible": true,
+          "reason": null,
+          "localLo": 0,
+          "localHi": 8,
+          "lo": 0,
+          "hi": 8,
+          "a": 0,
+          "b": 8,
+          "children": [
+            {
+              "id": "recover_A",
+              "feasible": true,
+              "reason": null,
+              "localLo": 0,
+              "localHi": 8,
+              "lo": 0,
+              "hi": 8,
+              "a": 0,
+              "b": 8,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "feasible": true,
+          "reason": null,
+          "localLo": -8,
+          "localHi": 0,
+          "lo": -8,
+          "hi": 0,
+          "a": 8,
+          "b": 0,
+          "children": [
+            {
+              "id": "recover_B",
+              "feasible": true,
+              "reason": null,
+              "localLo": -8,
+              "localHi": 0,
+              "lo": -8,
+              "hi": 0,
+              "a": 8,
+              "b": 0,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "id": "commit",
+      "transfer_B_to_A": 0,
+      "cumulative_transfer": 0,
+      "balance_A": 8,
+      "balance_B": 8,
+      "children": [
+        {
+          "id": "shock_A",
+          "transfer_B_to_A": 0,
+          "cumulative_transfer": 0,
+          "balance_A": 0,
+          "balance_B": 8,
+          "children": [
+            {
+              "id": "recover_A",
+              "transfer_B_to_A": 0,
+              "cumulative_transfer": 0,
+              "balance_A": 0,
+              "balance_B": 8,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "transfer_B_to_A": 0,
+          "cumulative_transfer": 0,
+          "balance_A": 8,
+          "balance_B": 0,
+          "children": [
+            {
+              "id": "recover_B",
+              "transfer_B_to_A": 0,
+              "cumulative_transfer": 0,
+              "balance_A": 8,
+              "balance_B": 0,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "upfront_commitment",
+    "feasible": false,
+    "reason": "incompatible_branch_requirements",
+    "tree": {
+      "id": "commit",
+      "feasible": false,
+      "reason": "incompatible_branch_requirements",
+      "localLo": -3,
+      "localHi": 5,
+      "lo": 5,
+      "hi": -3,
+      "a": 3,
+      "b": 5,
+      "children": [
+        {
+          "id": "shock_A",
+          "feasible": true,
+          "reason": null,
+          "localLo": 5,
+          "localHi": 5,
+          "lo": 5,
+          "hi": 5,
+          "a": -5,
+          "b": 5,
+          "children": [
+            {
+              "id": "recover_A",
+              "feasible": true,
+              "reason": null,
+              "localLo": 5,
+              "localHi": 5,
+              "lo": 5,
+              "hi": 5,
+              "a": -5,
+              "b": 5,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "feasible": true,
+          "reason": null,
+          "localLo": -3,
+          "localHi": -3,
+          "lo": -3,
+          "hi": -3,
+          "a": 3,
+          "b": -3,
+          "children": [
+            {
+              "id": "recover_B",
+              "feasible": true,
+              "reason": null,
+              "localLo": -3,
+              "localHi": -3,
+              "lo": -3,
+              "hi": -3,
+              "a": 3,
+              "b": -3,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "witness": null
+  },
+  {
+    "id": "one_sided_risk",
+    "feasible": true,
+    "reason": null,
+    "tree": {
+      "id": "commit",
+      "feasible": true,
+      "reason": null,
+      "localLo": -5,
+      "localHi": 5,
+      "lo": 3,
+      "hi": 4,
+      "a": 5,
+      "b": 5,
+      "children": [
+        {
+          "id": "shock_A",
+          "feasible": true,
+          "reason": null,
+          "localLo": 3,
+          "localHi": 5,
+          "lo": 3,
+          "hi": 5,
+          "a": -3,
+          "b": 5,
+          "children": [
+            {
+              "id": "recover_A",
+              "feasible": true,
+              "reason": null,
+              "localLo": 3,
+              "localHi": 5,
+              "lo": 3,
+              "hi": 5,
+              "a": -3,
+              "b": 5,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "feasible": true,
+          "reason": null,
+          "localLo": -5,
+          "localHi": 4,
+          "lo": -5,
+          "hi": 4,
+          "a": 5,
+          "b": 4,
+          "children": [
+            {
+              "id": "recover_B",
+              "feasible": true,
+              "reason": null,
+              "localLo": -5,
+              "localHi": 4,
+              "lo": -5,
+              "hi": 4,
+              "a": 5,
+              "b": 4,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "id": "commit",
+      "transfer_B_to_A": 3,
+      "cumulative_transfer": 3,
+      "balance_A": 8,
+      "balance_B": 2,
+      "children": [
+        {
+          "id": "shock_A",
+          "transfer_B_to_A": 0,
+          "cumulative_transfer": 3,
+          "balance_A": 0,
+          "balance_B": 2,
+          "children": [
+            {
+              "id": "recover_A",
+              "transfer_B_to_A": 0,
+              "cumulative_transfer": 3,
+              "balance_A": 0,
+              "balance_B": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "transfer_B_to_A": 0,
+          "cumulative_transfer": 3,
+          "balance_A": 8,
+          "balance_B": 1,
+          "children": [
+            {
+              "id": "recover_B",
+              "transfer_B_to_A": 0,
+              "cumulative_transfer": 3,
+              "balance_A": 8,
+              "balance_B": 1,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "stronger_reserve_floor",
+    "feasible": false,
+    "reason": "incompatible_branch_requirements",
+    "tree": {
+      "id": "commit",
+      "feasible": false,
+      "reason": "incompatible_branch_requirements",
+      "localLo": -4,
+      "localHi": 4,
+      "lo": 1,
+      "hi": -1,
+      "a": 5,
+      "b": 5,
+      "children": [
+        {
+          "id": "shock_A",
+          "feasible": true,
+          "reason": null,
+          "localLo": 4,
+          "localHi": 4,
+          "lo": 4,
+          "hi": 4,
+          "a": -3,
+          "b": 5,
+          "children": [
+            {
+              "id": "recover_A",
+              "feasible": true,
+              "reason": null,
+              "localLo": 4,
+              "localHi": 4,
+              "lo": 4,
+              "hi": 4,
+              "a": -3,
+              "b": 5,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "shock_B",
+          "feasible": true,
+          "reason": null,
+          "localLo": -4,
+          "localHi": -4,
+          "lo": -4,
+          "hi": -4,
+          "a": 5,
+          "b": -3,
+          "children": [
+            {
+              "id": "recover_B",
+              "feasible": true,
+              "reason": null,
+              "localLo": -4,
+              "localHi": -4,
+              "lo": -4,
+              "hi": -4,
+              "a": 5,
+              "b": -3,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "witness": null
+  }
+]

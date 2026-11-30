@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hindsight_only",
+    "initialA": 5,
+    "initialB": 5,
+    "upfront": 0,
+    "shockA": 8,
+    "shockB": 8,
+    "earlyCap": 5,
+    "lateCap": 0,
+    "reserve": 0,
+    "recovery": 0
+  },
+  {
+    "id": "contingent_transfers",
+    "initialA": 5,
+    "initialB": 5,
+    "upfront": 0,
+    "shockA": 8,
+    "shockB": 8,
+    "earlyCap": 5,
+    "lateCap": 3,
+    "reserve": 0,
+    "recovery": 0
+  },
+  {
+    "id": "extra_reserves",
+    "initialA": 8,
+    "initialB": 8,
+    "upfront": 0,
+    "shockA": 8,
+    "shockB": 8,
+    "earlyCap": 5,
+    "lateCap": 0,
+    "reserve": 0,
+    "recovery": 0
+  },
+  {
+    "id": "upfront_commitment",
+    "initialA": 5,
+    "initialB": 5,
+    "upfront": 2,
+    "shockA": 8,
+    "shockB": 8,
+    "earlyCap": 5,
+    "lateCap": 0,
+    "reserve": 0,
+    "recovery": 0
+  },
+  {
+    "id": "one_sided_risk",
+    "initialA": 5,
+    "initialB": 5,
+    "upfront": 0,
+    "shockA": 8,
+    "shockB": 1,
+    "earlyCap": 5,
+    "lateCap": 0,
+    "reserve": 0,
+    "recovery": 0
+  },
+  {
+    "id": "stronger_reserve_floor",
+    "initialA": 5,
+    "initialB": 5,
+    "upfront": 0,
+    "shockA": 8,
+    "shockB": 8,
+    "earlyCap": 5,
+    "lateCap": 3,
+    "reserve": 1,
+    "recovery": 0
+  }
+]

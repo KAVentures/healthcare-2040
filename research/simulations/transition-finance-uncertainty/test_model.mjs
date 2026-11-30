@@ -1,0 +1,11 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {grid,csv,summary,fixture,solve,verify} from "./model.mjs";
+const read=n=>readFileSync(new URL(n,import.meta.url),"utf8"),examples=JSON.parse(read("examples.json"));
+assert.equal(verify(),9898);
+assert.equal(csv(examples.map(summary)),read("summary.csv"));
+assert.deepEqual(examples.map(s=>({id:s.id,...solve(fixture(s))})),JSON.parse(read("example-certificates.json")));
+const rows=grid();
+const keys=Object.keys(rows[0]);
+const lines=read("sensitivity-1.csv")+read("sensitivity-2.csv").split("\n").slice(1).join("\n");
+assert.equal(csv(rows),lines);
