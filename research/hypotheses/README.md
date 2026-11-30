@@ -108,3 +108,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H70–H72: Administrative redesign.** Test simplification before assistance, full-perimeter work accounting and appropriate access under independently evaluated financial workflows. See [protocol](../protocols/administrative-redesign.md) and WP028. No empirical advantage established.
+
+
+**H73–H75: Vendor portability and continuity.** Test semantic/workflow migration, dependency-aware fallback and configuration-specific re-evaluation against strong conventional alternatives. See [protocol](../protocols/vendor-portability.md) and WP029. Untested hypotheses.

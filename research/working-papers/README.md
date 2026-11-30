@@ -49,3 +49,6 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP027 — Longitudinal panel denominators and independent reference audits](027-panel-denominators.md)
 
 - [WP028 — Administrative work conservation, reallocation and financial transfers](028-administrative-burden.md)
+
+
+- [WP029 — Shared dependency bounds and finite fallback capacity](029-dependency-resilience.md)

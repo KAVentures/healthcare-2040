@@ -200,3 +200,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## AI-native administration and financial workflows
 
 [Issue #12](https://github.com/KAVentures/healthcare-2040/issues/12) · [Programme](implementation/administration-2040/README.md) · [Evidence update](research/evidence-reviews/2026-administrative-redesign.md) · [Comparative protocol](research/protocols/administrative-redesign.md) · [Synthetic burden laboratory](research/simulations/administrative-burden/README.md) · [WP028](research/working-papers/028-administrative-burden.md).
+
+
+## Vendor portability and dependency-aware continuity
+
+[Issue #19](https://github.com/KAVentures/healthcare-2040/issues/19) · [Implementation programme](implementation/infrastructure/portability/README.md) · [Standards update](research/evidence-reviews/2026-portability-standards.md) · [Comparative protocol](research/protocols/vendor-portability.md) · [Reliability laboratory](research/simulations/dependency-resilience/README.md) · [WP029](research/working-papers/029-dependency-resilience.md). Synthetic research; no actual supplier or clinical reliability claims.
