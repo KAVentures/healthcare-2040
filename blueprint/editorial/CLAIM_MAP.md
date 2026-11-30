@@ -34,3 +34,7 @@ Review 15 records the official Swedish expenditure and policy anchors, England's
 ## Prevention and evidence translation update
 
 Review 17 and C081–C089 support the new prevention and learning chapters. These include the null LungIMPACT and LOOP clinical findings, the selected TIM-HF2 programme, a defined AI-led diabetes prevention noninferiority trial, conventional audit/feedback and trial-prescreening studies. E239 and E240 describe the same randomized cohort. New sections occur in the transition/future chapters of all three books; the chapter registry records evidence themes T02 and T10. No patient outcome benefit is inferred from detection, screening-time or uptake alone.
+
+## Clinical agent update
+
+Review 18 and C090–C097 anchor the new agent sections in all three books. The final Science publication is distinguished from the earlier preprint. The MIRA/AMIE simulations and administrative benchmarks measure different outcomes; do not rank clinical capabilities across them. WP011 is a hypothetical mathematical mechanism. No clinical authorization or safety timeline inferred.

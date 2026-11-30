@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.7 — 2026-11-30
+
+Added clinical-agent review 18, E248–E264, C090–C097, reference architecture, evaluation and execution contracts, comparative protocol, H31–H33, WP011, 54 synthetic verification cases, isolated stateful administrative-marker fixture, and updates to three manuscripts and structural register audit. Final Science abstract checked; other records mainly indexed; some full-text access blocked. Preprints explicitly marked. No Python execution, independent appraisal or clinical authorization.
+
 ## Research increment 0.2-draft.6 — 2026-11-30
 
 Added targeted prevention and translation review 17, E233–E247 and C081–C089, programme and operational dossiers, five comparative protocol concepts, WP010, 81 synthetic screening-capacity scenarios, test definitions and separately calculated results, H27–H30 and updates to all three manuscripts. Direct retrieval blocked for several indexed records. No empirical model calibration, Python execution or independent scientific appraisal.

@@ -131,6 +131,12 @@ More detection is not necessarily better care. A positive test needs the right c
 
 AI may also help find relevant research, compare source versions and prepare evidence summaries. A new article is not an approved change to patient care. Help evaluate the applicability, independent review, actual implementation and outcomes of proposed changes. Formal clinical trial eligibility and consent remain separate from any automated search.
 
+### Working with increasingly capable medical agents
+
+A 2026 published benchmark of sequential diagnosis reports strong performance from an AI system that actively requests information and revises its diagnostic assessment (C090). Other research tests simulated longitudinal consultations and EHR workflows. These are meaningful advances beyond medical question answering, but not proof that an agent can safely manage real patients.
+
+In future workflows, distinguish a recommendation from an actual action. An order described in a note is not necessarily an order placed; an acknowledged referral is not necessarily care completed. Review systems should be tested for errors they correct and errors they introduce. A second opinion is not independent simply because it comes from another model. The [clinical-agent programme](../../implementation/clinical-agents/README.md) proposes comparative evaluations and accountable recovery. It does not change professional authority or clinical protocols.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

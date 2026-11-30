@@ -1213,3 +1213,90 @@ Indexed official description; experimental research tool, final eligibility dete
 Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/
 
 Indexed abstract; uptake endpoint, not cancer mortality or evidence that generative AI is required.
+
+## Clinical agents and execution reliability — 2026-11-30
+
+## E248
+Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930
+
+Opened published PubMed abstract PMID 42912144. Use final publication rather than conflate with 2025 preprint estimates; all authors listed at Microsoft. Controlled benchmark, not prospective care.
+
+## E249
+Microsoft AI. Building Medical Superintelligence (22 October 2026). https://microsoft.ai/news/building-medical-superintelligence/
+
+Opened developer report accompanying E248; same underlying study, not independent replication. Describes newer-model experiments and partial benchmark release; verify actual configurations and artifacts.
+
+## E250
+Towards autonomous medical artificial intelligence agents. Nature (2026). https://doi.org/10.1038/s41586-026-10675-5
+
+Indexed primary article and PMC excerpts; direct publisher retrieval blocked. MIRA sandbox, retrospective cases and simulated patient interactions.
+
+## E251
+On-premise medical AI agents for reliable clinical decision-making. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04609-x
+
+Indexed primary article; local simulation, not prospective care. Extract model-selection and temperature protocol before comparisons.
+
+## E252
+Towards conversational artificial intelligence for disease management. Nature (2026). https://doi.org/10.1038/s41586-026-10764-5
+
+Indexed primary article. Three virtual simulated visits, randomized encounter order, 100 simulated patients; not patient outcomes.
+
+## E253
+Advancing conversational diagnostic AI with multimodal reasoning. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04371-0
+
+Indexed primary article and abstract PMID 42135531; exploratory 105 simulated consultations, not randomized clinical trial.
+
+## E254
+Benchmarking large language model-based agent systems for clinical decision tasks. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02443-6
+
+Indexed primary article and PMC excerpts; publisher retrieval blocked. Older model configurations, mixed accuracy gains and substantial resource use.
+
+## E255
+AgentClinic: a multimodal benchmark for tool-using clinical AI agents. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02674-7
+
+Indexed primary record; simulated encounters in nine specialties and seven languages. Patient and evaluator agent effects require appraisal.
+
+## E256
+MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents. NEJM AI (2025). https://doi.org/10.1056/AIdbp2500144
+
+Indexed publisher record. Simulated EHR tasks, not clinical outcomes.
+
+## E257
+MedAgentBench v2: Improving Medical LLM Agent Design (2026). https://pubmed.ncbi.nlm.nih.gov/41758153/
+
+Indexed proceedings abstract; prompts, tools and memory change together. No clinical deployment inferred.
+
+## E258
+PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments (2026). https://arxiv.org/abs/2605.02240
+
+Indexed preprint abstract, 100 multistep tasks adapted from consultations. Check publication status, exact version and scoring before extracting model ranks.
+
+## E259
+Stanford HAI. Measuring What Medical AI Can Actually Do (2026). https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do
+
+Indexed institutional overview of benchmark work. Action-execution failure breakdown is a subset of failures, not all cases; same underlying benchmark as E258.
+
+## E260
+HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks (2026). https://arxiv.org/abs/2604.09937
+
+Indexed preprint abstract, 135 simulated administrative tasks. Configuration-specific, not actual clinical or payer outcomes.
+
+## E261
+MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation (2026). https://arxiv.org/abs/2610.15714
+
+Indexed preprint abstract, 342 executable tasks; prior art for process-oriented evaluation. Not clinical validation.
+
+## E262
+Enhancing diagnostic capability with multi-agents conversational large language models. npj Digital Medicine (2025). https://doi.org/10.1038/s41746-025-01550-0
+
+Indexed primary article, benchmark comparison against older backbones with LLM evaluation; no prospective outcomes.
+
+## E263
+Too agreeable to be accurate? Sycophancy and diagnostic instability of large language models in medical diagnosis (2026). https://pubmed.ncbi.nlm.nih.gov/42721584/
+
+Indexed primary abstract; challenge-induced instability varies by model and case source. No natural prevalence estimate.
+
+## E264
+MPIB: A Benchmark for Medical Prompt Injection Attacks and Clinical Safety in LLMs (2026). https://aclanthology.org/2026.findings-emnlp.1670/
+
+Indexed conference paper, defensive evaluation of direct and retrieved-content attacks; not proof of deployed security. No attack instructions reproduced.

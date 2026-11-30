@@ -28,6 +28,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Prevention and longitudinal care](implementation/prevention/README.md) · [Evidence-to-practice](implementation/learning/EVIDENCE_TO_PRACTICE.md) · [Screening capacity research](research/simulations/screening-capacity/README.md)
 
+[Clinical-agent architecture](implementation/clinical-agents/README.md) · [Clinical agent evidence review](research/evidence-reviews/2026-clinical-agents.md) · [Verification-value research](research/simulations/verification-value/README.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

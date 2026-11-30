@@ -121,6 +121,12 @@ A future service might also help identify problems earlier and connect people wi
 
 Researchers can also investigate how new medical discoveries could reach patients sooner, including helping people find relevant clinical studies. A study team still needs to confirm eligibility, explain participation and obtain appropriate consent. The goal is more meaningful opportunities for good health, not constant surveillance or endless testing.
 
+### Medical intelligence that can follow through
+
+Researchers are developing AI that can ask further questions, seek information and reconsider an assessment as new findings become available. Some controlled diagnostic studies report results better than those of the participating doctors on the study tasks. Real patient care is a different test, involving physical examination, treatment, relationships and responsibility for what happens next.
+
+A future service should be able to do more than write a convincing plan. It needs to know whether an appropriate appointment or test has actually been arranged, who will respond and what happens if a step fails. A useful technology should make care more reliable, not leave patients to check whether a computer followed through. The project proposes investigating these systems carefully so that genuinely beneficial capabilities can reach people sooner.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.

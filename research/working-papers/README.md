@@ -15,3 +15,5 @@ These are AI-assisted mathematical and methodological working notes, not peer-re
 Each paper identifies established prior art and makes no unverified novelty claim. A mathematical proof of a property of a model is not a proof of patient benefit, clinical safety, or national economic impact. Synthetic experiments are mechanism demonstrations. External peer review, replication and empirical calibration are pending. See [evidence review 09](../evidence-reviews/2026-investment-complementarity.md).
 
 - [WP010 — Detection, prevalence and the capacity ceiling](010-detection-capacity.md)
+
+- [WP011 — Net value of verification and induced error](011-verification-value.md)

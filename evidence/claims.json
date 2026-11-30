@@ -1442,6 +1442,135 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed abstract only; not prospective recruitment or complete eligibility assessment."
+    },
+    {
+      "id": "C090",
+      "type": "observation",
+      "text": "The published sequential-diagnosis benchmark reports AI accuracy of 83.2% on NEJM case conference cases and 80.3% on MIMIC-IV-ED cases, versus participating generalist physicians' 36.1% and 46.8%, respectively.",
+      "sources": [
+        "E248"
+      ],
+      "locator": "Published PubMed abstract PMID 42912144, opened 2026-11-30",
+      "setting": "Interactive controlled diagnostic benchmarks",
+      "comparator": "Participating generalist physicians",
+      "outcome": "Diagnostic accuracy",
+      "design": "developer-led comparative benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Published abstract checked; full methods, reference access, selection, cost assumptions, judge validity and generalization require appraisal. No clinical outcome or autonomous-care comparison."
+    },
+    {
+      "id": "C091",
+      "type": "observation",
+      "text": "MIRA achieved reported diagnostic accuracy of 87.8% versus 78.1% for board-certified physicians and 71.1% for a mixed physician cohort in its selected sandboxed diagnostic evaluation.",
+      "sources": [
+        "E250"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "Simulated encounters with retrospective cases",
+      "comparator": "Physician comparator groups",
+      "outcome": "Diagnostic accuracy",
+      "design": "comparative simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary excerpts; case sampling and comparator details pending. Not patient care."
+    },
+    {
+      "id": "C092",
+      "type": "observation",
+      "text": "AMIE disease-management research evaluated three virtual visits with 100 simulated patients and randomized encounter order.",
+      "sources": [
+        "E252"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "Simulated longitudinal consultations",
+      "comparator": "Primary care physicians",
+      "outcome": "Multivisit management evaluation",
+      "design": "randomized-order simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical trial of real patient outcomes; full extraction pending."
+    },
+    {
+      "id": "C093",
+      "type": "observation",
+      "text": "A multimodal AMIE study evaluated 105 simulated telehealth encounters in a randomized blinded exploratory comparison.",
+      "sources": [
+        "E253"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "Simulated consultations",
+      "comparator": "Primary care physicians",
+      "outcome": "Exploratory dialogue evaluation",
+      "design": "comparative simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not randomized patient trial."
+    },
+    {
+      "id": "C094",
+      "type": "observation",
+      "text": "A 2026 benchmark study of OpenManus and Manus found limited gains in several medical reasoning tasks alongside increased computational demands.",
+      "sources": [
+        "E254"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "AgentClinic, MedAgentsBench and HLE benchmark configurations",
+      "comparator": "Backbone models and alternative configurations",
+      "outcome": "Accuracy and resources",
+      "design": "comparative benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Older configurations, heterogeneous tasks, no general estimate of agent improvement."
+    },
+    {
+      "id": "C095",
+      "type": "observation",
+      "text": "HealthAdminBench reports best end-to-end task success of 36.3% among tested configurations in its 135-task simulated administrative benchmark.",
+      "sources": [
+        "E260"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "Simulated EHR, payer and fax workflows",
+      "comparator": "Alternative computer-use configurations",
+      "outcome": "End-to-end task success",
+      "design": "preprint benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not actual payer decisions, clinical care or permanent capability ceiling."
+    },
+    {
+      "id": "C096",
+      "type": "observation",
+      "text": "Stanford's account of PhysicianBench reports that 62% of GPT-5.5 and 73% of Claude Opus 4.6 action-execution failures involved recording the intended action in a note without executing it in the EHR.",
+      "sources": [
+        "E258",
+        "E259"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "Long-horizon EHR benchmark",
+      "comparator": "Specified model configurations",
+      "outcome": "Failure subtype among action-execution failures",
+      "design": "institutional report of benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Subset denominator; not percentage of all tasks. Primary detailed extraction outstanding."
+    },
+    {
+      "id": "C097",
+      "type": "observation",
+      "text": "The AgentClinic benchmark evaluates simulated interactive tool-using clinical agents across nine specialties and seven languages.",
+      "sources": [
+        "E255"
+      ],
+      "locator": "Indexed primary or institutional records, review 18",
+      "setting": "Simulated clinical environments",
+      "comparator": "Alternative agent models",
+      "outcome": "Benchmark scope",
+      "design": "benchmark methods",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Simulated patient and judge behavior may influence results; no population-level clinical inference."
     }
   ]
 }

@@ -50,3 +50,10 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H27–H30: Prevention and scientific translation.** Test confirmation capacity and earlier detection, scalable preventive support with patient choice, faster independently reviewed evidence-to-practice, and equitable trial prescreening with actual research access. See [review 17](../evidence-reviews/2026-prevention-and-translation.md), WP010 and [comparative protocols](../protocols/prevention-and-translation.md). No assumed clinical effect.
+
+
+**H31: Sequential clinical intelligence.** Strong sequential reasoning architectures may improve appropriate information acquisition and clinical decision quality relative to static assistance and actual care; test prospective outcomes separately from benchmarks.
+
+**H32: Verification frontier.** A reviewer may improve weaker generators while degrading stronger ones if induced errors outweigh corrections. Test conditional transitions by severity and version; WP011 is conditional arithmetic, not empirical proof.
+
+**H33: Verified execution.** Independent postcondition checks and accountable recovery may reduce silent incomplete actions and duplicate work compared with output-only scoring. Test actual state, cost, receiving capacity and clinical outcomes. See [review 18](../evidence-reviews/2026-clinical-agents.md) and [protocol](../protocols/clinical-agent-architectures.md).

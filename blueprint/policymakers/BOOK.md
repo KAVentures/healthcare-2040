@@ -169,6 +169,14 @@ Fund appropriate prevention, confirmation, treatment and longitudinal response t
 
 The learning infrastructure should also help relevant clinical research reach patients. AI-assisted trial prescreening has promising time and retrieval evidence (C088–C089), but eligibility and consent remain with qualified study teams. Evaluate actual offers, formal screening and enrollment rather than search scores.
 
+### Prepare for agents that reason and act
+
+The October 2026 Science publication on sequential diagnosis reports 83.2% and 80.3% diagnostic accuracy for an AI orchestrator on complex case conference and emergency-department benchmarks, compared with 36.1% and 46.8% for participating generalist physicians (C090). These are controlled tasks, not prospective patient outcomes. They nevertheless motivate evaluating AI as an information-seeking reasoning system, not just a question-answering assistant. MIRA and AMIE research extends simulation into EHR and longitudinal encounters (C091–C093).
+
+The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation.
+
+An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
+
 ## 10. The learning healthcare system
 
 A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.
