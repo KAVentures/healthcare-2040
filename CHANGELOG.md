@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — cross-setting transitions — 2026-11-30
+
+Added cross-setting architecture, interface contract, service design, assurance and financing modules, comparative protocol, targeted evidence update, H63–H64 and WP025. Executed synthetic four-stage feedback model across 12 scenarios and 256 capacity combinations, with 2496 weekly group records and 512 sensitivity group summaries. 7 new source anchors; audit snapshots and structured claim promotion remain pending. Node wrapper and independent reproduction not executed. No measured clinical effects or authorization.
+
 ## Research increment — multi-route primary care flow — 2026-11-30
 
 Added WP024, H62, weekly primary/community flow model with explicit repeat review, two fictional groups, eight scenarios, 832 weekly records, 162 sensitivity combinations, executed JavaScript verification and a decision worksheet. The earlier cohort-list approach timed out and was replaced by aggregate group/stage accounting. Node wrapper and independent validation remain unexecuted. No clinical effects or forecasts.

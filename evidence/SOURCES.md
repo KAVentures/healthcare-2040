@@ -1639,3 +1639,40 @@ Indexed primary abstract, heterogeneous interventions and study designs; no pool
 Antibiotic prescribing in remote versus face-to-face consultations for acute respiratory infections in primary care in England: an observational study using target maximum likelihood estimation. 2023. https://pubmed.ncbi.nlm.nih.gov/37842171/
 
 Indexed primary abstract; observational adjusted estimates, different population and exposure from E324.
+
+## Cross-setting transitions — 2026-11-30
+
+## E328
+Transitional Care Interventions From Hospital to Community to Reduce Health Care Use and Improve Patient Outcomes: A Systematic Review and Network Meta-Analysis. https://pubmed.ncbi.nlm.nih.gov/38032642/
+
+Indexed source excerpts consulted; independent appraisal pending. 2023 network meta-analysis; 126 trials and 97,408 participants according to indexed full-text excerpt. Lower-complexity and medium-complexity interventions were associated with lower 30-day readmission odds versus usual care. Network assumptions, intervention definitions and heterogeneity require appraisal.
+
+## E329
+Patient- and family-centred care transition interventions for adults: a systematic review and meta-analysis of RCTs. https://pubmed.ncbi.nlm.nih.gov/38147502/
+
+Indexed source excerpts consulted; independent appraisal pending. 2023 meta-analysis; readmission incidence rate ratio 0.86 (95% CI 0.75–0.98), heterogeneity I² 73%. Not an AI effect; potential overlap with other reviews.
+
+## E330
+Effects of a Multimodal Transitional Care Intervention in Patients at High Risk of Readmission: The TARGET-READ Randomized Clinical Trial. https://pubmed.ncbi.nlm.nih.gov/37126338/
+
+Indexed source excerpts consulted; independent appraisal pending. 2023 multicentre Swiss randomized trial; no significant reduction in composite 30-day unplanned readmission or death. Does not establish equivalence or rule out other interventions.
+
+## E331
+The effectiveness of interventions on clinical and patient-reported outcomes in hospital-to-home transitions of older adults: a systematic review. https://pmc.ncbi.nlm.nih.gov/articles/PMC12586821/
+
+Indexed source excerpts consulted; independent appraisal pending. 2025 systematic review; indexed excerpts describe 25 randomized trials involving 17,542 participants and multiple outcome domains. No pooled effect extracted.
+
+## E332
+Hospital Discharge Planning—An Investigation of Outcomes and Interventions. https://pubmed.ncbi.nlm.nih.gov/41130716/
+
+Indexed source excerpts consulted; independent appraisal pending. Umbrella review; indexed abstract describes weak or lacking evidence for associations with quality of life, ED visits, mortality and overall health. Review-level overlap and strength-of-evidence methods require appraisal.
+
+## E333
+Effect of health information technology (HIT)-based discharge transition interventions on patient readmissions and emergency room visits: a systematic review. https://pubmed.ncbi.nlm.nih.gov/35167689/
+
+Indexed source excerpts consulted; independent appraisal pending. 2022 systematic review; indexed abstract identifies research gaps and need for theory-driven design. No pooled effect extracted; not frontier AI evidence.
+
+## E334
+Readmissions and Adverse Events After Discharge. https://psnet.ahrq.gov/primer/readmissions-and-adverse-events-after-discharge
+
+Indexed source excerpts consulted; independent appraisal pending. AHRQ safety primer; context and implementation considerations, not independent trial evidence.

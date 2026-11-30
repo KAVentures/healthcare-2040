@@ -96,3 +96,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H62: Complete multi-route flow.** Explicit measurement of repeat work, route capacity and receiving services may improve primary-care access and resource decisions compared with isolated contact metrics. Test on independent reconciled data with clinical outcomes. WP024 is a hypothetical mechanism model.
+
+
+**H63–H64: Cross-setting transition reliability and work accounting.** Test complete care with verified ownership and receiving capacity against strong conventional improvement and isolated assistance; compare whole-perimeter work and outcomes against sender-only metrics. See [protocol](../protocols/cross-setting-transition.md) and WP025. No empirical AI effect established.

@@ -41,3 +41,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP023 — Hospital flow conservation and migration of bottlenecks](023-hospital-flow-conservation.md)
 
 - [WP024 — Multi-route access, repeat work and downstream capacity](024-primary-care-route-capacity.md)
+
+- [WP025 — Cross-setting transitions, feedback and the receiving-capacity frontier](025-cross-setting-interface.md)

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "baseline",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "prepare_only",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 180,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "accept_only",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 180,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "receive_only",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 165,
+        "recover": 35
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "recovery_only",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 65
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "lower_rejection",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.04,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.09,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "lower_return",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.03,
+          "extra": 0.02
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.06,
+          "extra": 0.04
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "joint",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.04,
+          "return": 0.03,
+          "extra": 0.02
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.09,
+          "return": 0.06,
+          "extra": 0.04
+        }
+      ],
+      "capacity": {
+        "prepare": 160,
+        "accept": 160,
+        "receive": 145,
+        "recover": 55
+      },
+      "events": []
+    }
+  },
+  {
+    "id": "receiving_outage",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": [
+        {
+          "start": 35,
+          "end": 42,
+          "capacity": {
+            "receive": 0.25
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "outage_recovery",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": [
+        {
+          "start": 35,
+          "end": 42,
+          "capacity": {
+            "receive": 0.25
+          }
+        },
+        {
+          "start": 43,
+          "end": 54,
+          "capacity": {
+            "receive": 1.75,
+            "recover": 1.5
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "demand_surge",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.08,
+          "return": 0.06,
+          "extra": 0.04
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.18,
+          "return": 0.12,
+          "extra": 0.08
+        }
+      ],
+      "capacity": {
+        "prepare": 120,
+        "accept": 120,
+        "receive": 115,
+        "recover": 35
+      },
+      "events": [
+        {
+          "start": 35,
+          "end": 50,
+          "arrivals": 1.4
+        }
+      ]
+    }
+  },
+  {
+    "id": "surge_joint",
+    "config": {
+      "weeks": 104,
+      "groups": [
+        {
+          "id": "A",
+          "arrivals": 70,
+          "reject": 0.04,
+          "return": 0.03,
+          "extra": 0.02
+        },
+        {
+          "id": "B",
+          "arrivals": 30,
+          "reject": 0.09,
+          "return": 0.06,
+          "extra": 0.04
+        }
+      ],
+      "capacity": {
+        "prepare": 160,
+        "accept": 160,
+        "receive": 145,
+        "recover": 55
+      },
+      "events": [
+        {
+          "start": 35,
+          "end": 50,
+          "arrivals": 1.4
+        }
+      ]
+    }
+  }
+]
