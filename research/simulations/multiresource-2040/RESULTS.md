@@ -44,3 +44,7 @@ The cognition-only scenario increases role capacity but retains the reference ph
 The high-review scenario demonstrates the consequences of additional human work. The retention scenario is an assumed workforce change, not a claim that AI improves retention. Additional demand can consume capacity and increase backlog even when more patients receive appropriate care. Costs include the assumed workforce, capacity and programme; a lower unit cost can coexist with higher total spending.
 
 All scenario numbers are conditional on fixed mix, full fluid resource pooling, no attrition, and constant quality not evaluated. A real service may not attain any of these bounds. There are no patient-level wait distributions, QALYs, harm estimates or employment forecasts. Use the full [CSV](results.csv) for year-specific trajectories and [inputs](scenarios.json) to understand each comparison.
+
+## Further sensitivity
+
+The [inverse planning extension](SENSITIVITY.md) examines a 72-combination grid and 18 conditional threshold cases rather than relying on any one trajectory. These are synthetic inputs, not probabilities or forecasts.

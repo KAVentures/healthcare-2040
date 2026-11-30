@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.5 — 2026-11-30
+
+Added WP009, a conditional inverse-capacity proof and workload ceiling, 72-combination deterministic sensitivity grid, 18 threshold cases, reproducible CSVs, Python definitions and tests, H26 and implementation guidance. JavaScript scenario arithmetic performed independently; Python execution, calibration and review remain pending. No probabilities, clinical outcomes or policy investment rates estimated.
+
 ## Research increment 0.2-draft.4 — 2026-11-30
 
 Added workforce and fiscal context review 16, E225–E232 and C077–C080, multi-resource workforce and capacity transition prototype, 8 synthetic scenarios/120 annual results, outcome-denominator accounting, two mathematical notes WP007–WP008, test definitions, comparative calibration protocol, quantitative implementation companion and H24–H25. All three manuscripts and evidence audit updated. Synthetic calculations performed separately in JavaScript; Python execution and independent appraisal pending. No clinical effects or national spending forecasts claimed.

@@ -30,3 +30,7 @@ If a future scenario only succeeds with a specific downstream growth rate, deter
 Do not rank clinically ineligible interventions by modeled financial benefit. Report outcome and resource trade-offs, uncertainty and distribution separately. If a modeled scenario shows high output but worsening clinical outcomes, the design must be evaluated against the clinical criteria rather than accepted because of throughput.
 
 A useful model identifies the evidence and resources needed for a decision, not a precise number that substitutes for a decision. See the [calibration protocol](../../research/protocols/multiresource-transition.md).
+
+## Inverse planning
+
+Before committing to a particular capacity expansion, ask whether all other resources can meet the target even when the candidate bottleneck is relaxed. Use conditional sensitivity analysis to identify necessary prerequisites. The [inverse-capacity example](../../research/simulations/multiresource-2040/SENSITIVITY.md) proves monotonicity only under fixed arrivals and independent workforce and physical resources. Real investments can change both. Treat the results as questions to resolve, not investment rates to adopt.

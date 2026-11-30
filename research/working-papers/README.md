@@ -10,5 +10,6 @@ These are AI-assisted mathematical and methodological working notes, not peer-re
 - [WP006 — Cross-boundary incentives and the capacity dividend](006-cross-boundary-incentives.md)
 - [WP007 — The multi-resource capacity frontier and the workforce transition](007-multiresource-transition.md)
 - [WP008 — Coverage expansion and population outcomes](008-coverage-and-health-outcomes.md)
+- [WP009 — Inverse capacity planning and a workforce ceiling](009-inverse-capacity-planning.md)
 
 Each paper identifies established prior art and makes no unverified novelty claim. A mathematical proof of a property of a model is not a proof of patient benefit, clinical safety, or national economic impact. Synthetic experiments are mechanism demonstrations. External peer review, replication and empirical calibration are pending. See [evidence review 09](../evidence-reviews/2026-investment-complementarity.md).

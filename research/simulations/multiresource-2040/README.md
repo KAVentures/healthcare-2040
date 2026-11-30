@@ -35,3 +35,7 @@ Reference; constrained; cognition-only; accelerated joint; additional demand; hi
 Validate against local task data, actual FTE and productive hours, capacity and demand, and independent clinical outcomes. Introduce heterogeneous episodes, more roles, stochastic queues, alternative routes, observed price trajectories, costs of failed attempts, quality, equity and financial protection where data support them. Do not interpret case counts as health gain or use this model to decide clinical authority.
 
 See [WP007](../../working-papers/007-multiresource-transition.md), [WP008](../../working-papers/008-coverage-and-health-outcomes.md) and [review 16](../../evidence-reviews/2026-workforce-and-quantitative-transition.md).
+
+## Inverse planning extension
+
+The [sensitivity grid and inverse analysis](SENSITIVITY.md) vary review, additional demand, retention and physical growth, and establish when a role-capacity bound prevents clearing the backlog through physical growth alone. See WP009 for assumptions and proof. CSVs were separately calculated; Python execution remains pending.

@@ -44,3 +44,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 **H24: Multi-resource transition.** Role-specific workload reductions, retention and physical-capacity changes can produce different binding constraints over time. Test predicted resource bottlenecks and actual completion and costs using locally calibrated data and comparative design.
 
 **H25: Population outcomes and coverage.** An access redesign may change the whole-cohort health outcome differently from its user-only endpoint. Test complete follow-up and alternative routes, including nonusers; no assumption of acceptable clinical inferiority. See WP007–WP008 and [calibration protocol](../protocols/multiresource-transition.md).
+
+
+**H26: Inverse capacity planning.** A service that appears to need physical expansion may have a role-specific workload or workforce ceiling that precludes its desired throughput even with abundant physical capacity. Test with actual resource and pathway data, and compare the predictions of WP009 with observed bottlenecks. The mathematical result is conditional; the empirical value of using it is unresolved.

@@ -24,7 +24,7 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Sweden 2040 implementation programme](systems/sweden/IMPLEMENTATION_2040.md) · [Comparative country pilot matrix](systems/COMPARATIVE_PILOT_MATRIX.md) · [Cross-boundary economics](research/working-papers/006-cross-boundary-incentives.md) · [Financing sensitivity](research/simulations/cross-boundary/SENSITIVITY.md)
 
-[Multi-resource 2040 scenario laboratory](research/simulations/multiresource-2040/README.md) · [Quantitative decision framework](implementation/transition/QUANTITATIVE_DECISIONS.md) · [Workforce and transition evidence review](research/evidence-reviews/2026-workforce-and-quantitative-transition.md)
+[Multi-resource 2040 scenario laboratory](research/simulations/multiresource-2040/README.md) · [Inverse capacity and sensitivity analysis](research/simulations/multiresource-2040/SENSITIVITY.md) · [Quantitative decision framework](implementation/transition/QUANTITATIVE_DECISIONS.md) · [Workforce and transition evidence review](research/evidence-reviews/2026-workforce-and-quantitative-transition.md)
 
 ### Research and implementation library
 
