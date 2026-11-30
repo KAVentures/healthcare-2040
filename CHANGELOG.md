@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.2 — 2026-11-30
+
+Expanded Sweden, England and US implementation companions, Sweden region–municipality pilot and data dictionary, comparative pilot matrix, official evidence review with E216–E224 and C070–C076, H23, WP006, cross-boundary economic prototype, tests and separately calculated worked results. Updated all three audience manuscripts. No empirical AI savings, local legal approval, independent appraisal or Python execution claimed.
+
 ## Editorial increment 0.2-draft.1 — 2026-11-30
 
 Added targeted verification and counterevidence review, E214–E215 published correspondence and reply, C069, explicit Kenyan pragmatic trial null primary outcome in all three books, structural evidence audit and reproducible snapshot, independent review queue and Python audit/test definitions. Selected source records rechecked; full-text access to correspondence blocked. No formal independent appraisal or Python execution performed.

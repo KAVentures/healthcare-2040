@@ -39,3 +39,7 @@ Official starting points (to be extracted and independently verified in country 
 - [International infrastructure evidence review](../research/evidence-reviews/2026-international-infrastructure.md)
 
 All profiles are provisional contextual research roadmaps, not completed country assessments.
+
+## Deeper comparative implementation — 30 November 2026
+
+[Sweden 2040](sweden/IMPLEMENTATION_2040.md) · [England](england/IMPLEMENTATION_2040.md) · [United States](united-states/IMPLEMENTATION_2040.md) · [Comparative pilot matrix](COMPARATIVE_PILOT_MATRIX.md). These are proposals grounded in targeted official sources, not completed evaluations.

@@ -58,3 +58,7 @@ Additional stop or revision conditions: inability to provide safe fallback, unac
 The official sources establish policy and infrastructure context only. A complete profile must still extract dated indicators, laws and regulatory scope, payer/provider responsibilities, current workforce/capacity, evidence from local deployments, patient preferences, costs and financing. Check actual implementation and amendments, not only announcements. Do not assign national performance rankings or transfer effects without justification.
 
 See [comparison and transportability](../transportability.md), [financing](../../implementation/financing/README.md), [deployment](../../implementation/deployment/README.md) and [shared roadmap](../../implementation/ROADMAP.md).
+
+## Expanded implementation companion
+
+[Administrative simplification and accountable care](IMPLEMENTATION_2040.md), including the April 2026 proposed rule E224 as a proposal rather than final law.

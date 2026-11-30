@@ -1118,6 +1118,120 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Neither letter is a new empirical validation; full texts and independent appraisal pending."
+    },
+    {
+      "id": "C070",
+      "type": "observation",
+      "text": "Statistics Sweden reported 2024 current health expenditure of SEK 719 billion, 11.2% of GDP; general government financed 86% and households 13%.",
+      "sources": [
+        "E216"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "Sweden, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Current health expenditure and financing",
+      "design": "official national accounts",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Rounded financing shares, nominal expenditure; not a regional budget or estimate of AI-addressable expenditure."
+    },
+    {
+      "id": "C071",
+      "type": "observation",
+      "text": "SCB's corrected regional accounts table reports SEK 348,711 million in 2024 regional healthcare net costs excluding medicines under the pharmaceutical benefits scheme, of which SEK 64,689 million was primary care.",
+      "sources": [
+        "E217"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "Swedish regions, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Net cost by activity",
+      "design": "official regional accounts",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Current prices, net costs and exclusion specified; do not add to or directly equate with SHA total."
+    },
+    {
+      "id": "C072",
+      "type": "observation",
+      "text": "Socialstyrelsen describes amendments effective 1 July 2026 clarifying region–municipality cooperation, primary-care responsibilities and access when needed to physician and nurse medical assessment around the clock in municipal healthcare.",
+      "sources": [
+        "E218"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "Sweden, 2026",
+      "comparator": "Not applicable",
+      "outcome": "Official explanation of statutory amendments",
+      "design": "official legal guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific legal application requires primary legislation and local review; no AI delegation authority implied."
+    },
+    {
+      "id": "C073",
+      "type": "observation",
+      "text": "Socialstyrelsen published a 2026 report on projected primary-care staffing benchmarks through 2040 under current work patterns.",
+      "sources": [
+        "E219"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "Sweden, primary care",
+      "comparator": "Not applicable",
+      "outcome": "Workforce planning",
+      "design": "official projection context",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No specific staffing numbers extracted; not an AI-adjusted forecast or fixed staffing requirement."
+    },
+    {
+      "id": "C074",
+      "type": "observation",
+      "text": "SKR reported that in May 2026, 73% of patients waiting for an operation or other intervention had waited less than the 90-day guarantee limit, versus 68% one year earlier.",
+      "sources": [
+        "E220",
+        "E221"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "Swedish waiting-list snapshot",
+      "comparator": "May 2025",
+      "outcome": "Waiting-list status",
+      "design": "official association descriptive statistics",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Stock of waiting patients, not completed-episode wait probability; definition and reporting completeness require review."
+    },
+    {
+      "id": "C075",
+      "type": "observation",
+      "text": "England's 10 Year Health Plan prioritizes shifts from hospital to community, analogue to digital, and sickness to prevention; the 2026 neighbourhood framework further describes planned community service changes.",
+      "sources": [
+        "E222",
+        "E223"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "England",
+      "comparator": "Not applicable",
+      "outcome": "Policy priorities",
+      "design": "official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Planned changes rather than measured effects; not UK-wide."
+    },
+    {
+      "id": "C076",
+      "type": "observation",
+      "text": "CMS released a proposed rule in April 2026 addressing interoperability and prior authorization for drugs, extending beyond the non-drug focus of the 2024 final rule.",
+      "sources": [
+        "E224"
+      ],
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "setting": "United States, specified proposed scope",
+      "comparator": "Existing final rule",
+      "outcome": "Proposed regulatory change",
+      "design": "official proposal",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Do not treat as enacted; check current final rule, covered payer and service, and legal requirements."
     }
   ]
 }

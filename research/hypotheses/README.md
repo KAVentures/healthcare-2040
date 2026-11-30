@@ -36,3 +36,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H22: Shared evaluation acceleration.** Reusable common assessment and integration work, combined with independent local validation, may shorten time to decision and reduce cost at comparable evidence quality. Measure actual transfer, common-mode errors, costs and clinical outcomes; no presumption of effectiveness. See WP005 and [protocol](../protocols/shared-evaluation.md).
+
+
+**H23: Cross-boundary incentives.** Joint measurement and appropriately governed financing may enable beneficial pathway redesign when the institution investing in it is not the institution receiving the benefit. Test actual actor-level resources, cash, patient outcomes, access and harms against ordinary arrangements. See WP006 and [comparative protocol](../protocols/cross-boundary-implementation.md). No assumed effect.

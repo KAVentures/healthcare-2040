@@ -101,6 +101,12 @@ Finally, make continuous improvement part of ordinary healthcare. A useful disco
 
 The project uses 2040 as a planning horizon, not a deadline or guarantee. If technology and evidence improve quickly, some changes may happen much earlier. If a service has not been shown to help, it should not be introduced simply to meet a target.
 
+### How this might work in different countries
+
+In Sweden, one opportunity is to help hospitals, local medical teams and municipal healthcare services work together more reliably. Recent reforms clarify cooperation and access to medical assessment. A technology might help prepare the right information, but a patient still needs a qualified service that can actually provide the next step.
+
+In England, a similar idea could support local community services. In the United States, better information exchange might reduce unnecessary administrative delays. Each country would need to choose the changes that fit its own healthcare system. The shared aim is that people receive appropriate care rather than being left to navigate organizational boundaries themselves.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.

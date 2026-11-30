@@ -65,6 +65,12 @@ Do not confuse administrative state with clinical state. A message sent is not a
 
 The best improvements may involve several changes together. An assistant that prepares specialist requests could be paired with a better consultation agreement and protected specialist capacity. A scheduling tool may work better when cancellation causes and physical resources are addressed. Your practical knowledge of the pathway is essential to identifying these dependencies.
 
+### Working across organizational boundaries
+
+In Sweden, the 2026 reforms described by Socialstyrelsen clarify collaboration between regions and municipalities and access to physician and nurse medical assessment when needed in municipal healthcare (C072). A useful digital workflow should help professionals fulfil those responsibilities, not obscure them. For example, a discharge document can be prepared more efficiently, but the receiving team still needs the actual information, equipment, staff and authority to provide care. Measure the work of both sending and receiving teams. A good result is an appropriate completed transition with reliable follow-up, not a faster document alone.
+
+The [proposed Swedish continuity pilot](../../systems/sweden/REGION_MUNICIPAL_PILOT.md) describes how to evaluate such a change without treating a generated plan as clinical authorization. The approach can be adapted elsewhere after checking local arrangements.
+
 ## 6. Your specialty may change differently from another
 
 The project proposes task-specific plans for twelve clinical disciplines. A radiologist, surgeon, psychiatrist and community nurse work with different types of information, physical demands and clinical responsibilities. The same model capability can therefore produce different benefits and risks.

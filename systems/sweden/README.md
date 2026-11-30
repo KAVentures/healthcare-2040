@@ -60,3 +60,10 @@ Additional stop or revision conditions: inability to provide safe fallback, unac
 The official sources establish policy and infrastructure context only. A complete profile must still extract dated indicators, laws and regulatory scope, payer/provider responsibilities, current workforce/capacity, evidence from local deployments, patient preferences, costs and financing. Check actual implementation and amendments, not only announcements. Do not assign national performance rankings or transfer effects without justification.
 
 See [comparison and transportability](../transportability.md), [financing](../../implementation/financing/README.md), [deployment](../../implementation/deployment/README.md) and [shared roadmap](../../implementation/ROADMAP.md).
+
+## Expanded implementation companion
+
+- [Sweden 2040 programme](IMPLEMENTATION_2040.md)
+- [Region–municipality continuity pilot](REGION_MUNICIPAL_PILOT.md)
+- [Baseline and evaluation data dictionary](SCORECARD_AND_DATA.md)
+- [Updated official evidence review](../../research/evidence-reviews/2026-sweden-and-comparative-implementation.md)

@@ -1047,3 +1047,50 @@ Published correspondence concerning E001. Indexed publisher record checked; dire
 Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7
 
 Indexed author reply checked; direct article retrieval blocked on this pass. Authors recognize potential contamination and evaluator-affinity limitations in benchmark results while maintaining their conclusion within the real-query comparison and deployment conditions. Not an independent replication.
+
+## Country implementation and financial baselines — 2026-11-30
+
+## E216
+Statistics Sweden. System of Health Accounts 2024, statistical release 31 March 2026. https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/national-accounts/system-of-health-accounts-sha/pong/statistical-news/system-of-health-accounts-2024/
+
+Opened official release; current health expenditure, financing and function shares. This is not a regional provider budget.
+
+## E217
+Statistics Sweden. Costs by activity for regions, 2020–2024, corrected 28 April 2026. https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/pong/tabell-och-diagram/kommun--och-regionsektorn-2024/kostnader-per-verksamhetsomrade-for-regioner-20202024-korrigerad-2026-04-28/
+
+Opened official table and notes; net costs excluding medicines under the pharmaceutical benefits scheme, nominal SEK million. Corrected publication, not SHA totals.
+
+## E218
+Socialstyrelsen. Nästa steg för en god och nära vård. https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/
+
+Opened official explanatory page for amendments effective 1 July 2026. Consult primary legislation and local legal advice for application; not authority for AI clinical delegation.
+
+## E219
+Socialstyrelsen. Prognosbaserade riktvärden för bemanning i primärvården 2040. https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/
+
+Opened official announcement referencing report 2026-5-10277, 29 May 2026. Describes projections under current work patterns; report extraction pending, no AI adjustment asserted.
+
+## E220
+SKR. Svensk vård har goda resultat – och stora skillnader (November 2026). https://skr.se/pressrum/aktuellt/nyhetsarkiv/svenskvardhargodaresultatochstoraskillnader.12411.html
+
+Opened official association summary; May waiting-list snapshot, not individual probability of treatment within guarantee.
+
+## E221
+SKR. Aktuellt vårdgarantiläge. https://extra.skr.se/vantetiderivarden/vantetidsstatistik/aktuelltvardgarantilage.46227.html
+
+Indexed official definitions, reporting schedules and waiting contacts. Extract underlying dated data before regional comparisons.
+
+## E222
+Department of Health and Social Care. Fit for the future: 10 Year Health Plan for England, executive summary, updated 30 July 2025. https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary
+
+Indexed official plan; commitments rather than evaluated outcomes. England only.
+
+## E223
+Department of Health and Social Care. Neighbourhood health framework (2026). https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework
+
+Indexed official framework; delivery ambitions and community pathways, not observed outcomes.
+
+## E224
+CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule
+
+Indexed official proposal dated April 2026; explicitly proposed, not treated as finalized. Verify subsequent rulemaking before operational use.

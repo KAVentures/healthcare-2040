@@ -129,6 +129,16 @@ More capable AI may expand the reach of scarce expertise. This is an opportunity
 
 See [international profiles](../../systems/README.md), [equity toolkit](../../implementation/equity/README.md) and [WP004](../../research/working-papers/004-access-and-denominators.md).
 
+### A concrete starting point: Sweden
+
+The Swedish example illustrates why national financial context and operational budgets must be distinguished. SCB reports SEK 719 billion of current health expenditure in 2024, 11.2% of GDP, while a separate regional accounts measure reports SEK 348.711 billion of regional net healthcare cost excluding medicines within the pharmaceutical benefits scheme (C070–C071). Neither total is a measure of AI-addressable work. Avoid multiplying the national budget by an assumed automation percentage.
+
+Sweden's July 2026 primary-care and municipal-care reforms clarify cooperation and access to medical assessment (C072). They create a practical starting point for studying whether increasingly capable intelligence can improve existing coordination duties, including timely handoffs, preparation of relevant information and continuity. Actual medical assessment, receiving capacity and clinical responsibility remain necessary.
+
+A hospital can release useful staffed capacity while a receiving community service incurs extra expenditure. A joint programme should measure each actor's actual resource and cash effect, then examine lawful financing and patient outcomes. In an invented example, a regional cash benefit of SEK 1.2 million and additional municipal expenditure of SEK 0.7 million leave a joint cash benefit of SEK 0.5 million. A payment between SEK 0.7 and 1.2 million could leave neither institution financially worse off, assuming those measured cash effects really exist. The example is not an empirical Swedish saving. Released capacity without a cash effect changes the result.
+
+England's existing neighbourhood policy and the United States' applicable interoperability requirements point toward different early studies (C075–C076). The shared principle is to redesign a real organizational boundary and compare the entire patient pathway. The proposed [comparative matrix](../../systems/COMPARATIVE_PILOT_MATRIX.md) and [Sweden implementation programme](../../systems/sweden/IMPLEMENTATION_2040.md) make these choices concrete.
+
 ## 9. A programme from the first budget to 2040
 
 The first 100 days should establish the institution's capacity to make better decisions. Nominate a small number of high-value service problems; establish the baseline, owners and comparators; agree evidence and integration requirements; fund evaluation and actual pathway capacity; review initial results and blockers. The programme need not deliver a high-risk clinical deployment within 100 days to succeed.
