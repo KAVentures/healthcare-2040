@@ -24,3 +24,7 @@ This programme complements the [emergency and intensive care specialty plan](../
 | [Implementation](PROGRAMME.md) | Conditional investment through 2040 |
 
 See [supplemental evidence](../../research/evidence-reviews/2026-acute-care-monitoring.md) and [research protocol](../../research/protocols/acute-care-monitoring.md). No patient data, live system or clinical authorization.
+
+## Quantitative companions
+
+[Temporal evidence replay](../../research/simulations/acute-temporal-replay/README.md) · [Episode and response laboratory](../../research/simulations/acute-alert-response/README.md) · [WP037](../../research/working-papers/037-temporal-alert-response.md). All data are fictional. No live alert, clinical decision, triage rule or patient outcome forecast.

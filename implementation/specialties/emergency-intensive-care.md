@@ -44,3 +44,7 @@ Calendar horizons are not forecasts. Advance sooner when evidence supports it; r
 Extra alerts or faster assessment can worsen congestion if inpatient transfer or staffing is constrained.
 
 This is a proposed mechanism, not an observed effect in this specialty. Compare complementary investments and preserve unfavorable findings.
+
+## Detailed acute-care programme
+
+The [acute-care 2040 programme](../acute-care-2040/README.md) extends this specialty plan with temporal source availability, monitoring, notification and episode accounting, independent review, actual receiving care, surge and ICU continuity. The [working paper WP037](../../research/working-papers/037-temporal-alert-response.md) documents synthetic models. Neither the models nor evidence review establishes a new clinical permission.

@@ -21,3 +21,7 @@ The arbitrary observation window counts receiving completions within a fixed num
 1536 period rows, 1536 arrival-cohort outcome rows and 1944 factorial sensitivity cases. 90 explicit assertions and 1881600 internal balance/capacity checks executed directly in JavaScript for named and grid runs; Node filesystem reproduction and independent review remain outstanding. Repeated counts and sensitivity cases are not independent patients or empirical observations.
 
 [Inputs](inputs.json) · [Summary](summary.csv) · [Results](RESULTS.md). No calibration, clinical priority, live alert logic or implementation authority.
+
+## Published reproducibility records
+
+[1,536 period rows](trajectories.csv) · [1,536 arrival-cohort outcome rows](cohorts.csv) · [1,944 sensitivity configurations](sensitivity.csv) · [WP037](../../working-papers/037-temporal-alert-response.md). The included Node test compares the generated data byte-for-byte, but has not been run in the filesystem. These are deterministic research outputs, not independent observations.

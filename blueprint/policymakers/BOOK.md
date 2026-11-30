@@ -475,6 +475,14 @@ The next frontier of medical intelligence includes physical work, but text reaso
 
 The [physical-care programme](../../implementation/physical-care-2040/README.md) distinguishes surgeon control, bounded assistance, physical resources, team competence, interruption and appropriate recovery. The [working note](../../research/working-papers/036-physical-care-capacity.md) illustrates simultaneous room, staff, device and receiving constraints and common-dependency limitations. More devices alone may not improve actual completed care. Invest in meaningful clinical evidence and complete services, compare stronger ordinary alternatives, and preserve patient choice. No clinical deployment or authorization follows from a synthetic model.
 
+## Emergency medicine, intensive care and real-time clinical intelligence
+
+A capable intelligence layer may help acute services organize rapidly changing clinical information, recognize uncertainty and coordinate timely appropriate care. Existing evidence is heterogeneous: the 2026 randomized passive deterioration-risk display trial E316 did not establish improvement in its clinical primary outcome. COMPOSER's before-and-after evaluation reported favorable associations, whereas the 2021 external validation of a proprietary sepsis model demonstrated substantial missed cases and notification burden in the studied configuration. Continuous postoperative monitoring reduced desaturation duration in a defined randomized comparison, but this is not a demonstrated mortality effect. See the [acute-care evidence note](../../research/evidence-reviews/2026-acute-care-monitoring.md), whose additional records await canonical extraction and independent appraisal.
+
+The [acute-care programme](../../implementation/acute-care-2040/README.md) emphasizes information availability at the decision time, independent reference episodes, actual assessment, receiving capacity, physical care and service recovery. A retrospective evaluation that admits later observations or corrections may exaggerate what a system could have known, although leakage need not favor a particular model. Notification count is not a count of successfully treated people.
+
+The [working note](../../research/working-papers/037-temporal-alert-response.md) illustrates a further structural risk: more detection or fewer redundant notices need not increase timely completion if another necessary resource is limiting. The model is entirely synthetic. Evaluate complete services, including ordinary alternatives, clinically meaningful outcomes, actual staffing and patient access. Preserve appropriate clinical authority and care during outages; do not use synthetic rules to triage, suppress notices or direct treatment.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

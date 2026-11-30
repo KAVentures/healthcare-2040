@@ -66,3 +66,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP035 — Paired diagnostic information, joint errors and receiving constraints](035-diagnostic-information.md)
 
 - [WP036 — Complementary physical resources, interruptions and fallback](036-physical-care-capacity.md)
+
+- [WP037 — Time-faithful evidence, repeated notifications and response bottlenecks](037-temporal-alert-response.md)

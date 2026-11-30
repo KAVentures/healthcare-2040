@@ -353,6 +353,12 @@ Intelligent assistance may support preparation, perception and some bounded phys
 
 Maintain actual team competence and appropriately validated recovery arrangements. An uncertain physical action is not permission to repeat it. A model's uptime is not evidence that a complete service is available. The [physical-care programme](../../implementation/physical-care-2040/README.md) provides comparative research and resource accounting, not procedural instructions. Clinical decisions and device-specific procedures remain with the applicable authorized services.
 
+## Real-time information and actual bedside care
+
+Acute care requires reliable information about a changing situation. Distinguish the time a measurement was obtained from the time it became available, and preserve corrections. A missing value is not a normal finding. A model-generated summary does not establish that a physical assessment or action occurred.
+
+Repeated notifications may concern an existing issue, a new issue or a mistaken association. Acknowledgment is not assessment or completion of care. Review arrangements must involve actual capacity and clinical responsibility, including appropriate alternatives when technology fails. Evaluate missed events, false alarms, workload, actual receiving care and meaningful patient outcomes, not merely the number of predictions. The [acute-care programme](../../implementation/acute-care-2040/README.md) provides research designs and synthetic accounting, not clinical thresholds or instructions.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

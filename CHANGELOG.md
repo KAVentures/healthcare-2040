@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — acute-care monitoring and response — 2026-11-30
+
+Added acute-care programme, targeted supplemental evidence, WP037, H100–H102, temporal replay and alert-response laboratories, and all three manuscript updates. Executed 741 temporal assertions, 90 alert-response assertions and 1,881,600 internal checks across named and grid runs. Published 240 temporal and 1,944 alert-response sensitivity cases, 1,536 period records and 1,536 cohort outcome records. All data are synthetic. No empirical calibration, clinical authorization, independent appraisal or Node filesystem reproduction claimed.
+
 ## Research increment — physical care and robotics — 2026-11-30
 
 Added physical-care programme, evidence review, WP036, H97–H99, resource-flow and dependency laboratories, and three manuscript updates. Executed 66 flow assertions, 1,359,072 internal checks and 4506 dependency assertions. No empirical calibration, clinical authorization, engineering safety case or independent appraisal. Node filesystem reproduction pending.

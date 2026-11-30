@@ -239,3 +239,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Surgery, robotics and physical healthcare
 
 [Programme](implementation/physical-care-2040/README.md) · [Evidence](research/evidence-reviews/2026-physical-care-robotics.md) · [Protocol](research/protocols/physical-care-robotics.md) · [Capacity laboratory](research/simulations/physical-care-capacity/README.md) · [Dependency laboratory](research/simulations/physical-care-dependencies/README.md) · [WP036](research/working-papers/036-physical-care-capacity.md). Supplemental evidence awaits independent appraisal.
+
+## Emergency medicine, intensive care and real-time clinical intelligence
+
+[Programme](implementation/acute-care-2040/README.md) · [Evidence](research/evidence-reviews/2026-acute-care-monitoring.md) · [Protocol](research/protocols/acute-care-monitoring.md) · [Temporal replay](research/simulations/acute-temporal-replay/README.md) · [Alert and response laboratory](research/simulations/acute-alert-response/README.md) · [WP037](research/working-papers/037-temporal-alert-response.md). Supplemental evidence awaits independent appraisal and canonical extraction. No clinical deployment.

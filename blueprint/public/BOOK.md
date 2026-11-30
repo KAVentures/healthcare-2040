@@ -321,6 +321,12 @@ Robotic systems already assist healthcare professionals in some operations and r
 
 A physical healthcare service needs qualified people, equipment, supplies and appropriate recovery support. Patients should receive understandable information and appropriate alternatives. Future changes should be evaluated carefully and independently.
 
+## Emergency and intensive care in the future
+
+Intelligent systems may help healthcare teams make sense of rapidly changing information, notice possible problems and coordinate care. A warning on a screen is only useful if it reaches someone who can assess the situation and provide appropriate help. More monitoring does not automatically make care safer, and computers cannot create staffed beds or physical treatment capacity.
+
+Research should measure whether people actually receive better, timely care and experience fewer harms. When a system is unavailable, the hospital needs appropriate alternatives. Patients should continue to receive physical assessment and care according to their clinical needs. Experimental predictions are not a replacement for established emergency services.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

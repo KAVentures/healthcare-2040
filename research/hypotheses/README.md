@@ -135,3 +135,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H97–H99: Physical healthcare and robotics.** Compare complete robotic and intelligent services with strengthened conventional care; investigate complementary physical resources and actual recovery capacity; evaluate interruption and recovery measurement against component uptime. See [protocol](../protocols/physical-care-robotics.md) and WP036. Untested hypotheses.
+
+
+**H100–H102: Acute-care evidence and response.** Test time-faithful replay against retrospective event-time-only evaluation; investigate independently defined episode and notification accounting; compare complete intelligence-assisted response services with strengthened conventional care using meaningful patient outcomes and whole-cohort denominators. See [protocol](../protocols/acute-care-monitoring.md) and WP037. Untested hypotheses.
