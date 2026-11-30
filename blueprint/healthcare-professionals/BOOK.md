@@ -383,6 +383,12 @@ Useful national infrastructure and independent research can reduce unnecessary d
 
 The [rollout companion](../../implementation/national-programme/rollout/README.md) distinguishes annual new investment from the cost of operating and supporting existing services. Report actual care and patient outcomes rather than installation counts. A blocked candidate should remain outside the affected scope until the appropriate independent decision is made; use ordinary alternatives where needed.
 
+## Read clinical context with its source and limitations
+
+An intelligent service may combine information from several independently governed sources. A returned summary is not the whole medical record; an empty response is not proof of absence. A source may be unavailable, restricted, incomplete or stale. Preserve the authoritative source, observed version, timing and explicit limitations. Directional terminology mappings can change meaning even when a later translation returns to the original representation.
+
+The [federated-context companion](../../implementation/infrastructure/federated-context/README.md) separates source coverage, semantic fidelity and independently authorized use. A replacement model requires fresh configuration-specific evaluation. The research audits use invented sets only, not medical terminology or actual patient data.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

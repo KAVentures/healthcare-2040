@@ -515,6 +515,14 @@ An annual transformation budget must pay both new investment and inherited opera
 
 Policy milestones through 2040 should be conditional on meaningful outcomes, evidence, lawful authority and actual capacity, not calendar-based permission. Compare strengthened ordinary services and complete AI-assisted alternatives. Reassess recurring commitments, independent evaluation, accessibility, continuity and actual outcomes annually. A failed gate may justify redesign, additional research or retirement rather than inevitable approval.
 
+## Build portable clinical context, not dependence on a particular model
+
+Healthcare organizations should be able to benefit from increasingly capable intelligence without rebuilding every information interface whenever a model changes. Existing HL7 FHIR and International Patient Summary specifications, Europe's phased health-data exchange arrangements and US TEFCA provide relevant institutional and technical foundations. The European Commission describes priority primary-use exchange categories phased in March 2029 and March 2031; these dates are legal context to verify, not automatic clinical AI permissions.
+
+The [federated-context companion](../../implementation/infrastructure/federated-context/README.md) proposes a durable, purpose-specific manifest of source records, actual versions, transformations, missing categories and limitations. A shared exchange can preserve independent source responsibility. A syntactically valid code, equal final representation or complete-looking summary is insufficient evidence of faithful semantics or complete source response. [WP042](../../research/working-papers/042-federated-context.md) illustrates those distinctions through two finite synthetic reference audits. The constructed counts are not measured clinical error rates.
+
+Invest in independently evaluated semantics, local authority, correction, patient access, privacy and actual receiving services. Compare direct, hub and federated alternatives based on complete costs and meaningful outcomes. A portable input contract does not transfer a prior model's validation or authorization to a replacement. Preserve ordinary care and independently reviewed continuity. Do not equate unrestricted central collection with interoperability.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

@@ -150,3 +150,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H112–H114: National rollout sequencing.** Investigate explicit annual dependencies and recurrent commitments against static project selection; independently reviewed evidence reuse with local adaptation against separate evaluation; and conditional complete-service expansion against technology-only rollout or strengthened conventional care. See [protocol](../protocols/national-rollout.md) and WP041. Untested empirical hypotheses.
+
+
+**H115–H117: Federated longitudinal context.** Investigate explicit directional and end-to-end semantic mapping assessment against syntax-only tests; source-aware coverage and missingness against summary-presence measures; and independently reviewed portable context contracts against strong ordinary exchange and replacement processes. See [protocol](../protocols/federated-context.md) and WP042. Untested empirical hypotheses.

@@ -17,3 +17,7 @@ The durable interface is not a particular model's prompt. It is an independently
 | [Implementation roadmap](ROADMAP.md) | Conditional progression through 2040 |
 
 See [standards orientation](../../../research/evidence-reviews/2026-federated-context.md) and [research protocol](../../../research/protocols/federated-context.md). The accompanying laboratories use invented tokens and finite sets, never clinical codes or actual patient data.
+
+## Quantitative companions
+
+[Semantic path audit](../../../research/simulations/semantic-path-audit/README.md) · [Federated context coverage audit](../../../research/simulations/federated-context-coverage/README.md) · [WP042](../../../research/working-papers/042-federated-context.md). Published 6,750 finite semantic paths, 6,144 synthetic source-response combinations and 18,432 source-level records. No actual medical concepts, patient records, permissions or clinical validation.

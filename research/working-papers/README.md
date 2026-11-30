@@ -76,3 +76,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP040 — Institutional liquidity, transfer constraints and nonanticipative financing](040-transition-financing.md)
 
 - [WP041 — Annual rollout sequencing with prerequisites, recurring commitments and local readiness](041-national-rollout-sequencing.md)
+
+- [WP042 — Semantic path fidelity and source-aware federated context](042-federated-context.md)

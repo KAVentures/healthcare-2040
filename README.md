@@ -259,3 +259,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## National transformation and investment sequencing
 
 [Rollout programme](implementation/national-programme/rollout/README.md) · [Policy orientation](research/evidence-reviews/2026-national-rollout.md) · [Protocol](research/protocols/national-rollout.md) · [Quantitative laboratory](research/simulations/national-rollout/README.md) · [WP041](research/working-papers/041-national-rollout-sequencing.md). The 1,080 fictional configurations and 16,200 annual schedules are not calibrated national forecasts. No real budget recommendation or clinical authorization.
+
+## Federated clinical context and interoperability
+
+[Architecture](implementation/infrastructure/federated-context/README.md) · [Standards orientation](research/evidence-reviews/2026-federated-context.md) · [Protocol](research/protocols/federated-context.md) · [Semantic path audit](research/simulations/semantic-path-audit/README.md) · [Source coverage audit](research/simulations/federated-context-coverage/README.md) · [WP042](research/working-papers/042-federated-context.md). All reference fixtures are synthetic, not actual clinical mappings, patient information or conformance certification. Supplemental standards sources await canonical extraction and appraisal.

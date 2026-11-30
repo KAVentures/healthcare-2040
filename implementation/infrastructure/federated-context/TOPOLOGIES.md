@@ -6,6 +6,6 @@ Direct pairwise connections can minimize shared intermediaries but duplicate int
 
 Evaluate full lifecycle costs, actual source availability, identity, authorization, semantic translation, correction delivery, shared dependencies, latency, failure recovery, and independent clinical outcomes. Counting reachable organizations is insufficient if their relevant categories cannot actually be received or meaningfully interpreted.
 
-The exchange laboratory models alternative abstract routes and separate common and private availability. It does not simulate networks or actual security. A reachable route must not be interpreted as permitted access, and multiple paths can share the same source of failure.
+The federated-context coverage laboratory audits independently specified source response patterns and content overlap; it does not simulate network routes. The separate dependency-resilience research considers shared and private availability. Neither establishes actual network security or reliability. A reachable route must not be interpreted as permitted access, and multiple paths can share the same source of failure.
 
 Use existing national and local exchange structures where appropriate. Preserve accessible ordinary care when connectivity fails. No required centralized architecture or migration mandate.

@@ -351,6 +351,12 @@ Different countries organize healthcare differently. A useful technology may nee
 
 Governments and healthcare organizations can learn from each other while checking whether an approach actually works locally. They should measure whether people receive appropriate care, whether access is fair and affordable, and whether existing services remain available. Future milestones are opportunities for careful evaluation, not promises that particular technologies will be ready on a fixed date.
 
+## Medical information that can follow people safely
+
+Future healthcare could use compatible systems that share the necessary information with appropriate permission, even when clinics use different software or AI tools. The information should remain linked to its source and corrections. A missing or unavailable record should not be mistaken for a confirmed finding.
+
+Better exchange can help professionals understand relevant context, but it does not remove privacy protections, the need for appropriate assessment or the responsibility to provide care. People should have accessible ways to review information and seek corrections under applicable arrangements. Healthcare should not depend on a single AI supplier.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

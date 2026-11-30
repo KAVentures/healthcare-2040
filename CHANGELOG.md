@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — federated clinical context and interoperability — 2026-11-30
+
+Added federated-context architecture, official standards orientation, H115–H117, WP042, two executable synthetic reference audits and all three manuscript updates. Published 6,750 finite semantic paths, 6,144 source-response cases and 18,432 source-level records. Executed 24,818 semantic and 31,499 coverage assertions directly in JavaScript. No actual FHIR conformance, medical mapping, real authorization, clinical effects or independent appraisal claimed. Standalone Node filesystem tests remain unexecuted.
+
 ## Research increment — national rollout sequencing — 2026-11-30
 
 Added national rollout companion, policy source orientation, H112–H114, WP041, exact annual deterministic sequencing laboratory and all three manuscript updates. Published 1,080 synthetic sensitivity configurations, 16,200 exact annual decisions and 450 named method trajectories. Executed 925 JavaScript assertions, including independent exhaustive small-instance comparisons. The fictional profiles are not country estimates, the heuristics use a viability oracle and funding shocks are assumed known. No clinical authorization, actual national budget, empirical calibration or independent appraisal claimed.

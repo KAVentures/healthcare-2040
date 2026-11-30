@@ -78,3 +78,7 @@ Maintain documented interface versions, mapping and tests, separation of clinica
 ## Vendor exit and dependency-aware fallback
 
 [Portability programme](portability/README.md) provides exit acceptance, dependency inventory, migration and procurement research methods. The synthetic model distinguishes shared prerequisites from independent fallback capacity. No certification or clinical authorization.
+
+## Federated longitudinal context
+
+The [federated-context companion](federated-context/README.md) develops source-aware manifests, directional semantic transformations, cross-institutional exchange and replaceable model interfaces. [WP042](../../research/working-papers/042-federated-context.md) and its two synthetic audits distinguish exact endpoint content from intermediate semantic fidelity and complete source coverage. They are not real FHIR conformance or clinical software.
