@@ -70,3 +70,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP037 — Time-faithful evidence, repeated notifications and response bottlenecks](037-temporal-alert-response.md)
 
 - [WP038 — Reporting completeness, probabilistic evaluation and advance capacity](038-public-health-observation-planning.md)
+
+- [WP039 — Representative population observation and intervention-effect identification](039-public-health-representativeness.md)

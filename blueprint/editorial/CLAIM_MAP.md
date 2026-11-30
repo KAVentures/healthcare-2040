@@ -111,3 +111,7 @@ C181–C185 distinguish collaborative care, guided digital CBT, levels of suppor
 ## Public-health intelligence
 
 C186–C193 register season-specific forecast evaluations, provisional European evidence, established scoring methodology, a historical proxy failure, collaborative surveillance guidance and source interpretation limitations. WP038 is synthetic observation and resource accounting. No AI clinical effect, public-health authority or national forecast established. Independent appraisal pending.
+
+## Representative public-health observation and intervention evaluation
+
+C194–C196 (E373–E376) concern surveillance evaluation attributes, ethical oversight and interrupted time-series methods. These are normative or methodological sources, not evidence that an AI programme improves population outcomes. WP039 and its laboratories are synthetic finite-population and contrast accounting. Independent appraisal pending.

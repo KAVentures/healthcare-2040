@@ -141,3 +141,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H103–H105: Public-health intelligence.** Test dated observation and ascertainment accounting against ordinary aggregate surveillance; compare probabilistic forecasts against strong conventional baselines; evaluate whether forecast-supported preparation improves actual appropriate service relative to strengthened conventional planning. See [protocol](../protocols/public-health-intelligence.md) and WP038. Untested hypotheses.
+
+
+**H106–H108: Representative surveillance and intervention evaluation.** Test explicit population-denominator and incomplete-observation accounting against conventional aggregate indicators; independently evaluate measurement change before attributing recorded-event changes to programmes; assess actual service delivery and meaningful outcomes against prediction-only evaluation. See [protocol](../protocols/public-health-representativeness.md) and WP039. Untested hypotheses.

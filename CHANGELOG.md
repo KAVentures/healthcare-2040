@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — representative surveillance and intervention evaluation — 2026-11-30
+
+Extended the existing public-health programme with representative observation, intervention evaluation, accountability and evidence-to-action modules; E373–E376 and C194–C196; WP039; H106–H108; two computational laboratories; and all three manuscript updates. Executed 5,744 representativeness assertions, 650 intervention-contrast assertions and 318,240 internal checks. Published 864 representativeness configurations, 1,620 intervention configurations and 1,152 group-period records. Structural evidence audit reported no broken references. All computations are fictional. No empirical calibration, causal effect, public-health authority, independent appraisal or Node filesystem reproduction claimed.
+
 ## Research increment — public-health intelligence and advance capacity — 2026-11-30
 
 Added public-health programme, targeted evidence review, WP038, H103–H105, reporting-vintage and demand-planning laboratories, and all three manuscript updates. Executed 922 reporting assertions, 733,827 reporting internal checks and 43,762 forecast/planning assertions. Published 3,060 reporting vintages, 2,916 age-specific sensitivity summaries, 240 forecast comparisons, 2,824 selected detailed forecasts, 960 reserve comparisons and 336 selected detailed planning records. No actual disease or demand forecast, clinical policy or causal AI effect. Independent appraisal, empirical calibration and Node filesystem reproduction pending.

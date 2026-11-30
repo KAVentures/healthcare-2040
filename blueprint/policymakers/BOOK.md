@@ -491,6 +491,14 @@ The [public-health programme](../../implementation/public-health-2040/README.md)
 
 The [working note](../../research/working-papers/038-public-health-observation-planning.md) and two fictional laboratories illustrate reporting-delay misspecification, forecast uncertainty and preparation lead time. A simple seasonal baseline can outperform an ensemble in stable conditions, and the preferred reserve policy depends on stipulated costs. These are not actual disease or demand forecasts. Evaluate independent health outcomes, actual appropriate care, privacy and equity; do not use aggregate signals to identify individuals or confer public authority on a model.
 
+## Representative observation and evaluating public-health programmes
+
+A capable national intelligence infrastructure needs more than rapid prediction. CDC surveillance evaluation guidance identifies multiple attributes, including representativeness, timeliness, quality and sensitivity (C194); WHO emphasizes community engagement, oversight and appropriate data use (C195). These are methodological and normative foundations, not causal evidence of an AI effect. The [public-health extension](../../implementation/public-health-2040/REPRESENTATIVENESS.md) distinguishes the population of interest, people with observed outcomes, source coverage and within-group selection. Standardizing observed group rates does not automatically identify outcomes among people with missing observations. Report uncertainty rather than treating unobserved groups as healthy or assigning invented risks.
+
+A programme can improve underlying health while increasing reported illness through better ascertainment. Conversely, declining reported illness can conceal impaired access or observation. The [intervention evaluation framework](../../implementation/public-health-2040/INTERVENTION_EVALUATION.md) separates measurement-process changes from effects on meaningful health outcomes. Suitable comparative longitudinal studies and interrupted time-series methods require independently justified assumptions (C196). Better data cannot repair an inappropriate counterfactual by themselves.
+
+The [working note WP039](../../research/working-papers/039-public-health-representativeness.md) demonstrates these mechanisms with invented counts and deterministic contrasts. It provides no empirical effect, national forecast or policy threshold. Evaluate actual delivery, conventional alternatives, costs, privacy and community burden, and keep public decisions accountable. No individual surveillance or automated enforcement is proposed.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

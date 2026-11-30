@@ -333,6 +333,12 @@ Future healthcare could become better at preparing for seasonal demand and helpi
 
 Better information should lead to actual accessible services, not unnecessary collection of personal information. Public decisions should remain accountable to the responsible authorities, and people should receive understandable explanations and appropriate care. The project does not predict a particular outbreak or recommend individual treatment.
 
+## Knowing whether public-health services really work
+
+If a better system helps identify people who previously lacked access to care, recorded illness might increase even as health improves. A falling count can also be misleading if fewer people are being seen. Researchers should examine who is missing from the data and whether new programmes actually help people live healthier lives.
+
+Public-health information should have a clear purpose, appropriate safeguards and accountable oversight. Communities should be able to raise concerns and correct misunderstandings. A prediction or computer-generated indicator is not an individual diagnosis or a public-health order.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

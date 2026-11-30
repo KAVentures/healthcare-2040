@@ -365,6 +365,12 @@ More capable tools could help combine aggregate indicators and prepare services 
 
 The [public-health programme](../../implementation/public-health-2040/README.md) proposes comparative research on actual service readiness and appropriate preventive access. Use qualified public-health interpretation and existing clinical guidance. Do not equate predicted demand with staffed resources or population associations with individual indications. Preserve confidentiality, correction and ordinary care.
 
+## Interpreting changes in reported population illness
+
+A new service may change who is observed, which outcomes are detected and how reports are recorded. An apparent increase in recorded illness can coexist with improved health. Compare the same underlying questions, independently reviewed data definitions, eligible populations and actual follow-up. Neither a predictive score nor a larger number of recorded diagnoses establishes clinical benefit.
+
+The [public-health evaluation extension](../../implementation/public-health-2040/INTERVENTION_EVALUATION.md) distinguishes measurement, counterfactual validity and actual service outcomes. Support independent evaluation, report meaningful harms and outcomes and preserve appropriate clinical care and privacy. The synthetic models are research illustrations, not clinical or public-health decision rules.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

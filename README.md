@@ -247,3 +247,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Public-health intelligence, surveillance and advance capacity
 
 [Programme](implementation/public-health-2040/README.md) · [Evidence](research/evidence-reviews/2026-public-health-intelligence.md) · [Protocol](research/protocols/public-health-intelligence.md) · [Reporting laboratory](research/simulations/public-health-reporting/README.md) · [Demand laboratory](research/simulations/public-health-demand/README.md) · [WP038](research/working-papers/038-public-health-observation-planning.md). Independent appraisal pending. No actual forecast or clinical policy.
+
+## Representative surveillance and public-health intervention evaluation
+
+[Observation](implementation/public-health-2040/REPRESENTATIVENESS.md) · [Intervention evaluation](implementation/public-health-2040/INTERVENTION_EVALUATION.md) · [Accountability](implementation/public-health-2040/ACCOUNTABILITY.md) · [Evidence review](research/evidence-reviews/2026-public-health-representativeness.md) · [Protocol](research/protocols/public-health-representativeness.md) · [Representativeness laboratory](research/simulations/public-health-representativeness/README.md) · [Intervention laboratory](research/simulations/public-health-intervention-evaluation/README.md) · [WP039](research/working-papers/039-public-health-representativeness.md). Canonical E373–E376 and C194–C196 registered; independent appraisal pending. No actual causal effect or policy authority.

@@ -32,3 +32,5 @@ Complementary to [prevention](../prevention/README.md), [healthy lifespan](../he
 ## Representative observation and causal evaluation extension
 
 [Representativeness](REPRESENTATIVENESS.md) · [Intervention evaluation](INTERVENTION_EVALUATION.md) · [Accountability](ACCOUNTABILITY.md) · [Evidence to action](EVIDENCE_TO_ACTION.md) · [Methods supplement](../../research/evidence-reviews/2026-public-health-representativeness.md) · [Research concept](../../research/protocols/public-health-representativeness.md). Canonical evidence records E373–E376 and C194–C196 registered; independent appraisal remains pending.
+
+[Representative observation laboratory](../../research/simulations/public-health-representativeness/README.md) · [Intervention evaluation laboratory](../../research/simulations/public-health-intervention-evaluation/README.md) · [WP039](../../research/working-papers/039-public-health-representativeness.md) · H106–H108. The examples are entirely fictional and do not establish population effects or policy authority.
