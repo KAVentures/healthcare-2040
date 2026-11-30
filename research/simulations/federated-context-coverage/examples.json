@@ -1,0 +1,317 @@
+[
+  {
+    "id": "complete",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 1,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 1,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 2,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 2,
+          "version": 2
+        }
+      },
+      {
+        "id": "C",
+        "truth": 4,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 4,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "empty_verified",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 0,
+        "permitted": true,
+        "response": {
+          "state": "empty",
+          "bits": 0,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 0,
+        "permitted": true,
+        "response": {
+          "state": "empty",
+          "bits": 0,
+          "version": 2
+        }
+      },
+      {
+        "id": "C",
+        "truth": 0,
+        "permitted": true,
+        "response": {
+          "state": "empty",
+          "bits": 0,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "empty_unknown",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 0,
+        "permitted": true,
+        "response": {
+          "state": "empty",
+          "bits": 0,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 0,
+        "permitted": true,
+        "response": {
+          "state": "unavailable",
+          "bits": 0,
+          "version": null
+        }
+      },
+      {
+        "id": "C",
+        "truth": 0,
+        "permitted": true,
+        "response": {
+          "state": "empty",
+          "bits": 0,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "false_empty",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 1,
+        "permitted": true,
+        "response": {
+          "state": "empty",
+          "bits": 0,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 2,
+        "permitted": true,
+        "response": {
+          "state": "unavailable",
+          "bits": 0,
+          "version": null
+        }
+      },
+      {
+        "id": "C",
+        "truth": 4,
+        "permitted": true,
+        "response": {
+          "state": "unknown",
+          "bits": 0,
+          "version": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "redundant_gap",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 7,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 7,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 7,
+        "permitted": true,
+        "response": {
+          "state": "unavailable",
+          "bits": 0,
+          "version": null
+        }
+      },
+      {
+        "id": "C",
+        "truth": 7,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 7,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "stale",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 1,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 1,
+          "version": 1
+        }
+      },
+      {
+        "id": "B",
+        "truth": 2,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 2,
+          "version": 2
+        }
+      },
+      {
+        "id": "C",
+        "truth": 4,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 4,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "restricted",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 1,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 1,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 2,
+        "permitted": false,
+        "response": {
+          "state": "restricted",
+          "bits": 0,
+          "version": null
+        }
+      },
+      {
+        "id": "C",
+        "truth": 4,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 4,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "unauthorized",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 1,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 1,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 2,
+        "permitted": false,
+        "response": {
+          "state": "complete",
+          "bits": 2,
+          "version": 2
+        }
+      },
+      {
+        "id": "C",
+        "truth": 4,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 4,
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "extra",
+    "sources": [
+      {
+        "id": "A",
+        "truth": 1,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 9,
+          "version": 2
+        }
+      },
+      {
+        "id": "B",
+        "truth": 2,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 2,
+          "version": 2
+        }
+      },
+      {
+        "id": "C",
+        "truth": 4,
+        "permitted": true,
+        "response": {
+          "state": "complete",
+          "bits": 4,
+          "version": 2
+        }
+      }
+    ]
+  }
+]

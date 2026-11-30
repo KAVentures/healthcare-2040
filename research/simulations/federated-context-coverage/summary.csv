@@ -1,0 +1,10 @@
+id,sources,permitted_sources,usable_union,reference_union,permitted_reference_union,missing_union,extra_union,claimed_complete,reference_complete,permitted_complete,naive_empty,verified_empty,naive_false_empty,naive_unjustified_empty,union_equal,union_hides_source_gap,unauthorized_responses,stale_responses,false_source_empty,false_source_complete
+complete,3,3,3,3,3,0,0,true,true,true,false,false,false,false,true,false,0,0,0,0
+empty_verified,3,3,0,0,0,0,0,true,true,true,true,true,false,false,true,false,0,0,0,0
+empty_unknown,3,3,0,0,0,0,0,false,false,false,true,false,false,true,true,true,0,0,0,0
+false_empty,3,3,0,3,3,3,0,false,false,false,true,false,true,true,false,false,0,0,1,1
+redundant_gap,3,3,3,3,3,0,0,false,false,false,false,false,false,false,true,true,0,0,0,0
+stale,3,3,2,3,3,1,0,false,false,false,false,false,false,false,false,false,0,1,0,0
+restricted,3,2,2,3,2,1,0,false,false,true,false,false,false,false,false,false,0,0,0,0
+unauthorized,3,2,2,3,2,1,0,false,false,true,false,false,false,false,false,false,1,0,0,0
+extra,3,3,4,3,3,0,1,true,false,false,false,false,false,false,false,false,0,0,0,1
