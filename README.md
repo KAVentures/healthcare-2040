@@ -218,3 +218,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Professional licensing and clinical responsibility
 
 [Responsibility 2040 programme](implementation/responsibility-2040/README.md) · [Official legal source orientation](research/evidence-reviews/2026-clinical-authority.md) · [Comparative research protocol](research/protocols/clinical-authority.md) · [Synthetic scope audit](implementation/responsibility-2040/scope-audit/README.md). Proposals and structural research only, not legal advice or clinical authority.
+
+## AI-accelerated therapeutic innovation and translation
+
+[Therapeutic programme](implementation/therapeutics-2040/README.md) · [Evidence note](research/evidence-reviews/2026-therapeutic-innovation.md) · [Research protocol](research/protocols/therapeutic-translation.md) · [Quantitative laboratory](research/simulations/therapeutic-translation/README.md) · [WP032](research/working-papers/032-therapeutic-translation.md). Supplemental sources pending canonical extraction; no clinical authority or forecast.

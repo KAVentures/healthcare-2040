@@ -323,6 +323,12 @@ A review requirement should involve the information, competence, time and author
 
 The [responsibility programme](../../implementation/responsibility-2040/README.md) offers a policy and research architecture, not current legal advice or an expansion of clinical permissions.
 
+## Bring emerging science into care responsibly
+
+New computational research may accelerate parts of drug discovery and help identify suitable research opportunities. A candidate that performs well in a model or reaches an early trial is not an established therapy. Understand the studied population, comparator, meaningful outcomes, safety and uncertainty before applying evidence to a patient. A personalized intervention may reuse some infrastructure while still requiring patient-specific assessment and appropriate authorization.
+
+Clinicians can help define meaningful research questions, identify service barriers, improve trial access and report outcomes. Do not equate trial matching with enrollment, a regulatory decision with actual delivery, or a generated safety signal with causation. The [therapeutic innovation programme](../../implementation/therapeutics-2040/README.md) addresses research, physical supply, accessible care and follow-up. It provides no treatment recommendations or new clinical permissions.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

@@ -293,6 +293,12 @@ A useful AI system may help provide more timely and accurate care. It does not b
 
 Future rules may evolve as technology and evidence improve. Changes should be evaluated carefully, preserve access and give patients understandable information and appropriate routes to correction, complaints and care. A patient should not have to work out whether a particular company or department caused a problem before receiving help. These are proposals for a better future system, not a statement of universal legal rights.
 
+## Could AI help create better treatments?
+
+AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable.
+
+To help a patient, a promising idea still needs careful testing, appropriate approval, reliable manufacture and a healthcare service that can deliver it. A more affordable research process does not automatically make treatment affordable. Patients should receive understandable information, appropriate care and a chance to participate in research where suitable and voluntary. The goal is more meaningful health improvement, not simply more experimental treatments.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

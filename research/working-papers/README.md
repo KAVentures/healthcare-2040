@@ -56,3 +56,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP030 — Assisted performance, retained competence and practice allocation](030-competence-retention.md)
 
 - [WP031 — Rural service capacity under connectivity disruption and receiving constraints](rural-service-capacity.md)
+
+- [WP032 — Capacity, attrition and time in therapeutic translation](032-therapeutic-translation.md)

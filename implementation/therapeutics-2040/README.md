@@ -22,3 +22,7 @@ The objective is to increase meaningful health improvement per unit of scarce re
 | [Implementation](PROGRAMME.md) | Conditional investment phases through 2040 |
 
 See [supplemental evidence](../../research/evidence-reviews/2026-therapeutic-innovation.md). No actual research subjects, interventions, clinical advice or biological experimental protocols.
+
+## Quantitative and research companion
+
+[Stage capacity laboratory](../../research/simulations/therapeutic-translation/README.md) · [WP032](../../research/working-papers/032-therapeutic-translation.md) · [Comparative protocol](../../research/protocols/therapeutic-translation.md) (H85–H87). Fictional resource accounting only, not a drug-development or treatment forecast.

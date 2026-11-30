@@ -120,3 +120,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H82–H84: Clinical authority and responsibility.** Test exact task dossiers and bounded service arrangements against actual approval and care pathways; compare actual oversight and recovery capacity with nominal approval measures; and investigate configuration-aware declaration management. See [protocol](../protocols/clinical-authority.md). Untested hypotheses; no legal or clinical authority.
+
+
+**H85–H87: Therapeutic innovation and translation.** Test whole-portfolio independent validation productivity against conventional research, complementary stage capacity against isolated discovery acceleration, and reusable infrastructure for appropriately evaluated personalized therapy. See [protocol](../protocols/therapeutic-translation.md) and WP032. Untested hypotheses.

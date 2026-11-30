@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — therapeutic innovation and translation — 2026-11-30
+
+Added therapeutic programme, supplemental source note, comparative protocol, WP032, H85–H87, three manuscript updates and a fixed-duration five-stage resource model. Committed 720 trajectory records, 576 sensitivity records and 60 stage-bound records. Executed 69 explicit assertions and 811,440 internal checks across named and grid runs; Node filesystem reproduction and empirical validation outstanding. No biological design instructions, clinical efficacy claims or real drug-approval forecasts. Canonical source extraction and independent appraisal pending.
+
 ## Research increment — professional licensing and clinical responsibility — 2026-11-30
 
 Added responsibility programme, official legal source orientation, H82–H84, comparative protocol, six-gate synthetic scope audit and three manuscript updates. Executed 297 assertions across 71 named cases, 18 malformed-input cases and 64 subsets. Scope audit is a research-only declared-state consistency check, not a permission engine. No independent legal or clinical appraisal, real authorization, Node filesystem reproduction or canonical extraction of new sources claimed.

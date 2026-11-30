@@ -19,3 +19,7 @@ Maturing work is processed before new starts. A temporary disruption affects new
 The model functions were executed directly in JavaScript: 69 explicit assertions and 811440 internal checks across the named runs and sensitivity grid. Additional internal checks ran during explicit boundary tests but are not included in that count. Node filesystem reproduction and independent review remain outstanding.
 
 Twelve 60-period scenarios and 576 sensitivity configurations compare discovery, validation, clinical and delivery capacity, with alternative ordinary improvement and disruption/fallback. Stationary ceilings are necessary upper bounds under fixed assumptions, not finite-horizon predictions. See [summary](summary.csv), [inputs](inputs.json), [stationary bounds](stationary-bounds.csv) and [results](RESULTS.md). No actual investment ranking follows.
+
+## Committed reproducibility records
+
+[All 720 trajectory rows](trajectories.csv) and [576 sensitivity cases](sensitivity.csv) are committed as compact CSV. The Node test includes exact staged CSV reproduction checks for both, in addition to summary and stationary bounds. The filesystem test is provided but has not been independently executed. See [WP032](../../working-papers/032-therapeutic-translation.md) for the derivation.

@@ -9,6 +9,8 @@ assert.equal(csv(runs.map(summarize)),read("summary.csv"));
 const grid=sensitivity(c).rows;
 assert.equal(grid.length,576);
 assert.equal(runs.flat().length,720);
+assert.equal(csv(runs.flat()),read("trajectories.csv"));
+assert.equal(csv(grid),read("sensitivity.csv"));
 assert.equal(csv(c.scenarios.flatMap(s=>{const x=ceiling(c,s);return x.stage_bounds.map(d=>({scenario:s.id,...d,intake_ceiling:x.intake_ceiling,overall_ceiling:x.output_ceiling}))})),read("stationary-bounds.csv"));
 for(const s of c.scenarios)for(const r of run(c,s).rows)assert.ok(r.closing>=0);
 console.log("Synthetic model assertions and summary reproduction passed");
