@@ -227,3 +227,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Mental healthcare continuity and voluntary access
 
 [Issue #11](https://github.com/KAVentures/healthcare-2040/issues/11) · [Programme](implementation/mental-health-2040/README.md) · [Evidence update](research/evidence-reviews/2026-mental-health-continuity.md) · [Protocol](research/protocols/mental-health-continuity.md) · [Laboratory](research/simulations/mental-health-continuity/README.md) · [WP033](research/working-papers/mental-health-continuity.md). Research proposals and synthetic service accounting, not clinical advice or treatment authorization.
+
+## Healthy lifespan and longevity research
+
+[Programme](implementation/healthy-lifespan-2040/README.md) · [Evidence note](research/evidence-reviews/2026-healthy-lifespan.md) · [Research protocol](research/protocols/healthy-lifespan.md) · [Cohort laboratory](research/simulations/healthy-lifespan/README.md) · [Observation laboratory](research/simulations/healthy-lifespan-observation/README.md) · [WP034](research/working-papers/034-healthy-lifespan.md). Supplemental sources await canonical extraction and independent review.

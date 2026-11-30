@@ -305,6 +305,12 @@ Technology might make some forms of support easier to access, but people should 
 
 People should be able to understand the limits of a service, choose appropriate alternatives, protect confidential information and seek human care. New services should be evaluated on wellbeing, functioning, harms, access and continuity, including the experiences of people who do not use or who stop using a tool.
 
+## Living longer and living well
+
+Future healthcare could help more people maintain the activities and relationships that matter to them. Better technology may make effective prevention and rehabilitation easier to reach, while researchers investigate new treatments for age-related conditions. Living with disability or illness does not make a person's life less valuable.
+
+Scientists are studying biological signs of ageing, but changing a laboratory marker is not proof of living longer or feeling better. Experimental treatments need careful evaluation. Useful services should support your choices, provide appropriate physical and personal care, and remain accessible even if you do not want continuous digital monitoring. No particular lifespan or breakthrough is promised.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

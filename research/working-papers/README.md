@@ -60,3 +60,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP032 — Capacity, attrition and time in therapeutic translation](032-therapeutic-translation.md)
 
 - [WP033 — Mental healthcare continuity with voluntary access and return pathways](mental-health-continuity.md)
+
+- [WP034 — Functional occupancy, survival and support under competing transitions](034-healthy-lifespan.md)

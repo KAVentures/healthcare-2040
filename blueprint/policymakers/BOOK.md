@@ -455,6 +455,14 @@ Accessible mental healthcare should build on strong ordinary and collaborative s
 
 Invest in actual human support, clinical assessment, appropriate receiving services, confidentiality, accessibility and continuity. Measure patient-defined outcomes, functioning, harms, nonuse and missing follow-up, not only engagement. The [mental healthcare programme](../../implementation/mental-health-2040/README.md) and WP033 examine the resource implications of voluntary access, repeated participation, return pathways and reassessment in an invented accounting network. The model excludes acute presentations and cannot establish clinical efficacy or safety.
 
+## Healthy lifespan, functional ability and longevity research
+
+The long-term objective is not merely survival but opportunities to live well, including for people with chronic illness or disability. WHO's healthy-ageing framework emphasizes function and supportive environments. A capable intelligence infrastructure may improve access to established prevention, rehabilitation and longitudinal care while supporting independently evaluated research into ageing mechanisms. These are distinct tracks; speculative breakthroughs must not displace appropriate established care.
+
+In the LIFE randomized trial, structured physical activity reduced the studied major mobility disability endpoint compared with health education (30.1% versus 35.5%, HR 0.82, 95% CI 0.69–0.98). US POINTER studied a cognitive composite under two lifestyle arrangements; CALERIE assessed biological-age measures in a post-hoc analysis, and PEARL studied experimental geroscience over 48 weeks. None establishes a general AI effect or human lifespan extension. The [supplemental evidence note](../../research/evidence-reviews/2026-healthy-lifespan.md) awaits independent appraisal and canonical extraction.
+
+Invest in accessible physical and social services alongside increasingly capable scientific tools. Measure survival, function, wellbeing, participation, harms, actual support and costs. The [healthy-lifespan programme](../../implementation/healthy-lifespan-2040/README.md) and [working note](../../research/working-papers/034-healthy-lifespan.md) distinguish survival gains from functional improvements and demonstrate how missing observations can obscure whole-cohort outcomes. Their fictional simulations do not predict national spending or years of life gained. A greater need for support is not evidence that extending life is undesirable.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

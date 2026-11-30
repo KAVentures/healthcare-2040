@@ -18,3 +18,7 @@ The trapezoidal half-cycle approximation averages opening and closing state stoc
 The model functions were executed directly in JavaScript: 79 explicit assertions and 159840 internal checks in the named scenarios and grid, excluding additional internal checks during boundary tests. Node filesystem reproduction and independent review remain outstanding.
 
 [Inputs](inputs.json) · [Summary](summary.csv) · [Comparisons](comparisons.csv) · [Results](RESULTS.md). There are 12 named configurations and 432 sensitivity combinations. Neither a probability distribution nor an empirical forecast is supplied.
+
+## Published data and methods
+
+[480 trajectory rows](trajectories.csv) · [432 sensitivity cases](sensitivity.csv) · [WP034](../../working-papers/034-healthy-lifespan.md). The [observation companion](../healthy-lifespan-observation/README.md) studies incomplete measurement separately. No independent appraisal.

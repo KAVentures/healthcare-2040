@@ -335,6 +335,12 @@ Evaluate a defined intervention for its actual population, role and clinical pur
 
 Preserve informed choice, confidentiality, ordinary care and actual human support. A patient who stops a digital intervention should retain access to appropriate care; withdrawal must not simply disappear from service measurement. Acute or emergency presentations need established separate care arrangements. The [implementation programme](../../implementation/mental-health-2040/README.md) gives research and service-design questions, not treatment instructions or clinical authorization.
 
+## Support meaningful function over the life course
+
+More capable tools could help coordinate appropriate prevention, rehabilitation and longitudinal support. Use actual patient priorities, independently established clinical indications and meaningful outcomes. A biomarker result, digital engagement score or predicted age is not a validated measure of a person's wellbeing or an indication for experimental treatment. The [healthy-lifespan programme](../../implementation/healthy-lifespan-2040/README.md) separates established prevention from geroscience research.
+
+Consider function, symptoms, communication, treatment burden and actual care needs alongside disease-specific measures. Preserve access for people who decline technology and those needing physical support. In evaluation, distinguish known deaths from missing functional observations, and avoid interpreting a survivor-only comparison as a whole-cohort effect. No new treatment or clinical authorization follows.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

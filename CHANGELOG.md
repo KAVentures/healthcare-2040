@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — healthy lifespan and functional outcomes — 2026-11-30
+
+Added healthy-lifespan programme, targeted supplemental evidence, H91–H93, WP034, three manuscript updates and closed-cohort plus missing-observation laboratories. Committed 480 trajectories, 432 transition sensitivity cases and 210 observation sensitivity cases. Executed 79 explicit and 159,840 internal cohort checks and 7698 observation assertions. No empirical calibration, clinical intervention, independent scientific appraisal or Node filesystem reproduction claimed.
+
 ## Research increment — mental healthcare manuscript integration — 2026-11-30
 
 Integrated WP033 and C181–C185 into all three editions and cross-linked primary/community care. Canonical totals: 359 sources and 185 claims. Existing therapeutic research preserved; no independent appraisal, clinical validation or deployment authority. Generated evidence audit snapshots remain stale pending regeneration.

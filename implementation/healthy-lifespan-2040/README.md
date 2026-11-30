@@ -22,3 +22,7 @@ The programme has two complementary tracks: improve access to independently esta
 | [Implementation](PROGRAMME.md) | Conditional investment and independent evaluation |
 
 [Evidence review](../../research/evidence-reviews/2026-healthy-lifespan.md) · [Research protocol](../../research/protocols/healthy-lifespan.md). No experimental treatment recommendations or research participants.
+
+## Quantitative companions
+
+[Closed cohort laboratory](../../research/simulations/healthy-lifespan/README.md) · [Missing observation laboratory](../../research/simulations/healthy-lifespan-observation/README.md) · [WP034](../../research/working-papers/034-healthy-lifespan.md). All inputs are fictional; no lifespan, treatment or national cost prediction.

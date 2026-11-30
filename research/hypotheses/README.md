@@ -126,3 +126,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H88–H90: Mental healthcare continuity.** Compare voluntarily selected validated support with strengthened ordinary and established guided care on whole-cohort meaningful outcomes; test whether actual support and receiving capacity alter realized service performance; compare complete-cohort measurement including nonuse, withdrawal and missingness against engagement-only measures. See [protocol](../protocols/mental-health-continuity.md) and WP033. Untested hypotheses; no clinical authorization.
+
+
+**H91–H93: Healthy lifespan and functional outcomes.** Compare integrated access to established prevention and rehabilitation with strengthened conventional care; test joint survival/function accounting and missingness; evaluate independent AI-enabled geroscience research against conventional methods with meaningful clinical outcomes. See [protocol](../protocols/healthy-lifespan.md) and WP034. Untested hypotheses.
