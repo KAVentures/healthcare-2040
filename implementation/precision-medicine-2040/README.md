@@ -22,3 +22,7 @@ The programme distinguishes information acquisition, interpretation, incremental
 | [Programme](PROGRAMME.md) | Conditional implementation and research |
 
 [Supplemental evidence](../../research/evidence-reviews/2026-precision-diagnostics.md) and [protocol](../../research/protocols/precision-diagnostics.md). Complementary to the existing specialty, clinical-agent, therapeutic and longitudinal care programmes. No patient data.
+
+## Quantitative companions
+
+[Paired information](../../research/simulations/paired-diagnostic-information/README.md) · [Receiving flow](../../research/simulations/precision-receiving-flow/README.md) · [WP035](../../research/working-papers/035-diagnostic-information.md). No clinical decision rules or empirical effects.

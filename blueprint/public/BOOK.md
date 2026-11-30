@@ -311,6 +311,10 @@ Future healthcare could help more people maintain the activities and relationshi
 
 Scientists are studying biological signs of ageing, but changing a laboratory marker is not proof of living longer or feeling better. Experimental treatments need careful evaluation. Useful services should support your choices, provide appropriate physical and personal care, and remain accessible even if you do not want continuous digital monitoring. No particular lifespan or breakthrough is promised.
 
+## More precise care, not just more tests
+
+Future tools may help healthcare teams combine relevant information, recognize patterns and identify treatments that suit particular circumstances. But more tests do not always improve care. Some genetic or imaging findings are uncertain, and a useful result still needs interpretation and an available service. Research should compare the whole care process, including whether people receive appropriate treatment and feel better. Your choices, privacy and access to ordinary care remain important.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

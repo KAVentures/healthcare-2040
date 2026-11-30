@@ -341,6 +341,12 @@ More capable tools could help coordinate appropriate prevention, rehabilitation 
 
 Consider function, symptoms, communication, treatment burden and actual care needs alongside disease-specific measures. Preserve access for people who decline technology and those needing physical support. In evaluation, distinguish known deaths from missing functional observations, and avoid interpreting a survivor-only comparison as a whole-cohort effect. No new treatment or clinical authorization follows.
 
+## Integrating more information without losing clinical context
+
+A capable multimodal assistant may help organize relevant information from images, traces, laboratory findings and clinical records. Preserve the source and timing of each finding. A missing modality is not a negative result, an interpretation is not an acquisition, and a generated report is not an independently confirmed finding. A molecular match alone does not establish treatment benefit.
+
+The [precision programme](../../implementation/precision-medicine-2040/README.md) distinguishes incremental information, discordance, actual decision utility and receiving care. Evaluate paired improvements and new errors, including missing inputs and unavailable services. Do not order additional tests merely to complete a model input. No new clinical permission follows.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

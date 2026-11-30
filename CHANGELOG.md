@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — precision medicine and multimodal diagnostic information — 2026-11-30
+
+Added precision programme, supplemental evidence, WP035, H94–H96, paired and receiving-flow laboratories and three manuscript updates. Executed 5,946 paired assertions, 45 receiving-flow assertions and 309504 internal flow checks. No independent appraisal, empirical calibration or clinical authority. Node reproduction pending.
+
 ## Research increment — healthy lifespan and functional outcomes — 2026-11-30
 
 Added healthy-lifespan programme, targeted supplemental evidence, H91–H93, WP034, three manuscript updates and closed-cohort plus missing-observation laboratories. Committed 480 trajectories, 432 transition sensitivity cases and 210 observation sensitivity cases. Executed 79 explicit and 159,840 internal cohort checks and 7698 observation assertions. No empirical calibration, clinical intervention, independent scientific appraisal or Node filesystem reproduction claimed.

@@ -463,6 +463,12 @@ In the LIFE randomized trial, structured physical activity reduced the studied m
 
 Invest in accessible physical and social services alongside increasingly capable scientific tools. Measure survival, function, wellbeing, participation, harms, actual support and costs. The [healthy-lifespan programme](../../implementation/healthy-lifespan-2040/README.md) and [working note](../../research/working-papers/034-healthy-lifespan.md) distinguish survival gains from functional improvements and demonstrate how missing observations can obscure whole-cohort outcomes. Their fictional simulations do not predict national spending or years of life gained. A greater need for support is not evidence that extending life is undesirable.
 
+## Precision medicine and multimodal diagnostics
+
+Increasingly capable medical intelligence may help integrate relevant clinical histories, examination findings, images, measurements and genomic information. The objective is better appropriate decisions and patient outcomes, not simply more tests. Conventional precision-medicine evidence provides important comparisons: PREPARE reported fewer clinically relevant adverse drug reactions under its genotype-guided prescribing strategy; CUPISCO reported improved progression-free survival in a defined cancer population, while SHIVA did not establish improvement in its different molecularly guided strategy. These are not AI trials or universal treatment recommendations. The [evidence note](../../research/evidence-reviews/2026-precision-diagnostics.md) also distinguishes real imaging and pathology workflows from simulated multimodal reasoning.
+
+The [precision programme](../../implementation/precision-medicine-2040/README.md) emphasizes reliable acquisition, source identity, missingness, interpretation, actual receiving services and patient outcomes. The [working note](../../research/working-papers/035-diagnostic-information.md) shows why the same net accuracy improvement can conceal different rates of corrected and newly incorrect cases, and why additional information may shift work downstream. These are synthetic illustrations, not clinical forecasts. Evaluate the entire eligible cohort against strong ordinary and simpler alternatives. Protect patient choice, sensitive genomic information and actual physical care.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

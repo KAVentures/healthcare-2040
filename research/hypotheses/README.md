@@ -129,3 +129,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H91–H93: Healthy lifespan and functional outcomes.** Compare integrated access to established prevention and rehabilitation with strengthened conventional care; test joint survival/function accounting and missingness; evaluate independent AI-enabled geroscience research against conventional methods with meaningful clinical outcomes. See [protocol](../protocols/healthy-lifespan.md) and WP034. Untested hypotheses.
+
+
+**H94–H96: Precision diagnostics.** Test incremental multimodal utility against strong ordinary and single-source care; evaluate paired errors and missingness; assess complementary receiving capacity and actual patient outcomes. See [protocol](../protocols/precision-diagnostics.md) and WP035. Untested hypotheses.

@@ -1,0 +1,130 @@
+{
+  "notice": "Invented service opportunities, no clinical eligibility or diagnostic rules.",
+  "periods": 104,
+  "groups": [
+    {
+      "id": "A",
+      "arrivals": 150,
+      "eligible": 0.6,
+      "access": 0.9
+    },
+    {
+      "id": "B",
+      "arrivals": 100,
+      "eligible": 0.6,
+      "access": 0.5
+    }
+  ],
+  "capacity": [
+    90,
+    80,
+    30
+  ],
+  "cost": [
+    2,
+    3,
+    7
+  ],
+  "scenarios": [
+    {
+      "id": "ordinary",
+      "acquisition": 1,
+      "interpretation": 1,
+      "receiving": 1,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "acquisition_only",
+      "acquisition": 2,
+      "interpretation": 1,
+      "receiving": 1,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "interpretation_only",
+      "acquisition": 1,
+      "interpretation": 2,
+      "receiving": 1,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "receiving_only",
+      "acquisition": 1,
+      "interpretation": 1,
+      "receiving": 2,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "integrated",
+      "acquisition": 2,
+      "interpretation": 2,
+      "receiving": 2,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "greater_yield",
+      "acquisition": 1,
+      "interpretation": 1,
+      "receiving": 1,
+      "coverage": 1,
+      "yield": 0.7,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "limited_access",
+      "acquisition": 1,
+      "interpretation": 1,
+      "receiving": 1,
+      "coverage": 0.5,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "lower_false_positive",
+      "acquisition": 1,
+      "interpretation": 1,
+      "receiving": 1,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.05,
+      "cost": 1
+    },
+    {
+      "id": "ordinary_reform",
+      "acquisition": 1.5,
+      "interpretation": 1.5,
+      "receiving": 1.5,
+      "coverage": 1,
+      "yield": 0.5,
+      "false_positive": 0.1,
+      "cost": 1
+    },
+    {
+      "id": "integrated_high_yield",
+      "acquisition": 2,
+      "interpretation": 2,
+      "receiving": 2,
+      "coverage": 1,
+      "yield": 0.7,
+      "false_positive": 0.1,
+      "cost": 1
+    }
+  ]
+}

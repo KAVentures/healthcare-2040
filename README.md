@@ -231,3 +231,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Healthy lifespan and longevity research
 
 [Programme](implementation/healthy-lifespan-2040/README.md) · [Evidence note](research/evidence-reviews/2026-healthy-lifespan.md) · [Research protocol](research/protocols/healthy-lifespan.md) · [Cohort laboratory](research/simulations/healthy-lifespan/README.md) · [Observation laboratory](research/simulations/healthy-lifespan-observation/README.md) · [WP034](research/working-papers/034-healthy-lifespan.md). Supplemental sources await canonical extraction and independent review.
+
+## Precision medicine and multimodal diagnostics
+
+[Programme](implementation/precision-medicine-2040/README.md) · [Evidence](research/evidence-reviews/2026-precision-diagnostics.md) · [Protocol](research/protocols/precision-diagnostics.md) · [Paired laboratory](research/simulations/paired-diagnostic-information/README.md) · [Receiving flow](research/simulations/precision-receiving-flow/README.md) · [WP035](research/working-papers/035-diagnostic-information.md). Supplemental evidence pending independent appraisal.

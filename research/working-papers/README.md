@@ -62,3 +62,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP033 — Mental healthcare continuity with voluntary access and return pathways](mental-health-continuity.md)
 
 - [WP034 — Functional occupancy, survival and support under competing transitions](034-healthy-lifespan.md)
+
+- [WP035 — Paired diagnostic information, joint errors and receiving constraints](035-diagnostic-information.md)
