@@ -2513,6 +2513,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Primary HTML or indexed extraction; independent review pending."
+    },
+    {
+      "claim": "C175",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E348"
+      ],
+      "theme_ids": [
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
+    },
+    {
+      "claim": "C176",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E349"
+      ],
+      "theme_ids": [
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
+    },
+    {
+      "claim": "C177",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E350"
+      ],
+      "theme_ids": [
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
+    },
+    {
+      "claim": "C178",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E351"
+      ],
+      "theme_ids": [
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
+    },
+    {
+      "claim": "C179",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E352"
+      ],
+      "theme_ids": [
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
+    },
+    {
+      "claim": "C180",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E353"
+      ],
+      "theme_ids": [
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Primary abstract or indexed excerpt; independent appraisal pending."
     }
   ]
 }

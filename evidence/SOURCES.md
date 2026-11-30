@@ -1740,3 +1740,40 @@ Indexed primary abstract; simulated encounters and platform-dependent note error
 Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout. https://pubmed.ncbi.nlm.nih.gov/41729180/
 
 Indexed primary abstract; open-label crossover of 160 outpatient clinicians; no meaningful differences between tools in after-hours documentation or patient-related burnout. Not a no-AI comparison. Independent appraisal pending.
+
+## Resource-constrained and rural service continuity — 2026-11-30
+
+## E347
+WHO. Global curriculum guide for community health workers. https://www.who.int/publications/i/item/9789240118065
+
+Official indexed summary, 31 December 2025. Curriculum and health-system integration guidance, not a clinical trial.
+
+## E348
+Home-Based Care for Hypertension in Rural South Africa. https://pubmed.ncbi.nlm.nih.gov/40888742/
+
+Indexed primary abstract of randomized open-label bundled care trial; direct PubMed HTML blocked. Independent full-text appraisal pending.
+
+## E349
+Gerber et al. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial. https://doi.org/10.1016/j.langlo.2026.104096
+
+Primary PubMed abstract opened (PMID 43025432; 13 November 2026). Defined population with treated controlled hypertension; 807 enrolled. Funding and declarations in abstract. Independent full-text appraisal pending.
+
+## E350
+Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial. https://pubmed.ncbi.nlm.nih.gov/42005925/
+
+Indexed primary abstract; direct HTML blocked. Bundled intervention in 18 rural nurse-led clinics versus enhanced digital documentation. Verify margin, estimates and harms.
+
+## E351
+Adoption of an Electronic Decision Support Tool for Capacity Building of Community Health Workers: Mixed Methods Study. https://pubmed.ncbi.nlm.nih.gov/41499769/
+
+Indexed primary abstract; direct HTML blocked. Specific use metrics, not general digital adoption or clinical outcomes.
+
+## E352
+A cluster randomized trial assessing the effect of a digital health algorithm on quality of care in Tanzania (DYNAMIC study). https://pubmed.ncbi.nlm.nih.gov/39715234/
+
+Indexed primary abstract. Clinical decision-support package with point-of-care tests, training and mentorship. Potential overlap with related ePOCT+ reports; verify before pooling.
+
+## E353
+Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. https://pubmed.ncbi.nlm.nih.gov/41746877/
+
+Indexed primary abstract. Geographical allocation and heterogeneous uptake. No treatment-effect estimate extracted.

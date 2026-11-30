@@ -99,3 +99,7 @@ C164, C165, C166, C167, C168 describe pooled intake, heterogeneous planning refo
 ## Administrative redesign
 
 C169–C174 distinguish direct task time, complete cycle time, coding accuracy, simulated errors and authorization process measures. No generalized clinical efficacy or fiscal saving. T13 and WP028 require independent appraisal.
+
+## Resource-constrained and rural care
+
+C175–C180 distinguish bundled rural hypertension and HIV service findings, specific digital uptake, and prescribing measures. The noninferiority result in C176 concerns treated controlled hypertension and a defined human-delivered package; no universal autonomous AI efficacy, safety or clinical authority follows. Related ePOCT+ reports may overlap. WP031 is a synthetic capacity model; all new claims await independent appraisal.

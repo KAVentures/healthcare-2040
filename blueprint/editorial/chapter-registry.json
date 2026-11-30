@@ -329,6 +329,25 @@
       ],
       "qualification": "Task-time, simulated error and process outcomes are not clinical effectiveness or budget savings. WP028 synthetic.",
       "review_status": "pending"
+    },
+    {
+      "id": "T14",
+      "title": "Resource-constrained and rural service continuity",
+      "chapters": {
+        "policymakers": "Rural and resource-constrained service packages (before implementation appendix)",
+        "healthcare-professionals": "Supporting community care (before practical implementation companion)",
+        "public": "Care in remote communities (before Learn more)"
+      },
+      "claims": [
+        "C175",
+        "C176",
+        "C177",
+        "C178",
+        "C179",
+        "C180"
+      ],
+      "qualification": "Bundled conventional/digital service evidence is configuration-specific; uptake and prescribing are not clinical outcomes. WP031 synthetic. Independent appraisal pending.",
+      "review_status": "pending"
     }
   ]
 }

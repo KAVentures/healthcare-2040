@@ -2810,6 +2810,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed abstract; not a comparison with no AI; no equivalence claim."
+    },
+    {
+      "id": "C175",
+      "type": "observation",
+      "text": "In an open-label randomized trial of home-based hypertension care in rural South Africa, two bundled community-worker and remote nurse-supported arrangements had reported mean systolic blood pressure differences of −7.9 mmHg (95% CI −10.5 to −5.3) and −9.1 mmHg (−11.7 to −6.4) versus clinic-based care at six months.",
+      "sources": [
+        "E348"
+      ],
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "setting": "Rural South Africa, adults with hypertension",
+      "comparator": "Clinic-based management",
+      "outcome": "Six-month systolic blood pressure",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstract; direct HTML blocked. Bundled intervention, not an isolated AI effect; full methods, conflicts and safety pending."
+    },
+    {
+      "id": "C176",
+      "type": "observation",
+      "text": "A cluster-randomized noninferiority trial in rural Lesotho enrolled 807 adults with treated, controlled hypertension. The adjusted absolute difference in blood pressure control at 12 months was 5.1 percentage points (95% CI −0.9 to 11.2); the prespecified −10-point margin was met.",
+      "sources": [
+        "E349"
+      ],
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "setting": "103 rural villages in Lesotho, two empty clusters",
+      "comparator": "Nurse-led facility care",
+      "outcome": "12-month blood pressure control",
+      "design": "cluster randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary PubMed abstract opened, PMID 43025432. Open-label defined package and population; no extrapolation to other patients, tasks or legal authority; full appraisal pending."
+    },
+    {
+      "id": "C177",
+      "type": "observation",
+      "text": "The indexed VITAL trial abstract reports maintained viral suppression and engagement for a bundled digitally supported differentiated rural HIV service in Lesotho versus enhanced digital documentation.",
+      "sources": [
+        "E350"
+      ],
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "setting": "18 rural nurse-led clinics",
+      "comparator": "Enhanced standard care with digital documentation",
+      "outcome": "Viral suppression and care engagement",
+      "design": "cluster randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; direct retrieval blocked. Verify exact margin, estimates, safety, missingness and methods; no generalized AI effect."
+    },
+    {
+      "id": "C178",
+      "type": "observation",
+      "text": "A mixed-methods study reported monthly active use of a decision-support subscription among community workers and midwives at 3.57% in 2021, 1.07% in 2022 and 1.50% up to 2023.",
+      "sources": [
+        "E351"
+      ],
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "setting": "Rural and remote primary-care sites in study",
+      "comparator": "Reported periods",
+      "outcome": "Monthly active use",
+      "design": "mixed methods",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; tool-specific denominator and context; use does not establish learning or patient outcomes."
+    },
+    {
+      "id": "C179",
+      "type": "observation",
+      "text": "The indexed DYNAMIC cluster-randomized trial abstract reports observed antibiotic prescribing of 37.3% versus 76.4%, with adjusted risk ratio 0.5 (95% CI 0.4–0.7), for a digital decision-support package in Tanzanian pediatric primary care.",
+      "sources": [
+        "E352"
+      ],
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "setting": "Tanzanian primary-care facilities",
+      "comparator": "Usual care",
+      "outcome": "Antibiotic prescribing",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Bundled point-of-care tests, training and mentorship; prescribing alone is not patient benefit. Related ePOCT+ publications may overlap."
+    },
+    {
+      "id": "C180",
+      "type": "observation",
+      "text": "A pragmatic cluster nonrandomized trial of ePOCT+ in 32 Rwandan health centers reported average uptake of 70% during intervention periods.",
+      "sources": [
+        "E353"
+      ],
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "setting": "Rwandan health centers",
+      "comparator": "Geographically allocated comparison group",
+      "outcome": "Intervention uptake",
+      "design": "nonrandomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; no causal treatment effect extracted. Verify denominator, variation, methods and applicability."
     }
   ]
 }

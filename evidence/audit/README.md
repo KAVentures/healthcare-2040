@@ -37,3 +37,7 @@ The default check is read-only and fails if a generated output differs, includin
 ## Administrative increment snapshot status
 
 E341–E346, C169–C174 and T13 have been added to the canonical registers and proposed assignments. Generated snapshots and reviewer packets must be refreshed with the release CLI; existing generated files predate this increment. No independent review completed.
+
+## Rural increment snapshot status
+
+E347–E353, C175–C180 and T14 are registered, with all new claims assigned to proposed review packages. E300 is reused for the WHO integration guide. Generated snapshots remain stale until the release generator is run. No independent review completed.
