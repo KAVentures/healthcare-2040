@@ -243,3 +243,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Emergency medicine, intensive care and real-time clinical intelligence
 
 [Programme](implementation/acute-care-2040/README.md) · [Evidence](research/evidence-reviews/2026-acute-care-monitoring.md) · [Protocol](research/protocols/acute-care-monitoring.md) · [Temporal replay](research/simulations/acute-temporal-replay/README.md) · [Alert and response laboratory](research/simulations/acute-alert-response/README.md) · [WP037](research/working-papers/037-temporal-alert-response.md). Supplemental evidence awaits independent appraisal and canonical extraction. No clinical deployment.
+
+## Public-health intelligence, surveillance and advance capacity
+
+[Programme](implementation/public-health-2040/README.md) · [Evidence](research/evidence-reviews/2026-public-health-intelligence.md) · [Protocol](research/protocols/public-health-intelligence.md) · [Reporting laboratory](research/simulations/public-health-reporting/README.md) · [Demand laboratory](research/simulations/public-health-demand/README.md) · [WP038](research/working-papers/038-public-health-observation-planning.md). Independent appraisal pending. No actual forecast or clinical policy.

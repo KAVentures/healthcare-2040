@@ -138,3 +138,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H100–H102: Acute-care evidence and response.** Test time-faithful replay against retrospective event-time-only evaluation; investigate independently defined episode and notification accounting; compare complete intelligence-assisted response services with strengthened conventional care using meaningful patient outcomes and whole-cohort denominators. See [protocol](../protocols/acute-care-monitoring.md) and WP037. Untested hypotheses.
+
+
+**H103–H105: Public-health intelligence.** Test dated observation and ascertainment accounting against ordinary aggregate surveillance; compare probabilistic forecasts against strong conventional baselines; evaluate whether forecast-supported preparation improves actual appropriate service relative to strengthened conventional planning. See [protocol](../protocols/public-health-intelligence.md) and WP038. Untested hypotheses.

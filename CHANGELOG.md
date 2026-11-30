@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — public-health intelligence and advance capacity — 2026-11-30
+
+Added public-health programme, targeted evidence review, WP038, H103–H105, reporting-vintage and demand-planning laboratories, and all three manuscript updates. Executed 922 reporting assertions, 733,827 reporting internal checks and 43,762 forecast/planning assertions. Published 3,060 reporting vintages, 2,916 age-specific sensitivity summaries, 240 forecast comparisons, 2,824 selected detailed forecasts, 960 reserve comparisons and 336 selected detailed planning records. No actual disease or demand forecast, clinical policy or causal AI effect. Independent appraisal, empirical calibration and Node filesystem reproduction pending.
+
 ## Research increment — acute-care monitoring and response — 2026-11-30
 
 Added acute-care programme, targeted supplemental evidence, WP037, H100–H102, temporal replay and alert-response laboratories, and all three manuscript updates. Executed 741 temporal assertions, 90 alert-response assertions and 1,881,600 internal checks across named and grid runs. Published 240 temporal and 1,944 alert-response sensitivity cases, 1,536 period records and 1,536 cohort outcome records. All data are synthetic. No empirical calibration, clinical authorization, independent appraisal or Node filesystem reproduction claimed.

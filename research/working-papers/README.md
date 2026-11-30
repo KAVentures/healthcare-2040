@@ -68,3 +68,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP036 — Complementary physical resources, interruptions and fallback](036-physical-care-capacity.md)
 
 - [WP037 — Time-faithful evidence, repeated notifications and response bottlenecks](037-temporal-alert-response.md)
+
+- [WP038 — Reporting completeness, probabilistic evaluation and advance capacity](038-public-health-observation-planning.md)

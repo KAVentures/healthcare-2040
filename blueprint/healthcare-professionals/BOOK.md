@@ -359,6 +359,12 @@ Acute care requires reliable information about a changing situation. Distinguish
 
 Repeated notifications may concern an existing issue, a new issue or a mistaken association. Acknowledgment is not assessment or completion of care. Review arrangements must involve actual capacity and clinical responsibility, including appropriate alternatives when technology fails. Evaluate missed events, false alarms, workload, actual receiving care and meaningful patient outcomes, not merely the number of predictions. The [acute-care programme](../../implementation/acute-care-2040/README.md) provides research designs and synthetic accounting, not clinical thresholds or instructions.
 
+## Interpreting public-health intelligence
+
+More capable tools could help combine aggregate indicators and prepare services for changing population needs. A recent report may be incomplete, and changes in testing or access can change the observed count without a proportional change in underlying disease. Keep observed reports, nowcasts, forecasts and conditional scenarios distinct. A forecast interval does not establish the need for an individual clinical action.
+
+The [public-health programme](../../implementation/public-health-2040/README.md) proposes comparative research on actual service readiness and appropriate preventive access. Use qualified public-health interpretation and existing clinical guidance. Do not equate predicted demand with staffed resources or population associations with individual indications. Preserve confidentiality, correction and ordinary care.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

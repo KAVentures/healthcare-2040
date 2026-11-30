@@ -483,6 +483,14 @@ The [acute-care programme](../../implementation/acute-care-2040/README.md) empha
 
 The [working note](../../research/working-papers/037-temporal-alert-response.md) illustrates a further structural risk: more detection or fewer redundant notices need not increase timely completion if another necessary resource is limiting. The model is entirely synthetic. Evaluate complete services, including ordinary alternatives, clinically meaningful outcomes, actual staffing and patient access. Preserve appropriate clinical authority and care during outages; do not use synthetic rules to triage, suppress notices or direct treatment.
 
+## Public-health intelligence and proactive population care
+
+A future health system should anticipate population needs using accountable surveillance, qualified epidemiology and actual public-health and healthcare services. CDC FluSight's 2025–2026 ensemble ranked seventh among 39 evaluated models and consistently surpassed the baseline across evaluated jurisdictions. Its preceding seasonal evaluation reported performance losses during rapid trend changes. European RespiCast provides a complementary institutional precedent, with preliminary evidence of overconfidence at longer horizons. The Swedish Public Health Agency already combines multiple surveillance mechanisms. These are not trials of AI-supported health outcomes. The [evidence review](../../research/evidence-reviews/2026-public-health-intelligence.md) describes their limits.
+
+The [public-health programme](../../implementation/public-health-2040/README.md) builds on established institutions rather than creating a parallel model-only system. Preserve reporting vintages, ascertainment and denominators. A mature reported count is not necessarily underlying population incidence. Compare conventional and more complex models on common targets, proper probabilistic scores and actual decision value. A forecast cannot create staffed capacity or an accessible preventive service.
+
+The [working note](../../research/working-papers/038-public-health-observation-planning.md) and two fictional laboratories illustrate reporting-delay misspecification, forecast uncertainty and preparation lead time. A simple seasonal baseline can outperform an ensemble in stable conditions, and the preferred reserve policy depends on stipulated costs. These are not actual disease or demand forecasts. Evaluate independent health outcomes, actual appropriate care, privacy and equity; do not use aggregate signals to identify individuals or confer public authority on a model.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

@@ -327,6 +327,12 @@ Intelligent systems may help healthcare teams make sense of rapidly changing inf
 
 Research should measure whether people actually receive better, timely care and experience fewer harms. When a system is unavailable, the hospital needs appropriate alternatives. Patients should continue to receive physical assessment and care according to their clinical needs. Experimental predictions are not a replacement for established emergency services.
 
+## Anticipating population needs
+
+Future healthcare could become better at preparing for seasonal demand and helping people reach effective preventive services. Public-health agencies already use several kinds of information, and researchers compare different forecasts to understand their uncertainty. A forecast can be wrong, especially when conditions change. A reported count also depends on how information is collected.
+
+Better information should lead to actual accessible services, not unnecessary collection of personal information. Public decisions should remain accountable to the responsible authorities, and people should receive understandable explanations and appropriate care. The project does not predict a particular outbreak or recommend individual treatment.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.
