@@ -147,3 +147,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H109–H111: Transition financing.** Investigate actor-specific resource and cash ledgers, appropriately authorized shared financing and nonanticipative affordability stress testing against consolidated or hindsight-only planning. See [protocol](../protocols/transition-finance.md) and WP040. Untested empirical hypotheses.
+
+
+**H112–H114: National rollout sequencing.** Investigate explicit annual dependencies and recurrent commitments against static project selection; independently reviewed evidence reuse with local adaptation against separate evaluation; and conditional complete-service expansion against technology-only rollout or strengthened conventional care. See [protocol](../protocols/national-rollout.md) and WP041. Untested empirical hypotheses.

@@ -345,6 +345,12 @@ Even if powerful medical AI becomes inexpensive, healthcare still needs professi
 
 Researchers should measure whether people receive appropriate care, what they pay, whether access improves and what happens to other services. Technology should not create new barriers for people who cannot use it or afford it. No promise of lower taxes, prices or spending follows from a computer model.
 
+## How healthcare systems could transform over time
+
+Different countries organize healthcare differently. A useful technology may need common information systems, trained staff, funding for continued operation and a local clinic or hospital that can provide the necessary care. Buying software alone is not enough.
+
+Governments and healthcare organizations can learn from each other while checking whether an approach actually works locally. They should measure whether people receive appropriate care, whether access is fair and affordable, and whether existing services remain available. Future milestones are opportunities for careful evaluation, not promises that particular technologies will be ready on a fixed date.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

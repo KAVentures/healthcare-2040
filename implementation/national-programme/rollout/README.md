@@ -16,3 +16,7 @@ The next decision after selecting promising interventions is when to fund founda
 | [Decision worksheet](WORKSHEET.md) | Auditable preparation and review |
 
 The [country-policy orientation](../../../research/evidence-reviews/2026-national-rollout.md) reuses the established evidence families. The [comparative protocol](../../../research/protocols/national-rollout.md) distinguishes institutional proposals from actual authority. The [rollout laboratory](../../../research/simulations/national-rollout/README.md) tests abstract project sequencing under deterministic constraints. No synthetic schedule governs real patients or appropriations.
+
+## Quantitative research
+
+[WP041](../../../research/working-papers/041-national-rollout-sequencing.md) derives the exact finite-horizon subset recurrence. The [rollout laboratory](../../../research/simulations/national-rollout/README.md) publishes 1,080 constructed sensitivity configurations and 16,200 annual exact-plan records across five abstract resource profiles. The 450 named trajectories compare exact, immediate-output and dependency-aware methods, with both heuristics using a future viability oracle. No real country parameters or outcomes are supplied.

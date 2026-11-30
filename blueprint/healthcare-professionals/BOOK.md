@@ -377,6 +377,12 @@ A service can reduce some professional work while requiring new staff time, phys
 
 The [transition finance toolkit](../../implementation/financing/transition-finance/README.md) proposes research on shared funding, dated cash flows and actual affordability. Compare strengthened ordinary care and preserve clinical authority. Financial constraints must be handled through responsible institutional processes rather than withholding necessary care.
 
+## From a shared evidence dossier to a functioning local service
+
+Useful national infrastructure and independent research can reduce unnecessary duplication. Local clinicians still need evidence relevant to their patients, accurate information, actual competence, receiving services and applicable authority. A funded foundation, completed training session or shared review does not itself establish readiness.
+
+The [rollout companion](../../implementation/national-programme/rollout/README.md) distinguishes annual new investment from the cost of operating and supporting existing services. Report actual care and patient outcomes rather than installation counts. A blocked candidate should remain outside the affected scope until the appropriate independent decision is made; use ordinary alternatives where needed.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

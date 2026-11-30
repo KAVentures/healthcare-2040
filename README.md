@@ -255,3 +255,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Transition financing and institutional affordability
 
 [Programme](implementation/financing/transition-finance/README.md) · [Evidence orientation](research/evidence-reviews/2026-transition-finance.md) · [Protocol](research/protocols/transition-finance.md) · [Liquidity laboratory](research/simulations/transition-liquidity/README.md) · [Uncertainty laboratory](research/simulations/transition-finance-uncertainty/README.md) · [WP040](research/working-papers/040-transition-financing.md). Supplemental sources await independent appraisal and canonical extraction. No actual budget or clinical recommendation.
+
+## National transformation and investment sequencing
+
+[Rollout programme](implementation/national-programme/rollout/README.md) · [Policy orientation](research/evidence-reviews/2026-national-rollout.md) · [Protocol](research/protocols/national-rollout.md) · [Quantitative laboratory](research/simulations/national-rollout/README.md) · [WP041](research/working-papers/041-national-rollout-sequencing.md). The 1,080 fictional configurations and 16,200 annual schedules are not calibrated national forecasts. No real budget recommendation or clinical authorization.

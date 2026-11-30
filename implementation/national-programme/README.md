@@ -56,3 +56,7 @@ These are planning horizons, not predicted capability or authorization dates. Re
 - [Policy agenda](../../blueprint/policymakers/POLICY_AGENDA.md)
 - [Clinical work and delegation](../end-state/TASK_AUTHORITY.md)
 - [Safety–capability frontier](../safety-frontier/README.md)
+
+## Annual rollout and recurring investment
+
+The [rollout companion](rollout/README.md) extends the national playbook with institutional responsibilities, local readiness, annual budget sequencing, continuing obligations, differentiated country context and conditional milestones. [WP041](../../research/working-papers/041-national-rollout-sequencing.md) and the synthetic planner address a small deterministic project-selection problem, not an actual national strategy or authorization.

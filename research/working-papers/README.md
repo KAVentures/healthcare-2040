@@ -74,3 +74,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP039 — Representative population observation and intervention-effect identification](039-public-health-representativeness.md)
 
 - [WP040 — Institutional liquidity, transfer constraints and nonanticipative financing](040-transition-financing.md)
+
+- [WP041 — Annual rollout sequencing with prerequisites, recurring commitments and local readiness](041-national-rollout-sequencing.md)

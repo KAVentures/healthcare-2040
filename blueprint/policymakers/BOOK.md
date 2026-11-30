@@ -507,6 +507,14 @@ A clinically justified project can be economically attractive and yet unaffordab
 
 The [transition finance toolkit](../../implementation/financing/transition-finance/README.md) and [working note](../../research/working-papers/040-transition-financing.md) formalize affordability over time, including common decisions made before future cash-flow uncertainty is resolved. A favorable forecast is not an appropriation, and individually feasible scenarios need not share an implementable initial decision. Use actual independently verified budgets, clinical evidence, opportunity costs and lawful financial authority. Protect access and ordinary care; do not make a clinical decision on synthetic financial results.
 
+## Sequence national investments rather than announce deployment targets
+
+The existing country programmes start from different institutional arrangements: Sweden's regional and municipal coordination, England's neighbourhood services, US payer–provider transactions, Germany's sectoral interfaces, and locally identified resource constraints. National intelligence infrastructure may be reusable, but each service still requires applicable evidence, local clinical authority, actual staff, receiving capacity and financial commitments. The [national rollout companion](../../implementation/national-programme/rollout/README.md) makes these dependencies explicit without equating a country label with resource availability.
+
+An annual transformation budget must pay both new investment and inherited operating obligations. Some foundational investments may initially produce no measured service output, yet enable later validated services. An immediate-output ranking can therefore omit useful foundations. A shared review is not automatic local approval; an externally blocked candidate remains blocked even when a financial or output target is otherwise attractive. [WP041](../../research/working-papers/041-national-rollout-sequencing.md) provides an exact small-instance deterministic sequencing model, including an independently stipulated terminal group floor and next-period operating envelope. The numerical profiles are entirely fictional and cannot determine actual national budgets, health outcomes or patient allocation.
+
+Policy milestones through 2040 should be conditional on meaningful outcomes, evidence, lawful authority and actual capacity, not calendar-based permission. Compare strengthened ordinary services and complete AI-assisted alternatives. Reassess recurring commitments, independent evaluation, accessibility, continuity and actual outcomes annually. A failed gate may justify redesign, additional research or retirement rather than inevitable approval.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

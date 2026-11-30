@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — national rollout sequencing — 2026-11-30
+
+Added national rollout companion, policy source orientation, H112–H114, WP041, exact annual deterministic sequencing laboratory and all three manuscript updates. Published 1,080 synthetic sensitivity configurations, 16,200 exact annual decisions and 450 named method trajectories. Executed 925 JavaScript assertions, including independent exhaustive small-instance comparisons. The fictional profiles are not country estimates, the heuristics use a viability oracle and funding shocks are assumed known. No clinical authorization, actual national budget, empirical calibration or independent appraisal claimed.
+
 ## Research increment — transition financing and contingent affordability — 2026-11-30
 
 Added transition-finance programme, targeted official source orientation, H109–H111, WP040, exact two-account liquidity and finite-tree nonanticipative financing laboratories, and all three manuscript updates. Executed 8,974 liquidity assertions and 9,898 scenario-tree assertions, including independent small-instance enumeration. Published 1,728 liquidity and 7,776 uncertain-financing sensitivity combinations. All financial amounts are invented. No empirical calibration, clinical authority, fiscal commitment, independent appraisal or Node filesystem reproduction claimed.
