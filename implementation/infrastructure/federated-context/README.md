@@ -29,3 +29,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Receiving capacity extension
 
 [Correction continuity and receiving capacity](RECEIVING_CAPACITY.md) · [Synthetic capacity laboratory](../../../research/simulations/correction-resolution-capacity/README.md).
+
+## Shared workload extension
+
+[Shared clinical capacity and correction work](SHARED_WORKLOAD.md) · [Synthetic overload laboratory](../../../research/simulations/shared-care-overload/README.md).
