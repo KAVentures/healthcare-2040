@@ -80,3 +80,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP042 — Semantic path fidelity and source-aware federated context](042-federated-context.md)
 
 - [Working note — Correction propagation and accountable closure](federated-correction-accountability.md)
+
+- [Working note — Receiving capacity and the correction-resolution frontier](correction-resolution-capacity.md)

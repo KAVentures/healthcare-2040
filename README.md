@@ -268,3 +268,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Federated correction and follow-up accountability
 
 [Design](implementation/infrastructure/federated-context/CORRECTION_ACCOUNTABILITY.md) · [Protocol](research/protocols/federated-correction-accountability.md) · [Synthetic audit](research/simulations/federated-correction-audit/README.md) · [Working note](research/working-papers/federated-correction-accountability.md). 9,000 fictional cases and 27,000 receiver records; no clinical deployment or empirical incidence estimate.
+
+
+## Receiving-service correction capacity
+
+[Design](implementation/infrastructure/federated-context/RECEIVING_CAPACITY.md) · [Research protocol](research/protocols/correction-resolution-capacity.md) · [Capacity laboratory](research/simulations/correction-resolution-capacity/README.md) · [Working note](research/working-papers/correction-resolution-capacity.md). 1,800 deterministic configurations and 54,000 period records; no actual clinical timing or deployment authority.
