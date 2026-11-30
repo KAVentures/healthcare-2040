@@ -1,0 +1,108 @@
+[
+  {
+    "id": "exact",
+    "path": [
+      3,
+      3,
+      3
+    ],
+    "declared": [
+      "equal",
+      "equal"
+    ]
+  },
+  {
+    "id": "broader",
+    "path": [
+      1,
+      3,
+      7
+    ],
+    "declared": [
+      "broader",
+      "broader"
+    ]
+  },
+  {
+    "id": "narrower",
+    "path": [
+      7,
+      3,
+      1
+    ],
+    "declared": [
+      "narrower",
+      "narrower"
+    ]
+  },
+  {
+    "id": "overlap",
+    "path": [
+      3,
+      6,
+      5
+    ],
+    "declared": [
+      "overlap",
+      "overlap"
+    ]
+  },
+  {
+    "id": "closed_loss",
+    "path": [
+      3,
+      1,
+      3
+    ],
+    "declared": [
+      "narrower",
+      "broader"
+    ]
+  },
+  {
+    "id": "closed_addition",
+    "path": [
+      1,
+      3,
+      1
+    ],
+    "declared": [
+      "broader",
+      "narrower"
+    ]
+  },
+  {
+    "id": "closed_disjoint",
+    "path": [
+      1,
+      2,
+      1
+    ],
+    "declared": [
+      "disjoint",
+      "disjoint"
+    ]
+  },
+  {
+    "id": "wrong",
+    "path": [
+      1,
+      3,
+      1
+    ],
+    "declared": [
+      "equal",
+      "equal"
+    ]
+  },
+  {
+    "id": "unknown",
+    "path": [
+      3,
+      3
+    ],
+    "declared": [
+      "unknown"
+    ]
+  }
+]
