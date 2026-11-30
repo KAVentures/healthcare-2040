@@ -74,3 +74,7 @@ C128–C133 (E302–E306) support the new prevention sections, with explicit dif
 ## Learning-cycle update
 
 C134–C138 anchor the new learning-cycle chapters and programme. The 2026 evidence synthesis review reports task-specific medians; the Cochrane review concerns desired professional practice. WP021 is conditional arithmetic, not a measured review performance estimate. No independent review or clinical authorization.
+
+## AI-native research update
+
+C139–C144 support discussion of distinct discovery and validation stages. No generalized clinical efficacy, drug approval rate, verified autonomous research productivity or national research dividend established. WP022 uses fictional parameters.

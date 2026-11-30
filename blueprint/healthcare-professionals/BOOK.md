@@ -243,6 +243,14 @@ An AI assistant could prepare comparisons, trace evidence and identify relevant 
 
 Clinical research could become easier to embed in ordinary services when appropriate approvals, patient participation, meaningful outcomes and independent assessment are in place. A negative study is useful if it avoids an ineffective service. A positive study is useful when its findings reach patients. Both require more than publishing a report. As capabilities improve, reassess which research and review work can be reliably delegated, while maintaining independent clinical competence.
 
+### Participate in a research-capable healthcare service
+
+AI may help clinical teams identify unanswered questions, compare evidence, formulate hypotheses and prepare analyses. The service should be able to distinguish exploratory work from independent confirmation. A model that writes a convincing analysis has not established that the underlying data support it, or that its conclusion is novel.
+
+Choose questions whose answers might materially improve care. For observational research, define the treatment or service alternatives, patient eligibility, start of follow-up and outcomes before examining results; assess actual confounding and missing information with qualified methods support. Do not accept an automatically generated causal claim when the necessary data or assumptions are absent.
+
+A future organization should make responsible research easier, while protecting patients, clinical duties and independent competence. Actual studies require appropriate approvals, consent where applicable and accountable investigators. A negative study can be valuable if it prevents an ineffective service. See the [research architecture](../../implementation/research-native/README.md).
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

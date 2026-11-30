@@ -229,6 +229,12 @@ But a new paper does not always mean that care should immediately change. Studie
 
 A good learning system should also report when a new service fails to improve care. That is how public investment can be redirected towards things that actually help.
 
+### Could AI help discover better treatments?
+
+AI is already helping researchers investigate complex biological structures and analyze scientific information. Some AI-discovered treatment candidates have reached early clinical testing. That is encouraging, but a promising candidate is not the same as a medicine that has been shown to help people safely. Researchers still need to test their findings and check the results independently.
+
+The hope is that better research tools will make it easier to investigate diseases, find better treatments and identify ways of providing care that work more reliably. People should benefit from genuine discoveries rather than from the number of papers a computer generates. Research should respect patients' privacy, participation choices and the rules that protect people who take part in studies. Independent evidence and real services remain essential.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

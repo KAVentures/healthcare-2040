@@ -56,3 +56,7 @@ Success is independently reviewed evidence that changes care appropriately and i
 ## Learning-cycle acceleration companion
 
 [Programme](ACCELERATION_PROGRAMME.md) · [Pipeline evaluation](EVIDENCE_PIPELINE_EVALUATION.md) · [Research network](RESEARCH_NETWORK.md) · [Decision and correction contract](DECISION_CONTRACT.md) · [WP021](../../research/working-papers/021-learning-pipeline.md) · [Comparative protocol](../../research/protocols/learning-cycle-acceleration.md). No clinical authorization or empirical programme effect is asserted.
+
+## Discovery and research companion
+
+See the [AI-native medical research architecture](../research-native/README.md), which extends evidence translation into question generation, causal methods, independent verification and research investment. No clinical or biological experimentation authorized.

@@ -250,9 +250,15 @@
         "C135",
         "C136",
         "C137",
-        "C138"
+        "C138",
+        "C139",
+        "C140",
+        "C141",
+        "C142",
+        "C143",
+        "C144"
       ],
-      "qualification": "Guidance synthesis and methods; no evidence of an already validated integrated learning system. Audit and feedback and trial prescreening are distinct from demonstrated patient benefit. C134–C138 distinguish heterogeneous evidence synthesis tasks, desired practice, and methodological guidance from actual patient outcomes.",
+      "qualification": "Guidance synthesis and methods; no evidence of an already validated integrated learning system. Audit and feedback and trial prescreening are distinct from demonstrated patient benefit. C134–C138 distinguish heterogeneous evidence synthesis tasks, desired practice, and methodological guidance from actual patient outcomes. C139–C144 distinguish computational discoveries, early clinical trials, research workflow evaluation and causal reporting guidance from actual patient benefit.",
       "review_status": "pending"
     }
   ]

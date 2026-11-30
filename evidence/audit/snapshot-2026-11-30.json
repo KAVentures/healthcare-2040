@@ -1,14 +1,14 @@
 {
-  "source_records": 309,
-  "claim_records": 138,
+  "source_records": 315,
+  "claim_records": 144,
   "recommendation_records": 12,
   "theme_records": 10,
   "claim_statuses": {
-    "extracted": 137,
+    "extracted": 143,
     "discovery": 1
   },
   "claim_certainty": {
-    "not assessed": 138
+    "not assessed": 144
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -16,6 +16,13 @@
   "duplicate_theme_ids": [],
   "sources_without_primary_locator": [],
   "duplicate_primary_locator_strings": [
+    {
+      "locator": "https://doi.org/10.1186/s13012-025-01482-z",
+      "source_ids": [
+        "E128",
+        "E308"
+      ]
+    },
     {
       "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "source_ids": [
@@ -90,7 +97,7 @@
     "C067",
     "C068"
   ],
-  "review_assignment_records": 138,
+  "review_assignment_records": 144,
   "review_package_count": 5,
   "unassigned_review_claims": [],
   "duplicate_review_claims": [],

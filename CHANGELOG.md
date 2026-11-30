@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — AI-native medical discovery — 2026-11-30
+
+Added E310–E315, C139–C144, discovery evidence review, six research architecture modules, H52–H54, comparative protocol, WP022 and 432 synthetic scenarios. Expanded three manuscripts and updated review assignments and structural evidence checks. Indexed source discovery with publisher access failures; independent appraisal, actual research and Python execution pending.
+
 ## Research increment — correction traceability prototype — 2026-11-30
 
 Added a read-only dependency graph, canonical registry inventory, multi-trigger review candidate traversal with shortest dependency paths, fictional operational fixture and Python tests. Snapshot calculated separately in JavaScript; no Python execution, automatic clinical changes or independent appraisal.

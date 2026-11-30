@@ -1,6 +1,6 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 138 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+30 November 2026. Editorial triage only. 144 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
@@ -8,7 +8,7 @@
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 22 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 38 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 31 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 12 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 18 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -150,5 +150,11 @@
 | C136 | E | standard | E242 | T10 | — |
 | C137 | E | standard | E308 | T10 | — |
 | C138 | E | standard | E309 | T10 | — |
+| C139 | E | standard | E310 | T10 | — |
+| C140 | E | standard | E311 | T10 | — |
+| C141 | E | standard | E312 | T10 | — |
+| C142 | E | standard | E313 | T10 | — |
+| C143 | E | standard | E314 | T10 | — |
+| C144 | E | standard | E315 | T10 | — |
 
 See the [machine-readable assignments](REVIEW_ASSIGNMENTS.json), [claim ledger](../claims.json) and [review queue](REVIEW_QUEUE.md). Verify source, exact proposition, comparator, population, denominator, uncertainty, limitations, conflicts and applicability; document independent appraisal and corrections. Assignment is not peer review or endorsement.

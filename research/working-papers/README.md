@@ -35,3 +35,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP020 — Reach, persistence and waning in preventive services](020-durable-prevention.md)
 
 - [WP021 — Sequential evidence loss and the limits of redundant search](021-learning-pipeline.md)
+
+- [WP022 — Discovery throughput, selection and independent verification](022-discovery-verification.md)

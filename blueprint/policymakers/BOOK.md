@@ -353,6 +353,16 @@ The [learning acceleration programme](../../implementation/learning/ACCELERATION
 
 If future AI systems become substantially better at scientific reasoning, institutions should be able to delegate validated parts of the research workflow, reduce unnecessary repetition, and devote independent expertise to consequential judgments, difficult uncertainties and local implementation. That possibility is worth preparing for now. The correct goal is a shorter interval between trustworthy knowledge and meaningful benefit, not instantaneous adoption of every new finding.
 
+### A second dividend: accelerating scientific discovery
+
+The most ambitious opportunity for medical AI is not simply to deliver existing knowledge more efficiently. It is to help discover better knowledge. AlphaFold 3 demonstrates improved performance on specific molecular prediction tasks (C139), while a small randomized early-phase study of an AI-discovered drug candidate illustrates progress into clinical evaluation (C140). Neither establishes a higher average drug approval rate or definitive efficacy. The November 2026 OpenScientist report describes biomedical research agents with external and hidden-data evaluation (C141), and the AI Scientist study demonstrates automated machine-learning research workflows (C142). These are different kinds of evidence at different stages.
+
+A government can invest in reusable research infrastructure, transparent data and analysis provenance, independent verification, clinical study capacity and appropriate translation. As more capable systems emerge, they may reduce the cost of investigating hypotheses and identifying errors. A discovery engine alone will not ensure that the findings are true or clinically useful. Track the full attempted-question denominator, independent validation and actual cost, including negative results. The [research-native architecture](../../implementation/research-native/README.md) proposes these functions without granting autonomous clinical or experimental authority.
+
+Healthcare systems themselves can become research subjects in a constructive sense: study which information, workforce, capacity and financing arrangements improve appropriate care. Use established causal methods and meaningful comparators. TARGET reporting guidance (C143) emphasizes making the hypothetical trial, data mapping and assumptions explicit. A 2026 methodological review (C144) documents gaps in published observational emulation practices. Better research tools should improve this rigor, not make it easier to generate unsupported causal claims.
+
+The objective is a higher rate of verified and clinically useful discoveries, not an explosion in publication counts. Fund independent confirmation as well as generation; the [synthetic discovery funnel](../../research/simulations/discovery-verification/README.md) illustrates the difference. Keep the actual authority to change clinical practice distinct from every research output.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

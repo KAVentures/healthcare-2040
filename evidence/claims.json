@@ -2234,6 +2234,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Conceptual framework, not tested effectiveness or trial authorization."
+    },
+    {
+      "id": "C139",
+      "type": "observation",
+      "text": "AlphaFold 3 authors reported improved predictive accuracy on several molecular interaction benchmark tasks compared with specialized prior tools.",
+      "sources": [
+        "E310"
+      ],
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "setting": "Biomolecular structure prediction",
+      "comparator": "Prior task-specific tools",
+      "outcome": "Predictive accuracy",
+      "design": "Computational benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Structural predictions are not experimental confirmation of mechanism, safety, treatment efficacy or drug development productivity."
+    },
+    {
+      "id": "C140",
+      "type": "observation",
+      "text": "A 71-participant randomized phase 2a trial evaluated the AI-discovered drug candidate rentosertib in idiopathic pulmonary fibrosis; the primary endpoint was the proportion with at least one treatment-emergent adverse event.",
+      "sources": [
+        "E311"
+      ],
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "setting": "Selected IPF trial population",
+      "comparator": "Placebo and study-specific treatment groups",
+      "outcome": "Treatment-emergent adverse events",
+      "design": "Early phase randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small, short trial; 16 of 71 participants withdrew across groups. No established definitive safety, efficacy, approval or comparative AI discovery success rate."
+    },
+    {
+      "id": "C141",
+      "type": "observation",
+      "text": "The November 2026 OpenScientist paper reports agentic biomedical analyses including evaluation in a hidden survival cohort, external cohort hypothesis checks and comparison with independent human analysis.",
+      "sources": [
+        "E312"
+      ],
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "setting": "Selected clinical and biomedical research tasks",
+      "comparator": "Study-specific references, external data and independent analysis",
+      "outcome": "Research output and validation tasks",
+      "design": "Computational and biomedical research evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a randomized evaluation of research productivity across institutions or prospective evidence of improved care. Selection, leakage, reproducibility and generalizability require independent appraisal."
+    },
+    {
+      "id": "C142",
+      "type": "observation",
+      "text": "The AI Scientist paper reports an automated workflow for generating machine-learning research ideas, executing experiments, analyzing results and preparing manuscripts.",
+      "sources": [
+        "E313"
+      ],
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "setting": "AI research tasks",
+      "comparator": "Study-specific evaluation designs",
+      "outcome": "Automated research outputs",
+      "design": "Computer science research evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical research efficacy, scientific truth, independent replication or evidence of safe autonomous medical discovery."
+    },
+    {
+      "id": "C143",
+      "type": "observation",
+      "text": "The TARGET reporting guideline calls for explicit target trial specification, mapping to observational data, causal estimands, identifying assumptions, uncertainty and sensitivity analyses.",
+      "sources": [
+        "E314"
+      ],
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "setting": "Observational emulation of a target trial",
+      "comparator": "Not applicable",
+      "outcome": "Reporting transparency",
+      "design": "Consensus reporting guideline",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Reporting compliance cannot eliminate unmeasured confounding, measurement bias, positivity violations or other identification problems."
+    },
+    {
+      "id": "C144",
+      "type": "observation",
+      "text": "A 2026 review of target trial emulation studies reported 134 studies (56.5%) with a prespecified protocol and 127 (53.6%) that did not review existing randomized trials.",
+      "sources": [
+        "E315"
+      ],
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "setting": "Published observational target trial emulations",
+      "comparator": "Not applicable",
+      "outcome": "Reported methodological practices",
+      "design": "Methodological review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review-specific selection and extraction; not a measured error rate for all observational research or AI-generated studies."
     }
   ]
 }

@@ -1543,3 +1543,35 @@ Indexed publisher record. Consolidates implementation guidance into six pillars 
 A framework for health systems to assess and prioritize participation in pragmatic clinical trials. Learning Health Systems (2025). https://doi.org/10.1002/lrh2.70016
 
 Indexed publisher abstract. Proposed framework addresses importance, feasibility and willingness to act on results, not measured effects of the framework.
+
+## AI-native research and independent validation — 2026-11-30
+
+## E310
+Abramson et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature, 2024. https://pubmed.ncbi.nlm.nih.gov/38718835/
+
+Indexed primary abstract. Developer-led benchmark evidence, not clinical outcomes. Associated addendum PMID 39604737 requires review.
+
+## E311
+A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/
+
+Indexed primary abstract and publisher excerpts; developer-associated study. Full trial protocol, adverse events and subsequent development status need independent review.
+
+## E312
+An open agentic AI co-scientist for clinical and biomedical discovery. Nature Medicine, 16 November 2026. https://pubmed.ncbi.nlm.nih.gov/43039361/
+
+Indexed published abstract and publisher excerpts. Related preprint PMID 41891004 is not independent replication. Direct publisher retrieval blocked.
+
+## E313
+Towards end-to-end automation of AI research. Nature, 2026. https://pubmed.ncbi.nlm.nih.gov/41882133/
+
+Indexed primary abstract and publisher excerpts. Machine-learning research, not a medical efficacy study; self-evaluation and selected submission need independent scrutiny.
+
+## E314
+Transparent reporting of observational studies emulating a target trial: the TARGET Statement. BMJ, 2025. https://doi.org/10.1136/bmj-2025-087179
+
+Indexed official article and PubMed abstract PMID 40903028; co-publication PMID 40899949 not independent evidence. Reporting guidance, not validation of a causal estimate.
+
+## E315
+Design and Implementation of Observational Studies Emulating a Target Trial. JAMA Network Open, 2026. https://pubmed.ncbi.nlm.nih.gov/41712213/
+
+Indexed primary abstract. Review of reported methods; full selection and extraction methods require appraisal.

@@ -2009,6 +2009,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Extraction and review assignment only; no independent appraisal."
+    },
+    {
+      "claim": "C139",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E310"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Research evidence extraction; no independent appraisal."
+    },
+    {
+      "claim": "C140",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E311"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Research evidence extraction; no independent appraisal."
+    },
+    {
+      "claim": "C141",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E312"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Research evidence extraction; no independent appraisal."
+    },
+    {
+      "claim": "C142",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E313"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Research evidence extraction; no independent appraisal."
+    },
+    {
+      "claim": "C143",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E314"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Research evidence extraction; no independent appraisal."
+    },
+    {
+      "claim": "C144",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E315"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Research evidence extraction; no independent appraisal."
     }
   ]
 }

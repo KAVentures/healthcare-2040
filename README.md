@@ -155,3 +155,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 [Learning acceleration programme](implementation/learning/ACCELERATION_PROGRAMME.md) · [Evidence pipeline evaluation](implementation/learning/EVIDENCE_PIPELINE_EVALUATION.md) · [Research network](implementation/learning/RESEARCH_NETWORK.md) · [Evidence update](research/evidence-reviews/2026-learning-cycle-acceleration.md) · [WP021](research/working-papers/021-learning-pipeline.md). No empirical programme effect or clinical authorization asserted.
 
 [Evidence dependency and correction prototype](evidence/living/impact/README.md) · [Registered graph inventory](evidence/living/impact/SNAPSHOT.md).
+
+
+## AI-native medical research
+
+[Research architecture](implementation/research-native/README.md) · [Evidence review](research/evidence-reviews/2026-ai-native-discovery.md) · [Comparative protocol](research/protocols/ai-native-research.md) · [WP022](research/working-papers/022-discovery-verification.md) · [Synthetic discovery laboratory](research/simulations/discovery-verification/README.md). No empirical programme effect, independent appraisal or clinical authorization asserted.

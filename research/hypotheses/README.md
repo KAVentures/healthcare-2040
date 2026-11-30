@@ -81,3 +81,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H50–H51: Learning-cycle acceleration.** Test complete evidence pipeline coverage and time to correct decisions under strong AI-assisted alternatives; compare integrated implementation and feedback with conventional dissemination and improvement. See [protocol](../protocols/learning-cycle-acceleration.md) and WP021. No empirical programme advantage is established.
+
+
+**H52–H54: AI-native research.** Test independently verified contributions per total resource, exploration-confirmation separation and complementary generation/verification capacity. See [protocol](../protocols/ai-native-research.md) and WP022. No empirical advantage or breakthrough forecast established.
