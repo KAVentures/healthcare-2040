@@ -25,3 +25,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Correction accountability extension
 
 [Receiving-service follow-through](CORRECTION_ACCOUNTABILITY.md) separates historical reliance, externally assigned responsibilities, matching receipt, review and linked completion. [Synthetic correction audit](../../../research/simulations/federated-correction-audit/README.md). No actual permissions or patient information.
+
+## Receiving capacity extension
+
+[Correction continuity and receiving capacity](RECEIVING_CAPACITY.md) · [Synthetic capacity laboratory](../../../research/simulations/correction-resolution-capacity/README.md).
