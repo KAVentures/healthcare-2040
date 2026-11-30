@@ -41,3 +41,7 @@ These are proposed reviewer roles. No reviewers have been recruited or asked to 
 Maintain Markdown manuscripts as canonical source. Prepare accessible web editions, citation-aware export and print layouts after the source and editorial review. Preserve versioned previous editions, evidence records, negative results and working code. No formal book release, publication date, ISBN, external distribution or institutional endorsement is claimed.
 
 The next increment should prioritize the highest-impact missing independent evidence and concrete improvements to the chapters, not the number of pages, references or generated rows.
+
+## Complete review allocation and source recheck
+
+Every registered claim now has a proposed primary review package in the [complete assignment index](../../evidence/audit/REVIEW_ASSIGNMENTS.md). The [anchor recheck](../../research/evidence-reviews/2026-publication-anchor-recheck.md) confirms selected abstract and HTML extractions and records access blockers. Neither is independent appraisal. The 31 currently unmapped claims remain explicitly visible as research-library material or unresolved editorial coverage; no automatic insertion into books is warranted.

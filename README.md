@@ -36,7 +36,7 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Safety–capability frontier](implementation/safety-frontier/README.md) · [Comparative safety evidence](research/evidence-reviews/2026-safety-capability-frontier.md) · [Selective reliability and response capacity](research/simulations/selective-reliability/README.md)
 
-[Six-decision policy agenda](blueprint/policymakers/POLICY_AGENDA.md) · [National and regional implementation playbook](implementation/national-programme/README.md) · [Country decision cards](systems/NATIONAL_DECISION_CARDS.md) · [Publication readiness](blueprint/editorial/PUBLICATION_READINESS.md)
+[Six-decision policy agenda](blueprint/policymakers/POLICY_AGENDA.md) · [National and regional implementation playbook](implementation/national-programme/README.md) · [Country decision cards](systems/NATIONAL_DECISION_CARDS.md) · [Publication readiness](blueprint/editorial/PUBLICATION_READINESS.md) · [Complete evidence review assignment](evidence/audit/REVIEW_ASSIGNMENTS.md)
 
 ### Research and implementation library
 

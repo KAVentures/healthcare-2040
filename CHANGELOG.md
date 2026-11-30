@@ -1,5 +1,9 @@
 # Changelog
 
+## Editorial review increment 0.3-draft.1 — 2026-11-30
+
+Assigned all 115 registered claims to five proposed external review packages, with explicit chapter and recommendation mappings, priority and status. Rechecked selected primary source HTML/abstracts, including Kenyan clinical trial, diabetes prevention trial and economic review, and recorded unsuccessful numerical retrievals. Updated claim limitations and publication-review resources. No independent appraisal, new clinical result or full-text verification of blocked records claimed.
+
 ## Research and editorial increment 0.3-draft — 2026-11-30
 
 Integrated all three audience manuscripts, relocating previously appended research sections into relevant chapters and expanding policy, professional and public narrative. Added six-decision policy agenda, national/regional programme, first-100-days plan, budget and outcome-reporting tools, eight country decision cards, publication-readiness plan and R007–R012. Added review 22, E291 and C114–C115 based on the OECD November 2026 HTML chapter. Updated chapter registry and structural evidence snapshot. Independent review, country-specific legal appraisal and computational execution remain outstanding. No final book publication or clinical authorization claimed.

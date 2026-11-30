@@ -98,7 +98,7 @@
       "design": "cluster-randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending."
+      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending. 30 November 2026 abstract recheck: 9,691 enrolled, 103 clinical-officer clusters, and 9,347 in reported primary endpoint denominators; the abstract does not explain every excluded observation. Check the full participant flow, estimand and clustering before independent appraisal. No significant primary outcome improvement."
     },
     {
       "id": "C007",
@@ -114,7 +114,7 @@
       "design": "randomized noninferiority trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Specific workflow and population; no claim of autonomous LLM safety or mortality benefit."
+      "limitations": "Specific workflow and population; no claim of autonomous LLM safety or mortality benefit. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
     },
     {
       "id": "C008",
@@ -468,7 +468,7 @@
       "design": "randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Trial-specific access outcome; no long-term visual outcome or universal regulatory indication inferred."
+      "limitations": "Trial-specific access outcome; no long-term visual outcome or universal regulatory indication inferred. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
     },
     {
       "id": "C030",
@@ -1376,7 +1376,7 @@
       "design": "randomized noninferiority trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not equivalence on diabetes incidence, mortality or all forms of coaching; margin needs independent appraisal."
+      "limitations": "Not equivalence on diabetes incidence, mortality or all forms of coaching; margin needs independent appraisal. 30 November 2026 publisher HTML recheck: 58/183 versus 59/185 randomized participants achieved the composite; difference −0.2 percentage points, one-sided 95% lower confidence bound −8.2 percentage points. The composite also required HbA1c below 6.5% throughout follow-up. Initiation and completion are distinct from the clinical composite. Formal margin and missingness appraisal pending."
     },
     {
       "id": "C086",
@@ -1457,7 +1457,7 @@
       "design": "developer-led comparative benchmark",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Published abstract checked; full methods, reference access, selection, cost assumptions, judge validity and generalization require appraisal. No clinical outcome or autonomous-care comparison."
+      "limitations": "Published abstract checked; full methods, reference access, selection, cost assumptions, judge validity and generalization require appraisal. No clinical outcome or autonomous-care comparison. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
     },
     {
       "id": "C091",
@@ -1586,7 +1586,7 @@
       "design": "systematic review",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Opened abstract; classification and case mix matter; no pooled savings or prediction for a new tool."
+      "limitations": "Opened abstract; classification and case mix matter; no pooled savings or prediction for a new tool. 30 November 2026 PubMed abstract recheck confirms the 91-record/98-evaluation distinction and percentages. Authors used JBI dominance ranking and assessed quality using JBI and CHEERS-AI. This does not establish a pooled causal or budget impact estimate."
     },
     {
       "id": "C099",
@@ -1602,7 +1602,7 @@
       "design": "systematic review",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed primary record; no estimate of the size or direction of individual omitted costs; overlapping reviews likely."
+      "limitations": "Indexed primary record; no estimate of the size or direction of individual omitted costs; overlapping reviews likely. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
     },
     {
       "id": "C100",
@@ -1734,7 +1734,7 @@
       "design": "comparative benchmark",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed publisher abstract only; not routine retrieval, observed clinical harms or a longitudinal safety trend."
+      "limitations": "Indexed publisher abstract only; not routine retrieval, observed clinical harms or a longitudinal safety trend. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
     },
     {
       "id": "C108",

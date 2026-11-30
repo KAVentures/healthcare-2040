@@ -37,3 +37,5 @@ See the [structural audit and snapshot](../../evidence/audit/README.md), [indepe
 ## Integrated policy edition
 
 Version 0.3-draft reorganizes research additions into their relevant chapters, expands all three editions and introduces a [six-decision policy agenda](../policymakers/POLICY_AGENDA.md), [national programme](../../implementation/national-programme/README.md), [country cards](../../systems/NATIONAL_DECISION_CARDS.md) and [publication readiness plan](PUBLICATION_READINESS.md). Independent evidence appraisal and external editorial review remain pending. The chapter registry is the current map; historical notes may refer to pre-consolidation chapter locations.
+
+For external appraisal, use the [complete review assignment](../../evidence/audit/REVIEW_ASSIGNMENTS.md) and [primary-source recheck](../../research/evidence-reviews/2026-publication-anchor-recheck.md). The index assigns work, not review status or endorsement.
