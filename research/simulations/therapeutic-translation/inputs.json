@@ -1,0 +1,513 @@
+{
+  "notice": "Invented homogeneous candidate-equivalent quantities and resource units; no drug approvals, patient outcomes or real development forecast.",
+  "periods": 60,
+  "arrivals": 20,
+  "intake_cost": 1,
+  "stages": [
+    {
+      "id": "validation",
+      "capacity": 18,
+      "concurrent": 36,
+      "lag": 2,
+      "cost": 3
+    },
+    {
+      "id": "early_study",
+      "capacity": 6,
+      "concurrent": 18,
+      "lag": 3,
+      "cost": 10
+    },
+    {
+      "id": "confirmatory",
+      "capacity": 2,
+      "concurrent": 12,
+      "lag": 6,
+      "cost": 40
+    },
+    {
+      "id": "review",
+      "capacity": 1.5,
+      "concurrent": 3,
+      "lag": 2,
+      "cost": 8
+    },
+    {
+      "id": "translation",
+      "capacity": 0.6,
+      "concurrent": 1.8,
+      "lag": 3,
+      "cost": 20
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "ordinary",
+      "intake_multiplier": 1,
+      "intake_cost_multiplier": 1,
+      "capacity": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "concurrent": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "discovery_only",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "concurrent": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "validation_only",
+      "intake_multiplier": 1,
+      "intake_cost_multiplier": 1,
+      "capacity": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "concurrent": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "discovery_validation",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "concurrent": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "clinical_only",
+      "intake_multiplier": 1,
+      "intake_cost_multiplier": 1,
+      "capacity": [
+        1,
+        3,
+        3,
+        3,
+        1
+      ],
+      "concurrent": [
+        1,
+        3,
+        3,
+        3,
+        1
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "translation_only",
+      "intake_multiplier": 1,
+      "intake_cost_multiplier": 1,
+      "capacity": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "concurrent": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "integrated",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "concurrent": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "quality_gain",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "concurrent": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.55,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "ordinary_reform",
+      "intake_multiplier": 1.25,
+      "intake_cost_multiplier": 0.8,
+      "capacity": [
+        1.5,
+        1.5,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "concurrent": [
+        1.5,
+        1.5,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    },
+    {
+      "id": "integrated_disruption",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "concurrent": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 0
+      }
+    },
+    {
+      "id": "integrated_fallback",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "concurrent": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.35,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 0.6
+      }
+    },
+    {
+      "id": "lower_yield",
+      "intake_multiplier": 4,
+      "intake_cost_multiplier": 0.25,
+      "capacity": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "concurrent": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": [
+        0.2,
+        0.55,
+        0.55,
+        0.8,
+        0.8
+      ],
+      "disruption": {
+        "stage": 4,
+        "start": 30,
+        "end": 34,
+        "multiplier": 1
+      }
+    }
+  ]
+}
