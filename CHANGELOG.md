@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — resource-constrained service continuity — 2026-11-30
+
+Issue #17: rural programme, three setting archetypes in the simulation (five design archetypes), workforce, low-bandwidth architecture, supplies/referrals, sustainable economics, comparative protocol, eight supplemental source anchors, WP031 and H79–H81. Executed 432 synthetic configurations, 22,464 weekly group records, 877 explicit assertions and 213,408 internal checks. Preserved concurrent medical education research; no clinical effect, deployment or forecast. Independent appraisal, calibration, canonical evidence integration and Node CLI reproduction pending.
+
 ## Research increment — education integration and retained competence — 2026-11-30
 
 Integrated education programme and simulation into all three manuscripts, registered WP030 and H76–H78, and resolved numbering overlap with concurrent portability research. Prior simulation executed 2,589 explicit checks and 768 sensitivity configurations; no new execution or empirical effect claimed. Supplemental evidence awaits canonical extraction and independent appraisal.

@@ -1,0 +1,9 @@
+# Comparative protocol: resource-constrained and rural service packages
+
+Unregistered research proposal. Questions: does locally adapted offline-capable support improve appropriate access against strong ordinary service improvement? Does complementary investment in supervision, supplies and receiving services change the realization of cognitive productivity? Does whole-cohort measurement reveal unequal access or unserved work hidden by digital use metrics?
+
+Select a defined pathway with local institutions, patients, workforce and methods experts. Establish eligible denominator, ordinary comparator, actual service scope, intended-use and version, local language, supervision, clinical and legal authority, consent and fallback. Consider cluster randomization or carefully justified prospective comparative design with interference accounted for. Prespecify primary clinically meaningful outcome, balancing harms, estimand, sample size, follow-up, missingness, uncertainty, subgroup analysis and stopping criteria. Do not withdraw necessary care for research.
+
+Compare conventional resource improvement, bounded support and combined packages where ethical and feasible. Record actual uptake, nonusers, delivered care, appropriate referral completion, supervision workload, supply interruptions, transport, patient burden, costs and outcomes. Separate a bundled intervention effect from the contribution of the software. Measure outcome ascertainment in all arms; independent review and locally appropriate governance are essential. Model validation is ancillary and requires actual authorized data, not fictional parameters.
+
+Disconfirm if ordinary improvement performs as well, the tool is unused, clinical or access outcomes worsen, receiving resources are insufficient, or costs and workload are unsustainable. Report failure and nonadoption, not just successful use. No sites, participants, approvals or patient data in this repository.

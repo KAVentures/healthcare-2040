@@ -1,0 +1,4401 @@
+{
+  "settings": [
+    {
+      "id": "remote_catchment",
+      "demand": [
+        65,
+        35
+      ],
+      "contact": 120,
+      "review": 65,
+      "local": 70,
+      "receive": 35,
+      "transport": 25,
+      "supply": 70,
+      "travel": [
+        0.95,
+        0.55
+      ],
+      "reviewShare": [
+        0.35,
+        0.5
+      ],
+      "refer": [
+        0.25,
+        0.4
+      ]
+    },
+    {
+      "id": "district_network",
+      "demand": [
+        80,
+        40
+      ],
+      "contact": 145,
+      "review": 85,
+      "local": 90,
+      "receive": 65,
+      "transport": 55,
+      "supply": 95,
+      "travel": [
+        0.95,
+        0.7
+      ],
+      "reviewShare": [
+        0.3,
+        0.45
+      ],
+      "refer": [
+        0.2,
+        0.35
+      ]
+    },
+    {
+      "id": "mobile_service",
+      "demand": [
+        45,
+        55
+      ],
+      "contact": 105,
+      "review": 60,
+      "local": 70,
+      "receive": 40,
+      "transport": 30,
+      "supply": 60,
+      "travel": [
+        0.8,
+        0.65
+      ],
+      "reviewShare": [
+        0.4,
+        0.55
+      ],
+      "refer": [
+        0.25,
+        0.35
+      ]
+    }
+  ],
+  "configurations": [
+    {
+      "id": "remote_catchment-conventional-stable-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-stable-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-intermittent-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-conventional-outage-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-stable-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-intermittent-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-cloud-outage-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-stable-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-intermittent-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-offline-outage-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-stable-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-intermittent-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-0.7-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-0.7-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-0.7-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-0.7-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1.3-0.8-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1.3-0.8-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1.3-1.2-0.7",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "remote_catchment-combined-outage-1.3-1.2-1.3",
+      "setting": "remote_catchment",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-stable-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-intermittent-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-conventional-outage-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-stable-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-intermittent-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-cloud-outage-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-stable-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-intermittent-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-offline-outage-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-stable-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-intermittent-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-0.7-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-0.7-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-0.7-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-0.7-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1.3-0.8-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1.3-0.8-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1.3-1.2-0.7",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "district_network-combined-outage-1.3-1.2-1.3",
+      "setting": "district_network",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-stable-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-intermittent-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-conventional-outage-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "conventional",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-stable-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-intermittent-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-cloud-outage-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "cloud",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-stable-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-intermittent-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-offline-outage-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "offline",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-stable-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "stable",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-intermittent-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "intermittent",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-0.7-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-0.7-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-0.7-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-0.7-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 0.7,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1.3-0.8-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1.3-0.8-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 0.8,
+      "transport": 1.3,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1.3-1.2-0.7",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 0.7,
+      "weeks": 26
+    },
+    {
+      "id": "mobile_service-combined-outage-1.3-1.2-1.3",
+      "setting": "mobile_service",
+      "mode": "combined",
+      "connectivity": "outage",
+      "receiving": 1.3,
+      "staff": 1.2,
+      "transport": 1.3,
+      "weeks": 26
+    }
+  ]
+}

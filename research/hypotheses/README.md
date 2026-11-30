@@ -114,3 +114,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H76–H78: Education and retained competence.** Test structured guided practice on delayed independent transfer, protected rare-event practice on role-relevant skills, and separate independent, assisted and practical assessment. See [protocol](../protocols/education-competence.md) and WP030. Untested hypotheses.
+
+
+**H79–H81: Resource-constrained and rural service continuity.** Compare appropriately authorized offline-capable support against strengthened ordinary services; test the complementarity of actual supervision, supplies and receiving resources; compare whole-cohort access and completion with digital-use metrics. See [protocol](../protocols/resource-constrained-care.md) and WP031. Untested hypotheses.

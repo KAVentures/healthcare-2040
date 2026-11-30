@@ -209,3 +209,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Medical education and retained professional competence
 
 [Education programme](implementation/education-2040/README.md) · [Supplemental evidence](research/evidence-reviews/2026-medical-education-retention.md) · [Comparative protocol](research/protocols/education-competence.md) · [Computational laboratory](research/simulations/competence-retention/README.md) · [WP030](research/working-papers/030-competence-retention.md). New references await canonical extraction and independent appraisal.
+
+
+## Resource-constrained and rural service continuity
+
+[Issue #17](https://github.com/KAVentures/healthcare-2040/issues/17) · [Programme](implementation/resource-constrained-2040/README.md) · [Evidence update](research/evidence-reviews/2026-resource-constrained-care.md) · [Protocol](research/protocols/resource-constrained-care.md) · [Laboratory](research/simulations/rural-service-continuity/README.md) · [WP031](research/working-papers/rural-service-capacity.md). Synthetic research, not a clinical guideline or country forecast.
