@@ -1,0 +1,9 @@
+id,integration,operating,benefit,receiving,delay,cap,reverse,external,initialA,initialB,reserve,incremental_net_cash,terminal_consolidated,feasible,first_failure,reason,min_initial_grant_A,min_initial_grant_B,terminal_A,terminal_B,total_net_transfer
+separate,100,12,40,8,1,0,0,0,60,80,10,68,208,false,0,A_transfer_limit,170,,,,
+limited_transfer,100,12,40,8,1,10,0,0,60,80,10,68,208,false,0,A_transfer_limit,60,,,,
+shared_financing,100,12,40,8,1,60,0,0,60,80,10,68,208,true,,,0,0,10,198,170
+upfront_grant,100,12,40,8,1,20,0,60,60,80,10,128,268,true,,,0,0,10,258,110
+delayed_benefit,100,12,40,8,5,60,0,0,60,80,10,-60,80,false,2,consolidated_shortfall,40,40,,,
+low_realization,100,12,10,8,1,60,0,0,60,80,10,-202,-62,false,2,consolidated_shortfall,82,82,,,
+larger_reserve,100,12,40,8,1,60,0,0,60,80,30,68,208,false,0,consolidated_shortfall,32,,,,
+bidirectional,100,12,40,8,1,60,60,0,60,80,10,68,208,true,,,0,0,10,198,170
