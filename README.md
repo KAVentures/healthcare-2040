@@ -20,6 +20,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Editorial programme and claim map](blueprint/editorial/README.md) · [Review gates](blueprint/editorial/REVIEW_GATES.md). These are drafts, not independently reviewed final books.
 
+[Evidence audit and independent review queue](evidence/audit/README.md) · [Selected evidence recheck](research/evidence-reviews/2026-evidence-recheck.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

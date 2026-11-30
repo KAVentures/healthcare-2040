@@ -17,7 +17,7 @@
       "design": "benchmark",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter."
+      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter. Published methodological correspondence E214 and reply E215 raise benchmark contamination and evaluator-affinity concerns; rechecked indexed records only. The authors maintain their conclusion for the real-query evaluation under their study conditions. No procurement-wide superiority or clinical outcome inference."
     },
     {
       "id": "C002",
@@ -91,14 +91,14 @@
       "sources": [
         "E006"
       ],
-      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "locator": "PubMed abstract, figures and competing-interest statement, rechecked 2026-11-30 (PMID 42362867)",
       "setting": "16 Kenyan primary care facilities",
       "comparator": "Usual clinical officer-led care",
       "outcome": "14-day treatment failure",
       "design": "cluster-randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending."
+      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending."
     },
     {
       "id": "C007",
@@ -1100,6 +1100,24 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Pilot concerned genetic biocontrol, not healthcare AI outcomes."
+    },
+    {
+      "id": "C069",
+      "type": "observation",
+      "text": "A published methodological correspondence questioned the breadth of conclusions from the 2026 general-purpose versus clinical AI comparison; the authors' reply acknowledged potential contamination and evaluator-affinity concerns in supplementary benchmarks while maintaining their conclusion for the real clinical query evaluation under their study conditions.",
+      "sources": [
+        "E214",
+        "E215",
+        "E001"
+      ],
+      "locator": "Indexed publisher records, direct full-text retrieval blocked; rechecked 2026-11-30",
+      "setting": "Published debate concerning a comparative clinical AI evaluation",
+      "comparator": "Original study and methodological critique",
+      "outcome": "Interpretation and generalizability",
+      "design": "published correspondence and author reply",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Neither letter is a new empirical validation; full texts and independent appraisal pending."
     }
   ]
 }

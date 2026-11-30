@@ -37,9 +37,14 @@
         "C059",
         "C013",
         "C025",
-        "C026"
+        "C026",
+        "C001",
+        "C002",
+        "C006",
+        "C007",
+        "C069"
       ],
-      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy.",
+      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy. Include published methodological debate and null patient-outcome evidence; compare actual configurations rather than model categories.",
       "review_status": "pending"
     },
     {

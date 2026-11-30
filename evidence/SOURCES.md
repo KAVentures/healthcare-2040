@@ -1035,3 +1035,15 @@ Indexed official overview; current initiatives, not legal analysis or evidence o
 Wang et al. A quantitative analysis of global AI medical studies: gaps in randomized controlled trials (2026). https://doi.org/10.1038/s41746-026-02698-z
 
 Discovered via E206 references and summary. Primary full text not independently inspected; do not treat secondary report and primary study as independent evidence.
+
+## Frontier capability comparison: published methodological debate — 2026-11-30
+
+## E214
+Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04638-6
+
+Published correspondence concerning E001. Indexed publisher record checked; direct article retrieval blocked on this pass. Read alongside E215. This is methodological criticism, not a new independent clinical trial.
+
+## E215
+Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7
+
+Indexed author reply checked; direct article retrieval blocked on this pass. Authors recognize potential contamination and evaluator-affinity limitations in benchmark results while maintaining their conclusion within the real-query comparison and deployment conditions. Not an independent replication.

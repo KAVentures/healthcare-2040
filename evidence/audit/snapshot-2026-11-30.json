@@ -1,0 +1,66 @@
+{
+  "source_records": 215,
+  "claim_records": 69,
+  "recommendation_records": 5,
+  "theme_records": 10,
+  "claim_statuses": {
+    "discovery": 1,
+    "extracted": 68
+  },
+  "claim_certainty": {
+    "not assessed": 69
+  },
+  "duplicate_source_ids": [],
+  "duplicate_claim_ids": [],
+  "duplicate_recommendation_ids": [],
+  "duplicate_theme_ids": [],
+  "sources_without_primary_locator": [],
+  "duplicate_primary_locator_strings": [
+    {
+      "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care",
+      "source_ids": [
+        "E005",
+        "E207"
+      ]
+    }
+  ],
+  "claims_missing_source_reference": [],
+  "unknown_claim_source_links": [],
+  "unknown_recommendation_source_links": [],
+  "unknown_recommendation_claim_links": [],
+  "unknown_theme_claim_links": [],
+  "claims_not_in_theme_registry": [
+    "C003",
+    "C010",
+    "C011",
+    "C012",
+    "C015",
+    "C016",
+    "C017",
+    "C018",
+    "C019",
+    "C020",
+    "C021",
+    "C022",
+    "C023",
+    "C027",
+    "C030",
+    "C032",
+    "C033",
+    "C034",
+    "C035",
+    "C036",
+    "C038",
+    "C044",
+    "C045",
+    "C057",
+    "C058",
+    "C060",
+    "C061",
+    "C062",
+    "C063",
+    "C064",
+    "C067",
+    "C068"
+  ]
+}

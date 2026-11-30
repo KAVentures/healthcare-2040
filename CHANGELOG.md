@@ -1,5 +1,9 @@
 # Changelog
 
+## Editorial increment 0.2-draft.1 — 2026-11-30
+
+Added targeted verification and counterevidence review, E214–E215 published correspondence and reply, C069, explicit Kenyan pragmatic trial null primary outcome in all three books, structural evidence audit and reproducible snapshot, independent review queue and Python audit/test definitions. Selected source records rechecked; full-text access to correspondence blocked. No formal independent appraisal or Python execution performed.
+
 ## Editorial increment 0.2-draft — 2026-11-30
 
 Added three continuous audience manuscripts, shared chapter/claim registry, editorial gates and an explicit autonomy terminology crosswalk; preserved original briefs and linked the books from the root README. Targeted rechecking of selected existing primary and official sources only; no new empirical studies, independent appraisal or computational execution. All editions remain provisional.

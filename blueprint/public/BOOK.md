@@ -23,7 +23,7 @@ The lesson is bigger than eye screening. If a useful service can be delivered wh
 
 Other researchers have studied AI-assisted ultrasound measurements using less specialized equipment and novice operators. Some of these defined measurement tasks have shown promising accuracy. It does not mean a machine can perform every part of pregnancy care, or that a complete examination should be replaced. It shows why better information technology may sometimes help bring a specific service closer to people.
 
-There is also research into AI support for healthcare workers' reasoning, documentation and communication. Results vary. Some tools help; some do not improve the outcome being studied. Some new systems make errors. The future should be shaped by evidence about which arrangements actually work, not by whether a product sounds impressive.
+There is also research into AI support for healthcare workers' reasoning, documentation and communication. Results vary. For example, a large study in Kenyan primary care did not demonstrate a reduction in its main measure of treatment failure within two weeks (C006). This is why research with actual patients matters alongside tests of medical knowledge. Some tools help; some do not improve the outcome being studied. Some new systems make errors. The future should be shaped by evidence about which arrangements actually work, not by whether a product sounds impressive.
 
 ## 3. Why better information can change healthcare
 

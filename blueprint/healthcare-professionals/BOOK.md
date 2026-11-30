@@ -23,6 +23,8 @@ A good illustration is diabetic eye screening. In a randomized study at a pediat
 
 A diagnostic-vignette randomized study involving physicians found that access to an LLM did not significantly improve their scores, even though the LLM alone performed better than both physician groups on the study tasks (C013). Other controlled studies report beneficial reasoning assistance. The combination of clinician and AI should not be assumed automatically better than either alone. Workflow, access to information, anchoring and verification all matter.
 
+A large pragmatic primary-care trial in Kenya did not demonstrate improvement in its prespecified 14-day treatment-failure endpoint (C006). This matters because a clinically useful tool must do more than improve answers to simulated cases. A different configuration might perform better, but that is a question for evaluation rather than an assumption.
+
 The important clinical question is not whether AI is good or bad in general. It is what a particular configuration can accomplish with the actual information, patients and professional resources available. Technical progress is a reason to test newer and more ambitious designs, not permission to change clinical actions without evidence.
 
 Read evidence with the endpoint in mind. A correct answer to a simulated case is not a completed treatment pathway. A diagnostic accuracy study is not a mortality trial. A short-term symptom improvement is not proof of durable benefit. A study showing no statistically significant difference is not necessarily an equivalence study. These distinctions apply equally to favorable and unfavorable research.

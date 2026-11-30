@@ -29,3 +29,7 @@ The project favors rapid realization of benefits. It should test ambitious desig
 0.2-draft is a coherent first manuscript set for internal review and iteration. It is not a finished book, a peer-reviewed publication or an externally endorsed guide. The detailed source register includes multiple reports of the same study and candidate discoveries; the count is not a count of independent studies. The mathematical prototypes are uncalibrated unless separately documented.
 
 See [claim map](CLAIM_MAP.md), [editorial review gates](REVIEW_GATES.md), [chapter registry](chapter-registry.json) and [autonomy terminology](AUTONOMY_TERMINOLOGY.md).
+
+## Evidence verification tools
+
+See the [structural audit and snapshot](../../evidence/audit/README.md), [independent review queue](../../evidence/audit/REVIEW_QUEUE.md) and [selected evidence recheck](../../research/evidence-reviews/2026-evidence-recheck.md). They identify review priorities without implying scientific verification.
