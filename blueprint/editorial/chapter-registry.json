@@ -1,7 +1,7 @@
 {
-  "version": "0.2-draft",
+  "version": "0.3-draft",
   "as_of": "2026-11-30",
-  "status": "AI-assisted editorial draft; independent review pending",
+  "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
     "healthcare-professionals": "blueprint/healthcare-professionals/BOOK.md",
@@ -27,9 +27,9 @@
       "id": "T02",
       "title": "Capability and clinical evidence",
       "chapters": {
-        "policymakers": "2",
-        "healthcare-professionals": "2–3",
-        "public": "2"
+        "policymakers": "2–3, 5",
+        "healthcare-professionals": "2–3, 6–7",
+        "public": "2–3, 5"
       },
       "claims": [
         "C024",
@@ -125,7 +125,7 @@
       "title": "Institutions and education",
       "chapters": {
         "policymakers": "6",
-        "healthcare-professionals": "6, 8",
+        "healthcare-professionals": "4, 8–9",
         "public": "4"
       },
       "claims": [
@@ -151,9 +151,11 @@
       "claims": [
         "C028",
         "C065",
-        "C066"
+        "C066",
+        "C114",
+        "C115"
       ],
-      "qualification": "Official guidance and survey, not intervention efficacy. Legal scope requires local review.",
+      "qualification": "Official guidance and survey, not intervention efficacy. Legal scope requires local review. OECD national-readiness findings are survey descriptions, not effective deployment or individual competence.",
       "review_status": "pending"
     },
     {
@@ -162,7 +164,7 @@
       "chapters": {
         "policymakers": "8",
         "healthcare-professionals": "5, 9",
-        "public": "6–7, 9"
+        "public": "6–7"
       },
       "claims": [
         "C046",
@@ -187,9 +189,9 @@
       "id": "T09",
       "title": "Transition and scenarios",
       "chapters": {
-        "policymakers": "9",
-        "healthcare-professionals": "10",
-        "public": "9–10"
+        "policymakers": "4, 9",
+        "healthcare-professionals": "9–10",
+        "public": "9"
       },
       "claims": [
         "C004",

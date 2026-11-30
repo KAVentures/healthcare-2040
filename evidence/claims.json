@@ -1831,6 +1831,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not a medical-only finding or estimate of future clinical effects."
+    },
+    {
+      "id": "C114",
+      "type": "observation",
+      "text": "Among 24 surveyed EU/EEA countries, the OECD's November 2026 report describes five with a dedicated health-AI strategy, seven with a national approach to AI health technology assessment, two with AI-specific procurement guidance and five with a national approach to a health-AI regulatory sandbox.",
+      "sources": [
+        "E291"
+      ],
+      "locator": "Official HTML chapter, Box 1.4 and section 1.6.4; accessed 2026-11-30",
+      "setting": "24 EU/EEA countries in OECD survey",
+      "comparator": "Not applicable",
+      "outcome": "Reported national readiness approaches",
+      "design": "official descriptive synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-reported/compiled policy status, not effective implementation, clinical performance or comprehensive country ranking; draws on the same OECD survey as E004."
+    },
+    {
+      "id": "C115",
+      "type": "observation",
+      "text": "The same report describes seven of 24 surveyed EU/EEA countries with a national approach to health workforce AI competency or awareness and ten reporting partial steps.",
+      "sources": [
+        "E291"
+      ],
+      "locator": "Official HTML chapter, Box 1.4 and section 1.6.4; accessed 2026-11-30",
+      "setting": "24 EU/EEA countries in OECD survey",
+      "comparator": "Not applicable",
+      "outcome": "Reported national workforce preparation",
+      "design": "official descriptive synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No direct competency assessment or estimate of training effectiveness; same underlying survey as C114."
     }
   ]
 }

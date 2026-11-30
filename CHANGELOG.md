@@ -1,5 +1,9 @@
 # Changelog
 
+## Research and editorial increment 0.3-draft — 2026-11-30
+
+Integrated all three audience manuscripts, relocating previously appended research sections into relevant chapters and expanding policy, professional and public narrative. Added six-decision policy agenda, national/regional programme, first-100-days plan, budget and outcome-reporting tools, eight country decision cards, publication-readiness plan and R007–R012. Added review 22, E291 and C114–C115 based on the OECD November 2026 HTML chapter. Updated chapter registry and structural evidence snapshot. Independent review, country-specific legal appraisal and computational execution remain outstanding. No final book publication or clinical authorization claimed.
+
 ## Research increment 0.2-draft.10 — 2026-11-30
 
 Added comparative safety review 21, E282–E290, C107–C113, longitudinal evaluation, comparator, selective delegation, upgrade, opportunity-cost, surveillance and decision modules; WP015–WP016, H41–H44, comparative protocol and 192 synthetic scenarios. Updated three manuscripts, autonomy framework and structural audit. E282 direct HTML blocked; E283 and E288 HTML consulted. No empirical calibration, Python execution, independent appraisal or clinical authorization.

@@ -10,7 +10,7 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Read the blueprint
 
-Start with the three continuous first-draft manuscripts, then use the detailed research and implementation library below.
+Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |
 |---|---|
@@ -35,6 +35,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 [Conditional AI-native end state and backcasting programme](implementation/end-state/README.md) · [Four future scenarios](implementation/end-state/STRESS_TESTS.md) · [Dependency laboratory](research/simulations/backcasting/README.md)
 
 [Safety–capability frontier](implementation/safety-frontier/README.md) · [Comparative safety evidence](research/evidence-reviews/2026-safety-capability-frontier.md) · [Selective reliability and response capacity](research/simulations/selective-reliability/README.md)
+
+[Six-decision policy agenda](blueprint/policymakers/POLICY_AGENDA.md) · [National and regional implementation playbook](implementation/national-programme/README.md) · [Country decision cards](systems/NATIONAL_DECISION_CARDS.md) · [Publication readiness](blueprint/editorial/PUBLICATION_READINESS.md)
 
 ### Research and implementation library
 

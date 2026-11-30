@@ -44,3 +44,7 @@ See the [transition programme](transition/README.md), [milestones](transition/MI
 ## Backcasting companion
 
 The [end-state programme](end-state/README.md) works backwards from the conditional high-capability future and tests it against divergent scenarios. Use the [first-year charter](end-state/FIRST_YEAR_CHARTER.md) and [dependency map](end-state/BACKCAST.md) to identify parallel preparation and indispensable gates. Do not infer readiness dates from the synthetic model.
+
+## National implementation companion — 0.3-draft
+
+The [six-decision policy agenda](../blueprint/policymakers/POLICY_AGENDA.md) and [national/regional implementation playbook](national-programme/README.md) specify accountable workstreams, first-100-days deliverables, portfolio and budget decisions, and annual outcome reporting. The [country decision cards](../systems/NATIONAL_DECISION_CARDS.md) are provisional research starting points. All clinical scope remains readiness- and authority-gated.

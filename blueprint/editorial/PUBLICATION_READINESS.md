@@ -1,0 +1,43 @@
+# Publication readiness and next editorial decisions
+
+30 November 2026 | 0.3-draft. AI-assisted integration, not peer review. The project is suitable for public discussion as a labeled working draft, not as a scientifically verified final book or endorsed national strategy.
+
+## What this edition changes
+
+Research additions previously clustered near the ends of the books are relocated into their relevant chapters. The policy edition now connects institutional readiness to a six-decision policy agenda, the first budget, first 100 days and public outcome reporting. Professional and public editions explain the corresponding responsibilities and access commitments. Existing technical research remains available rather than being repeated in full.
+
+| Edition | Previous words (whitespace-delimited) | Current words |
+|---|---:|---:|
+| policymakers | 5400 | 6240 |
+| healthcare-professionals | 3552 | 4098 |
+| public | 3107 | 3612 |
+
+Word counts are mechanical estimates, not a measure of quality or completed review.
+
+## Before a publication candidate is called finished
+
+1. Independently verify every empirical anchor used in the executive synthesis and main narrative, including original populations, outcomes, comparisons, dates, uncertainty and conflicts.
+2. Appraise study methods using appropriate designs and evidence-certainty frameworks. Distinguish prospective evidence from benchmarks. Review related reports and overlapping reviews.
+3. Review the strongest arguments against each major proposal, including null patient outcome studies and failed implementations. Revise recommendations when evidence warrants it.
+4. Have locally qualified experts assess country-specific policy, law and institutional feasibility. Do not publish provisional profiles as definitive roadmaps.
+5. Execute and independently inspect research code, generated results and assumptions. Verify all numbers cited in the books. Calibrate only when suitable data exist.
+6. Review professional and public editions with their intended audiences for comprehension, accessibility and consistency. No invented user testing or endorsements.
+7. Publish version, authorship/provenance, conflicts, independent reviewer scope, outstanding issues and a correction process. Use appropriate credit and respect third-party rights.
+
+## Priority review packages
+
+| Package | Suggested reviewers | Material |
+|---|---|---|
+| A: Clinical frontier | Clinical experts and trial/statistics methods | C001, C006, C007, C013, C029, C085, C090, C107–C109 |
+| B: Safety and clinical implementation | Clinical safety, human factors, informatics and legal experts | Autonomy taxonomy, WP011, WP015–WP016, execution and change control |
+| C: Economics and operations | Health economists, service managers and operations researchers | C098–C103, cost and capacity prototypes, actual budget distinctions |
+| D: International policy | Local health-system and legal experts | Country dossiers, C070–C076, C114–C115, transportability |
+| E: Editorial integrity | Patient representatives, practitioners and policy editors | Three manuscripts, candidate recommendations, uncertainty and accessibility |
+
+These are proposed reviewer roles. No reviewers have been recruited or asked to endorse this draft. A reviewer may assess a particular package without endorsing the whole project.
+
+## Publishing plan
+
+Maintain Markdown manuscripts as canonical source. Prepare accessible web editions, citation-aware export and print layouts after the source and editorial review. Preserve versioned previous editions, evidence records, negative results and working code. No formal book release, publication date, ISBN, external distribution or institutional endorsement is claimed.
+
+The next increment should prioritize the highest-impact missing independent evidence and concrete improvements to the chapters, not the number of pages, references or generated rows.

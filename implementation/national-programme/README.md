@@ -1,44 +1,58 @@
-# National programme for AI-native healthcare
+# National and regional implementation playbook
 
-This is a proposed programme for ministries, regional authorities and health-system leadership. It does not replace WHO or OECD policy frameworks, statutory regulation, local clinical authorization or existing national strategies. Use the [new policy-context review](../../research/evidence-reviews/2026-national-implementation-gap.md) and local country profile before applying it.
+A reusable programme for implementing the policy agenda. Working design; not a national strategy, fixed budget, clinical authorization or forecast. Use actual authorities, existing institutions and legal requirements. The programme may be led nationally, regionally, by a payer/provider network or by a suitable consortium.
 
-## Mission
+## Mandate
 
-Make the route from technological improvement to demonstrable benefit shorter, more reliable and more equitable. Do not make adoption speed or the number of autonomous actions an end in itself. Prepare for a world where medical intelligence may become substantially more capable and cheaper than today, without making the whole health system dependent on a particular model.
+Improve meaningful health outcomes, access, affordability and workforce conditions by accelerating independently evaluated AI-enabled service changes. Preserve ordinary care, patient choice, safety and accountability. Adopt the strongest appropriate capabilities when evidence supports them. Do not require a fixed number of deployments, an arbitrary automation share or a predetermined cost-saving target.
 
-## Proposed workstreams
+## Workstreams and deliverables
 
-| Workstream | Accountable function | Deliverable |
-|---|---|---|
-| Baseline and priority | Health ministry/regional programme | Defined unmet needs, constraints and outcomes |
-| Shared evaluation | Independent methods network | Common tasks, evidence register, testing and local transfer rules |
-| Infrastructure | Clinical informatics and security | Interoperable context, authorization, action status and continuity |
-| Procurement | Purchasing and finance | Modular evidence-linked contracts and exit arrangements |
-| Workforce | Employers and education institutions | Task-level competencies and observed capacity allocation |
-| Public participation | Service governance and patient groups | Accessible choices, review and correction routes |
-| Outcomes and learning | Independent evaluators and clinical owners | Prospective evidence, incident learning and public aggregate reports |
+| Workstream | Proposed accountable function | First deliverable | Decision evidence |
+|---|---|---|---|
+| Comparative evaluation | Independent clinical/methods network | Common protocol and candidate evidence dossiers | Relevant comparator, patient outcomes, applicability, uncertainty |
+| Pathway portfolio | Clinical and operations owners | Baseline and priority services | Actual need, receiving resources, complete care |
+| Procurement | Purchasing and informatics | Versioned service specifications and exit terms | Full cost, verification, portability, resilience |
+| Delegation | Authorized clinical governance | Task-scope register and evidence gaps | Material errors, clinical margins, response, authority |
+| Workforce | Education and service leadership | Role-specific baseline and transition plan | Actual time, training, capacity, outcomes |
+| Accountability | Leadership with independent and patient representation | Dated public aggregate report | All-case outcomes, costs, access, adverse results |
 
-These are proposed responsibilities, not descriptions of legal powers in particular countries.
+Use existing review structures wherever they can perform these functions. A new national authority is not a prerequisite for useful local work.
 
-## Sequence
+## First 100 days
 
-1. Choose real service problems and map existing programmes; avoid parallel bureaucracy.
-2. Agree shared definitions, evidence levels, roles and review boundaries.
-3. Establish an evidence passport and local validation record for each candidate.
-4. Fund a small set of complementary pilots with conventional comparators and sufficient receiving capacity.
-5. Publish outcomes and reusable artifacts; assess failures and revise.
-6. Reuse unchanged evidence where applicability is established; independently assess material differences.
-7. Scale validated pathways and retire unsuccessful interventions. Maintain ability to switch models and suppliers.
+### Days 1–30: discover and choose
 
-## Implementation resources
+Appoint an accountable sponsor and named pathway owners. Select a small number of services using measured deficits. Map relevant patient groups, current work, actual alternatives, data sources and authority. Establish patient and workforce participation, independent evaluation and finance involvement. Record the baseline and unresolved assumptions. Do not purchase a broad platform before defining the problems.
 
-- [First 100 days](FIRST_100_DAYS.md)
-- [Shared evaluation passport](EVIDENCE_PASSPORT.md)
-- [Decision time and accountability](DECISION_CLOCK.md)
-- [Regional pilot portfolio](PILOT_PORTFOLIO.md)
-- [Financing and procurement](FUNDING.md)
-- [Public accountability indicators](ACCOUNTABILITY.md)
-- [Research protocol](../../research/protocols/shared-evaluation.md)
-- [Mathematical working note](../../research/working-papers/005-evaluation-reuse.md)
+### Days 31–60: prepare and compare
 
-All activities remain contingent on local law, clinical evidence, security, accessibility, resources and responsible approval. A research plan is not a clinical deployment decision.
+Define intended use, eligible denominator, outcomes, comparator, study plan and actual receiving capacity. Map integration, versions, permissions, fallback, procurement and costs. Choose realistic conventional and AI-enabled candidates. Where evidence is incomplete, prepare appropriate offline evaluation or seek necessary approvals. Confirm independent reviewer availability. Document which activities can be prepared in parallel.
+
+### Days 61–100: decide and fund
+
+Review evidence and local feasibility. Decide whether to proceed with an authorized implementation, conduct an appropriate study, revise the design, improve ordinary care or retire the candidate. Confirm actual funding and receiving services. Set reporting dates and recovery ownership. There is no obligation to expose patients during the first 100 days.
+
+## Annual cycle
+
+1. Reconstruct the prior year's actual results and costs.
+2. Update the baseline and evidence, including better model configurations and negative findings.
+3. Identify the binding service and institutional constraints.
+4. Rebalance the portfolio, including ordinary service improvements and decommissioning.
+5. Allocate funds with clear responsibility, outcome definitions and decision conditions.
+6. Publish aggregate results, uncertainties and changes.
+
+## Through 2040
+
+2026–2028: build reusable foundations and compare initial pathways. 2029–2032: scale validated components and investigate bounded delegation. 2033–2036: reorganize proven cross-service workflows and financing. 2037–2040: expand demonstrated arrangements, retire inferior configurations, maintain continuity and learning.
+
+These are planning horizons, not predicted capability or authorization dates. Reassess whenever evidence changes. If technology advances rapidly, do not impose artificial calendar delays. If clinical evidence remains inadequate, use ordinary service improvements and narrow proven tools.
+
+## Operating resources
+
+- [Priority selection and funding](PORTFOLIO_AND_BUDGET.md)
+- [Measurement and public reporting](OUTCOME_REPORT.md)
+- [Country adaptation decision cards](../../systems/NATIONAL_DECISION_CARDS.md)
+- [Policy agenda](../../blueprint/policymakers/POLICY_AGENDA.md)
+- [Clinical work and delegation](../end-state/TASK_AUTHORITY.md)
+- [Safety–capability frontier](../safety-frontier/README.md)

@@ -1436,3 +1436,10 @@ Indexed official page describing IMDRF January 2025 final principles; life-cycle
 FDA. Use of Real-World Evidence to Support Regulatory Decision-Making for Medical Devices, final guidance (December 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices
 
 Indexed official summary; relevance and quality of data matter. US device context, not universal deployment approval.
+
+## Institutional readiness and publication synthesis — 2026-11-30
+
+## E291
+OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html
+
+Official HTML chapter, Box 1.4 and sections 1.6–1.7 consulted. Same report family as E225; readiness survey draws on the already registered OECD Scaling Artificial Intelligence in Health report. Not an independent survey replication or estimate of an intervention effect. Confirm current legal requirements using primary legal sources.

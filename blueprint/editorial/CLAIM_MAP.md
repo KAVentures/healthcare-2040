@@ -50,3 +50,7 @@ Review 20 and C104–C106 support planning methodology, integrated care and work
 ## Comparative safety update
 
 Review 21 and C107–C113 support the new safety–capability sections. RadSaFE-200 is a controlled benchmark; E283 is a limited human–LLM collaboration synthesis; E284–E285 are historical clinical error estimates and E288 is US device guidance. WP015–WP016 use invented assumptions. No comparison across different outcome denominators or clinical safety timeline is asserted.
+
+## Integrated manuscript update — 0.3-draft
+
+Review 22 and C114–C115 anchor the institutional-readiness addition. Prior research subsections have been relocated into relevant chapters rather than deleted. The updated chapter registry supersedes earlier chapter-location notes when sections moved. R007–R012 are candidate policy designs supported by heterogeneous evidence anchors, not independently graded recommendations. All three manuscripts retain shared uncertainty, and no new clinical efficacy estimate is asserted.

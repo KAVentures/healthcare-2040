@@ -1,14 +1,14 @@
 {
-  "source_records": 290,
-  "claim_records": 113,
-  "recommendation_records": 6,
+  "source_records": 291,
+  "claim_records": 115,
+  "recommendation_records": 12,
   "theme_records": 10,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 112
+    "extracted": 114
   },
   "claim_certainty": {
-    "not assessed": 113
+    "not assessed": 115
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -35,6 +35,13 @@
       "source_ids": [
         "E120",
         "E225"
+      ]
+    },
+    {
+      "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+      "source_ids": [
+        "E206",
+        "E291"
       ]
     },
     {

@@ -146,6 +146,188 @@
         "healthcare-professionals"
       ],
       "review": "Independent appraisal pending"
+    },
+    {
+      "id": "R007",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Establish an independent, reusable comparative evaluation service that accepts strong new model configurations and reports clinically meaningful outcomes, applicability and negative results.",
+      "scope": "National or regional governance, using existing HTA and clinical research institutions where feasible.",
+      "sources": [
+        "E001",
+        "E248",
+        "E282",
+        "E291"
+      ],
+      "claims": [
+        "C001",
+        "C090",
+        "C107",
+        "C114"
+      ],
+      "uncertainty": "Benchmark progress and national readiness are not proof that this institutional design accelerates benefit.",
+      "decision_owner": "Health-system leadership with independent clinical and methods reviewers",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending",
+      "workstream": "evaluation"
+    },
+    {
+      "id": "R008",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Fund a small portfolio of complete care pathways, chosen using documented access, quality or workload deficits, rather than a product count or a generic automation target.",
+      "scope": "Local implementation; clinical scope and authority remain independent.",
+      "sources": [
+        "E006",
+        "E107",
+        "E234",
+        "E236",
+        "E237"
+      ],
+      "claims": [
+        "C006",
+        "C029",
+        "C081",
+        "C083",
+        "C084"
+      ],
+      "uncertainty": "Pathway mechanisms and effect sizes differ; comparative study of ordinary improvement remains necessary.",
+      "decision_owner": "Clinical service, operations and financing owners",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending",
+      "workstream": "pathways"
+    },
+    {
+      "id": "R009",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Use modular procurement with explicit evidence, model version, data permissions, actual service costs, portability and verified completion requirements.",
+      "scope": "Purchasing and contracting within applicable law; not a legal or procurement mandate.",
+      "sources": [
+        "E260",
+        "E258",
+        "E259",
+        "E266",
+        "E288",
+        "E291"
+      ],
+      "claims": [
+        "C095",
+        "C096",
+        "C099",
+        "C112",
+        "C114"
+      ],
+      "uncertainty": "Contractual requirements do not independently establish security, clinical benefit or economic value.",
+      "decision_owner": "Procurement, informatics, clinical and legal owners",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending",
+      "workstream": "procurement"
+    },
+    {
+      "id": "R010",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Reassess routine review and delegation when the comparative evidence changes, including errors corrected and induced, clinical outcomes, all-case access and exception capacity.",
+      "scope": "Task-specific, authorized changes only; no automatic reduction in supervision.",
+      "sources": [
+        "E038",
+        "E248",
+        "E283",
+        "E286"
+      ],
+      "claims": [
+        "C013",
+        "C090",
+        "C108",
+        "C109",
+        "C113"
+      ],
+      "uncertainty": "Benchmarks and collaboration studies are heterogeneous; the value of each actual reviewer remains empirical.",
+      "decision_owner": "Authorized clinical and regulatory decision owners with independent evaluation",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending",
+      "workstream": "delegation"
+    },
+    {
+      "id": "R011",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Fund workforce readiness and measured redeployment of released time alongside the technology and receiving service capacity.",
+      "scope": "Training, service design and workforce planning; not a staffing cut or scope change.",
+      "sources": [
+        "E123",
+        "E225",
+        "E279",
+        "E291"
+      ],
+      "claims": [
+        "C037",
+        "C077",
+        "C106",
+        "C115"
+      ],
+      "uncertainty": "Historical work patterns and readiness measures do not establish automatable time or future workforce needs.",
+      "decision_owner": "Education, workforce, clinical and operations leadership",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending",
+      "workstream": "workforce"
+    },
+    {
+      "id": "R012",
+      "version": 1,
+      "status": "candidate",
+      "type": "policy_design",
+      "statement": "Publish a dated portfolio outcome and expenditure report that records nonadoption, incomplete pathways, harms, patient choices, equity, and independent reassessment.",
+      "scope": "Authorized aggregate reporting with privacy safeguards and applicable local responsibilities.",
+      "sources": [
+        "E121",
+        "E155",
+        "E265",
+        "E266",
+        "E291"
+      ],
+      "claims": [
+        "C046",
+        "C047",
+        "C098",
+        "C099",
+        "C114"
+      ],
+      "uncertainty": "A reporting framework alone does not establish reliable ascertainment, quality or benefit.",
+      "decision_owner": "Accountable service leadership with patient, finance and independent evaluation participation",
+      "affected_editions": [
+        "policymakers",
+        "healthcare-professionals",
+        "public"
+      ],
+      "review": "Independent appraisal pending",
+      "workstream": "accountability"
     }
   ]
 }

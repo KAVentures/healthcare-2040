@@ -1,7 +1,7 @@
 # Healthcare 2040
 ## A blueprint for policymakers and health-system leaders
 
-**Working manuscript, 30 November 2026 | Editorial version 0.2-draft**
+**Working manuscript, 30 November 2026 | Editorial version 0.3-draft**
 
 This is an independent, AI-assisted policy design and research project, not adopted government policy, a clinical guideline or a forecast. The empirical foundation is the project's [source register](../../evidence/SOURCES.md) and [claim ledger](../../evidence/claims.json). The material has not received independent scientific review. Quantitative scenarios are explicitly hypothetical. Country-specific legal and financial decisions require local expertise.
 
@@ -14,6 +14,14 @@ The aim of Healthcare 2040 is to make the benefits of improving intelligence rea
 This blueprint proposes five decisions. First, start with unmet need and appropriate completed care, rather than a list of products. Second, establish a shared capability layer for information, reasoning, verification and execution without granting it unrestricted access or authority. Third, make the unit of clinical evaluation the actual action and whole care pathway. Fourth, redesign financing, physical capacity and professional work to realize the benefits. Fifth, treat continuous learning as institutional infrastructure, not an optional research programme.
 
 The point is not to maximize autonomous actions. It is to improve health, access, affordability, continuity, workforce experience and human dignity. Increased expenditure can be justified if it closes valuable care gaps; reduced spending can be undesirable if it restricts access. An improvement in one measure is not a blank cheque to worsen another.
+
+### Six decisions that can be made now
+
+The programme does not require waiting until medical intelligence is uniformly superior to clinicians. It requires the ability to recognize, evaluate and realize improvements as they occur. Assign independent comparative evaluation, invest in full pathways, procure for replacement and verified completion, reassess delegation as evidence changes, finance workforce and receiving capacity, and publish actual outcomes and expenditure. The six [policy decisions](POLICY_AGENDA.md) are candidate recommendations R007–R012. They can be adopted in part or rejected after local appraisal.
+
+A minister does not need to approve a prediction about future AI in order to invest in useful interoperability, comparative evaluation and service coordination. Those investments may retain value even if progress is uneven. Conversely, an assumption of rapid progress does not justify an irreversible commitment to a specific vendor or workflow. The strategic aim is to preserve the ability to move quickly when good evidence arrives.
+
+The comparison is not innovation against a perfect status quo. It is one actual, eligible service against feasible alternatives, including ordinary care improvement. This is the principle that should guide the entire programme.
 
 ## 1. Why a new operating model is needed
 
@@ -45,6 +53,14 @@ We should take seriously both the strength of emerging models and their errors. 
 
 **Decision:** fund a portfolio of independent task-specific and prospective evaluations that includes advanced architectures, not only familiar assistive tools. Maintain fixed regression tasks and refreshed cases; publish negative findings and actual clinical outcomes where available.
 
+### Prepare for agents that reason and act
+
+The October 2026 Science publication on sequential diagnosis reports 83.2% and 80.3% diagnostic accuracy for an AI orchestrator on complex case conference and emergency-department benchmarks, compared with 36.1% and 46.8% for participating generalist physicians (C090). These are controlled tasks, not prospective patient outcomes. They nevertheless motivate evaluating AI as an information-seeking reasoning system, not just a question-answering assistant. MIRA and AMIE research extends simulation into EHR and longitudinal encounters (C091–C093).
+
+The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation.
+
+An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
+
 ## 3. Design around the patient pathway
 
 The patient is the connecting element of the health system. Today a person may pass through a practice, imaging service, specialist clinic and community provider. Each has its own information, responsibilities and constraints. A better system would retain appropriate context and clearly identify ownership of the next action. It need not centralize all clinical records or decisions.
@@ -56,6 +72,16 @@ The same applies to hospital flow. If discharge depends on a staffed community s
 The proposed architecture has six functions: accessible patient entry, clinical context and reasoning, accountable workflow coordination, capacity management, learning from evidence, and governance. These functions can be supplied by several interoperable organizations. Every consequential action has a scope, owner, completion definition and fallback. An AI system must not grant itself greater permissions because it can produce a plausible plan.
 
 **Decision:** require a complete service pathway design, including receiving capacity and completion evidence, before approving scale. Fund complementary conventional changes when they are necessary. Measure clinically appropriate completion, not message volume.
+
+### Shift healthcare earlier, not merely faster
+
+There is a compelling opportunity to make evidence-supported preventive services accessible at scale. In a randomized trial of 368 adults referred to diabetes prevention, a fully automated AI-led programme met the prespecified noninferiority criterion for a 12-month composite outcome compared with human coaching (C085). This is concrete evidence for studying scalable support, not equivalence on diabetes incidence or all patient outcomes. The 15-percentage-point margin requires appraisal. Patient preference and viable alternatives matter.
+
+Earlier detection also has important counterexamples. A 2026 randomized chest radiograph prioritization trial did not significantly shorten time to CT or lung cancer diagnosis (C081). The LOOP monitoring trial increased atrial fibrillation detection without demonstrating a significant reduction in stroke or systemic embolism (C083). Such results are reasons to invest in the complete diagnostic and treatment pathway, not to assume that more detection necessarily improves health.
+
+Fund appropriate prevention, confirmation, treatment and longitudinal response together. Evaluate the eligible population and actual patient outcomes rather than numbers of alerts or tests. The [prevention programme](../../implementation/prevention/README.md) includes research proposals for screening, monitoring and preventive support. The [screening workload model](../../research/simulations/screening-capacity/README.md) shows why even better access can create unresolved results if confirmation capacity is fixed.
+
+The learning infrastructure should also help relevant clinical research reach patients. AI-assisted trial prescreening has promising time and retrieval evidence (C088–C089), but eligibility and consent remain with qualified study teams. Evaluate actual offers, formal screening and enrollment rather than search scores.
 
 ## 4. The economics of cheap medical intelligence
 
@@ -82,6 +108,14 @@ The actual economic evidence is promising but still incomplete. A 2026 systemati
 A more ambitious policy goal is universal access to suitable, evaluated medical intelligence, not unrestricted clinical autonomy. A core service could be financed through pooled funding rather than individual query charges, with accessible alternatives, appropriate clinical authority and actual receiving services. Compare different financing arrangements and conventional improvements. Cheap information is valuable only if the patient can obtain the next appropriate step. Historical insurance research demonstrates that expanded access and financial protection can have meaningful effects without immediate improvement on all clinical endpoints (C102); it does not establish the effect of AI.
 
 Reinvest the productivity dividend according to measured local need: expanded appropriate access, better care, improved professional working conditions, or actual lower expenditure. Distinguish resources, cash and outcomes. The [access-financing laboratory](../../research/simulations/abundant-access/README.md) and [dividend working note](../../research/working-papers/013-portfolio-dividend.md) show conditional accounting constraints; they do not forecast national budgets. The [abundant intelligence programme](../../implementation/abundant-intelligence/README.md) proposes comparative evaluations, funding, workforce transition and public-interest infrastructure.
+
+### A more demanding quantitative test
+
+The November 2026 OECD/European Commission summary reports an estimated EU shortage of nearly 1.2 million doctors, nurses and midwives in 2024 despite a 25% increase in doctor numbers over the preceding decade (C077). This is a workforce planning estimate, not an estimate of jobs AI can replace. Workforce stock, skill mix, productive hours and receiving capacity need separate measurement. WHO workload-based staffing methods provide a useful existing foundation (C078).
+
+The new multi-resource synthetic model follows an invented service through 2040. It starts with 100 physician FTE, 180 nursing FTE and 120,000 physical slots. Under its reference assumptions the terminal-year completion bound is 132,310 episodes. Stronger cognitive work savings alone give 132,310 because another resource limits completions. A joint scenario with greater physical capacity reaches 166,026; if demand is also higher, its backlog is 169,065. These are arithmetic illustrations, not forecasts or measured AI effects. A real workforce plan must establish actual time, roles, training, entry/exit, quality and service constraints.
+
+Additional completed care is not a health outcome in itself. An evaluation must follow the eligible cohort including nonusers, people whose care remains incomplete and alternative care routes. Use clinical evidence rather than assigning health gains to each additional episode. The [multi-resource transition laboratory](../../research/simulations/multiresource-2040/README.md) and [quantitative decision framework](../../implementation/transition/QUANTITATIVE_DECISIONS.md) provide a starting point for locally calibrated research.
 
 ## 5. Safety and capability should advance together
 
@@ -133,6 +167,16 @@ National leaders should measure time spent waiting for evidence, integration, fi
 
 See [national programme](../../implementation/national-programme/README.md), [technical infrastructure](../../implementation/infrastructure/README.md) and [WP005](../../research/working-papers/005-evaluation-reuse.md).
 
+### Build the institutional capacity to keep up
+
+A new official European review in November 2026 identifies gaps in national preparation. Among 24 EU/EEA countries surveyed, seven had a national approach to adapting health technology assessment to AI, while two had AI-specific procurement guidance; only seven reported a national approach to workforce AI competence or awareness (C114–C115; E291). These survey findings describe reported policy arrangements, not the actual competence or clinical quality of any country. They should not be used to rank nations.
+
+The implication for policy is to investigate how quickly a genuinely useful capability can be assessed, purchased, integrated and made available to patients. Institutions may be slow because of necessary clinical uncertainty or because they repeat work that could be shared. Distinguish the two. A regulatory approval and a value-for-money decision serve different purposes; neither establishes that a particular local workflow works in practice.
+
+A common evaluation service should provide reusable evidence with clearly stated boundaries. A local service should still determine whether the patient population, input quality, authority, comparator and receiving capacity match the evidence. A modular contract should make model updates observable and component replacement feasible. Neither infrastructure nor a shared assessment should become a single point of failure.
+
+The [national programme](../../implementation/national-programme/README.md) specifies six workstreams, a first-100-days plan and an annual review cycle. Existing institutions can perform the proposed functions; a new bureaucracy is not necessarily required.
+
 ## 8. International adaptation and equity
 
 Healthcare systems differ in financing, institutional boundaries, workforce distribution, infrastructure, legal authority and service expectations. A useful blueprint has a universal core and locally adapted pathways. The core is patient benefit, evidence, accountable actions, reliable information, feasible resources, accessibility and learning. The actual intervention should reflect the local constraint.
@@ -157,6 +201,14 @@ A hospital can release useful staffed capacity while a receiving community servi
 
 England's existing neighbourhood policy and the United States' applicable interoperability requirements point toward different early studies (C075–C076). The shared principle is to redesign a real organizational boundary and compare the entire patient pathway. The proposed [comparative matrix](../../systems/COMPARATIVE_PILOT_MATRIX.md) and [Sweden implementation programme](../../systems/sweden/IMPLEMENTATION_2040.md) make these choices concrete.
 
+### The first portfolio in different systems
+
+International adaptation is not the final step after building a universal product. It is part of choosing the initial research question. A Swedish region and municipality may investigate continuity after discharge. An English neighbourhood pathway may examine the balance of community and hospital work. A US payer and provider may compare ordinary simplification with automated transaction preparation. Other settings may prioritize locally verified barriers to specialist access, language, home care, affordability or reliable referral.
+
+A universal research framework can help compare mechanisms without assuming the same intervention or effect. Each jurisdiction must identify the actual patient group, local authority, ordinary comparator, receiving services, and financial responsibility. The [eight country decision cards](../../systems/NATIONAL_DECISION_CARDS.md) are deliberately provisional starting points; three have deeper existing implementation dossiers.
+
+Invest in transferability of evaluation methods and evidence records, not blind replication of numerical gains. The next national decision should be grounded in its own service data.
+
 ## 9. A programme from the first budget to 2040
 
 The first 100 days should establish the institution's capacity to make better decisions. Nominate a small number of high-value service problems; establish the baseline, owners and comparators; agree evidence and integration requirements; fund evaluation and actual pathway capacity; review initial results and blockers. The programme need not deliver a high-risk clinical deployment within 100 days to succeed.
@@ -169,32 +221,6 @@ A synthetic transition model in the repository compares six trajectories. Its ac
 
 **Decision:** use the [first-100-days plan](../../implementation/national-programme/FIRST_100_DAYS.md), [roadmap](../../implementation/ROADMAP.md) and [scorecard](../../implementation/transition/SCORECARD.md) as planning resources. Revisit priorities as observed evidence changes. Do not grant authorization by calendar or buy an irreversible technology commitment based on a speculative forecast.
 
-### A more demanding quantitative test
-
-The November 2026 OECD/European Commission summary reports an estimated EU shortage of nearly 1.2 million doctors, nurses and midwives in 2024 despite a 25% increase in doctor numbers over the preceding decade (C077). This is a workforce planning estimate, not an estimate of jobs AI can replace. Workforce stock, skill mix, productive hours and receiving capacity need separate measurement. WHO workload-based staffing methods provide a useful existing foundation (C078).
-
-The new multi-resource synthetic model follows an invented service through 2040. It starts with 100 physician FTE, 180 nursing FTE and 120,000 physical slots. Under its reference assumptions the terminal-year completion bound is 132,310 episodes. Stronger cognitive work savings alone give 132,310 because another resource limits completions. A joint scenario with greater physical capacity reaches 166,026; if demand is also higher, its backlog is 169,065. These are arithmetic illustrations, not forecasts or measured AI effects. A real workforce plan must establish actual time, roles, training, entry/exit, quality and service constraints.
-
-Additional completed care is not a health outcome in itself. An evaluation must follow the eligible cohort including nonusers, people whose care remains incomplete and alternative care routes. Use clinical evidence rather than assigning health gains to each additional episode. The [multi-resource transition laboratory](../../research/simulations/multiresource-2040/README.md) and [quantitative decision framework](../../implementation/transition/QUANTITATIVE_DECISIONS.md) provide a starting point for locally calibrated research.
-
-### Shift healthcare earlier, not merely faster
-
-There is a compelling opportunity to make evidence-supported preventive services accessible at scale. In a randomized trial of 368 adults referred to diabetes prevention, a fully automated AI-led programme met the prespecified noninferiority criterion for a 12-month composite outcome compared with human coaching (C085). This is concrete evidence for studying scalable support, not equivalence on diabetes incidence or all patient outcomes. The 15-percentage-point margin requires appraisal. Patient preference and viable alternatives matter.
-
-Earlier detection also has important counterexamples. A 2026 randomized chest radiograph prioritization trial did not significantly shorten time to CT or lung cancer diagnosis (C081). The LOOP monitoring trial increased atrial fibrillation detection without demonstrating a significant reduction in stroke or systemic embolism (C083). Such results are reasons to invest in the complete diagnostic and treatment pathway, not to assume that more detection necessarily improves health.
-
-Fund appropriate prevention, confirmation, treatment and longitudinal response together. Evaluate the eligible population and actual patient outcomes rather than numbers of alerts or tests. The [prevention programme](../../implementation/prevention/README.md) includes research proposals for screening, monitoring and preventive support. The [screening workload model](../../research/simulations/screening-capacity/README.md) shows why even better access can create unresolved results if confirmation capacity is fixed.
-
-The learning infrastructure should also help relevant clinical research reach patients. AI-assisted trial prescreening has promising time and retrieval evidence (C088–C089), but eligibility and consent remain with qualified study teams. Evaluate actual offers, formal screening and enrollment rather than search scores.
-
-### Prepare for agents that reason and act
-
-The October 2026 Science publication on sequential diagnosis reports 83.2% and 80.3% diagnostic accuracy for an AI orchestrator on complex case conference and emergency-department benchmarks, compared with 36.1% and 46.8% for participating generalist physicians (C090). These are controlled tasks, not prospective patient outcomes. They nevertheless motivate evaluating AI as an information-seeking reasoning system, not just a question-answering assistant. MIRA and AMIE research extends simulation into EHR and longitudinal encounters (C091–C093).
-
-The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation.
-
-An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
-
 ### Work backwards from abundant cognitive capability
 
 Consider a more ambitious conditional future: medical AI outperforms current care on substantial defined cognitive tasks, with reliable execution and substantially lower total costs. A health system should then be able to reorganize its work, rather than permanently require all of today's manual cognitive processes. The evidence needed for this premise is prospective and task-specific; benchmark superiority alone is insufficient.
@@ -202,6 +228,20 @@ Consider a more ambitious conditional future: medical AI outperforms current car
 Start at the destination: a patient can reach suitable medical intelligence through an accessible service, the next appropriate action has an owner, physical care is available, and the system continuously improves through independently reviewed outcomes. Work backwards from those functions to identify the prerequisites in information, evaluation, authority, financing, workforce, procurement and capacity. This is the established foresight technique of backcasting (C104), applied here to healthcare transformation. The patient-oriented goal also builds on WHO's 2016 integrated care framework (C105).
 
 Early preparation can be valuable even if the strongest clinical capabilities arrive later. Conversely, premature purchases can become obsolete. The project's [end-state programme](../../implementation/end-state/README.md) compares rapid, uneven, constrained and shared-component failure scenarios. Its dependency model illustrates why reducing a noncritical technical delay need not accelerate the overall service. Use these conditional mechanisms to guide local research and preparation, not to promise a date for clinical autonomy.
+
+### The first budget is a decision about services
+
+A transformation budget should separate common infrastructure and evaluation from candidate implementation, actual receiving capacity, workforce preparation and continuity. A service license is not the complete cost of a healthcare pathway. A budget that buys diagnostic intelligence but omits confirmation and treatment may deliver no meaningful access improvement.
+
+The [portfolio and budget worksheet](../../implementation/national-programme/PORTFOLIO_AND_BUDGET.md) gives a synthetic example in which two apparently affordable purchases are not affordable when the actual receiving service and shared evaluation are included. A smaller clinically coherent portfolio may be more valuable than a long list of deployments. The relevant comparison includes the opportunity cost of ordinary care improvement.
+
+In the first 100 days, establish baseline and priorities, prepare independent evaluation and receiving services, and make the first reviewed allocation decisions. Do not set a target for clinical exposure before evidence and authority are established. If a candidate is not ready, the decision may be to study it or improve ordinary care.
+
+### What the public should see every year
+
+Publish appropriate aggregate outcomes for the whole eligible population: access, clinical results, harms, workforce effects, actual expenditure, financial protection, recovery and uncertainty. Record rejected and retired configurations. A lower unit cost may coexist with increased expenditure because more people obtain valuable care. A lower waiting-list count may conceal changes in eligibility or reporting. Explain such distinctions in accessible language.
+
+Use the [public outcome reporting template](../../implementation/national-programme/OUTCOME_REPORT.md). Assign accountability for each measure and for correction. The annual decision should state which services to expand, which to improve, and which to stop, and what evidence would change that decision.
 
 ## 10. The learning healthcare system
 

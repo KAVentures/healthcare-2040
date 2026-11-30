@@ -1,7 +1,7 @@
 # Healthcare 2040
 ## A guide for physicians, nurses and healthcare professionals
 
-**Working manuscript, 30 November 2026 | Editorial version 0.2-draft**
+**Working manuscript, 30 November 2026 | Editorial version 0.3-draft**
 
 This is an independent, AI-assisted design and research guide, not a clinical guideline, medical advice, workforce forecast or authorization to change practice. Its evidence is shared with the policymaker and public editions. Specific clinical tools and workflows require appropriate local evaluation, authority and training.
 
@@ -41,6 +41,12 @@ A clinician's review is not inherently independent if the system has already fra
 
 Keep practical habits that support safe care: distinguish recorded facts from generated interpretations, check patient identity and timing, recognize missing data, use current applicable evidence, and do not confuse a proposed action with an executed one. If a tool does not have appropriate access or authorization, do not provide it with protected information or use it to bypass the clinical process.
 
+### Working with increasingly capable medical agents
+
+A 2026 published benchmark of sequential diagnosis reports strong performance from an AI system that actively requests information and revises its diagnostic assessment (C090). Other research tests simulated longitudinal consultations and EHR workflows. These are meaningful advances beyond medical question answering, but not proof that an agent can safely manage real patients.
+
+In future workflows, distinguish a recommendation from an actual action. An order described in a note is not necessarily an order placed; an acknowledged referral is not necessarily care completed. Review systems should be tested for errors they correct and errors they introduce. A second opinion is not independent simply because it comes from another model. The [clinical-agent programme](../../implementation/clinical-agents/README.md) proposes comparative evaluations and accountable recovery. It does not change professional authority or clinical protocols.
+
 ## 4. What greater delegation could mean
 
 The ultimate opportunity is not limited to drafting. As capability and assurance improve, some defined tasks may become suitable for more extensive delegation. A service might no longer require a professional to manually duplicate every routine action if a validated alternative produces better outcomes. This should be evaluated rather than assumed.
@@ -52,6 +58,20 @@ A local delegation decision should identify the exact population and action, wha
 Evaluate the workload of the whole system. Review-all designs can be expensive in professional time. Selective review can reduce that burden but may concentrate difficult cases in the remaining queue. If there are insufficient staff to assess exceptions promptly, accepted-case accuracy may look excellent while patients in the deferred branch suffer. Both branches matter.
 
 Clinical authority should change only through appropriate institutional and legal processes. Do not assume a general model upgrade changes your role or permitted workflow. Conversely, do not assume that today's manual process is the only possible safe design forever. Help your service investigate alternatives with independent evidence.
+
+### Designing work for a more radical future
+
+If AI eventually demonstrates superior performance in substantial cognitive clinical tasks, the right response may be more extensive redesign than improving documentation. Appropriate delegated services could perform validated work without unnecessary duplication, while professionals focus on physical care, complex exceptions, relationships, and other tasks where their contribution matters. The precise allocation should be based on actual outcomes, competence and authority, not professional titles alone.
+
+A remaining exception queue may need substantial expertise and capacity. Education and independent clinical competence remain important, and nursing and allied professions must participate in the design. The [task authority and institutional design](../../implementation/end-state/README.md) outlines how to investigate this future without assuming any particular task is presently authorized.
+
+### What should actually change when an AI system improves?
+
+Do not equate a better answer with a better service. If a model is more capable, a clinical team can ask whether it needs less manual information preparation, a different review arrangement or a more useful way to gather context. The answer depends on the approved task and actual comparative evidence. An impressive new benchmark does not change local scope.
+
+Ask the implementation team to show the current configuration, evidence, exact permitted use, response pathway and what is different from the earlier version. If a tool prepares an action, check how the service distinguishes preparation from actual completion. If a task is delegated within an approved scope, know who is responsible for exceptions and what happens if the system is unavailable. These are operational design questions, not additional clerical tasks to be left to the nearest clinician.
+
+Where review is necessary, evaluation should examine its actual value: material errors detected, errors introduced, delay and workload. Where the workflow is unnecessarily duplicative, the service should consider a better design through the appropriate review process. This makes evidence the basis for both restraint and progress.
 
 ## 5. The patient journey is your unit of improvement
 
@@ -71,6 +91,12 @@ In Sweden, the 2026 reforms described by Socialstyrelsen clarify collaboration b
 
 The [proposed Swedish continuity pilot](../../systems/sweden/REGION_MUNICIPAL_PILOT.md) describes how to evaluate such a change without treating a generated plan as clinical authorization. The approach can be adapted elsewhere after checking local arrangements.
 
+### Why different professional resources matter
+
+A physician may gain substantial time from better information processing, yet a service may still be unable to complete more care because nursing, physical treatment, diagnostics or follow-up are constrained. A workforce plan should separately measure time and capacity for each role, including additional checking, work moved to colleagues, training, and reserve capacity. Do not assume released time is a reason to reduce staffing.
+
+The project's [synthetic multi-resource model](../../research/simulations/multiresource-2040/README.md) demonstrates these dependencies. It is not a staffing tool. Appropriate patient care, professional competence, meaningful outcomes and reliable escalation must be evaluated directly.
+
 ## 6. Your specialty may change differently from another
 
 The project proposes task-specific plans for twelve clinical disciplines. A radiologist, surgeon, psychiatrist and community nurse work with different types of information, physical demands and clinical responsibilities. The same model capability can therefore produce different benefits and risks.
@@ -85,6 +111,22 @@ These are illustrations of work design, not clinical protocols. A validated narr
 
 Explore the [specialty portfolio](../../implementation/specialties/README.md) and discuss which candidate designs address actual patient and staff needs in your own service.
 
+### Earlier care and a learning clinical service
+
+A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported comparable composite outcome rates under its prespecified noninferiority criterion (C085). The study concerns particular programmes and outcomes, not every patient or automated lifestyle tool. Keep meaningful patient choices and evaluate sustained health outcomes.
+
+More detection is not necessarily better care. A positive test needs the right confirmation and action; a remote signal needs a responsible clinical team. A system that sends more alerts without response capacity can add work and leave patients waiting. Evaluate actual response, clinical outcomes, missed cases, unnecessary workups and patient burden. The [prevention and monitoring companion](../../implementation/prevention/README.md) offers evaluation designs, not clinical instructions.
+
+AI may also help find relevant research, compare source versions and prepare evidence summaries. A new article is not an approved change to patient care. Help evaluate the applicability, independent review, actual implementation and outcomes of proposed changes. Formal clinical trial eligibility and consent remain separate from any automated search.
+
+### A practical comparison across services
+
+An emergency team may find that better documentation and assessment help individual clinicians without reducing boarding because downstream resources are unavailable. A primary-care practice may find more value in longitudinal context or completing follow-up than in shortening visits. In a preventive service, identifying more people can be valuable only if confirmation and appropriate care are reachable. A community team may receive extra work from a hospital's apparent efficiency gain.
+
+In each case, choose the outcome before choosing the tool. Ask the people who receive the work to participate. Observe actual time, delay, quality and unresolved cases. A tool should not be declared successful if the burden has simply moved to another professional or to the patient.
+
+These are research examples rather than clinical protocols. The appropriate clinical pathways and professional scope remain those established through local authority and evidence.
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.
@@ -96,6 +138,12 @@ Report recurring failures and near misses in established local systems. Record w
 More sophisticated models may become better at checking their work, identifying uncertainty and detecting errors. Test these improvements on realistic cases. An automated checker may be useful in combination with deterministic rules and professional judgment; it must not be assumed reliable just because it has an impressive general score. Different models may make the same mistake when they receive the same incomplete record.
 
 The goal is not to eliminate professional judgment. It is to make review effective and proportionate. Independent monitoring, available escalation, clear permissions and reliable recovery can support more appropriate delegation when evidence warrants it. When a system fails materially, the service should be able to restrict it and continue providing care.
+
+### Measure what review and escalation actually accomplish
+
+Better models and more reliable evidence may reduce errors substantially on particular tasks. Review itself can correct errors or introduce them. An increasingly capable system should be compared with actual clinical practice and other configurations, rather than automatically require the same review process forever. Independent clinical evidence and applicable authority determine which tasks may be delegated.
+
+When an automated service defers cases, those patients still require actual care. A lower error rate in the accepted branch does not establish better outcomes for everyone. Measure the clinical outcomes, staff work and delays of both branches, including unavailable response and incomplete care. The [comparative safety programme](../../implementation/safety-frontier/README.md) is a research and evaluation guide, not a clinical triage protocol.
 
 ## 8. Learn and maintain independent competence
 
@@ -117,26 +165,6 @@ When a new tool is proposed, ask the implementation lead for the intended use an
 
 If a pilot fails to produce its intended benefit, report it. An unsuccessful tool is not necessarily evidence that AI in general is useless; it may reveal a constraint, implementation problem or inappropriate task. Likewise, a successful pilot is not authorization for every other application. Both positive and negative outcomes are useful to the next iteration.
 
-### Why different professional resources matter
-
-A physician may gain substantial time from better information processing, yet a service may still be unable to complete more care because nursing, physical treatment, diagnostics or follow-up are constrained. A workforce plan should separately measure time and capacity for each role, including additional checking, work moved to colleagues, training, and reserve capacity. Do not assume released time is a reason to reduce staffing.
-
-The project's [synthetic multi-resource model](../../research/simulations/multiresource-2040/README.md) demonstrates these dependencies. It is not a staffing tool. Appropriate patient care, professional competence, meaningful outcomes and reliable escalation must be evaluated directly.
-
-### Earlier care and a learning clinical service
-
-A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported comparable composite outcome rates under its prespecified noninferiority criterion (C085). The study concerns particular programmes and outcomes, not every patient or automated lifestyle tool. Keep meaningful patient choices and evaluate sustained health outcomes.
-
-More detection is not necessarily better care. A positive test needs the right confirmation and action; a remote signal needs a responsible clinical team. A system that sends more alerts without response capacity can add work and leave patients waiting. Evaluate actual response, clinical outcomes, missed cases, unnecessary workups and patient burden. The [prevention and monitoring companion](../../implementation/prevention/README.md) offers evaluation designs, not clinical instructions.
-
-AI may also help find relevant research, compare source versions and prepare evidence summaries. A new article is not an approved change to patient care. Help evaluate the applicability, independent review, actual implementation and outcomes of proposed changes. Formal clinical trial eligibility and consent remain separate from any automated search.
-
-### Working with increasingly capable medical agents
-
-A 2026 published benchmark of sequential diagnosis reports strong performance from an AI system that actively requests information and revises its diagnostic assessment (C090). Other research tests simulated longitudinal consultations and EHR workflows. These are meaningful advances beyond medical question answering, but not proof that an agent can safely manage real patients.
-
-In future workflows, distinguish a recommendation from an actual action. An order described in a note is not necessarily an order placed; an acknowledged referral is not necessarily care completed. Review systems should be tested for errors they correct and errors they introduce. A second opinion is not independent simply because it comes from another model. The [clinical-agent programme](../../implementation/clinical-agents/README.md) proposes comparative evaluations and accountable recovery. It does not change professional authority or clinical protocols.
-
 ### When expertise becomes much less expensive
 
 As medical intelligence becomes more capable, some work may be reorganized substantially rather than merely assisted. No diagnostic benchmark tells us the future number of doctors or nurses needed. A defined task may become suitable for delegation while other parts of the same patient journey require clinical attention, physical services or a trusted relationship.
@@ -145,17 +173,15 @@ A workforce agreement should specify where released time actually goes. A servic
 
 The [professional transition dossier](../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md) provides a design for evaluating changing work, training and actual capacity. It is not a change to professional scope or an employment prediction.
 
-### Designing work for a more radical future
+### What to ask of your organization
 
-If AI eventually demonstrates superior performance in substantial cognitive clinical tasks, the right response may be more extensive redesign than improving documentation. Appropriate delegated services could perform validated work without unnecessary duplication, while professionals focus on physical care, complex exceptions, relationships, and other tasks where their contribution matters. The precise allocation should be based on actual outcomes, competence and authority, not professional titles alone.
+A credible transformation programme should provide accessible training and clearly defined scope, time for evaluation, reliable technical support, an actual response pathway, and a way to report problems without pressure to produce favorable findings. It should compare strong current technology with the actual alternative, not expect you to manually correct a poorly designed service indefinitely.
 
-A remaining exception queue may need substantial expertise and capacity. Education and independent clinical competence remain important, and nursing and allied professions must participate in the design. The [task authority and institutional design](../../implementation/end-state/README.md) outlines how to investigate this future without assuming any particular task is presently authorized.
+The organization's responsibility includes measuring what happens after an apparent time saving. Can you provide more appropriate care? Spend more time with complex patients? Teach and maintain competence? Finish work during paid hours? Do those gains require more nursing or receiving service resources? The answer should be measured and negotiated rather than inferred from an app dashboard.
 
-### Measure what review and escalation actually accomplish
+A recent OECD review reported that national approaches to workforce AI competence were present in only seven of 24 surveyed EU/EEA countries, with ten taking partial steps (C115). This is a description of policy readiness, not a measurement of individual competence. It strengthens the case for evaluating training and service readiness together. Professionals should participate in designing what they need to learn, not simply be given a generic AI course.
 
-Better models and more reliable evidence may reduce errors substantially on particular tasks. Review itself can correct errors or introduce them. An increasingly capable system should be compared with actual clinical practice and other configurations, rather than automatically require the same review process forever. Independent clinical evidence and applicable authority determine which tasks may be delegated.
-
-When an automated service defers cases, those patients still require actual care. A lower error rate in the accepted branch does not establish better outcomes for everyone. Measure the clinical outcomes, staff work and delays of both branches, including unavailable response and incomplete care. The [comparative safety programme](../../implementation/safety-frontier/README.md) is a research and evaluation guide, not a clinical triage protocol.
+The [national implementation playbook](../../implementation/national-programme/README.md) and [professional transition dossier](../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md) set out the institutional work that should accompany changing clinical tasks.
 
 ## 10. What to hope for by 2040
 

@@ -1,6 +1,6 @@
 # Editorial programme: one evidence base, three books
 
-Version 0.2-draft, 30 November 2026. AI-assisted consolidation, not independent review. This directory establishes a publication workflow around three continuous manuscripts:
+Version 0.3-draft, 30 November 2026. AI-assisted consolidation, not independent review. This directory establishes a publication workflow around three continuous manuscripts:
 
 - [Policymaker blueprint](../policymakers/BOOK.md)
 - [Healthcare professionals guide](../healthcare-professionals/BOOK.md)
@@ -33,3 +33,7 @@ See [claim map](CLAIM_MAP.md), [editorial review gates](REVIEW_GATES.md), [chapt
 ## Evidence verification tools
 
 See the [structural audit and snapshot](../../evidence/audit/README.md), [independent review queue](../../evidence/audit/REVIEW_QUEUE.md) and [selected evidence recheck](../../research/evidence-reviews/2026-evidence-recheck.md). They identify review priorities without implying scientific verification.
+
+## Integrated policy edition
+
+Version 0.3-draft reorganizes research additions into their relevant chapters, expands all three editions and introduces a [six-decision policy agenda](../policymakers/POLICY_AGENDA.md), [national programme](../../implementation/national-programme/README.md), [country cards](../../systems/NATIONAL_DECISION_CARDS.md) and [publication readiness plan](PUBLICATION_READINESS.md). Independent evidence appraisal and external editorial review remain pending. The chapter registry is the current map; historical notes may refer to pre-consolidation chapter locations.
