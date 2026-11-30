@@ -1,0 +1,238 @@
+{
+  "notice": "Invented normalized educational constructs; no clinical competency estimates.",
+  "months": 24,
+  "domains": [
+    {
+      "id": "routine_reasoning",
+      "initial": 0.72,
+      "decay": 0.045,
+      "lambda": 0.16,
+      "transfer": 0.65,
+      "rescue": 0.75,
+      "induced": 0.06,
+      "floor": 0.7
+    },
+    {
+      "id": "rare_exception",
+      "initial": 0.7,
+      "decay": 0.08,
+      "lambda": 0.18,
+      "transfer": 0.25,
+      "rescue": 0.45,
+      "induced": 0.12,
+      "floor": 0.65
+    },
+    {
+      "id": "verification",
+      "initial": 0.62,
+      "decay": 0.06,
+      "lambda": 0.2,
+      "transfer": 0.55,
+      "rescue": 0.35,
+      "induced": 0.09,
+      "floor": 0.65
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "structured",
+      "budget": 10,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "conventional",
+      "budget": 10,
+      "independent_share": 1,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "answer_only",
+      "budget": 10,
+      "independent_share": 0.1,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 0.2,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "guided_high_transfer",
+      "budget": 10,
+      "independent_share": 0.3,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "rare_rehearsal",
+      "budget": 10,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.3,
+        0.45,
+        0.25
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "limited_time",
+      "budget": 5,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "protected_time",
+      "budget": 15,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "faster_decay",
+      "budget": 10,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1.75,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "reduced_availability",
+      "budget": 10,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.65,
+      "outage_start": 13,
+      "outage_end": 15
+    },
+    {
+      "id": "no_practice",
+      "budget": 0,
+      "independent_share": 0.5,
+      "independent_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "guided_weights": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "transfer_multiplier": 1,
+      "decay_multiplier": 1,
+      "availability": 0.95,
+      "outage_start": 13,
+      "outage_end": 15
+    }
+  ]
+}

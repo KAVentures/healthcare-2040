@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {run,summarize,grid,inverse,csv,verify} from "./model.mjs";
+const read=name=>readFileSync(new URL(name,import.meta.url),"utf8");
+const c=JSON.parse(read("inputs.json"));
+assert.ok(verify(c)>0);
+assert.equal(csv(c.scenarios.map(s=>summarize(run(c,s)))),read("summary.csv"));
+assert.equal(csv(inverse(c)),read("inverse-effort.csv"));
+assert.equal(grid(c).length,768);
+assert.equal(c.scenarios.flatMap(s=>run(c,s)).length,720);
