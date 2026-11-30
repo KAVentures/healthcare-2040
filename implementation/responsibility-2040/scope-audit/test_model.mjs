@@ -1,0 +1,23 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {audit,makeFixture,cases,invalidCases,subsetGrid,verify} from "./model.mjs";
+
+const read=name=>readFileSync(new URL(name,import.meta.url),"utf8");
+const fixture=JSON.parse(read("fixture.json"));
+assert.deepEqual(fixture,makeFixture());
+assert.deepEqual(audit(fixture),JSON.parse(read("example-report.json")));
+const results=verify();
+assert.equal(results.assertions,297);
+assert.equal(results.named_cases,71);
+assert.equal(results.invalid_cases,18);
+assert.equal(results.subsets,64);
+for(const c of cases())assert.equal(audit(c.input).requests[0].classification,c.expected,c.name);
+for(const c of invalidCases())assert.throws(()=>audit(c.input),undefined,c.name);
+const grid=subsetGrid();
+assert.equal(grid.filter(r=>r.observed==="structural_match_only").length,1);
+assert.ok(grid.every(r=>r.expected===r.observed));
+const csv=arr=>Object.keys(arr[0]).join(",")+"\n"+arr.map(r=>Object.values(r).join(",")).join("\n")+"\n";
+assert.equal(csv(grid),read("subset-results.csv"));
+assert.equal(csv(cases().map(c=>({name:c.name,expected:c.expected,observed:audit(c.input).requests[0].classification,reason:c.reason}))),read("named-results.csv"));
+assert.equal(csv(invalidCases().map(c=>({name:c.name,expected:"reject_malformed",observed:(()=>{try{audit(c.input);return "not_rejected"}catch(e){return "reject_malformed"}})()}))),read("malformed-results.csv"));
+console.log("Synthetic scope auditor and staged fixtures reproduced");

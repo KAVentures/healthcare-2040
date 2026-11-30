@@ -1,0 +1,102 @@
+{
+  "notice": "Fictional declared-state consistency only; no permission, authenticity, clinical eligibility or execution established.",
+  "cutoff": 20,
+  "requests": [
+    {
+      "request": "Q1",
+      "classification": "structural_match_only",
+      "gates": [
+        {
+          "gate": "regulatory",
+          "state": "matching_declaration",
+          "affirmations": [
+            "D1"
+          ],
+          "blockers": [],
+          "exact_scope_records": [
+            {
+              "id": "D1",
+              "state": "current",
+              "status": "affirmed"
+            }
+          ]
+        },
+        {
+          "gate": "product",
+          "state": "matching_declaration",
+          "affirmations": [
+            "D2"
+          ],
+          "blockers": [],
+          "exact_scope_records": [
+            {
+              "id": "D2",
+              "state": "current",
+              "status": "affirmed"
+            }
+          ]
+        },
+        {
+          "gate": "service",
+          "state": "matching_declaration",
+          "affirmations": [
+            "D3"
+          ],
+          "blockers": [],
+          "exact_scope_records": [
+            {
+              "id": "D3",
+              "state": "current",
+              "status": "affirmed"
+            }
+          ]
+        },
+        {
+          "gate": "actor",
+          "state": "matching_declaration",
+          "affirmations": [
+            "D4"
+          ],
+          "blockers": [],
+          "exact_scope_records": [
+            {
+              "id": "D4",
+              "state": "current",
+              "status": "affirmed"
+            }
+          ]
+        },
+        {
+          "gate": "subject",
+          "state": "matching_declaration",
+          "affirmations": [
+            "D5"
+          ],
+          "blockers": [],
+          "exact_scope_records": [
+            {
+              "id": "D5",
+              "state": "current",
+              "status": "affirmed"
+            }
+          ]
+        },
+        {
+          "gate": "readiness",
+          "state": "matching_declaration",
+          "affirmations": [
+            "D6"
+          ],
+          "blockers": [],
+          "exact_scope_records": [
+            {
+              "id": "D6",
+              "state": "current",
+              "status": "affirmed"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "notice": "Fictional tokens only; no actual identities or actions",
+  "cutoff": 20,
+  "declarations": [
+    {
+      "id": "D1",
+      "gate": "regulatory",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      },
+      "status": "affirmed",
+      "issued": 5,
+      "start": 10,
+      "end": 50,
+      "revoked": null,
+      "evidence": "evidence-regulatory",
+      "issuer": "declared-regulatory"
+    },
+    {
+      "id": "D2",
+      "gate": "product",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      },
+      "status": "affirmed",
+      "issued": 5,
+      "start": 10,
+      "end": 50,
+      "revoked": null,
+      "evidence": "evidence-product",
+      "issuer": "declared-product"
+    },
+    {
+      "id": "D3",
+      "gate": "service",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      },
+      "status": "affirmed",
+      "issued": 5,
+      "start": 10,
+      "end": 50,
+      "revoked": null,
+      "evidence": "evidence-service",
+      "issuer": "declared-service"
+    },
+    {
+      "id": "D4",
+      "gate": "actor",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      },
+      "status": "affirmed",
+      "issued": 5,
+      "start": 10,
+      "end": 50,
+      "revoked": null,
+      "evidence": "evidence-actor",
+      "issuer": "declared-actor"
+    },
+    {
+      "id": "D5",
+      "gate": "subject",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      },
+      "status": "affirmed",
+      "issued": 5,
+      "start": 10,
+      "end": 50,
+      "revoked": null,
+      "evidence": "evidence-subject",
+      "issuer": "declared-subject"
+    },
+    {
+      "id": "D6",
+      "gate": "readiness",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      },
+      "status": "affirmed",
+      "issued": 5,
+      "start": 10,
+      "end": 50,
+      "revoked": null,
+      "evidence": "evidence-readiness",
+      "issuer": "declared-readiness"
+    }
+  ],
+  "requests": [
+    {
+      "id": "Q1",
+      "scope": {
+        "actor": "fictional-service-A",
+        "action": "abstract-task-1",
+        "site": "test-site",
+        "population": "test-cohort",
+        "configuration": "demo-v1",
+        "subject": "synthetic-subject-1"
+      }
+    }
+  ]
+}
