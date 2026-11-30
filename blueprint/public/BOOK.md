@@ -141,6 +141,12 @@ If medical AI becomes considerably more capable, healthcare may change more deep
 
 This possibility depends on whether the service is shown to work for real patients. It still needs appropriate examination, treatment, people to help when needed, clear responsibility, privacy and choice. The aim is that useful medical knowledge becomes widely available and care becomes easier to reach, not that everyone must use an automated service. Different countries can move at different speeds and learn from what succeeds or fails.
 
+### How healthcare technology can become safer
+
+Medical AI can improve not only because models learn more, but because they receive better information, check important conclusions and are connected to reliable services. Researchers should test whether these improvements lead to better care for real patients. Existing healthcare also has errors and delays, so the right comparison is with the care people actually receive.
+
+If a particular new service is shown to be better and can be used responsibly, there is value in making it available without unnecessary delay. If it is not yet reliable, further research or another approach may be better. People whose situation needs additional assessment must still be able to reach it. More automation is not itself the measure of progress.
+
 ## 10. How will we know whether the future is better?
 
 Ask people whether they are receiving appropriate care sooner and whether it is easier to understand what happens next. Measure clinical outcomes, serious problems, costs, access for underserved groups and the wellbeing of healthcare workers. Find out what happens to patients who cannot or do not use technology. Publish what works and what fails, while protecting people's information.

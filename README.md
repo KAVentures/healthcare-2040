@@ -34,6 +34,8 @@ Start with the three continuous first-draft manuscripts, then use the detailed r
 
 [Conditional AI-native end state and backcasting programme](implementation/end-state/README.md) · [Four future scenarios](implementation/end-state/STRESS_TESTS.md) · [Dependency laboratory](research/simulations/backcasting/README.md)
 
+[Safety–capability frontier](implementation/safety-frontier/README.md) · [Comparative safety evidence](research/evidence-reviews/2026-safety-capability-frontier.md) · [Selective reliability and response capacity](research/simulations/selective-reliability/README.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

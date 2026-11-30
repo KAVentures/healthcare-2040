@@ -37,3 +37,8 @@ Regulatory and policy anchors: [WHO LMM guidance](https://www.who.int/publicatio
 ## Editorial terminology clarification
 
 The A levels describe action scope, not the L-level organizational arrangements in the autonomy transition programme. See the [crosswalk](../blueprint/editorial/AUTONOMY_TERMINOLOGY.md). Neither scheme establishes risk, readiness or legal authorization.
+
+
+## Comparative safety frontier extension
+
+The [longitudinal safety programme](../implementation/safety-frontier/README.md) compares actual care and specific AI configurations, conditional verification errors, all-case outcomes and exception capacity. Review 21 registers recent benchmark evidence and human–AI meta-analysis, alongside historical diagnostic harm estimates. Do not compare benchmark error rates with observed clinical harms. No synthetic target or date authorizes promotion.

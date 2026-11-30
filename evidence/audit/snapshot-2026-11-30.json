@@ -1,14 +1,14 @@
 {
-  "source_records": 281,
-  "claim_records": 106,
+  "source_records": 290,
+  "claim_records": 113,
   "recommendation_records": 6,
   "theme_records": 10,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 105
+    "extracted": 112
   },
   "claim_certainty": {
-    "not assessed": 106
+    "not assessed": 113
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -16,6 +16,13 @@
   "duplicate_theme_ids": [],
   "sources_without_primary_locator": [],
   "duplicate_primary_locator_strings": [
+    {
+      "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
+      "source_ids": [
+        "E099",
+        "E288"
+      ]
+    },
     {
       "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html",
       "source_ids": [

@@ -46,3 +46,7 @@ Review 19 and C098–C103 anchor the economics and access additions. E265–E267
 ## Backcasting and end-state update
 
 Review 20 and C104–C106 support planning methodology, integrated care and workforce context. The high-capability premise is not an empirical assertion. WP014 uses established deterministic precedence scheduling; the scenario durations are invented. All three manuscripts now discuss the conditional end state and necessary prerequisites.
+
+## Comparative safety update
+
+Review 21 and C107–C113 support the new safety–capability sections. RadSaFE-200 is a controlled benchmark; E283 is a limited human–LLM collaboration synthesis; E284–E285 are historical clinical error estimates and E288 is US device guidance. WP015–WP016 use invented assumptions. No comparison across different outcome denominators or clinical safety timeline is asserted.

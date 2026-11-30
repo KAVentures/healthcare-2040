@@ -97,6 +97,14 @@ The appropriate comparator is actual care, including errors, waiting and unavail
 
 See [autonomy framework](../../governance/AUTONOMY.md), [assurance design](../../governance/assurance/README.md) and [autonomy transition](../../implementation/autonomy-transition/README.md).
 
+### Safety can advance through several mechanisms at once
+
+A November 2026 radiology benchmark reports that providing clean clinician-written evidence increased accuracy from 73.5% to 94.1% while high-risk errors fell from 12.0% to 2.6% (C107). This is an idealized evidence condition in a multiple-choice evaluation, not clinical outcome evidence. It illustrates why improving information and system design could amplify model progress. A longitudinal evaluation programme should test that proposition with fixed and refreshed representative tasks and actual prospective outcomes.
+
+Actual care is not error-free. Historical US estimates of diagnostic harm (C110–C111) motivate better systems, but cannot be compared directly with AI benchmark scores or translated into an estimate of lives saved. Human–AI collaboration is also not universally superior: a 2026 meta-analysis found highly uncertain accuracy effects and a modest average composite-score gain in a small set of studies (C108–C109). Evaluate real alternatives, including strong standalone systems offline and increasingly delegated configurations where authorized.
+
+Delay in making a proven beneficial service available may have a meaningful opportunity cost. Premature use may also cause harm. An independently reviewed change process, inspired by established device change-control approaches (C112), could reduce unnecessary repetition while preserving evidence and oversight. The [safety–capability frontier programme](../../implementation/safety-frontier/README.md) provides the evaluation design, including all-case outcomes, funded response capacity and conditional delay accounting. No fixed date or synthetic target establishes safe autonomy.
+
 ## 6. Redesign institutions and professional work
 
 A more capable cognitive layer could make different configurations of care feasible. Primary care can remain a longitudinal base while accessing distributed specialist expertise. Hospitals can concentrate physical and acute services and coordinate more reliably with community teams. Selected care can be provided closer to home where qualified staff, equipment, transport and escalation exist. These designs build on existing integrated-care, e-consultation and hospital-at-home research; they are not inventions of generative AI.

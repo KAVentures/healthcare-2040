@@ -1389,3 +1389,50 @@ Indexed article excerpts. Conceptual implementation argument; full methods and p
 Accountability for large language models in health care (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13626524/
 
 Indexed article excerpts; responsibility allocation and governance discussion, not a binding legal rule or outcome estimate.
+
+## Comparative safety, reliability and adaptive assurance — 2026-11-30
+
+## E282
+Safety and accuracy diverge across deployment conditions in clinical large language models. npj Digital Medicine, 27 November 2026. https://doi.org/10.1038/s41746-026-03455-y
+
+Indexed publisher abstract; direct HTML retrieval blocked. RadSaFE-200, a text-based multiple-choice radiology benchmark; clinician-written evidence is an idealized condition.
+
+## E283
+Wang et al. Human–large language model collaboration in clinical medicine: a systematic review and meta-analysis. npj Digital Medicine 2026;9:195. https://doi.org/10.1038/s41746-026-02382-2
+
+Opened HTML abstract and results. Ten peer-reviewed studies, three additional preprints in sensitivity analyses; searched through June 2025.
+
+## E284
+Newman-Toker et al. Burden of serious harms from diagnostic error in the USA. BMJ Quality & Safety 2024;33:109–120. https://pubmed.ncbi.nlm.nih.gov/37460118/
+
+Indexed primary abstract; direct retrieval returned minimal content. Model-based extrapolation from incidence and harm estimates, not direct enumeration of incidents.
+
+## E285
+AHRQ. Diagnostic Errors in the Emergency Department: A Systematic Review (2022). https://pubmed.ncbi.nlm.nih.gov/36574484/
+
+Indexed report summary; limited disease-agnostic studies, extrapolation and heterogeneous definitions. Not a matched comparator for an AI benchmark.
+
+## E286
+Vaccaro, Almaatouq and Malone. When combinations of humans and AI are useful: A systematic review and meta-analysis. Nature Human Behaviour (2024). https://doi.org/10.1038/s41562-024-02024-1
+
+Indexed primary article; broad cross-domain experiments from 2020–2023. Not a medical-only or current frontier evaluation.
+
+## E287
+Development of a Framework for Evaluating Large Language Model Safety and Reliability: a Proof-of-Concept Evaluation (2026). https://pubmed.ncbi.nlm.nih.gov/42776332/
+
+Indexed abstract: 54 challenging emergency cases, error taxonomy and repeatability. Selected cases, not population harm incidence.
+
+## E288
+FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (August 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
+
+Opened official HTML summary; applies within specified US device submission pathways. Does not confer automatic permission for arbitrary upgrades. Locator already appears in the register; same underlying source.
+
+## E289
+FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles
+
+Indexed official page describing IMDRF January 2025 final principles; life-cycle guidance, not an outcome study.
+
+## E290
+FDA. Use of Real-World Evidence to Support Regulatory Decision-Making for Medical Devices, final guidance (December 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices
+
+Indexed official summary; relevance and quality of data matter. US device context, not universal deployment approval.

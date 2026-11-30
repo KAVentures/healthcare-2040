@@ -1719,6 +1719,118 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not an estimate of AI substitution or global staffing requirements."
+    },
+    {
+      "id": "C107",
+      "type": "observation",
+      "text": "In RadSaFE-200, clean clinician-written evidence increased mean accuracy from 73.5% to 94.1%, decreased high-risk errors from 12.0% to 2.6% and decreased dangerous overconfidence from 8.0% to 1.6% across the tested conditions and models.",
+      "sources": [
+        "E282"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "200-question radiology text benchmark",
+      "comparator": "Baseline and idealized clean evidence",
+      "outcome": "Accuracy, option-level risk and overconfidence",
+      "design": "comparative benchmark",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed publisher abstract only; not routine retrieval, observed clinical harms or a longitudinal safety trend."
+    },
+    {
+      "id": "C108",
+      "type": "observation",
+      "text": "Wang et al.'s 2026 systematic review found no statistically significant pooled diagnostic/interpretation accuracy advantage for human–LLM collaboration versus human-only (two studies, random-effects RR 1.59, 95% CI 0.08–32.74).",
+      "sources": [
+        "E283"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "Studies searched through June 2025",
+      "comparator": "Human-only",
+      "outcome": "Diagnostic or interpretation accuracy",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small k, extremely imprecise and heterogeneous; not equivalence or current frontier estimate."
+    },
+    {
+      "id": "C109",
+      "type": "observation",
+      "text": "The same review reported a composite diagnostic/management score improvement of 4.88 percentage points (95% CI 0.65–9.12) in two studies, with a prediction interval spanning negative and positive effects.",
+      "sources": [
+        "E283"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "Two included trials",
+      "comparator": "Human-only",
+      "outcome": "Composite scores",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same review as C108; endpoints not interchangeable with patient outcomes."
+    },
+    {
+      "id": "C110",
+      "type": "observation",
+      "text": "Newman-Toker et al. estimated 795,000 annual serious misdiagnosis-related harms in the US, with a plausible range of 598,000–1,023,000.",
+      "sources": [
+        "E284"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "US, model-based national extrapolation",
+      "comparator": "Not applicable",
+      "outcome": "Permanent morbidity or mortality associated with diagnostic error",
+      "design": "epidemiological modeling",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a direct count, not contemporary local incidence, not the fraction preventable by AI."
+    },
+    {
+      "id": "C111",
+      "type": "observation",
+      "text": "AHRQ's 2022 emergency-department diagnostic error review estimated 5.7% of visits involved at least one diagnostic error (95% CI 4.4–7.1).",
+      "sources": [
+        "E285"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "ED evidence synthesis and extrapolation",
+      "comparator": "Not applicable",
+      "outcome": "Diagnostic errors per visit",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Sparse disease-agnostic evidence and heterogeneous methods; not comparable with benchmark question error rates."
+    },
+    {
+      "id": "C112",
+      "type": "observation",
+      "text": "The FDA's August 2025 final PCCP guidance describes planned device modifications, validation and implementation methodology and impact assessment, reviewed within applicable marketing submissions.",
+      "sources": [
+        "E288"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "US AI-enabled device submission pathways",
+      "comparator": "Not applicable",
+      "outcome": "Change control guidance",
+      "design": "official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not authorization of arbitrary model changes or clinical workflows; confirm applicability."
+    },
+    {
+      "id": "C113",
+      "type": "observation",
+      "text": "Vaccaro et al. synthesized 106 experiments with 370 effect sizes and reported that combined human–AI performance was on average worse than the better standalone alternative.",
+      "sources": [
+        "E286"
+      ],
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "setting": "Cross-domain human–AI experiments from 2020–2023",
+      "comparator": "Best standalone participant",
+      "outcome": "Task performance",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a medical-only finding or estimate of future clinical effects."
     }
   ]
 }

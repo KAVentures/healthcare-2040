@@ -151,6 +151,12 @@ If AI eventually demonstrates superior performance in substantial cognitive clin
 
 A remaining exception queue may need substantial expertise and capacity. Education and independent clinical competence remain important, and nursing and allied professions must participate in the design. The [task authority and institutional design](../../implementation/end-state/README.md) outlines how to investigate this future without assuming any particular task is presently authorized.
 
+### Measure what review and escalation actually accomplish
+
+Better models and more reliable evidence may reduce errors substantially on particular tasks. Review itself can correct errors or introduce them. An increasingly capable system should be compared with actual clinical practice and other configurations, rather than automatically require the same review process forever. Independent clinical evidence and applicable authority determine which tasks may be delegated.
+
+When an automated service defers cases, those patients still require actual care. A lower error rate in the accepted branch does not establish better outcomes for everyone. Measure the clinical outcomes, staff work and delays of both branches, including unavailable response and incomplete care. The [comparative safety programme](../../implementation/safety-frontier/README.md) is a research and evaluation guide, not a clinical triage protocol.
+
 ## 10. What to hope for by 2040
 
 By 2040, medical information processing could be far less scarce. Patients might receive more appropriate help without repeating their history or waiting for every routine cognitive step. Professionals could work with powerful assistants and validated delegated systems, and more expertise could be available in underserved settings.

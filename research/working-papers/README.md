@@ -22,3 +22,6 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [WP013 — Allocating the productivity dividend without double counting](013-portfolio-dividend.md)
 
 - [WP014 — Backcasting, readiness gates and the critical path to benefit](014-backcasting-critical-path.md)
+
+- [WP015 — Selective delegation, exception capacity and all-case outcomes](015-selective-delegation-capacity.md)
+- [WP016 — Opportunity cost of delay and asymmetric uncertainty](016-delay-and-exposure.md)

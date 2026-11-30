@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment 0.2-draft.10 — 2026-11-30
+
+Added comparative safety review 21, E282–E290, C107–C113, longitudinal evaluation, comparator, selective delegation, upgrade, opportunity-cost, surveillance and decision modules; WP015–WP016, H41–H44, comparative protocol and 192 synthetic scenarios. Updated three manuscripts, autonomy framework and structural audit. E282 direct HTML blocked; E283 and E288 HTML consulted. No empirical calibration, Python execution, independent appraisal or clinical authorization.
+
 ## Research increment 0.2-draft.9 — 2026-11-30
 
 Added end-state and backcasting review 20, E274–E281, C104–C106, eight end-state design documents, four conditional future scenarios, patient journeys, task and institutional redesign, accountability, first-year charter, comparative protocol, H38–H40, WP014 and a synthetic dependency scheduling laboratory with seven examples and 72 sensitivity rows. Updated vision, roadmap, all three manuscripts and structural audit. Indexed source overviews only; Python tests, independent appraisal and empirical calibration pending. No clinical authorization or readiness forecast.

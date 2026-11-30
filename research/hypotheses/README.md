@@ -63,3 +63,6 @@ See [review 12](../evidence-reviews/2026-specialty-transformation.md) and [proto
 
 
 **H38–H40: Anticipatory transformation.** Test whether early durable preparation reduces time to actual benefit, whether validated high-capability task configurations reduce routine duplication without inferior outcomes, and whether modular investments are robust across divergent capability trajectories. See [protocol](../protocols/end-state-backcasting.md) and WP014. These are empirical research questions, not established effects.
+
+
+**H41–H44: Safety–capability frontier.** Test joint capability and assurance improvements, all-case outcomes under selective delegation, faster independently reviewed upgrades, and comparative clinical superiority on defined tasks. These remain untested general hypotheses. See [protocol](../protocols/safety-capability-frontier.md), WP015–WP016 and review 21.
