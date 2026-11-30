@@ -1,0 +1,9 @@
+# Correction accountability and receiving-service follow-through
+
+Design extension to the existing correction specification, not a clinical protocol or authorization. A correction can propagate through a federated exchange while an earlier decision remains unresolved. Distinguish historical reliance, independent assignment, receipt, review, action, and outcome. None is automatically proof of the next.
+
+Use a source-scoped reference identifier and immutable version lineage, preserve what was known at decision time, and record availability and receipt separately. A receiver must not silently overwrite the historical decision context. In an offline environment, delayed receipt should be observable on reconciliation rather than inferred from a missing response. Repeated notifications should be linked, not multiplied into artificial tasks. Same-version conflicting payloads and unresolved semantic or identity discrepancies require locally authorized handling. Do not send information to a receiver merely because it was historically involved; authorization and responsibility are separate.
+
+An implementation comparison should measure the whole eligible correction denominator, unassigned responsibility, timely review, evidence of completed clinically appropriate action, unresolved dependencies, privacy incidents, receiving workload, patient access and outcomes. Compare the ordinary process, strong manual fallback, and explicit version-linked accountability. Local rules determine responsibility, authorized escalation and response timing; this synthetic audit supplies none.
+
+[Reproducible abstract laboratory](../../../research/simulations/federated-correction-audit/README.md) · [Research protocol](../../../research/protocols/federated-correction-accountability.md) · [Working note](../../../research/working-papers/federated-correction-accountability.md).

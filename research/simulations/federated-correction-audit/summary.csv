@@ -1,0 +1,10 @@
+profile,scope,cases,receivers,anyOutstanding,naiveWithOutstanding,anyUnauthorized,anyConflict,allPermittedFresh,allDutiesLinked,noOutstanding
+amendment,all,1000,3000,992,504,0,271,216,8,8
+amendment,one,1000,3000,1000,512,960,271,600,0,0
+amendment,none,1000,3000,1000,512,992,271,0,0,0
+second-amendment,all,1000,3000,960,480,0,271,216,40,40
+second-amendment,one,1000,3000,1000,512,960,271,600,0,0
+second-amendment,none,1000,3000,1000,512,992,271,0,0,0
+mixed-dependency,all,1000,3000,800,384,0,271,216,200,200
+mixed-dependency,one,1000,3000,800,384,960,271,600,200,200
+mixed-dependency,none,1000,3000,1000,512,992,271,0,0,0
