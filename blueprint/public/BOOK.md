@@ -251,6 +251,14 @@ AI is already helping researchers investigate complex biological structures and 
 
 The hope is that better research tools will make it easier to investigate diseases, find better treatments and identify ways of providing care that work more reliably. People should benefit from genuine discoveries rather than from the number of papers a computer generates. Research should respect patients' privacy, participation choices and the rules that protect people who take part in studies. Independent evidence and real services remain essential.
 
+## Care that stays connected
+
+Imagine leaving hospital and knowing which team will help with the next part of your care, what remains to be done, and how to get help if something changes. Better technology could make it easier for healthcare professionals to share relevant information and notice when an important task has been missed.
+
+Sending a message is not enough. The service you need must be available, and someone must be responsible for following up. Research on existing hospital-to-home services has found mixed results. Some arrangements appear to reduce hospital readmissions, but others have not shown a clear improvement. This is why new AI-supported services need to be tested carefully, including what happens to people's health, access and everyday experience.
+
+People should not need a particular app to receive appropriate care. An ordinary contact route, human help when needed and respect for privacy and preferences should remain part of the service. Technology can help connect care, but it cannot replace unavailable care merely by producing information.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

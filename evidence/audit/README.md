@@ -11,3 +11,7 @@ The audit counts source and claim records, checks duplicate IDs and missing refe
 The committed snapshot was generated during editorial work using a separate JavaScript inspection of the exact source records and updated registries. The Python implementation is supplied for reproduction and has not been executed in this session. Never interpret a structurally valid register as independently reviewed evidence.
 
 See [review queue](REVIEW_QUEUE.md) for substantive verification priorities.
+
+## Snapshot freshness
+
+After the cross-setting transition increment E328–E334, C159–C163 and T11 were added to the live registers. Previously committed review-assignment and dependency snapshots predate those additions; they must not be interpreted as complete coverage of the updated live registers. Independent review remains pending.

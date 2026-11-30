@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — cross-setting manuscript and analytic integration — 2026-11-30
+
+Integrated the cross-setting programme into all three manuscripts, registered C159–C163 and editorial theme T11, linked the hospital and primary care modules, and computed necessary fixed-mix capacity ceilings from WP025. Explicitly marked dated evidence audit snapshots as stale relative to live registers. No independent appraisal, clinical effects or deployment claimed.
+
 ## Research increment — cross-setting transitions — 2026-11-30
 
 Added cross-setting architecture, interface contract, service design, assurance and financing modules, comparative protocol, targeted evidence update, H63–H64 and WP025. Executed synthetic four-stage feedback model across 12 scenarios and 256 capacity combinations, with 2496 weekly group records and 512 sensitivity group summaries. 7 new source anchors; audit snapshots and structured claim promotion remain pending. Node wrapper and independent reproduction not executed. No measured clinical effects or authorization.

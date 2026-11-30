@@ -36,3 +36,7 @@ Evidence: [hospital evidence update](../../research/evidence-reviews/2026-hospit
 ## Operational traceability
 
 [Read-only synthetic obligation auditor](traceability/README.md) · [Event contract](traceability/EVENT_CONTRACT.md) · [Operational measurement dictionary](OPERATIONAL_MEASUREMENT.md). These are implementation research tools, not real integrations or verified clinical permissions.
+
+## Cross-setting service boundary
+
+The [cross-setting programme](../cross-setting-2040/README.md) links hospital transition obligations to actual receiving services, with a comparative protocol and synthetic feedback model. It is not a clinical transfer policy.

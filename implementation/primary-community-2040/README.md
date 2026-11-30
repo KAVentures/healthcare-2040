@@ -26,3 +26,7 @@ See [access](ACCESS.md), [continuity](CONTINUITY.md), [prevention](PREVENTION.md
 ## Quantitative companion
 
 [Weekly flow laboratory](../../research/simulations/primary-community-flow/README.md) · [WP024](../../research/working-papers/024-primary-care-route-capacity.md) · [Decision worksheet](QUANTITATIVE_DECISIONS.md). Invented service assumptions, not clinical forecasts.
+
+## Cross-setting service boundary
+
+The [cross-setting programme](../cross-setting-2040/README.md) connects primary and community capacity to hospital and specialist obligations, with explicit acceptance, rework and completion measures.

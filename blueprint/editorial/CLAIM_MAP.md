@@ -86,3 +86,7 @@ C145–C150 underpin the targeted hospital evidence update; the new service modu
 ## Primary and community care update
 
 C151–C158 describe a community worker trial, post-hoc digital intervention outcome, null decision-support trial and heterogeneous remote-care evidence. No general AI clinical efficacy or uniform remote-care advantage established. The new implementation modules are proposals.
+
+## Cross-setting transition update
+
+C159–C163 register the mixed transition-service literature, including positive pooled utilization estimates, a null randomized primary outcome and evidence gaps beyond utilization. These are not estimates of frontier AI effectiveness. Reviews may overlap. The proposed responsibility contract, financing arrangements and WP025 are design and mathematical research, not a validated clinical service. Independent appraisal remains pending.

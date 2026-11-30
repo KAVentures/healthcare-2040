@@ -275,6 +275,16 @@ The exact mix of work cannot be predicted from today's benchmarks. Some tasks ma
 
 A humane healthcare system should give patients appropriate attention and reliable care. AI could help make this easier. Your role in designing, evaluating and improving the system is part of how that future becomes achievable.
 
+## Cross-setting responsibility
+
+A particularly important opportunity for intelligent assistance is continuity between teams. A tool could prepare a summary, make pending results visible or help reconcile conflicting records. A generated summary is not the same as a verified transfer of clinical responsibility. Likewise, a sent referral is not evidence that a patient was assessed or treated. Define the responsible role and use the locally authorized workflow to establish actual acceptance, follow-through and exceptions.
+
+The transitional-care evidence is not uniform: some reviews report reduced readmission for selected interventions, and a particular randomized trial in high-risk patients did not show a significant improvement in its composite outcome (C159–C163). Neither finding directly evaluates the proposed AI configuration. Clinical outcomes, appropriate use, patient preferences and actual work matter more than an isolated process metric.
+
+When evaluating new workflows, ask whether the receiving team has real capacity, whether a patient's necessary physical or alternative route remains available, and whether outstanding tasks survive interruptions and changes in ownership. Record disagreements without allowing a model to silently choose between incompatible records. Distinguish cancellation, noncontact, refusal and actual completion. A readmission can be clinically appropriate; reduced admissions alone cannot establish safer care.
+
+The [proposed cross-setting service architecture](../../implementation/cross-setting-2040/README.md) is a research companion, not local clinical instructions. Its goal is to support professional accountability, not delegate it by default.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

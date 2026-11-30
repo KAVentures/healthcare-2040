@@ -2554,6 +2554,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed abstract; intervention-specific evidence and independent appraisal needed."
+    },
+    {
+      "id": "C159",
+      "type": "observation",
+      "text": "A 2023 network meta-analysis of 126 randomized trials with 97,408 participants reported lower odds of 30-day readmission for low- and medium-complexity transition interventions versus usual care.",
+      "sources": [
+        "E328"
+      ],
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "setting": "Hospital-to-community transition trials",
+      "comparator": "Usual care",
+      "outcome": "30-day readmission",
+      "design": "network meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed article excerpt; intervention categories, indirect comparisons, trial overlap and certainty require independent appraisal; not an AI effect."
+    },
+    {
+      "id": "C160",
+      "type": "observation",
+      "text": "A 2023 meta-analysis of patient- and family-centred transition interventions reported a readmission incidence rate ratio of 0.86 (95% CI 0.75–0.98; I² 73%).",
+      "sources": [
+        "E329"
+      ],
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "setting": "Adults discharged from hospital to home",
+      "comparator": "Usual care",
+      "outcome": "Hospital readmission incidence",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Substantial heterogeneity and possible overlap with E328. Not a fixed effect for a new service."
+    },
+    {
+      "id": "C161",
+      "type": "observation",
+      "text": "The TARGET-READ randomized clinical trial did not find a statistically significant reduction in the composite 30-day unplanned readmission or death outcome under the tested multimodal intervention.",
+      "sources": [
+        "E330"
+      ],
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "setting": "High-risk adult patients in four Swiss teaching hospitals",
+      "comparator": "Usual care",
+      "outcome": "30-day unplanned readmission or death",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Null superiority result does not establish equivalence or exclude benefit in other settings; not an AI trial."
+    },
+    {
+      "id": "C162",
+      "type": "observation",
+      "text": "An umbrella review of discharge planning found weak or lacking evidence for associations with quality of life, emergency visits, mortality and overall patient health.",
+      "sources": [
+        "E332"
+      ],
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "setting": "Discharge planning reviews",
+      "comparator": "Study-specific comparators",
+      "outcome": "Patient and service outcomes",
+      "design": "umbrella review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; strength-of-evidence methods and overlap need appraisal. No universal null effect established."
+    },
+    {
+      "id": "C163",
+      "type": "observation",
+      "text": "A systematic review of health-information-technology-based discharge transition interventions identified gaps in available research and called for theory-driven design and evaluation.",
+      "sources": [
+        "E333"
+      ],
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "setting": "HIT-supported discharge transitions",
+      "comparator": "Study-specific comparators",
+      "outcome": "Research design and outcomes",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No pooled effect extracted; technology-specific findings cannot be transported to a frontier AI-enabled service."
     }
   ]
 }

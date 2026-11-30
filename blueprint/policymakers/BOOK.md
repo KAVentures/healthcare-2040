@@ -389,6 +389,16 @@ Healthcare systems themselves can become research subjects in a constructive sen
 
 The objective is a higher rate of verified and clinically useful discoveries, not an explosion in publication counts. Fund independent confirmation as well as generation; the [synthetic discovery funnel](../../research/simulations/discovery-verification/README.md) illustrates the difference. Keep the actual authority to change clinical practice distinct from every research output.
 
+## Cross-setting service design
+
+A future health system should be able to follow a person's care across organizations without assuming that more electronic activity means more care. A hospital may prepare discharge documentation faster, while a primary care team, specialist or municipality absorbs more work. This is a joint system design problem. An appropriate transfer requires an available receiving service, accountable ownership and actual follow-through.
+
+Existing transition-care research supports investigation, not universal deployment. C159 and C160 describe favorable pooled readmission findings for some conventional service interventions, while C161 registers a randomized trial that did not establish superiority on its composite outcome. C162 and C163 describe important evidence and design gaps. These findings do not establish that autonomous AI improves care. Use strong conventional comparators and clinical outcomes, not simply the number of transfers or fewer admissions.
+
+Invest in interoperable responsibility and outcome measurement alongside actual community resources. Fund the work of receiving teams rather than treating a sender's time savings as a societal saving. Compare costs across the relevant organizations and include household burden and access for nonusers. Establish a practical alternative and recovery process if a digital component is unavailable. A system can restore its software while care obligations remain unresolved.
+
+The [cross-setting implementation programme](../../implementation/cross-setting-2040/README.md) proposes a service contract and comparative evaluation. The [synthetic model](../../research/simulations/transition-interface/README.md) illustrates feedback and capacity limits; it does not estimate actual staffing, expenditures or patient outcomes. Expand capabilities only when the complete service is supported by independent evidence and accountable local authorization.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

@@ -274,6 +274,24 @@
       ],
       "qualification": "Guidance synthesis and methods; no evidence of an already validated integrated learning system. Audit and feedback and trial prescreening are distinct from demonstrated patient benefit. C134–C138 distinguish heterogeneous evidence synthesis tasks, desired practice, and methodological guidance from actual patient outcomes. C139–C144 distinguish computational discoveries, early clinical trials, research workflow evaluation and causal reporting guidance from actual patient benefit. Hospital evidence is configuration-specific and distinguishes process measures and observational associations from randomized clinical outcomes.",
       "review_status": "pending"
+    },
+    {
+      "id": "T11",
+      "title": "Cross-setting transitions and accountability",
+      "chapters": {
+        "policymakers": "Cross-setting service design (before implementation appendix)",
+        "healthcare-professionals": "Cross-setting responsibility (before practical implementation companion)",
+        "public": "Care that stays connected (before Learn more)"
+      },
+      "claims": [
+        "C159",
+        "C160",
+        "C161",
+        "C162",
+        "C163"
+      ],
+      "qualification": "Transition intervention findings are heterogeneous and not frontier AI effectiveness estimates. WP025 uses invented service assumptions. Independent appraisal pending.",
+      "review_status": "pending"
     }
   ]
 }
