@@ -34,3 +34,7 @@ The [cross-setting programme](../cross-setting-2040/README.md) connects primary 
 ## Whole-panel follow-up
 
 [Panel accountability and audit](panel-audit/README.md) · [WP027](../../research/working-papers/027-panel-denominators.md) · [Reference sampling](../../research/simulations/panel-reference-validation/README.md). Supplemental evidence pending formal extraction; no clinical authorization.
+
+## Mental healthcare companion
+
+[Voluntary access and continuity](../mental-health-2040/README.md) examines established care comparators, digital participation, human support, withdrawal, reassessment and referral capacity. Research proposals only; no clinical treatment authorization.

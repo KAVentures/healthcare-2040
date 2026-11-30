@@ -11,3 +11,7 @@
 - [Commercial AI-Based Mental Health Chatbots as Low-Intensity Adjuncts to Psychotherapy](https://pubmed.ncbi.nlm.nih.gov/42113705/), 2026: indexed review describes remaining uncertainty in effectiveness, scalability and safety monitoring. No effect size extracted.
 
 Different studies concern different tools, conditions, support arrangements and comparators. Guided digital CBT and collaborative care are distinct from generative AI. Overlap between systematic reviews must be checked before combining evidence. A clinically meaningful symptom effect does not establish safety, equity, cost savings or durability. Independent review and locally appropriate clinical oversight are required before evidence can support a specific intervention.
+
+## Canonical mapping
+
+E354/C181: collaborative care; E355/C182: guided and unguided internet CBT; E356/C183: support levels; E357/C184: engagement trial; E358/C185: narrative synthesis; E359: commercial chatbot review; existing E189/C060: Therabot. All new empirical claims are based on indexed extracts and await independent primary-source verification. The bibliography and proposed review assignments are registered; generated audit snapshots still require regeneration.

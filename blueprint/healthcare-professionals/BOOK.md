@@ -329,6 +329,12 @@ New computational research may accelerate parts of drug discovery and help ident
 
 Clinicians can help define meaningful research questions, identify service barriers, improve trial access and report outcomes. Do not equate trial matching with enrollment, a regulatory decision with actual delivery, or a generated safety signal with causation. The [therapeutic innovation programme](../../implementation/therapeutics-2040/README.md) addresses research, physical supply, accessible care and follow-up. It provides no treatment recommendations or new clinical permissions.
 
+## Supporting mental healthcare
+
+Evaluate a defined intervention for its actual population, role and clinical purpose. Established collaborative care and internet CBT evidence should inform strong comparators; results for a particular digital intervention do not automatically transfer to another or establish autonomous therapy safety (C060, C181–C185). Greater engagement is not automatically greater benefit.
+
+Preserve informed choice, confidentiality, ordinary care and actual human support. A patient who stops a digital intervention should retain access to appropriate care; withdrawal must not simply disappear from service measurement. Acute or emergency presentations need established separate care arrangements. The [implementation programme](../../implementation/mental-health-2040/README.md) gives research and service-design questions, not treatment instructions or clinical authorization.
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |

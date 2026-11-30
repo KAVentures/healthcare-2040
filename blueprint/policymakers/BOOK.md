@@ -449,6 +449,12 @@ Build shared research and validation infrastructure alongside capable discovery 
 
 The [quantitative working note](../../research/working-papers/032-therapeutic-translation.md) and synthetic laboratory distinguish per-period throughput, concurrent capacity, stage duration, attrition and actual resource use. Their results are not forecasts of approvals or lives saved. Use actual cohort data and patient outcomes to compare integrated and conventional approaches. Protect independent review and pursue lawful, evidence-supported acceleration rather than shorten necessary validation by assumption.
 
+## Mental healthcare and continuity
+
+Accessible mental healthcare should build on strong ordinary and collaborative services, with voluntary, appropriately evaluated digital options rather than mandatory chatbot use. Evidence concerning collaborative care and guided internet CBT (C181–C183) is distinct from studies of generative AI. The latter include short-term symptom findings in a specific waitlist-controlled trial (C060) and evidence of greater engagement without established superior symptom or safety outcomes (C184). Recent review evidence emphasizes remaining uncertainty and the need for more rigorous evaluation (C185). The indexed extracts require independent full-text appraisal.
+
+Invest in actual human support, clinical assessment, appropriate receiving services, confidentiality, accessibility and continuity. Measure patient-defined outcomes, functioning, harms, nonuse and missing follow-up, not only engagement. The [mental healthcare programme](../../implementation/mental-health-2040/README.md) and WP033 examine the resource implications of voluntary access, repeated participation, return pathways and reassessment in an invented accounting network. The model excludes acute presentations and cannot establish clinical efficacy or safety.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |

@@ -299,6 +299,12 @@ AI may help scientists investigate more ideas and make some research tasks faste
 
 To help a patient, a promising idea still needs careful testing, appropriate approval, reliable manufacture and a healthcare service that can deliver it. A more affordable research process does not automatically make treatment affordable. Patients should receive understandable information, appropriate care and a chance to participate in research where suitable and voluntary. The goal is more meaningful health improvement, not simply more experimental treatments.
 
+## Choice and support in mental healthcare
+
+Technology might make some forms of support easier to access, but people should not be required to use an AI tool to obtain mental healthcare. Existing evidence supports some collaborative and digital approaches for particular conditions; research on newer generative systems is still developing. More conversation with an app is not necessarily better health.
+
+People should be able to understand the limits of a service, choose appropriate alternatives, protect confidential information and seek human care. New services should be evaluated on wellbeing, functioning, harms, access and continuity, including the experiences of people who do not use or who stop using a tool.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Research increment — mental healthcare manuscript integration — 2026-11-30
+
+Integrated WP033 and C181–C185 into all three editions and cross-linked primary/community care. Canonical totals: 359 sources and 185 claims. Existing therapeutic research preserved; no independent appraisal, clinical validation or deployment authority. Generated evidence audit snapshots remain stale pending regeneration.
+
 ## Research increment — mental healthcare continuity — 2026-11-30
 
 Issue #11: voluntary digital and ordinary care pathways, human support, choice/privacy, outcomes/equity, comparative protocol, six registered sources, five claims, WP033 and H88–H90. Calculated 576 synthetic configurations and 59,904 weekly group records; committed full summary and representative traces, with all other traces reproducible by CLI. Executed 1,163 explicit assertions and 778,752 internal checks. Direct PubMed access limited; indexed excerpts only, independent appraisal and Node CLI reproduction pending. No clinical safety or efficacy established.
