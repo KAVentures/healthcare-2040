@@ -2324,10 +2324,14 @@ Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of O
 
 Primary PubMed abstract retrieved 2026-12-01; 44 US practices, 11,980 patients, four arms, unblinded. Adjusted 120-day follow-up 22.9% usual care, 22.7% reminders, 31.0% reminders plus outreach, 31.4% reminders plus outreach and navigation; latter vs usual care difference 8.5 percentage points (95% CI 4.8–12.0). Process outcome in defined overdue screening cohort; not AI efficacy or mortality evidence. Full independent appraisal pending.
 
+Recheck 2026-12-01: primary full article HTML at https://pmc.ncbi.nlm.nih.gov/articles/PMC10565610/ accessed (Abstract, Methods, Results, Discussion). Supplements not examined. Trial registration NCT03979495. See the bounded follow-up extraction pilot; independent appraisal remains pending.
+
 ## E457
 Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/
 
 Publisher-indexed results retrieved 2026-12-01; direct PubMed opening did not expose article text. Preintervention vs action estimated difference −0.78 points (95% CI −6.88 to 5.31) for colorectal trigger and 0.36 (−5.19 to 5.90) for lung trigger. No demonstrated improvement in the evaluated collaborative; not proof of equivalence or no effect for all follow-up designs. Independent appraisal pending.
+
+Recheck 2026-12-01: primary full article HTML at https://pmc.ncbi.nlm.nih.gov/articles/PMC11525607/ accessed (Abstract, Methods, Results). Supplements not examined. Trial registration NCT04166240. Independent appraisal remains pending.
 
 ## E458
 Continuity of care in UK primary care: a scoping review of measures, challenges, and future interventions. Primary Health Care Research & Development. 2026;27:e55. https://doi.org/10.1017/S1463423626101212 ; https://pubmed.ncbi.nlm.nih.gov/42087764/
@@ -2355,3 +2359,25 @@ Official indexed guidance inspected 2026-12-01. Public communication assessment 
 World Wide Web Consortium. Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, 12 December 2024. https://www.w3.org/TR/2024/REC-WCAG22-20241212/ ; https://www.w3.org/TR/WCAG22/
 
 Official indexed standard and WAI overview inspected 2026-12-01. Versioned technical accessibility reference; no conformance audit of project outputs or legal applicability assessment.
+
+### Bounded comparative follow-up extraction pilot — 2026-12-01
+
+## E463
+Murphy DR et al. Electronic Trigger-Based Intervention to Reduce Delays in Diagnostic Evaluation for Cancer: A Cluster Randomized Controlled Trial. J Clin Oncol. 2015;33(31):3560–3567. https://doi.org/10.1200/JCO.2015.61.1301 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4622097/
+
+Primary HTML accessed 2026-12-01, abstract, methods and results. Physician-level cluster randomization; trigger-positive cases manually reviewed. At final seven-month chart review 271/369 versus 190/364 received documented follow-up action (reported RR 1.41, 95% CI 1.25–1.58). Selected trigger-confirmed cohort, not all patients with abnormal findings. No generalized AI effect or definitive cancer outcome; independent appraisal pending.
+
+## E464
+Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/
+
+Primary HTML accessed 2026-12-01, abstract, methods and results. Practice-cluster trial with active CKD-module comparator. At 12 months, recommended follow-up recorded for 2820/3709 vs 2693/3846; adjusted absolute difference 2.6 points (95% CI −2.8 to 7.9), OR 1.15 (0.87–1.53). Null primary superiority result; outcome ascertainment depended on EMR fields. Independent appraisal pending.
+
+## E465
+Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079
+
+Primary review HTML accessed 2026-12-01, abstract, table and discussion. Follow-up subset: breast RR 1.23 (1.15–1.41), 3 trials, 1008 participants; cervical RR 1.63 (0.86–2.65), 2 trials, 401 participants. Authors judged strength of follow-up evidence low and reported no included study described harms. Do not equate screening and follow-up or count the review as an additional independent trial. Independent appraisal pending.
+
+## E466
+Comparing clinical decision support systems for improving follow-up of abnormal cervical cancer screening test results. J Biomed Inform. 2025. https://pubmed.ncbi.nlm.nih.gov/40935221/ ; https://www.sciencedirect.com/science/article/pii/S1532046425001376
+
+Indexed primary title and abstracts inspected 2026-12-01. Direct PubMed and publisher opening did not provide article text. Describes two decision-support implementations within the multisite Atlas trial (E456); treat as related report, not another independent randomized trial. Detailed metadata and comparison extraction pending.
