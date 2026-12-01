@@ -1,0 +1,25 @@
+# Retrospective prose reference programme
+
+**Status: incomplete editorial migration.** The three integrated manuscripts and a first set of policy and evidence companions have been migrated from existing source and claim IDs to reader-facing Markdown footnotes. The sources themselves retain their previously documented appraisal status. No blanket verification or complete coverage is claimed.
+
+## Run the structural audit
+
+From the repository root:
+
+```sh
+node evidence/audit/prose-reference-audit.mjs . > /tmp/healthcare-2040-prose-references.json
+```
+
+The report inventories Markdown outside evidence infrastructure and .github, detects missing or duplicate definitions, orphaned definitions and known claim/source IDs without corresponding footnotes, and flags a limited set of uncited factual passages for manual review. A nonzero exit indicates structural errors, not an assessment of clinical accuracy. The audit has been exercised on three synthetic fixtures during preparation; the filesystem-wide command has not yet been executed against a checkout.
+
+## Retrospective work order
+
+1. Integrated manuscripts: inspect every factual paragraph, including claims lacking IDs; check citation placement, source identity and claim alignment.
+2. Audience companion chapters and national policy recommendations: reconcile shared claims against the books.
+3. Evidence reviews and source discovery notes: recover exact DOI, PMID, title, version, date and access status; identify overlapping study families.
+4. Country and legal roadmaps: use current primary government and statutory sources; retain jurisdiction and effective dates.
+5. Implementation guidance and working papers: distinguish empirical claims, standards, proposals and reproducible synthetic model results.
+6. All remaining narrative Markdown: inspect uncited factual passages, including figures, tables and appendices. For each unresolved claim, find the actual source or remove/qualify the assertion; do not attach a merely related citation.
+7. Refresh the release audit and obtain qualified independent appraisal. Require a second reviewer for high-stakes clinical and legal claims.
+
+A reference definition is not proof of claim support. Automated pattern checks cannot find every implicit assertion, detect citation laundering or establish source accuracy. Human source-by-source verification is required before publication. Keep the claim ledger, source registry and document footnotes consistent. Supplemental sources not yet in the canonical register require extraction and appraisal rather than silent promotion.
