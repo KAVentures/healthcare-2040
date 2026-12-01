@@ -8,15 +8,15 @@ E316, Scientific Reports 2026, https://www.nature.com/articles/s41598-026-39051-
 
 ## Supplemental studies
 
-Wong et al., JAMA Internal Medicine 2021, https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307 : external validation of a proprietary sepsis model in 38,455 hospitalized encounters. At the evaluated threshold the model missed 1,709 of 2,552 sepsis cases and generated alerts in 6,971 encounters. Hospitalization-level AUROC 0.63. This is a particular version and retrospective evaluation, not a current product comparison or a clinical operating threshold recommendation. [^hc-local-001]
+Wong et al., JAMA Internal Medicine 2021, https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307 : external validation of a proprietary sepsis model in 38,455 hospitalized encounters. At the evaluated threshold the model missed 1,709 of 2,552 sepsis cases and generated alerts in 6,971 encounters. Hospitalization-level AUROC 0.63. This is a particular version and retrospective evaluation, not a current product comparison or a clinical operating threshold recommendation. [^hc-e441]
 
-COMPOSER, 2024, https://pubmed.ncbi.nlm.nih.gov/38263386/ : before-and-after quasi-experimental study at two emergency departments. Deployment was associated with a 1.9 percentage-point absolute reduction in inpatient sepsis mortality (reported 95% CI 0.3–3.5 points) and 5-point increase in bundle compliance. Nonrandomized design; concurrent change, selection and causal assumptions require independent appraisal. [^hc-local-002]
+COMPOSER, 2024, https://pubmed.ncbi.nlm.nih.gov/38263386/ : before-and-after quasi-experimental study at two emergency departments. Deployment was associated with a 1.9 percentage-point absolute reduction in inpatient sepsis mortality (reported 95% CI 0.3–3.5 points) and 5-point increase in bundle compliance. Nonrandomized design; concurrent change, selection and causal assumptions require independent appraisal. [^hc-e442]
 
-COMPOSER-LLM, 2025, https://www.nature.com/articles/s41746-025-01689-w : integrated prediction system evaluated in retrospective and prospective cohorts. Predictive performance is not randomized evidence of improved patient outcomes. Review exact cohort, timing, missingness and endpoint definitions. No numerical extraction here. [^hc-local-003]
+COMPOSER-LLM, 2025, https://www.nature.com/articles/s41746-025-01689-w : integrated prediction system evaluated in retrospective and prospective cohorts. Predictive performance is not randomized evidence of improved patient outcomes. Review exact cohort, timing, missingness and endpoint definitions. No numerical extraction here. [^hc-e443]
 
-Continuous vs intermittent postoperative vital sign monitoring, cluster randomized crossover trial, 2026, https://pubmed.ncbi.nlm.nih.gov/41885865/ : in the studied postoperative ward population, continuous monitoring reduced duration of desaturation over 48 hours; median 70.8 versus 103.5 minutes, geometric means ratio 0.86 (95% CI 0.78–0.95). Do not interpret the physiological endpoint as a demonstrated mortality effect or extrapolate to all wards. [^hc-local-004]
+Continuous vs intermittent postoperative vital sign monitoring, cluster randomized crossover trial, 2026, https://pubmed.ncbi.nlm.nih.gov/41885865/ : in the studied postoperative ward population, continuous monitoring reduced duration of desaturation over 48 hours; median 70.8 versus 103.5 minutes, geometric means ratio 0.86 (95% CI 0.78–0.95). Do not interpret the physiological endpoint as a demonstrated mortality effect or extrapolate to all wards. [^hc-e444]
 
-Continuous versus intermittent ward monitoring, 2026 systematic review and narrative synthesis, https://pubmed.ncbi.nlm.nih.gov/42892884/ : heterogeneous studies precluded pooling; evidence did not establish superiority for clinical outcomes. Potential overlap with the individual trials must be reviewed. Not equivalence. [^hc-local-005]
+Continuous versus intermittent ward monitoring, 2026 systematic review and narrative synthesis, https://pubmed.ncbi.nlm.nih.gov/42892884/ : heterogeneous studies precluded pooling; evidence did not establish superiority for clinical outcomes. Potential overlap with the individual trials must be reviewed. Not equivalence. [^hc-e445]
 
 ## Interpretation
 
@@ -24,7 +24,7 @@ Distinguish model validity, data available at the time, repeated notifications, 
 
 ## References
 
-Registered source identities and supplemental locators are reproduced from the existing review. Supplemental references retain their existing access limitations; they have not been independently reverified or automatically promoted into the canonical ledger. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
+Registered source identities and supplemental locators are reproduced from the existing review. Previously provisional references have been matched to registered bibliographic identities; access and appraisal limitations are recorded in the source register. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
 
 [^hc-e016]: Patient flow in emergency departments: a comprehensive umbrella review of solutions and challenges across the health system. https://pubmed.ncbi.nlm.nih.gov/38443894/ [Source record E016](../../evidence/SOURCES.md#e016).
 
@@ -52,12 +52,12 @@ Registered source identities and supplemental locators are reproduced from the e
 
 [^hc-e320]: Prospective, multi-site study of patient outcomes after implementation of the TREWS machine learning-based early warning system for sepsis. Nature Medicine, 2022. https://pubmed.ncbi.nlm.nih.gov/35864252/ [Source record E320](../../evidence/SOURCES.md#e320).
 
-[^hc-local-001]: Wong et al., JAMA Internal Medicine 2021. Supplemental source locator reproduced from this review: <https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307>. Canonical identity, bibliographic metadata and independent appraisal pending; not counted as a new independent study.
+[^hc-e441]: Wong et al. External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients. JAMA Internal Medicine. 2021. https://pubmed.ncbi.nlm.nih.gov/34152373/ ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307 [Source record E441](../../evidence/SOURCES.md#e441).
 
-[^hc-local-002]: COMPOSER, 2024. Supplemental source locator reproduced from this review: <https://pubmed.ncbi.nlm.nih.gov/38263386/>. Canonical identity, bibliographic metadata and independent appraisal pending; not counted as a new independent study.
+[^hc-e442]: Impact of a deep learning sepsis prediction model on quality of care and survival. 2024. https://pubmed.ncbi.nlm.nih.gov/38263386/ [Source record E442](../../evidence/SOURCES.md#e442).
 
-[^hc-local-003]: COMPOSER-LLM, 2025. Supplemental source locator reproduced from this review: <https://www.nature.com/articles/s41746-025-01689-w>. Canonical identity, bibliographic metadata and independent appraisal pending; not counted as a new independent study.
+[^hc-e443]: Development and prospective implementation of a large language model based system for early sepsis prediction. npj Digital Medicine. 2025;8:290. https://doi.org/10.1038/s41746-025-01689-w ; https://www.nature.com/articles/s41746-025-01689-w [Source record E443](../../evidence/SOURCES.md#e443).
 
-[^hc-local-004]: Continuous vs intermittent postoperative vital sign monitoring, cluster randomized crossover trial, 2026. Supplemental source locator reproduced from this review: <https://pubmed.ncbi.nlm.nih.gov/41885865/>. Canonical identity, bibliographic metadata and independent appraisal pending; not counted as a new independent study.
+[^hc-e444]: Continuous vs Intermittent Postoperative Vital Sign Monitoring: A Cluster Randomized Crossover Trial. 2026. https://pubmed.ncbi.nlm.nih.gov/41885865/ [Source record E444](../../evidence/SOURCES.md#e444).
 
-[^hc-local-005]: Continuous versus intermittent ward monitoring, 2026 systematic review and narrative synthesis. Supplemental source locator reproduced from this review: <https://pubmed.ncbi.nlm.nih.gov/42892884/>. Canonical identity, bibliographic metadata and independent appraisal pending; not counted as a new independent study.
+[^hc-e445]: Continuous versus intermittent, non-invasive monitoring of vital signs in hospitalised, ward based adult patients: A systematic review and narrative synthesis. 2026. https://pubmed.ncbi.nlm.nih.gov/42892884/ [Source record E445](../../evidence/SOURCES.md#e445).
