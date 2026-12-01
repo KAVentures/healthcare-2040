@@ -8,8 +8,10 @@ assert.equal(report.holdoutEpisodes,100);
 assert.equal(report.results.length,6);
 assert(report.results.every(x=>x.holdout.overall.notMature===0));
 assert(report.results.every(x=>x.training.overall.notMature>0));
-assert(report.results.every(x=>x.training.overall.missing>0));
-assert(report.results.every(x=>x.holdout.overall.missing>0));
+assert(report.results.some(x=>x.training.overall.missing>0));
+assert(report.results.some(x=>x.training.overall.missing===0));
+assert(report.results.some(x=>x.holdout.overall.missing>0));
+assert(report.results.some(x=>x.holdout.overall.missing===0));
 for(const result of report.results){
  for(const a of [result.training,result.holdout]){
   assert.equal(a.overall.eligible,a.overall.mature+a.overall.notMature);
