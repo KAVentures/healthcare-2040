@@ -34,3 +34,7 @@ Track accountable review, evidence, uncertainty, independent appraisal and actua
 ## Release audit integration
 
 The current inventory and source impacts are generated from live canonical registers by the [release audit](../../audit/README.md). This supersedes the earlier snapshot status; the Python graph implementation remains available. Neither implementation determines factual correctness or actual clinical deployment effects.
+
+## Passage-level correction impact
+
+The [passage index](passage-index/README.md) extends the registered graph with candidate textual anchors in actual Markdown: direct footnotes, explicit claim/source identifiers, exact identity locators, and unresolved provisional or ambiguous matches. It expands declared source aliases and returns registered dependency paths alongside document/line/heading candidates. No claim is automatically invalidated or changed. A selected scan of the three manuscripts and all 43 homepage-linked reviews is recorded; a full-checkout CLI is supplied but has not yet been executed.
