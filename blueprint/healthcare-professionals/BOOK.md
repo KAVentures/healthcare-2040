@@ -295,7 +295,7 @@ The [regional service design](../../implementation/regional-networks-2040/README
 
 ## Make follow-up a real responsibility
 
-A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach.
+A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach. [^hc-local-001][^hc-local-002]
 
 A person who has not used a portal remains part of the service population. A patient who declines an intervention is not a completed treatment, and a missing record is not proof of failure. Report missing information and sample both flagged and unflagged opportunities independently. Distinguish relational, informational and management continuity. No administrative index determines clinical quality.
 
@@ -317,7 +317,7 @@ Offline operation should never silently substitute stale information for current
 
 ## What responsibility means as AI takes on more work
 
-A professional may increasingly work alongside an intelligence system that performs some tasks better than ordinary practice. The necessary competence and responsibilities can change as a result, but only through appropriate evidence and authorized processes. Your qualification, the product's status, your service's actual approval and the specific task permission are not interchangeable. A benchmark does not expand clinical scope.
+A professional may increasingly work alongside an intelligence system that performs some tasks better than ordinary practice. The necessary competence and responsibilities can change as a result, but only through appropriate evidence and authorized processes. Your qualification, the product's status, your service's actual approval and the specific task permission are not interchangeable. A benchmark does not expand clinical scope. [^hc-e394][^hc-e396][^hc-e398]
 
 A review requirement should involve the information, competence, time and authority needed to make a meaningful assessment. If these conditions are absent, a signature alone does not ensure patient safety. If a validated alternative could perform a defined task without unnecessary duplication, investigate it through the appropriate service and research channels. Raise safety concerns, preserve ordinary care and use the established recovery and incident routes.
 
@@ -385,7 +385,7 @@ The [rollout companion](../../implementation/national-programme/rollout/README.m
 
 ## Read clinical context with its source and limitations
 
-An intelligent service may combine information from several independently governed sources. A returned summary is not the whole medical record; an empty response is not proof of absence. A source may be unavailable, restricted, incomplete or stale. Preserve the authoritative source, observed version, timing and explicit limitations. Directional terminology mappings can change meaning even when a later translation returns to the original representation.
+An intelligent service may combine information from several independently governed sources. A returned summary is not the whole medical record; an empty response is not proof of absence. A source may be unavailable, restricted, incomplete or stale. Preserve the authoritative source, observed version, timing and explicit limitations. Directional terminology mappings can change meaning even when a later translation returns to the original representation. [^hc-e382][^hc-e383][^hc-e385]
 
 The [federated-context companion](../../implementation/infrastructure/federated-context/README.md) separates source coverage, semantic fidelity and independently authorized use. A replacement model requires fresh configuration-specific evaluation. The research audits use invented sets only, not medical terminology or actual patient data.
 
@@ -588,3 +588,19 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e150]: Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044 [Source record E150](../../evidence/SOURCES.md#e150).
 
 [^hc-e455]: Koh PW et al. WILDS: A Benchmark of in-the-Wild Distribution Shifts. PMLR 139:5637–5664, 2021. https://proceedings.mlr.press/v139/koh21a.html [Source record E455](../../evidence/SOURCES.md#e455).
+
+[^hc-e394]: Sveriges riksdag. Patientsäkerhetslag (2010:659). https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patientsakerhetslag-2010659_sfs-2010-659/ ; original locator https://rkrattsbaser.gov.se/sfst?bet=2010%3A659 [Source record E394](../../evidence/SOURCES.md#e394).
+
+[^hc-e396]: European Parliament and Council. Regulation (EU) 2024/1689 of 13 June 2024 (Artificial Intelligence Act). https://eur-lex.europa.eu/eli/reg/2024/1689 [Source record E396](../../evidence/SOURCES.md#e396).
+
+[^hc-e398]: General Medical Council. Artificial intelligence and innovative technologies. https://www.gmc-uk.org/professional-standards/learning-materials/artificial-intelligence-and-innovative-technologies [Source record E398](../../evidence/SOURCES.md#e398).
+
+[^hc-e382]: HL7. FHIR R4 (4.0.1): ConceptMap. https://www.hl7.org/fhir/R4/conceptmap.html [Source record E382](../../evidence/SOURCES.md#e382).
+
+[^hc-e383]: HL7. FHIR R4 (4.0.1): ConceptMapEquivalence code system. https://www.hl7.org/fhir/R4/codesystem-concept-map-equivalence.html [Source record E383](../../evidence/SOURCES.md#e383).
+
+[^hc-e385]: HL7. International Patient Summary Implementation Guide v2.0.1 (STU 2, FHIR R4): Empty Sections and Missing Data. https://hl7.org/fhir/uv/ips/en/Empty-Sections-and-Missing-Data.html [Source record E385](../../evidence/SOURCES.md#e385).
+
+[^hc-local-001]: Trial of follow-up of overdue abnormal cancer screening results (2023), PMID 37815566. <https://pubmed.ncbi.nlm.nih.gov/37815566/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+
+[^hc-local-002]: Stepped-wedge randomized collaborative on abnormal-result follow-up (2024), PMID 39476237. <https://pubmed.ncbi.nlm.nih.gov/39476237/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
