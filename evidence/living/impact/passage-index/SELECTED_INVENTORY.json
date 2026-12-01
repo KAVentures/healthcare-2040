@@ -1,8 +1,8 @@
 {
-  "documents": 43,
-  "lines": 4862,
-  "passages": 490,
-  "explicitAnchors": 2096,
+  "documents": 46,
+  "lines": 5000,
+  "passages": 506,
+  "explicitAnchors": 2160,
   "directSourceIds": [
     "E001",
     "E002",
@@ -222,8 +222,12 @@
     "E224",
     "E225",
     "E226",
+    "E227",
+    "E228",
     "E229",
     "E230",
+    "E231",
+    "E232",
     "E234",
     "E236",
     "E239",
@@ -379,7 +383,11 @@
     "E398",
     "E399",
     "E400",
+    "E401",
     "E402",
+    "E403",
+    "E404",
+    "E405",
     "E406",
     "E407",
     "E408",
@@ -405,6 +413,7 @@
     "E428",
     "E429",
     "E430",
+    "E431",
     "E432",
     "E433",
     "E434",
@@ -596,10 +605,6 @@
     "E086",
     "E220",
     "E221",
-    "E227",
-    "E228",
-    "E231",
-    "E232",
     "E233",
     "E235",
     "E237",
@@ -613,11 +618,6 @@
     "E280",
     "E281",
     "E298",
-    "E401",
-    "E403",
-    "E404",
-    "E405",
-    "E431",
     "E447",
     "E448",
     "E449",
@@ -633,7 +633,7 @@
   ],
   "issues": {},
   "unresolved": {
-    "unregistered-exact-locator": 11
+    "unregistered-exact-locator": 12
   },
   "byDocument": [
     {
@@ -1107,6 +1107,39 @@
       "explicitClaims": 0,
       "unresolvedAnchors": 0,
       "footnoteDefinitions": 14,
+      "issues": 0
+    },
+    {
+      "path": "research/evidence-reviews/2026-therapeutic-innovation.md",
+      "lines": 42,
+      "passages": 4,
+      "anchors": 17,
+      "directSources": 8,
+      "explicitClaims": 0,
+      "unresolvedAnchors": 0,
+      "footnoteDefinitions": 8,
+      "issues": 0
+    },
+    {
+      "path": "research/evidence-reviews/2026-transition-finance.md",
+      "lines": 32,
+      "passages": 5,
+      "anchors": 13,
+      "directSources": 6,
+      "explicitClaims": 0,
+      "unresolvedAnchors": 1,
+      "footnoteDefinitions": 6,
+      "issues": 0
+    },
+    {
+      "path": "research/evidence-reviews/2026-workforce-and-quantitative-transition.md",
+      "lines": 64,
+      "passages": 7,
+      "anchors": 34,
+      "directSources": 10,
+      "explicitClaims": 0,
+      "unresolvedAnchors": 0,
+      "footnoteDefinitions": 10,
       "issues": 0
     }
   ],
