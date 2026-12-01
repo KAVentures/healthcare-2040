@@ -22,3 +22,7 @@ The synthetic [laboratory](../../../research/simulations/reservation-capacity/RE
 ## References
 
 Project background: [Mutual aid and accountable cross-institutional resolution](MUTUAL_AID.md); [Operational recovery](OPERATIONAL_RECOVERY.md). Project-derived results: [reservation working note](../../../research/working-papers/reservation-capacity-frontier.md) and [simulation results](../../../research/simulations/reservation-capacity/RESULTS.md). No external empirical claims are asserted.
+
+## Complementary resources and shared support
+
+The [multi-resource capacity design](MULTIRESOURCE_CAPACITY.md) extends the reservation programme with distinct resource vectors, contract dependencies, paid continuing coordination and equal-purchased-unit local versus remote comparators. A guarded scheduling order does not establish independent ordinary-care capacity when previously accepted remote obligations require shared support. See the [synthetic results](../../../research/simulations/multiresource-capacity-contracts/RESULTS.md); no clinical outcome is inferred.
