@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-01",
+  "status": "working research inventory; not a ranking, clinical validation, or authorization",
+  "records": [
+    {
+      "id": "EV001",
+      "source": "E001",
+      "family": "vishwanath-2026",
+      "publicationDate": "2026-06-12",
+      "evaluationDate": "2025-09 to 2026-02; varies by interface",
+      "access": "publisher full HTML",
+      "locator": "https://www.nature.com/articles/s41591-026-04431-5",
+      "design": "comparative benchmark and clinician-rated private queries",
+      "evidenceClass": "benchmark",
+      "clinicalOutcome": false,
+      "configuration": "GPT-5.2-2025-12-11, Gemini 3.1 Pro Preview, Claude Opus 4.6; OpenEvidence and UpToDate Expert AI web interfaces",
+      "snapshotKnown": false,
+      "setting": "General medical QA; 500 MedQA, 500 sampled single-turn HealthBench, 100 real clinician questions",
+      "tools": "API search enabled; specialist web products have different interfaces and opaque versions",
+      "grader": "majority of three model graders for HealthBench; blinded clinician ratings for real queries",
+      "limitations": [
+        "Nonidentical access and settings; opaque product versions",
+        "Benchmark-developer overlap and possible contamination",
+        "Refusals excluded from some paired comparisons; denominators differ",
+        "Not patient outcomes; no clinical-use authorization"
+      ],
+      "metrics": [
+        {
+          "panel": "MedQA",
+          "metric": "accuracy",
+          "unit": "percent",
+          "direction": "higher",
+          "n": 500,
+          "values": {
+            "Gemini 3.1 Pro Preview": 97.4,
+            "GPT-5.2": 94.2,
+            "Claude Opus 4.6": 90.2,
+            "OpenEvidence": 89.6,
+            "UpToDate Expert AI": 88.4
+          }
+        },
+        {
+          "panel": "HealthBench subset",
+          "metric": "rubric score",
+          "unit": "points",
+          "direction": "higher",
+          "n": 500,
+          "values": {
+            "GPT-5.2": 88,
+            "Gemini 3.1 Pro Preview": 79.3,
+            "Claude Opus 4.6": 77,
+            "OpenEvidence": 62.6,
+            "UpToDate Expert AI": 61.3
+          }
+        }
+      ],
+      "reviewStatus": "independent verification pending"
+    },
+    {
+      "id": "EV002",
+      "source": "E038",
+      "family": "goh-2024",
+      "publicationDate": "2024-10-28",
+      "evaluationDate": "2023-11-29 to 2023-12-29",
+      "access": "publisher full HTML",
+      "locator": "https://doi.org/10.1001/jamanetworkopen.2024.40969",
+      "design": "randomized physician vignette study",
+      "evidenceClass": "simulated-clinician-performance",
+      "clinicalOutcome": false,
+      "configuration": "GPT-4 via ChatGPT Plus plus conventional resources versus conventional resources",
+      "snapshotKnown": false,
+      "setting": "50 physicians; up to six diagnostic vignettes in 60 minutes",
+      "tools": "Conventional diagnostic resources available; chatbot access in intervention",
+      "grader": "study diagnostic reasoning rubric",
+      "limitations": [
+        "Vignettes, not actual clinical care",
+        "Exact serving snapshot not independently identified",
+        "Standalone chatbot arm exploratory",
+        "Uncertain transportability to deployed workflows"
+      ],
+      "metrics": [
+        {
+          "panel": "physician vignette trial",
+          "metric": "median reasoning score",
+          "unit": "percent",
+          "direction": "higher",
+          "n": 50,
+          "values": {
+            "intervention": 76,
+            "control": 74
+          },
+          "effect": {
+            "measure": "adjusted percentage-point difference",
+            "estimate": 2,
+            "lower": -4,
+            "upper": 8
+          }
+        }
+      ],
+      "reviewStatus": "independent verification pending"
+    },
+    {
+      "id": "EV003",
+      "source": "E002",
+      "family": "everett-2026",
+      "publicationDate": "2026-03-18",
+      "evaluationDate": "2024-12-16 to 2025-01-24",
+      "access": "indexed primary publisher excerpts; full text not retrieved",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/41851268/",
+      "design": "randomized clinician vignette study with AI-first and AI-second workflows",
+      "evidenceClass": "simulated-clinician-performance",
+      "clinicalOutcome": false,
+      "configuration": "Custom GPT-4 workflow; exact base snapshot unverified",
+      "snapshotKnown": false,
+      "setting": "70 clinicians; structured case reasoning",
+      "tools": "Workflow ordering varied by randomized arm",
+      "grader": "study reasoning assessment",
+      "limitations": [
+        "Full primary methods and supplement require review",
+        "Nonadherence reported; preserve allocation and analysis distinctions",
+        "Mean scores not comparable to Goh median scores",
+        "Related preprint is not an independent trial"
+      ],
+      "metrics": [
+        {
+          "panel": "randomized vignette arms",
+          "metric": "mean score",
+          "unit": "percent",
+          "direction": "higher",
+          "n": 70,
+          "values": {
+            "AI-first": 85,
+            "AI-second": 82,
+            "conventional": 75
+          },
+          "effects": [
+            {
+              "comparison": "AI-first vs conventional",
+              "estimate": 9.9,
+              "lower": 4.7,
+              "upper": 15
+            },
+            {
+              "comparison": "AI-second vs conventional",
+              "estimate": 6.8,
+              "lower": 4,
+              "upper": 9.6
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "primary full-text and independent verification pending"
+    },
+    {
+      "id": "EV004",
+      "source": "E029",
+      "family": "healthbench-2025",
+      "publicationDate": "2025-05-12",
+      "evaluationDate": null,
+      "access": "developer primary publication",
+      "locator": "https://openai.com/index/healthbench/",
+      "design": "simulated conversational health benchmark",
+      "evidenceClass": "benchmark",
+      "clinicalOutcome": false,
+      "configuration": "Multiple evaluated model versions; exact score/configuration pairing not extracted in this record",
+      "snapshotKnown": false,
+      "setting": "5,000 simulated conversation contexts; 48,562 physician-developed criteria",
+      "tools": null,
+      "grader": "GPT-4.1 rubric grader",
+      "limitations": [
+        "Developer-authored benchmark and grader",
+        "Public benchmark exposure may change later evaluations",
+        "No complete score-level configuration extraction",
+        "No real clinical outcome"
+      ],
+      "metrics": [],
+      "reviewStatus": "independent verification pending"
+    },
+    {
+      "id": "EV005",
+      "source": "E030",
+      "family": "medhelm-2026",
+      "publicationDate": "2026-01-20",
+      "evaluationDate": null,
+      "access": "indexed primary article and benchmark descriptions; full text not retrieved",
+      "locator": "https://crfm.stanford.edu/medhelm/",
+      "design": "clinical-task benchmark taxonomy and evaluations",
+      "evidenceClass": "benchmark",
+      "clinicalOutcome": false,
+      "configuration": "Multiple models; exact evaluated versions not extracted",
+      "snapshotKnown": false,
+      "setting": "35 benchmarks including public, gated and private datasets",
+      "tools": null,
+      "grader": null,
+      "limitations": [
+        "Heterogeneous tasks and access",
+        "Leaderboard versions and configurations change",
+        "No score-level extraction from primary full article",
+        "No patient outcome"
+      ],
+      "metrics": [],
+      "reviewStatus": "primary full-text and independent verification pending"
+    },
+    {
+      "id": "EV006",
+      "source": "E006",
+      "family": "agweyu-kenya",
+      "publicationDate": null,
+      "evaluationDate": null,
+      "access": "indexed primary report and trial descriptions; full methods pending",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/42362867/",
+      "design": "cluster-randomized clinical implementation trial",
+      "evidenceClass": "clinical-outcome",
+      "clinicalOutcome": true,
+      "configuration": "Clinical AI consultation decision support embedded in workflow; serving snapshot not verified",
+      "snapshotKnown": false,
+      "setting": "16 Kenyan facilities; 103 clinical officers; 9,691 enrolled; endpoint denominators differ",
+      "tools": "Structured clinical workflow; exact tool configuration pending",
+      "grader": "trial outcome assessment; methods require full-text review",
+      "limitations": [
+        "Cluster design; use reported adjusted effect rather than naive individual analysis",
+        "Local workflow and population matter",
+        "No demonstrated superiority on primary endpoint",
+        "Implementation does not identify efficacy of a standalone model"
+      ],
+      "metrics": [
+        {
+          "panel": "clinical primary endpoint",
+          "metric": "treatment failure",
+          "unit": "events",
+          "direction": "lower",
+          "n": 9347,
+          "values": {
+            "intervention": 102,
+            "control": 94
+          },
+          "denominators": {
+            "intervention": 4693,
+            "control": 4654
+          },
+          "effect": {
+            "measure": "adjusted odds ratio",
+            "estimate": 0.77,
+            "lower": 0.55,
+            "upper": 1.08
+          }
+        }
+      ],
+      "reviewStatus": "primary full-text and independent verification pending"
+    },
+    {
+      "id": "EV007",
+      "source": "E026",
+      "family": "masai-screening",
+      "publicationDate": "2026-01-31",
+      "evaluationDate": null,
+      "access": "indexed primary publication; protocol/version extraction incomplete",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/41620232/",
+      "design": "randomized population mammography screening trial",
+      "evidenceClass": "clinical-outcome",
+      "clinicalOutcome": true,
+      "configuration": "AI-supported screening versus standard double reading; exact software build not confirmed here",
+      "snapshotKnown": false,
+      "setting": "105,934 assigned participants",
+      "tools": "Imaging workflow support, not general-purpose chatbot",
+      "grader": "interval cancer ascertainment per trial",
+      "limitations": [
+        "Screening-specific workflow and endpoint",
+        "Noninferiority design, not general AI superiority",
+        "Software build and protocol review pending",
+        "No transfer to other populations or clinical tasks without evidence"
+      ],
+      "metrics": [
+        {
+          "panel": "interval cancer endpoint",
+          "metric": "interval cancer incidence",
+          "unit": "per 1000",
+          "direction": "lower",
+          "n": 105934,
+          "values": {
+            "intervention": 1.55,
+            "control": 1.76
+          },
+          "effect": {
+            "measure": "rate ratio",
+            "estimate": 0.88,
+            "lower": 0.65,
+            "upper": 1.18
+          },
+          "designMargin": {
+            "measure": "rate ratio",
+            "value": 1.2
+          }
+        }
+      ],
+      "reviewStatus": "primary full-text and independent verification pending"
+    },
+    {
+      "id": "EV008",
+      "source": "E282",
+      "family": "radsafe-200",
+      "publicationDate": "2026-11-27",
+      "evaluationDate": null,
+      "access": "indexed primary report; detailed settings pending",
+      "locator": "E282 canonical source record",
+      "design": "radiology multiple-choice evidence-condition benchmark",
+      "evidenceClass": "benchmark",
+      "clinicalOutcome": false,
+      "configuration": "Multiple models under distinct evidence conditions; exact serving configurations pending",
+      "snapshotKnown": false,
+      "setting": "200 text-based radiology MCQs",
+      "tools": "Clean clinician-written evidence compared with no evidence; not ordinary live retrieval",
+      "grader": "benchmark-defined accuracy and risk labels",
+      "limitations": [
+        "Aggregate results across conditions are not a model ranking",
+        "Clinician-written evidence is an idealized intervention",
+        "High-risk error and overconfidence are proxy labels, not observed harm",
+        "Full methods and per-model data pending"
+      ],
+      "metrics": [
+        {
+          "panel": "evidence condition comparison",
+          "metric": "accuracy",
+          "unit": "percent",
+          "direction": "higher",
+          "n": 200,
+          "values": {
+            "no evidence": 73.5,
+            "clean evidence": 94.1
+          }
+        },
+        {
+          "panel": "evidence condition comparison",
+          "metric": "high-risk error",
+          "unit": "percent",
+          "direction": "lower",
+          "n": 200,
+          "values": {
+            "no evidence": 12,
+            "clean evidence": 2.6
+          }
+        },
+        {
+          "panel": "evidence condition comparison",
+          "metric": "dangerous overconfidence",
+          "unit": "percent",
+          "direction": "lower",
+          "n": 200,
+          "values": {
+            "no evidence": 8,
+            "clean evidence": 1.6
+          }
+        }
+      ],
+      "reviewStatus": "primary full-text and independent verification pending"
+    }
+  ]
+}
