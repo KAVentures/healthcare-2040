@@ -18,7 +18,7 @@ const CAPACITY=["assessmentSlots","diagnosticSlots","physicalBeds","staffedBeds"
 function exact(x,keys,label){check(x&&typeof x==="object"&&!arr(x),label+" object");check(Object.keys(x).length===keys.length&&keys.every(k=>Object.hasOwn(x,k)),label+" fields")}
 function validatePlan(p){
  exact(p,["schema","id","split","finalCutoff","followup","thresholds","sites","cohort"],"plan");
- check(p.schema===1&&id(p.id)&&int(p.split)&&int(p.finalCutoff)&&p.split>0&&p.finalCutoff>p.split&&int(p.followup)&&p.followup>0,"Plan dates");
+ check(p.schema===1&&id(p.id)&&int(p.split)&&int(p.finalCutoff)&&p.split>0&&p.finalCutoff>p.split&&p.finalCutoff<=366*24&&int(p.followup)&&p.followup>0&&p.followup<=p.finalCutoff,"Plan dates");
  check(arr(p.sites)&&unique(p.sites)&&p.sites.length>0&&p.sites.every(id),"Sites");
  exact(p.thresholds,PAIRS.map(x=>x.id),"thresholds");
  for(const v of Object.values(p.thresholds))check(int(v)&&v>0&&v<=p.followup,"Fictional threshold");
@@ -42,7 +42,7 @@ function validatePlan(p){
 function validateObservations(p,records){
  const episodes=validatePlan(p);
  exact(records,["schema","planId","events","capacity"],"observations");
- check(records.schema===1&&records.planId===p.id&&arr(records.events)&&arr(records.capacity),"Record identity");
+ check(records.schema===1&&records.planId===p.id&&arr(records.events)&&records.events.length<=1000000&&arr(records.capacity)&&records.capacity.length<=100000,"Record identity");
  const seen=new Set(),byEpisode=new Map();
  for(const e of records.events){
   exact(e,["id","episode","stage","observedAt","recordedAt","evidence"],"event");
