@@ -561,6 +561,19 @@ A 2025 study of 5,172 customer-support agents reported a 15% average increase in
 
 Implementation decision: use locally calibrated baseline expenditure, unmet need, workforce stocks and task demand, with uncertainty ranges. Compare ordinary improvement, technology adoption and complementary investment. Report released time, completed appropriate care, cash expenditure, workforce conditions and health outcomes separately; reject savings claims that merely shift work or change the denominator.
 
+## Capacity decisions under uncertainty: separate selection from evaluation
+
+A capacity programme should not assume that a fixed nominal service envelope captures every relevant constraint. Before comparing configurations, identify actual staffing and procedure resources, continuing coordination, ordinary workload, permission changes, fallback options and shared dependencies. Define a locally justified reference, including its limitations, and separately evaluate whether it meets absolute clinical requirements. Preserving an inadequate reference is not sufficient.
+
+Robust optimization and discrete robust decision methods are established methodological fields; distribution-shift evaluation also has established precedents. [^hc-e453][^hc-e454][^hc-e455] These are methodological anchors, not empirical demonstrations of a healthcare intervention.
+
+The project's [uncertainty-aware capacity laboratory](../../research/simulations/uncertainty-aware-capacity-selection/README.md) illustrates a fictional planning problem. Strict reference-preserving selection satisfies every modeled training constraint, but when the continuing-support mechanism is omitted, 184 of 768 held-out evaluations in the no-increment tier breach at least one of the modeled constraints. All of these cases include a worsened ordinary backlog-area endpoint. This is a counterexample within a deterministic synthetic grid, not an estimated failure probability for a real health service.
+
+For national implementation, require documented scenario assumptions and independent mechanism review. Distinguish the information actually available at decision time from later observations. Evaluate meaningful patient outcomes, costs, accessibility, staff effects and ordinary service at every affected site. Prespecify the decision criteria and held-out evaluation before studying outcomes, and treat any subsequent threshold tuning as further development requiring new evaluation.
+
+No numerical tolerance, fictional policy, cost assumption or model output authorizes clinical deployment. The [implementation design](../../implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md) and [research protocol](../../research/protocols/uncertainty-aware-capacity-selection.md) are starting points for qualified local evaluation.
+
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |
@@ -858,3 +871,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e125]: OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html [Source record E125](../../evidence/SOURCES.md#e125).
 
 [^hc-e150]: Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044 [Source record E150](../../evidence/SOURCES.md#e150).
+
+[^hc-e453]: Ben-Tal A, Nemirovski A. Robust Convex Optimization. Mathematics of Operations Research. 1998;23(4):769–805. https://doi.org/10.1287/moor.23.4.769 [Source record E453](../../evidence/SOURCES.md#e453).
+
+[^hc-e454]: Kouvelis P, Yu G. Robust Discrete Optimization and Its Applications. Springer, 1997. https://doi.org/10.1007/978-1-4757-2620-6 [Source record E454](../../evidence/SOURCES.md#e454).
+
+[^hc-e455]: Koh PW et al. WILDS: A Benchmark of in-the-Wild Distribution Shifts. PMLR 139:5637–5664, 2021. https://proceedings.mlr.press/v139/koh21a.html [Source record E455](../../evidence/SOURCES.md#e455).

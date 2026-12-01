@@ -2299,3 +2299,20 @@ Official English HTML opened; last updated 29 September 2026. Page discloses mac
 India Ministry of Health and Family Welfare. Union Minister of Health and Family Welfare launches SAHI and BODH initiatives at the India AI Impact Summit 2026. Press Information Bureau, 17 February 2026. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1
 
 Official launch release opened. Same initiative announcement family as E060, distinct locator; not independent evidence of implementation or effect.
+
+### Uncertainty and held-out evaluation methodology — 2026-12-01
+
+## E453
+Ben-Tal A, Nemirovski A. Robust Convex Optimization. Mathematics of Operations Research. 1998;23(4):769–805. https://doi.org/10.1287/moor.23.4.769
+
+Indexed publisher bibliographic record checked. Established mathematical prior art, not a clinical application or a proof that this project's finite uncertainty set captures real hazards.
+
+## E454
+Kouvelis P, Yu G. Robust Discrete Optimization and Its Applications. Springer, 1997. https://doi.org/10.1007/978-1-4757-2620-6
+
+Publisher indexed book identity checked; full book not appraised. Prior art for discrete robust decision methods, not healthcare-effect evidence.
+
+## E455
+Koh PW et al. WILDS: A Benchmark of in-the-Wild Distribution Shifts. Proceedings of the 38th International Conference on Machine Learning. PMLR 139:5637–5664, 2021. https://proceedings.mlr.press/v139/koh21a.html
+
+Indexed publisher bibliographic record and abstract checked. General distribution-shift evaluation precedent, not clinical evidence or validation of this project's synthetic fold design.

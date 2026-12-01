@@ -306,3 +306,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Multi-resource capacity contracts and shared workload
 
 [Implementation design](implementation/infrastructure/federated-context/MULTIRESOURCE_CAPACITY.md) · [Research protocol](research/protocols/multiresource-capacity-contracts.md) · [Laboratory](research/simulations/multiresource-capacity-contracts/README.md) · [Working note](research/working-papers/multiresource-capacity-contracts.md). The fictional grid contains 6,144 runs and 5,376 matched comparisons. It separates resource types, contractual from realized capacity, and continuing coordination costs from ordinary work. No empirical effect or clinical capacity recommendation.
+
+## Uncertainty-aware capacity selection under omitted mechanisms
+
+[Implementation design](implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md) · [Research protocol](research/protocols/uncertainty-aware-capacity-selection.md) · [Laboratory](research/simulations/uncertainty-aware-capacity-selection/README.md) · [Working note](research/working-papers/uncertainty-aware-capacity-selection.md). Four held-out mechanism families, 3,360 training selections, 43,008 held-out policy evaluations and 92,160 sensitivity evaluations reuse the previous 768-context synthetic bank; not independent trials or clinical evidence.

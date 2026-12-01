@@ -423,6 +423,17 @@ A customer-support workplace study reported productivity improvement with genera
 
 Practical proposal: when a service changes, monitor eligible patient arrivals, appropriate completed episodes, ordinary-care delay, work by role and adverse outcomes. Separate a task-time result from a staffing decision and report workload moved to other services.
 
+## Ask which assumptions a proposed service depends on
+
+When a proposed network service appears to free resources, ask whether the evaluation included the work that continues after a transfer: review, coordination, follow-up, exceptional cases and responsibility for unresolved obligations. A plan that protects ordinary work from new requests may still use ordinary-care resources to support already accepted work.
+
+The project's [synthetic uncertainty experiment](../../research/simulations/uncertainty-aware-capacity-selection/RESULTS.md) shows that a rule can satisfy every constraint in its training scenarios and fail when a previously omitted coordination mechanism is introduced. This is a fictional example, not an estimate of actual clinical risk. It provides a question to ask locally: which shared duties and dependencies were not measured?
+
+Distinguish development evidence from independently defined evaluation. Distribution-shift evaluation is an established methodological concept, illustrated outside this service experiment by WILDS. [^hc-e455] For actual clinical practice, agree on clinically meaningful patient outcomes, ordinary-service access, resources and appropriate review with the people who will operate the pathway. Do not equate a technical booking, an accepted transfer or a completed accounting obligation with clinically appropriate care.
+
+Use the [proposed service-planning dossier](../../implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md) as a discussion aid, not a local protocol or staffing rule.
+
+
 ## Practical implementation companion
 
 | When considering a new workflow | Useful record |
@@ -575,3 +586,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e125]: OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html [Source record E125](../../evidence/SOURCES.md#e125).
 
 [^hc-e150]: Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044 [Source record E150](../../evidence/SOURCES.md#e150).
+
+[^hc-e455]: Koh PW et al. WILDS: A Benchmark of in-the-Wild Distribution Shifts. PMLR 139:5637–5664, 2021. https://proceedings.mlr.press/v139/koh21a.html [Source record E455](../../evidence/SOURCES.md#e455).

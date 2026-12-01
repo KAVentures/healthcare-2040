@@ -389,6 +389,15 @@ A workplace study found that AI assistance increased average productivity in cus
 
 The proposed goal is to use better technology to make meaningful care available to more people, not merely to reduce a budget or count more appointments. If extra work is moved onto patients, family members or another service, that should be visible when judging the improvement.
 
+## Why a promising plan still needs a real-world test
+
+Imagine a hospital can ask another service to help with a backlog. A plan may look good if it counts the receiving team's available time, but it might overlook the work needed to coordinate, review and follow up on patients already accepted. If those duties use resources needed by other patients, the overall service may not improve as expected.
+
+A [fictional research model](../../research/simulations/uncertainty-aware-capacity-selection/RESULTS.md) in this project illustrates how a plan can satisfy every modeled condition during development yet fail when a previously omitted condition is included. This is not a study of real patients or a prediction of how often a hospital will fail.
+
+The proposed approach is to test improvements using meaningful outcomes for all affected patients, including people who remain in ordinary services. A plan should not be judged solely by how many referrals are sent or whether a computer reports that work is complete. There should be accessible routes for help, independent evaluation and clear responsibility when assumptions turn out to be wrong.
+
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.

@@ -29,3 +29,7 @@ The synthetic [multi-resource laboratory](../../../research/simulations/multires
 ## References
 
 Project design and methods: [reservation capacity](RESERVATION_CAPACITY.md), [mutual aid](MUTUAL_AID.md), [working note](../../../research/working-papers/multiresource-capacity-contracts.md), [research protocol](../../../research/protocols/multiresource-capacity-contracts.md), [results](../../../research/simulations/multiresource-capacity-contracts/RESULTS.md). No external empirical claims are added.
+
+## Uncertainty and omitted mechanisms
+
+The [uncertainty-aware capacity design](UNCERTAINTY_AWARE_CAPACITY.md) tests finite scenario selection against omitted shocks, permission changes, support burdens and contract dependencies. A favorable training envelope is not a guarantee under omitted mechanisms; even a reference-preserving rule requires independent evaluation of the reference itself. See [synthetic results](../../../research/simulations/uncertainty-aware-capacity-selection/RESULTS.md).
