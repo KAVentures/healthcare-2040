@@ -32,7 +32,7 @@ From the repository root:
 
 The full evaluation export is generated on demand, avoiding repeated committed copies of identical service-model outcomes. The committed selection table retains all 3,360 primary decisions and the sensitivity tables retain all 7,200 fold-level decisions. The summaries preserve denominators and separate outcomes for each rule, tier and fold family.
 
-The exact pure JavaScript model was executed in an isolated runtime: 6,144 service runs, 294,912 service periods, 43,008 held-out policy evaluations and 92,160 sensitivity evaluations. These are repeated analyses of the same synthetic context bank, not 135,168 independent experiments. The inherited service model executed 7,898,521 internal accounting assertions. Native Node CLI verification is a separate reproduction step.
+The exact pure JavaScript model was executed in an isolated runtime: 6,144 service runs, 294,912 service periods, 43,008 held-out policy evaluations and 92,160 sensitivity evaluations. These are repeated analyses of the same synthetic context bank, not 135,168 independent experiments. The inherited service model executed 7,898,521 internal accounting assertions. The exact named test bodies passed 102,676 assertions in an isolated JavaScript runtime using a small assertion adapter in place of the Node assert import, including held-out perturbation checks. The primary summary, selection CSV and sensitivity summary were regenerated and matched their committed contents exactly. Native Node CLI verification and independent reproduction remain separate steps.
 
 ## Interpretation
 
