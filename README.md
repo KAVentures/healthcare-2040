@@ -298,3 +298,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Mutual aid and receiving-service accountability
 
 [Implementation design](implementation/infrastructure/federated-context/MUTUAL_AID.md) · [Protocol](research/protocols/mutual-aid-accountability.md) · [Laboratory](research/simulations/mutual-aid-accountability/README.md) · [Working note](research/working-papers/mutual-aid-accountability.md). 209,952 fictional runs and 26,873,856 reproducible periods; no clinical deployment or staffing recommendation.
+
+## Receiving-service capacity reservations and mutual-aid frontier
+
+[Implementation design](implementation/infrastructure/federated-context/RESERVATION_CAPACITY.md) · [Protocol](research/protocols/reservation-capacity-frontier.md) · [Laboratory](research/simulations/reservation-capacity/README.md) · [Working note](research/working-papers/reservation-capacity-frontier.md). 3,456 fictional runs and 221,184 periods; no empirical effect or clinical capacity recommendation.
