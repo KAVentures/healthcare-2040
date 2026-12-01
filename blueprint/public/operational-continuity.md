@@ -1,0 +1,5 @@
+# Healthcare should remain available when technology fails
+
+Working public-facing chapter for patient and accessibility review. Digital and AI tools may help healthcare become easier to access, but people should not be left without a suitable route to care when a tool is unavailable or withdrawn. An alternative needs people, information, resources and clear responsibility, not only a backup computer system.
+
+Healthcare organizations should explain how patients can use ordinary and accessible care routes, who follows up unresolved matters, and how to raise concerns through appropriate local channels. Service restoration means more than making software work again: the outstanding work and its effects on other care also matter. The project proposes evaluating continuity with patients and healthcare professionals, comparing alternatives and publishing failures as well as successes. Its [research model](../../implementation/infrastructure/federated-context/OPERATIONAL_RECOVERY.md) uses invented examples; it does not measure real clinical outcomes or tell patients when or how to seek medical care.

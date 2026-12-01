@@ -1,0 +1,15 @@
+# Recovery and continuity after intervention withdrawal: comparative research concept
+
+Unregistered research proposal. No sites, participants, approvals, patient data or observed effects. Extends adaptive local rollout and vendor continuity research. Investigate whether independently verified fallback capacity, funded recovery, rehearsal, local information availability, and clear responsibility preserve appropriate care when an AI or information service is withdrawn, disrupted or replaced. Compare strong ordinary workflow, existing manual contingency plans, tested alternative routes, additional conventional capacity, and combined approaches. A software stop flag or budget reserve is not proof of recovery.
+
+## Preclinical work
+
+Define the actual work perimeter, service dependencies, permissions, essential information, identity, accountable owners, fallback resources and ordinary baseline. Use independently authored fixtures for missing access, simultaneous outages, regional common dependencies, delayed restoration, incomplete records, unresolved handoff, budget and staff constraints. Separate technical availability, permission, actual route use, clinical review and independently verified resolution. Test manual workflows and realistic staffing with no exposure to patients unless separately authorized. Measure whether fallback consumes the same staff as ordinary work and avoid counting the same resource twice. The included deterministic model is illustrative and cannot establish clinical urgency, safety thresholds, real reliability or appropriate recovery timing.
+
+## Authorized empirical evaluation
+
+Prespecify eligible work, ordinary and affected-service denominators, actual disruption and recovery endpoints, competing events, censoring, independently adjudicated outcomes, patient burden, access and equity, privacy and security incidents, and resource/cash requirements. Record actual service interruption, continuity of essential work, clinically appropriate action, outstanding responsibilities, delays and downstream capacity. Include patients unable to use digital routes and affected neighboring services. Use suitable comparison designs accounting for common dependencies, shared staff, learning and secular changes; analyze by assigned intervention and report missingness, deviations and adverse events. Independent local authority and clinical oversight must determine acceptable stop and recovery procedures before exposure; no universal timing or resource target supplied.
+
+## Falsification
+
+Reject superiority if the tested arrangement fails to improve clinically meaningful continuity relative to strong ordinary alternatives, introduces unacceptable safety, privacy or equity harm, merely moves unresolved work to another service, or depends on resources that cannot actually be made available. Report failed rehearsals, withdrawals, negative outcomes and uncertainty. Preserve the distinction between paid retirement and service recovery. Independent appraisal is pending; no clinical deployment authorized.

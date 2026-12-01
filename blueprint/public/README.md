@@ -26,3 +26,5 @@ People should have access to human help when needed, clear information about sig
 An AI system can be useful and still have limitations. Serious or urgent concerns must have appropriate routes to professional care. The project is not a medical service or advice for individual patients.
 
 We believe technological progress can be used to strengthen healthcare's human purpose. Progress should be judged by whether people's health, access, dignity and experiences improve—not by how many computers a hospital buys.
+
+- [Healthcare should remain available when technology fails](operational-continuity.md)

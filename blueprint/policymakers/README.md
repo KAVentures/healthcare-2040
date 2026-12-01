@@ -30,3 +30,5 @@ Measure incremental costs of implementation, integration, training, inference, m
 Use the [100-day plan and phase gates](../../implementation/ROADMAP.md). Require each funded initiative to publish an intended-use card, baseline, comparator, outcomes, evidence, budget, ownership, evaluation plan and rollback. Reassess upon a material model update. The aim is faster adoption of demonstrated improvements, not perpetual pilots or blanket autonomy.
 
 This is an initial proposed policy framework; legal and empirical details require local research. See [international profiles](../../systems/README.md) and [evidence policy](../../EVIDENCE_POLICY.md).
+
+- [Building healthcare that can safely change course](operational-continuity.md)

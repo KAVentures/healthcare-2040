@@ -88,3 +88,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Workload reform, verification costs and robust service preservation](workload-reform-frontier.md)
 
 - [Working note — Nonanticipative rollout, local evidence and rollback reserves](adaptive-local-rollout.md)
+
+- [Working note — Operational recovery after withdrawal and shared fallback capacity](operational-recovery-frontier.md)
