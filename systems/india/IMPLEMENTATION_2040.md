@@ -8,7 +8,7 @@ In a diverse health system, a very capable low-cost model could be valuable when
 
 ## Digital foundation
 
-The SAHI and BODH launch (C022) establishes a strategy and benchmarking context. The September 2026 administrative report (C123) describes over 97.61 crore ABHA IDs and 119.95 crore linked records. These figures are distinct counts and not measures of active use, unique clinical encounters, completeness or health outcomes. Establish actual authorized record access and relevant information quality at the participating sites. Avoid excluding someone because they lack a compatible account, device or connectivity.
+The SAHI and BODH launch (C022) establishes a strategy and benchmarking context. The September 2026 administrative report (C123) describes over 97.61 crore ABHA IDs and 119.95 crore linked records. These figures are distinct counts and not measures of active use, unique clinical encounters, completeness or health outcomes. Establish actual authorized record access and relevant information quality at the participating sites. Avoid excluding someone because they lack a compatible account, device or connectivity. [^hc-e060][^hc-e299]
 
 ## Initial candidate: complete an appropriate referral
 
@@ -39,3 +39,11 @@ Choose one district and one pathway with actual local leadership. Collect an app
 ## Evaluation and failure
 
 Primary candidate outcome is appropriate completed care in the eligible cohort, with patient-relevant outcomes independently specified. Include nonuse, missing data, language barriers, missed escalation, actual clinical and physical capacity, financial burden, device failure and sustainability. Avoid extrapolating one district to the entire country. Preserve human and non-digital access and publish authorized aggregate negative findings.
+
+## References
+
+Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e060]: India Ministry of Health and Family Welfare, SAHI and BODH launch. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3 [Source record E060](../../evidence/SOURCES.md#e060).
+
+[^hc-e299]: India Press Information Bureau. Health infrastructure and digital health progress, September 2026. https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160081&id=160081&lang=3&reg=3 [Source record E299](../../evidence/SOURCES.md#e299).
