@@ -295,7 +295,7 @@ The [regional service design](../../implementation/regional-networks-2040/README
 
 ## Make follow-up a real responsibility
 
-A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach. [^hc-local-001][^hc-local-002]
+A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach. [^hc-e456][^hc-e457]
 
 A person who has not used a portal remains part of the service population. A patient who declines an intervention is not a completed treatment, and a missing record is not proof of failure. Report missing information and sample both flagged and unflagged opportunities independently. Distinguish relational, informational and management continuity. No administrative index determines clinical quality.
 
@@ -601,6 +601,6 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e385]: HL7. International Patient Summary Implementation Guide v2.0.1 (STU 2, FHIR R4): Empty Sections and Missing Data. https://hl7.org/fhir/uv/ips/en/Empty-Sections-and-Missing-Data.html [Source record E385](../../evidence/SOURCES.md#e385).
 
-[^hc-local-001]: Trial of follow-up of overdue abnormal cancer screening results (2023), PMID 37815566. <https://pubmed.ncbi.nlm.nih.gov/37815566/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+[^hc-e456]: Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/ [Source record E456](../../evidence/SOURCES.md#e456).
 
-[^hc-local-002]: Stepped-wedge randomized collaborative on abnormal-result follow-up (2024), PMID 39476237. <https://pubmed.ncbi.nlm.nih.gov/39476237/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+[^hc-e457]: Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/ [Source record E457](../../evidence/SOURCES.md#e457).
