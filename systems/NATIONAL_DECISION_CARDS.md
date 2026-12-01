@@ -4,7 +4,7 @@ Eight candidate decision cards, based on the existing country profiles and compa
 
 ## Sweden: continuity across regional and municipal services
 
-**Starting problem to verify:** unresolved transitions, information duplication or inadequate access to appropriate follow-up in a defined locality. Sweden's July 2026 primary and municipal care changes (C072) make cooperation a particularly relevant starting point.
+**Starting problem to verify:** unresolved transitions, information duplication or inadequate access to appropriate follow-up in a defined locality. Sweden's July 2026 primary and municipal care changes (C072) make cooperation a particularly relevant starting point. [^hc-e218]
 
 **Decision:** participating region and municipality agree on a specific pathway, responsible receiving team, data and legal arrangements, and joint resource measurement. Compare ordinary coordination improvement with AI-enabled information preparation and permitted follow-through. Ensure actual access to clinical assessment and physical care.
 
@@ -14,7 +14,7 @@ Eight candidate decision cards, based on the existing country profiles and compa
 
 ## England: integrated neighbourhood pathways
 
-**Starting problem to verify:** a defined patient group faces avoidable transitions between primary, community and hospital services. England's existing ten-year plan (C075) provides a relevant direction; policy ambitions do not establish outcomes.
+**Starting problem to verify:** a defined patient group faces avoidable transitions between primary, community and hospital services. England's existing ten-year plan (C075) provides a relevant direction; policy ambitions do not establish outcomes. [^hc-e222][^hc-e223]
 
 **Decision:** choose a pathway with locally accountable provider and commissioner functions. Compare ordinary neighbourhood redesign, validated AI-supported information work and combined capacity and coordination.
 
@@ -24,7 +24,7 @@ Eight candidate decision cards, based on the existing country profiles and compa
 
 ## United States: simplify inter-organizational transactions
 
-**Starting problem to verify:** a specific payer–provider transaction creates repeated work or delays appropriate care. The applicable rules, payer and service must be identified; the April 2026 drug-related proposal in C076 is not treated as finalized.
+**Starting problem to verify:** a specific payer–provider transaction creates repeated work or delays appropriate care. The applicable rules, payer and service must be identified; the April 2026 drug-related proposal in C076 is not treated as finalized. [^hc-e224]
 
 **Decision:** compare current process, deterministic simplification and AI-assisted evidence preparation or permitted submission. Keep clinical and coverage authority, transparent correction and appeal within applicable procedures.
 
@@ -92,3 +92,15 @@ These cards are proposed starting points. Four jurisdictions and the broad resou
 ## Expanded dossiers — 30 November 2026
 
 The five additional [implementation programmes](COMPARATIVE_IMPLEMENTATION_2040.md) supersede the earlier statement that these contexts lacked detailed proposals. They remain provisional, with targeted official source discovery rather than comprehensive primary legal or health-system appraisal. No local participation or adoption is asserted.
+
+## References
+
+Registered source identities and supplemental locators are reproduced from the existing text. Supplemental references retain their existing access limitations; they have not been independently reverified or automatically promoted into the canonical ledger. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e218]: Socialstyrelsen. Nästa steg för en god och nära vård. https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/ [Source record E218](../evidence/SOURCES.md#e218).
+
+[^hc-e222]: Department of Health and Social Care. Fit for the future: 10 Year Health Plan for England, executive summary, updated 30 July 2025. https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary [Source record E222](../evidence/SOURCES.md#e222).
+
+[^hc-e223]: Department of Health and Social Care. Neighbourhood health framework (2026). https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework [Source record E223](../evidence/SOURCES.md#e223).
+
+[^hc-e224]: CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule [Source record E224](../evidence/SOURCES.md#e224).

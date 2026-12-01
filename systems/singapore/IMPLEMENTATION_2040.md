@@ -8,7 +8,7 @@ Singapore offers an opportunity to study how increasingly capable intelligence c
 
 ## Existing foundations
 
-Healthier SG's white paper sets out family-doctor enrolment and an annual service fee for participating private practices (C121). A ministry statement describes a Health Plan AI beta on HealthHub during July 2026–January 2027. This is an evaluation opportunity, not proof of clinical benefit. The NEHR/HIA context (C020) and NEHR Connect Grant announcement (C122) provide possible integration and financing precedents. Confirm actual scheme eligibility, terms, clinical scope, data access and statutory transition arrangements locally.
+Healthier SG's white paper sets out family-doctor enrolment and an annual service fee for participating private practices (C121). A ministry statement describes a Health Plan AI beta on HealthHub during July 2026–January 2027. This is an evaluation opportunity, not proof of clinical benefit. The NEHR/HIA context (C020) and NEHR Connect Grant announcement (C122) provide possible integration and financing precedents. Confirm actual scheme eligibility, terms, clinical scope, data access and statutory transition arrangements locally. [^hc-e057][^hc-e295][^hc-e296][^hc-e297]
 
 ## Candidate pathways
 
@@ -37,3 +37,15 @@ Remainder of first year: conduct authorized research or implement evidence-suppo
 ## Failure conditions
 
 Unnecessary follow-up, weak clinical outcomes, exclusion of people without digital access, unmanageable alerts, unreviewed changes and correlated shared-component failures can defeat a favorable model result. Measure meaningful outcomes by eligible cohort, actual follow-up and affordability, not app use alone. Maintain patient choice and accessible help. Publish negative findings and correction. No patient data or asserted evaluation of the existing beta.
+
+## References
+
+Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e057]: Singapore Ministry of Health, Health Information Act. https://www.moh.gov.sg/others/health-regulation/health-information-protection/ [Source record E057](../../evidence/SOURCES.md#e057).
+
+[^hc-e295]: Singapore MOH. White Paper on Healthier SG, 2022. https://www.moh.gov.sg/newsroom/white-paper-on-healthier-sg/ [Source record E295](../../evidence/SOURCES.md#e295).
+
+[^hc-e296]: Singapore MOH. National health surveys show Singaporeans are embracing healthier lifestyles, with a need to improve our diet quality, 2026. https://www.moh.gov.sg/newsroom/national-health-surveys-show-singaporeans-are-embracing-healthier-lifestyles--with-a-need-to-improve-our-diet-quality-/ [Source record E296](../../evidence/SOURCES.md#e296).
+
+[^hc-e297]: Singapore MOH. Enhancing quality and coordination of care, 2026. https://www.moh.gov.sg/newsroom/enhancing-quality-and-coordination-of-care/ [Source record E297](../../evidence/SOURCES.md#e297).

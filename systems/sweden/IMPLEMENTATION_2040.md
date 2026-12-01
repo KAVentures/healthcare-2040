@@ -10,11 +10,11 @@ The first priority is a portfolio of cross-boundary problems that no individual 
 
 ## 1. Baseline and institutional context
 
-The 2024 current health expenditure baseline is SEK 719 billion, or 11.2% of GDP (C070). Regional net healthcare costs under SCB's separate definition were SEK 348.711 billion (C071). These are not interchangeable. The national figure describes a broad accounting perimeter; the regional figure describes net costs for a narrower organizational perimeter. None of these totals is an estimate of unnecessary work.
+The 2024 current health expenditure baseline is SEK 719 billion, or 11.2% of GDP (C070). Regional net healthcare costs under SCB's separate definition were SEK 348.711 billion (C071). These are not interchangeable. The national figure describes a broad accounting perimeter; the regional figure describes net costs for a narrower organizational perimeter. None of these totals is an estimate of unnecessary work. [^hc-e216][^hc-e217]
 
-SKR's waiting-list summary indicates both progress and remaining access problems (C074). Use region-level actual data, not a single headline, to select service problems. Workforce projections through 2040 can serve as a baseline for testing alternative work patterns (C073); do not simply reduce projected staffing by a guessed AI automation fraction.
+SKR's waiting-list summary indicates both progress and remaining access problems (C074). Use region-level actual data, not a single headline, to select service problems. Workforce projections through 2040 can serve as a baseline for testing alternative work patterns (C073); do not simply reduce projected staffing by a guessed AI automation fraction. [^hc-e219][^hc-e220][^hc-e221]
 
-The July 2026 changes in primary and municipal care (C072) create a concrete policy opportunity. Coordination, accessible medical assessment and continuity are existing responsibilities. More capable intelligence may help fulfil them, but it does not confer legal scope or remove physical service requirements.
+The July 2026 changes in primary and municipal care (C072) create a concrete policy opportunity. Coordination, accessible medical assessment and continuity are existing responsibilities. More capable intelligence may help fulfil them, but it does not confer legal scope or remove physical service requirements. [^hc-e218]
 
 ## 2. Proposed division of functions
 
@@ -86,3 +86,19 @@ The central policy test is whether Swedish healthcare can realize more of the be
 Map regional and municipal cash and staffing commitments separately. Verify actual joint planning, receiving assessment and information permissions before starting dependent services; compare ordinary coordination first. The July 2026 reform is relevant context, not a local AI authorization.
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
+
+## References
+
+Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e216]: Statistics Sweden. System of Health Accounts 2024, statistical release 31 March 2026. https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/national-accounts/system-of-health-accounts-sha/pong/statistical-news/system-of-health-accounts-2024/ [Source record E216](../../evidence/SOURCES.md#e216).
+
+[^hc-e217]: Statistics Sweden. Costs by activity for regions, 2020–2024, corrected 28 April 2026. https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/pong/tabell-och-diagram/kommun--och-regionsektorn-2024/kostnader-per-verksamhetsomrade-for-regioner-20202024-korrigerad-2026-04-28/ [Source record E217](../../evidence/SOURCES.md#e217).
+
+[^hc-e218]: Socialstyrelsen. Nästa steg för en god och nära vård. https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/ [Source record E218](../../evidence/SOURCES.md#e218).
+
+[^hc-e219]: Socialstyrelsen. Prognosbaserade riktvärden för bemanning i primärvården 2040. https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/ [Source record E219](../../evidence/SOURCES.md#e219).
+
+[^hc-e220]: SKR. Svensk vård har goda resultat – och stora skillnader (November 2026). https://skr.se/pressrum/aktuellt/nyhetsarkiv/svenskvardhargodaresultatochstoraskillnader.12411.html [Source record E220](../../evidence/SOURCES.md#e220).
+
+[^hc-e221]: SKR. Aktuellt vårdgarantiläge. https://extra.skr.se/vantetiderivarden/vantetidsstatistik/aktuelltvardgarantilage.46227.html [Source record E221](../../evidence/SOURCES.md#e221).
