@@ -314,3 +314,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Prospective evaluation and outcome accountability
 
 [Evaluation ledger](implementation/deployment/outcome-accountability/README.md) · [Research protocol](research/protocols/prospective-outcome-accountability.md) · [Working note](research/working-papers/prospective-outcome-accountability.md). Frozen declared cohorts, distinct assigned and recorded-exposure groups, historical cutoffs, corrections and binary missing-outcome bounds. 24 fictional units and 62 events; no clinical effect or deployment authorization.
+
+## Audience participation and practical implementation exercises
+
+[Audience review toolkit](blueprint/editorial/audience-review/README.md) · [Public glossary](blueprint/public/GLOSSARY.md) · [Accessibility review](blueprint/public/ACCESSIBILITY_REVIEW.md) · [Professional training cards](blueprint/healthcare-professionals/TRAINING_CARDS.md) · [Policy decision cards](blueprint/policymakers/DECISION_CARDS.md). 18 fictional scenarios and 54 audience-specific prompts; actual recruitment and independent review remain pending.

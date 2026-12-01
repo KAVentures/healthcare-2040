@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "version": "2026-12-01-draft.1",
+  "notice": "Original fictional communication and implementation review scenarios. Not validated assessment items, clinical cases, treatment advice or certification.",
+  "scenarios": [
+    {
+      "id": "S01",
+      "title": "Receiving a note drafted by AI",
+      "vignette": "A clinic uses a proposed assistant to draft visit notes. The clinician finds a statement about an examination that was never performed. The patient sees the incorrect statement in their record.",
+      "domain": "Evidence and oversight",
+      "requiredConcept": "A draft can be wrong; the responsible service must verify and correct material information; an accessible correction route matters.",
+      "criticalMisunderstanding": "Assuming polished prose or a signed note proves the examination occurred; asking the patient to fix the software themselves.",
+      "questions": {
+        "public": "What would you want the clinic to do about the incorrect examination note?",
+        "professional": "Which checks, ownership and correction steps would you design before the note could affect care?",
+        "policy": "What would a procurement contract and outcome evaluation need to measure beyond documentation minutes?"
+      },
+      "discussion": "Record correction, verification burden, impact on downstream decisions, access and accountability."
+    },
+    {
+      "id": "S02",
+      "title": "A missed follow-up",
+      "vignette": "A hypothetical service sends a reminder about an abnormal test. The notification is marked delivered, but the receiving team has not confirmed assessment or follow-up.",
+      "domain": "Follow-up and responsibility",
+      "requiredConcept": "Notification, patient contact, assessment and completed appropriate action are different; responsibility persists until reconciled.",
+      "criticalMisunderstanding": "Concluding that delivery of a notification proves that care has been completed.",
+      "questions": {
+        "public": "What remains uncertain, and how should a person be able to obtain help?",
+        "professional": "How would your service track the outstanding obligation, actual receiving work, escalation and closure?",
+        "policy": "Which denominator and endpoints would prevent a reminder programme from reporting success prematurely?"
+      },
+      "discussion": "All eligible obligations, acknowledged versus completed work, unresolved cases, clinical outcomes, ordinary workload."
+    },
+    {
+      "id": "S03",
+      "title": "Technology outage",
+      "vignette": "A digital intake service becomes unavailable during an ordinary clinic day. Some people cannot use the app and others are already waiting for appointments.",
+      "domain": "Continuity and access",
+      "requiredConcept": "An appropriate alternative route and accountable recovery are needed; unresolved people remain in the denominator.",
+      "criticalMisunderstanding": "Assuming an outage cancels the clinic's responsibility or that everyone can use a digital fallback.",
+      "questions": {
+        "public": "How should a person who cannot use the app still be able to contact the service?",
+        "professional": "What happens to work already entered before the outage, and who reconciles it when the system returns?",
+        "policy": "How would you fund and evaluate fallback capacity rather than only software uptime?"
+      },
+      "discussion": "Accessibility, service capacity, unresolved-work recovery, ordinary-service access and actual delivery."
+    },
+    {
+      "id": "S04",
+      "title": "Choosing between a benchmark and a trial",
+      "vignette": "A supplier presents high scores on a medical reasoning benchmark. A different evaluation measures whether a defined clinical service improves patient outcomes.",
+      "domain": "Evidence interpretation",
+      "requiredConcept": "Benchmark results and clinical service outcomes answer different questions; exact scope, comparator and uncertainty matter.",
+      "criticalMisunderstanding": "Treating benchmark superiority as proof of better real-world outcomes or permission to expand scope.",
+      "questions": {
+        "public": "What do the two evaluations tell you, and what do they not tell you?",
+        "professional": "How would you define a task-specific evaluation and clinically meaningful comparator?",
+        "policy": "Which evidence would be required before expanding the service, and who would evaluate it?"
+      },
+      "discussion": "Task performance, actual care, harms, applicability, independent evidence and scope."
+    },
+    {
+      "id": "S05",
+      "title": "An improved average",
+      "vignette": "A fictional evaluation finds better average access among people using a new service, but no outcome information is available for some people who could not use it.",
+      "domain": "Equity and missingness",
+      "requiredConcept": "Nonusers and missing outcomes must remain visible; an average among users does not establish whole-population benefit.",
+      "criticalMisunderstanding": "Treating missing information as success or removing nonusers from the population without explanation.",
+      "questions": {
+        "public": "Why might an average among users not tell the whole story?",
+        "professional": "What population and alternative routes should be included when measuring access?",
+        "policy": "What additional population and subgroup evidence would you require before describing this programme as equitable?"
+      },
+      "discussion": "Eligible denominator, nonuse, missing outcomes, language and accessibility, meaningful access."
+    },
+    {
+      "id": "S06",
+      "title": "Referral capacity",
+      "vignette": "A proposed assistant identifies more people who may need specialist assessment. The receiving service has the same number of staffed appointments as before.",
+      "domain": "Downstream capacity",
+      "requiredConcept": "Finding more potential needs is not the same as completing appropriate care; receiving capacity and ordinary workload matter.",
+      "criticalMisunderstanding": "Counting generated referrals as completed treatment or assuming that more referrals always improve outcomes.",
+      "questions": {
+        "public": "Why might people still have difficulty getting care after the tool is introduced?",
+        "professional": "How would you assess appropriateness, actual acceptance and follow-through without changing clinical scope?",
+        "policy": "Which alternative investments and balancing outcomes should be compared with the detection tool?"
+      },
+      "discussion": "Existing referral quality, actual receiving capacity, appropriate outcomes, queues, displacement and costs."
+    },
+    {
+      "id": "S07",
+      "title": "Model replacement",
+      "vignette": "A healthcare organization switches a component of a previously evaluated workflow to a newer model; its name and interface remain familiar.",
+      "domain": "Change control",
+      "requiredConcept": "The evaluated configuration matters; relevant changes require assessment and fallback; authorization is not inherited automatically.",
+      "criticalMisunderstanding": "Assuming a model upgrade is safe because it is newer or has the same interface.",
+      "questions": {
+        "public": "Why should the organization check the change rather than just tell you the model is newer?",
+        "professional": "What configuration, scope and regression evidence would you need before using the changed workflow?",
+        "policy": "How would procurement require portability, change notification, appropriate review and continuity?"
+      },
+      "discussion": "Version identity, integration changes, evaluation scope, monitoring, recovery and accountability."
+    },
+    {
+      "id": "S08",
+      "title": "The time-saving claim",
+      "vignette": "A clinic reports fewer minutes spent drafting notes. Nurses report more follow-up calls and patients report new administrative steps.",
+      "domain": "Economics and workload",
+      "requiredConcept": "Time saved in one task is distinct from net work, costs, wellbeing and meaningful patient outcomes.",
+      "criticalMisunderstanding": "Concluding that fewer drafting minutes establish net savings or justify a staffing reduction.",
+      "questions": {
+        "public": "Who else might be doing extra work, and what would make the change worthwhile?",
+        "professional": "How would you measure work shifted across roles and avoid confusing released time with reduced staffing?",
+        "policy": "What separate financial, operational and distributional measures should a funding decision require?"
+      },
+      "discussion": "Role-level effort, patient burden, rework, appropriate completed care, cash versus resource savings."
+    },
+    {
+      "id": "S09",
+      "title": "Shared capacity",
+      "vignette": "A service reserves slots at another clinic during an interruption. Some appointments cannot proceed because receiving resources and authorization change.",
+      "domain": "Cross-site care",
+      "requiredConcept": "A reservation is not completed service; actual resource availability, permission, ownership and return pathways matter.",
+      "criticalMisunderstanding": "Assuming a booked slot proves care has happened or that a transfer removes responsibility.",
+      "questions": {
+        "public": "What should happen if the receiving clinic cannot provide the arranged care?",
+        "professional": "How should the source and receiver reconcile unfinished work and changed permissions?",
+        "policy": "How would you compare local incremental capacity with cross-site commitments while protecting ordinary care?"
+      },
+      "discussion": "Whole-cohort custody, canceled plans, actual service, source and receiver ordinary workload, shared dependencies."
+    },
+    {
+      "id": "S10",
+      "title": "Future autonomy",
+      "vignette": "A very capable hypothetical system answers complex questions correctly in a controlled evaluation. Its intended clinical use has not yet been authorized locally.",
+      "domain": "Capability and authority",
+      "requiredConcept": "Competence evidence, actual authorization, service resources and accountability are distinct; proposals can change when independently justified.",
+      "criticalMisunderstanding": "Interpreting the project's future vision as present legal permission to automate patient care.",
+      "questions": {
+        "public": "What is the difference between a promising tool and a service allowed to act on your care?",
+        "professional": "What would a defined action contract and independent local decision need to establish?",
+        "policy": "How would you evaluate alternative oversight arrangements and lawful reform without automatically approving a model?"
+      },
+      "discussion": "Exact scope, evidence, actual authority, patient access, independent review and accountability."
+    },
+    {
+      "id": "S11",
+      "title": "Apparent equality in harms",
+      "vignette": "In a fictional comparison, recorded adverse outcomes are equal in two services, but some eligible people in both groups have no verified outcome.",
+      "domain": "Uncertainty",
+      "requiredConcept": "Equal observed rates do not establish equal underlying risk; missingness, precision and outcome ascertainment matter.",
+      "criticalMisunderstanding": "Concluding that no observed difference proves equal safety.",
+      "questions": {
+        "public": "Why might equal recorded results still leave uncertainty?",
+        "professional": "How would you report mature, known and unresolved outcomes and investigate ascertainment?",
+        "policy": "What clinical and statistical evidence, including missingness, is needed before a safety conclusion?"
+      },
+      "discussion": "Separate endpoint maturity, outcome coverage, uncertainty, balancing outcomes, independent appraisal."
+    },
+    {
+      "id": "S12",
+      "title": "A patient wants a different route",
+      "vignette": "A proposed service uses AI for intake. A person asks for another route because they cannot communicate comfortably through the tool.",
+      "domain": "Choice and communication",
+      "requiredConcept": "Accessible alternatives, respectful communication and appropriate care should be designed; exact rights and obligations depend on the setting.",
+      "criticalMisunderstanding": "Assuming every jurisdiction guarantees an identical legal process or that declining digital intake ends access.",
+      "questions": {
+        "public": "What should the service explain and what alternative would you want available?",
+        "professional": "How would you document preference, accessibility needs and actual completion of the alternative route?",
+        "policy": "How would you evaluate accessible alternatives including their actual availability, cost and patient experience?"
+      },
+      "discussion": "Nonuse, route availability, language and accessibility, service experience, locally verified obligations."
+    },
+    {
+      "id": "S13",
+      "title": "Updating a research conclusion",
+      "vignette": "A report used in a blueprint is corrected after publication. An earlier recommendation referred to that report and the public edition simplified the finding.",
+      "domain": "Correction and evidence provenance",
+      "requiredConcept": "A material correction requires checking affected claims, recommendations and all audience versions; independent review and version history matter.",
+      "criticalMisunderstanding": "Assuming replacing a link silently fixes all downstream conclusions.",
+      "questions": {
+        "public": "How would you want a reader to learn that an earlier statement changed?",
+        "professional": "Which source and decision versions would you reconcile before relying on the recommendation?",
+        "policy": "How would an editorial owner assess materiality and transparently update policy advice?"
+      },
+      "discussion": "Source identity, dependency links, exact affected text, review decisions, dated corrections."
+    },
+    {
+      "id": "S14",
+      "title": "Two different budgets",
+      "vignette": "A regional provider pays for a proposed improvement while a different institution may receive some financial benefit. The consolidated projection looks favorable but the provider lacks funds for implementation.",
+      "domain": "Financing and incentives",
+      "requiredConcept": "Aggregate value and local affordability differ; transfers change who pays, not underlying consolidated resource costs.",
+      "criticalMisunderstanding": "Calling all budget redistribution a saving or assuming a favorable projection is available cash.",
+      "questions": {
+        "public": "Why might a useful service not be funded even if someone estimates overall savings?",
+        "professional": "What extra work and costs should your organization record instead of relying on the consolidated figure?",
+        "policy": "How would you compare payment arrangements, complete costs and funded obligations without imposing an unverified local budget?"
+      },
+      "discussion": "Cash timing, actor-specific costs, resources, benefits, actual funding authority and access."
+    },
+    {
+      "id": "S15",
+      "title": "Different local context",
+      "vignette": "A promising service was evaluated in a well-resourced setting. Another setting has different languages, connectivity, clinical staffing and referral options.",
+      "domain": "Transportability",
+      "requiredConcept": "A study can inform a local question but not prove equal outcomes in a new setting; adaptation and local evaluation matter.",
+      "criticalMisunderstanding": "Assuming either universal effectiveness or universal ineffectiveness solely from the country label.",
+      "questions": {
+        "public": "What might need to change so the service is useful and understandable locally?",
+        "professional": "What evidence and local failure cases would you evaluate before relying on the service?",
+        "policy": "Which context differences and conventional alternatives would guide a funded pilot?"
+      },
+      "discussion": "Language, connectivity, scope, physical resources, comparator, local populations and patient outcomes."
+    },
+    {
+      "id": "S16",
+      "title": "Learning with an assistant",
+      "vignette": "A trainee completes many practice cases with a capable assistant, but has not yet demonstrated independent performance or practical skills required for the proposed role.",
+      "domain": "Education and retention",
+      "requiredConcept": "Assisted performance and retained or practical competence are different; requirements depend on the role and evidence.",
+      "criticalMisunderstanding": "Interpreting assistant-supported answers as proof of independent competence or denying all value of assisted learning.",
+      "questions": {
+        "public": "Why might education include both practice with tools and other assessments?",
+        "professional": "How would you separate assisted learning, unassisted retention, transfer and practical skill assessment?",
+        "policy": "Which outcomes and independent evidence would justify revising training requirements?"
+      },
+      "discussion": "Role-based competence, retained skills, actual practical exposure, assessment and patient safety."
+    },
+    {
+      "id": "S17",
+      "title": "Preventive outreach",
+      "vignette": "A proposed service contacts people about preventive care. More messages are sent, but some people decline and local appointments are limited.",
+      "domain": "Prevention and patient choice",
+      "requiredConcept": "Contact is not care; meaningful prevention outcomes, consent or choice where applicable, actual service and nonusers matter.",
+      "criticalMisunderstanding": "Counting messages as completed prevention or treating refusal as failure to be overridden.",
+      "questions": {
+        "public": "What should the service do if someone does not want digital contact or cannot obtain an appointment?",
+        "professional": "How would you evaluate appropriate eligibility, informed choice, follow-through and actual receiving capacity?",
+        "policy": "How would you compare strengthened conventional outreach with the candidate and protect nonusers?"
+      },
+      "discussion": "Eligible cohort, contact, choice, actual care, harms, meaningful prevention outcomes and cost."
+    },
+    {
+      "id": "S18",
+      "title": "National rollout milestone",
+      "vignette": "A national plan sets a target year for expansion. One local service has not established its fallback and another lacks evidence for its intended population.",
+      "domain": "Milestones and readiness",
+      "requiredConcept": "A calendar milestone does not authorize rollout; readiness, local evidence, actual resources and safe alternatives matter.",
+      "criticalMisunderstanding": "Treating a target date or completed installation as proof of readiness.",
+      "questions": {
+        "public": "Why might a service be introduced at different times in different places?",
+        "professional": "What local evidence and recovery arrangements would need to be established first?",
+        "policy": "How would you set accountable milestones and reallocate funds when a gate is not met?"
+      },
+      "discussion": "Conditional milestones, local readiness, evidence, recurring resources, fallback, patient outcomes."
+    }
+  ]
+}

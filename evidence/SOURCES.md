@@ -2338,3 +2338,20 @@ Indexed publisher record retrieved 2026-12-01; direct PubMed opening did not exp
 Hersch D, Klemenhagen K, Adam P. Measuring continuity in primary care: how it is done and why it matters. Fam Pract. 2024;41(1):60–64. https://doi.org/10.1093/fampra/cmad122 ; https://pubmed.ncbi.nlm.nih.gov/38160391/
 
 Primary PubMed abstract retrieved 2026-12-01. Discusses differences among continuity measures by data source, visit patterns, perspective and intended use; no universally suitable formula. Methodological orientation, not a causal effect estimate. Independent appraisal pending.
+
+### Audience participation and accessibility methods — 2026-12-01
+
+## E460
+Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+
+Official indexed guidance inspected 2026-12-01; method guidance for checking communication through explanation in the person's own words. Not an empirical validation of Healthcare 2040 materials.
+
+## E461
+Centers for Disease Control and Prevention. Clear Communication Index User Guide. https://www.cdc.gov/ccindex/tool/
+
+Official indexed guidance inspected 2026-12-01. Public communication assessment framework; not a reading-grade guarantee or validation of a translated document. Underlying PDF not appraised.
+
+## E462
+World Wide Web Consortium. Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation, 12 December 2024. https://www.w3.org/TR/2024/REC-WCAG22-20241212/ ; https://www.w3.org/TR/WCAG22/
+
+Official indexed standard and WAI overview inspected 2026-12-01. Versioned technical accessibility reference; no conformance audit of project outputs or legal applicability assessment.

@@ -17,3 +17,7 @@ Status: working draft. No final publication or independent review completed.
 | Distribution | Accessible export, stable links and editorial approval | Pending |
 
 Before a candidate is promoted, resolve material blockers, document noncritical limitations and preserve negative findings. A passing generator does not validate scientific claims or authorize clinical deployment. The owner must explicitly approve the release and publish the exact revision and unresolved limitations.
+
+## Audience review preparation
+
+The [audience review toolkit](audience-review/README.md) provides 18 fictional cases, 54 audience-specific prompts, a facilitator protocol, coded observation ledger and accessibility review. The preparation gate has a tangible draft artifact; actual participation, accessibility testing, independent scientific review and accountable release approval remain pending. A fixture result is not reader feedback.
