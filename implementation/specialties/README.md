@@ -27,4 +27,10 @@ No row ranks a profession or implies current authority. Model evaluation should 
 
 ## Decision-oriented companion
 
-See the [specialty decision playbook](DECISION_PLAYBOOK.md) and [endpoint evidence update](../../research/evidence-reviews/2026-specialty-endpoints-update.md), including C116–C117. These distinguish detection, symptoms, professional burden and clinical outcomes. No new clinical permissions are implied.
+See the [specialty decision playbook](DECISION_PLAYBOOK.md) and [endpoint evidence update](../../research/evidence-reviews/2026-specialty-endpoints-update.md), including C116–C117. These distinguish detection, symptoms, professional burden and clinical outcomes. No new clinical permissions are implied. [^hc-e292]
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e292]: Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/ [Source record E292](../../evidence/SOURCES.md#e292).
