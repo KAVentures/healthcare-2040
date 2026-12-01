@@ -48,3 +48,7 @@ The [end-state programme](end-state/README.md) works backwards from the conditio
 ## National implementation companion — 0.3-draft
 
 The [six-decision policy agenda](../blueprint/policymakers/POLICY_AGENDA.md) and [national/regional implementation playbook](national-programme/README.md) specify accountable workstreams, first-100-days deliverables, portfolio and budget decisions, and annual outcome reporting. The [country decision cards](../systems/NATIONAL_DECISION_CARDS.md) are provisional research starting points. All clinical scope remains readiness- and authority-gated.
+
+## Resource-constrained preparation
+
+Use the [first-100-days planning prototype](first-100-days/README.md) and [local worksheet](first-100-days/WORKSHEET.md) to separate dependencies, role availability, period budgets, preparation dates and actual substantive approval. Eighteen fictional packages model preparation only. A finished schedule is not readiness, and a delayed schedule need not be infeasible under another policy.
