@@ -92,3 +92,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Operational recovery after withdrawal and shared fallback capacity](operational-recovery-frontier.md)
 
 - [Working note — Mutual aid, conserved custody and the recipient's opportunity cost](mutual-aid-accountability.md)
+
+- [Working note — Planned capacity, nonanticipation and receiving-service preservation](reservation-capacity-frontier.md)
