@@ -21,7 +21,7 @@ For every geography, record population and date, service coverage, financing/pay
 
 State the mechanism and effect modifiers, compare the source and target settings, and check whether comparable populations/outcomes and overlapping support exist. Use causal diagrams and weighting/standardization only when assumptions and appropriate data support them. Otherwise use scenario analysis and local evaluation. Do not copy percentage gains across systems without justification.
 
-Official starting points (to be extracted and independently verified in country issues): [Swedish Socialstyrelsen](https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/), [NHS England ambient scribing](https://digital.nhs.uk/services/ambient-scribing), [US health IT HTI-1](https://healthit.gov/regulations/hti-rules/hti-1-final-rule/), [German digitalisation strategy](https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components), [Singapore MOH emerging issues](https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/), [Japan Digital Agency](https://www.digital.go.jp/en/policies/health), [India SAHI/BODH announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1).
+Official starting points (to be extracted and independently verified in country issues): [Swedish Socialstyrelsen](https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/), [NHS England ambient scribing](https://digital.nhs.uk/services/ambient-scribing), [US health IT HTI-1](https://healthit.gov/regulations/hti-rules/hti-1-final-rule/), [German digitalisation strategy](https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components), [Singapore MOH emerging issues](https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/), [Japan Digital Agency](https://www.digital.go.jp/en/policies/health), [India SAHI/BODH announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1). [^hc-local-001][^hc-local-002][^hc-local-003][^hc-local-004][^hc-local-005][^hc-local-006][^hc-local-007]
 
 ## Initial jurisdiction roadmaps (2026-11-29)
 
@@ -48,3 +48,21 @@ All profiles are provisional contextual research roadmaps, not completed country
 ## Expanded international implementation programmes
 
 [Comparative eight-context matrix](COMPARATIVE_IMPLEMENTATION_2040.md) · [Germany](germany/IMPLEMENTATION_2040.md) · [Singapore](singapore/IMPLEMENTATION_2040.md) · [Japan](japan/IMPLEMENTATION_2040.md) · [India](india/IMPLEMENTATION_2040.md) · [Resource-constrained settings](resource-constrained/IMPLEMENTATION_2040.md). These are independent working proposals; local legal, financing and clinical appraisal remains pending.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-local-001]: Existing supplemental source locator: <https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/>. Bibliographic identity and claim support require review; not a new independent study.
+
+[^hc-local-002]: Existing supplemental source locator: <https://digital.nhs.uk/services/ambient-scribing>. Bibliographic identity and claim support require review; not a new independent study.
+
+[^hc-local-003]: Existing supplemental source locator: <https://healthit.gov/regulations/hti-rules/hti-1-final-rule/>. Bibliographic identity and claim support require review; not a new independent study.
+
+[^hc-local-004]: Existing supplemental source locator: <https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components>. Bibliographic identity and claim support require review; not a new independent study.
+
+[^hc-local-005]: Existing supplemental source locator: <https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/>. Bibliographic identity and claim support require review; not a new independent study.
+
+[^hc-local-006]: Existing supplemental source locator: <https://www.digital.go.jp/en/policies/health>. Bibliographic identity and claim support require review; not a new independent study.
+
+[^hc-local-007]: Existing supplemental source locator: <https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1>. Bibliographic identity and claim support require review; not a new independent study.
