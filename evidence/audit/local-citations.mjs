@@ -4,7 +4,7 @@ export function ids(s){const out=new Set();for(const m of s.matchAll(/\b([EC])(\
 
 export function urls(s){return [...new Set([...s.matchAll(/https?:\/\/[^\s<>\])]+/g)].map(m=>m[0].replace(/[.,;:]+$/,"")))];}
 
-export function annotate(path,body,registry,claims,manual={}){
+export function annotate(path,body,registry,claims,manual={},supplemental={}){
  const marker="\n<!-- local-citations:begin -->";if(body.includes(marker))throw Error("already annotated "+path);
  const depth=path.split("/").length-1,root="../".repeat(depth),notes=new Map(),unresolved=[],candidates=[];let fenced=false,anchors=0;
  const lookup=new Map();for(const [id,title] of registry)for(const u of urls(title)){if(!lookup.has(u))lookup.set(u,[]);lookup.get(u).push(id);}
@@ -14,8 +14,8 @@ export function annotate(path,body,registry,claims,manual={}){
  const found=new Set(),refs=ids(line),extra=manual[i+1]||[];
  for(const id of [...refs,...extra]){if(id.startsWith("C")){const c=claims.get(id);if(!c){unresolved.push({line:i+1,id});continue;}for(const e of c.sources||[])found.add(e);}else if(id.startsWith("E"))found.add(id);}
  for(const e of [...found])if(!registry.has(e)){unresolved.push({line:i+1,id:e});found.delete(e);}
- for(const u of urls(line)){if(u.includes("github.com/KAVentures/healthcare-2040"))continue;const match=lookup.get(u);if(match){if(!match.some(x=>found.has(x)))found.add(match[0]);}else{const k=keyFor(u);notes.set(k,"Existing external locator: "+u+". Bibliographic identity and claim support require review.");found.add(k);}}
- for(const v of extra)if(v.startsWith("http")){const match=lookup.get(v);if(match){found.add(match[0]);}else{const k=keyFor(v);notes.set(k,"Source record: "+v+". See the dated citation audit for retrieval status.");found.add(k);}}
+ for(const u of urls(line)){if(u.includes("github.com/KAVentures/healthcare-2040"))continue;const match=lookup.get(u);if(match){if(!match.some(x=>found.has(x)))found.add(match[0]);}else{const k=keyFor(u);notes.set(k,supplemental[u]?supplemental[u].title+" "+u+" "+supplemental[u].status+".":"Existing external locator: "+u+". Bibliographic identity and claim support require review.");found.add(k);}}
+ for(const v of extra)if(v.startsWith("http")){const match=lookup.get(v);if(match){found.add(match[0]);}else{const k=keyFor(v);notes.set(k,supplemental[v]?supplemental[v].title+" "+v+" "+supplemental[v].status+".":"Source record: "+v+". See the dated citation audit for retrieval status.");found.add(k);}}
  if(!found.size){if(line.length>80&&!line.startsWith("|")&&/\b(randomi[sz]ed|systematic review|meta-analysis|trial reported|study (?:found|reported|showed)|studies (?:found|reported|showed)|billion|million|published (?:in|study)|WHO reports|OECD reports)\b/i.test(line)&&!/\b(synthetic|fictional|invented|hypothetical|illustrative|proposed)\b/i.test(line))candidates.push({line:i+1,excerpt:line.slice(0,240)});return line;}
  for(const e of found)if(registry.has(e))notes.set(e,registry.get(e)+" [Registry record]("+root+"evidence/SOURCES.md#"+e.toLowerCase()+").");
  const f=[...found].map(e=>"[^hc-"+e.toLowerCase()+"]").join("");anchors+=found.size;

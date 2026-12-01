@@ -1,20 +1,31 @@
 {
   "blueprint/policymakers/BOOK.md": {
     "414": [
-      "https://pubmed.ncbi.nlm.nih.gov/37815566/"
+      "https://pubmed.ncbi.nlm.nih.gov/37815566/",
+      "https://pubmed.ncbi.nlm.nih.gov/39476237/"
     ],
     "446": [
-      "C140"
+      "C140",
+      "https://pubmed.ncbi.nlm.nih.gov/38246194/",
+      "https://pubmed.ncbi.nlm.nih.gov/40373211/"
     ],
     "462": [
       "https://pubmed.ncbi.nlm.nih.gov/24866862/",
       "https://pubmed.ncbi.nlm.nih.gov/40720610/",
-      "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+      "https://pubmed.ncbi.nlm.nih.gov/40188830/",
+      "https://pubmed.ncbi.nlm.nih.gov/37118425/"
+    ],
+    "468": [
+      "https://pubmed.ncbi.nlm.nih.gov/36739136/",
+      "https://pubmed.ncbi.nlm.nih.gov/39096924/",
+      "https://pubmed.ncbi.nlm.nih.gov/26342236/"
     ],
     "474": [
       "https://pubmed.ncbi.nlm.nih.gov/35569079/",
       "https://pubmed.ncbi.nlm.nih.gov/29067426/",
-      "https://pubmed.ncbi.nlm.nih.gov/40455621/"
+      "https://pubmed.ncbi.nlm.nih.gov/40455621/",
+      "https://pubmed.ncbi.nlm.nih.gov/35080901/",
+      "https://pubmed.ncbi.nlm.nih.gov/40632876/"
     ],
     "488": [
       "E360",
@@ -23,7 +34,8 @@
   },
   "blueprint/healthcare-professionals/BOOK.md": {
     "298": [
-      "https://pubmed.ncbi.nlm.nih.gov/37815566/"
+      "https://pubmed.ncbi.nlm.nih.gov/37815566/",
+      "https://pubmed.ncbi.nlm.nih.gov/39476237/"
     ],
     "328": [
       "C140"
@@ -44,7 +56,8 @@
     ],
     "258": [
       "E328",
-      "E330"
+      "E330",
+      "https://pubmed.ncbi.nlm.nih.gov/38032642/"
     ],
     "266": [
       "E335",
@@ -57,7 +70,9 @@
       "E341"
     ],
     "298": [
-      "C140"
+      "C140",
+      "https://pubmed.ncbi.nlm.nih.gov/38246194/",
+      "https://pubmed.ncbi.nlm.nih.gov/40373211/"
     ],
     "304": [
       "E354",

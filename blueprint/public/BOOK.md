@@ -295,7 +295,7 @@ Future rules may evolve as technology and evidence improve. Changes should be ev
 
 ## Could AI help create better treatments?
 
-AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable.[^hc-e311]
+AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable.[^hc-e311][^hc-url-1][^hc-url-2]
 
 To help a patient, a promising idea still needs careful testing, appropriate approval, reliable manufacture and a healthcare service that can deliver it. A more affordable research process does not automatically make treatment affordable. Patients should receive understandable information, appropriate care and a chance to participate in research where suitable and voluntary. The goal is more meaningful health improvement, not simply more experimental treatments.
 
@@ -397,6 +397,10 @@ References recovered from explicit source/claim identifiers, existing external l
 [^hc-e007]: Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000 [Registry record](../../evidence/SOURCES.md#e007).
 
 [^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
+
+[^hc-url-1]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study (2024). https://pubmed.ncbi.nlm.nih.gov/38246194/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-2]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease (2025). https://pubmed.ncbi.nlm.nih.gov/40373211/ primary indexed record located 1 December 2026; no independent appraisal.
 
 [^hc-e311]: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/ [Registry record](../../evidence/SOURCES.md#e311).
 

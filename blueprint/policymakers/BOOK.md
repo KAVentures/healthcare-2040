@@ -411,7 +411,7 @@ An apparent regional surplus can coexist with inaccessible care for a specific c
 
 ## Closing the longitudinal follow-up gap
 
-An increasingly capable intelligence layer could help services identify outstanding work, prepare context and make it easier for a responsible team to act. A conventional randomized study of 11,980 people with overdue abnormal screening results reported adjusted 120-day follow-up of 22.9% in usual care, 22.7% with reminders alone, and about 31% with outreach-containing interventions. A separate quality-improvement collaborative did not demonstrate improvement. These supplemental sources are linked in the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md), pending canonical extraction and independent review. They do not establish an AI effect.[^hc-url-3]
+An increasingly capable intelligence layer could help services identify outstanding work, prepare context and make it easier for a responsible team to act. A conventional randomized study of 11,980 people with overdue abnormal screening results reported adjusted 120-day follow-up of 22.9% in usual care, 22.7% with reminders alone, and about 31% with outreach-containing interventions. A separate quality-improvement collaborative did not demonstrate improvement. These supplemental sources are linked in the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md), pending canonical extraction and independent review. They do not establish an AI effect.[^hc-url-3][^hc-url-4]
 
 A better institution should distinguish the person roster, established eligible obligations, contact, actual completion, uncertainty and patient choice. Evaluate missed opportunities using independent reference sampling of both flagged and unflagged records, not merely the accuracy of generated reminders. Measure meaningful health outcomes, actual receiving services and access including nonusers. Relational, informational and management continuity are distinct. The [methodological working note](../../research/working-papers/027-panel-denominators.md) illustrates the limits of incomplete denominators and flag-only review.
 
@@ -443,7 +443,7 @@ The [clinical responsibility programme](../../implementation/responsibility-2040
 
 ## Accelerate therapeutic discovery and actual translation
 
-Medical intelligence may change scientific work as well as care delivery. Computational systems can make it easier to investigate promising hypotheses, organize evidence and prioritize candidates. The 2025 randomized early-phase rentosertib trial is evidence of an AI-discovered candidate reaching clinical investigation, not proof of a generally accelerated or successful pipeline. Individualized cancer immunotherapy and a reported patient-specific experimental rare-disease therapy illustrate the possibility of more personalized intervention. These are configuration-specific precedents with important remaining uncertainties. The [supplemental evidence note](../../research/evidence-reviews/2026-therapeutic-innovation.md) preserves distinctions among studies, same-cohort follow-up and regulatory guidance; it awaits canonical extraction and independent appraisal.[^hc-e311]
+Medical intelligence may change scientific work as well as care delivery. Computational systems can make it easier to investigate promising hypotheses, organize evidence and prioritize candidates. The 2025 randomized early-phase rentosertib trial is evidence of an AI-discovered candidate reaching clinical investigation, not proof of a generally accelerated or successful pipeline. Individualized cancer immunotherapy and a reported patient-specific experimental rare-disease therapy illustrate the possibility of more personalized intervention. These are configuration-specific precedents with important remaining uncertainties. The [supplemental evidence note](../../research/evidence-reviews/2026-therapeutic-innovation.md) preserves distinctions among studies, same-cohort follow-up and regulatory guidance; it awaits canonical extraction and independent appraisal.[^hc-e311][^hc-url-5][^hc-url-6]
 
 Build shared research and validation infrastructure alongside capable discovery tools. Actual trial networks, independent evidence, regulatory review, manufacturing, affordability, diagnostic services and longitudinal patient care remain important. If computational discovery produces many more candidates but receiving stages cannot process them, an institution can accumulate unfinished research rather than deliver more effective treatments. A lower discovery cost need not reduce final prices. The [therapeutic innovation programme](../../implementation/therapeutics-2040/README.md) proposes comparative investment decisions across this complete pathway.
 
@@ -459,19 +459,19 @@ Invest in actual human support, clinical assessment, appropriate receiving servi
 
 The long-term objective is not merely survival but opportunities to live well, including for people with chronic illness or disability. WHO's healthy-ageing framework emphasizes function and supportive environments. A capable intelligence infrastructure may improve access to established prevention, rehabilitation and longitudinal care while supporting independently evaluated research into ageing mechanisms. These are distinct tracks; speculative breakthroughs must not displace appropriate established care.
 
-In the LIFE randomized trial, structured physical activity reduced the studied major mobility disability endpoint compared with health education (30.1% versus 35.5%, HR 0.82, 95% CI 0.69–0.98). US POINTER studied a cognitive composite under two lifestyle arrangements; CALERIE assessed biological-age measures in a post-hoc analysis, and PEARL studied experimental geroscience over 48 weeks. None establishes a general AI effect or human lifespan extension. The [supplemental evidence note](../../research/evidence-reviews/2026-healthy-lifespan.md) awaits independent appraisal and canonical extraction.[^hc-url-4][^hc-url-5][^hc-url-6]
+In the LIFE randomized trial, structured physical activity reduced the studied major mobility disability endpoint compared with health education (30.1% versus 35.5%, HR 0.82, 95% CI 0.69–0.98). US POINTER studied a cognitive composite under two lifestyle arrangements; CALERIE assessed biological-age measures in a post-hoc analysis, and PEARL studied experimental geroscience over 48 weeks. None establishes a general AI effect or human lifespan extension. The [supplemental evidence note](../../research/evidence-reviews/2026-healthy-lifespan.md) awaits independent appraisal and canonical extraction.[^hc-url-7][^hc-url-8][^hc-url-9][^hc-url-10]
 
 Invest in accessible physical and social services alongside increasingly capable scientific tools. Measure survival, function, wellbeing, participation, harms, actual support and costs. The [healthy-lifespan programme](../../implementation/healthy-lifespan-2040/README.md) and [working note](../../research/working-papers/034-healthy-lifespan.md) distinguish survival gains from functional improvements and demonstrate how missing observations can obscure whole-cohort outcomes. Their fictional simulations do not predict national spending or years of life gained. A greater need for support is not evidence that extending life is undesirable.
 
 ## Precision medicine and multimodal diagnostics
 
-Increasingly capable medical intelligence may help integrate relevant clinical histories, examination findings, images, measurements and genomic information. The objective is better appropriate decisions and patient outcomes, not simply more tests. Conventional precision-medicine evidence provides important comparisons: PREPARE reported fewer clinically relevant adverse drug reactions under its genotype-guided prescribing strategy; CUPISCO reported improved progression-free survival in a defined cancer population, while SHIVA did not establish improvement in its different molecularly guided strategy. These are not AI trials or universal treatment recommendations. The [evidence note](../../research/evidence-reviews/2026-precision-diagnostics.md) also distinguishes real imaging and pathology workflows from simulated multimodal reasoning.
+Increasingly capable medical intelligence may help integrate relevant clinical histories, examination findings, images, measurements and genomic information. The objective is better appropriate decisions and patient outcomes, not simply more tests. Conventional precision-medicine evidence provides important comparisons: PREPARE reported fewer clinically relevant adverse drug reactions under its genotype-guided prescribing strategy; CUPISCO reported improved progression-free survival in a defined cancer population, while SHIVA did not establish improvement in its different molecularly guided strategy. These are not AI trials or universal treatment recommendations. The [evidence note](../../research/evidence-reviews/2026-precision-diagnostics.md) also distinguishes real imaging and pathology workflows from simulated multimodal reasoning.[^hc-url-11][^hc-url-12][^hc-url-13]
 
 The [precision programme](../../implementation/precision-medicine-2040/README.md) emphasizes reliable acquisition, source identity, missingness, interpretation, actual receiving services and patient outcomes. The [working note](../../research/working-papers/035-diagnostic-information.md) shows why the same net accuracy improvement can conceal different rates of corrected and newly incorrect cases, and why additional information may shift work downstream. These are synthetic illustrations, not clinical forecasts. Evaluate the entire eligible cohort against strong ordinary and simpler alternatives. Protect patient choice, sensitive genomic information and actual physical care.
 
 ## Physical care, surgical robotics and intelligent assistance
 
-The next frontier of medical intelligence includes physical work, but text reasoning and safe physical execution are distinct. Robot-assisted surgery already has procedure-specific randomized evidence. iROC reported more days alive and outside hospital after its studied cystectomy arrangement; ROLARR did not establish superiority for conversion to open surgery; REAL reported a favorable three-year recurrence outcome in a different rectal cancer population. Experimental STAR and SRT-H research remains preclinical or ex vivo. See the [supplemental evidence note](../../research/evidence-reviews/2026-physical-care-robotics.md). These studies cannot establish unrestricted autonomous human surgery.[^hc-url-7][^hc-url-8][^hc-url-9]
+The next frontier of medical intelligence includes physical work, but text reasoning and safe physical execution are distinct. Robot-assisted surgery already has procedure-specific randomized evidence. iROC reported more days alive and outside hospital after its studied cystectomy arrangement; ROLARR did not establish superiority for conversion to open surgery; REAL reported a favorable three-year recurrence outcome in a different rectal cancer population. Experimental STAR and SRT-H research remains preclinical or ex vivo. See the [supplemental evidence note](../../research/evidence-reviews/2026-physical-care-robotics.md). These studies cannot establish unrestricted autonomous human surgery.[^hc-url-14][^hc-url-15][^hc-url-16][^hc-url-17][^hc-url-18]
 
 The [physical-care programme](../../implementation/physical-care-2040/README.md) distinguishes surgeon control, bounded assistance, physical resources, team competence, interruption and appropriate recovery. The [working note](../../research/working-papers/036-physical-care-capacity.md) illustrates simultaneous room, staff, device and receiving constraints and common-dependency limitations. More devices alone may not improve actual completed care. Invest in meaningful clinical evidence and complete services, compare stronger ordinary alternatives, and preserve patient choice. No clinical deployment or authorization follows from a synthetic model.
 
@@ -552,7 +552,7 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e191]: Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770 [Registry record](../../evidence/SOURCES.md#e191).
 
-[^hc-url-1]: Existing external locator: https://pubmed.ncbi.nlm.nih.gov/39466245/. Bibliographic identity and claim support require review.
+[^hc-url-1]: Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://pubmed.ncbi.nlm.nih.gov/39466245/ primary indexed record located 1 December 2026; no independent appraisal.
 
 [^hc-e089]: Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial (2026). https://doi.org/10.1038/s44360-025-00007-8 [Registry record](../../evidence/SOURCES.md#e089).
 
@@ -566,7 +566,7 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e215]: Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7 [Registry record](../../evidence/SOURCES.md#e215).
 
-[^hc-url-2]: Existing external locator: https://pubmed.ncbi.nlm.nih.gov/42362867/. Bibliographic identity and claim support require review.
+[^hc-url-2]: Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://pubmed.ncbi.nlm.nih.gov/42362867/ existing registry locator; not reopened in this session.
 
 [^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Registry record](../../evidence/SOURCES.md#e006).
 
@@ -740,7 +740,9 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
 
-[^hc-url-3]: Source record: https://pubmed.ncbi.nlm.nih.gov/37815566/. See the dated citation audit for retrieval status.
+[^hc-url-3]: A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA (2023). https://pubmed.ncbi.nlm.nih.gov/37815566/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-4]: A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial (2024). https://pubmed.ncbi.nlm.nih.gov/39476237/ primary indexed record located 1 December 2026; no independent appraisal.
 
 [^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
 
@@ -766,6 +768,10 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e351]: Adoption of an Electronic Decision Support Tool for Capacity Building of Community Health Workers: Mixed Methods Study. https://pubmed.ncbi.nlm.nih.gov/41499769/ [Registry record](../../evidence/SOURCES.md#e351).
 
+[^hc-url-5]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study (2024). https://pubmed.ncbi.nlm.nih.gov/38246194/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-6]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease (2025). https://pubmed.ncbi.nlm.nih.gov/40373211/ primary indexed record located 1 December 2026; no independent appraisal.
+
 [^hc-e354]: Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/ [Registry record](../../evidence/SOURCES.md#e354).
 
 [^hc-e355]: Karyotaki et al. Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021). https://pubmed.ncbi.nlm.nih.gov/33471111/ [Registry record](../../evidence/SOURCES.md#e355).
@@ -776,17 +782,29 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e358]: Randomized controlled trials evaluating generative artificial intelligence-enabled mental health interventions among samples with clinically significant baseline symptoms: a systematic review and narrative synthesis (2026). https://pubmed.ncbi.nlm.nih.gov/43067149/ [Registry record](../../evidence/SOURCES.md#e358).
 
-[^hc-url-4]: Source record: https://pubmed.ncbi.nlm.nih.gov/24866862/. See the dated citation audit for retrieval status.
+[^hc-url-7]: Effect of structured physical activity on prevention of major mobility disability in older adults: the LIFE study randomized clinical trial. JAMA (2014). https://pubmed.ncbi.nlm.nih.gov/24866862/ primary indexed record located 1 December 2026; no independent appraisal.
 
-[^hc-url-5]: Source record: https://pubmed.ncbi.nlm.nih.gov/40720610/. See the dated citation audit for retrieval status.
+[^hc-url-8]: Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial. JAMA (2025). https://pubmed.ncbi.nlm.nih.gov/40720610/ primary indexed record located 1 December 2026; no independent appraisal.
 
-[^hc-url-6]: Source record: https://pubmed.ncbi.nlm.nih.gov/40188830/. See the dated citation audit for retrieval status.
+[^hc-url-9]: Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial results (2025). https://pubmed.ncbi.nlm.nih.gov/40188830/ primary indexed record located 1 December 2026; no independent appraisal.
 
-[^hc-url-7]: Source record: https://pubmed.ncbi.nlm.nih.gov/35569079/. See the dated citation audit for retrieval status.
+[^hc-url-10]: Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial. Nature Aging (2023). https://pubmed.ncbi.nlm.nih.gov/37118425/ primary indexed record located 1 December 2026; no independent appraisal.
 
-[^hc-url-8]: Source record: https://pubmed.ncbi.nlm.nih.gov/29067426/. See the dated citation audit for retrieval status.
+[^hc-url-11]: A 12-gene pharmacogenetic panel to prevent adverse drug reactions: an open-label, multicentre, controlled, cluster-randomised crossover implementation study. Lancet (2023). https://pubmed.ncbi.nlm.nih.gov/36739136/ primary indexed record located 1 December 2026; no independent appraisal.
 
-[^hc-url-9]: Source record: https://pubmed.ncbi.nlm.nih.gov/40455621/. See the dated citation audit for retrieval status.
+[^hc-url-12]: Molecularly guided therapy versus chemotherapy after disease control in unfavourable cancer of unknown primary (CUPISCO): an open-label, randomised, phase 2 study (2024). https://pubmed.ncbi.nlm.nih.gov/39096924/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-13]: Molecularly targeted therapy based on tumour molecular profiling versus conventional therapy for advanced cancer (SHIVA): a multicentre, open-label, proof-of-concept, randomised, controlled phase 2 trial (2015). https://pubmed.ncbi.nlm.nih.gov/26342236/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-14]: Effect of Robot-Assisted Radical Cystectomy With Intracorporeal Urinary Diversion vs Open Radical Cystectomy on 90-Day Morbidity and Mortality Among Patients With Bladder Cancer: A Randomized Clinical Trial. JAMA (2022). https://pubmed.ncbi.nlm.nih.gov/35569079/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-15]: Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer: The ROLARR Randomized Clinical Trial. JAMA (2017). https://pubmed.ncbi.nlm.nih.gov/29067426/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-16]: Robotic vs Laparoscopic Surgery for Middle and Low Rectal Cancer: The REAL Randomized Clinical Trial (2025). https://pubmed.ncbi.nlm.nih.gov/40455621/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-17]: Autonomous robotic laparoscopic surgery for intestinal anastomosis. Science Robotics (2022). https://pubmed.ncbi.nlm.nih.gov/35080901/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-18]: SRT-H: A hierarchical framework for autonomous surgery via language-conditioned imitation learning. Science Robotics (2025). https://pubmed.ncbi.nlm.nih.gov/40632876/ primary indexed record located 1 December 2026; no independent appraisal.
 
 [^hc-e360]: CDC FluSight 2025–2026 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html [Registry record](../../evidence/SOURCES.md#e360).
 

@@ -295,7 +295,7 @@ The [regional service design](../../implementation/regional-networks-2040/README
 
 ## Make follow-up a real responsibility
 
-A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach.[^hc-url-1]
+A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach.[^hc-url-1][^hc-url-2]
 
 A person who has not used a portal remains part of the service population. A patient who declines an intervention is not a completed treatment, and a missing record is not proof of failure. Report missing information and sample both flagged and unflagged opportunities independently. Distinguish relational, informational and management continuity. No administrative index determines clinical quality.
 
@@ -461,7 +461,9 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
 
-[^hc-url-1]: Source record: https://pubmed.ncbi.nlm.nih.gov/37815566/. See the dated citation audit for retrieval status.
+[^hc-url-1]: A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA (2023). https://pubmed.ncbi.nlm.nih.gov/37815566/ primary indexed record located 1 December 2026; no independent appraisal.
+
+[^hc-url-2]: A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial (2024). https://pubmed.ncbi.nlm.nih.gov/39476237/ primary indexed record located 1 December 2026; no independent appraisal.
 
 [^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
 
