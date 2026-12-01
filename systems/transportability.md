@@ -1,6 +1,6 @@
 # International transportability: moving mechanisms, not percentages
 
-**Working framework** for #13–17, 2026-11-29. Draws on existing transportability literature E015 and WHO implementation planning E062–E064, not a new causal identification theorem.
+**Working framework** for #13–17, 2026-11-29. Draws on existing transportability literature E015 and WHO implementation planning E062–E064, not a new causal identification theorem. [^hc-e015][^hc-e062][^hc-e063][^hc-e064]
 
 ## Research question
 
@@ -51,3 +51,15 @@ The [international profile template](PROFILE_TEMPLATE.md) is the common input.
 ## Quantitative and operational companion
 
 Use the [source-to-target dossier](TRANSFER_DOSSIER.md), [WP018](../research/working-papers/018-transportability-bounds.md) and [synthetic interval laboratory](../research/simulations/transportability-bounds/README.md) to make unsupported target strata and assumed conditional-effect deviations explicit. The bounds are assumption-conditioned, not confidence intervals or clinical eligibility criteria. No unsupported population is assigned zero effect by default. Local clinical and methods appraisal remains indispensable.
+
+## References
+
+Registered source identities and supplemental locators are reproduced from the existing text. Supplemental references retain their existing access limitations; they have not been independently reverified or automatically promoted into the canonical ledger. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e015]: Transportability in healthcare research: a review of practical applications and statistical methods. https://pubmed.ncbi.nlm.nih.gov/41864067/ [Source record E015](../evidence/SOURCES.md#e015).
+
+[^hc-e062]: WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567 [Source record E062](../evidence/SOURCES.md#e062).
+
+[^hc-e063]: WHO, Digital adaptation kits: implementation facilitation guide. https://www.who.int/publications/i/item/9789240120280 [Source record E063](../evidence/SOURCES.md#e063).
+
+[^hc-e064]: WHO, Recommendations on digital interventions for health system strengthening. https://www.who.int/publications/i/item/9789241550505 [Source record E064](../evidence/SOURCES.md#e064).
