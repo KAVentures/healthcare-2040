@@ -1,6 +1,6 @@
 # Case study: redesigning access and documentation together
 
-Illustrative design, not an evaluated deployment. Linked #6, #9 and #12. Evidence anchors E003, E007, E035, E037.
+Illustrative design, not an evaluated deployment. Linked #6, #9 and #12. Evidence anchors E003, E007, E035, E037. [^hc-e003][^hc-e007][^hc-e035][^hc-e037]
 
 ## Scenario
 
@@ -23,3 +23,15 @@ Where additional appropriate appointments are a goal, compare documentation assi
 Primary outcomes depend on local objective: documentation time and wellbeing for burden relief, or access and appropriate completed episodes for capacity. Balance with record accuracy, patient experience, continuity, missed or delayed escalation, staff workload across roles, subgroup outcomes and total cost. Evaluate actual adoption, correction burden, downtime and patient preferences. A staged comparative evaluation should precede scale.
 
 A local service may legitimately choose a different use of time from another service. The goal is better care and better working conditions, not universal maximization of visits.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253   [Source record E003](../../../evidence/SOURCES.md#e003).
+
+[^hc-e007]: Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000   [Source record E007](../../../evidence/SOURCES.md#e007).
+
+[^hc-e035]: NHS England. Demand and capacity models. https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/ ; ED model: https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/demand-and-capacity-emergency-department-model/   [Source record E035](../../../evidence/SOURCES.md#e035).
+
+[^hc-e037]: Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/   [Source record E037](../../../evidence/SOURCES.md#e037).
