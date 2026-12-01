@@ -31,13 +31,13 @@ The goal is to make the benefits of improving technology reach people promptly w
 
 ## 2. What is changing already?
 
-One example comes from a study of eye examinations for young people with diabetes. In that study, an AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people assigned to that service completed the exam, compared with about 22% of the 83 offered the usual referral and education. This is a remarkable difference in access in one study. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029).
+One example comes from a study of eye examinations for young people with diabetes. In that study, an AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people assigned to that service completed the exam, compared with about 22% of the 83 offered the usual referral and education. This is a remarkable difference in access in one study. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029).[^hc-e107]
 
 The lesson is bigger than eye screening. If a useful service can be delivered where people already go for healthcare, fewer separate journeys and appointments may be necessary. That may be particularly important where expertise is difficult to reach.
 
 Other researchers have studied AI-assisted ultrasound measurements using less specialized equipment and novice operators. Some of these defined measurement tasks have shown promising accuracy. It does not mean a machine can perform every part of pregnancy care, or that a complete examination should be replaced. It shows why better information technology may sometimes help bring a specific service closer to people.
 
-There is also research into AI support for healthcare workers' reasoning, documentation and communication. Results vary. For example, a large study in Kenyan primary care did not demonstrate a reduction in its main measure of treatment failure within two weeks (C006). This is why research with actual patients matters alongside tests of medical knowledge. Some tools help; some do not improve the outcome being studied. Some new systems make errors. The future should be shaped by evidence about which arrangements actually work, not by whether a product sounds impressive.
+There is also research into AI support for healthcare workers' reasoning, documentation and communication. Results vary. For example, a large study in Kenyan primary care did not demonstrate a reduction in its main measure of treatment failure within two weeks (C006). This is why research with actual patients matters alongside tests of medical knowledge. Some tools help; some do not improve the outcome being studied. Some new systems make errors. The future should be shaped by evidence about which arrangements actually work, not by whether a product sounds impressive.[^hc-e006]
 
 ### Why finding more is not always helping more
 
@@ -45,7 +45,7 @@ Suppose a new computer helps doctors notice more findings during an examination.
 
 This is not a reason to dismiss better detection. It is a reason to focus on what happens next. The best future technologies should be judged by whether they help people receive appropriate care and avoid unnecessary burden, not by whether they generate more alerts or identify more abnormalities.
 
-There are also promising studies that measure symptoms directly. A trial of one carefully developed mental-health chatbot reported greater improvement in certain symptoms over a short period than waiting for access. It does not show that general chatbots replace therapists or provide safe crisis care. A future service might offer more people appropriate support, while preserving access to human professionals and testing longer-term results.
+There are also promising studies that measure symptoms directly. A trial of one carefully developed mental-health chatbot reported greater improvement in certain symptoms over a short period than waiting for access. It does not show that general chatbots replace therapists or provide safe crisis care. A future service might offer more people appropriate support, while preserving access to human professionals and testing longer-term results.[^hc-e189]
 
 ## 3. Why better information can change healthcare
 
@@ -65,7 +65,7 @@ Researchers can test different possibilities with simplified models, but the num
 
 ### Helping people stay well
 
-More accessible intelligence may make useful preventive support available to people who cannot easily attend a regular programme. One randomized study of adults at risk of diabetes found promising results for a particular automated lifestyle programme compared with human coaching, on a defined set of outcomes. It does not establish that every automated programme works or prevents diabetes over the long term.
+More accessible intelligence may make useful preventive support available to people who cannot easily attend a regular programme. One randomized study of adults at risk of diabetes found promising results for a particular automated lifestyle programme compared with human coaching, on a defined set of outcomes. It does not establish that every automated programme works or prevents diabetes over the long term.[^hc-e239]
 
 A future service might also help identify problems earlier and connect people with appropriate care. But finding more abnormalities is not automatically a benefit. People need access to the next examination and treatment when appropriate, and unnecessary tests can cause burden. Continuous monitoring should be used for a meaningful purpose, with appropriate privacy, choice and a reliable response service.
 
@@ -95,7 +95,7 @@ We do not know exactly how quickly every aspect of safety will improve. Differen
 
 ### Medical intelligence that can follow through
 
-Researchers are developing AI that can ask further questions, seek information and reconsider an assessment as new findings become available. Some controlled diagnostic studies report results better than those of the participating doctors on the study tasks. Real patient care is a different test, involving physical examination, treatment, relationships and responsibility for what happens next.
+Researchers are developing AI that can ask further questions, seek information and reconsider an assessment as new findings become available. Some controlled diagnostic studies report results better than those of the participating doctors on the study tasks. Real patient care is a different test, involving physical examination, treatment, relationships and responsibility for what happens next.[^hc-e248]
 
 A future service should be able to do more than write a convincing plan. It needs to know whether an appropriate appointment or test has actually been arranged, who will respond and what happens if a step fails. A useful technology should make care more reliable, not leave patients to check whether a computer followed through. The project proposes investigating these systems carefully so that genuinely beneficial capabilities can reach people sooner.
 
@@ -115,7 +115,7 @@ The future should be measured by whether people receive better and more timely c
 
 ## 6. Make useful expertise available to more people
 
-According to the WHO and World Bank's 2025 global monitoring report, an estimated 4.6 billion people lacked full coverage for essential services in 2023, and 2.1 billion experienced financial hardship from health spending in 2022. These are separate figures; they do not mean all these people could be helped by a chatbot ([WHO report](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025), C046–C047).
+According to the WHO and World Bank's 2025 global monitoring report, an estimated 4.6 billion people lacked full coverage for essential services in 2023, and 2.1 billion experienced financial hardship from health spending in 2022. These are separate figures; they do not mean all these people could be helped by a chatbot ([WHO report](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025), C046–C047).[^hc-e121][^hc-e155]
 
 More widely available medical intelligence could help local healthcare workers reach useful expertise, assist with communication or make certain validated tests more accessible. This possibility is particularly exciting because it is not limited to people living near a major medical centre.
 
@@ -173,7 +173,7 @@ The organization should also tell the public whether the new arrangement actuall
 
 Imagine being able to access useful preventive support in a way that fits your life, with ordinary clinical help available whenever needed. Technology could help coordinate appointments, explain an agreed care plan and make appropriate follow-up easier. Some people may prefer digital help, while others may prefer a person or a combination.
 
-Researchers already know that some preventive programmes can delay disease over many years. New digital ways of delivering such programmes need to demonstrate that their benefits last, and that people who cannot or do not want to use them still receive appropriate care. An early improvement is encouraging, but not a promise of lifelong benefit.
+Researchers already know that some preventive programmes can delay disease over many years. New digital ways of delivering such programmes need to demonstrate that their benefits last, and that people who cannot or do not want to use them still receive appropriate care. An early improvement is encouraging, but not a promise of lifelong benefit.[^hc-e302]
 
 A device may detect a change before a person notices it. That is valuable only if it leads to appropriate assessment and care. More notifications do not necessarily mean better health. The future we should work toward is one where unnecessary investigations and worry are reduced, important care is not missed, and you retain meaningful choice about optional monitoring. Healthcare organizations must measure those outcomes rather than count how often people use an app.
 
@@ -255,7 +255,7 @@ The hope is that better research tools will make it easier to investigate diseas
 
 Imagine leaving hospital and knowing which team will help with the next part of your care, what remains to be done, and how to get help if something changes. Better technology could make it easier for healthcare professionals to share relevant information and notice when an important task has been missed.
 
-Sending a message is not enough. The service you need must be available, and someone must be responsible for following up. Research on existing hospital-to-home services has found mixed results. Some arrangements appear to reduce hospital readmissions, but others have not shown a clear improvement. This is why new AI-supported services need to be tested carefully, including what happens to people's health, access and everyday experience.
+Sending a message is not enough. The service you need must be available, and someone must be responsible for following up. Research on existing hospital-to-home services has found mixed results. Some arrangements appear to reduce hospital readmissions, but others have not shown a clear improvement. This is why new AI-supported services need to be tested carefully, including what happens to people's health, access and everyday experience.[^hc-e328][^hc-e330]
 
 People should not need a particular app to receive appropriate care. An ordinary contact route, human help when needed and respect for privacy and preferences should remain part of the service. Technology can help connect care, but it cannot replace unavailable care merely by producing information.
 
@@ -263,7 +263,7 @@ People should not need a particular app to receive appropriate care. An ordinary
 
 In a better-connected healthcare system, professionals could more easily ask for specialist advice and find services that can actually help. Some care might be available remotely, while other care still needs an examination, a procedure or a local team. Having access to more medical knowledge does not mean every service should move to a large hospital or an app.
 
-Existing research suggests that shared referral systems can sometimes shorten waits, but moving services farther away can make access harder. People should have appropriate choices, including accessible alternatives if digital care is not suitable. A good system measures whether people receive the care they need, not merely how many messages or appointments it produces.
+Existing research suggests that shared referral systems can sometimes shorten waits, but moving services farther away can make access harder. People should have appropriate choices, including accessible alternatives if digital care is not suitable. A good system measures whether people receive the care they need, not merely how many messages or appointments it produces.[^hc-e335][^hc-e339][^hc-e340]
 
 ## Follow-up that reaches the patient
 
@@ -273,7 +273,7 @@ People who do not use digital services should remain visible in research and pla
 
 ## Less paperwork, reliable care
 
-Better technology could make it easier for healthcare professionals to complete necessary paperwork and spend more attention on people. Research on existing tools has found improvements in some tasks but not every measure of time or quality. A good system should remove unnecessary paperwork, check that important records are accurate and ensure people can correct mistakes. It should not create new barriers to needed care, force people to use a digital route or treat more billing as better health. These goals need careful evaluation.
+Better technology could make it easier for healthcare professionals to complete necessary paperwork and spend more attention on people. Research on existing tools has found improvements in some tasks but not every measure of time or quality. A good system should remove unnecessary paperwork, check that important records are accurate and ensure people can correct mistakes. It should not create new barriers to needed care, force people to use a digital route or treat more billing as better health. These goals need careful evaluation.[^hc-e003][^hc-e007][^hc-e341]
 
 ## How healthcare professionals might learn in the future
 
@@ -295,13 +295,13 @@ Future rules may evolve as technology and evidence improve. Changes should be ev
 
 ## Could AI help create better treatments?
 
-AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable.
+AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable.[^hc-e311]
 
 To help a patient, a promising idea still needs careful testing, appropriate approval, reliable manufacture and a healthcare service that can deliver it. A more affordable research process does not automatically make treatment affordable. Patients should receive understandable information, appropriate care and a chance to participate in research where suitable and voluntary. The goal is more meaningful health improvement, not simply more experimental treatments.
 
 ## Choice and support in mental healthcare
 
-Technology might make some forms of support easier to access, but people should not be required to use an AI tool to obtain mental healthcare. Existing evidence supports some collaborative and digital approaches for particular conditions; research on newer generative systems is still developing. More conversation with an app is not necessarily better health.
+Technology might make some forms of support easier to access, but people should not be required to use an AI tool to obtain mental healthcare. Existing evidence supports some collaborative and digital approaches for particular conditions; research on newer generative systems is still developing. More conversation with an app is not necessarily better health.[^hc-e354][^hc-e355][^hc-e189]
 
 People should be able to understand the limits of a service, choose appropriate alternatives, protect confidential information and seek human care. New services should be evaluated on wellbeing, functioning, harms, access and continuity, including the experiences of people who do not use or who stop using a tool.
 
@@ -360,3 +360,48 @@ Better exchange can help professionals understand relevant context, but it does 
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.
+<!-- local-citations:begin -->
+
+## References (local footnotes)
+
+References recovered from explicit source/claim identifiers, existing external locators, and recorded editorial mappings. The [evidence policy](../../EVIDENCE_POLICY.md) and [source registry](../../evidence/SOURCES.md) retain appraisal status; citation presence does not establish claim support, independent verification, or clinical authorization. Unmatched locators are expressly unverified.
+
+[^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/ [Registry record](../../evidence/SOURCES.md#e107).
+
+[^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Registry record](../../evidence/SOURCES.md#e006).
+
+[^hc-e189]: Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802 [Registry record](../../evidence/SOURCES.md#e189).
+
+[^hc-e239]: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563 [Registry record](../../evidence/SOURCES.md#e239).
+
+[^hc-e248]: Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930 [Registry record](../../evidence/SOURCES.md#e248).
+
+[^hc-e121]: WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ [Registry record](../../evidence/SOURCES.md#e121).
+
+[^hc-e155]: WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025 [Registry record](../../evidence/SOURCES.md#e155).
+
+[^hc-e302]: Knowler et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13:469–481. https://pubmed.ncbi.nlm.nih.gov/40311647/ [Registry record](../../evidence/SOURCES.md#e302).
+
+[^hc-e328]: Transitional Care Interventions From Hospital to Community to Reduce Health Care Use and Improve Patient Outcomes: A Systematic Review and Network Meta-Analysis. https://pubmed.ncbi.nlm.nih.gov/38032642/ [Registry record](../../evidence/SOURCES.md#e328).
+
+[^hc-e330]: Effects of a Multimodal Transitional Care Intervention in Patients at High Risk of Readmission: The TARGET-READ Randomized Clinical Trial. https://pubmed.ncbi.nlm.nih.gov/37126338/ [Registry record](../../evidence/SOURCES.md#e330).
+
+[^hc-e335]: Effects of a single-entry intake system on access to outpatient visits to specialist physicians and allied health professionals: a systematic review. https://pubmed.ncbi.nlm.nih.gov/33863800/ [Registry record](../../evidence/SOURCES.md#e335).
+
+[^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
+
+[^hc-e340]: Impact of distance and/or travel time on healthcare service access in rural and remote areas: A scoping review. https://doi.org/10.1016/j.jth.2024.101819 [Registry record](../../evidence/SOURCES.md#e340).
+
+[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253 [Registry record](../../evidence/SOURCES.md#e003).
+
+[^hc-e007]: Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000 [Registry record](../../evidence/SOURCES.md#e007).
+
+[^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
+
+[^hc-e311]: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/ [Registry record](../../evidence/SOURCES.md#e311).
+
+[^hc-e354]: Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/ [Registry record](../../evidence/SOURCES.md#e354).
+
+[^hc-e355]: Karyotaki et al. Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021). https://pubmed.ncbi.nlm.nih.gov/33471111/ [Registry record](../../evidence/SOURCES.md#e355).
+
+<!-- local-citations:end -->

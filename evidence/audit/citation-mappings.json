@@ -1,0 +1,68 @@
+{
+  "blueprint/policymakers/BOOK.md": {
+    "414": [
+      "https://pubmed.ncbi.nlm.nih.gov/37815566/"
+    ],
+    "446": [
+      "C140"
+    ],
+    "462": [
+      "https://pubmed.ncbi.nlm.nih.gov/24866862/",
+      "https://pubmed.ncbi.nlm.nih.gov/40720610/",
+      "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+    ],
+    "474": [
+      "https://pubmed.ncbi.nlm.nih.gov/35569079/",
+      "https://pubmed.ncbi.nlm.nih.gov/29067426/",
+      "https://pubmed.ncbi.nlm.nih.gov/40455621/"
+    ],
+    "488": [
+      "E360",
+      "E361"
+    ]
+  },
+  "blueprint/healthcare-professionals/BOOK.md": {
+    "298": [
+      "https://pubmed.ncbi.nlm.nih.gov/37815566/"
+    ],
+    "328": [
+      "C140"
+    ]
+  },
+  "blueprint/public/BOOK.md": {
+    "48": [
+      "C060"
+    ],
+    "68": [
+      "C085"
+    ],
+    "98": [
+      "C090"
+    ],
+    "176": [
+      "C128"
+    ],
+    "258": [
+      "E328",
+      "E330"
+    ],
+    "266": [
+      "E335",
+      "E339",
+      "E340"
+    ],
+    "276": [
+      "E003",
+      "E007",
+      "E341"
+    ],
+    "298": [
+      "C140"
+    ],
+    "304": [
+      "E354",
+      "E355",
+      "E189"
+    ]
+  }
+}

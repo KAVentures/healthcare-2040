@@ -19,11 +19,11 @@ Start by asking what gets in the way of good care in your service. Is it repeate
 
 The technology is developing across several different classes. Some systems identify a particular feature in an image. Some prepare information from authorized records. Others retrieve evidence and offer reasoning assistance. Increasingly capable models may combine these functions. A device, a general-purpose chatbot and an integrated clinical workflow are not interchangeable.
 
-A good illustration is diabetic eye screening. In a randomized study at a pediatric diabetes centre, point-of-care autonomous testing greatly increased completion compared with conventional referral and education (C029; [trial](https://pubmed.ncbi.nlm.nih.gov/38212308/)). It did not establish the long-term vision benefit or validate all screening systems. It shows why the organization of a service can matter as much as the detector itself.
+A good illustration is diabetic eye screening. In a randomized study at a pediatric diabetes centre, point-of-care autonomous testing greatly increased completion compared with conventional referral and education (C029; [trial](https://pubmed.ncbi.nlm.nih.gov/38212308/)). It did not establish the long-term vision benefit or validate all screening systems. It shows why the organization of a service can matter as much as the detector itself.[^hc-e107]
 
-A diagnostic-vignette randomized study involving physicians found that access to an LLM did not significantly improve their scores, even though the LLM alone performed better than both physician groups on the study tasks (C013). Other controlled studies report beneficial reasoning assistance. The combination of clinician and AI should not be assumed automatically better than either alone. Workflow, access to information, anchoring and verification all matter.
+A diagnostic-vignette randomized study involving physicians found that access to an LLM did not significantly improve their scores, even though the LLM alone performed better than both physician groups on the study tasks (C013). Other controlled studies report beneficial reasoning assistance. The combination of clinician and AI should not be assumed automatically better than either alone. Workflow, access to information, anchoring and verification all matter.[^hc-e038]
 
-A large pragmatic primary-care trial in Kenya did not demonstrate improvement in its prespecified 14-day treatment-failure endpoint (C006). This matters because a clinically useful tool must do more than improve answers to simulated cases. A different configuration might perform better, but that is a question for evaluation rather than an assumption.
+A large pragmatic primary-care trial in Kenya did not demonstrate improvement in its prespecified 14-day treatment-failure endpoint (C006). This matters because a clinically useful tool must do more than improve answers to simulated cases. A different configuration might perform better, but that is a question for evaluation rather than an assumption.[^hc-e006]
 
 The important clinical question is not whether AI is good or bad in general. It is what a particular configuration can accomplish with the actual information, patients and professional resources available. Technical progress is a reason to test newer and more ambitious designs, not permission to change clinical actions without evidence.
 
@@ -31,11 +31,11 @@ Read evidence with the endpoint in mind. A correct answer to a simulated case is
 
 ### Read the evidence as a clinician
 
-A positive diagnostic study should answer what was detected and in whom. For example, a 2026 synthesis found higher overall adenoma detection with computer-aided colonoscopy, but no clear increase in advanced adenoma detection (C116). The difference matters when considering procedure burden, pathology and follow-up. This does not invalidate the technology or determine its use for your patients; it tells you which clinical questions remain unresolved.
+A positive diagnostic study should answer what was detected and in whom. For example, a 2026 synthesis found higher overall adenoma detection with computer-aided colonoscopy, but no clear increase in advanced adenoma detection (C116). The difference matters when considering procedure burden, pathology and follow-up. This does not invalidate the technology or determine its use for your patients; it tells you which clinical questions remain unresolved.[^hc-e292]
 
-In mental healthcare, a randomized study of a particular generative AI intervention found greater short-term symptom improvements than a waitlist (C060). This is more clinically direct than a test of medical knowledge. It is not a comparison with active psychotherapy or evidence about every general-purpose chatbot. When considering a new service, inspect eligibility, intervention, comparator, outcomes, safety and follow-up. A clinically meaningful result is specific to the tested arrangement.
+In mental healthcare, a randomized study of a particular generative AI intervention found greater short-term symptom improvements than a waitlist (C060). This is more clinically direct than a test of medical knowledge. It is not a comparison with active psychotherapy or evidence about every general-purpose chatbot. When considering a new service, inspect eligibility, intervention, comparator, outcomes, safety and follow-up. A clinically meaningful result is specific to the tested arrangement.[^hc-e189]
 
-In documentation, a stepped-wedge randomized study reported less exhaustion and time spent on notes (C012). Not all wellbeing outcomes improved. If a local programme releases time, your organization should ask whether it actually reduces burden, improves continuity or supports more appropriate care. None of those destinations can be inferred from the number of generated notes.
+In documentation, a stepped-wedge randomized study reported less exhaustion and time spent on notes (C012). Not all wellbeing outcomes improved. If a local programme releases time, your organization should ask whether it actually reduces burden, improves continuity or supports more appropriate care. None of those destinations can be inferred from the number of generated notes.[^hc-e037]
 
 The skill is not to become an expert on every model benchmark. It is to identify the clinical question the evidence actually answers, and what additional evidence your service needs.
 
@@ -53,7 +53,7 @@ Keep practical habits that support safe care: distinguish recorded facts from ge
 
 ### Working with increasingly capable medical agents
 
-A 2026 published benchmark of sequential diagnosis reports strong performance from an AI system that actively requests information and revises its diagnostic assessment (C090). Other research tests simulated longitudinal consultations and EHR workflows. These are meaningful advances beyond medical question answering, but not proof that an agent can safely manage real patients.
+A 2026 published benchmark of sequential diagnosis reports strong performance from an AI system that actively requests information and revises its diagnostic assessment (C090). Other research tests simulated longitudinal consultations and EHR workflows. These are meaningful advances beyond medical question answering, but not proof that an agent can safely manage real patients.[^hc-e248]
 
 In future workflows, distinguish a recommendation from an actual action. An order described in a note is not necessarily an order placed; an acknowledged referral is not necessarily care completed. Review systems should be tested for errors they correct and errors they introduce. A second opinion is not independent simply because it comes from another model. The [clinical-agent programme](../../implementation/clinical-agents/README.md) proposes comparative evaluations and accountable recovery. It does not change professional authority or clinical protocols.
 
@@ -97,7 +97,7 @@ The best improvements may involve several changes together. An assistant that pr
 
 ### Working across organizational boundaries
 
-In Sweden, the 2026 reforms described by Socialstyrelsen clarify collaboration between regions and municipalities and access to physician and nurse medical assessment when needed in municipal healthcare (C072). A useful digital workflow should help professionals fulfil those responsibilities, not obscure them. For example, a discharge document can be prepared more efficiently, but the receiving team still needs the actual information, equipment, staff and authority to provide care. Measure the work of both sending and receiving teams. A good result is an appropriate completed transition with reliable follow-up, not a faster document alone.
+In Sweden, the 2026 reforms described by Socialstyrelsen clarify collaboration between regions and municipalities and access to physician and nurse medical assessment when needed in municipal healthcare (C072). A useful digital workflow should help professionals fulfil those responsibilities, not obscure them. For example, a discharge document can be prepared more efficiently, but the receiving team still needs the actual information, equipment, staff and authority to provide care. Measure the work of both sending and receiving teams. A good result is an appropriate completed transition with reliable follow-up, not a faster document alone.[^hc-e218]
 
 The [proposed Swedish continuity pilot](../../systems/sweden/REGION_MUNICIPAL_PILOT.md) describes how to evaluate such a change without treating a generated plan as clinical authorization. The approach can be adapted elsewhere after checking local arrangements.
 
@@ -123,7 +123,7 @@ Explore the [specialty portfolio](../../implementation/specialties/README.md) an
 
 ### Earlier care and a learning clinical service
 
-A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported comparable composite outcome rates under its prespecified noninferiority criterion (C085). The study concerns particular programmes and outcomes, not every patient or automated lifestyle tool. Keep meaningful patient choices and evaluate sustained health outcomes.
+A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported comparable composite outcome rates under its prespecified noninferiority criterion (C085). The study concerns particular programmes and outcomes, not every patient or automated lifestyle tool. Keep meaningful patient choices and evaluate sustained health outcomes.[^hc-e239]
 
 More detection is not necessarily better care. A positive test needs the right confirmation and action; a remote signal needs a responsible clinical team. A system that sends more alerts without response capacity can add work and leave patients waiting. Evaluate actual response, clinical outcomes, missed cases, unnecessary workups and patient burden. The [prevention and monitoring companion](../../implementation/prevention/README.md) offers evaluation designs, not clinical instructions.
 
@@ -143,7 +143,7 @@ These are research examples rather than clinical protocols. The appropriate clin
 
 **Primary care.** A practice can investigate information preparation, documentation and owned follow-up. Measure the actual quality of records, corrections, unresolved results, access and continuity. If a service gives you back time, decide where it is most useful. Less unpaid work may be a meaningful success even if visit counts do not increase. If a better model becomes available, examine whether existing review remains necessary within the appropriate local process.
 
-**Diagnostic and procedural services.** In radiology or endoscopy, better detection can create additional requests for confirmation. In dermatology, evidence summarized in C063 raises concern about differences in performance across skin tones and settings. Assess representative acquisition conditions, clinically relevant endpoints and actual receiving services. A highly capable system may still require different evaluation when used on a new population or with a different device.
+**Diagnostic and procedural services.** In radiology or endoscopy, better detection can create additional requests for confirmation. In dermatology, evidence summarized in C063 raises concern about differences in performance across skin tones and settings. Assess representative acquisition conditions, clinically relevant endpoints and actual receiving services. A highly capable system may still require different evaluation when used on a new population or with a different device.[^hc-e196]
 
 **Mental and longitudinal healthcare.** A digital intervention may help people who cannot easily attend a regular programme. It must be evaluated as a defined service, with appropriate clinical eligibility, response, patient preference and alternatives. Measure symptoms, function, duration and actual access rather than chat activity. Continuous monitoring should not be introduced simply because it is technically feasible.
 
@@ -161,7 +161,7 @@ See the [comparative implementation matrix](../../systems/COMPARATIVE_IMPLEMENTA
 
 A useful longitudinal service should help a person receive appropriate care rather than simply generate reminders or a risk score. An existing prevention programme may become easier to reach with better information support. A patient with chronic illness may benefit from reliable follow-up and a clear point of contact. The clinical evidence must establish the benefit of the complete arrangement.
 
-Recent studies illustrate why this distinction matters. A digital heart failure intervention reported better medication optimization, but no significant difference in measured health status over 90 days (C130). An AI monitoring feasibility trial did not demonstrate fewer heart failure hospitalizations; 16 of 108 unique communicated notifications lacked documented successful contact (C131–C132). Neither study establishes what a different, more capable system could achieve. Both indicate the importance of measuring what happens after an alert.
+Recent studies illustrate why this distinction matters. A digital heart failure intervention reported better medication optimization, but no significant difference in measured health status over 90 days (C130). An AI monitoring feasibility trial did not demonstrate fewer heart failure hospitalizations; 16 of 108 unique communicated notifications lacked documented successful contact (C131–C132). Neither study establishes what a different, more capable system could achieve. Both indicate the importance of measuring what happens after an alert.[^hc-e305][^hc-e304]
 
 Ask your organization how it distinguishes missing information, a notification, a clinically assessed finding, an authorized action and completed care. Who handles exceptions and unavailable contact? What happens when the device or model fails? Does the service create unnecessary work or improve actual outcomes? The [longitudinal service framework](../../implementation/prevention/LONGITUDINAL_SERVICE.md) describes the institutional responsibilities, not a clinical response algorithm.
 
@@ -169,7 +169,7 @@ Ask your organization how it distinguishes missing information, a notification, 
 
 Imagine an emergency department where authorized information is assembled reliably, outstanding investigations are visible, and the team can see which service actually owns the next step. A physician could spend less time reconstructing records and more time examining, communicating and handling uncertain cases. A ward could use the same intelligence to prepare source-linked handovers and identify unresolved work. The benefits require careful evaluation, not just a convincing note.
 
-A predictive display is not a clinical response. A large randomized inpatient study in 2026 found no significant primary-outcome improvement from passive risk display (C145). An AI-assisted feedback study improved a defined sepsis quality measure (C148), but that is not evidence of autonomous treatment or improved mortality. For a service you work in, ask how information, review and actual response interact, and whether the complete service benefits patients.
+A predictive display is not a clinical response. A large randomized inpatient study in 2026 found no significant primary-outcome improvement from passive risk display (C145). An AI-assisted feedback study improved a defined sepsis quality measure (C148), but that is not evidence of autonomous treatment or improved mortality. For a service you work in, ask how information, review and actual response interact, and whether the complete service benefits patients.[^hc-e316][^hc-e318]
 
 A faster assessment cannot create a staffed ward bed. A generated discharge summary cannot provide community care. Measure the work you and colleagues actually perform, the patients who remain waiting, the quality of care and the effect on receiving teams. Avoid accepting new clerical tasks simply because a model can generate them, and maintain necessary independent competence. The [hospital programme](../../implementation/hospital-2040/README.md) provides practical research and organizational examples.
 
@@ -177,7 +177,7 @@ A faster assessment cannot create a staffed ward bed. A generated discharge summ
 
 A primary-care team could use increasingly capable systems to prepare context, reduce duplication and track outstanding work. The aim is to make the patient's actual needs and preferences visible, not force every encounter through an automated channel. An accessible phone or in-person route must have real capacity. A remote consultation may help some patients while requiring an additional physical visit for others.
 
-The evidence includes a favorable randomized community worker intervention (C151) and a null electronic decision-support trial (C153). Neither establishes what your own clinic should delegate. Evaluate the complete pathway against strong ordinary alternatives, including actual examination, communication and follow-up. Treat disagreement with a model as a question for independent clinical evaluation rather than an error by definition.
+The evidence includes a favorable randomized community worker intervention (C151) and a null electronic decision-support trial (C153). Neither establishes what your own clinic should delegate. Evaluate the complete pathway against strong ordinary alternatives, including actual examination, communication and follow-up. Treat disagreement with a model as a question for independent clinical evaluation rather than an error by definition.[^hc-e321][^hc-e323]
 
 If reliable technology releases time, the team can use it for complex assessment, continuity, appropriate access or reduced burden. Protect necessary independent competence and measure the actual work transferred to other roles. See the [primary-care programme](../../implementation/primary-community-2040/README.md).
 
@@ -241,7 +241,7 @@ A credible transformation programme should provide accessible training and clear
 
 The organization's responsibility includes measuring what happens after an apparent time saving. Can you provide more appropriate care? Spend more time with complex patients? Teach and maintain competence? Finish work during paid hours? Do those gains require more nursing or receiving service resources? The answer should be measured and negotiated rather than inferred from an app dashboard.
 
-A recent OECD review reported that national approaches to workforce AI competence were present in only seven of 24 surveyed EU/EEA countries, with ten taking partial steps (C115). This is a description of policy readiness, not a measurement of individual competence. It strengthens the case for evaluating training and service readiness together. Professionals should participate in designing what they need to learn, not simply be given a generic AI course.
+A recent OECD review reported that national approaches to workforce AI competence were present in only seven of 24 surveyed EU/EEA countries, with ten taking partial steps (C115). This is a description of policy readiness, not a measurement of individual competence. It strengthens the case for evaluating training and service readiness together. Professionals should participate in designing what they need to learn, not simply be given a generic AI course.[^hc-e291]
 
 The [national implementation playbook](../../implementation/national-programme/README.md) and [professional transition dossier](../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md) set out the institutional work that should accompany changing clinical tasks.
 
@@ -279,7 +279,7 @@ A humane healthcare system should give patients appropriate attention and reliab
 
 A particularly important opportunity for intelligent assistance is continuity between teams. A tool could prepare a summary, make pending results visible or help reconcile conflicting records. A generated summary is not the same as a verified transfer of clinical responsibility. Likewise, a sent referral is not evidence that a patient was assessed or treated. Define the responsible role and use the locally authorized workflow to establish actual acceptance, follow-through and exceptions.
 
-The transitional-care evidence is not uniform: some reviews report reduced readmission for selected interventions, and a particular randomized trial in high-risk patients did not show a significant improvement in its composite outcome (C159–C163). Neither finding directly evaluates the proposed AI configuration. Clinical outcomes, appropriate use, patient preferences and actual work matter more than an isolated process metric.
+The transitional-care evidence is not uniform: some reviews report reduced readmission for selected interventions, and a particular randomized trial in high-risk patients did not show a significant improvement in its composite outcome (C159–C163). Neither finding directly evaluates the proposed AI configuration. Clinical outcomes, appropriate use, patient preferences and actual work matter more than an isolated process metric.[^hc-e328][^hc-e329][^hc-e330][^hc-e332][^hc-e333]
 
 When evaluating new workflows, ask whether the receiving team has real capacity, whether a patient's necessary physical or alternative route remains available, and whether outstanding tasks survive interruptions and changes in ownership. Record disagreements without allowing a model to silently choose between incompatible records. Distinguish cancellation, noncontact, refusal and actual completion. A readmission can be clinically appropriate; reduced admissions alone cannot establish safer care.
 
@@ -289,19 +289,19 @@ The [proposed cross-setting service architecture](../../implementation/cross-set
 
 An intelligent regional service could help clinicians find appropriate available expertise, prepare information and reconcile referrals. It should not equate directory availability with acceptance, or suggest remote care merely because physical capacity is limited. Patient preferences, continuity, actual staffed resources and clinical suitability matter. Preserve an ordinary route and verify who is responsible for the next step.
 
-Research on shared specialist intake suggests shorter initial waiting in some conventional arrangements. Evidence on centralization and travel is mixed and outcome-specific (C164–C168). Neither establishes clinical effectiveness for a new AI system. Measure actual assessment, treatment and follow-up, not referrals sent. Where local services change, investigate whether people can still access appropriate care and whether work simply moves across organizations.
+Research on shared specialist intake suggests shorter initial waiting in some conventional arrangements. Evidence on centralization and travel is mixed and outcome-specific (C164–C168). Neither establishes clinical effectiveness for a new AI system. Measure actual assessment, treatment and follow-up, not referrals sent. Where local services change, investigate whether people can still access appropriate care and whether work simply moves across organizations.[^hc-e335][^hc-e336][^hc-e337][^hc-e206][^hc-e339]
 
 The [regional service design](../../implementation/regional-networks-2040/README.md) is a proposed research architecture, not local routing instructions.
 
 ## Make follow-up a real responsibility
 
-A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach.
+A generated reminder is not care. A team should know which clinically established obligations remain open, who owns them and whether a receiving service is actually available. Conventional follow-up trials provide both favorable and null results; see the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md). Evaluate AI against strengthened ordinary outreach.[^hc-url-1]
 
 A person who has not used a portal remains part of the service population. A patient who declines an intervention is not a completed treatment, and a missing record is not proof of failure. Report missing information and sample both flagged and unflagged opportunities independently. Distinguish relational, informational and management continuity. No administrative index determines clinical quality.
 
 ## Less administrative work
 
-AI may reduce some documentation and coding tasks, but accuracy, review and correction still matter. A reduction in note-writing time does not establish shorter encounters or better clinical outcomes (C169–C174). Measure active work and consequences across roles, and do not assume administrative work disappears when it moves to another person. Use only locally authorized workflows, preserve patient choice about recording, and correct erroneous documentation or coding. Compare ordinary process simplification and candidate assistance; [administrative cards](../../implementation/administration-2040/INTERVENTIONS.md) provide research examples.
+AI may reduce some documentation and coding tasks, but accuracy, review and correction still matter. A reduction in note-writing time does not establish shorter encounters or better clinical outcomes (C169–C174). Measure active work and consequences across roles, and do not assume administrative work disappears when it moves to another person. Use only locally authorized workflows, preserve patient choice about recording, and correct erroneous documentation or coding. Compare ordinary process simplification and candidate assistance; [administrative cards](../../implementation/administration-2040/INTERVENTIONS.md) provide research examples.[^hc-e341][^hc-e342][^hc-e343][^hc-e344][^hc-e345][^hc-e346]
 
 ## Develop the competence your future role actually needs
 
@@ -311,7 +311,7 @@ The [education programme](../../implementation/education-2040/README.md) describ
 
 ## Supporting community care
 
-A community team may benefit from reliable knowledge resources, preparation for remote review and coordination. The service must still have real supervision, supplies, patient access and a receiving team. Evidence on specific community-worker and digitally supported packages (C175–C180) is not evidence that a model can safely perform every task or that the legal authority of workers is interchangeable. Define actual local responsibilities, competencies, ordinary fallback and patient choice.
+A community team may benefit from reliable knowledge resources, preparation for remote review and coordination. The service must still have real supervision, supplies, patient access and a receiving team. Evidence on specific community-worker and digitally supported packages (C175–C180) is not evidence that a model can safely perform every task or that the legal authority of workers is interchangeable. Define actual local responsibilities, competencies, ordinary fallback and patient choice.[^hc-e348][^hc-e349][^hc-e350][^hc-e351][^hc-e352][^hc-e353]
 
 Offline operation should never silently substitute stale information for current records or expand clinical permissions. Make unresolved obligations visible, reconcile events after restoration and measure the actual work and outcomes, including people who could not access the service. See the [community and rural implementation programme](../../implementation/resource-constrained-2040/README.md). These are research design principles, not clinical instructions.
 
@@ -325,13 +325,13 @@ The [responsibility programme](../../implementation/responsibility-2040/README.m
 
 ## Bring emerging science into care responsibly
 
-New computational research may accelerate parts of drug discovery and help identify suitable research opportunities. A candidate that performs well in a model or reaches an early trial is not an established therapy. Understand the studied population, comparator, meaningful outcomes, safety and uncertainty before applying evidence to a patient. A personalized intervention may reuse some infrastructure while still requiring patient-specific assessment and appropriate authorization.
+New computational research may accelerate parts of drug discovery and help identify suitable research opportunities. A candidate that performs well in a model or reaches an early trial is not an established therapy. Understand the studied population, comparator, meaningful outcomes, safety and uncertainty before applying evidence to a patient. A personalized intervention may reuse some infrastructure while still requiring patient-specific assessment and appropriate authorization.[^hc-e311]
 
 Clinicians can help define meaningful research questions, identify service barriers, improve trial access and report outcomes. Do not equate trial matching with enrollment, a regulatory decision with actual delivery, or a generated safety signal with causation. The [therapeutic innovation programme](../../implementation/therapeutics-2040/README.md) addresses research, physical supply, accessible care and follow-up. It provides no treatment recommendations or new clinical permissions.
 
 ## Supporting mental healthcare
 
-Evaluate a defined intervention for its actual population, role and clinical purpose. Established collaborative care and internet CBT evidence should inform strong comparators; results for a particular digital intervention do not automatically transfer to another or establish autonomous therapy safety (C060, C181–C185). Greater engagement is not automatically greater benefit.
+Evaluate a defined intervention for its actual population, role and clinical purpose. Established collaborative care and internet CBT evidence should inform strong comparators; results for a particular digital intervention do not automatically transfer to another or establish autonomous therapy safety (C060, C181–C185). Greater engagement is not automatically greater benefit.[^hc-e354][^hc-e355][^hc-e356][^hc-e357][^hc-e358][^hc-e189]
 
 Preserve informed choice, confidentiality, ordinary care and actual human support. A patient who stops a digital intervention should retain access to appropriate care; withdrawal must not simply disappear from service measurement. Acute or emergency presentations need established separate care arrangements. The [implementation programme](../../implementation/mental-health-2040/README.md) gives research and service-design questions, not treatment instructions or clinical authorization.
 
@@ -401,3 +401,102 @@ The [federated-context companion](../../implementation/infrastructure/federated-
 | How can it improve? | Incident, correction, version and review record |
 
 Read the [workforce toolkit](../../implementation/workforce/README.md), [clinical intervention cards](../../interventions/clinical/README.md), [specialty plans](../../implementation/specialties/README.md) and [education design](../../implementation/institutions/education.md). These are working research materials, not local clinical instructions. See the [editorial claim map](../editorial/CLAIM_MAP.md) for shared evidence and outstanding review.
+<!-- local-citations:begin -->
+
+## References (local footnotes)
+
+References recovered from explicit source/claim identifiers, existing external locators, and recorded editorial mappings. The [evidence policy](../../EVIDENCE_POLICY.md) and [source registry](../../evidence/SOURCES.md) retain appraisal status; citation presence does not establish claim support, independent verification, or clinical authorization. Unmatched locators are expressly unverified.
+
+[^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/ [Registry record](../../evidence/SOURCES.md#e107).
+
+[^hc-e038]: Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 [Registry record](../../evidence/SOURCES.md#e038).
+
+[^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Registry record](../../evidence/SOURCES.md#e006).
+
+[^hc-e292]: Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/ [Registry record](../../evidence/SOURCES.md#e292).
+
+[^hc-e189]: Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802 [Registry record](../../evidence/SOURCES.md#e189).
+
+[^hc-e037]: Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Registry record](../../evidence/SOURCES.md#e037).
+
+[^hc-e248]: Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930 [Registry record](../../evidence/SOURCES.md#e248).
+
+[^hc-e218]: Socialstyrelsen. Nästa steg för en god och nära vård. https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/ [Registry record](../../evidence/SOURCES.md#e218).
+
+[^hc-e239]: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563 [Registry record](../../evidence/SOURCES.md#e239).
+
+[^hc-e196]: Equity and Generalizability of Artificial Intelligence for Skin-Lesion Diagnosis Using Clinical, Dermoscopic, and Smartphone Images: A Systematic Review and Meta-Analysis (2025). https://pubmed.ncbi.nlm.nih.gov/41470188/ [Registry record](../../evidence/SOURCES.md#e196).
+
+[^hc-e305]: Sideris et al. Artificial Intelligence–Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial. JACC Heart Failure, 9 October 2026. https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Registry record](../../evidence/SOURCES.md#e305).
+
+[^hc-e304]: Dorsch et al. A Multicenter Randomized Controlled Trial of a Digital Health Intervention for Medication Optimization in Heart Failure: The ENGAGE-HF Trial Outcomes. Circ Heart Fail. 8 November 2026. https://pubmed.ncbi.nlm.nih.gov/42999997/ [Registry record](../../evidence/SOURCES.md#e304).
+
+[^hc-e316]: A randomized controlled trial of artificial intelligence-based analytics for clinical deterioration. Scientific Reports, 2026. https://www.nature.com/articles/s41598-026-39051-z [Registry record](../../evidence/SOURCES.md#e316).
+
+[^hc-e318]: Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence: A Cluster Randomized Trial. JAMA Network Open, 2026. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850785 [Registry record](../../evidence/SOURCES.md#e318).
+
+[^hc-e321]: Effects of a Standardized Community Health Worker Intervention on Health Care Utilization Within an Integrated Delivery System. 2025. https://pubmed.ncbi.nlm.nih.gov/40216669/ [Registry record](../../evidence/SOURCES.md#e321).
+
+[^hc-e323]: Wynberg et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/ [Registry record](../../evidence/SOURCES.md#e323).
+
+[^hc-e291]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Registry record](../../evidence/SOURCES.md#e291).
+
+[^hc-e328]: Transitional Care Interventions From Hospital to Community to Reduce Health Care Use and Improve Patient Outcomes: A Systematic Review and Network Meta-Analysis. https://pubmed.ncbi.nlm.nih.gov/38032642/ [Registry record](../../evidence/SOURCES.md#e328).
+
+[^hc-e329]: Patient- and family-centred care transition interventions for adults: a systematic review and meta-analysis of RCTs. https://pubmed.ncbi.nlm.nih.gov/38147502/ [Registry record](../../evidence/SOURCES.md#e329).
+
+[^hc-e330]: Effects of a Multimodal Transitional Care Intervention in Patients at High Risk of Readmission: The TARGET-READ Randomized Clinical Trial. https://pubmed.ncbi.nlm.nih.gov/37126338/ [Registry record](../../evidence/SOURCES.md#e330).
+
+[^hc-e332]: Hospital Discharge Planning—An Investigation of Outcomes and Interventions. https://pubmed.ncbi.nlm.nih.gov/41130716/ [Registry record](../../evidence/SOURCES.md#e332).
+
+[^hc-e333]: Effect of health information technology (HIT)-based discharge transition interventions on patient readmissions and emergency room visits: a systematic review. https://pubmed.ncbi.nlm.nih.gov/35167689/ [Registry record](../../evidence/SOURCES.md#e333).
+
+[^hc-e335]: Effects of a single-entry intake system on access to outpatient visits to specialist physicians and allied health professionals: a systematic review. https://pubmed.ncbi.nlm.nih.gov/33863800/ [Registry record](../../evidence/SOURCES.md#e335).
+
+[^hc-e336]: Effects of hospital planning reforms on access, costs, efficiency, and quality of care in OECD countries: Systematic review and meta-analysis. https://pubmed.ncbi.nlm.nih.gov/42579955/ [Registry record](../../evidence/SOURCES.md#e336).
+
+[^hc-e337]: Health at a Glance: Europe 2026 — Accessibility: Affordability, availability and use of services. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/component-55.html [Registry record](../../evidence/SOURCES.md#e337).
+
+[^hc-e206]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Registry record](../../evidence/SOURCES.md#e206).
+
+[^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
+
+[^hc-url-1]: Source record: https://pubmed.ncbi.nlm.nih.gov/37815566/. See the dated citation audit for retrieval status.
+
+[^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
+
+[^hc-e342]: Artificial Intelligence to Improve Clinical Coding Practice in Scandinavia: Crossover Randomized Controlled Trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12244276/ [Registry record](../../evidence/SOURCES.md#e342).
+
+[^hc-e343]: Ambient artificial intelligence scribe implementation in inpatient setting. https://pubmed.ncbi.nlm.nih.gov/42734144/ [Registry record](../../evidence/SOURCES.md#e343).
+
+[^hc-e344]: Integrating Prior Authorization Into Clinical Workflows for Care Access and Practitioner Experience. https://pubmed.ncbi.nlm.nih.gov/41632136/ [Registry record](../../evidence/SOURCES.md#e344).
+
+[^hc-e345]: Evaluating the Quality and Safety of Ambient Digital Scribe Platforms Using Simulated Ambulatory Encounters. https://pubmed.ncbi.nlm.nih.gov/41234546/ [Registry record](../../evidence/SOURCES.md#e345).
+
+[^hc-e346]: Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout. https://pubmed.ncbi.nlm.nih.gov/41729180/ [Registry record](../../evidence/SOURCES.md#e346).
+
+[^hc-e348]: Home-Based Care for Hypertension in Rural South Africa. https://pubmed.ncbi.nlm.nih.gov/40888742/ [Registry record](../../evidence/SOURCES.md#e348).
+
+[^hc-e349]: Gerber et al. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial. https://doi.org/10.1016/j.langlo.2026.104096 [Registry record](../../evidence/SOURCES.md#e349).
+
+[^hc-e350]: Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial. https://pubmed.ncbi.nlm.nih.gov/42005925/ [Registry record](../../evidence/SOURCES.md#e350).
+
+[^hc-e351]: Adoption of an Electronic Decision Support Tool for Capacity Building of Community Health Workers: Mixed Methods Study. https://pubmed.ncbi.nlm.nih.gov/41499769/ [Registry record](../../evidence/SOURCES.md#e351).
+
+[^hc-e352]: A cluster randomized trial assessing the effect of a digital health algorithm on quality of care in Tanzania (DYNAMIC study). https://pubmed.ncbi.nlm.nih.gov/39715234/ [Registry record](../../evidence/SOURCES.md#e352).
+
+[^hc-e353]: Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. https://pubmed.ncbi.nlm.nih.gov/41746877/ [Registry record](../../evidence/SOURCES.md#e353).
+
+[^hc-e311]: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/ [Registry record](../../evidence/SOURCES.md#e311).
+
+[^hc-e354]: Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/ [Registry record](../../evidence/SOURCES.md#e354).
+
+[^hc-e355]: Karyotaki et al. Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021). https://pubmed.ncbi.nlm.nih.gov/33471111/ [Registry record](../../evidence/SOURCES.md#e355).
+
+[^hc-e356]: Impact of support levels on effectiveness and drop-out of internet-based interventions for depression: network meta-analysis (2026). https://pubmed.ncbi.nlm.nih.gov/42169099/ [Registry record](../../evidence/SOURCES.md#e356).
+
+[^hc-e357]: Increasing engagement with cognitive-behavioral therapy (CBT) using generative AI: a randomized controlled trial (RCT) (2026). https://pubmed.ncbi.nlm.nih.gov/41540194/ [Registry record](../../evidence/SOURCES.md#e357).
+
+[^hc-e358]: Randomized controlled trials evaluating generative artificial intelligence-enabled mental health interventions among samples with clinically significant baseline symptoms: a systematic review and narrative synthesis (2026). https://pubmed.ncbi.nlm.nih.gov/43067149/ [Registry record](../../evidence/SOURCES.md#e358).
+
+<!-- local-citations:end -->

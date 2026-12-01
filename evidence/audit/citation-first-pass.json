@@ -1,0 +1,54 @@
+{
+  "base": "b16e5fea8cbb89191b68475a079bf8ae9fb45edd",
+  "registry": 376,
+  "claims": 196,
+  "documents": [
+    {
+      "path": "blueprint/policymakers/BOOK.md",
+      "anchors": 135,
+      "notes": 129,
+      "unresolved": [],
+      "candidates": [
+        {
+          "line": 130,
+          "excerpt": "Even when unit cost falls, expenditure can rise if appropriate volume increases sufficiently. A provider with 100,000 episodes costing 100 abstract units each spends ten million variable units. A 20% lower unit cost and 25% higher volume le"
+        }
+      ]
+    },
+    {
+      "path": "blueprint/healthcare-professionals/BOOK.md",
+      "anchors": 47,
+      "notes": 46,
+      "unresolved": [],
+      "candidates": []
+    },
+    {
+      "path": "blueprint/public/BOOK.md",
+      "anchors": 20,
+      "notes": 19,
+      "unresolved": [],
+      "candidates": []
+    },
+    {
+      "path": "blueprint/policymakers/README.md",
+      "anchors": 0,
+      "notes": 0,
+      "unresolved": [],
+      "candidates": []
+    },
+    {
+      "path": "blueprint/healthcare-professionals/README.md",
+      "anchors": 3,
+      "notes": 3,
+      "unresolved": [],
+      "candidates": []
+    },
+    {
+      "path": "blueprint/public/README.md",
+      "anchors": 0,
+      "notes": 0,
+      "unresolved": [],
+      "candidates": []
+    }
+  ]
+}

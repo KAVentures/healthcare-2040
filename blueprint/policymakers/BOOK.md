@@ -25,7 +25,7 @@ The comparison is not innovation against a perfect status quo. It is one actual,
 
 ## 1. Why a new operating model is needed
 
-The healthcare problem is not only the price of treatment. It is also whether appropriate care can be reached, whether information follows the patient and whether the system has sufficient resources to complete its responsibilities. WHO's 2025 monitoring report estimates that 4.6 billion people were not fully covered by essential health services in 2023 and 2.1 billion faced financial hardship from out-of-pocket spending in 2022. These are separate measures with potentially overlapping populations, not a count of people for whom a particular technology would work ([C046–C047](../../evidence/claims.json), [E121](../../evidence/SOURCES.md#e121), [WHO summary](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025)).
+The healthcare problem is not only the price of treatment. It is also whether appropriate care can be reached, whether information follows the patient and whether the system has sufficient resources to complete its responsibilities. WHO's 2025 monitoring report estimates that 4.6 billion people were not fully covered by essential health services in 2023 and 2.1 billion faced financial hardship from out-of-pocket spending in 2022. These are separate measures with potentially overlapping populations, not a count of people for whom a particular technology would work ([C046–C047](../../evidence/claims.json), [E121](../../evidence/SOURCES.md#e121), [WHO summary](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025)).[^hc-e121][^hc-e155]
 
 The needs of an insured patient waiting for an elective procedure are not identical to those of a rural patient unable to reach a qualified practitioner. Nor is the source of inefficiency identical in a tax-financed regional system and a fragmented multipayer system. A national strategy should distinguish deficits of information, professional time, physical capacity, affordability and institutional coordination. Several may interact.
 
@@ -45,17 +45,17 @@ A health ministry should be able to answer which services are ready, which remai
 
 ## 2. What the evidence tells us about technological progress
 
-Medical AI has already moved beyond examination questions in a number of narrowly defined contexts. A prospective trial of autonomous diabetic retinopathy detection established diagnostic accuracy in a specified adult primary-care task (C024). In a different randomized pediatric service study, ACCESS, point-of-care screening was completed by all 81 participants assigned to the intervention compared with 22% of 83 assigned to conventional referral and education. This is a striking access outcome in that academic service, not proof of improved long-term vision or authorization for every population (C029; [E107](../../evidence/SOURCES.md#e107), [trial record](https://pubmed.ncbi.nlm.nih.gov/38212308/)).
+Medical AI has already moved beyond examination questions in a number of narrowly defined contexts. A prospective trial of autonomous diabetic retinopathy detection established diagnostic accuracy in a specified adult primary-care task (C024). In a different randomized pediatric service study, ACCESS, point-of-care screening was completed by all 81 participants assigned to the intervention compared with 22% of 83 assigned to conventional referral and education. This is a striking access outcome in that academic service, not proof of improved long-term vision or authorization for every population (C029; [E107](../../evidence/SOURCES.md#e107), [trial record](https://pubmed.ncbi.nlm.nih.gov/38212308/)).[^hc-e087][^hc-e107]
 
 The reason for optimism is not simply that a computer can read a retinal image. A diagnostic capability can be placed where patients already receive care. It changes the cost of obtaining expertise and the number of handoffs required. A policy evaluation must still compare the whole service, including a feasible point-of-care human alternative, equipment, ungradable inputs, confirmatory appointments and treatment.
 
-A study of AI-assisted gestational-age measurement using novice-acquired ultrasound sweeps similarly illustrates a potential change in where a defined diagnostic measurement can be obtained (C059; [E191](../../evidence/SOURCES.md#e191)). It does not show that a complete obstetric ultrasound can be delegated or that pregnancy outcomes improve. The narrower result is strategically significant because it identifies a form of expertise that can be delivered differently.
+A study of AI-assisted gestational-age measurement using novice-acquired ultrasound sweeps similarly illustrates a potential change in where a defined diagnostic measurement can be obtained (C059; [E191](../../evidence/SOURCES.md#e191)). It does not show that a complete obstetric ultrasound can be delegated or that pregnancy outcomes improve. The narrower result is strategically significant because it identifies a form of expertise that can be delivered differently.[^hc-e191]
 
-The evidence on general-purpose reasoning is encouraging but more complex. A 50-physician randomized diagnostic-vignette study found that simply providing LLM access did not significantly improve physician scores, although the model alone scored higher than the physician groups on those tasks (C013; [E038](../../evidence/SOURCES.md#e038), [published study](https://pubmed.ncbi.nlm.nih.gov/39466245/)). Other controlled reasoning studies in the register report gains from assistance (C025–C026). These findings suggest that human–AI workflow design is an important independent variable. They do not establish clinical autonomy, and they should not be pooled as one effect.
+The evidence on general-purpose reasoning is encouraging but more complex. A 50-physician randomized diagnostic-vignette study found that simply providing LLM access did not significantly improve physician scores, although the model alone scored higher than the physician groups on those tasks (C013; [E038](../../evidence/SOURCES.md#e038), [published study](https://pubmed.ncbi.nlm.nih.gov/39466245/)). Other controlled reasoning studies in the register report gains from assistance (C025–C026). These findings suggest that human–AI workflow design is an important independent variable. They do not establish clinical autonomy, and they should not be pooled as one effect.[^hc-e089][^hc-e090][^hc-e038][^hc-url-1]
 
-A 2026 comparison of selected frontier general-purpose models and specialized clinical products supports evaluating both categories directly rather than assume specialization is always superior. Published correspondence challenged the breadth of its conclusions; the authors' reply acknowledged potential limitations of supplementary benchmarks while maintaining their conclusion under the real-query evaluation conditions (C001, C069). Neither the study nor the debate establishes clinical outcome superiority.
+A 2026 comparison of selected frontier general-purpose models and specialized clinical products supports evaluating both categories directly rather than assume specialization is always superior. Published correspondence challenged the breadth of its conclusions; the authors' reply acknowledged potential limitations of supplementary benchmarks while maintaining their conclusion under the real-query evaluation conditions (C001, C069). Neither the study nor the debate establishes clinical outcome superiority.[^hc-e001][^hc-e214][^hc-e215]
 
-The distinction becomes concrete in a pragmatic randomized primary-care trial involving 16 facilities in Kenya. The intervention did not demonstrate a significant reduction in treatment failure within 14 days (C006; [trial record](https://pubmed.ncbi.nlm.nih.gov/42362867/)). This is a reason to identify better tasks and workflows, not to ignore patient-outcome evidence or assume that a more recent model would necessarily have succeeded. The project's [targeted evidence recheck](../../research/evidence-reviews/2026-evidence-recheck.md) records important limitations.
+The distinction becomes concrete in a pragmatic randomized primary-care trial involving 16 facilities in Kenya. The intervention did not demonstrate a significant reduction in treatment failure within 14 days (C006; [trial record](https://pubmed.ncbi.nlm.nih.gov/42362867/)). This is a reason to identify better tasks and workflows, not to ignore patient-outcome evidence or assume that a more recent model would necessarily have succeeded. The project's [targeted evidence recheck](../../research/evidence-reviews/2026-evidence-recheck.md) records important limitations.[^hc-e006][^hc-url-2]
 
 We should take seriously both the strength of emerging models and their errors. The right response to impressive capability is more realistic and more ambitious evaluation, not automatic acceptance. The right response to a failure is to identify the mechanism and test solutions, not assume all future models will fail in the same way. The model family, retrieval access, context, prompt, checker and action permissions are part of the intervention.
 
@@ -63,19 +63,19 @@ We should take seriously both the strength of emerging models and their errors. 
 
 ### Prepare for agents that reason and act
 
-The October 2026 Science publication on sequential diagnosis reports 83.2% and 80.3% diagnostic accuracy for an AI orchestrator on complex case conference and emergency-department benchmarks, compared with 36.1% and 46.8% for participating generalist physicians (C090). These are controlled tasks, not prospective patient outcomes. They nevertheless motivate evaluating AI as an information-seeking reasoning system, not just a question-answering assistant. MIRA and AMIE research extends simulation into EHR and longitudinal encounters (C091–C093).
+The October 2026 Science publication on sequential diagnosis reports 83.2% and 80.3% diagnostic accuracy for an AI orchestrator on complex case conference and emergency-department benchmarks, compared with 36.1% and 46.8% for participating generalist physicians (C090). These are controlled tasks, not prospective patient outcomes. They nevertheless motivate evaluating AI as an information-seeking reasoning system, not just a question-answering assistant. MIRA and AMIE research extends simulation into EHR and longitudinal encounters (C091–C093).[^hc-e250][^hc-e252][^hc-e253][^hc-e248]
 
-The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation.
+The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation.[^hc-e260][^hc-e258][^hc-e259]
 
 An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
 
 ### An intervention can work without improving the ultimate endpoint
 
-The literature on AI-assisted colonoscopy provides a useful policy example. Earlier synthesis C030 reported a relative increase in overall adenoma detection. A newer October 2026 synthesis of randomized trials reports overall detection RR 1.16 (95% CI 1.12–1.20) across 63 trials, but advanced adenoma detection RR 1.03 (0.97–1.10) across 25 trials (C116). Advanced colorectal neoplasia detection did not clearly differ in five trials, while non-neoplastic detection increased in a separate subset (C117). The subsets differ; one cannot subtract their relative risks to reconstruct lesion mix in a common population. Nor can the reviews be counted as independent replications of overlapping trials.
+The literature on AI-assisted colonoscopy provides a useful policy example. Earlier synthesis C030 reported a relative increase in overall adenoma detection. A newer October 2026 synthesis of randomized trials reports overall detection RR 1.16 (95% CI 1.12–1.20) across 63 trials, but advanced adenoma detection RR 1.03 (0.97–1.10) across 25 trials (C116). Advanced colorectal neoplasia detection did not clearly differ in five trials, while non-neoplastic detection increased in a separate subset (C117). The subsets differ; one cannot subtract their relative risks to reconstruct lesion mix in a common population. Nor can the reviews be counted as independent replications of overlapping trials.[^hc-e110][^hc-e292]
 
 The policy response is to evaluate clinically meaningful endpoints and the consequences of downstream work. If a detection aid increases the number of findings, determine what kinds of findings are detected, what assessment and treatment follows, what burdens arise, and whether relevant patient outcomes improve. The result is not an argument against all detection assistance; it is an argument against purchasing a technology on an intermediate performance measure alone.
 
-The evidence also includes direct patient symptom outcomes in a 210-person randomized mental-health intervention (C060), with greater improvement at four and eight weeks against waitlist. Such findings are relevant to the ambition of expanding access to appropriate support. They do not establish equality to active human therapy, durability beyond the observed follow-up or safety of arbitrary chatbots. Design comparative trials that test actual access and clinical outcomes, with meaningful alternatives and appropriate response.
+The evidence also includes direct patient symptom outcomes in a 210-person randomized mental-health intervention (C060), with greater improvement at four and eight weeks against waitlist. Such findings are relevant to the ambition of expanding access to appropriate support. They do not establish equality to active human therapy, durability beyond the observed follow-up or safety of arbitrary chatbots. Design comparative trials that test actual access and clinical outcomes, with meaningful alternatives and appropriate response.[^hc-e189]
 
 ### A portfolio of clinical opportunities, not a universal deployment ladder
 
@@ -91,7 +91,7 @@ The patient is the connecting element of the health system. Today a person may p
 
 Consider a patient whose investigation indicates a need for additional assessment. A result becomes useful only when communicated appropriately, interpreted in context, linked to a decision, received by the responsible service and acted upon. An automated notification is not completed care. If the receiving service cannot respond, the task remains open and follows an approved escalation route. A system that generates more accurate findings but leaves more patients without follow-up may provide little net benefit.
 
-The same applies to hospital flow. If discharge depends on a staffed community service, faster medical documentation may not increase bed availability. A predictive dashboard can improve visibility without creating authority, personnel or treatment capacity. The NHS command centre evaluation in the evidence register found no consistent significant improvement across its measured flow and data-quality indicators (C052). This is a warning against treating visibility as a substitute for organizational change, not proof that all operational coordination is ineffective.
+The same applies to hospital flow. If discharge depends on a staffed community service, faster medical documentation may not increase bed availability. A predictive dashboard can improve visibility without creating authority, personnel or treatment capacity. The NHS command centre evaluation in the evidence register found no consistent significant improvement across its measured flow and data-quality indicators (C052). This is a warning against treating visibility as a substitute for organizational change, not proof that all operational coordination is ineffective.[^hc-e173]
 
 The proposed architecture has six functions: accessible patient entry, clinical context and reasoning, accountable workflow coordination, capacity management, learning from evidence, and governance. These functions can be supplied by several interoperable organizations. Every consequential action has a scope, owner, completion definition and fallback. An AI system must not grant itself greater permissions because it can produce a plausible plan.
 
@@ -99,21 +99,21 @@ The proposed architecture has six functions: accessible patient entry, clinical 
 
 ### Shift healthcare earlier, not merely faster
 
-There is a compelling opportunity to make evidence-supported preventive services accessible at scale. In a randomized trial of 368 adults referred to diabetes prevention, a fully automated AI-led programme met the prespecified noninferiority criterion for a 12-month composite outcome compared with human coaching (C085). This is concrete evidence for studying scalable support, not equivalence on diabetes incidence or all patient outcomes. The 15-percentage-point margin requires appraisal. Patient preference and viable alternatives matter.
+There is a compelling opportunity to make evidence-supported preventive services accessible at scale. In a randomized trial of 368 adults referred to diabetes prevention, a fully automated AI-led programme met the prespecified noninferiority criterion for a 12-month composite outcome compared with human coaching (C085). This is concrete evidence for studying scalable support, not equivalence on diabetes incidence or all patient outcomes. The 15-percentage-point margin requires appraisal. Patient preference and viable alternatives matter.[^hc-e239]
 
-Earlier detection also has important counterexamples. A 2026 randomized chest radiograph prioritization trial did not significantly shorten time to CT or lung cancer diagnosis (C081). The LOOP monitoring trial increased atrial fibrillation detection without demonstrating a significant reduction in stroke or systemic embolism (C083). Such results are reasons to invest in the complete diagnostic and treatment pathway, not to assume that more detection necessarily improves health.
+Earlier detection also has important counterexamples. A 2026 randomized chest radiograph prioritization trial did not significantly shorten time to CT or lung cancer diagnosis (C081). The LOOP monitoring trial increased atrial fibrillation detection without demonstrating a significant reduction in stroke or systemic embolism (C083). Such results are reasons to invest in the complete diagnostic and treatment pathway, not to assume that more detection necessarily improves health.[^hc-e234][^hc-e236]
 
 Fund appropriate prevention, confirmation, treatment and longitudinal response together. Evaluate the eligible population and actual patient outcomes rather than numbers of alerts or tests. The [prevention programme](../../implementation/prevention/README.md) includes research proposals for screening, monitoring and preventive support. The [screening workload model](../../research/simulations/screening-capacity/README.md) shows why even better access can create unresolved results if confirmation capacity is fixed.
 
-The learning infrastructure should also help relevant clinical research reach patients. AI-assisted trial prescreening has promising time and retrieval evidence (C088–C089), but eligibility and consent remain with qualified study teams. Evaluate actual offers, formal screening and enrollment rather than search scores.
+The learning infrastructure should also help relevant clinical research reach patients. AI-assisted trial prescreening has promising time and retrieval evidence (C088–C089), but eligibility and consent remain with qualified study teams. Evaluate actual offers, formal screening and enrollment rather than search scores.[^hc-e243][^hc-e245]
 
 ### Make prevention a complete service rather than a prediction
 
 A high-capability future offers the possibility of inexpensive, personalized longitudinal support that helps people receive appropriate care before preventable illness or deterioration becomes severe. The aim is not continual measurement for everyone. It is to make useful, evidence-supported interventions accessible and reliable, with patient choice and actual care available.
 
-The long-term Diabetes Prevention Program analysis published in 2025 reported an incidence hazard ratio of 0.76 for the original intensive lifestyle arm versus placebo over approximately 21 years (C128). Treatment arrangements changed during follow-up. This is strong motivation to study durable prevention; it does not establish that a new AI delivery system has the same effect. The separate AI-led DPP trial assessed a shorter-term composite (C085). Linking the two requires new evidence of sustained outcomes, not an assumption of equivalence.
+The long-term Diabetes Prevention Program analysis published in 2025 reported an incidence hazard ratio of 0.76 for the original intensive lifestyle arm versus placebo over approximately 21 years (C128). Treatment arrangements changed during follow-up. This is strong motivation to study durable prevention; it does not establish that a new AI delivery system has the same effect. The separate AI-led DPP trial assessed a shorter-term composite (C085). Linking the two requires new evidence of sustained outcomes, not an assumption of equivalence.[^hc-e302][^hc-e239]
 
-Existing simpler digital services are important comparators. TASMINH4 reported lower systolic pressure with structured self-monitoring and telemonitoring than usual care (C129). ENGAGE-HF reported improved medication optimization over 90 days, with an inconclusive measured health-status contrast (C130). Neither is evidence for an autonomous clinical agent. The AI-enabled LINK-HF2 feasibility study did not demonstrate fewer heart failure hospitalizations, and some communicated notifications lacked documented successful contact (C131–C132). These findings suggest that a stronger future intelligence service must close the loop between information and appropriate action rather than maximize detection.
+Existing simpler digital services are important comparators. TASMINH4 reported lower systolic pressure with structured self-monitoring and telemonitoring than usual care (C129). ENGAGE-HF reported improved medication optimization over 90 days, with an inconclusive measured health-status contrast (C130). Neither is evidence for an autonomous clinical agent. The AI-enabled LINK-HF2 feasibility study did not demonstrate fewer heart failure hospitalizations, and some communicated notifications lacked documented successful contact (C131–C132). These findings suggest that a stronger future intelligence service must close the loop between information and appropriate action rather than maximize detection.[^hc-e305][^hc-e303][^hc-e304]
 
 The institutional objective is to fund actual longitudinal services, with meaningful alternatives, accessible participation, explicit clinical scope, reliable response and follow-up. Compare existing evidence-supported programmes, ordinary access improvement and the strongest feasible AI-enabled configurations. The [first-year prevention programme](../../implementation/prevention/POLICY_PROGRAMME.md) proposes three candidate portfolios and a readiness-gated plan. The [cohort laboratory](../../research/simulations/longitudinal-prevention/README.md) shows with fictional assumptions how reach, retention, waning and competing events affect modeled disease-free time and expenditure. It is not a clinical forecast or evidence that preventive AI will pay for itself. An ambitious future requires investment in enduring benefit, not just faster generation of recommendations.
 
@@ -121,9 +121,9 @@ The institutional objective is to fund actual longitudinal services, with meanin
 
 Lower cognitive work costs can change healthcare economics in several ways. A service may use the same workforce to provide more appropriate care, spend more time on complex patients, reduce unpaid work, improve continuity, or realize actual financial savings. These are different benefits. A budget cannot count one released hour as both additional patient capacity and a reduction in paid hours.
 
-A descriptive physician time study from 2016 found substantial EHR and desk work in the observed practices (C037), but it does not establish how much work is unnecessary in a particular modern system. Some work performed at a computer is essential clinical reasoning. Local studies must distinguish actual tasks, review and correction, interruptions, and work shifted to other staff.
+A descriptive physician time study from 2016 found substantial EHR and desk work in the observed practices (C037), but it does not establish how much work is unnecessary in a particular modern system. Some work performed at a computer is essential clinical reasoning. Local studies must distinguish actual tasks, review and correction, interruptions, and work shifted to other staff.[^hc-e123]
 
-Observational scribe evidence in the project register illustrates this distinction: documentation time decreased while changes in visit counts were modest (C005). That can still be worthwhile if workers benefit or the quality of care improves. Do not define the outcome retrospectively to make a product look successful. Choose the intended benefit with the service and workforce beforehand.
+Observational scribe evidence in the project register illustrates this distinction: documentation time decreased while changes in visit counts were modest (C005). That can still be worthwhile if workers benefit or the quality of care improves. Do not define the outcome retrospectively to make a product look successful. Choose the intended benefit with the service and workforce beforehand.[^hc-e003]
 
 A synthetic capacity calculation makes the complementarity problem concrete. Suppose assessment and downstream care can each handle 100 appropriate episodes. Raising one stage to 160 leaves the capacity bound at 100. Raising both yields a bound of 160 if demand is sufficient. A small project that raises both by one has an immediate benefit, but an investment rule that selects it first can miss the much larger joint gain under a fixed budget. This is a mathematical example, not an estimate of hospital productivity.
 
@@ -135,17 +135,17 @@ See [WP001](../../research/working-papers/001-investment-complementarity.md), [W
 
 ### When useful medical intelligence becomes abundant
 
-The price-performance trajectory of general-purpose AI has already been striking. Stanford's 2025 AI Index reports a fall from $20 to $0.07 per million tokens for a comparable MMLU benchmark score between November 2022 and October 2024 (C101). This is not a medical performance comparison or a forecast of the cost of clinical agents. It illustrates why health systems should make their infrastructure adaptable to large improvements rather than optimize permanently around one model generation.
+The price-performance trajectory of general-purpose AI has already been striking. Stanford's 2025 AI Index reports a fall from $20 to $0.07 per million tokens for a comparable MMLU benchmark score between November 2022 and October 2024 (C101). This is not a medical performance comparison or a forecast of the cost of clinical agents. It illustrates why health systems should make their infrastructure adaptable to large improvements rather than optimize permanently around one model generation.[^hc-e269]
 
-The actual economic evidence is promising but still incomplete. A 2026 systematic review classified 36% of 98 evaluations as clearly favoring AI economically, increasing to 44% among higher-quality evaluations (C098). A separate review found that only 28% of 117 evaluations included implementation costs, and 57% included operational costs (C099). These reviews overlap in scope and cannot be combined as independent evidence of savings. They motivate full-cost assessment under CHEERS-AI and independent clinical evidence.
+The actual economic evidence is promising but still incomplete. A 2026 systematic review classified 36% of 98 evaluations as clearly favoring AI economically, increasing to 44% among higher-quality evaluations (C098). A separate review found that only 28% of 117 evaluations included implementation costs, and 57% included operational costs (C099). These reviews overlap in scope and cannot be combined as independent evidence of savings. They motivate full-cost assessment under CHEERS-AI and independent clinical evidence.[^hc-e265][^hc-e266]
 
-A more ambitious policy goal is universal access to suitable, evaluated medical intelligence, not unrestricted clinical autonomy. A core service could be financed through pooled funding rather than individual query charges, with accessible alternatives, appropriate clinical authority and actual receiving services. Compare different financing arrangements and conventional improvements. Cheap information is valuable only if the patient can obtain the next appropriate step. Historical insurance research demonstrates that expanded access and financial protection can have meaningful effects without immediate improvement on all clinical endpoints (C102); it does not establish the effect of AI.
+A more ambitious policy goal is universal access to suitable, evaluated medical intelligence, not unrestricted clinical autonomy. A core service could be financed through pooled funding rather than individual query charges, with accessible alternatives, appropriate clinical authority and actual receiving services. Compare different financing arrangements and conventional improvements. Cheap information is valuable only if the patient can obtain the next appropriate step. Historical insurance research demonstrates that expanded access and financial protection can have meaningful effects without immediate improvement on all clinical endpoints (C102); it does not establish the effect of AI.[^hc-e270]
 
 Reinvest the productivity dividend according to measured local need: expanded appropriate access, better care, improved professional working conditions, or actual lower expenditure. Distinguish resources, cash and outcomes. The [access-financing laboratory](../../research/simulations/abundant-access/README.md) and [dividend working note](../../research/working-papers/013-portfolio-dividend.md) show conditional accounting constraints; they do not forecast national budgets. The [abundant intelligence programme](../../implementation/abundant-intelligence/README.md) proposes comparative evaluations, funding, workforce transition and public-interest infrastructure.
 
 ### A more demanding quantitative test
 
-The November 2026 OECD/European Commission summary reports an estimated EU shortage of nearly 1.2 million doctors, nurses and midwives in 2024 despite a 25% increase in doctor numbers over the preceding decade (C077). This is a workforce planning estimate, not an estimate of jobs AI can replace. Workforce stock, skill mix, productive hours and receiving capacity need separate measurement. WHO workload-based staffing methods provide a useful existing foundation (C078).
+The November 2026 OECD/European Commission summary reports an estimated EU shortage of nearly 1.2 million doctors, nurses and midwives in 2024 despite a 25% increase in doctor numbers over the preceding decade (C077). This is a workforce planning estimate, not an estimate of jobs AI can replace. Workforce stock, skill mix, productive hours and receiving capacity need separate measurement. WHO workload-based staffing methods provide a useful existing foundation (C078).[^hc-e225][^hc-e226]
 
 The new multi-resource synthetic model follows an invented service through 2040. It starts with 100 physician FTE, 180 nursing FTE and 120,000 physical slots. Under its reference assumptions the terminal-year completion bound is 132,310 episodes. Stronger cognitive work savings alone give 132,310 because another resource limits completions. A joint scenario with greater physical capacity reaches 166,026; if demand is also higher, its backlog is 169,065. These are arithmetic illustrations, not forecasts or measured AI effects. A real workforce plan must establish actual time, roles, training, entry/exit, quality and service constraints.
 
@@ -159,7 +159,7 @@ Imagine a fictional hospital that reduces professional documentation time while 
 
 A regional or national compact could fund common evaluation and portable integration separately from service implementation. Service payments could cover appropriate availability, defined work and actual receiving costs. Where costs and benefits accrue to different organizations, compare legally feasible joint financing and existing arrangements. Protect quality, patient choice and appropriate access; payment per activity can encourage unnecessary volume, while fixed budgets can create incentives to restrict care. These are candidate mechanisms that need local comparison rather than universal conclusions.
 
-Economic evidence should guide the scale of commitments. C098–C099 show both the presence of favorable evaluations and substantial gaps in cost reporting. A falling model price is a reason to update comparisons, not evidence that the whole service has become inexpensive. Include unsuccessful attempts, verification, outages, switching, workforce training, shared infrastructure and actual clinical response. Evaluate budget impact separately from cost-effectiveness. A service can be cost-effective yet require additional annual funding; a service can lower expenditure and still be undesirable if access or health outcomes worsen.
+Economic evidence should guide the scale of commitments. C098–C099 show both the presence of favorable evaluations and substantial gaps in cost reporting. A falling model price is a reason to update comparisons, not evidence that the whole service has become inexpensive. Include unsuccessful attempts, verification, outages, switching, workforce training, shared infrastructure and actual clinical response. Evaluate budget impact separately from cost-effectiveness. A service can be cost-effective yet require additional annual funding; a service can lower expenditure and still be undesirable if access or health outcomes worsen.[^hc-e265][^hc-e266]
 
 ### Who receives the benefits?
 
@@ -169,9 +169,9 @@ The public case for AI-native healthcare should be based on the possibility of b
 
 ### What could happen to healthcare expenditure by 2040?
 
-The OECD's 2025 projections estimate 2.6% average annual real growth of per-capita public health expenditure over 2024–2045 in its base case, with different assumptions producing 2.3% and 2.7% (C125). The baseline already contains some relative productivity improvement. These scenarios do not quantify an AI revolution. In the European context the 2024 Ageing Report's baseline anticipates public long-term-care expenditure rising from 1.7% to 2.6% of EU GDP by 2070 (C127). More capable medical cognition might help, but much long-term care involves physical and relational work.
+The OECD's 2025 projections estimate 2.6% average annual real growth of per-capita public health expenditure over 2024–2045 in its base case, with different assumptions producing 2.3% and 2.7% (C125). The baseline already contains some relative productivity improvement. These scenarios do not quantify an AI revolution. In the European context the 2024 Ageing Report's baseline anticipates public long-term-care expenditure rising from 1.7% to 2.6% of EU GDP by 2070 (C127). More capable medical cognition might help, but much long-term care involves physical and relational work.[^hc-e118][^hc-e301]
 
-A serious AI-adjusted projection must distinguish future appropriate need, actual workforce supply, work per episode, physical capacity, adoption and expenditure. The Swedish primary-care staffing estimates published in June 2026 explicitly do not model future technology or new working methods (C126). They provide a useful ordinary-work reference rather than a number from which to subtract a speculative automation share.
+A serious AI-adjusted projection must distinguish future appropriate need, actual workforce supply, work per episode, physical capacity, adoption and expenditure. The Swedish primary-care staffing estimates published in June 2026 explicitly do not model future technology or new working methods (C126). They provide a useful ordinary-work reference rather than a number from which to subtract a speculative automation share.[^hc-e219]
 
 The project's [annual projection laboratory](../../research/simulations/projection-2040/README.md) compares five hypothetical trajectories through 2040. It illustrates how a service may deliver more appropriate episodes at lower unit cost while total expenditure rises, and how insufficient complementary capacity can prevent a technical improvement from clearing a backlog. These are fictional service calculations, not Swedish or global forecasts. Population health effects remain unestimated; an optional synthetic endpoint is included only to demonstrate cohort accounting. Before making a real budget commitment, calibrate against actual local data and independently assessed clinical outcomes. The goal is to make the economic possibility of radical progress assessable, not to promise a fixed percentage of savings.
 
@@ -191,11 +191,11 @@ See [autonomy framework](../../governance/AUTONOMY.md), [assurance design](../..
 
 ### Safety can advance through several mechanisms at once
 
-A November 2026 radiology benchmark reports that providing clean clinician-written evidence increased accuracy from 73.5% to 94.1% while high-risk errors fell from 12.0% to 2.6% (C107). This is an idealized evidence condition in a multiple-choice evaluation, not clinical outcome evidence. It illustrates why improving information and system design could amplify model progress. A longitudinal evaluation programme should test that proposition with fixed and refreshed representative tasks and actual prospective outcomes.
+A November 2026 radiology benchmark reports that providing clean clinician-written evidence increased accuracy from 73.5% to 94.1% while high-risk errors fell from 12.0% to 2.6% (C107). This is an idealized evidence condition in a multiple-choice evaluation, not clinical outcome evidence. It illustrates why improving information and system design could amplify model progress. A longitudinal evaluation programme should test that proposition with fixed and refreshed representative tasks and actual prospective outcomes.[^hc-e282]
 
-Actual care is not error-free. Historical US estimates of diagnostic harm (C110–C111) motivate better systems, but cannot be compared directly with AI benchmark scores or translated into an estimate of lives saved. Human–AI collaboration is also not universally superior: a 2026 meta-analysis found highly uncertain accuracy effects and a modest average composite-score gain in a small set of studies (C108–C109). Evaluate real alternatives, including strong standalone systems offline and increasingly delegated configurations where authorized.
+Actual care is not error-free. Historical US estimates of diagnostic harm (C110–C111) motivate better systems, but cannot be compared directly with AI benchmark scores or translated into an estimate of lives saved. Human–AI collaboration is also not universally superior: a 2026 meta-analysis found highly uncertain accuracy effects and a modest average composite-score gain in a small set of studies (C108–C109). Evaluate real alternatives, including strong standalone systems offline and increasingly delegated configurations where authorized.[^hc-e284][^hc-e285][^hc-e283]
 
-Delay in making a proven beneficial service available may have a meaningful opportunity cost. Premature use may also cause harm. An independently reviewed change process, inspired by established device change-control approaches (C112), could reduce unnecessary repetition while preserving evidence and oversight. The [safety–capability frontier programme](../../implementation/safety-frontier/README.md) provides the evaluation design, including all-case outcomes, funded response capacity and conditional delay accounting. No fixed date or synthetic target establishes safe autonomy.
+Delay in making a proven beneficial service available may have a meaningful opportunity cost. Premature use may also cause harm. An independently reviewed change process, inspired by established device change-control approaches (C112), could reduce unnecessary repetition while preserving evidence and oversight. The [safety–capability frontier programme](../../implementation/safety-frontier/README.md) provides the evaluation design, including all-case outcomes, funded response capacity and conditional delay accounting. No fixed date or synthetic target establishes safe autonomy.[^hc-e288]
 
 ## 6. Redesign institutions and professional work
 
@@ -223,7 +223,7 @@ Build an explicit transition agreement: which task changes are being tested, who
 
 A hospital may increasingly have access to medical reasoning that is far more capable and less expensive than current systems. Its architecture should make validated improvements available across emergency care, wards, diagnostics and procedures rather than require every department to purchase and maintain isolated intelligence. This does not make a hospital a software company: its distinctive resources include examination, nursing, physical treatment, trained teams, equipment, emergency response and trustworthy relationships.
 
-The clinical evidence illustrates the distinction between an intelligent output and a useful service. In a 2026 pragmatic cluster-randomized trial of 10,422 inpatient visits, a passive display of predictive deterioration risk did not significantly improve the primary outcome (C145). A systematic review of automated alerts reported a favorable cardiac arrest association based on two before-and-after studies, while its pooled mortality result was uncertain and heterogeneous (C146–C147). A separate cluster-randomized study of AI-enabled record abstraction and feedback improved a defined quality process measure by 13 percentage points (C148). None establishes the effectiveness of an autonomous hospital. Each addresses a different mechanism.
+The clinical evidence illustrates the distinction between an intelligent output and a useful service. In a 2026 pragmatic cluster-randomized trial of 10,422 inpatient visits, a passive display of predictive deterioration risk did not significantly improve the primary outcome (C145). A systematic review of automated alerts reported a favorable cardiac arrest association based on two before-and-after studies, while its pooled mortality result was uncertain and heterogeneous (C146–C147). A separate cluster-randomized study of AI-enabled record abstraction and feedback improved a defined quality process measure by 13 percentage points (C148). None establishes the effectiveness of an autonomous hospital. Each addresses a different mechanism.[^hc-e317][^hc-e316][^hc-e318]
 
 The appropriate investment portfolio compares actual clinical workflows and ordinary improvements with the strongest eligible AI-enabled designs. It must include receiving staff and physical services, actual treatment and follow-up, independent verification, patient access and recovery. A faster emergency assessment may increase boarding if inpatient throughput remains constrained. A better deterioration prediction may fail to help if a suitable response is unavailable. More reports or alerts may create work without improving health.
 
@@ -239,7 +239,7 @@ A complete episode can move through assessment, admission, active ward care and 
 
 If increasingly reliable medical intelligence becomes abundant, a primary-care institution may be able to devote less scarce professional time to reconstructing information and routine work, and more to appropriate assessment, complex uncertainty, relationships and physical care. The goal is not to convert every patient into a continuous monitoring subject. It is to make appropriate expertise and follow-up available when useful, with real receiving services.
 
-A 1,230-person randomized study of community health worker support reported reduced hospital-day utilization at six months (C151). A digital care-plan nudge reported a post-hoc appointment-completion gain (C152). These are different interventions and outcomes, neither an estimate of general AI effectiveness. A Cambodian cluster randomized study of electronic decision support did not establish reduced antibiotic prescribing (C153); discordance with recommendations was common but not necessarily inappropriate (C154). Remote consultation studies report different prescribing associations in different settings (C155–C157). These findings suggest that a stronger intelligence component must be evaluated against the actual conventional service and its resources.
+A 1,230-person randomized study of community health worker support reported reduced hospital-day utilization at six months (C151). A digital care-plan nudge reported a post-hoc appointment-completion gain (C152). These are different interventions and outcomes, neither an estimate of general AI effectiveness. A Cambodian cluster randomized study of electronic decision support did not establish reduced antibiotic prescribing (C153); discordance with recommendations was common but not necessarily inappropriate (C154). Remote consultation studies report different prescribing associations in different settings (C155–C157). These findings suggest that a stronger intelligence component must be evaluated against the actual conventional service and its resources.[^hc-e324][^hc-e327][^hc-e325][^hc-e321][^hc-e322][^hc-e323]
 
 The [primary and community care blueprint](../../implementation/primary-community-2040/README.md) proposes accessible entry, responsible longitudinal teams, evidence-based preventive and chronic care, specialist networks and selected hospital alternatives. Funding should support actual availability and complete care rather than reward contacts or assume that reduced referral volume is beneficial. Prepare interoperability and receiving capacity while investigating more capable task configurations. Maintain relational continuity when it matters and avoid making digital use a condition of care.
 
@@ -261,7 +261,7 @@ See [national programme](../../implementation/national-programme/README.md), [te
 
 ### Build the institutional capacity to keep up
 
-A new official European review in November 2026 identifies gaps in national preparation. Among 24 EU/EEA countries surveyed, seven had a national approach to adapting health technology assessment to AI, while two had AI-specific procurement guidance; only seven reported a national approach to workforce AI competence or awareness (C114–C115; E291). These survey findings describe reported policy arrangements, not the actual competence or clinical quality of any country. They should not be used to rank nations.
+A new official European review in November 2026 identifies gaps in national preparation. Among 24 EU/EEA countries surveyed, seven had a national approach to adapting health technology assessment to AI, while two had AI-specific procurement guidance; only seven reported a national approach to workforce AI competence or awareness (C114–C115; E291). These survey findings describe reported policy arrangements, not the actual competence or clinical quality of any country. They should not be used to rank nations.[^hc-e291]
 
 The implication for policy is to investigate how quickly a genuinely useful capability can be assessed, purchased, integrated and made available to patients. Institutions may be slow because of necessary clinical uncertainty or because they repeat work that could be shared. Distinguish the two. A regulatory approval and a value-for-money decision serve different purposes; neither establishes that a particular local workflow works in practice.
 
@@ -285,13 +285,13 @@ See [international profiles](../../systems/README.md), [equity toolkit](../../im
 
 ### A concrete starting point: Sweden
 
-The Swedish example illustrates why national financial context and operational budgets must be distinguished. SCB reports SEK 719 billion of current health expenditure in 2024, 11.2% of GDP, while a separate regional accounts measure reports SEK 348.711 billion of regional net healthcare cost excluding medicines within the pharmaceutical benefits scheme (C070–C071). Neither total is a measure of AI-addressable work. Avoid multiplying the national budget by an assumed automation percentage.
+The Swedish example illustrates why national financial context and operational budgets must be distinguished. SCB reports SEK 719 billion of current health expenditure in 2024, 11.2% of GDP, while a separate regional accounts measure reports SEK 348.711 billion of regional net healthcare cost excluding medicines within the pharmaceutical benefits scheme (C070–C071). Neither total is a measure of AI-addressable work. Avoid multiplying the national budget by an assumed automation percentage.[^hc-e216][^hc-e217]
 
-Sweden's July 2026 primary-care and municipal-care reforms clarify cooperation and access to medical assessment (C072). They create a practical starting point for studying whether increasingly capable intelligence can improve existing coordination duties, including timely handoffs, preparation of relevant information and continuity. Actual medical assessment, receiving capacity and clinical responsibility remain necessary.
+Sweden's July 2026 primary-care and municipal-care reforms clarify cooperation and access to medical assessment (C072). They create a practical starting point for studying whether increasingly capable intelligence can improve existing coordination duties, including timely handoffs, preparation of relevant information and continuity. Actual medical assessment, receiving capacity and clinical responsibility remain necessary.[^hc-e218]
 
 A hospital can release useful staffed capacity while a receiving community service incurs extra expenditure. A joint programme should measure each actor's actual resource and cash effect, then examine lawful financing and patient outcomes. In an invented example, a regional cash benefit of SEK 1.2 million and additional municipal expenditure of SEK 0.7 million leave a joint cash benefit of SEK 0.5 million. A payment between SEK 0.7 and 1.2 million could leave neither institution financially worse off, assuming those measured cash effects really exist. The example is not an empirical Swedish saving. Released capacity without a cash effect changes the result.
 
-England's existing neighbourhood policy and the United States' applicable interoperability requirements point toward different early studies (C075–C076). The shared principle is to redesign a real organizational boundary and compare the entire patient pathway. The proposed [comparative matrix](../../systems/COMPARATIVE_PILOT_MATRIX.md) and [Sweden implementation programme](../../systems/sweden/IMPLEMENTATION_2040.md) make these choices concrete.
+England's existing neighbourhood policy and the United States' applicable interoperability requirements point toward different early studies (C075–C076). The shared principle is to redesign a real organizational boundary and compare the entire patient pathway. The proposed [comparative matrix](../../systems/COMPARATIVE_PILOT_MATRIX.md) and [Sweden implementation programme](../../systems/sweden/IMPLEMENTATION_2040.md) make these choices concrete.[^hc-e222][^hc-e223][^hc-e224]
 
 ### The first portfolio in different systems
 
@@ -303,11 +303,11 @@ Invest in transferability of evaluation methods and evidence records, not blind 
 
 ### Different institutions require different implementation sequences
 
-There is no reason to assume that the same AI investment will be most valuable in every health system. OECD's 2025 country notes describe hospital bed densities of 12.5 per thousand in Japan, 7.7 in Germany and 1.9 in Sweden, compared with an OECD average of 4.2 (C118). These are not available staffed acute beds, a quality ranking or a measurement of marginal capacity. They illustrate why one should investigate actual local resources rather than impose a universal organizational design.
+There is no reason to assume that the same AI investment will be most valuable in every health system. OECD's 2025 country notes describe hospital bed densities of 12.5 per thousand in Japan, 7.7 in Germany and 1.9 in Sweden, compared with an OECD average of 4.2 (C118). These are not available staffed acute beds, a quality ranking or a measurement of marginal capacity. They illustrate why one should investigate actual local resources rather than impose a universal organizational design.[^hc-e071][^hc-e072][^hc-e073]
 
-Germany's ePA and emergency-care reforms create a context for evaluating cross-sector continuity; statutory ambulatory payment arrangements must be accounted for (C019, C119–C120). Singapore's Healthier SG family-doctor enrolment and payment design, and the reported Health Plan AI beta, provide an opportunity to study preventive and longitudinal services (C121). The announced NEHR connection grant is an example of financing infrastructure separately from clinical service delivery (C122), not evidence of its return on investment.
+Germany's ePA and emergency-care reforms create a context for evaluating cross-sector continuity; statutory ambulatory payment arrangements must be accounted for (C019, C119–C120). Singapore's Healthier SG family-doctor enrolment and payment design, and the reported Health Plan AI beta, provide an opportunity to study preventive and longitudinal services (C121). The announced NEHR connection grant is an example of financing infrastructure separately from clinical service delivery (C122), not evidence of its return on investment.[^hc-e293][^hc-e294][^hc-e056][^hc-e295][^hc-e296][^hc-e297]
 
-Japan's digital-health dashboards identify implementation measures that can be used to select and compare services, but an electronic prescription interface does not by itself establish improved continuity. In India, the September 2026 administrative report describes extensive ABHA account and linked-record counts (C123). A record or account is not a completed care episode. District-level evaluation must include actual receiving capacity, language, affordability and alternative routes. In resource-constrained settings, the most valuable investment might be ordinary transport, medicines or staff, or a combination with validated intelligence.
+Japan's digital-health dashboards identify implementation measures that can be used to select and compare services, but an electronic prescription interface does not by itself establish improved continuity. In India, the September 2026 administrative report describes extensive ABHA account and linked-record counts (C123). A record or account is not a completed care episode. District-level evaluation must include actual receiving capacity, language, affordability and alternative routes. In resource-constrained settings, the most valuable investment might be ordinary transport, medicines or staff, or a combination with validated intelligence.[^hc-e299]
 
 The expanded [eight-context implementation matrix](../../systems/COMPARATIVE_IMPLEMENTATION_2040.md) connects each proposal to institutions, financing, ordinary comparators and counterexamples. Countries can reuse evaluation and technical methods without assuming identical effects. A successful local study supplies a mechanism and evidence with boundaries, not a global authorization.
 
@@ -331,7 +331,7 @@ A synthetic transition model in the repository compares six trajectories. Its ac
 
 Consider a more ambitious conditional future: medical AI outperforms current care on substantial defined cognitive tasks, with reliable execution and substantially lower total costs. A health system should then be able to reorganize its work, rather than permanently require all of today's manual cognitive processes. The evidence needed for this premise is prospective and task-specific; benchmark superiority alone is insufficient.
 
-Start at the destination: a patient can reach suitable medical intelligence through an accessible service, the next appropriate action has an owner, physical care is available, and the system continuously improves through independently reviewed outcomes. Work backwards from those functions to identify the prerequisites in information, evaluation, authority, financing, workforce, procurement and capacity. This is the established foresight technique of backcasting (C104), applied here to healthcare transformation. The patient-oriented goal also builds on WHO's 2016 integrated care framework (C105).
+Start at the destination: a patient can reach suitable medical intelligence through an accessible service, the next appropriate action has an owner, physical care is available, and the system continuously improves through independently reviewed outcomes. Work backwards from those functions to identify the prerequisites in information, evaluation, authority, financing, workforce, procurement and capacity. This is the established foresight technique of backcasting (C104), applied here to healthcare transformation. The patient-oriented goal also builds on WHO's 2016 integrated care framework (C105).[^hc-e274][^hc-e275][^hc-e276][^hc-e277][^hc-e278]
 
 Early preparation can be valuable even if the strongest clinical capabilities arrive later. Conversely, premature purchases can become obsolete. The project's [end-state programme](../../implementation/end-state/README.md) compares rapid, uneven, constrained and shared-component failure scenarios. Its dependency model illustrates why reducing a noncritical technical delay need not accelerate the overall service. Use these conditional mechanisms to guide local research and preparation, not to promise a date for clinical autonomy.
 
@@ -371,9 +371,9 @@ The public case for this transition is straightforward. Scientific progress shou
 
 One of the greatest opportunities of abundant medical intelligence is not a faster individual consultation but a faster scientific learning cycle. A health system could continuously identify consequential new evidence, compare it with prior findings, investigate disagreements and prepare local decisions for independent review. The opportunity extends to research design, trial participation and the evaluation of increasingly capable AI itself.
 
-The evidence warrants a differentiated approach. An October 2026 living rapid review reported high median recall and precision for tools identifying randomized trials, but weak recall for search automation and only moderate agreement on one bias-assessment task (C134–C135). These are heterogeneous evaluations of tools studied through October 2025, not a limit on current or future systems. A better classifier cannot recover a paper never found. Test powerful new systems on complete review questions, including omissions, source fidelity, study-family linkage, conflicting findings and independently assessed clinical consequences.
+The evidence warrants a differentiated approach. An October 2026 living rapid review reported high median recall and precision for tools identifying randomized trials, but weak recall for search automation and only moderate agreement on one bias-assessment task (C134–C135). These are heterogeneous evaluations of tools studied through October 2025, not a limit on current or future systems. A better classifier cannot recover a paper never found. Test powerful new systems on complete review questions, including omissions, source fidelity, study-family linkage, conflicting findings and independently assessed clinical consequences.[^hc-e307]
 
-A 2025 Cochrane review of audit and feedback reported a mean absolute improvement in desired professional practice of 6.2 percentage points (C136). That is not an AI effect or a pooled health outcome. It provides an important conventional comparator: improved evidence and feedback may already help. A national programme should compare ordinary improvement with AI-assisted synthesis and integrated implementation. The endpoint is not more generated guidance. It is an appropriate change in real care, or a justified decision not to change.
+A 2025 Cochrane review of audit and feedback reported a mean absolute improvement in desired professional practice of 6.2 percentage points (C136). That is not an AI effect or a pooled health outcome. It provides an important conventional comparator: improved evidence and feedback may already help. A national programme should compare ordinary improvement with AI-assisted synthesis and integrated implementation. The endpoint is not more generated guidance. It is an appropriate change in real care, or a justified decision not to change.[^hc-e242]
 
 The [learning acceleration programme](../../implementation/learning/ACCELERATION_PROGRAMME.md) proposes shared evidence functions, locally accountable decisions and a versioned correction process. Embedded research and pragmatic comparative evaluations should address decisions that matter to patients and that institutions can actually act upon. Neither rapid synthesis nor automated analysis replaces appropriate clinical, research and legal authority.
 
@@ -381,11 +381,11 @@ If future AI systems become substantially better at scientific reasoning, instit
 
 ### A second dividend: accelerating scientific discovery
 
-The most ambitious opportunity for medical AI is not simply to deliver existing knowledge more efficiently. It is to help discover better knowledge. AlphaFold 3 demonstrates improved performance on specific molecular prediction tasks (C139), while a small randomized early-phase study of an AI-discovered drug candidate illustrates progress into clinical evaluation (C140). Neither establishes a higher average drug approval rate or definitive efficacy. The November 2026 OpenScientist report describes biomedical research agents with external and hidden-data evaluation (C141), and the AI Scientist study demonstrates automated machine-learning research workflows (C142). These are different kinds of evidence at different stages.
+The most ambitious opportunity for medical AI is not simply to deliver existing knowledge more efficiently. It is to help discover better knowledge. AlphaFold 3 demonstrates improved performance on specific molecular prediction tasks (C139), while a small randomized early-phase study of an AI-discovered drug candidate illustrates progress into clinical evaluation (C140). Neither establishes a higher average drug approval rate or definitive efficacy. The November 2026 OpenScientist report describes biomedical research agents with external and hidden-data evaluation (C141), and the AI Scientist study demonstrates automated machine-learning research workflows (C142). These are different kinds of evidence at different stages.[^hc-e310][^hc-e311][^hc-e312][^hc-e313]
 
 A government can invest in reusable research infrastructure, transparent data and analysis provenance, independent verification, clinical study capacity and appropriate translation. As more capable systems emerge, they may reduce the cost of investigating hypotheses and identifying errors. A discovery engine alone will not ensure that the findings are true or clinically useful. Track the full attempted-question denominator, independent validation and actual cost, including negative results. The [research-native architecture](../../implementation/research-native/README.md) proposes these functions without granting autonomous clinical or experimental authority.
 
-Healthcare systems themselves can become research subjects in a constructive sense: study which information, workforce, capacity and financing arrangements improve appropriate care. Use established causal methods and meaningful comparators. TARGET reporting guidance (C143) emphasizes making the hypothetical trial, data mapping and assumptions explicit. A 2026 methodological review (C144) documents gaps in published observational emulation practices. Better research tools should improve this rigor, not make it easier to generate unsupported causal claims.
+Healthcare systems themselves can become research subjects in a constructive sense: study which information, workforce, capacity and financing arrangements improve appropriate care. Use established causal methods and meaningful comparators. TARGET reporting guidance (C143) emphasizes making the hypothetical trial, data mapping and assumptions explicit. A 2026 methodological review (C144) documents gaps in published observational emulation practices. Better research tools should improve this rigor, not make it easier to generate unsupported causal claims.[^hc-e314][^hc-e315]
 
 The objective is a higher rate of verified and clinically useful discoveries, not an explosion in publication counts. Fund independent confirmation as well as generation; the [synthetic discovery funnel](../../research/simulations/discovery-verification/README.md) illustrates the difference. Keep the actual authority to change clinical practice distinct from every research output.
 
@@ -393,7 +393,7 @@ The objective is a higher rate of verified and clinically useful discoveries, no
 
 A future health system should be able to follow a person's care across organizations without assuming that more electronic activity means more care. A hospital may prepare discharge documentation faster, while a primary care team, specialist or municipality absorbs more work. This is a joint system design problem. An appropriate transfer requires an available receiving service, accountable ownership and actual follow-through.
 
-Existing transition-care research supports investigation, not universal deployment. C159 and C160 describe favorable pooled readmission findings for some conventional service interventions, while C161 registers a randomized trial that did not establish superiority on its composite outcome. C162 and C163 describe important evidence and design gaps. These findings do not establish that autonomous AI improves care. Use strong conventional comparators and clinical outcomes, not simply the number of transfers or fewer admissions.
+Existing transition-care research supports investigation, not universal deployment. C159 and C160 describe favorable pooled readmission findings for some conventional service interventions, while C161 registers a randomized trial that did not establish superiority on its composite outcome. C162 and C163 describe important evidence and design gaps. These findings do not establish that autonomous AI improves care. Use strong conventional comparators and clinical outcomes, not simply the number of transfers or fewer admissions.[^hc-e328][^hc-e329][^hc-e330][^hc-e332][^hc-e333]
 
 Invest in interoperable responsibility and outcome measurement alongside actual community resources. Fund the work of receiving teams rather than treating a sender's time savings as a societal saving. Compare costs across the relevant organizations and include household burden and access for nonusers. Establish a practical alternative and recovery process if a digital component is unavailable. A system can restore its software while care obligations remain unresolved.
 
@@ -403,7 +403,7 @@ The [cross-setting implementation programme](../../implementation/cross-setting-
 
 The availability of increasingly capable intelligence makes regional coordination more promising, but it does not make physical healthcare abundant by itself. Share evidence infrastructure, preparation, evaluation and specialist expertise where appropriate while preserving accessible physical services and continuity. Optional pooling differs from mandatory centralization. The former may open additional routes; the latter can remove existing routes.
 
-Existing evidence suggests that single-entry specialist intake can shorten initial waits, whereas hospital reconfiguration can increase travel even when selected inpatient measures improve (C164–C165). Official European reports identify uneven geographical and digital access (C166–C167), and travel-outcome studies are heterogeneous (C168). These are not effects of AI. Evaluate complete care, the eligible population including nonusers, travel, outcomes, continuity and costs.
+Existing evidence suggests that single-entry specialist intake can shorten initial waits, whereas hospital reconfiguration can increase travel even when selected inpatient measures improve (C164–C165). Official European reports identify uneven geographical and digital access (C166–C167), and travel-outcome studies are heterogeneous (C168). These are not effects of AI. Evaluate complete care, the eligible population including nonusers, travel, outcomes, continuity and costs.[^hc-e335][^hc-e336][^hc-e337][^hc-e206][^hc-e339]
 
 An apparent regional surplus can coexist with inaccessible care for a specific catchment. The [regional model](../../research/simulations/regional-access/README.md) formalizes this distinction with exact capacity cuts and joint service-floor feasibility under fictional assumptions. The result is a diagnostic for inconsistent assumptions, not a clinical allocation rule. Invest in actual receiving resources, accessible alternatives and resilience; independently test changes against strong conventional improvement.
 
@@ -411,13 +411,13 @@ An apparent regional surplus can coexist with inaccessible care for a specific c
 
 ## Closing the longitudinal follow-up gap
 
-An increasingly capable intelligence layer could help services identify outstanding work, prepare context and make it easier for a responsible team to act. A conventional randomized study of 11,980 people with overdue abnormal screening results reported adjusted 120-day follow-up of 22.9% in usual care, 22.7% with reminders alone, and about 31% with outreach-containing interventions. A separate quality-improvement collaborative did not demonstrate improvement. These supplemental sources are linked in the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md), pending canonical extraction and independent review. They do not establish an AI effect.
+An increasingly capable intelligence layer could help services identify outstanding work, prepare context and make it easier for a responsible team to act. A conventional randomized study of 11,980 people with overdue abnormal screening results reported adjusted 120-day follow-up of 22.9% in usual care, 22.7% with reminders alone, and about 31% with outreach-containing interventions. A separate quality-improvement collaborative did not demonstrate improvement. These supplemental sources are linked in the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md), pending canonical extraction and independent review. They do not establish an AI effect.[^hc-url-3]
 
 A better institution should distinguish the person roster, established eligible obligations, contact, actual completion, uncertainty and patient choice. Evaluate missed opportunities using independent reference sampling of both flagged and unflagged records, not merely the accuracy of generated reminders. Measure meaningful health outcomes, actual receiving services and access including nonusers. Relational, informational and management continuity are distinct. The [methodological working note](../../research/working-papers/027-panel-denominators.md) illustrates the limits of incomplete denominators and flag-only review.
 
 ## Administrative redesign
 
-Remove unnecessary requirements before automating them. Evidence illustrates why documentation minutes and complete service outcomes must remain distinct: a Singapore observational study found less documentation time but no significant total cycle-time reduction, and a small Scandinavian crossover coding trial found shorter coding time for longer texts without a statistically significant accuracy improvement (C169–C170). Other administrative evaluations are configuration-specific (C171–C174).
+Remove unnecessary requirements before automating them. Evidence illustrates why documentation minutes and complete service outcomes must remain distinct: a Singapore observational study found less documentation time but no significant total cycle-time reduction, and a small Scandinavian crossover coding trial found shorter coding time for longer texts without a statistically significant accuracy improvement (C169–C170). Other administrative evaluations are configuration-specific (C171–C174).[^hc-e341][^hc-e342][^hc-e343][^hc-e344][^hc-e345][^hc-e346]
 
 Compare actual work across clinicians, nurses, administrative staff, payers and patients. A provider's increased reimbursement is not necessarily a societal saving, and released time need not reduce budgets. Invest in accurate and accessible workflows, independently evaluate clinical and financial consequences and retain accountable alternatives. The [administration programme](../../implementation/administration-2040/README.md) and WP028 provide proposed evaluation tools, not empirical fiscal forecasts.
 
@@ -429,7 +429,7 @@ The [education programme](../../implementation/education-2040/README.md) propose
 
 ## Rural and resource-constrained service packages
 
-Cheap intelligence can extend expertise into settings with limited workforce and connectivity, but cannot create medicines, transport, examination or receiving capacity by itself. Recent rural hypertension and HIV service studies evaluate defined packages of human-delivered care and digital support, not unrestricted frontier AI (C175–C177). A November 2026 Lesotho cluster trial met its prespecified noninferiority margin in adults with already controlled treated hypertension; it does not justify generalizing task authority to different conditions or jurisdictions. A separate mixed-methods study reported low use of a provided decision-support tool (C178). Pediatric decision-support studies concern specific configurations, prescribing and uptake (C179–C180); these are not interchangeable with patient outcomes.
+Cheap intelligence can extend expertise into settings with limited workforce and connectivity, but cannot create medicines, transport, examination or receiving capacity by itself. Recent rural hypertension and HIV service studies evaluate defined packages of human-delivered care and digital support, not unrestricted frontier AI (C175–C177). A November 2026 Lesotho cluster trial met its prespecified noninferiority margin in adults with already controlled treated hypertension; it does not justify generalizing task authority to different conditions or jurisdictions. A separate mixed-methods study reported low use of a provided decision-support tool (C178). Pediatric decision-support studies concern specific configurations, prescribing and uptake (C179–C180); these are not interchangeable with patient outcomes.[^hc-e348][^hc-e349][^hc-e350][^hc-e352][^hc-e353][^hc-e351]
 
 Prioritize local ownership, trained and appropriately compensated staff, actual medicines and receiving services, sustainable maintenance, patient choice and ordinary alternatives. Evaluate offline-capable tools in the environments where they will operate, with actual device and power constraints, languages, authorized scope and reconciliation after interruptions. Compare against conventional investment and measure whole-cohort access and outcomes. The [resource-constrained service programme](../../implementation/resource-constrained-2040/README.md) and WP031 describe a testable architecture and invented service-flow model, not a country forecast.
 
@@ -443,7 +443,7 @@ The [clinical responsibility programme](../../implementation/responsibility-2040
 
 ## Accelerate therapeutic discovery and actual translation
 
-Medical intelligence may change scientific work as well as care delivery. Computational systems can make it easier to investigate promising hypotheses, organize evidence and prioritize candidates. The 2025 randomized early-phase rentosertib trial is evidence of an AI-discovered candidate reaching clinical investigation, not proof of a generally accelerated or successful pipeline. Individualized cancer immunotherapy and a reported patient-specific experimental rare-disease therapy illustrate the possibility of more personalized intervention. These are configuration-specific precedents with important remaining uncertainties. The [supplemental evidence note](../../research/evidence-reviews/2026-therapeutic-innovation.md) preserves distinctions among studies, same-cohort follow-up and regulatory guidance; it awaits canonical extraction and independent appraisal.
+Medical intelligence may change scientific work as well as care delivery. Computational systems can make it easier to investigate promising hypotheses, organize evidence and prioritize candidates. The 2025 randomized early-phase rentosertib trial is evidence of an AI-discovered candidate reaching clinical investigation, not proof of a generally accelerated or successful pipeline. Individualized cancer immunotherapy and a reported patient-specific experimental rare-disease therapy illustrate the possibility of more personalized intervention. These are configuration-specific precedents with important remaining uncertainties. The [supplemental evidence note](../../research/evidence-reviews/2026-therapeutic-innovation.md) preserves distinctions among studies, same-cohort follow-up and regulatory guidance; it awaits canonical extraction and independent appraisal.[^hc-e311]
 
 Build shared research and validation infrastructure alongside capable discovery tools. Actual trial networks, independent evidence, regulatory review, manufacturing, affordability, diagnostic services and longitudinal patient care remain important. If computational discovery produces many more candidates but receiving stages cannot process them, an institution can accumulate unfinished research rather than deliver more effective treatments. A lower discovery cost need not reduce final prices. The [therapeutic innovation programme](../../implementation/therapeutics-2040/README.md) proposes comparative investment decisions across this complete pathway.
 
@@ -451,7 +451,7 @@ The [quantitative working note](../../research/working-papers/032-therapeutic-tr
 
 ## Mental healthcare and continuity
 
-Accessible mental healthcare should build on strong ordinary and collaborative services, with voluntary, appropriately evaluated digital options rather than mandatory chatbot use. Evidence concerning collaborative care and guided internet CBT (C181–C183) is distinct from studies of generative AI. The latter include short-term symptom findings in a specific waitlist-controlled trial (C060) and evidence of greater engagement without established superior symptom or safety outcomes (C184). Recent review evidence emphasizes remaining uncertainty and the need for more rigorous evaluation (C185). The indexed extracts require independent full-text appraisal.
+Accessible mental healthcare should build on strong ordinary and collaborative services, with voluntary, appropriately evaluated digital options rather than mandatory chatbot use. Evidence concerning collaborative care and guided internet CBT (C181–C183) is distinct from studies of generative AI. The latter include short-term symptom findings in a specific waitlist-controlled trial (C060) and evidence of greater engagement without established superior symptom or safety outcomes (C184). Recent review evidence emphasizes remaining uncertainty and the need for more rigorous evaluation (C185). The indexed extracts require independent full-text appraisal.[^hc-e354][^hc-e355][^hc-e356][^hc-e189][^hc-e357][^hc-e358]
 
 Invest in actual human support, clinical assessment, appropriate receiving services, confidentiality, accessibility and continuity. Measure patient-defined outcomes, functioning, harms, nonuse and missing follow-up, not only engagement. The [mental healthcare programme](../../implementation/mental-health-2040/README.md) and WP033 examine the resource implications of voluntary access, repeated participation, return pathways and reassessment in an invented accounting network. The model excludes acute presentations and cannot establish clinical efficacy or safety.
 
@@ -459,7 +459,7 @@ Invest in actual human support, clinical assessment, appropriate receiving servi
 
 The long-term objective is not merely survival but opportunities to live well, including for people with chronic illness or disability. WHO's healthy-ageing framework emphasizes function and supportive environments. A capable intelligence infrastructure may improve access to established prevention, rehabilitation and longitudinal care while supporting independently evaluated research into ageing mechanisms. These are distinct tracks; speculative breakthroughs must not displace appropriate established care.
 
-In the LIFE randomized trial, structured physical activity reduced the studied major mobility disability endpoint compared with health education (30.1% versus 35.5%, HR 0.82, 95% CI 0.69–0.98). US POINTER studied a cognitive composite under two lifestyle arrangements; CALERIE assessed biological-age measures in a post-hoc analysis, and PEARL studied experimental geroscience over 48 weeks. None establishes a general AI effect or human lifespan extension. The [supplemental evidence note](../../research/evidence-reviews/2026-healthy-lifespan.md) awaits independent appraisal and canonical extraction.
+In the LIFE randomized trial, structured physical activity reduced the studied major mobility disability endpoint compared with health education (30.1% versus 35.5%, HR 0.82, 95% CI 0.69–0.98). US POINTER studied a cognitive composite under two lifestyle arrangements; CALERIE assessed biological-age measures in a post-hoc analysis, and PEARL studied experimental geroscience over 48 weeks. None establishes a general AI effect or human lifespan extension. The [supplemental evidence note](../../research/evidence-reviews/2026-healthy-lifespan.md) awaits independent appraisal and canonical extraction.[^hc-url-4][^hc-url-5][^hc-url-6]
 
 Invest in accessible physical and social services alongside increasingly capable scientific tools. Measure survival, function, wellbeing, participation, harms, actual support and costs. The [healthy-lifespan programme](../../implementation/healthy-lifespan-2040/README.md) and [working note](../../research/working-papers/034-healthy-lifespan.md) distinguish survival gains from functional improvements and demonstrate how missing observations can obscure whole-cohort outcomes. Their fictional simulations do not predict national spending or years of life gained. A greater need for support is not evidence that extending life is undesirable.
 
@@ -471,13 +471,13 @@ The [precision programme](../../implementation/precision-medicine-2040/README.md
 
 ## Physical care, surgical robotics and intelligent assistance
 
-The next frontier of medical intelligence includes physical work, but text reasoning and safe physical execution are distinct. Robot-assisted surgery already has procedure-specific randomized evidence. iROC reported more days alive and outside hospital after its studied cystectomy arrangement; ROLARR did not establish superiority for conversion to open surgery; REAL reported a favorable three-year recurrence outcome in a different rectal cancer population. Experimental STAR and SRT-H research remains preclinical or ex vivo. See the [supplemental evidence note](../../research/evidence-reviews/2026-physical-care-robotics.md). These studies cannot establish unrestricted autonomous human surgery.
+The next frontier of medical intelligence includes physical work, but text reasoning and safe physical execution are distinct. Robot-assisted surgery already has procedure-specific randomized evidence. iROC reported more days alive and outside hospital after its studied cystectomy arrangement; ROLARR did not establish superiority for conversion to open surgery; REAL reported a favorable three-year recurrence outcome in a different rectal cancer population. Experimental STAR and SRT-H research remains preclinical or ex vivo. See the [supplemental evidence note](../../research/evidence-reviews/2026-physical-care-robotics.md). These studies cannot establish unrestricted autonomous human surgery.[^hc-url-7][^hc-url-8][^hc-url-9]
 
 The [physical-care programme](../../implementation/physical-care-2040/README.md) distinguishes surgeon control, bounded assistance, physical resources, team competence, interruption and appropriate recovery. The [working note](../../research/working-papers/036-physical-care-capacity.md) illustrates simultaneous room, staff, device and receiving constraints and common-dependency limitations. More devices alone may not improve actual completed care. Invest in meaningful clinical evidence and complete services, compare stronger ordinary alternatives, and preserve patient choice. No clinical deployment or authorization follows from a synthetic model.
 
 ## Emergency medicine, intensive care and real-time clinical intelligence
 
-A capable intelligence layer may help acute services organize rapidly changing clinical information, recognize uncertainty and coordinate timely appropriate care. Existing evidence is heterogeneous: the 2026 randomized passive deterioration-risk display trial E316 did not establish improvement in its clinical primary outcome. COMPOSER's before-and-after evaluation reported favorable associations, whereas the 2021 external validation of a proprietary sepsis model demonstrated substantial missed cases and notification burden in the studied configuration. Continuous postoperative monitoring reduced desaturation duration in a defined randomized comparison, but this is not a demonstrated mortality effect. See the [acute-care evidence note](../../research/evidence-reviews/2026-acute-care-monitoring.md), whose additional records await canonical extraction and independent appraisal.
+A capable intelligence layer may help acute services organize rapidly changing clinical information, recognize uncertainty and coordinate timely appropriate care. Existing evidence is heterogeneous: the 2026 randomized passive deterioration-risk display trial E316 did not establish improvement in its clinical primary outcome. COMPOSER's before-and-after evaluation reported favorable associations, whereas the 2021 external validation of a proprietary sepsis model demonstrated substantial missed cases and notification burden in the studied configuration. Continuous postoperative monitoring reduced desaturation duration in a defined randomized comparison, but this is not a demonstrated mortality effect. See the [acute-care evidence note](../../research/evidence-reviews/2026-acute-care-monitoring.md), whose additional records await canonical extraction and independent appraisal.[^hc-e316]
 
 The [acute-care programme](../../implementation/acute-care-2040/README.md) emphasizes information availability at the decision time, independent reference episodes, actual assessment, receiving capacity, physical care and service recovery. A retrospective evaluation that admits later observations or corrections may exaggerate what a system could have known, although leakage need not favor a particular model. Notification count is not a count of successfully treated people.
 
@@ -485,7 +485,7 @@ The [working note](../../research/working-papers/037-temporal-alert-response.md)
 
 ## Public-health intelligence and proactive population care
 
-A future health system should anticipate population needs using accountable surveillance, qualified epidemiology and actual public-health and healthcare services. CDC FluSight's 2025–2026 ensemble ranked seventh among 39 evaluated models and consistently surpassed the baseline across evaluated jurisdictions. Its preceding seasonal evaluation reported performance losses during rapid trend changes. European RespiCast provides a complementary institutional precedent, with preliminary evidence of overconfidence at longer horizons. The Swedish Public Health Agency already combines multiple surveillance mechanisms. These are not trials of AI-supported health outcomes. The [evidence review](../../research/evidence-reviews/2026-public-health-intelligence.md) describes their limits.
+A future health system should anticipate population needs using accountable surveillance, qualified epidemiology and actual public-health and healthcare services. CDC FluSight's 2025–2026 ensemble ranked seventh among 39 evaluated models and consistently surpassed the baseline across evaluated jurisdictions. Its preceding seasonal evaluation reported performance losses during rapid trend changes. European RespiCast provides a complementary institutional precedent, with preliminary evidence of overconfidence at longer horizons. The Swedish Public Health Agency already combines multiple surveillance mechanisms. These are not trials of AI-supported health outcomes. The [evidence review](../../research/evidence-reviews/2026-public-health-intelligence.md) describes their limits.[^hc-e360][^hc-e361]
 
 The [public-health programme](../../implementation/public-health-2040/README.md) builds on established institutions rather than creating a parallel model-only system. Preserve reporting vintages, ascertainment and denominators. A mature reported count is not necessarily underlying population incidence. Compare conventional and more complex models on common targets, proper probabilistic scores and actual decision value. A forecast cannot create staffed capacity or an accessible preventive service.
 
@@ -493,9 +493,9 @@ The [working note](../../research/working-papers/038-public-health-observation-p
 
 ## Representative observation and evaluating public-health programmes
 
-A capable national intelligence infrastructure needs more than rapid prediction. CDC surveillance evaluation guidance identifies multiple attributes, including representativeness, timeliness, quality and sensitivity (C194); WHO emphasizes community engagement, oversight and appropriate data use (C195). These are methodological and normative foundations, not causal evidence of an AI effect. The [public-health extension](../../implementation/public-health-2040/REPRESENTATIVENESS.md) distinguishes the population of interest, people with observed outcomes, source coverage and within-group selection. Standardizing observed group rates does not automatically identify outcomes among people with missing observations. Report uncertainty rather than treating unobserved groups as healthy or assigning invented risks.
+A capable national intelligence infrastructure needs more than rapid prediction. CDC surveillance evaluation guidance identifies multiple attributes, including representativeness, timeliness, quality and sensitivity (C194); WHO emphasizes community engagement, oversight and appropriate data use (C195). These are methodological and normative foundations, not causal evidence of an AI effect. The [public-health extension](../../implementation/public-health-2040/REPRESENTATIVENESS.md) distinguishes the population of interest, people with observed outcomes, source coverage and within-group selection. Standardizing observed group rates does not automatically identify outcomes among people with missing observations. Report uncertainty rather than treating unobserved groups as healthy or assigning invented risks.[^hc-e373][^hc-e374]
 
-A programme can improve underlying health while increasing reported illness through better ascertainment. Conversely, declining reported illness can conceal impaired access or observation. The [intervention evaluation framework](../../implementation/public-health-2040/INTERVENTION_EVALUATION.md) separates measurement-process changes from effects on meaningful health outcomes. Suitable comparative longitudinal studies and interrupted time-series methods require independently justified assumptions (C196). Better data cannot repair an inappropriate counterfactual by themselves.
+A programme can improve underlying health while increasing reported illness through better ascertainment. Conversely, declining reported illness can conceal impaired access or observation. The [intervention evaluation framework](../../implementation/public-health-2040/INTERVENTION_EVALUATION.md) separates measurement-process changes from effects on meaningful health outcomes. Suitable comparative longitudinal studies and interrupted time-series methods require independently justified assumptions (C196). Better data cannot repair an inappropriate counterfactual by themselves.[^hc-e375][^hc-e376]
 
 The [working note WP039](../../research/working-papers/039-public-health-representativeness.md) demonstrates these mechanisms with invented counts and deterministic contrasts. It provides no empirical effect, national forecast or policy threshold. Evaluate actual delivery, conventional alternatives, costs, privacy and community burden, and keep public decisions accountable. No individual surveillance or automated enforcement is proposed.
 
@@ -536,3 +536,268 @@ Invest in independently evaluated semantics, local authority, correction, patien
 | Decision and monitoring | Authorized local decision body | Reviewed scope, conditions, incidents and corrective actions |
 
 The [implementation library](../../implementation/national-programme/README.md) contains templates and detailed resources. The [research agenda](../../RESEARCH_AGENDA.md) documents unresolved questions. The [editorial claim map](../editorial/CLAIM_MAP.md) identifies important evidence and review gaps for this manuscript.
+<!-- local-citations:begin -->
+
+## References (local footnotes)
+
+References recovered from explicit source/claim identifiers, existing external locators, and recorded editorial mappings. The [evidence policy](../../EVIDENCE_POLICY.md) and [source registry](../../evidence/SOURCES.md) retain appraisal status; citation presence does not establish claim support, independent verification, or clinical authorization. Unmatched locators are expressly unverified.
+
+[^hc-e121]: WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ [Registry record](../../evidence/SOURCES.md#e121).
+
+[^hc-e155]: WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025 [Registry record](../../evidence/SOURCES.md#e155).
+
+[^hc-e087]: Abràmoff et al. Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices (2018). https://doi.org/10.1038/s41746-018-0040-6 [Registry record](../../evidence/SOURCES.md#e087).
+
+[^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/ [Registry record](../../evidence/SOURCES.md#e107).
+
+[^hc-e191]: Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770 [Registry record](../../evidence/SOURCES.md#e191).
+
+[^hc-url-1]: Existing external locator: https://pubmed.ncbi.nlm.nih.gov/39466245/. Bibliographic identity and claim support require review.
+
+[^hc-e089]: Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial (2026). https://doi.org/10.1038/s44360-025-00007-8 [Registry record](../../evidence/SOURCES.md#e089).
+
+[^hc-e090]: GPT4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/ [Registry record](../../evidence/SOURCES.md#e090).
+
+[^hc-e038]: Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 [Registry record](../../evidence/SOURCES.md#e038).
+
+[^hc-e001]: Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5 [Registry record](../../evidence/SOURCES.md#e001).
+
+[^hc-e214]: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04638-6 [Registry record](../../evidence/SOURCES.md#e214).
+
+[^hc-e215]: Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7 [Registry record](../../evidence/SOURCES.md#e215).
+
+[^hc-url-2]: Existing external locator: https://pubmed.ncbi.nlm.nih.gov/42362867/. Bibliographic identity and claim support require review.
+
+[^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Registry record](../../evidence/SOURCES.md#e006).
+
+[^hc-e250]: Towards autonomous medical artificial intelligence agents. Nature (2026). https://doi.org/10.1038/s41586-026-10675-5 [Registry record](../../evidence/SOURCES.md#e250).
+
+[^hc-e252]: Towards conversational artificial intelligence for disease management. Nature (2026). https://doi.org/10.1038/s41586-026-10764-5 [Registry record](../../evidence/SOURCES.md#e252).
+
+[^hc-e253]: Advancing conversational diagnostic AI with multimodal reasoning. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04371-0 [Registry record](../../evidence/SOURCES.md#e253).
+
+[^hc-e248]: Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930 [Registry record](../../evidence/SOURCES.md#e248).
+
+[^hc-e260]: HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks (2026). https://arxiv.org/abs/2604.09937 [Registry record](../../evidence/SOURCES.md#e260).
+
+[^hc-e258]: PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments (2026). https://arxiv.org/abs/2605.02240 [Registry record](../../evidence/SOURCES.md#e258).
+
+[^hc-e259]: Stanford HAI. Measuring What Medical AI Can Actually Do (2026). https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do [Registry record](../../evidence/SOURCES.md#e259).
+
+[^hc-e110]: Improving Colorectal Cancer Detection with AI-Assisted Colonoscopy: A Systematic Review and Meta-Analysis of 38 RCTs with GRADE Assessment (2025). https://pubmed.ncbi.nlm.nih.gov/41417282/ [Registry record](../../evidence/SOURCES.md#e110).
+
+[^hc-e292]: Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/ [Registry record](../../evidence/SOURCES.md#e292).
+
+[^hc-e189]: Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802 [Registry record](../../evidence/SOURCES.md#e189).
+
+[^hc-e173]: The impact of hospital command centre on patient flow and data quality: findings from the UK National Health Service (2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/ [Registry record](../../evidence/SOURCES.md#e173).
+
+[^hc-e239]: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563 [Registry record](../../evidence/SOURCES.md#e239).
+
+[^hc-e234]: AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial (2026). https://doi.org/10.1038/s41591-026-04253-5 [Registry record](../../evidence/SOURCES.md#e234).
+
+[^hc-e236]: Svendsen et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial (2021). https://pubmed.ncbi.nlm.nih.gov/34469766/ [Registry record](../../evidence/SOURCES.md#e236).
+
+[^hc-e243]: Matching patients to clinical trials with large language models (2024). https://doi.org/10.1038/s41467-024-53081-z [Registry record](../../evidence/SOURCES.md#e243).
+
+[^hc-e245]: Towards AI-Assisted Clinical Trial Matching: Practical Considerations, Multicenter Evaluation, and Real-World Deployment (2026). https://pubmed.ncbi.nlm.nih.gov/43067846/ [Registry record](../../evidence/SOURCES.md#e245).
+
+[^hc-e302]: Knowler et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13:469–481. https://pubmed.ncbi.nlm.nih.gov/40311647/ [Registry record](../../evidence/SOURCES.md#e302).
+
+[^hc-e305]: Sideris et al. Artificial Intelligence–Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial. JACC Heart Failure, 9 October 2026. https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Registry record](../../evidence/SOURCES.md#e305).
+
+[^hc-e303]: McManus et al. TASMINH4: Efficacy of self-monitored blood pressure, with or without telemonitoring, for titration of antihypertensive medication. Lancet 2018. https://pubmed.ncbi.nlm.nih.gov/29499873/ [Registry record](../../evidence/SOURCES.md#e303).
+
+[^hc-e304]: Dorsch et al. A Multicenter Randomized Controlled Trial of a Digital Health Intervention for Medication Optimization in Heart Failure: The ENGAGE-HF Trial Outcomes. Circ Heart Fail. 8 November 2026. https://pubmed.ncbi.nlm.nih.gov/42999997/ [Registry record](../../evidence/SOURCES.md#e304).
+
+[^hc-e123]: Sinsky et al., Allocation of Physician Time in Ambulatory Practice: A Time and Motion Study in 4 Specialties (2016). https://doi.org/10.7326/M16-0961 [Registry record](../../evidence/SOURCES.md#e123).
+
+[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253 [Registry record](../../evidence/SOURCES.md#e003).
+
+[^hc-e269]: Stanford HAI. The 2025 AI Index Report: Research and Development. https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development [Registry record](../../evidence/SOURCES.md#e269).
+
+[^hc-e265]: Schmidt J et al. A systematic review of economic evidence of artificial intelligence in healthcare. Health Policy 2026;172:105715. https://doi.org/10.1016/j.healthpol.2026.105715 [Registry record](../../evidence/SOURCES.md#e265).
+
+[^hc-e266]: Technological Maturity and Cost-Effectiveness of Medical Artificial Intelligence: A Systematic Review of Health Economic Evaluations. Value in Health (2026). https://doi.org/10.1016/j.jval.2026.01.014 [Registry record](../../evidence/SOURCES.md#e266).
+
+[^hc-e270]: Baicker K et al. The Oregon Experiment — Effects of Medicaid on Clinical Outcomes. NEJM 2013. https://doi.org/10.1056/NEJMsa1212321 [Registry record](../../evidence/SOURCES.md#e270).
+
+[^hc-e225]: OECD/European Commission. Health at a Glance: Europe 2026, executive summary, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html [Registry record](../../evidence/SOURCES.md#e225).
+
+[^hc-e226]: WHO. Workload Indicators of Staffing Need (WISN): user's manual, revised edition. https://www.who.int/publications/i/item/9789240070066 [Registry record](../../evidence/SOURCES.md#e226).
+
+[^hc-e118]: OECD, Health at a Glance 2025: Health spending projections. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html [Registry record](../../evidence/SOURCES.md#e118).
+
+[^hc-e301]: OECD/European Commission. Public expenditure projections for health and long-term care. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/public-expenditure-projections-for-health-and-long-term-care_1867f208.html [Registry record](../../evidence/SOURCES.md#e301).
+
+[^hc-e219]: Socialstyrelsen. Prognosbaserade riktvärden för bemanning i primärvården 2040. https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/ [Registry record](../../evidence/SOURCES.md#e219).
+
+[^hc-e282]: Safety and accuracy diverge across deployment conditions in clinical large language models. npj Digital Medicine, 27 November 2026. https://doi.org/10.1038/s41746-026-03455-y [Registry record](../../evidence/SOURCES.md#e282).
+
+[^hc-e284]: Newman-Toker et al. Burden of serious harms from diagnostic error in the USA. BMJ Quality & Safety 2024;33:109–120. https://pubmed.ncbi.nlm.nih.gov/37460118/ [Registry record](../../evidence/SOURCES.md#e284).
+
+[^hc-e285]: AHRQ. Diagnostic Errors in the Emergency Department: A Systematic Review (2022). https://pubmed.ncbi.nlm.nih.gov/36574484/ [Registry record](../../evidence/SOURCES.md#e285).
+
+[^hc-e283]: Wang et al. Human–large language model collaboration in clinical medicine: a systematic review and meta-analysis. npj Digital Medicine 2026;9:195. https://doi.org/10.1038/s41746-026-02382-2 [Registry record](../../evidence/SOURCES.md#e283).
+
+[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (August 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Registry record](../../evidence/SOURCES.md#e288).
+
+[^hc-e317]: Effects of Real-Time Automated Clinical Deterioration Alert and Trigger Systems on Clinical Outcomes in Adult General Ward Patients: A Systematic Review and Meta-Analysis. Critical Care Medicine, 2026. https://doi.org/10.1097/ccm.0000000000006960 [Registry record](../../evidence/SOURCES.md#e317).
+
+[^hc-e316]: A randomized controlled trial of artificial intelligence-based analytics for clinical deterioration. Scientific Reports, 2026. https://www.nature.com/articles/s41598-026-39051-z [Registry record](../../evidence/SOURCES.md#e316).
+
+[^hc-e318]: Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence: A Cluster Randomized Trial. JAMA Network Open, 2026. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850785 [Registry record](../../evidence/SOURCES.md#e318).
+
+[^hc-e324]: Primary Care Telemedicine vs In-Person Antibiotic Prescribing for Pediatric Respiratory Tract Infections. 2026. https://pubmed.ncbi.nlm.nih.gov/42065885/ [Registry record](../../evidence/SOURCES.md#e324).
+
+[^hc-e327]: Antibiotic prescribing in remote versus face-to-face consultations for acute respiratory infections in primary care in England: an observational study using target maximum likelihood estimation. 2023. https://pubmed.ncbi.nlm.nih.gov/37842171/ [Registry record](../../evidence/SOURCES.md#e327).
+
+[^hc-e325]: Downstream Healthcare Use Associated with Primary Care In-Person and Telemedicine Visits in 2022. 2026. https://pubmed.ncbi.nlm.nih.gov/42082849/ [Registry record](../../evidence/SOURCES.md#e325).
+
+[^hc-e321]: Effects of a Standardized Community Health Worker Intervention on Health Care Utilization Within an Integrated Delivery System. 2025. https://pubmed.ncbi.nlm.nih.gov/40216669/ [Registry record](../../evidence/SOURCES.md#e321).
+
+[^hc-e322]: A Digital Care Plan Nudge to Improve Primary Care Outcomes. 2025. https://pubmed.ncbi.nlm.nih.gov/40423396/ [Registry record](../../evidence/SOURCES.md#e322).
+
+[^hc-e323]: Wynberg et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/ [Registry record](../../evidence/SOURCES.md#e323).
+
+[^hc-e291]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Registry record](../../evidence/SOURCES.md#e291).
+
+[^hc-e216]: Statistics Sweden. System of Health Accounts 2024, statistical release 31 March 2026. https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/national-accounts/system-of-health-accounts-sha/pong/statistical-news/system-of-health-accounts-2024/ [Registry record](../../evidence/SOURCES.md#e216).
+
+[^hc-e217]: Statistics Sweden. Costs by activity for regions, 2020–2024, corrected 28 April 2026. https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/pong/tabell-och-diagram/kommun--och-regionsektorn-2024/kostnader-per-verksamhetsomrade-for-regioner-20202024-korrigerad-2026-04-28/ [Registry record](../../evidence/SOURCES.md#e217).
+
+[^hc-e218]: Socialstyrelsen. Nästa steg för en god och nära vård. https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/ [Registry record](../../evidence/SOURCES.md#e218).
+
+[^hc-e222]: Department of Health and Social Care. Fit for the future: 10 Year Health Plan for England, executive summary, updated 30 July 2025. https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary [Registry record](../../evidence/SOURCES.md#e222).
+
+[^hc-e223]: Department of Health and Social Care. Neighbourhood health framework (2026). https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework [Registry record](../../evidence/SOURCES.md#e223).
+
+[^hc-e224]: CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule [Registry record](../../evidence/SOURCES.md#e224).
+
+[^hc-e071]: OECD, Health at a Glance 2025: Sweden. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/sweden_e51ede07-en.html [Registry record](../../evidence/SOURCES.md#e071).
+
+[^hc-e072]: OECD, Health at a Glance 2025: Germany. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/germany_99d672fb-en.html [Registry record](../../evidence/SOURCES.md#e072).
+
+[^hc-e073]: OECD, Health at a Glance 2025: Japan. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/japan_319bfc39-en.html [Registry record](../../evidence/SOURCES.md#e073).
+
+[^hc-e293]: German Federal Ministry of Health. Questions and answers on emergency-care reform. https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/notfallreform/faq-notfallreform [Registry record](../../evidence/SOURCES.md#e293).
+
+[^hc-e294]: German Federal Ministry of Health. Remuneration of ambulatory medical treatment. https://www.bundesgesundheitsministerium.de/aerztliche-verguetung/seite [Registry record](../../evidence/SOURCES.md#e294).
+
+[^hc-e056]: German Federal Ministry of Health, Die ePA für alle. https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle [Registry record](../../evidence/SOURCES.md#e056).
+
+[^hc-e295]: Singapore MOH. White Paper on Healthier SG, 2022. https://www.moh.gov.sg/newsroom/white-paper-on-healthier-sg/ [Registry record](../../evidence/SOURCES.md#e295).
+
+[^hc-e296]: Singapore MOH. National health surveys show Singaporeans are embracing healthier lifestyles, with a need to improve our diet quality, 2026. https://www.moh.gov.sg/newsroom/national-health-surveys-show-singaporeans-are-embracing-healthier-lifestyles--with-a-need-to-improve-our-diet-quality-/ [Registry record](../../evidence/SOURCES.md#e296).
+
+[^hc-e297]: Singapore MOH. Enhancing quality and coordination of care, 2026. https://www.moh.gov.sg/newsroom/enhancing-quality-and-coordination-of-care/ [Registry record](../../evidence/SOURCES.md#e297).
+
+[^hc-e299]: India Press Information Bureau. Health infrastructure and digital health progress, September 2026. https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160081&id=160081&lang=3&reg=3 [Registry record](../../evidence/SOURCES.md#e299).
+
+[^hc-e274]: OECD. Strategic Foresight Toolkit for Resilient Public Policy (2025). https://doi.org/10.1787/bcdd9304-en [Registry record](../../evidence/SOURCES.md#e274).
+
+[^hc-e275]: OECD. Strategic Foresight. https://www.oecd.org/en/about/programmes/strategic-foresight.html [Registry record](../../evidence/SOURCES.md#e275).
+
+[^hc-e276]: UNDP. Foresight for Strategic Planning Toolkit. https://www.undp.org/future-development/publications/undps-foresight-strategic-planning-toolkit [Registry record](../../evidence/SOURCES.md#e276).
+
+[^hc-e277]: WHO. Integrated people-centred care. https://www.who.int/health-topics/integrated-people-centered-care [Registry record](../../evidence/SOURCES.md#e277).
+
+[^hc-e278]: WHO. World Health Assembly adopts Framework on Integrated People-Centred Health Services (28 May 2016). https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services [Registry record](../../evidence/SOURCES.md#e278).
+
+[^hc-e307]: Artificial intelligence tools for evidence synthesis in the biomedical field: A living rapid review and evidence map. Research Synthesis Methods, 8 October 2026. https://pubmed.ncbi.nlm.nih.gov/42847473/ [Registry record](../../evidence/SOURCES.md#e307).
+
+[^hc-e242]: Ivers et al. Audit and feedback: effects on professional practice (Cochrane, 2025). https://doi.org/10.1002/14651858.CD000259.pub4 [Registry record](../../evidence/SOURCES.md#e242).
+
+[^hc-e310]: Abramson et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature, 2024. https://pubmed.ncbi.nlm.nih.gov/38718835/ [Registry record](../../evidence/SOURCES.md#e310).
+
+[^hc-e311]: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/ [Registry record](../../evidence/SOURCES.md#e311).
+
+[^hc-e312]: An open agentic AI co-scientist for clinical and biomedical discovery. Nature Medicine, 16 November 2026. https://pubmed.ncbi.nlm.nih.gov/43039361/ [Registry record](../../evidence/SOURCES.md#e312).
+
+[^hc-e313]: Towards end-to-end automation of AI research. Nature, 2026. https://pubmed.ncbi.nlm.nih.gov/41882133/ [Registry record](../../evidence/SOURCES.md#e313).
+
+[^hc-e314]: Transparent reporting of observational studies emulating a target trial: the TARGET Statement. BMJ, 2025. https://doi.org/10.1136/bmj-2025-087179 [Registry record](../../evidence/SOURCES.md#e314).
+
+[^hc-e315]: Design and Implementation of Observational Studies Emulating a Target Trial. JAMA Network Open, 2026. https://pubmed.ncbi.nlm.nih.gov/41712213/ [Registry record](../../evidence/SOURCES.md#e315).
+
+[^hc-e328]: Transitional Care Interventions From Hospital to Community to Reduce Health Care Use and Improve Patient Outcomes: A Systematic Review and Network Meta-Analysis. https://pubmed.ncbi.nlm.nih.gov/38032642/ [Registry record](../../evidence/SOURCES.md#e328).
+
+[^hc-e329]: Patient- and family-centred care transition interventions for adults: a systematic review and meta-analysis of RCTs. https://pubmed.ncbi.nlm.nih.gov/38147502/ [Registry record](../../evidence/SOURCES.md#e329).
+
+[^hc-e330]: Effects of a Multimodal Transitional Care Intervention in Patients at High Risk of Readmission: The TARGET-READ Randomized Clinical Trial. https://pubmed.ncbi.nlm.nih.gov/37126338/ [Registry record](../../evidence/SOURCES.md#e330).
+
+[^hc-e332]: Hospital Discharge Planning—An Investigation of Outcomes and Interventions. https://pubmed.ncbi.nlm.nih.gov/41130716/ [Registry record](../../evidence/SOURCES.md#e332).
+
+[^hc-e333]: Effect of health information technology (HIT)-based discharge transition interventions on patient readmissions and emergency room visits: a systematic review. https://pubmed.ncbi.nlm.nih.gov/35167689/ [Registry record](../../evidence/SOURCES.md#e333).
+
+[^hc-e335]: Effects of a single-entry intake system on access to outpatient visits to specialist physicians and allied health professionals: a systematic review. https://pubmed.ncbi.nlm.nih.gov/33863800/ [Registry record](../../evidence/SOURCES.md#e335).
+
+[^hc-e336]: Effects of hospital planning reforms on access, costs, efficiency, and quality of care in OECD countries: Systematic review and meta-analysis. https://pubmed.ncbi.nlm.nih.gov/42579955/ [Registry record](../../evidence/SOURCES.md#e336).
+
+[^hc-e337]: Health at a Glance: Europe 2026 — Accessibility: Affordability, availability and use of services. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/component-55.html [Registry record](../../evidence/SOURCES.md#e337).
+
+[^hc-e206]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Registry record](../../evidence/SOURCES.md#e206).
+
+[^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
+
+[^hc-url-3]: Source record: https://pubmed.ncbi.nlm.nih.gov/37815566/. See the dated citation audit for retrieval status.
+
+[^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
+
+[^hc-e342]: Artificial Intelligence to Improve Clinical Coding Practice in Scandinavia: Crossover Randomized Controlled Trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12244276/ [Registry record](../../evidence/SOURCES.md#e342).
+
+[^hc-e343]: Ambient artificial intelligence scribe implementation in inpatient setting. https://pubmed.ncbi.nlm.nih.gov/42734144/ [Registry record](../../evidence/SOURCES.md#e343).
+
+[^hc-e344]: Integrating Prior Authorization Into Clinical Workflows for Care Access and Practitioner Experience. https://pubmed.ncbi.nlm.nih.gov/41632136/ [Registry record](../../evidence/SOURCES.md#e344).
+
+[^hc-e345]: Evaluating the Quality and Safety of Ambient Digital Scribe Platforms Using Simulated Ambulatory Encounters. https://pubmed.ncbi.nlm.nih.gov/41234546/ [Registry record](../../evidence/SOURCES.md#e345).
+
+[^hc-e346]: Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout. https://pubmed.ncbi.nlm.nih.gov/41729180/ [Registry record](../../evidence/SOURCES.md#e346).
+
+[^hc-e348]: Home-Based Care for Hypertension in Rural South Africa. https://pubmed.ncbi.nlm.nih.gov/40888742/ [Registry record](../../evidence/SOURCES.md#e348).
+
+[^hc-e349]: Gerber et al. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial. https://doi.org/10.1016/j.langlo.2026.104096 [Registry record](../../evidence/SOURCES.md#e349).
+
+[^hc-e350]: Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial. https://pubmed.ncbi.nlm.nih.gov/42005925/ [Registry record](../../evidence/SOURCES.md#e350).
+
+[^hc-e352]: A cluster randomized trial assessing the effect of a digital health algorithm on quality of care in Tanzania (DYNAMIC study). https://pubmed.ncbi.nlm.nih.gov/39715234/ [Registry record](../../evidence/SOURCES.md#e352).
+
+[^hc-e353]: Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. https://pubmed.ncbi.nlm.nih.gov/41746877/ [Registry record](../../evidence/SOURCES.md#e353).
+
+[^hc-e351]: Adoption of an Electronic Decision Support Tool for Capacity Building of Community Health Workers: Mixed Methods Study. https://pubmed.ncbi.nlm.nih.gov/41499769/ [Registry record](../../evidence/SOURCES.md#e351).
+
+[^hc-e354]: Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/ [Registry record](../../evidence/SOURCES.md#e354).
+
+[^hc-e355]: Karyotaki et al. Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021). https://pubmed.ncbi.nlm.nih.gov/33471111/ [Registry record](../../evidence/SOURCES.md#e355).
+
+[^hc-e356]: Impact of support levels on effectiveness and drop-out of internet-based interventions for depression: network meta-analysis (2026). https://pubmed.ncbi.nlm.nih.gov/42169099/ [Registry record](../../evidence/SOURCES.md#e356).
+
+[^hc-e357]: Increasing engagement with cognitive-behavioral therapy (CBT) using generative AI: a randomized controlled trial (RCT) (2026). https://pubmed.ncbi.nlm.nih.gov/41540194/ [Registry record](../../evidence/SOURCES.md#e357).
+
+[^hc-e358]: Randomized controlled trials evaluating generative artificial intelligence-enabled mental health interventions among samples with clinically significant baseline symptoms: a systematic review and narrative synthesis (2026). https://pubmed.ncbi.nlm.nih.gov/43067149/ [Registry record](../../evidence/SOURCES.md#e358).
+
+[^hc-url-4]: Source record: https://pubmed.ncbi.nlm.nih.gov/24866862/. See the dated citation audit for retrieval status.
+
+[^hc-url-5]: Source record: https://pubmed.ncbi.nlm.nih.gov/40720610/. See the dated citation audit for retrieval status.
+
+[^hc-url-6]: Source record: https://pubmed.ncbi.nlm.nih.gov/40188830/. See the dated citation audit for retrieval status.
+
+[^hc-url-7]: Source record: https://pubmed.ncbi.nlm.nih.gov/35569079/. See the dated citation audit for retrieval status.
+
+[^hc-url-8]: Source record: https://pubmed.ncbi.nlm.nih.gov/29067426/. See the dated citation audit for retrieval status.
+
+[^hc-url-9]: Source record: https://pubmed.ncbi.nlm.nih.gov/40455621/. See the dated citation audit for retrieval status.
+
+[^hc-e360]: CDC FluSight 2025–2026 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html [Registry record](../../evidence/SOURCES.md#e360).
+
+[^hc-e361]: CDC FluSight 2024–2025 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html [Registry record](../../evidence/SOURCES.md#e361).
+
+[^hc-e373]: CDC. Updated Guidelines for Evaluating Public Health Surveillance Systems (2001). https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm [Registry record](../../evidence/SOURCES.md#e373).
+
+[^hc-e374]: WHO. Ethics in public health surveillance (2024). https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance [Registry record](../../evidence/SOURCES.md#e374).
+
+[^hc-e375]: Bernal, Cummins and Gasparrini. Interrupted time series regression for the evaluation of public health interventions: a tutorial (2017). https://doi.org/10.1093/ije/dyw098 [Registry record](../../evidence/SOURCES.md#e375).
+
+[^hc-e376]: Bernal, Cummins and Gasparrini. The use of controls in interrupted time series studies of public health interventions (2018). https://doi.org/10.1093/ije/dyy135 [Registry record](../../evidence/SOURCES.md#e376).
+
+<!-- local-citations:end -->
