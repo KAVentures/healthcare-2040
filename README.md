@@ -338,3 +338,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## First-100-days resource and dependency planning
 
 [Planning prototype](implementation/first-100-days/README.md) · [Local worksheet](implementation/first-100-days/WORKSHEET.md) · [Working note](research/working-papers/first-100-days-dependencies.md). Eighteen proposed work packages, eight fictional resource and delay contexts, dependency and budget conservation. No actual completion, approval or clinical exposure.
+
+## Role-specific competence and retained skills
+
+[Competency matrices](implementation/education-2040/role-matrices/MATRIX.md) · [Assessment ledger](implementation/education-2040/role-matrices/README.md) · [Comparative protocol](research/protocols/role-competence-comparison.md). Twenty-four proposed role-specific competencies, 96 assessment objectives and 768 fictional planned assessments. No participant, credential or actual clinical competence is represented.
