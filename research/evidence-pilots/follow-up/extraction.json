@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "id": "follow-up-comparator-pilot",
+  "date": "2026-12-01",
+  "status": "targeted AI-assisted extraction; independent review pending",
+  "question": "Among adults with abnormal cancer screening results or abnormal findings associated with possible undiagnosed cancer in ambulatory care, what randomized evidence compares active follow-up coordination, electronic identification or quality-improvement support with ordinary or active comparison care?",
+  "scope": "Selected primary comparative trials; broader patient-navigation reviews retained as contextual, not pooled. Eligibility was operationalized after initial discovery, not prospectively registered.",
+  "search": {
+    "engine": "General web search of publicly indexed literature, followed by direct primary HTML retrieval",
+    "queries": [
+      "overdue abnormal cancer screening test results follow-up cluster randomized trial Atlas JAMA 2023 11980",
+      "Zubkoff virtual breakthrough series collaborative missed test results stepped wedge cluster randomized trial JAMA 2024",
+      "randomized trial electronic trigger missed cancer diagnostic evaluation follow-up primary care abnormal test results Singh cluster randomized",
+      "randomized trial abnormal cancer screening results follow-up patient navigation outreach electronic health records primary care systematic review",
+      "Future Health Today patients at risk undiagnosed cancer 39567181 full text follow-up adjusted odds ratio trial",
+      "Comparing clinical decision support systems improving follow-up abnormal cervical cancer screening 40935221 Atlas results"
+    ],
+    "limitations": "Targeted seed-based discovery, not exhaustive MEDLINE, CENTRAL or other database searches; no reproducible total hit count, independent screening, language coverage, full duplicate audit, protocol or supplement extraction. Search result order and indexing may change. Candidate decisions refer only to records inspected for this pilot."
+  },
+  "reports": [
+    {
+      "id": "P01",
+      "source": "E456",
+      "family": "atlas-mfocus",
+      "role": "primary-trial",
+      "access": "primary-html",
+      "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10565610/",
+      "sections": "Abstract; Methods—Study Design and Participants; Results; Discussion—Limitations",
+      "decision": "include",
+      "reason": "Primary randomized implementation trial with abnormal-result follow-up endpoint."
+    },
+    {
+      "id": "P02",
+      "source": "E457",
+      "family": "zubkoff-vbts",
+      "role": "primary-trial",
+      "access": "primary-html",
+      "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11525607/",
+      "sections": "Abstract; Methods; Results",
+      "decision": "include",
+      "reason": "Randomized rollout of organizational intervention with electronic follow-up outcome; include null result."
+    },
+    {
+      "id": "P03",
+      "source": "E463",
+      "family": "murphy-trigger",
+      "role": "primary-trial",
+      "access": "primary-html",
+      "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622097/",
+      "sections": "Abstract; Methods—Trial Design, Participants, Intervention; Results—7-month chart review",
+      "decision": "include",
+      "reason": "Randomized provider-level trigger plus review and communication intervention."
+    },
+    {
+      "id": "P04",
+      "source": "E464",
+      "family": "chima-fht",
+      "role": "primary-trial",
+      "access": "primary-html",
+      "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/",
+      "sections": "Abstract; Method—Design and Outcomes; Table 4; Discussion—Strengths and limitations",
+      "decision": "include",
+      "reason": "Practice-cluster trial of support plus education against active comparator; include null result."
+    },
+    {
+      "id": "P05",
+      "source": "E465",
+      "family": "nelson-navigation-review",
+      "role": "review",
+      "access": "primary-html",
+      "locator": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079",
+      "sections": "Abstract; Table; Discussion",
+      "decision": "context-only",
+      "reason": "Review spans screening and follow-up; retain follow-up subset and uncertainty, not another independent trial."
+    },
+    {
+      "id": "P06",
+      "source": "E466",
+      "family": "atlas-mfocus",
+      "role": "related-report",
+      "access": "indexed-only",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/40935221/",
+      "sections": "Indexed title and abstract excerpts; direct PubMed and publisher blocked",
+      "decision": "related-only",
+      "reason": "Reports two decision support implementations from same multisite trial; avoid double counting."
+    },
+    {
+      "id": "P07",
+      "source": null,
+      "family": "trigger-development",
+      "role": "development",
+      "access": "indexed-only",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/23873756/",
+      "sections": "Indexed abstract",
+      "decision": "exclude",
+      "reason": "Retrospective trigger development and PPV validation; not randomized intervention effect."
+    },
+    {
+      "id": "P08",
+      "source": null,
+      "family": "screening-navigation",
+      "role": "primary-trial",
+      "access": "indexed-only",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/27273602/",
+      "sections": "Indexed abstract",
+      "decision": "exclude",
+      "reason": "Initial screening completion in high-risk overdue population, not follow-up of abnormal results."
+    },
+    {
+      "id": "P09",
+      "source": null,
+      "family": "abnormal-cervical-review",
+      "role": "review",
+      "access": "indexed-only",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/38381754/",
+      "sections": "Indexed abstract",
+      "decision": "defer",
+      "reason": "Potentially relevant review; primary study overlap and extraction not inspected."
+    },
+    {
+      "id": "P10",
+      "source": null,
+      "family": "breast-navigation-review",
+      "role": "review",
+      "access": "indexed-only",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/35650466/",
+      "sections": "Indexed abstract",
+      "decision": "defer",
+      "reason": "Potentially relevant contrary review finding for abnormal result resolution; full source and overlap need review."
+    },
+    {
+      "id": "P11",
+      "source": null,
+      "family": "patient-perceptions",
+      "role": "qualitative",
+      "access": "indexed-only",
+      "locator": "https://pubmed.ncbi.nlm.nih.gov/39424768/",
+      "sections": "Indexed abstract",
+      "decision": "defer",
+      "reason": "Relevant to communication and implementation, not randomized effect; separate qualitative question."
+    }
+  ],
+  "trials": [
+    {
+      "report": "P01",
+      "trialId": "NCT03979495",
+      "country": "United States",
+      "randomizationUnit": "primary-care practice",
+      "clusters": 44,
+      "analysisPopulation": "11,980 eligible patients overdue for at least one defined screening-result follow-up; 3 networks; English or Spanish eligibility",
+      "period": "2020-08-24 to 2021-12-13 enrollment",
+      "endpoint": "Completion of recommended follow-up within 120 days of enrollment",
+      "horizon": "120 days",
+      "arms": [
+        {
+          "id": "usual",
+          "n": 2702,
+          "events": null,
+          "rate": 22.9,
+          "rateKind": "adjusted-percent"
+        },
+        {
+          "id": "reminders",
+          "n": 3254,
+          "events": null,
+          "rate": 22.7,
+          "rateKind": "adjusted-percent"
+        },
+        {
+          "id": "outreach",
+          "n": 2569,
+          "events": null,
+          "rate": 31,
+          "rateKind": "adjusted-percent"
+        },
+        {
+          "id": "navigation",
+          "n": 3455,
+          "events": null,
+          "rate": 31.4,
+          "rateKind": "adjusted-percent"
+        }
+      ],
+      "contrasts": [
+        {
+          "candidate": "navigation",
+          "reference": "usual",
+          "metric": "percentage-point-difference",
+          "estimate": 8.5,
+          "lower": 4.8,
+          "upper": 12,
+          "confidence": 95,
+          "kind": "reported-adjusted",
+          "locator": "Abstract—Results",
+          "interpretation": "favorable interval; process endpoint"
+        }
+      ],
+      "limitations": [
+        "Unblinded, COVID-19 period, integrated EHR networks; exclusions and cancer-type mix limit transportability.",
+        "Adjusted arm rates are not raw event fractions; do not reconstruct counts by multiplying these rates by n.",
+        "Cost was not evaluated; downstream cancer outcomes and harms not established by this endpoint.",
+        "Supplementary protocol, algorithm definitions, subgroup estimates and missingness require independent appraisal."
+      ],
+      "reviewQuestions": [
+        "Check cluster allocation and analysis; determine exact eligible denominator and exclusions after assignment.",
+        "Check primary endpoint definition and completion ascertainment, including outside-system records.",
+        "Assess whether comparator and outreach components are feasible in intended target setting."
+      ]
+    },
+    {
+      "report": "P02",
+      "trialId": "NCT04166240",
+      "country": "United States (VA)",
+      "randomizationUnit": "medical center",
+      "clusters": 12,
+      "analysisPopulation": "12 centers randomized to three implementation sequences; 11 teams completed; results measured using electronic triggers, not unique patient-level enrollment denominators",
+      "period": "2020–2022",
+      "endpoint": "Change in proportion of abnormal result follow-up from preintervention to action phase",
+      "horizon": "Phase comparison; follow-up duration varied by cohort",
+      "arms": [
+        {
+          "id": "pre",
+          "n": null,
+          "events": null,
+          "rate": null,
+          "rateKind": "not-extracted"
+        },
+        {
+          "id": "action",
+          "n": null,
+          "events": null,
+          "rate": null,
+          "rateKind": "not-extracted"
+        }
+      ],
+      "contrasts": [
+        {
+          "candidate": "action",
+          "reference": "pre",
+          "metric": "percentage-point-difference",
+          "estimate": -0.78,
+          "lower": -6.88,
+          "upper": 5.31,
+          "confidence": 95,
+          "kind": "reported-estimated",
+          "locator": "Abstract—Results, colorectal e-trigger",
+          "interpretation": "interval includes zero; no demonstrated improvement"
+        },
+        {
+          "candidate": "action",
+          "reference": "pre",
+          "metric": "percentage-point-difference",
+          "estimate": 0.36,
+          "lower": -5.19,
+          "upper": 5.9,
+          "confidence": 95,
+          "kind": "reported-estimated",
+          "locator": "Abstract—Results, lung e-trigger",
+          "interpretation": "interval includes zero; no demonstrated improvement"
+        }
+      ],
+      "limitations": [
+        "Stepped-wedge, per-protocol analysis; assess secular trends, implementation timing and noncompletion.",
+        "Counts of tests, abnormal results and trigger flags are not interchangeable with patient-level endpoint denominators.",
+        "Locally heterogeneous interventions and electronic outcome ascertainment; no pooled equivalence claim.",
+        "Subgroup/site result requires independent interpretation and multiplicity assessment."
+      ],
+      "reviewQuestions": [
+        "Reconcile 12 randomized centers with 11 completed teams and exact phase denominators.",
+        "Inspect time adjustment, clustering, outcome trigger performance, missingness and sensitivity analyses.",
+        "Assess differences between heterogeneous site-selected interventions and the proposed target intervention."
+      ]
+    },
+    {
+      "report": "P03",
+      "trialId": null,
+      "country": "United States",
+      "randomizationUnit": "primary-care provider",
+      "clusters": 72,
+      "analysisPopulation": "10,673 abnormal findings; 1,256 trigger flags; 733 included in reported final delayed-evaluation comparison after review (369 and 364)",
+      "period": "2011-04-20 to 2012-07-19",
+      "endpoint": "Documented diagnostic follow-up action at final chart review",
+      "horizon": "7-month review",
+      "arms": [
+        {
+          "id": "control",
+          "n": 364,
+          "events": 190,
+          "rate": 52.2,
+          "rateKind": "reported-raw-percent"
+        },
+        {
+          "id": "trigger-review",
+          "n": 369,
+          "events": 271,
+          "rate": 73.4,
+          "rateKind": "reported-raw-percent"
+        }
+      ],
+      "contrasts": [
+        {
+          "candidate": "trigger-review",
+          "reference": "control",
+          "metric": "risk-ratio",
+          "estimate": 1.41,
+          "lower": 1.25,
+          "upper": 1.58,
+          "confidence": 95,
+          "kind": "reported",
+          "locator": "Results—7-month chart review",
+          "interpretation": "favorable interval for selected process cohort"
+        }
+      ],
+      "limitations": [
+        "Two integrated systems, provider clusters, manually reviewed records and active provider communication.",
+        "Trigger flags, confirmed delays and all abnormal findings are different denominators.",
+        "Lung trigger comparison small; no significant lung timing difference reported.",
+        "Only 23 cancers detected in follow-up; no definitive cancer-incidence or patient-benefit conclusion."
+      ],
+      "reviewQuestions": [
+        "Verify flow diagram and exclusions from flagged cohort to 733 analyzed cases.",
+        "Check clustering, potential post-randomization selection and definition of documented follow-up action.",
+        "Assess manual review and communication effort, existing ordinary follow-up and outside-system ascertainment."
+      ]
+    },
+    {
+      "report": "P04",
+      "trialId": "ACTRN12620000993998",
+      "country": "Australia",
+      "randomizationUnit": "general practice",
+      "clusters": 40,
+      "analysisPopulation": "7,555 patients identified by abnormal blood-test algorithms, 21 intervention practices and 19 active-control practices",
+      "period": "2021-10 to 2022-09",
+      "endpoint": "Recorded guideline-based follow-up at 12 months after practice randomization",
+      "horizon": "12 months",
+      "arms": [
+        {
+          "id": "active-ckd",
+          "n": 3846,
+          "events": 2693,
+          "rate": 70,
+          "rateKind": "reported-raw-percent"
+        },
+        {
+          "id": "fht-cancer",
+          "n": 3709,
+          "events": 2820,
+          "rate": 76,
+          "rateKind": "reported-raw-percent"
+        }
+      ],
+      "contrasts": [
+        {
+          "candidate": "fht-cancer",
+          "reference": "active-ckd",
+          "metric": "percentage-point-difference",
+          "estimate": 2.6,
+          "lower": -2.8,
+          "upper": 7.9,
+          "confidence": 95,
+          "kind": "reported-adjusted",
+          "locator": "Abstract—Results; Table 4",
+          "interpretation": "interval includes zero; no demonstrated improvement"
+        },
+        {
+          "candidate": "fht-cancer",
+          "reference": "active-ckd",
+          "metric": "odds-ratio",
+          "estimate": 1.15,
+          "lower": 0.87,
+          "upper": 1.53,
+          "confidence": 95,
+          "kind": "reported-adjusted",
+          "locator": "Abstract—Results; Table 4",
+          "interpretation": "interval includes one; no demonstrated improvement"
+        }
+      ],
+      "limitations": [
+        "Active quality-improvement comparator with different clinical target; do not call it no-treatment control.",
+        "Open and closed eligible cohorts, EMR ascertainment, potentially high-performing volunteer practices and pandemic context.",
+        "Raw arm difference and adjusted effect are different quantities; do not replace reported adjusted effect with subtraction.",
+        "Limited uptake of supportive components and possible ceiling effect; these are possible explanations, not identified causal mediators."
+      ],
+      "reviewQuestions": [
+        "Check stratification, cluster analysis and eligible accrual relative to randomization.",
+        "Verify coded outcome and sensitivity definitions, timing, missingness and outside-system data.",
+        "Assess implementation fidelity, active comparator and potential ceiling effect without assuming it explains the result."
+      ]
+    }
+  ],
+  "context": [
+    {
+      "report": "P05",
+      "outcome": "Breast abnormal screening follow-up",
+      "studies": 3,
+      "n": 1008,
+      "metric": "risk-ratio",
+      "estimate": 1.23,
+      "lower": 1.15,
+      "upper": 1.41,
+      "confidence": 95,
+      "locator": "Table and Discussion",
+      "interpretation": "Authors rate follow-up evidence low; favorable interval in a small subset."
+    },
+    {
+      "report": "P05",
+      "outcome": "Cervical abnormal screening follow-up",
+      "studies": 2,
+      "n": 401,
+      "metric": "risk-ratio",
+      "estimate": 1.63,
+      "lower": 0.86,
+      "upper": 2.65,
+      "confidence": 95,
+      "locator": "Table and Discussion",
+      "interpretation": "Authors rate follow-up evidence low; interval includes one."
+    }
+  ],
+  "synthesis": "No pooled estimate: settings, eligible populations, intervention packages, cluster units, endpoint definitions and horizons differ. Two selected primary reports show favorable process findings, two do not establish benefit on their primary follow-up comparison. This is not vote counting or a complete evidence assessment. None establishes a general effect of generative AI, mortality benefit, net economic benefit or clinical authorization. Review overlap and uninspected supplements remain unresolved."
+}
