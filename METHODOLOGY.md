@@ -30,3 +30,7 @@ Use PRISMA 2020 when claiming a systematic review and PRISMA-ScR for scoping rev
 - PRISMA: https://www.prisma-statement.org/
 
 These are starting points, not a complete methodological review. Source IDs and evidence records are defined in [EVIDENCE_POLICY.md](EVIDENCE_POLICY.md).
+
+## Executed bounded extraction pilot — 1 December 2026
+
+The [follow-up comparator pilot](research/evidence-pilots/follow-up/README.md) records exact general-web queries, eleven inspected candidate decisions, four primary randomized study families, six reported contrasts, access and family linkage, and independent appraisal questions. A primary-article HTML extraction is not independent appraisal; supplements and comprehensive database searching are pending. The pilot demonstrates a repeatable structured extraction workflow and does not claim systematic coverage or clinical validity.
