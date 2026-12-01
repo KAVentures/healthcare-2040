@@ -20,7 +20,7 @@ Bracher et al., 2021, Evaluating epidemic forecasts in an interval format: https
 
 WHO collaborative surveillance concept: https://www.who.int/publications/i/item/9789240074064 . Official publication landing page describes multisource and multisector collaboration; underlying report not examined. WHO public health intelligence competency framework: https://www.who.int/publications/i/item/9789240115408 . Framework landing page, not efficacy evidence. [^hc-e368][^hc-e369]
 
-Swedish Public Health Agency source description: https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/ . The situation-report series: https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/ . Established national reporting and complementary data sources, not a study of AI effects. [^hc-e370][^hc-local-001]
+Swedish Public Health Agency source description: https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/ . The situation-report series: https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/ . Established national reporting and complementary data sources, not a study of AI effects. [^hc-e370][^hc-e446]
 
 CDC wastewater limitations: https://www.cdc.gov/wastewater/about-data/ . Notes difficulty estimating how many people are ill from wastewater measurements alone; useful alongside other sources. No individual inference or pathogen-specific technical procedure extracted. [^hc-e371]
 
@@ -34,7 +34,7 @@ Sources E360–E372 and claims C186–C193 are now canonically registered. Full 
 
 ## References
 
-Registered source identities and supplemental locators are reproduced from the existing review. Supplemental references retain their existing access limitations; they have not been independently reverified or automatically promoted into the canonical ledger. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
+Registered source identities and supplemental locators are reproduced from the existing review. Previously provisional references have been matched to registered bibliographic identities; access and appraisal limitations are recorded in the source register. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
 
 [^hc-e360]: CDC FluSight 2025–2026 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html [Source record E360](../../evidence/SOURCES.md#e360).
 
@@ -62,4 +62,4 @@ Registered source identities and supplemental locators are reproduced from the e
 
 [^hc-e372]: Retrospective evaluation of trained and untrained probabilistic influenza hospital admission ensembles, US 2022–2025 (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13091824/ [Source record E372](../../evidence/SOURCES.md#e372).
 
-[^hc-local-001]: Supplemental source locator reproduced from this review: <https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/>. Canonical identity, bibliographic metadata and independent appraisal pending; not counted as a new independent study.
+[^hc-e446]: Folkhälsomyndigheten. Luftvägsvirus lägesrapporter. https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/ [Source record E446](../../evidence/SOURCES.md#e446).
