@@ -21,7 +21,7 @@ For every geography, record population and date, service coverage, financing/pay
 
 State the mechanism and effect modifiers, compare the source and target settings, and check whether comparable populations/outcomes and overlapping support exist. Use causal diagrams and weighting/standardization only when assumptions and appropriate data support them. Otherwise use scenario analysis and local evaluation. Do not copy percentage gains across systems without justification.
 
-Official starting points (to be extracted and independently verified in country issues): [Swedish Socialstyrelsen](https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/), [NHS England ambient scribing](https://digital.nhs.uk/services/ambient-scribing), [US health IT HTI-1](https://healthit.gov/regulations/hti-rules/hti-1-final-rule/), [German digitalisation strategy](https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components), [Singapore MOH emerging issues](https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/), [Japan Digital Agency](https://www.digital.go.jp/en/policies/health), [India SAHI/BODH announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1). [^hc-local-001][^hc-local-002][^hc-local-003][^hc-local-004][^hc-local-005][^hc-local-006][^hc-local-007]
+Official starting points (to be extracted and independently verified in country issues): [Swedish Socialstyrelsen](https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/), [NHS England ambient scribing](https://digital.nhs.uk/services/ambient-scribing), [US health IT HTI-1](https://healthit.gov/regulations/hti-rules/hti-1-final-rule/), [German digitalisation strategy](https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components), [Singapore MOH emerging issues](https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/), [Japan Digital Agency](https://www.digital.go.jp/en/policies/health), [India SAHI/BODH announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1). [^hc-e447][^hc-e448][^hc-e055][^hc-e449][^hc-e450][^hc-e451][^hc-e452]
 
 ## Initial jurisdiction roadmaps (2026-11-29)
 
@@ -53,16 +53,16 @@ All profiles are provisional contextual research roadmaps, not completed country
 
 Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
 
-[^hc-local-001]: Existing supplemental source locator: <https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e055]: ASTP/ONC, HTI-1 Final Rule. https://healthit.gov/regulations/hti-rules/hti-1-final-rule [Source record E055](../evidence/SOURCES.md#e055).
 
-[^hc-local-002]: Existing supplemental source locator: <https://digital.nhs.uk/services/ambient-scribing>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e447]: Socialstyrelsen. Tillgänglighet i hälso- och sjukvård. https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/ [Source record E447](../evidence/SOURCES.md#e447).
 
-[^hc-local-003]: Existing supplemental source locator: <https://healthit.gov/regulations/hti-rules/hti-1-final-rule/>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e448]: NHS England Digital. Adopting ambient scribing products in health and care settings. https://digital.nhs.uk/services/ambient-scribing [Source record E448](../evidence/SOURCES.md#e448).
 
-[^hc-local-004]: Existing supplemental source locator: <https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e449]: German Federal Ministry of Health. The Strategy’s key content. https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components [Source record E449](../evidence/SOURCES.md#e449).
 
-[^hc-local-005]: Existing supplemental source locator: <https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e450]: Singapore Ministry of Health. Emerging regulatory policy issues. https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/ [Source record E450](../evidence/SOURCES.md#e450).
 
-[^hc-local-006]: Existing supplemental source locator: <https://www.digital.go.jp/en/policies/health>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e451]: Japan Digital Agency. Health, medical, and nursing care. https://www.digital.go.jp/en/policies/health [Source record E451](../evidence/SOURCES.md#e451).
 
-[^hc-local-007]: Existing supplemental source locator: <https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1>. Bibliographic identity and claim support require review; not a new independent study.
+[^hc-e452]: India Ministry of Health and Family Welfare. Union Minister of Health and Family Welfare launches SAHI and BODH initiatives at the India AI Impact Summit 2026. Press Information Bureau, 17 February 2026. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1 [Source record E452](../evidence/SOURCES.md#e452).
