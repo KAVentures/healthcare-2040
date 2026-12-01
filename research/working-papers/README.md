@@ -96,3 +96,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Planned capacity, nonanticipation and receiving-service preservation](reservation-capacity-frontier.md)
 
 - [Working note — Complementary resources, capacity contracts and the cost of cross-site coordination](multiresource-capacity-contracts.md)
+
+- [Working note — Robust selection, omitted mechanisms and ordinary-care preservation](uncertainty-aware-capacity-selection.md)
