@@ -8,7 +8,7 @@ Build on electronic patient records and ongoing emergency-care and hospital refo
 
 ## Institutional starting point
 
-The statutory ambulatory payment arrangements described in C120 differ from hospital and private arrangements. The health ministry describes ePA participation and opt-out (C019), and its emergency reform FAQ reports parliamentary passage on 15 October 2026 (C119). Do not assume every institution has implemented every planned measure or that ePA data are complete. Verify actual local duties, data permissions, contractual remuneration and the relevant European and national requirements with qualified experts.
+The statutory ambulatory payment arrangements described in C120 differ from hospital and private arrangements. The health ministry describes ePA participation and opt-out (C019), and its emergency reform FAQ reports parliamentary passage on 15 October 2026 (C119). Do not assume every institution has implemented every planned measure or that ePA data are complete. Verify actual local duties, data permissions, contractual remuneration and the relevant European and national requirements with qualified experts. [^hc-e056][^hc-e293][^hc-e294]
 
 Assign a participating hospital, ambulatory providers, appropriate regional and payer representatives, an independent evaluator, information governance and patient representatives. Map actual statutory responsibilities; the proposed ownership table does not assign legal liability.
 
@@ -47,3 +47,13 @@ Measure all eligible transitions, time to appropriate care, incomplete referrals
 Map actual ambulatory, hospital, payer and regional dependencies and funding. Treat ePA connectivity and hospital transformation funding as potential enabling conditions, not evidence that local clinical capacity, appropriation or authorization exists.
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
+
+## References
+
+Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e056]: German Federal Ministry of Health, Die ePA für alle. https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle [Source record E056](../../evidence/SOURCES.md#e056).
+
+[^hc-e293]: German Federal Ministry of Health. Questions and answers on emergency-care reform. https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/notfallreform/faq-notfallreform [Source record E293](../../evidence/SOURCES.md#e293).
+
+[^hc-e294]: German Federal Ministry of Health. Remuneration of ambulatory medical treatment. https://www.bundesgesundheitsministerium.de/aerztliche-verguetung/seite [Source record E294](../../evidence/SOURCES.md#e294).
