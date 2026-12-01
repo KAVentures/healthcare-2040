@@ -259,6 +259,8 @@ WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publica
 
 Costed, needs-based, interoperable digital programme planning; existing framework to build on.
 
+Reconciliation note (1 December 2026): Official WHO landing page for same ISBN 9789240010567 opened: https://www.who.int/publications/i/item/9789240010567
+
 ## E063
 WHO, Digital adaptation kits: implementation facilitation guide. https://www.who.int/publications/i/item/9789240120280
 
@@ -563,6 +565,8 @@ Opened official summary, workforce and expenditure sections. Complements E046; s
 WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/
 
 Official report landing page, not full report appraisal. Revised 2025 indicators; preserve coverage and financial protection separately.
+
+Reconciliation note (1 December 2026): Exact WHO publication identifier 9789240117808; trailing slash variation does not create another source.
 
 ## E122
 WHO, Universal health coverage fact sheet. https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-%28uhc%29
@@ -1097,6 +1101,8 @@ Indexed official proposal dated April 2026; explicitly proposed, not treated as 
 
 ## Workforce and quantitative transition methods — 2026-11-30
 
+Reconciliation note (1 December 2026): Official CMS policy page for the same CMS-0062-P proposed rule opened; alternative locator, not a new final rule. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulations/cms-interoperability-standards-prior-authorization-drugs-proposed-rule-cms-0062-p
+
 ## E225
 OECD/European Commission. Health at a Glance: Europe 2026, executive summary, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html
 
@@ -1552,9 +1558,11 @@ Abramson et al. Accurate structure prediction of biomolecular interactions with 
 Indexed primary abstract. Developer-led benchmark evidence, not clinical outcomes. Associated addendum PMID 39604737 requires review.
 
 ## E311
-A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/
+A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine. 2025;31:2602–2610. https://doi.org/10.1038/s41591-025-03743-2 ; https://www.nature.com/articles/s41591-025-03743-2 ; https://pubmed.ncbi.nlm.nih.gov/40461817/
 
 Indexed primary abstract and publisher excerpts; developer-associated study. Full trial protocol, adverse events and subsequent development status need independent review.
+
+Reconciliation note (1 December 2026): Indexed publisher title, DOI and publication details checked 1 December 2026; DOI and PubMed identify same existing trial. No new clinical effect claim.
 
 ## E312
 An open agentic AI co-scientist for clinical and biomedical discovery. Nature Medicine, 16 November 2026. https://pubmed.ncbi.nlm.nih.gov/43039361/
@@ -1988,3 +1996,202 @@ Publisher HTML and change history inspected; August 2025 correction concerns aut
 Association of American Medical Colleges. Principles for the Responsible Use of Artificial Intelligence in and for Medical Education. https://www.aamc.org/about-us/mission-areas/medical-education/principles-ai-use
 
 Official guidance identity checked. Normative educational guidance, not randomized outcome evidence.
+
+### Retrospective reconciliation: authority, therapeutics, healthy lifespan, robotics and financing — 2026-12-01
+
+The identities below were checked against official HTML or indexed primary bibliographic records as specified. Direct retrieval failures are retained; no independent appraisal, new effect extraction or source-family independence is implied.
+
+## E394
+Sveriges riksdag. Patientsäkerhetslag (2010:659). https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patientsakerhetslag-2010659_sfs-2010-659/ ; original locator https://rkrattsbaser.gov.se/sfst?bet=2010%3A659
+
+Official consolidated Riksdag HTML opened; statute identity and chapter structure confirmed. Future-effective provisions and case-specific responsibility require qualified legal review.
+
+## E395
+Socialstyrelsen. Patientsäkerhetslagen. https://patientsakerhet.socialstyrelsen.se/lagar-och-foreskrifter/centrala-lagar/patientsakerhetslagen/
+
+Official explanatory HTML opened; expressly a simplified, nonexhaustive overview, not a substitute for the statute.
+
+## E396
+European Parliament and Council. Regulation (EU) 2024/1689 of 13 June 2024 (Artificial Intelligence Act). https://eur-lex.europa.eu/eli/reg/2024/1689
+
+Indexed EUR-Lex title and consolidated record confirmed. Direct ELI retrieval encountered browser verification. Check current consolidated text, transition dates and actual scope before legal use.
+
+## E397
+European Commission. AI Act Explorer: Article 14, Human oversight. https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14
+
+Official article explorer opened. Related to the AI Act, not independent evidence. Article-specific applicability requires current qualified review.
+
+## E398
+General Medical Council. Artificial intelligence and innovative technologies. https://www.gmc-uk.org/professional-standards/learning-materials/artificial-intelligence-and-innovative-technologies
+
+Official guidance HTML opened. Professional standards context, not technology approval or clinical efficacy.
+
+## E399
+General Medical Council. Delegation and referral. https://www.gmc-uk.org/professional-standards/the-professional-standards/delegation-and-referral
+
+Official guidance landing page opened; effective 30 January 2024, updated 13 December 2024 according to page. Not a generic authorization for autonomous AI.
+
+## E400
+Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study. Lancet. 2024;403:632–644. https://doi.org/10.1016/S0140-6736(23)02268-7 ; https://pubmed.ncbi.nlm.nih.gov/38246194/
+
+Indexed primary PubMed record confirms title and trial identity. Direct PubMed retrieval did not return article text. No effect size newly extracted.
+
+## E401
+Intismeran Autogene Plus Pembrolizumab Versus Pembrolizumab Alone in High-Risk Resected Melanoma: 5-Year Update of the Randomized Phase IIb KEYNOTE-942 Study. 2026. https://pubmed.ncbi.nlm.nih.gov/42223134/
+
+Indexed primary bibliographic record; direct PubMed retrieval did not return article text. Follow-up of KEYNOTE-942, not independent replication.
+
+## E402
+Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. 2025. https://pubmed.ncbi.nlm.nih.gov/40373211/
+
+Indexed primary PubMed title and abstract excerpts. Direct PubMed retrieval blocked. Individual case, not comparative efficacy evidence.
+
+## E403
+National Institutes of Health. Infant with rare, incurable disease is first to successfully receive personalized gene therapy treatment. 15 May 2025. https://www.nih.gov/news-events/news-releases/infant-rare-incurable-disease-first-successfully-receive-personalized-gene-therapy-treatment
+
+Official press release opened. Related account of the same individual case, not independent evidence.
+
+## E404
+US Food and Drug Administration. Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products. Draft guidance, January 2025, FDA-2024-D-4689. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological
+
+Official HTML opened; explicitly draft and nonbinding. Full guidance document not examined in this pass.
+
+## E405
+European Medicines Agency. Reflection paper on the use of AI in the medicinal product lifecycle. 2024. https://www.ema.europa.eu/en/scientific-guidelines/use-artificial-intelligence-ai-medicinal-product-lifecycle ; official announcement https://ec.europa.eu/newsroom/ema/items/850303/en
+
+Official announcement of 1 October 2024 opened; direct EMA landing page returned HTTP 429. Announcement and paper belong to same source family; not independent efficacy evidence.
+
+## E406
+Pahor et al. Effect of Structured Physical Activity on Prevention of Major Mobility Disability in Older Adults: The LIFE Study Randomized Clinical Trial. JAMA. 2014;311(23):2387–2396. https://jamanetwork.com/journals/jama/fullarticle/1875328 ; https://pubmed.ncbi.nlm.nih.gov/24866862/
+
+Publisher HTML opened and indexed PubMed identity checked. Publisher and PubMed are alternate locators of one trial. No independent full appraisal.
+
+## E407
+Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial. JAMA. 2025;334(8):681–691. https://doi.org/10.1001/jama.2025.12923 ; https://jamanetwork.com/journals/jama/fullarticle/2837046 ; https://pubmed.ncbi.nlm.nih.gov/40720610/
+
+Publisher HTML opened; indexed primary title and citation checked. Multiple locators represent the same trial. Cognitive composite, not evidence of reduced dementia incidence or lifespan extension.
+
+## E408
+Brain Imaging Biomarkers and Cognitive Outcomes in a Multidomain Lifestyle Intervention: The POINTER Imaging Ancillary Study. 2026. https://pubmed.ncbi.nlm.nih.gov/42008251/
+
+Indexed primary title and conclusion inspected. Ancillary study within POINTER, not independent replication.
+
+## E409
+SPRINT MIND Investigators. Effect of Intensive vs Standard Blood Pressure Control on Probable Dementia: A Randomized Clinical Trial. JAMA. 2019. https://pubmed.ncbi.nlm.nih.gov/30688979/
+
+Indexed primary title and investigator group confirmed. No new quantitative extraction or independent appraisal.
+
+## E410
+Long-Term Effect of Intensive vs Standard Blood Pressure Control on Mild Cognitive Impairment and Probable Dementia in SPRINT. 2025. https://pubmed.ncbi.nlm.nih.gov/39819096/
+
+Indexed primary record checked. Extended follow-up of SPRINT; not independent randomized replication. Associated later record PMID 40315397 requires clarification before formal extraction.
+
+## E411
+Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial. Nature Aging. 2023. https://pubmed.ncbi.nlm.nih.gov/37118425/
+
+Indexed primary title and abstract excerpt inspected. Post hoc biomarker analysis; not lifespan or clinical benefit evidence.
+
+## E412
+Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial results. Aging. 2025. https://pubmed.ncbi.nlm.nih.gov/40188830/ ; https://www.aging-us.com/article/206235
+
+Publisher landing page and indexed primary title checked. Alternate locators of one trial. No clinical regimen or long-term benefit conclusion.
+
+## E413
+World Health Organization. Healthy ageing and functional ability. https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability
+
+Official HTML opened; conceptual and public-health orientation, not a clinical trial.
+
+## E414
+World Health Organization. Ageing and health. https://www.who.int/en/news-room/fact-sheets/detail/ageing-and-health
+
+Official fact sheet HTML opened; descriptive orientation only; verify dates and denominators before quantitative extraction.
+
+## E415
+World Health Organization. Measuring the progress and impact of the UN Decade of Healthy Ageing (2021–2030): framework and indicators recommended by WHO Technical Advisory Group. https://www.who.int/publications/i/item/9789240104181
+
+Official publication landing page opened. Underlying report not examined; framework orientation only.
+
+## E416
+Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer: The ROLARR Randomized Clinical Trial. 2017. https://pubmed.ncbi.nlm.nih.gov/29067426/
+
+Indexed primary title checked. No independent full appraisal or extrapolation to autonomous surgery.
+
+## E417
+Robotic-assisted surgery compared with laparoscopic resection surgery for rectal cancer: the ROLARR RCT. 2019. https://www.ncbi.nlm.nih.gov/books/NBK547017/ ; https://pubmed.ncbi.nlm.nih.gov/31556981/
+
+Indexed NCBI bibliographic identity verified. Report of ROLARR, not an independent trial.
+
+## E418
+Exploring and adjusting for potential learning effects in ROLARR: a randomised controlled trial comparing robotic-assisted vs. standard laparoscopic surgery for rectal cancer resection. 2018. https://pubmed.ncbi.nlm.nih.gov/29945673/
+
+Indexed primary title checked. Related learning analysis of ROLARR; not independent randomized evidence.
+
+## E419
+Effect of Robot-Assisted Radical Cystectomy With Intracorporeal Urinary Diversion vs Open Radical Cystectomy on 90-Day Morbidity and Mortality Among Patients With Bladder Cancer: A Randomized Clinical Trial. JAMA. 2022. https://jamanetwork.com/journals/jama/fullarticle/2792543
+
+Indexed publisher title and result excerpt checked (iROC). Specific patient outcome and surgical comparison; not autonomous surgery.
+
+## E420
+Robotic vs Laparoscopic Surgery for Middle and Low Rectal Cancer: The REAL Randomized Clinical Trial. JAMA. 2025. https://jamanetwork.com/journals/jama/fullarticle/2834890
+
+Indexed publisher title and trial-design excerpt checked. No new effect extraction or independent appraisal.
+
+## E421
+Robot-assisted versus laparoscopic surgery for rectal cancer: a systematic review and meta-analysis of randomised trials with GRADE certainty rating. 2026. https://pubmed.ncbi.nlm.nih.gov/42581199/
+
+Indexed primary title confirmed. Overlapping primary trials must not be counted as independent replication.
+
+## E422
+Autonomous robotic laparoscopic surgery for intestinal anastomosis. 2022. https://pubmed.ncbi.nlm.nih.gov/35080901/
+
+Indexed primary title and abstract excerpt inspected. Preclinical experimental setting; not human clinical efficacy evidence.
+
+## E423
+SRT-H: A hierarchical framework for autonomous surgery via language-conditioned imitation learning. 2025. https://pubmed.ncbi.nlm.nih.gov/40632876/
+
+Indexed primary title confirmed. No clinical deployment conclusion; full methods appraisal pending.
+
+## E424
+Electromechanical-assisted training for walking after stroke. 2025. https://pubmed.ncbi.nlm.nih.gov/40365867/
+
+Indexed primary review title and objective inspected. No new effect estimate extracted.
+
+## E425
+US Food and Drug Administration. Computer-Assisted Surgical Systems. https://www.fda.gov/medical-devices/surgery-devices/computer-assisted-surgical-systems
+
+Official HTML opened. Regulatory orientation rather than proof of clinical benefit.
+
+## E426
+US Food and Drug Administration. Robotically-Assisted Surgical Devices — Premarket Submissions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/robotically-assisted-surgical-devices-premarket-submissions
+
+Official guidance landing page opened. Verify status, version, device classification and applicability before use; guidance PDF not examined.
+
+## E427
+US Food and Drug Administration. About Manufacturer and User Facility Device Experience (MAUDE) Database. https://www.fda.gov/medical-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities/about-manufacturer-and-user-facility-device-experience-maude-database
+
+Official HTML opened. Reporting database orientation; no event incidence or causal risk inference.
+
+## E428
+OECD and European Commission. Financing of health expenditure. In: Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/2026/11/health-at-a-glance-europe-2026_9f30332f/full-report/financing-of-health-expenditure_35963b25.html
+
+Official chapter HTML opened. Chapter of E012 report family, not independent evidence. No new numeric extraction.
+
+## E429
+European Observatory on Health Systems and Policies. Health financing in Europe: Collection, coverage, pooling and purchasing. https://eurohealthobservatory.who.int/publications/i/health-financing-in-europe-collection-coverage-pooling-and-purchasing
+
+Official landing page opened. Comparative institutional description; not causal evaluation.
+
+## E430
+European Observatory on Health Systems and Policies. Sweden: health system summary 2024. https://eurohealthobservatory.who.int/publications/i/sweden-health-system-summary-2024/
+
+Official landing page opened. Descriptive historical system context; verify current legal and financial arrangements.
+
+## E431
+World Health Organization. Responding to the health financing emergency: immediate measures and longer-term shifts. https://www.who.int/publications/i/item/9789240117587
+
+Official publication landing page opened. Underlying report not examined in this pass; normative context, not tested effect.
+
+## E432
+German Federal Ministry of Health. Changes in the areas of health and long-term care in 2026. https://www.bundesgesundheitsministerium.de/en/press/press-release/changes-in-the-areas-of-health-and-long-term-care-in-2026
+
+Official announcement HTML opened. Distinguish statutory arrangements, funding eligibility and observed outcomes; no generic AI subsidy claim.
