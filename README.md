@@ -326,3 +326,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Bounded comparative follow-up evidence pilot
 
 [Extraction and reviewer handoff](research/evidence-pilots/follow-up/README.md) · [comparison ledger](research/evidence-pilots/follow-up/EXTRACTION.md). Four primary randomized study families, six reported contrasts, eleven selected screening decisions, and five new extracted observations (C197–C201). Includes favorable and null conventional comparators; targeted discovery, no pooled effect or independent appraisal.
+
+## Passage-level evidence correction tracing
+
+[Passage index](evidence/living/impact/passage-index/README.md) · [selected inventory](evidence/living/impact/passage-index/SELECTED_INVENTORY.json) · [unresolved locator queue](evidence/living/impact/passage-index/SELECTED_UNRESOLVED.json). Executed on 46 selected documents (three manuscripts and 43 homepage-linked reviews); no scientific verification or full-checkout audit implied.
