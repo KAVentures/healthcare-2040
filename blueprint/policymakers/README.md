@@ -34,3 +34,5 @@ This is an initial proposed policy framework; legal and empirical details requir
 - [Building healthcare that can safely change course](operational-continuity.md)
 
 - [Shared resilience without exporting unmet need](mutual-aid.md)
+
+[Six practical policy decision cards](DECISION_CARDS.md) · [Audience review toolkit](../editorial/audience-review/README.md). Proposed decision and review exercises; use locally verified evidence and authority.
