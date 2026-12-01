@@ -348,7 +348,7 @@
       "sources": [
         {
           "id": "E311",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40461817/"
+          "locator": "https://doi.org/10.1038/s41591-025-03743-2"
         }
       ],
       "themes": [
@@ -497,6 +497,158 @@
       ],
       "themes": [
         "T11"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C186",
+      "priority": "standard",
+      "proposition": "The CDC 2025–2026 FluSight report ranks its ensemble seventh among 39 evaluated models overall and among twelve consistently outperforming the baseline across jurisdictions.",
+      "design": "official forecasting evaluation",
+      "setting": "US influenza hospital admissions",
+      "comparator": "Submitted forecast models and baseline",
+      "outcome": "Comparative forecast performance",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Specific season and targets; not evidence of health or policy intervention benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E360",
+          "locator": "https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C187",
+      "priority": "standard",
+      "proposition": "The CDC 2024–2025 evaluation describes declines in forecast performance during rapid changes in influenza trends.",
+      "design": "official forecasting evaluation",
+      "setting": "US influenza hospital admissions",
+      "comparator": "Forecasts over time",
+      "outcome": "Performance during changing trends",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Season-specific; no universal ensemble performance.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E361",
+          "locator": "https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C188",
+      "priority": "first-pass",
+      "proposition": "The indexed RespiCast preprint reports short-horizon interval reliability and a tendency toward overconfidence at longer horizons.",
+      "design": "preprint forecasting evaluation",
+      "setting": "European respiratory syndromic indicators, 2023/24",
+      "comparator": "Ensemble forecasts and later observed targets",
+      "outcome": "Interval coverage",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Peer-review status, complete results and full methods not verified.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E364",
+          "locator": "https://www.medrxiv.org/content/10.1101/2025.10.30.25339155v1.full"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C189",
+      "priority": "standard",
+      "proposition": "Weighted interval score combines median error and interval scores as an established proper score approximating CRPS.",
+      "design": "methodological article",
+      "setting": "Probabilistic forecasts",
+      "comparator": "Forecasts evaluated against realized targets",
+      "outcome": "Forecast quality",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Not clinical or decision utility; target and common evaluation set matter.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E365",
+          "locator": "https://doi.org/10.1371/journal.pcbi.1008618"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C190",
+      "priority": "standard",
+      "proposition": "The OECD describes a historical instance in which Google Flu Trends substantially overpredicted the CDC influenza-like illness surveillance target.",
+      "design": "official secondary account",
+      "setting": "US digital proxy surveillance",
+      "comparator": "CDC surveillance reports",
+      "outcome": "Prediction error",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Historical example, not general modern AI performance; primary article separately registered.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E366",
+          "locator": "https://doi.org/10.1126/science.1248506"
+        },
+        {
+          "id": "E367",
+          "locator": "https://www.oecd.org/en/publications/health-in-the-21st-century_e3b23f8e-en/full-report/big-data-a-new-dawn-for-public-health_af68dc3a.html"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C196",
+      "priority": "first-pass",
+      "proposition": "Interrupted time-series methodology addresses population-level interventions introduced at defined times; model specification and time-varying confounding can threaten validity, and a suitable comparison series may help address concurrent events.",
+      "design": "methodological articles",
+      "setting": "Population-level intervention evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Study-design validity",
+      "existing_locator": "Indexed primary article excerpts; direct full retrieval limited",
+      "existing_limitations": "Not a guarantee of causal identification; no effect estimate or AI evaluation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E375",
+          "locator": "https://doi.org/10.1093/ije/dyw098"
+        },
+        {
+          "id": "E376",
+          "locator": "https://doi.org/10.1093/ije/dyy135"
+        }
+      ],
+      "themes": [
+        "T16"
       ],
       "recommendations": [],
       "review_status": "pending"
