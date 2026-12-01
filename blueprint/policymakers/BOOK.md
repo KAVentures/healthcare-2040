@@ -523,6 +523,44 @@ The [federated-context companion](../../implementation/infrastructure/federated-
 
 Invest in independently evaluated semantics, local authority, correction, patient access, privacy and actual receiving services. Compare direct, hub and federated alternatives based on complete costs and meaningful outcomes. A portable input contract does not transfer a prior model's validation or authorization to a replacement. Preserve ordinary care and independently reviewed continuity. Do not equate unrestricted central collection with interoperability.
 
+## International infrastructure: implementation evidence, not deployment promises
+
+The following policy and infrastructure records identify concrete starting points for local implementation. They do not establish clinical effectiveness or confirm current legal applicability. In the EU, the European Commission describes phased exchange of priority EHDS data categories in March 2029 and March 2031. Swedish national infrastructure assignments include a patient-data index and support for national care brokerage. A project should separately establish which interfaces exist, who may use them, and whether exchange actually supports care. (C015, C016). [^hc-e047][^hc-e049][^hc-e050]
+
+In England, the technology modernization programme includes navigation and notetaking ambitions under a broader three-year £10 billion technology allocation. It is not a dedicated AI budget. In the US, CMS-0057-F establishes specified interoperability and prior authorization requirements for defined impacted payers; identify the payer, transaction, dates and applicable rule before designing a programme. A national announcement, certification requirement or technology budget is not an implemented service. (C017, C018). [^hc-e052][^hc-e054][^hc-e076]
+
+Germany's ePA participation and opt-out arrangements, Singapore's HIA contribution obligations for specified licensed providers and pharmacies, Japan's Healthcare DX dashboard and India's reported SAHI/BODH launch provide different institutional starting points. Assess actual availability, coverage, lawful access, data quality and downstream responsibility locally. Neither enrolment nor a dashboard count proves improved healthcare outcomes. (C019, C020, C021, C022). [^hc-e056][^hc-e057][^hc-e059][^hc-e060]
+
+WHO's Digital Implementation Investment Guide provides established needs-based, costed planning methods. BRIDGE describes 87 multilingual clinical-text tasks from 59 sources across nine languages. A multilingual benchmark is useful for candidate evaluation but cannot establish representative patient outcomes or ensure that every local language, dialect, clinical task or workflow is supported. (C023, C027). [^hc-e062][^hc-e092]
+
+The OECD's analysis reported 3.19 per 1,000 EU health-sector competition notices explicitly mentioning AI in 2025 and 3.41 per 1,000 between 1 January and 15 October 2026. These are notice-text counts, not procurement spending, contracts delivered or adoption, and the 2026 period is incomplete. An OECD/WHO TArGET Health discussion tool was piloted in a Ghana workshop in May 2026 in genetic biocontrol; the workshop did not formally validate the tool. A workshop cannot substitute for prospective validation of healthcare AI governance. (C067, C068). [^hc-e206][^hc-e210]
+
+Implementation decision: require a national evidence dossier to separate existing law, official guidance, programme announcement, delivered capability, observed use, clinical evaluation and measured outcomes. Give local operators a method to document conflicts between source arrangements and actual care pathways. Budget for conventional alternatives and translation, data quality, staff time and continuing operational support.
+
+
+## Specialty evidence: endpoint discipline and receiving-service accountability
+
+In the PRACTICE randomized noninferiority trial, the AI-assisted optical-diagnosis strategy was compared with resect-all. The reported difference in adenoma detection was −1.8 percentage points (95% CI −8.9 to 4.9), with a prespecified ten-point noninferiority margin. This is a strategy-specific endpoint and margin, not proof of long-term cancer safety or interchangeable devices. (C032). [^hc-e112]
+
+A 2026 paired breast screening study reported 63.6% lower reading workload and a relative cancer-detection increase of 15.2% (95% CI 6.6–24.4%). Recall increased 14.8% (95% CI 9.0–20.6%), and recall noninferiority was not met. Procurement must retain recall, false-positive work, follow-up, downstream capacity, clinically meaningful detection and long-term outcomes as distinct measures; the reported reading-workload result does not establish total cost or survival benefit. (C057). [^hc-e186]
+
+A pragmatic randomized AI-ECG alert study involved 39 physicians and 15,965 patients. The ledger records the study size and design, not an independently appraised endpoint effect. In pathology, the prospective Articulate Pro staged second-read study reported changes to diagnosis or grade group in 21 of 386 cases, five potentially relevant to management. The latter is not randomized proof of patient benefit. (C058, C061). [^hc-e187][^hc-e193]
+
+A 2026 review of adult intensive-care AI and computerized decision support randomized studies reported mostly inconsistent clinical outcome effects, with mortality reduction reported in two trials. The included systems and designs are heterogeneous. In a separate randomized EHR-alert comparison, the embedded pharmacist referral link was used in 14 of 385 alerts offering it. An offered link is not a completed referral; this is a process measure, not a causal pharmacist effect. (C062, C064). [^hc-e199][^hc-e204]
+
+Implementation decision: specify a distinct endpoint ladder for each proposal, including technical accuracy, actual use, action, appropriate downstream work and patient outcome. Contract for the complete evaluated configuration rather than a benchmark score; measure referral, rework and capacity consequences. Where only preliminary evidence exists, restrict the proposed use and require independently reviewed evaluation.
+
+
+## Workforce, spending and unmet need: the denominator matters
+
+Two OECD public-source health expenditure projections use different baselines, horizons and assumptions. The 2025 base projection reaches 8.4% of GDP in 2045, 1.5 percentage points higher, assuming up to 10% relative health-sector productivity improvement by 2045. The 2024 fiscal sustainability report's base scenario projects 8.6% of GDP in 2040. Neither is an observed future outcome, a prediction of AI savings, nor interchangeable with total expenditure. (C033, C034). [^hc-e118][^hc-e119]
+
+The 2026 OECD/European Commission executive summary reports EU health expenditure at 10.2% of GDP in 2024 and estimates a shortage of nearly 1.2 million doctors, nurses and midwives. The shortage estimate depends on its method and is not a vacancy count or an estimate of replaceable workers. Across 28 comparable countries, the OECD reported self-reported unmet medical need due to cost, distance or waiting at 3.4% in 2024. Survey unmet need, formal waiting lists and provider backlog measure different things. (C035, C036, C038). [^hc-e120][^hc-e125]
+
+A 2025 study of 5,172 customer-support agents reported a 15% average increase in issues resolved per hour with generative AI assistance. It concerns a nonclinical setting and heterogeneous effects; it cannot provide a numerical assumption for clinical throughput, work safety or patient benefit. The economic case for healthcare must be tested with actual clinical and operational denominators. (C044). [^hc-e150]
+
+Implementation decision: use locally calibrated baseline expenditure, unmet need, workforce stocks and task demand, with uncertainty ranges. Compare ordinary improvement, technology adoption and complementary investment. Report released time, completed appropriate care, cash expenditure, workforce conditions and health outcomes separately; reject savings claims that merely shift work or change the denominator.
+
 ## Implementation appendix
 
 | Immediate deliverable | Accountable function | Acceptance evidence |
@@ -776,3 +814,47 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e375]: Bernal, Cummins and Gasparrini. Interrupted time series regression for the evaluation of public health interventions: a tutorial (2017). https://doi.org/10.1093/ije/dyw098 [Source record E375](../../evidence/SOURCES.md#e375).
 
 [^hc-e376]: Bernal, Cummins and Gasparrini. The use of controls in interrupted time series studies of public health interventions (2018). https://doi.org/10.1093/ije/dyy135 [Source record E376](../../evidence/SOURCES.md#e376).
+
+[^hc-e047]: European Commission, European Health Data Space Regulation. https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en [Source record E047](../../evidence/SOURCES.md#e047).
+
+[^hc-e049]: E-hälsomyndigheten, Etableringen av en nationell digital infrastruktur i hälso- och sjukvården. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etableringen-av-en-nationell-digital-infrastruktur-i-halso--och-sjukvarden/ [Source record E049](../../evidence/SOURCES.md#e049).
+
+[^hc-e050]: E-hälsomyndigheten, Utveckla arbetet med nationell vårdförmedling. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/utveckla-arbetet-med-nationell-vardformedling/ [Source record E050](../../evidence/SOURCES.md#e050).
+
+[^hc-e052]: NHS England, NHS accelerates artificial intelligence rollout to cut waiting times and improve care for millions. https://www.england.nhs.uk/2026/07/nhs-accelerates-artificial-intelligence-rollout-to-cut-waiting-times-and-improve-care-for-millions/ [Source record E052](../../evidence/SOURCES.md#e052).
+
+[^hc-e054]: CMS, Interoperability and Prior Authorization Final Rule CMS-0057-F. https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f [Source record E054](../../evidence/SOURCES.md#e054).
+
+[^hc-e076]: CMS, Federal Interoperability. https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/federal-interoperability [Source record E076](../../evidence/SOURCES.md#e076).
+
+[^hc-e057]: Singapore Ministry of Health, Health Information Act. https://www.moh.gov.sg/others/health-regulation/health-information-protection/ [Source record E057](../../evidence/SOURCES.md#e057).
+
+[^hc-e059]: Japan Digital Agency, Healthcare DX Dashboard. https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx [Source record E059](../../evidence/SOURCES.md#e059).
+
+[^hc-e060]: India Ministry of Health and Family Welfare, SAHI and BODH launch. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3 [Source record E060](../../evidence/SOURCES.md#e060).
+
+[^hc-e062]: WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567 [Source record E062](../../evidence/SOURCES.md#e062).
+
+[^hc-e092]: BRIDGE: benchmarking large language models for understanding real-world clinical practice texts (2026). https://doi.org/10.1038/s41551-026-01719-2 [Source record E092](../../evidence/SOURCES.md#e092).
+
+[^hc-e210]: WHO and OECD. TArGET Health: Tool for the Anticipatory Governance of Emerging Technologies in Health (2026). https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health [Source record E210](../../evidence/SOURCES.md#e210).
+
+[^hc-e112]: Safety of AI-assisted optical diagnosis for leaving colorectal polyps in situ during colonoscopy (PRACTICE): noninferiority randomized trial (2025). https://pubmed.ncbi.nlm.nih.gov/40914178/ [Source record E112](../../evidence/SOURCES.md#e112).
+
+[^hc-e186]: AI-based triage and decision support in mammography and digital tomosynthesis for breast cancer screening: a paired, noninferiority trial (2026). https://doi.org/10.1038/s41591-026-04277-x [Source record E186](../../evidence/SOURCES.md#e186).
+
+[^hc-e187]: AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial (2024). https://pubmed.ncbi.nlm.nih.gov/38684860/ [Source record E187](../../evidence/SOURCES.md#e187).
+
+[^hc-e193]: An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8 [Source record E193](../../evidence/SOURCES.md#e193).
+
+[^hc-e199]: Artificial intelligence and computerized decision support in adult intensive care: A systematic review of randomized controlled trials (2026). https://pubmed.ncbi.nlm.nih.gov/42048766/ [Source record E199](../../evidence/SOURCES.md#e199).
+
+[^hc-e204]: Use of Synchronous, Interruptive Electronic Health Record–Embedded Medication Alerts to Improve Evidence-Based Medication Prescribing: Randomized Comparative Effectiveness Trial of Two Prescriber Alerts (2026). https://www.jmir.org/2026/1/e101057/ [Source record E204](../../evidence/SOURCES.md#e204).
+
+[^hc-e119]: OECD, Fiscal Sustainability of Health Systems (2024): Long-term projections. https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html [Source record E119](../../evidence/SOURCES.md#e119).
+
+[^hc-e120]: OECD/European Commission, Health at a Glance: Europe 2026, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html [Source record E120](../../evidence/SOURCES.md#e120).
+
+[^hc-e125]: OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html [Source record E125](../../evidence/SOURCES.md#e125).
+
+[^hc-e150]: Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044 [Source record E150](../../evidence/SOURCES.md#e150).
