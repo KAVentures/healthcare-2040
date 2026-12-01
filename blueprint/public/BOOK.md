@@ -295,7 +295,7 @@ Future rules may evolve as technology and evidence improve. Changes should be ev
 
 ## Could AI help create better treatments?
 
-AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable. [^hc-e311]
+AI may help scientists investigate more ideas and make some research tasks faster. Researchers have already used computational approaches to help discover a drug candidate that reached an early clinical trial. Other research explores treatments tailored to individual patients. These examples are promising, but they do not prove that new treatments work for everyone or that diseases will be cured on a particular timetable. [^hc-e311] [^hc-e400][^hc-e402]
 
 To help a patient, a promising idea still needs careful testing, appropriate approval, reliable manufacture and a healthcare service that can deliver it. A more affordable research process does not automatically make treatment affordable. Patients should receive understandable information, appropriate care and a chance to participate in research where suitable and voluntary. The goal is more meaningful health improvement, not simply more experimental treatments.
 
@@ -309,7 +309,7 @@ People should be able to understand the limits of a service, choose appropriate 
 
 Future healthcare could help more people maintain the activities and relationships that matter to them. Better technology may make effective prevention and rehabilitation easier to reach, while researchers investigate new treatments for age-related conditions. Living with disability or illness does not make a person's life less valuable.
 
-Scientists are studying biological signs of ageing, but changing a laboratory marker is not proof of living longer or feeling better. Experimental treatments need careful evaluation. Useful services should support your choices, provide appropriate physical and personal care, and remain accessible even if you do not want continuous digital monitoring. No particular lifespan or breakthrough is promised.
+Scientists are studying biological signs of ageing, but changing a laboratory marker is not proof of living longer or feeling better. Experimental treatments need careful evaluation. Useful services should support your choices, provide appropriate physical and personal care, and remain accessible even if you do not want continuous digital monitoring. No particular lifespan or breakthrough is promised. [^hc-e411][^hc-e412]
 
 ## More precise care, not just more tests
 
@@ -317,7 +317,7 @@ Future tools may help healthcare teams combine relevant information, recognize p
 
 ## Robots and the future of physical healthcare
 
-Robotic systems already assist healthcare professionals in some operations and rehabilitation services. Researchers are also investigating more independent physical actions, but experimental results do not prove that a machine can safely perform surgery on people without appropriate clinical control. The goal is better recovery, meaningful health outcomes and access to care, not more robots for their own sake.
+Robotic systems already assist healthcare professionals in some operations and rehabilitation services. Researchers are also investigating more independent physical actions, but experimental results do not prove that a machine can safely perform surgery on people without appropriate clinical control. The goal is better recovery, meaningful health outcomes and access to care, not more robots for their own sake. [^hc-e416][^hc-e419][^hc-e424][^hc-e422][^hc-e423]
 
 A physical healthcare service needs qualified people, equipment, supplies and appropriate recovery support. Patients should receive understandable information and appropriate alternatives. Future changes should be evaluated carefully and independently.
 
@@ -329,7 +329,7 @@ Research should measure whether people actually receive better, timely care and 
 
 ## Anticipating population needs
 
-Future healthcare could become better at preparing for seasonal demand and helping people reach effective preventive services. Public-health agencies already use several kinds of information, and researchers compare different forecasts to understand their uncertainty. A forecast can be wrong, especially when conditions change. A reported count also depends on how information is collected.
+Future healthcare could become better at preparing for seasonal demand and helping people reach effective preventive services. Public-health agencies already use several kinds of information, and researchers compare different forecasts to understand their uncertainty. A forecast can be wrong, especially when conditions change. A reported count also depends on how information is collected. [^hc-e360][^hc-e361][^hc-e370]
 
 Better information should lead to actual accessible services, not unnecessary collection of personal information. Public decisions should remain accountable to the responsible authorities, and people should receive understandable explanations and appropriate care. The project does not predict a particular outbreak or recommend individual treatment.
 
@@ -337,7 +337,7 @@ Better information should lead to actual accessible services, not unnecessary co
 
 If a better system helps identify people who previously lacked access to care, recorded illness might increase even as health improves. A falling count can also be misleading if fewer people are being seen. Researchers should examine who is missing from the data and whether new programmes actually help people live healthier lives.
 
-Public-health information should have a clear purpose, appropriate safeguards and accountable oversight. Communities should be able to raise concerns and correct misunderstandings. A prediction or computer-generated indicator is not an individual diagnosis or a public-health order.
+Public-health information should have a clear purpose, appropriate safeguards and accountable oversight. Communities should be able to raise concerns and correct misunderstandings. A prediction or computer-generated indicator is not an individual diagnosis or a public-health order. [^hc-e374]
 
 ## How better medical technology could become affordable
 
@@ -483,3 +483,29 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e125]: OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html [Source record E125](../../evidence/SOURCES.md#e125).
 
 [^hc-e150]: Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044 [Source record E150](../../evidence/SOURCES.md#e150).
+
+[^hc-e400]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study. Lancet. 2024;403:632–644. https://doi.org/10.1016/S0140-6736(23)02268-7 ; https://pubmed.ncbi.nlm.nih.gov/38246194/ [Source record E400](../../evidence/SOURCES.md#e400).
+
+[^hc-e402]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. 2025. https://pubmed.ncbi.nlm.nih.gov/40373211/ [Source record E402](../../evidence/SOURCES.md#e402).
+
+[^hc-e411]: Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial. Nature Aging. 2023. https://pubmed.ncbi.nlm.nih.gov/37118425/ [Source record E411](../../evidence/SOURCES.md#e411).
+
+[^hc-e412]: Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial results. Aging. 2025. https://pubmed.ncbi.nlm.nih.gov/40188830/ ; https://www.aging-us.com/article/206235 [Source record E412](../../evidence/SOURCES.md#e412).
+
+[^hc-e416]: Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer: The ROLARR Randomized Clinical Trial. 2017. https://pubmed.ncbi.nlm.nih.gov/29067426/ [Source record E416](../../evidence/SOURCES.md#e416).
+
+[^hc-e419]: Effect of Robot-Assisted Radical Cystectomy With Intracorporeal Urinary Diversion vs Open Radical Cystectomy on 90-Day Morbidity and Mortality Among Patients With Bladder Cancer: A Randomized Clinical Trial. JAMA. 2022. https://jamanetwork.com/journals/jama/fullarticle/2792543 [Source record E419](../../evidence/SOURCES.md#e419).
+
+[^hc-e424]: Electromechanical-assisted training for walking after stroke. 2025. https://pubmed.ncbi.nlm.nih.gov/40365867/ [Source record E424](../../evidence/SOURCES.md#e424).
+
+[^hc-e422]: Autonomous robotic laparoscopic surgery for intestinal anastomosis. 2022. https://pubmed.ncbi.nlm.nih.gov/35080901/ [Source record E422](../../evidence/SOURCES.md#e422).
+
+[^hc-e423]: SRT-H: A hierarchical framework for autonomous surgery via language-conditioned imitation learning. 2025. https://pubmed.ncbi.nlm.nih.gov/40632876/ [Source record E423](../../evidence/SOURCES.md#e423).
+
+[^hc-e360]: CDC FluSight 2025–2026 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html [Source record E360](../../evidence/SOURCES.md#e360).
+
+[^hc-e361]: CDC FluSight 2024–2025 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html [Source record E361](../../evidence/SOURCES.md#e361).
+
+[^hc-e370]: Folkhälsomyndigheten, description of respiratory virus surveillance sources. https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/ [Source record E370](../../evidence/SOURCES.md#e370).
+
+[^hc-e374]: WHO. Ethics in public health surveillance (2024). https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance [Source record E374](../../evidence/SOURCES.md#e374).
