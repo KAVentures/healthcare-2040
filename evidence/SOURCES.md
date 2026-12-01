@@ -2195,3 +2195,107 @@ Official publication landing page opened. Underlying report not examined in this
 German Federal Ministry of Health. Changes in the areas of health and long-term care in 2026. https://www.bundesgesundheitsministerium.de/en/press/press-release/changes-in-the-areas-of-health-and-long-term-care-in-2026
 
 Official announcement HTML opened. Distinguish statutory arrangements, funding eligibility and observed outcomes; no generic AI subsidy claim.
+
+### Supplemental source reconciliation — 2026-12-01
+
+Indexed primary bibliographic records and official HTML checked on 1 December 2026. No full independent appraisal or new certainty assessment. Related publications and programme announcements are not independent efficacy evidence.
+
+## E433
+Swen et al. A 12-gene pharmacogenetic panel to prevent adverse drug reactions: an open-label, multicentre, controlled, cluster-randomised crossover implementation study. Lancet. 2023;401:347–356. https://doi.org/10.1016/S0140-6736(22)01841-4 ; https://pubmed.ncbi.nlm.nih.gov/36739136/
+
+Indexed primary PubMed record and publisher excerpts checked 1 December 2026. Corrects truncated DOI in previous local reference. Methodological correspondence PMID 37270235, 37270236 and 37270237 should be examined before appraisal; no certainty promotion.
+
+## E434
+Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. 2021. https://pubmed.ncbi.nlm.nih.gov/34570182/
+
+Indexed primary title and PMID checked. Clinical management endpoint; not equivalent to survival benefit.
+
+## E435
+Citywide implementation of a rapid whole-genome sequencing program for critically ill pediatric patients. Nature Medicine. 2026;32:3359–3371. https://doi.org/10.1038/s41591-026-04598-x ; https://www.nature.com/articles/s41591-026-04598-x ; https://pubmed.ncbi.nlm.nih.gov/42637935/
+
+Indexed publisher and primary PubMed identity checked. Implementation cohort, not randomized treatment effect.
+
+## E436
+Molecularly targeted therapy based on tumour molecular profiling versus conventional therapy for advanced cancer (SHIVA): a multicentre, open-label, proof-of-concept, randomised, controlled phase 2 trial. 2015. https://pubmed.ncbi.nlm.nih.gov/26342236/
+
+Indexed primary title checked; study-specific population and strategy. No new effect extraction.
+
+## E437
+Molecularly guided therapy versus chemotherapy after disease control in unfavourable cancer of unknown primary (CUPISCO): an open-label, randomised, phase 2 study. 2024. https://pubmed.ncbi.nlm.nih.gov/39096924/
+
+Indexed primary title and trial identity checked. Specific population after induction therapy; no general oncology effect.
+
+## E438
+Molecularly Guided Therapy Versus Continued Chemotherapy in Unfavorable Cancer of Unknown Primary: Updated Efficacy and Safety From the Randomized, Phase II CUPISCO Study. 2026. https://pubmed.ncbi.nlm.nih.gov/42691436/
+
+Indexed primary title and trial identity checked; same randomized cohort as CUPISCO 2024. Erratum PMID 42753197 identified, content not appraised; inspect before formal endpoint extraction.
+
+## E439
+Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial. 2023. https://pubmed.ncbi.nlm.nih.gov/36788769/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9971841/
+
+Indexed primary PubMed identity and PMCID checked. No independent appraisal or new numerical extraction.
+
+## E440
+Evaluating the impact of AI assistance on decision-making in emergency doctors interpreting chest X-rays: a multi-reader multi-case study. 2025. https://pubmed.ncbi.nlm.nih.gov/41083204/
+
+Indexed primary title checked. Multi-reader multi-case evaluation, not prospective patient outcomes.
+
+## E441
+Wong et al. External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients. JAMA Internal Medicine. 2021. https://pubmed.ncbi.nlm.nih.gov/34152373/ ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307
+
+Indexed primary title and publisher article identifier matched. Retrospective external validation of a specific system version; not current product comparison or threshold guidance.
+
+## E442
+Impact of a deep learning sepsis prediction model on quality of care and survival. 2024. https://pubmed.ncbi.nlm.nih.gov/38263386/
+
+Indexed primary record and reported association checked. COMPOSER quasi-experimental deployment; not randomized causal effect. Distinct from TREWS E320.
+
+## E443
+Development and prospective implementation of a large language model based system for early sepsis prediction. npj Digital Medicine. 2025;8:290. https://doi.org/10.1038/s41746-025-01689-w ; https://www.nature.com/articles/s41746-025-01689-w
+
+Indexed publisher identity and excerpts checked. Prediction evaluation, not independent randomized clinical benefit.
+
+## E444
+Continuous vs Intermittent Postoperative Vital Sign Monitoring: A Cluster Randomized Crossover Trial. 2026. https://pubmed.ncbi.nlm.nih.gov/41885865/
+
+Indexed primary title and desaturation endpoint excerpt checked. Physiological endpoint in specific postoperative population; no mortality inference.
+
+## E445
+Continuous versus intermittent, non-invasive monitoring of vital signs in hospitalised, ward based adult patients: A systematic review and narrative synthesis. 2026. https://pubmed.ncbi.nlm.nih.gov/42892884/
+
+Indexed primary title and heterogeneity limitation checked. Study-family overlap and full review methods require appraisal.
+
+## E446
+Folkhälsomyndigheten. Luftvägsvirus lägesrapporter. https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/
+
+Official HTML opened 1 December 2026; page updated 27 November 2026. Reports are preliminary and may be revised; separate from E370 source-method description. Not a clinical intervention evaluation.
+
+## E447
+Socialstyrelsen. Tillgänglighet i hälso- och sjukvård. https://www.socialstyrelsen.se/tillganglighet-i-halso-och-sjukvard/
+
+Official HTML opened. Descriptive access and capacity context. Waiting-time figures exclude specified regions due to record-system changes or limited data quality; check denominators and dates before extraction.
+
+## E448
+NHS England Digital. Adopting ambient scribing products in health and care settings. https://digital.nhs.uk/services/ambient-scribing
+
+Official HTML opened. Programme support, registry and links; distinct from E024 guidance. Secondary programme-reported study figures not independently extracted or appraised.
+
+## E449
+German Federal Ministry of Health. The Strategy’s key content. https://www.bundesgesundheitsministerium.de/en/topics/digitalisation/digitalisation-strategy/the-strategys-core-components
+
+Official HTML opened; links to strategy documents not examined. Policy orientation, not realized clinical outcomes.
+
+## E450
+Singapore Ministry of Health. Emerging regulatory policy issues. https://www.moh.gov.sg/others/health-regulation/emerging-regulatory-policy-issues/
+
+Official HTML opened; page dated 13 April 2026. AI and precision medicine overview; linked AIHGle guidance not examined. Not a legal or clinical approval.
+
+## E451
+Japan Digital Agency. Health, medical, and nursing care. https://www.digital.go.jp/en/policies/health
+
+Official English HTML opened; last updated 29 September 2026. Page discloses machine translation; consult Japanese original for precise interpretation. Policy context only.
+
+## E452
+India Ministry of Health and Family Welfare. Union Minister of Health and Family Welfare launches SAHI and BODH initiatives at the India AI Impact Summit 2026. Press Information Bureau, 17 February 2026. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226&lang=1&reg=1
+
+Official launch release opened. Same initiative announcement family as E060, distinct locator; not independent evidence of implementation or effect.
