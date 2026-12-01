@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "id": "HC2040-SC-001",
+  "status": "hypothetical worked example",
+  "authorization": "not authorized",
+  "scope": {
+    "task": "prepare administrative follow-up outreach drafts for already clinician-approved follow-up plans",
+    "setting": "hypothetical primary care service",
+    "population": "patients with a documented, current follow-up plan whose contact preferences and responsible service are confirmed",
+    "actionMode": "draft-only",
+    "prohibited": [
+      "diagnose or triage",
+      "determine urgency or interval",
+      "interpret test results",
+      "recommend treatment",
+      "alter clinician-approved plans",
+      "send messages autonomously",
+      "close follow-up records",
+      "reallocate clinical responsibility",
+      "use unapproved patient data"
+    ]
+  },
+  "configuration": {
+    "id": "example-config-v1",
+    "modelSnapshot": null,
+    "promptVersion": null,
+    "retrievalVersion": null,
+    "policyVersion": null,
+    "interfaceVersion": null,
+    "permissionVersion": null,
+    "changeControl": "Any change to a component requires impact review and revalidation of affected claims."
+  },
+  "comparators": [
+    {
+      "id": "usual",
+      "description": "Locally documented existing follow-up workflow; measure actual completion and errors rather than assume a perfect baseline."
+    },
+    {
+      "id": "reminder",
+      "description": "Existing approved reminder process without AI."
+    },
+    {
+      "id": "active",
+      "description": "Conventional staff-led outreach and navigation."
+    },
+    {
+      "id": "candidate",
+      "description": "Draft-only preparation assistance with authorized staff review and the same available receiving service."
+    }
+  ],
+  "claims": [
+    {
+      "id": "SC01",
+      "statement": "Every candidate action is within the approved administrative action contract.",
+      "evidenceRequired": [
+        "Negative permission tests against a frozen configuration",
+        "Independent review of role permissions",
+        "Observed logs from an approved evaluation environment"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    },
+    {
+      "id": "SC02",
+      "statement": "Drafts reproduce the clinician-approved plan without adding, removing or changing clinical instructions.",
+      "evidenceRequired": [
+        "Blinded review of representative and difficult records",
+        "Paired comparison with ordinary preparation",
+        "Explicit adjudication of omissions and invented content"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    },
+    {
+      "id": "SC03",
+      "statement": "No draft or workflow event independently completes a clinical follow-up task.",
+      "evidenceRequired": [
+        "State transition and duplicate-event tests",
+        "Human verification of completed follow-up",
+        "Reconciliation audit of failed and partial actions"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    },
+    {
+      "id": "SC04",
+      "statement": "Exceptions reach an actual authorized receiver with capacity, not merely an escalation mailbox.",
+      "evidenceRequired": [
+        "Named local receiving roles",
+        "Queue capacity and acknowledgement measurement",
+        "Unavailable receiver and downtime exercise"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    },
+    {
+      "id": "SC05",
+      "statement": "The proposed workflow preserves privacy and respects communication preferences.",
+      "evidenceRequired": [
+        "Local data protection assessment",
+        "Access and retention controls",
+        "Patient-facing communication review",
+        "Independent review of opt-out and accessibility"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    },
+    {
+      "id": "SC06",
+      "statement": "Net benefit and burden are evaluated against ordinary and active conventional comparators.",
+      "evidenceRequired": [
+        "Prospectively approved comparison protocol",
+        "Independent patient-centered outcome adjudication",
+        "Staff time and patient burden measurement",
+        "Uncertainty and subgroup analysis"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    },
+    {
+      "id": "SC07",
+      "statement": "The service can recover safely from failures and configuration changes.",
+      "evidenceRequired": [
+        "Rollback and continuity rehearsal",
+        "Unresolved task reconciliation",
+        "Version fingerprint audit",
+        "Incident response exercise"
+      ],
+      "evidence": [],
+      "status": "unsubstantiated"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "H01",
+      "failure": "Wrong patient or stale plan",
+      "consequence": "Misleading contact or missed follow-up",
+      "control": "Verify record identity and current approved plan before draft acceptance; route mismatches to staff.",
+      "verification": "Mismatch and stale-record scenario tests",
+      "ownerRole": "local service owner"
+    },
+    {
+      "id": "H02",
+      "failure": "Invented clinical content or changed timeframe",
+      "consequence": "Incorrect instruction, delay or unnecessary concern",
+      "control": "Draft only from the documented plan; staff verify before any communication.",
+      "verification": "Independent content fidelity review",
+      "ownerRole": "clinical owner"
+    },
+    {
+      "id": "H03",
+      "failure": "Message prepared but not sent or received",
+      "consequence": "False belief that follow-up was completed",
+      "control": "Separate prepared, approved, dispatched, delivered and independently confirmed completion.",
+      "verification": "Lost delivery and partial-action reconciliation",
+      "ownerRole": "operations owner"
+    },
+    {
+      "id": "H04",
+      "failure": "Review queue exceeds capacity",
+      "consequence": "Backlog and delayed follow-up",
+      "control": "Measure queue age; use existing documented fallback and verify receiver capacity.",
+      "verification": "Workload and unavailable reviewer exercise",
+      "ownerRole": "operations owner"
+    },
+    {
+      "id": "H05",
+      "failure": "Duplicate drafts or conflicting edits",
+      "consequence": "Repeated contact or conflicting information",
+      "control": "Require unique task identity, current state check and manual reconciliation of conflicts.",
+      "verification": "Replay, concurrent edit and duplicate tests",
+      "ownerRole": "technical owner"
+    },
+    {
+      "id": "H06",
+      "failure": "Access or communication preference violated",
+      "consequence": "Privacy breach or unwanted contact",
+      "control": "Enforce authorized access and confirm channel preferences before staff approval.",
+      "verification": "Negative access and preference tests",
+      "ownerRole": "privacy owner"
+    },
+    {
+      "id": "H07",
+      "failure": "Shared misinformation across drafting and checking components",
+      "consequence": "Correlated errors evade review",
+      "control": "Use independently verified plan and human review; examine common-source and correlated failure modes.",
+      "verification": "Shared-source corruption and checker agreement tests",
+      "ownerRole": "clinical safety owner"
+    },
+    {
+      "id": "H08",
+      "failure": "Language or accessibility mismatch",
+      "consequence": "Patient cannot understand or act on approved outreach",
+      "control": "Follow existing interpreter/accessibility process and independently review communications.",
+      "verification": "Accessibility and language review with affected groups",
+      "ownerRole": "patient experience owner"
+    },
+    {
+      "id": "H09",
+      "failure": "Service outage or new configuration",
+      "consequence": "Missed obligations and loss of audit continuity",
+      "control": "Stop candidate workflow; reconcile outstanding items with approved continuity process.",
+      "verification": "Downtime, rollback and version-change rehearsal",
+      "ownerRole": "local service owner"
+    },
+    {
+      "id": "H10",
+      "failure": "Existing follow-up failures left unmeasured",
+      "consequence": "False comparison with an idealized baseline",
+      "control": "Measure ordinary care and conventional outreach using common definitions.",
+      "verification": "Baseline completeness and case-mix review",
+      "ownerRole": "evaluation owner"
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "appropriate follow-up completion",
+      "denominator": "all eligible persons, including exclusions, failed contact and unresolved tasks",
+      "type": "clinical-process",
+      "definition": "prespecified locally with independent verification"
+    },
+    {
+      "name": "clinically important harm",
+      "denominator": "all eligible persons",
+      "type": "clinical-safety",
+      "definition": "locally prespecified independent adjudication, including delay and harm from ordinary care"
+    },
+    {
+      "name": "unresolved follow-up obligation",
+      "denominator": "all eligible tasks",
+      "type": "process",
+      "definition": "no independently verified completion or formally accepted responsibility transfer"
+    },
+    {
+      "name": "staff effort",
+      "denominator": "all eligible tasks",
+      "type": "burden",
+      "definition": "time including review, exceptions, correction, coordination and downtime"
+    },
+    {
+      "name": "patient burden and access",
+      "denominator": "all eligible persons, with missing outcomes retained",
+      "type": "equity",
+      "definition": "locally defined burden, language, accessibility and unwanted contact measures"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G01",
+      "requirement": "configuration pinned",
+      "status": "blocked",
+      "reason": "exact model and component versions unavailable"
+    },
+    {
+      "id": "G02",
+      "requirement": "local authorization and legal assessment",
+      "status": "blocked",
+      "reason": "no actual institution or approval"
+    },
+    {
+      "id": "G03",
+      "requirement": "approved comparative evaluation protocol",
+      "status": "blocked",
+      "reason": "no protocol approval or justified thresholds"
+    },
+    {
+      "id": "G04",
+      "requirement": "independent safety review",
+      "status": "blocked",
+      "reason": "no independent reviewer appointed"
+    },
+    {
+      "id": "G05",
+      "requirement": "tested fallback and receiving capacity",
+      "status": "blocked",
+      "reason": "no real receiving service or rehearsal"
+    },
+    {
+      "id": "G06",
+      "requirement": "clinical and equity outcome evidence",
+      "status": "blocked",
+      "reason": "no local outcome evidence"
+    },
+    {
+      "id": "G07",
+      "requirement": "privacy, security and patient involvement",
+      "status": "blocked",
+      "reason": "no local assessment or participant review"
+    }
+  ],
+  "decision": {
+    "disposition": "do not deploy",
+    "reason": "worked hypothetical dossier only; all gates blocked; no evidence or local authorization",
+    "reviewer": null,
+    "decisionDate": null
+  }
+}

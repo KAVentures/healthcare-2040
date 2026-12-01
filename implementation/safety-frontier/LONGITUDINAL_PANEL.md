@@ -32,3 +32,7 @@ Report uncertainty, missingness, case and clinician clustering, subgroups, and c
 Compare model changes with matched tool access. Separate effects of generation, evidence, verification, and workflow in a factorial or staged design when appropriate. Keep human access to evidence explicit. Compare compute/cost-matched alternatives and measure actual operating cost. Do not join benchmark scores across changing tasks into a time-series forecast.
 
 Retain failed releases and report unfavorable findings. No review count or benchmark threshold independently authorizes clinical deployment.
+
+## Historical evidence inventory
+
+See the [version-aware evaluation register](../../research/evaluation-register/README.md) for a bounded extraction of eight evidence records with distinct evaluation designs, configuration uncertainties and endpoint definitions. The inventory is not a longitudinal trend estimate or leaderboard; none of its records currently has a completely verified configuration fingerprint.

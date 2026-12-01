@@ -330,3 +330,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Passage-level evidence correction tracing
 
 [Passage index](evidence/living/impact/passage-index/README.md) · [selected inventory](evidence/living/impact/passage-index/SELECTED_INVENTORY.json) · [unresolved locator queue](evidence/living/impact/passage-index/SELECTED_UNRESOLVED.json). Executed on 46 selected documents (three manuscripts and 43 homepage-linked reviews); no scientific verification or full-checkout audit implied.
+
+## Version-aware evaluation and worked assurance case
+
+[Evaluation register](research/evaluation-register/README.md) · [Hypothetical assurance dossier](governance/assurance/case-example/README.md). Eight selected evidence records distinguish benchmark, clinician-vignette and clinical outcome studies; the separate worked case specifies seven unsubstantiated assurance claims, ten hazards and seven blocked gates. No ranking or deployment authorization is implied.
