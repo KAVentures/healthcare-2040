@@ -28,3 +28,5 @@ An AI system can be useful and still have limitations. Serious or urgent concern
 We believe technological progress can be used to strengthen healthcare's human purpose. Progress should be judged by whether people's health, access, dignity and experiences improve—not by how many computers a hospital buys.
 
 - [Healthcare should remain available when technology fails](operational-continuity.md)
+
+- [Collaboration should make care easier, not leave responsibility unclear](mutual-aid.md)

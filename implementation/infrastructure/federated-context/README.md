@@ -45,3 +45,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Operational recovery extension
 
 [Continuity and inherited obligations](OPERATIONAL_RECOVERY.md) · [Synthetic recovery laboratory](../../../research/simulations/operational-recovery-frontier/README.md).
+
+## Mutual aid extension
+
+[Accountable cross-institutional resolution](MUTUAL_AID.md) · [Synthetic laboratory](../../../research/simulations/mutual-aid-accountability/README.md).
