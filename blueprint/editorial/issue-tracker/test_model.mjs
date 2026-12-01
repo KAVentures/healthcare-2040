@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {validate,render} from "./model.mjs";
+const data=JSON.parse(readFileSync(new URL("./roadmap.json",import.meta.url),"utf8"));
+const x=validate(data),copy=()=>JSON.parse(JSON.stringify(data));
+assert.equal(x.issues,25);
+assert.equal(x.primaryArtifacts,25);
+assert.equal(x.priorities.P0,5);
+assert.equal(x.priorities.P1,20);
+assert.equal(x.artifactPaths.length,89);
+assert(render(data).includes("HC2040-21"));
+assert(render(data).includes("[#22](https://github.com/KAVentures/healthcare-2040/issues/22)"));
+assert(render(data).includes("All issues remain open"));
+function reject(f){const z=copy();f(z);assert.throws(()=>validate(z))}
+reject(z=>z.issues.pop());
+reject(z=>z.issues[0].githubIssue=21);
+reject(z=>z.issues[20].githubIssue=21);
+reject(z=>z.issues[1].workstreamId=z.issues[0].workstreamId);
+reject(z=>z.issues[1].url="https://example.org");
+reject(z=>z.issues[0].primaryArtifact="../escape.md");
+reject(z=>z.issues[0].companionArtifacts.push(z.issues[0].primaryArtifact));
+reject(z=>z.issues[0].closureStatus="closed");
+reject(z=>z.issues[0].externalBlocker="");
+reject(z=>z.issues[0].priority="finished");
+reject(z=>z.baseRevision="main");
+console.log("Roadmap structure and negative fixtures passed.");
