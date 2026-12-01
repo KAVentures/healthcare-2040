@@ -31,7 +31,7 @@ Predefine conditions: material increase in severe harm, missed critical escalati
 
 Track capability and residual harm on fixed and refreshed tasks, after controls, alongside real clinical baselines. Technical progress can justify faster experiments and eventually less routine review where evidence supports it. Safety is a property of a deployed system, not simply the model. Compare constrained tool use, retrieval, independent monitors, selective escalation and ordinary human review in representative tests; check common-mode failure. No assumption that all failures disappear soon or that broad autonomy is inevitably unsafe forever.
 
-Regulatory and policy anchors: [WHO LMM guidance](https://www.who.int/publications/i/item/9789240084759), [FDA lifecycle draft guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing). Check current local legal requirements separately.
+Regulatory and policy anchors: [WHO LMM guidance](https://www.who.int/publications/i/item/9789240084759), [FDA lifecycle draft guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing). Check current local legal requirements separately. [^hc-e011][^hc-e025]
 
 
 ## Editorial terminology clarification
@@ -46,3 +46,11 @@ The [longitudinal safety programme](../implementation/safety-frontier/README.md)
 ## Clinical authority and professional responsibility
 
 The [responsibility 2040 programme](../implementation/responsibility-2040/README.md) distinguishes statutory, product, service, actor, patient-specific and operational conditions. The [synthetic scope audit](../implementation/responsibility-2040/scope-audit/README.md) tests exact declared contexts and current records only. Neither defines legal authorization, clinical eligibility or production controls. The A and L taxonomies remain unchanged.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e011]: WHO. Ethics and governance of artificial intelligence for health: guidance on large multi-modal models. https://www.who.int/publications/i/item/9789240084759 [Source record E011](../evidence/SOURCES.md#e011).
+
+[^hc-e025]: FDA. Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations (draft guidance, January 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing [Source record E025](../evidence/SOURCES.md#e025).
