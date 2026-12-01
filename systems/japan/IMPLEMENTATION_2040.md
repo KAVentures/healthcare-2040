@@ -8,7 +8,7 @@ Evaluate medical intelligence as part of continuity for older adults and other p
 
 ## Starting infrastructure
 
-Healthcare DX tracks record and prescription exchange, eligibility and municipal health and nursing-care digitalization (C021). E298 describes reporting of operational electronic prescription start dates. These indicators can help identify sites and compare implementation conditions. They do not measure a specific patient's record completeness or actual clinical use. Confirm local interfaces, identity, data access and applicable governance, and avoid requiring patients to rely on a digital-only route.
+Healthcare DX tracks record and prescription exchange, eligibility and municipal health and nursing-care digitalization (C021). E298 describes reporting of operational electronic prescription start dates. These indicators can help identify sites and compare implementation conditions. They do not measure a specific patient's record completeness or actual clinical use. Confirm local interfaces, identity, data access and applicable governance, and avoid requiring patients to rely on a digital-only route. [^hc-e059][^hc-e298]
 
 ## Candidate service programme
 
@@ -38,3 +38,11 @@ Identify a participating hospital and a specific home/community receiving servic
 ## Evaluation and failure
 
 Measure eligible patients, complete transitions, clinically meaningful outcomes, costs and time by actor, caregiver burden, accessible alternatives, record failures and actual receiving capacity. Compare urban and rural sites only under explicit eligibility and context. If a candidate reduces digital work but worsens continuity, clinical outcomes or caregiver burden, revise or retire it. Actual clinical, legal and economic review remains required.
+
+## References
+
+Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e059]: Japan Digital Agency, Healthcare DX Dashboard. https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx [Source record E059](../../evidence/SOURCES.md#e059).
+
+[^hc-e298]: Japan Digital Agency. E-Prescription Adoption Dashboard. https://www.digital.go.jp/en/resources/govdashboard/electronic-prescription [Source record E298](../../evidence/SOURCES.md#e298).
