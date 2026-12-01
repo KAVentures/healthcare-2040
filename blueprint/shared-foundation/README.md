@@ -4,7 +4,7 @@
 
 Healthcare systems developed under a scarcity of trained cognitive labor and fragmented information. AI may substantially reduce the marginal cost of selected knowledge work. Physical examinations, procedures, nursing capacity, treatment facilities, trust, and accountable high-consequence decisions remain constraints. A good strategy therefore redesigns the pathway around these changing constraints, rather than extrapolating benchmark performance into a claim of autonomous medicine.
 
-A June 2026 Nature Medicine study compared selected frontier general-purpose LLMs with two specialized clinical AI tools across medical benchmarks and clinician-rated real queries; the reported advantage is important evidence of technical progress, but the test was not a prospective patient-outcome trial ([E001](../../evidence/SOURCES.md#e001)). A randomized study of clinician-AI diagnostic workflows examined 70 clinicians and found that workflow design matters, rather than human plus AI being automatically superior ([E002](../../evidence/SOURCES.md#e002)). A multisite observational scribe study found lower EHR and documentation time with only a modest change in visit quantity ([E003](../../evidence/SOURCES.md#e003)). These illustrate the distinction among capability, task outcomes and system outcomes.
+A June 2026 Nature Medicine study compared selected frontier general-purpose LLMs with two specialized clinical AI tools across medical benchmarks and clinician-rated real queries; the reported advantage is important evidence of technical progress, but the test was not a prospective patient-outcome trial ([E001](../../evidence/SOURCES.md#e001)). A randomized study of clinician-AI diagnostic workflows examined 70 clinicians and found that workflow design matters, rather than human plus AI being automatically superior ([E002](../../evidence/SOURCES.md#e002)). A multisite observational scribe study found lower EHR and documentation time with only a modest change in visit quantity ([E003](../../evidence/SOURCES.md#e003)). These illustrate the distinction among capability, task outcomes and system outcomes. [^hc-e001][^hc-e002][^hc-e003]
 
 ## Six layers
 
@@ -30,3 +30,13 @@ We reject two untested assumptions: that present limitations will persist until 
 ## Read next
 
 [Roadmap](../../implementation/ROADMAP.md), [autonomy](../../governance/AUTONOMY.md), [interventions](../../interventions/README.md), [international adaptation](../../systems/README.md).
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e001]: Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5   [Source record E001](../../evidence/SOURCES.md#e001).
+
+[^hc-e002]: Everett et al. From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02545-1   [Source record E002](../../evidence/SOURCES.md#e002).
+
+[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253   [Source record E003](../../evidence/SOURCES.md#e003).
