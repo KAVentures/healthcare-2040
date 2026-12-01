@@ -302,3 +302,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Receiving-service capacity reservations and mutual-aid frontier
 
 [Implementation design](implementation/infrastructure/federated-context/RESERVATION_CAPACITY.md) · [Protocol](research/protocols/reservation-capacity-frontier.md) · [Laboratory](research/simulations/reservation-capacity/README.md) · [Working note](research/working-papers/reservation-capacity-frontier.md). 3,456 fictional runs and 221,184 periods; no empirical effect or clinical capacity recommendation.
+
+## Multi-resource capacity contracts and shared workload
+
+[Implementation design](implementation/infrastructure/federated-context/MULTIRESOURCE_CAPACITY.md) · [Research protocol](research/protocols/multiresource-capacity-contracts.md) · [Laboratory](research/simulations/multiresource-capacity-contracts/README.md) · [Working note](research/working-papers/multiresource-capacity-contracts.md). The fictional grid contains 6,144 runs and 5,376 matched comparisons. It separates resource types, contractual from realized capacity, and continuing coordination costs from ordinary work. No empirical effect or clinical capacity recommendation.
