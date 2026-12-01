@@ -11,3 +11,5 @@ Never label an AI-generated review independent. No automated correction promotio
 ## Correction log
 
 No completed external corrections are asserted in this file. A future record should include: correction ID; revision; received and resolved dates; affected claim and source IDs; affected publications; issue and evidence; decision; responsible editor and reviewer scope; limitations and unresolved work.
+
+For source corrections, the [passage index](../../evidence/living/impact/passage-index/README.md) can return candidate Markdown passages and registered downstream claim/recommendation/theme paths, including declared source aliases and unresolved exact-locator candidates. Review the surrounding text and actual source before deciding materiality. The tool does not automatically amend a publication, certify evidence support, or issue clinical alerts.

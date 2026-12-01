@@ -67,3 +67,7 @@ Added 72 reference occurrences in 24 specific passages across all three integrat
 ## Primary-care follow-up reconciliation — 1 December 2026
 
 Four previously provisional publications were matched to primary PubMed or publisher-indexed records (E456–E459), replacing eight local footnote definitions across the policy and professional editions and the whole-panel accountability guide. The positive 2023 cluster trial and 2024 null collaborative are retained together as distinct conventional comparators. Primary PubMed abstracts were opened for E456 and E459; direct access did not expose text for E457 and E458, so publisher-indexed evidence and access limitations are recorded. This was targeted verification, not a systematic search or independent full-text appraisal. Claim certainty has not been upgraded.
+
+## Passage-level selected audit — 1 December 2026
+
+The [passage impact inventory](../living/impact/passage-index/README.md) was executed in batches on exact GitHub contents for 46 documents (three books, 43 homepage-linked reviews), 5,000 Markdown lines, 506 lines with textual anchors, 2,160 explicit anchors, 433 distinct directly anchored source IDs and 156 explicit claim IDs. No recognized footnote-structure issues occurred in this scope; 12 exact-identity-locator candidate occurrences remain unresolved. These can be alternate locators already footnoted through canonical IDs. The scan does not establish sentence-level citation completeness or claim support; other documents and the native full checkout audit remain pending.
