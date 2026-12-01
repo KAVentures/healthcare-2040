@@ -86,3 +86,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Shared staff, correction obligations and displacement of ordinary care](shared-care-overload.md)
 
 - [Working note — Workload reform, verification costs and robust service preservation](workload-reform-frontier.md)
+
+- [Working note — Nonanticipative rollout, local evidence and rollback reserves](adaptive-local-rollout.md)

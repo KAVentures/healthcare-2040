@@ -1,0 +1,22 @@
+# Adaptive local rollout under delayed evidence, funding shocks and withdrawal
+
+Continuation of the [workload reform frontier](../workload-reform-frontier/README.md), for issues #18, #19, #20 and #25, with relevance to #5, #6 and national implementation. This fictional research laboratory studies the distinction between true operational effects, evidence visible at the time of a decision, externally supplied permission, and rollback funding. No actual medical data, clinical performance estimate, clinical authority, allocation guidance or budget recommendation is supplied. The arithmetic work units are not patients or clinical outcomes.
+
+## Mechanism
+
+Two independent local services receive persistent abstract work. Each may remain current, start a pilot, or scale an eligible intervention after its own pilot evidence arrives. A retired service cannot restart within the modeled horizon. The externally stipulated authority ceiling is checked every period, and all policies stop if it is withdrawn or lowered below current mode. Pilot and scale consume separate transition and operating costs, and every active service must retain an explicit rollback reserve. The policy sees only current cash and permissions, state, and locally delivered reports; latent effect and future funding/permission are not policy inputs. Reports arrive after one tick plus an extra delay, may be biased or missing, and expire after a stipulated 3, 6 or 9 ticks for gating. Scaling requires one or two consecutive positive recent local pilot reports, depending on comparator; monitoring-based retirement uses recent reports of the current phase. These fictional evidence rules are not statistical validation, legal authorization or clinical safety thresholds. The positive and negative signals are deterministic constructs, not actual clinical observations.
+
+Each period's hypothetical operational effect changes available work capacity; work not completed remains open. Work classes are two abstract sites, not clinical or demographic groups. No transfer, abandonment, prioritized clinical triage, individual waiting-time distribution, downstream treatment constraints, or actual workforce dynamics. The fixed baseline work budget is separate from the incremental intervention cash account. Inflow is nonnegative, there are no other liabilities, and the reserve is earmarked solely for the stipulated rollback cost; real finance can be more complex. Allocation uses fixed service order and finance stops reverse order, not an optimal policy or fair allocation rule.
+
+The grid crosses four demand patterns, four latent worlds (including drift), four measurement patterns, three authority patterns, three funding paths, three staffing profiles, three report delays, three report freshness windows and six policies. 93312 runs, each of 18 periods, produce 1679616 period records. Every policy is compared with current at identical context and latent world. Across four possible worlds the noncurrent policies are screened for site-wise completion preservation and strictly positive total gain. There are 19440 robust comparison rows. No world probabilities or empirical confidence intervals are implied. See [data dictionary](DATA.md) and [results](RESULTS.md).
+
+## Reproduction
+
+    node research/simulations/adaptive-local-rollout/cli.mjs verify
+    node research/simulations/adaptive-local-rollout/test_model.mjs
+    node research/simulations/adaptive-local-rollout/cli.mjs summary steady
+    node research/simulations/adaptive-local-rollout/cli.mjs trace steady
+    node research/simulations/adaptive-local-rollout/cli.mjs robust overload
+    node research/simulations/adaptive-local-rollout/cli.mjs case steady/optimistic/revocation/shock/balanced/1/6 drift responsive
+
+22345340 assertions executed in a JavaScript runtime against the exported functions, including independently reconstructed cash, state, evidence timing, authority, resource and outcome balances, and named counterexamples. All period records were computed and checked; full per-run summaries and traces are generated on demand. Twelve committed CSVs contain four per-demand robust screens, selected detailed traces and aggregate tables. The selection crosses all worlds and policies in an optimistic-report, revocation, funding-shock, balanced-staff, one-extra-tick-delay and six-tick-freshness context for each demand pattern. Node filesystem reproduction and independent appraisal remain outstanding. This is not a deployment system.
