@@ -52,3 +52,4 @@ This is a fictional research model. See [data contract](DATA.md), [implementatio
 ## References
 
 Project methodology: [roadmap](../ROADMAP.md), [rollout programme](../national-programme/rollout/README.md), [deployment gate](../deployment/GATE_RECORD.md), [assurance dossier](../../governance/assurance/case-example/README.md). Numerical findings are derived from the fictional inputs and exact model in this directory; no external effect estimate is asserted.
+The named regression bodies passed 2565 adapted assertions in isolated JavaScript and reproduced the exact committed comparison summary. Native Node filesystem invocation and independent reproduction remain pending.
