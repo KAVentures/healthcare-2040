@@ -1,0 +1,9 @@
+# Operational recovery, continuity and inherited obligations
+
+Research proposal under issues #18, #19, #20 and #25, relevant to #5, #6 and national implementation. Complements adaptive local rollout and vendor portability. Not a clinical emergency procedure, staffing rule, financing recommendation or authorization.
+
+Before any authorized deployment, determine what must continue if the intervention is disabled or its permissions change. Map actual independent dependencies, ordinary and emergency alternatives, accountable owners, information and staffing, and the costs of restoring safe care. A route is not usable merely because software is reachable. Rehearse permitted fallback with real resource assumptions; assess whether alternative services share the same identity, record access, personnel or supplier dependencies. Do not equate reserved cash with available clinical personnel or follow-up capacity.
+
+During an authorized recovery, preserve the historical work record and distinguish ordinary arrivals, inherited obligations, reconciliation, actual clinically appropriate follow-up, and independently adjudicated outcomes. Record unresolved responsibilities and affected ordinary services, privacy and security, patient communication, equity, delays and resource use. A restored technical service is not equivalent to a restored care pathway. Measure both the unresolved handoff stock and ordinary backlog, and publish limitations, failed rehearsals and negative results. No synthetic scheduling rule authorizes clinical prioritization.
+
+[Operational recovery laboratory](../../../research/simulations/operational-recovery-frontier/README.md) · [Research protocol](../../../research/protocols/operational-recovery-frontier.md) · [Working note](../../../research/working-papers/operational-recovery-frontier.md).

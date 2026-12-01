@@ -288,3 +288,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Adaptive local rollout, monitoring and recovery
 
 [Implementation design](implementation/infrastructure/federated-context/ADAPTIVE_ROLLOUT.md) · [Protocol](research/protocols/adaptive-local-rollout.md) · [Rollout laboratory](research/simulations/adaptive-local-rollout/README.md) · [Working note](research/working-papers/adaptive-local-rollout.md). 93,312 fictional runs and 1,679,616 reproducible period records; no clinical deployment, actual effect or funding recommendation.
+
+
+## Operational recovery and continuity after withdrawal
+
+[Implementation design](implementation/infrastructure/federated-context/OPERATIONAL_RECOVERY.md) · [Protocol](research/protocols/operational-recovery-frontier.md) · [Recovery laboratory](research/simulations/operational-recovery-frontier/README.md) · [Working note](research/working-papers/operational-recovery-frontier.md). 104,976 fictional runs and 6,718,464 reproducible period records; no clinical deployment or staffing recommendation.

@@ -1,0 +1,5 @@
+# Continuity when a digital or AI service is withdrawn
+
+Working educational chapter for independent clinical review, not local clinical instructions. An intervention can be switched off before the work it generated has been resolved. A safe local plan must identify who is responsible for outstanding information and actions, which records can actually be accessed, and which permitted human or alternative service is available. Follow your organization's approved continuity, clinical escalation and incident procedures; the project does not define those procedures.
+
+For evaluating implementation, distinguish technical availability, actual review, follow-up and patient outcome. Include ordinary work displaced by reconciliation and communication. A backup may rely on the same people or systems as the primary route. Staff should have a supported way to report unresolved work, unsafe assumptions, and failed recovery, with review by accountable services. The [research programme](../../implementation/infrastructure/federated-context/OPERATIONAL_RECOVERY.md) is a fictional accounting demonstration, not clinical advice or a scheduling rule.

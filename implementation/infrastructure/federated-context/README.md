@@ -41,3 +41,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Adaptive rollout extension
 
 [Local readiness, evidence-timed adoption and funded recovery](ADAPTIVE_ROLLOUT.md) · [Synthetic rollout laboratory](../../../research/simulations/adaptive-local-rollout/README.md).
+
+## Operational recovery extension
+
+[Continuity and inherited obligations](OPERATIONAL_RECOVERY.md) · [Synthetic recovery laboratory](../../../research/simulations/operational-recovery-frontier/README.md).

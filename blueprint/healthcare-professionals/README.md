@@ -25,3 +25,5 @@ These are examples, not claims that an integrated system is validated today. Doc
 Clinicians may increasingly focus on complex cases, physical examinations and procedures, patient relationships, difficult trade-offs, uncertainty and supervision of systems. Some routine cognitive tasks may be delegated. Nurses, allied professionals and administrative staff should participate in designing and evaluating changes; workload should not simply move invisibly to another profession. Education should include critical appraisal, AI failure recognition, data literacy and teamwork.
 
 This working guide is not a clinical protocol. Follow local policies and applicable law; use the [shared blueprint](../shared-foundation/README.md) and [assurance framework](../../governance/AUTONOMY.md) for the reasoning.
+
+- [Continuity when a digital or AI service is withdrawn](operational-continuity.md)
