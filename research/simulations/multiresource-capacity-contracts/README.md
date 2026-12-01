@@ -41,7 +41,7 @@ From the repository root:
     node research/simulations/multiresource-capacity-contracts/cli.mjs stress
     node research/simulations/multiresource-capacity-contracts/cli.mjs case remote-incremental-reserve
 
-The committed model was executed during preparation in an isolated JavaScript environment. The full factorial comprises 768 contexts, 6,144 runs, 294,912 periods, 5,376 matched baseline comparisons and 2,304 equal-purchased-unit comparisons. It executed 7,898,521 explicit in-model consistency assertions and 768 additional guarded invariance comparisons. All full-grid comparison rows are committed in four CSV files by shock type. The filesystem CLI and independent replication remain to be executed.
+The committed model was executed during preparation in an isolated JavaScript environment. The full factorial comprises 768 contexts, 6,144 runs, 294,912 periods, 5,376 matched baseline comparisons and 2,304 equal-purchased-unit comparisons. It executed 7,898,521 explicit in-model consistency assertions and 768 additional guarded invariance comparisons. All full-grid comparison rows are committed in four CSV files by shock type. The named regression test bodies also passed 12,868 assertions in the isolated JavaScript environment using a small assertion adapter in place of Node's assert import. The filesystem CLI, native Node test invocation and independent replication remain to be executed.
 
 See [results](RESULTS.md), [data dictionary](DATA.md), [working note](../../working-papers/multiresource-capacity-contracts.md), [protocol](../../protocols/multiresource-capacity-contracts.md) and [implementation design](../../../implementation/infrastructure/federated-context/MULTIRESOURCE_CAPACITY.md).
 
