@@ -283,3 +283,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Workload reform and robust service preservation
 
 [Implementation design](implementation/infrastructure/federated-context/WORKLOAD_REFORM.md) · [Protocol](research/protocols/workload-reform-frontier.md) · [Reform laboratory](research/simulations/workload-reform-frontier/README.md) · [Working note](research/working-papers/workload-reform-frontier.md). 3,888 fictional configurations and 388,800 reproducible period records; no clinical deployment or staffing recommendation.
+
+
+## Adaptive local rollout, monitoring and recovery
+
+[Implementation design](implementation/infrastructure/federated-context/ADAPTIVE_ROLLOUT.md) · [Protocol](research/protocols/adaptive-local-rollout.md) · [Rollout laboratory](research/simulations/adaptive-local-rollout/README.md) · [Working note](research/working-papers/adaptive-local-rollout.md). 93,312 fictional runs and 1,679,616 reproducible period records; no clinical deployment, actual effect or funding recommendation.
