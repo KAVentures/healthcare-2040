@@ -1,5 +1,5 @@
 {
-  "source_records": 376,
+  "source_records": 432,
   "claim_records": 196,
   "recommendation_records": 12,
   "theme_records": 16,
@@ -96,5 +96,11 @@
     "C064",
     "C067",
     "C068"
-  ]
+  ],
+  "review_assignment_records": 196,
+  "review_package_count": 5,
+  "unassigned_review_claims": [],
+  "duplicate_review_claims": [],
+  "unknown_review_claims": [],
+  "review_assignment_status": "Proposed assignment; independent review pending"
 }

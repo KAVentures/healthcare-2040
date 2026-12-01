@@ -857,6 +857,30 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C173",
+      "priority": "first-pass",
+      "proposition": "An evaluation of ambient digital scribes using simulated ambulatory encounters reported differences in note errors across platforms.",
+      "design": "simulation evaluation",
+      "setting": "Simulated ambulatory encounters",
+      "comparator": "Alternative platforms",
+      "outcome": "Note errors",
+      "existing_locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "existing_limitations": "Indexed abstract; no patient-level clinical harm rate or actual deployment effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E345",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41234546/"
+        }
+      ],
+      "themes": [
+        "T13"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

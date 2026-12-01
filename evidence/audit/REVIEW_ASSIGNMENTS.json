@@ -2667,6 +2667,162 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Indexed abstract only; full-text appraisal and verification pending."
+    },
+    {
+      "claim": "C186",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E360"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check season and target, denominator of submitted models, aggregation, baseline definition and jurisdiction-level interpretation. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C187",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E361"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify seasonal comparison, rapid trend changes and performance metric; do not infer intervention benefit. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C188",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E364"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify preprint version, interval coverage, model submission set, forecast horizons and whether a peer-reviewed version exists. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C189",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E365"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify proper scoring rule definition and conditions; score is not decision utility. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C190",
+      "package": "E",
+      "priority": "standard",
+      "sources": [
+        "E366",
+        "E367"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Compare original article and secondary account, historical period, target and reported error; not evidence of present-day AI. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C191",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E368"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check WHO full framework, source access and scope; no causal effect implied. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C192",
+      "package": "D",
+      "priority": "standard",
+      "sources": [
+        "E370"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check official Swedish surveillance source definitions, timing, revisions and intended use. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C193",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E371"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify wastewater guidance and limitations on quantitative and individual inference. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C194",
+      "package": "B",
+      "priority": "standard",
+      "sources": [
+        "E373"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check surveillance evaluation attributes and tradeoffs against exact guidance section and applicability. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C195",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E374"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check normative WHO ethics guidance, relevant populations, limits and jurisdiction-specific legal obligations. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C196",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E375",
+        "E376"
+      ],
+      "theme_ids": [
+        "T16"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check primary methodological papers, assumptions about secular trends and comparison series, and limits of causal identification. Independent appraisal remains pending."
     }
   ]
 }

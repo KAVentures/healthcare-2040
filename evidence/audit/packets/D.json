@@ -826,6 +826,102 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C178",
+      "priority": "standard",
+      "proposition": "A mixed-methods study reported monthly active use of a decision-support subscription among community workers and midwives at 3.57% in 2021, 1.07% in 2022 and 1.50% up to 2023.",
+      "design": "mixed methods",
+      "setting": "Rural and remote primary-care sites in study",
+      "comparator": "Reported periods",
+      "outcome": "Monthly active use",
+      "existing_locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "existing_limitations": "Indexed abstract; tool-specific denominator and context; use does not establish learning or patient outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E351",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41499769/"
+        }
+      ],
+      "themes": [
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C191",
+      "priority": "standard",
+      "proposition": "WHO's collaborative surveillance publication describes multisource and multisector collaboration as a capability for strengthening health emergency preparedness.",
+      "design": "official guidance landing page",
+      "setting": "Public-health surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Conceptual framework",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Descriptive framework, not evaluated efficacy; underlying report not examined.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E368",
+          "locator": "https://www.who.int/publications/i/item/9789240074064"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C192",
+      "priority": "standard",
+      "proposition": "The Swedish Public Health Agency describes multiple respiratory-virus surveillance sources including wastewater data and established reporting arrangements.",
+      "design": "official descriptive guidance",
+      "setting": "Swedish respiratory surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Observation mechanisms",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Source description only; no estimate of AI effect or surveillance completeness.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E370",
+          "locator": "https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C195",
+      "priority": "first-pass",
+      "proposition": "WHO surveillance ethics guidance emphasizes community engagement, oversight of harms and appropriate limitations on secondary data use.",
+      "design": "official guidance",
+      "setting": "Public-health surveillance ethics",
+      "comparator": "Not applicable",
+      "outcome": "Governance considerations",
+      "existing_locator": "Official HTML, community engagement, harms, sharing and oversight",
+      "existing_limitations": "Normative guidance; local legal requirements and actual effects need separate review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E374",
+          "locator": "https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
