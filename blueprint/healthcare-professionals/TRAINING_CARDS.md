@@ -102,7 +102,7 @@ For each exercise record the fictional workflow, participants' roles in aggregat
 
 [^hc-e457]: Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 [Source record E457](../../evidence/SOURCES.md#e457).
 
-[^hc-e316]: Registered randomized inpatient passive deterioration-display evidence. See [Source record E316](../../evidence/SOURCES.md#e316).
+[^hc-e316]: A randomized controlled trial of artificial intelligence-based analytics for clinical deterioration. Scientific Reports, 2026. https://www.nature.com/articles/s41598-026-39051-z [Source record E316](../../evidence/SOURCES.md#e316).
 
 [^hc-e441]: Wong et al. External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients. JAMA Internal Medicine. 2021. https://pubmed.ncbi.nlm.nih.gov/34152373/ [Source record E441](../../evidence/SOURCES.md#e441).
 
