@@ -1,6 +1,6 @@
 # WP005 — The break-even economics of shared AI evaluation
 
-AI-assisted working note. 30 November 2026. Not a claim of novelty or empirical savings. Builds on established shared assessment, implementation economics and modular change control. E206–E210 motivate the question.
+AI-assisted working note. 30 November 2026. Not a claim of novelty or empirical savings. Builds on established shared assessment, implementation economics and modular change control. E206–E210 motivate the question. [^hc-e206][^hc-e207][^hc-e208][^hc-e209][^hc-e210]
 
 ## 1. Stylized common-work model
 
@@ -52,3 +52,17 @@ These numbers are invented. The [research model](../simulations/evaluation-reuse
 ## 7. Empirical research
 
 Collect task-level reviewer hours, technical work, local delta checks, quality, discrepancies, independent review, actual implementation lead time, costs and outcomes. Compare equivalent intended uses and version boundaries; adjust for case mix, institutional maturity and nonparticipation. Record shared fixed and maintenance costs. Prespecify evidence-quality and local safety criteria separately from economic outcomes. Falsify the value hypothesis if shared work is not reusable, delays increase, or evidence and outcomes deteriorate. No clinical or legal authority follows from the model.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e206]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Source record E206](../../evidence/SOURCES.md#e206).
+
+[^hc-e207]: WHO Europe. Governments across Europe and Central Asia unanimously adopt new vision for AI in health care (29 October 2026). https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care [Source record E207](../../evidence/SOURCES.md#e207).
+
+[^hc-e208]: WHO Europe. Introducing roadmap for action on AI in health in the WHO European Region 2026–2033 (27 November 2026). https://www.who.int/europe/news-room/events/item/2026/11/27/default-calendar/introducing-roadmap-for-action-on-ai-in-health-in-the-who-european-region-2026-2033 [Source record E208](../../evidence/SOURCES.md#e208).
+
+[^hc-e209]: OECD. Current state of implementation of AI in health across OECD Members. Scaling Artificial Intelligence in Health (2026). https://www.oecd.org/en/publications/scaling-artificial-intelligence-in-health_a436e12d-en/full-report/current-state-of-implementation-of-ai-in-health-across-oecd-members_2deacbc5.html [Source record E209](../../evidence/SOURCES.md#e209).
+
+[^hc-e210]: WHO and OECD. TArGET Health: Tool for the Anticipatory Governance of Emerging Technologies in Health (2026). https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health [Source record E210](../../evidence/SOURCES.md#e210).
