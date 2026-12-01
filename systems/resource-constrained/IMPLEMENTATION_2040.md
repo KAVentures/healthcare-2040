@@ -6,7 +6,7 @@ Independent working proposal, 30 November 2026. Resource constraints are service
 
 A powerful inexpensive reasoning capability may be especially valuable where specialist access is limited. It may also be ineffective if the binding constraint is medicines, a staffed receiving service, transport or basic infrastructure. The appropriate programme invests in complete care and local capability, not a digital demonstration that ends when external funding expires.
 
-WHO's DIIG (C023) and community health worker implementation guidance (C124) are established prior art. The Kenya primary-care randomized trial (C006) did not establish superiority on its primary endpoint in that specific AI implementation. This is a reason for comparative local research, not a conclusion that better future systems cannot help.
+WHO's DIIG (C023) and community health worker implementation guidance (C124) are established prior art. The Kenya primary-care randomized trial (C006) did not establish superiority on its primary endpoint in that specific AI implementation. This is a reason for comparative local research, not a conclusion that better future systems cannot help. [^hc-e006][^hc-e062][^hc-e300]
 
 ## Identify the local constraint
 
@@ -47,3 +47,13 @@ Measure actual eligible people, appropriate completed care, health outcomes, aff
 Identify actual locally binding resources before investment: staffing, essential supplies, transport, connectivity, clinical oversight or receiving care. Budget operation and replacement after pilot funding ends. Shared evidence must be locally relevant and cannot substitute for physical capacity.
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
+
+## References
+
+Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
+
+[^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Source record E006](../../evidence/SOURCES.md#e006).
+
+[^hc-e062]: WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567 [Source record E062](../../evidence/SOURCES.md#e062).
+
+[^hc-e300]: WHO. Integrating community health workers into health systems: a step-by-step policy implementation guide, 2025. https://www.who.int/publications/i/item/9789240110298 [Source record E300](../../evidence/SOURCES.md#e300).
