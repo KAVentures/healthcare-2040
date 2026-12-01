@@ -346,3 +346,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Hospital pathway calibration and temporal validation
 
 [Calibration preparation and holdout prototype](implementation/hospital-2040/calibration/README.md) · [Local dossier](implementation/hospital-2040/calibration/LOCAL_DOSSIER.md) · [Research protocol](research/protocols/hospital-calibration-validation.md). Six pathway timing measures, 300 fictional episodes and two temporal partitions. No empirical hospital calibration, clinical thresholds or real patient data.
+
+## Exact-locator reconciliation
+
+[Nine verified alternate locators](evidence/living/impact/passage-index/LOCATOR_RECONCILIATION_2026-12-01.md) resolve the 12 prior occurrences in the selected passage audit, with eight affected documents rerun. No new source records or clinical conclusions.

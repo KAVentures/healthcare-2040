@@ -2,7 +2,7 @@
   "schema": 1,
   "asOf": "2026-12-01",
   "baseRevision": "e5f1f85aa684d01570b925c94eaf3bb12caa37b7",
-  "notice": "Selected snapshot: all three integrated manuscripts and 43 distinct evidence reviews linked from the root README at the pinned base revision. Other implementation, research, system and editorial documents are excluded; this is not a full checkout audit.",
+  "notice": "Selected snapshot: all three integrated manuscripts and 43 distinct evidence reviews linked from the root README at the pinned base revision. Other implementation, research, system and editorial documents are excluded; this is not a full checkout audit. On 1 December 2026 the nine verified alternate locators were registered and the eight affected documents rescanned; the remaining selected-scope rows are carried forward unchanged.",
   "paths": [
     "blueprint/healthcare-professionals/BOOK.md",
     "blueprint/policymakers/BOOK.md",

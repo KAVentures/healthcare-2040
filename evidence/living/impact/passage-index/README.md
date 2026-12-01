@@ -36,13 +36,13 @@ Inventory/impact/issue commands scan Markdown outside evidence infrastructure an
 | Documents | 46 |
 | Markdown lines, including references and blank lines | 5,000 |
 | Lines with registered or unresolved anchors | 506 |
-| Distinct typed anchor occurrences within lines | 2,160 |
+| Distinct typed anchor occurrences within lines | 2,172 |
 | Distinct directly anchored registered source IDs | 433 |
 | Distinct explicitly mentioned claim IDs | 156 |
 | Recognized structural footnote issues | 0 |
-| Unresolved exact-locator occurrences | 12 |
+| Unresolved exact-locator occurrences | 0 |
 
-These 12 occurrences may include alternate URLs of already registered and footnoted publications. They are not necessarily missing citations or unregistered studies; review each against the original source and canonical identity. A source ID not directly anchored in this selected scope may appear in excluded files or support a claim indirectly. No completeness or independent scientific review is claimed.
+The initial scan had 12 unresolved occurrences referring to nine distinct URLs. The [targeted reconciliation](LOCATOR_RECONCILIATION_2026-12-01.md) verified bibliographic or official-document identity, registered the alternative locators, and reran the eight affected documents. All 12 occurrences resolved. The snapshot was incrementally refreshed; this is not a new independent full-scope or full-checkout audit. A source ID not directly anchored in this selected scope may appear in excluded files or support a claim indirectly. No completeness or independent scientific review is claimed.
 
 The named fixtures passed 39 adapted assertions in isolated JavaScript, including alias identity, missing definitions, ambiguous locators, ignored code and comments, and transitive impact. The full native filesystem scan and independent reproduction of the combined selected snapshot have not been performed.
 

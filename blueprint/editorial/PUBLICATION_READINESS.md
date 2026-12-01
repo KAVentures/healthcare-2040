@@ -62,3 +62,7 @@ The current structural evidence inventory contains 462 source records, 196 regis
 ## Follow-up pilot update — 1 December 2026
 
 466 registered source records, 201 extracted claims, 12 recommendations and 20 themes. Five new follow-up claims have been added to all three manuscripts, with direct canonical citations and proposed independent-review assignments. The [bounded extraction pilot](../../research/evidence-pilots/follow-up/README.md) includes actual primary HTML retrieval and explicit positive and null comparative evidence; its 22 adapted structural assertions and 994 release-model checks passed. Independent full-text appraisal, supplements, broader database searching and native filesystem reproduction remain pending.
+
+## Selected locator reconciliation
+
+All 12 previously unresolved exact-locator occurrences across the 46-document selected audit have been reconciled to nine existing source identities; the eight affected documents were rerun. The release inventory remains 466 source records and 201 claims. All 994 structural release checks passed; no independent appraisal, sentence-level citation completeness or final publication approval is implied.

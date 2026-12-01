@@ -23,7 +23,7 @@ WHO Europe. Governments across Europe and Central Asia unanimously adopt new vis
 Roadmap policy context; verify detailed roadmap commitments from its source.
 
 ## E006
-Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6  
+Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 ; https://pubmed.ncbi.nlm.nih.gov/42362867/
 Publisher retrieval initially failed; abstract/primary-source indexed results subsequently checked via https://pubmed.ncbi.nlm.nih.gov/42362867/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC13472850/. See the capability review for adjusted primary outcome and limitations; full-text critical appraisal remains pending.
 
 ## E007
@@ -58,7 +58,7 @@ Damschroder et al. Updated CFIR. https://pubmed.ncbi.nlm.nih.gov/36309746/
 Transportability in healthcare research: a review of practical applications and statistical methods. https://pubmed.ncbi.nlm.nih.gov/41864067/
 
 ## E016
-Patient flow in emergency departments: a comprehensive umbrella review of solutions and challenges across the health system. https://pubmed.ncbi.nlm.nih.gov/38443894/
+Patient flow in emergency departments: a comprehensive umbrella review of solutions and challenges across the health system. https://pubmed.ncbi.nlm.nih.gov/38443894/ ; https://doi.org/10.1186/s12913-024-10725-6
 
 ## E017
 Emergency department crowding in the modern era: a systematic review (2018–2025). https://pubmed.ncbi.nlm.nih.gov/41554283/
@@ -138,7 +138,7 @@ Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Inte
 Primary abstract checked; 66 practitioners, stepped-wedge design, task/workforce outcomes.
 
 ## E038
-Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969  
+Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 ; https://pubmed.ncbi.nlm.nih.gov/39466245/
 Publisher abstract checked; randomized controlled diagnostic case study, 50 physicians; not patient outcomes.
 
 ## E039
@@ -255,7 +255,7 @@ WHO, Global strategy on digital health 2020–2027. https://www.who.int/publicat
 Official strategy, global policy context.
 
 ## E062
-WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567
+WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567 ; https://www.who.int/publications/i/item/9789240010567
 
 Costed, needs-based, interoperable digital programme planning; existing framework to build on.
 
@@ -562,7 +562,7 @@ OECD/European Commission, Health at a Glance: Europe 2026, executive summary. ht
 Opened official summary, workforce and expenditure sections. Complements E046; shortage is a needs-based estimate, not a vacancy count.
 
 ## E121
-WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/
+WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ ; https://www.who.int/publications/i/item/9789240117808
 
 Official report landing page, not full report appraisal. Revised 2025 indicators; preserve coverage and financial protection separately.
 
@@ -934,12 +934,12 @@ Generalization of AI-Based Gestational Age Assessment Using Blind Sweep Ultrason
 Indexed primary abstract; external diagnostic validation, not clinical outcomes. Check relation to E191.
 
 ## E193
-An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8
+An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8 ; https://pubmed.ncbi.nlm.nih.gov/42174106/
 
 Indexed primary abstract and publisher text; direct full-text retrieval blocked. Prospective nonrandomized three-centre evaluation, staged second read.
 
 ## E194
-Prospective Clinical Implementation of Paige Prostate Detect Artificial Intelligence Assistance in the Detection of Prostate Cancer in Prostate Biopsies: CONFIDENT P Trial (2025). https://doi.org/10.1200/CCI-24-00193
+Prospective Clinical Implementation of Paige Prostate Detect Artificial Intelligence Assistance in the Detection of Prostate Cancer in Prostate Biopsies: CONFIDENT P Trial (2025). https://doi.org/10.1200/CCI-24-00193 ; https://pubmed.ncbi.nlm.nih.gov/40036728/
 
 Indexed primary record; immunohistochemistry use and diagnostic safety assessment. Full appraisal pending.
 
@@ -1095,7 +1095,7 @@ Department of Health and Social Care. Neighbourhood health framework (2026). htt
 Indexed official framework; delivery ambitions and community pathways, not observed outcomes.
 
 ## E224
-CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule
+CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule ; https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulations/cms-interoperability-standards-prior-authorization-drugs-proposed-rule-cms-0062-p
 
 Indexed official proposal dated April 2026; explicitly proposed, not treated as finalized. Verify subsequent rulemaking before operational use.
 
@@ -1762,7 +1762,7 @@ Home-Based Care for Hypertension in Rural South Africa. https://pubmed.ncbi.nlm.
 Indexed primary abstract of randomized open-label bundled care trial; direct PubMed HTML blocked. Independent full-text appraisal pending.
 
 ## E349
-Gerber et al. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial. https://doi.org/10.1016/j.langlo.2026.104096
+Gerber et al. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial. https://doi.org/10.1016/j.langlo.2026.104096 ; https://pubmed.ncbi.nlm.nih.gov/43025432/
 
 Primary PubMed abstract opened (PMID 43025432; 13 November 2026). Defined population with treated controlled hypertension; 807 enrolled. Funding and declarations in abstract. Independent full-text appraisal pending.
 
