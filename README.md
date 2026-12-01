@@ -342,3 +342,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Role-specific competence and retained skills
 
 [Competency matrices](implementation/education-2040/role-matrices/MATRIX.md) · [Assessment ledger](implementation/education-2040/role-matrices/README.md) · [Comparative protocol](research/protocols/role-competence-comparison.md). Twenty-four proposed role-specific competencies, 96 assessment objectives and 768 fictional planned assessments. No participant, credential or actual clinical competence is represented.
+
+## Hospital pathway calibration and temporal validation
+
+[Calibration preparation and holdout prototype](implementation/hospital-2040/calibration/README.md) · [Local dossier](implementation/hospital-2040/calibration/LOCAL_DOSSIER.md) · [Research protocol](research/protocols/hospital-calibration-validation.md). Six pathway timing measures, 300 fictional episodes and two temporal partitions. No empirical hospital calibration, clinical thresholds or real patient data.
