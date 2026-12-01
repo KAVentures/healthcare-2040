@@ -1,0 +1,412 @@
+{
+  "schema": 1,
+  "id": "first-100-days-v1",
+  "notice": "Proposed work-package catalogue. Durations and costs are fictional planning assumptions, not measured staff needs or budget estimates.",
+  "roles": [
+    "sponsor",
+    "operations",
+    "patient",
+    "workforce",
+    "methods",
+    "clinical",
+    "technical",
+    "privacy",
+    "finance",
+    "independent",
+    "authority"
+  ],
+  "packages": [
+    {
+      "id": "P01",
+      "title": "Accountable programme charter",
+      "stage": "governance",
+      "depends": [],
+      "roles": [
+        "sponsor",
+        "operations",
+        "patient"
+      ],
+      "deliverables": [
+        "charter",
+        "owner-map"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 1,
+      "description": "Define actual decision rights, intended scope, programme budget and review authority; do not authorize any exposure."
+    },
+    {
+      "id": "P02",
+      "title": "Patient and workforce participation",
+      "stage": "governance",
+      "depends": [
+        "P01"
+      ],
+      "roles": [
+        "patient",
+        "workforce"
+      ],
+      "deliverables": [
+        "participation-plan",
+        "access-needs"
+      ],
+      "duration": 10,
+      "startCost": 1,
+      "perPeriod": 1,
+      "description": "Design accessible voluntary participation and suitable alternatives; document disagreement and missing perspectives."
+    },
+    {
+      "id": "P03",
+      "title": "Baseline and denominator design",
+      "stage": "measurement",
+      "depends": [
+        "P01"
+      ],
+      "roles": [
+        "methods",
+        "operations",
+        "clinical"
+      ],
+      "deliverables": [
+        "eligible-population",
+        "outcome-dictionary",
+        "baseline-protocol"
+      ],
+      "duration": 10,
+      "startCost": 2,
+      "perPeriod": 2,
+      "description": "Freeze measurement definitions, ordinary routes, nonusers, exclusions, missingness and outcome windows."
+    },
+    {
+      "id": "P04",
+      "title": "Current service inventory",
+      "stage": "measurement",
+      "depends": [
+        "P01"
+      ],
+      "roles": [
+        "operations",
+        "technical"
+      ],
+      "deliverables": [
+        "workflow-inventory",
+        "resource-inventory"
+      ],
+      "duration": 10,
+      "startCost": 1,
+      "perPeriod": 2,
+      "description": "Identify actual work and resource dependencies, including unobserved, manual and cross-service tasks."
+    },
+    {
+      "id": "P05",
+      "title": "Data access and privacy review",
+      "stage": "governance",
+      "depends": [
+        "P01",
+        "P03"
+      ],
+      "roles": [
+        "privacy",
+        "technical"
+      ],
+      "deliverables": [
+        "data-perimeter",
+        "privacy-review"
+      ],
+      "duration": 10,
+      "startCost": 2,
+      "perPeriod": 1,
+      "description": "Establish permissible research data access, minimization, retention, accountability and jurisdiction-specific review."
+    },
+    {
+      "id": "P06",
+      "title": "Measure ordinary service",
+      "stage": "measurement",
+      "depends": [
+        "P03",
+        "P04",
+        "P05"
+      ],
+      "roles": [
+        "operations",
+        "methods"
+      ],
+      "deliverables": [
+        "baseline-report",
+        "missingness-report"
+      ],
+      "duration": 15,
+      "startCost": 3,
+      "perPeriod": 2,
+      "description": "Measure actual baseline and receiving capacity; retain uncertainty and missingness rather than assume perfect care."
+    },
+    {
+      "id": "P07",
+      "title": "Bottleneck and alternatives review",
+      "stage": "design",
+      "depends": [
+        "P02",
+        "P06"
+      ],
+      "roles": [
+        "operations",
+        "clinical",
+        "finance"
+      ],
+      "deliverables": [
+        "constraint-map",
+        "comparator-register"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 1,
+      "description": "Compare ordinary improvement, added resources, candidate technology and combined options; document unresolved constraints."
+    },
+    {
+      "id": "P08",
+      "title": "Versioned task contract",
+      "stage": "design",
+      "depends": [
+        "P07"
+      ],
+      "roles": [
+        "clinical",
+        "technical"
+      ],
+      "deliverables": [
+        "action-contract",
+        "forbidden-actions"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 2,
+      "description": "Describe precise allowed preparation and prohibited actions; separate proposed scope from actual authority."
+    },
+    {
+      "id": "P09",
+      "title": "Procurement and recurring commitments",
+      "stage": "design",
+      "depends": [
+        "P04",
+        "P07"
+      ],
+      "roles": [
+        "finance",
+        "technical",
+        "privacy"
+      ],
+      "deliverables": [
+        "cost-register",
+        "exit-plan",
+        "funding-record"
+      ],
+      "duration": 10,
+      "startCost": 2,
+      "perPeriod": 2,
+      "description": "Record actual total costs by actor and available recurrent resources; identify exit, shared dependencies and viable ordinary fallback."
+    },
+    {
+      "id": "P10",
+      "title": "Independent evaluation protocol",
+      "stage": "design",
+      "depends": [
+        "P03",
+        "P07",
+        "P08"
+      ],
+      "roles": [
+        "methods",
+        "clinical",
+        "patient"
+      ],
+      "deliverables": [
+        "comparison-protocol",
+        "independent-review-plan"
+      ],
+      "duration": 10,
+      "startCost": 2,
+      "perPeriod": 2,
+      "description": "Define meaningful outcomes, all eligible denominators, actual harm and ordinary-care measures, uncertainty and appropriate review."
+    },
+    {
+      "id": "P11",
+      "title": "Offline environment and configuration",
+      "stage": "sandbox",
+      "depends": [
+        "P05",
+        "P08",
+        "P09"
+      ],
+      "roles": [
+        "technical",
+        "privacy"
+      ],
+      "deliverables": [
+        "configuration-manifest",
+        "sandbox-boundary"
+      ],
+      "duration": 5,
+      "startCost": 2,
+      "perPeriod": 2,
+      "description": "Use fictional or appropriately authorized data only; pin configuration and keep evaluation environment separate from live service."
+    },
+    {
+      "id": "P12",
+      "title": "Offline failure and recovery exercise",
+      "stage": "sandbox",
+      "depends": [
+        "P11"
+      ],
+      "roles": [
+        "technical",
+        "operations",
+        "clinical"
+      ],
+      "deliverables": [
+        "failure-exercise",
+        "recovery-record"
+      ],
+      "duration": 10,
+      "startCost": 2,
+      "perPeriod": 2,
+      "description": "Exercise missing context, incorrect identity, unavailable receiver, duplicate requests and recovery; reconcile all fictional obligations."
+    },
+    {
+      "id": "P13",
+      "title": "Accessible communication review",
+      "stage": "sandbox",
+      "depends": [
+        "P02",
+        "P08",
+        "P11"
+      ],
+      "roles": [
+        "patient",
+        "clinical"
+      ],
+      "deliverables": [
+        "communication-review",
+        "alternative-route"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 1,
+      "description": "Review actual format and content with appropriate expertise; do not equate absence of reported barriers with accessibility."
+    },
+    {
+      "id": "P14",
+      "title": "Workforce rehearsal and capacity plan",
+      "stage": "sandbox",
+      "depends": [
+        "P08",
+        "P09",
+        "P12"
+      ],
+      "roles": [
+        "workforce",
+        "operations"
+      ],
+      "deliverables": [
+        "training-record",
+        "receiver-capacity-plan"
+      ],
+      "duration": 5,
+      "startCost": 2,
+      "perPeriod": 1,
+      "description": "Evaluate assisted and retained ability, exception handling, ordinary workload and actual fallback resources."
+    },
+    {
+      "id": "P15",
+      "title": "Independent safety and methods assessment",
+      "stage": "review",
+      "depends": [
+        "P10",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "roles": [
+        "independent",
+        "clinical",
+        "methods"
+      ],
+      "deliverables": [
+        "safety-review",
+        "methods-review",
+        "dissent-record"
+      ],
+      "duration": 10,
+      "startCost": 2,
+      "perPeriod": 2,
+      "description": "Obtain actual independent assessment; retain contrary evidence, scope, missing prerequisites and unresolved concerns."
+    },
+    {
+      "id": "P16",
+      "title": "Local authorization decision",
+      "stage": "review",
+      "depends": [
+        "P05",
+        "P09",
+        "P15"
+      ],
+      "roles": [
+        "authority",
+        "privacy",
+        "clinical"
+      ],
+      "deliverables": [
+        "scope-decision",
+        "authority-record"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 1,
+      "description": "A locally accountable decision is separate from task completion and cannot be simulated as an approval."
+    },
+    {
+      "id": "P17",
+      "title": "Prospective evaluation readiness review",
+      "stage": "review",
+      "depends": [
+        "P10",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "roles": [
+        "independent",
+        "operations",
+        "methods"
+      ],
+      "deliverables": [
+        "readiness-dossier",
+        "continuity-plan"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 2,
+      "description": "Review actual resources and evidence; a planning milestone does not initiate a trial or authorize clinical exposure."
+    },
+    {
+      "id": "P18",
+      "title": "First-100-days decision and next iteration",
+      "stage": "review",
+      "depends": [
+        "P17"
+      ],
+      "roles": [
+        "sponsor",
+        "patient",
+        "finance"
+      ],
+      "deliverables": [
+        "decision-record",
+        "open-issues"
+      ],
+      "duration": 5,
+      "startCost": 1,
+      "perPeriod": 1,
+      "description": "Record revise, defer, reject or pursue separate approval; retain pending tasks and ordinary-service obligations."
+    }
+  ]
+}

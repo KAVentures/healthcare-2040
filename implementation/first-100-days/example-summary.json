@@ -1,0 +1,105 @@
+[
+  {
+    "context": "base",
+    "completed": 18,
+    "partial": 0,
+    "notStarted": 0,
+    "cost": 74,
+    "finalDecisionDay": 100,
+    "blockedReviewPackages": []
+  },
+  {
+    "context": "resource-tight",
+    "completed": 15,
+    "partial": 0,
+    "notStarted": 3,
+    "cost": 67,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "context": "funding-tight",
+    "completed": 3,
+    "partial": 0,
+    "notStarted": 15,
+    "cost": 10,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P15",
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "context": "review-delayed",
+    "completed": 15,
+    "partial": 0,
+    "notStarted": 3,
+    "cost": 67,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "context": "data-blocked",
+    "completed": 4,
+    "partial": 0,
+    "notStarted": 14,
+    "cost": 16,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P15",
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "context": "fallback-delayed",
+    "completed": 15,
+    "partial": 0,
+    "notStarted": 3,
+    "cost": 73,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "context": "combined-stress",
+    "completed": 11,
+    "partial": 1,
+    "notStarted": 6,
+    "cost": 62,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P15",
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "context": "role-absence",
+    "completed": 15,
+    "partial": 0,
+    "notStarted": 3,
+    "cost": 67,
+    "finalDecisionDay": null,
+    "blockedReviewPackages": [
+      "P16",
+      "P17",
+      "P18"
+    ]
+  }
+]
