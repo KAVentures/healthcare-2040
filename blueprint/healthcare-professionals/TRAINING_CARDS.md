@@ -111,3 +111,5 @@ For each exercise record the fictional workflow, participants' roles in aggregat
 [^hc-e387]: Kiesewetter J et al. Learning Clinical Reasoning With Virtual Patients Using Adaptive vs Static Feedback in Individual and Collaborative Learning Modes: Randomized Controlled Trial. JMIR Med Educ. 2026;12:e77606. https://doi.org/10.2196/77606 [Source record E387](../../evidence/SOURCES.md#e387).
 
 [^hc-e389]: Turney J, Young TM, Chauhan DR, Beeharry R, Mahmud M. AI Use for Medical Students: Impact on Clinical Skill Acquisition and Retention. A Systematic Review. Adv Med Educ Pract. 2026;17:583763. https://doi.org/10.2147/AMEP.S583763 [Source record E389](../../evidence/SOURCES.md#e389).
+
+For role-specific development, use the [proposed competency objectives](../../implementation/education-2040/role-matrices/MATRIX.md) and [study design supplement](../../research/protocols/role-competence-comparison.md). Assisted, retained, practical and recovery assessments remain separate; no exercise confers professional competence or authority.

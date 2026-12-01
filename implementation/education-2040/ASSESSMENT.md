@@ -24,3 +24,5 @@ The same learner may do better with AI than without it. Measure both rather than
 ## Retention
 
 Use delayed assessments and new cases. Record intervening exposure, supervision and ordinary learning activities. Separate the ability to retrieve an answer from the ability to apply it or recognize an error. If a learning objective is no longer relevant to an actual role, evaluate whether it should be revised rather than require redundant practice indefinitely. Clinical competence is determined under applicable professional standards, not by this proposal.
+
+The [role-specific matrices and fictional ledger](role-matrices/README.md) operationalize these distinctions without a composite certification score. The declared assessment windows, case versions, independent-coder disagreements and missing observations remain explicit. Actual validity and local requirements need independent assessment.

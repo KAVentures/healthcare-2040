@@ -38,3 +38,7 @@ Core training: intended-use boundaries; evidence retrieval and source checking; 
 ## Research design
 
 Measure actual work across professional groups and shifts. Compare current workflows and candidate designs on prespecified outcomes; involve trainees, staff representatives and patients. Do not interpret reductions in one profession's workload as gains if tasks are moved without resources to others. Study effects by experience, specialty, language and setting. Evaluate whether delegation changes skill retention, escalation behavior and team coordination. No headcount forecast is implied by a task benchmark.
+
+## Role-specific competency and recovery matrices
+
+See the [24 proposed competencies](../education-2040/role-matrices/MATRIX.md) across physicians, nurses, allied-health professionals and administrators, with separate assessment dimensions and critical concerns. The [comparative protocol](../../research/protocols/role-competence-comparison.md) separates training interventions from assessment configurations. No change to professional scope or staffing requirements follows from these examples.
