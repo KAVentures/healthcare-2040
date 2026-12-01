@@ -12,7 +12,7 @@ Separate the value domains: health outcomes and appropriate access; clinician an
 
 Use observed timestamps and interviews with patients, staff and neighboring services. Include repeat visits, handoffs, lost results, canceled appointments, unrecorded demand, delays caused by absent community capacity and people excluded by digital access. Distinguish work time from elapsed time. Determine whether the binding resource is a professional, room, test, staffed bed, equipment, discharge destination, supply, funding authorization, information or legal permission.
 
-Use the NHS demand/capacity tools (E035) as a starting point where suitable. The Healthcare 2040 contribution is to compare how AI and conventional redesign change the constraint and task distribution over time.
+Use the NHS demand/capacity tools (E035) as a starting point where suitable. The Healthcare 2040 contribution is to compare how AI and conventional redesign change the constraint and task distribution over time. [^hc-e035]
 
 ## 3. Estimate capacity without hiding variability
 
@@ -44,3 +44,9 @@ Agree in advance how time should be used: more appropriate appointments, increas
 Choose measures before rollout and validate with baseline data. Use a staged comparative design; measure patient outcomes and safety, not merely process times. Decide who can expand, modify or stop the intervention. Require a budget owner for shared savings and downstream costs. Publish limitations, unintended effects and failures.
 
 See [decision brief](DECISION_BRIEF.md), [synthetic model](../../research/simulations/portfolio/README.md), [ED case](../../blueprint/shared-foundation/case-studies/emergency-flow.md), and [primary care case](../../blueprint/shared-foundation/case-studies/primary-care.md).
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e035]: NHS England. Demand and capacity models. https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/ ; ED model: https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/demand-and-capacity-emergency-department-model/   [Source record E035](../../evidence/SOURCES.md#e035).
