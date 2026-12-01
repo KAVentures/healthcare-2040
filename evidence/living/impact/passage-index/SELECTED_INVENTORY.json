@@ -2,7 +2,7 @@
   "documents": 46,
   "lines": 5000,
   "passages": 506,
-  "explicitAnchors": 2160,
+  "explicitAnchors": 2172,
   "directSourceIds": [
     "E001",
     "E002",
@@ -632,9 +632,7 @@
     "E466"
   ],
   "issues": {},
-  "unresolved": {
-    "unregistered-exact-locator": 12
-  },
+  "unresolved": {},
   "byDocument": [
     {
       "path": "blueprint/healthcare-professionals/BOOK.md",
@@ -651,10 +649,10 @@
       "path": "blueprint/policymakers/BOOK.md",
       "lines": 980,
       "passages": 81,
-      "anchors": 361,
+      "anchors": 363,
       "directSources": 187,
       "explicitClaims": 143,
-      "unresolvedAnchors": 2,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 187,
       "issues": 0
     },
@@ -739,10 +737,10 @@
       "path": "research/evidence-reviews/2026-capability-and-safety.md",
       "lines": 134,
       "passages": 9,
-      "anchors": 44,
+      "anchors": 45,
       "directSources": 14,
       "explicitClaims": 0,
-      "unresolvedAnchors": 1,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 14,
       "issues": 0
     },
@@ -805,10 +803,10 @@
       "path": "research/evidence-reviews/2026-evidence-recheck.md",
       "lines": 88,
       "passages": 14,
-      "anchors": 60,
+      "anchors": 62,
       "directSources": 13,
       "explicitClaims": 0,
-      "unresolvedAnchors": 2,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 13,
       "issues": 0
     },
@@ -959,10 +957,10 @@
       "path": "research/evidence-reviews/2026-national-rollout.md",
       "lines": 28,
       "passages": 5,
-      "anchors": 17,
+      "anchors": 19,
       "directSources": 6,
       "explicitClaims": 2,
-      "unresolvedAnchors": 2,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 6,
       "issues": 0
     },
@@ -970,10 +968,10 @@
       "path": "research/evidence-reviews/2026-pathway-productivity.md",
       "lines": 76,
       "passages": 8,
-      "anchors": 42,
+      "anchors": 43,
       "directSources": 9,
       "explicitClaims": 0,
-      "unresolvedAnchors": 1,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 9,
       "issues": 0
     },
@@ -1003,10 +1001,10 @@
       "path": "research/evidence-reviews/2026-precision-diagnostics.md",
       "lines": 58,
       "passages": 6,
-      "anchors": 25,
+      "anchors": 27,
       "directSources": 13,
       "explicitClaims": 0,
-      "unresolvedAnchors": 2,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 13,
       "issues": 0
     },
@@ -1058,10 +1056,10 @@
       "path": "research/evidence-reviews/2026-resource-constrained-care.md",
       "lines": 41,
       "passages": 9,
-      "anchors": 38,
+      "anchors": 39,
       "directSources": 8,
       "explicitClaims": 6,
-      "unresolvedAnchors": 1,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 8,
       "issues": 0
     },
@@ -1124,10 +1122,10 @@
       "path": "research/evidence-reviews/2026-transition-finance.md",
       "lines": 32,
       "passages": 5,
-      "anchors": 13,
+      "anchors": 14,
       "directSources": 6,
       "explicitClaims": 0,
-      "unresolvedAnchors": 1,
+      "unresolvedAnchors": 0,
       "footnoteDefinitions": 6,
       "issues": 0
     },
