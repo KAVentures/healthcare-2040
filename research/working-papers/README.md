@@ -94,3 +94,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Mutual aid, conserved custody and the recipient's opportunity cost](mutual-aid-accountability.md)
 
 - [Working note — Planned capacity, nonanticipation and receiving-service preservation](reservation-capacity-frontier.md)
+
+- [Working note — Complementary resources, capacity contracts and the cost of cross-site coordination](multiresource-capacity-contracts.md)
