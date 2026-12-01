@@ -1,14 +1,14 @@
 # Complete claim-to-review assignment
 
-30 November 2026. Editorial triage only. 168 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 196 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 35 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 41 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 39 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 33 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 20 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 36 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 53 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 44 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 37 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 26 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -180,5 +180,33 @@
 | C166 | B | standard | E337 | T12 | — |
 | C167 | D | standard | E206 | T12 | — |
 | C168 | B | standard | E339 | T12 | — |
+| C169 | C | standard | E341 | T13 | — |
+| C170 | C | first-pass | E342 | T13 | — |
+| C171 | C | standard | E343 | T13 | — |
+| C172 | C | standard | E344 | T13 | — |
+| C173 | A | first-pass | E345 | T13 | — |
+| C174 | C | standard | E346 | T13 | — |
+| C175 | B | standard | E348 | T14 | — |
+| C176 | B | first-pass | E349 | T14 | — |
+| C177 | B | standard | E350 | T14 | — |
+| C178 | D | standard | E351 | T14 | — |
+| C179 | B | first-pass | E352 | T14 | — |
+| C180 | B | standard | E353 | T14 | — |
+| C181 | B | first-pass | E354 | T15 | — |
+| C182 | B | standard | E355 | T15 | — |
+| C183 | B | standard | E356 | T15 | — |
+| C184 | B | first-pass | E357 | T15 | — |
+| C185 | B | first-pass | E358 | T15 | — |
+| C186 | E | standard | E360 | T16 | — |
+| C187 | E | standard | E361 | T16 | — |
+| C188 | E | first-pass | E364 | T16 | — |
+| C189 | E | standard | E365 | T16 | — |
+| C190 | E | standard | E366, E367 | T16 | — |
+| C191 | D | standard | E368 | T16 | — |
+| C192 | D | standard | E370 | T16 | — |
+| C193 | B | first-pass | E371 | T16 | — |
+| C194 | B | standard | E373 | T16 | — |
+| C195 | D | first-pass | E374 | T16 | — |
+| C196 | E | first-pass | E375, E376 | T16 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
