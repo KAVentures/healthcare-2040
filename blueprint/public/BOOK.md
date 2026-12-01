@@ -357,6 +357,38 @@ Future healthcare could use compatible systems that share the necessary informat
 
 Better exchange can help professionals understand relevant context, but it does not remove privacy protections, the need for appropriate assessment or the responsibility to provide care. People should have accessible ways to review information and seek corrections under applicable arrangements. Healthcare should not depend on a single AI supplier.
 
+## Why countries may take different routes to connected healthcare
+
+The European Commission describes two phases of priority health-data exchange in 2029 and 2031. Sweden has described national information and care coordination infrastructure. These are plans and arrangements, not a guarantee that every hospital will share complete records by a particular date. (C015, C016). [^hc-e047][^hc-e049][^hc-e050]
+
+England has announced broad technology modernization, while the United States has rules affecting specified insurers and transactions. Germany, Singapore, Japan and India have different record, reporting and national technology initiatives. Their existence does not establish that a specific AI tool improves health, or mean that everyone has the same rights or access arrangements. (C017, C018, C019, C020, C021, C022). [^hc-e052][^hc-e054][^hc-e056][^hc-e057][^hc-e059][^hc-e060][^hc-e076]
+
+WHO has published a framework for planning digital health investment, and researchers have assembled multilingual clinical-text benchmarks. Neither a framework nor a benchmark guarantees a useful service for people who speak a particular language or need an accessible alternative. Actual understanding, consent where required, access and care quality still matter. (C023, C027). [^hc-e062][^hc-e092]
+
+An analysis of European procurement notices counted explicit mentions of AI, not actual care delivered. A governance workshop reported in Ghana was a pilot in genetic biocontrol, not validation of an AI healthcare programme. Announcements and pilots can be useful starting points without proving that patients are benefiting. (C067, C068). [^hc-e206][^hc-e210]
+
+A reasonable goal is connected care with appropriate permissions, accessible alternatives, reliable information and a clear way to obtain help when a digital service fails. This is a proposed design aim, not a promise about what is currently available.
+
+
+## What early specialty studies can and cannot tell us
+
+Studies of colonoscopy and breast screening illustrate why different measures matter. A particular colonoscopy strategy was tested on adenoma detection, not long-term cancer outcomes. A breast screening study reported less reading work and more cancers detected, but more recalls; the specified recall comparison did not meet its noninferiority criterion. An improvement in one measure can leave another question unresolved. (C032, C057). [^hc-e112][^hc-e186]
+
+A randomized study tested AI-supported ECG alerts, and a pathology study reported changes to diagnoses or grades after a second-read process. Such studies are useful, but a change to a report or alert is not automatically proof of better care. The exact medical consequences need careful independent evaluation. (C058, C061). [^hc-e187][^hc-e193]
+
+A review of intensive-care studies found inconsistent clinical outcome effects. Another study found that an offered pharmacist referral link was used in only 14 of 385 alerts offering it. Giving staff more information or options does not guarantee that the right action can happen in time. (C062, C064). [^hc-e199][^hc-e204]
+
+The aim should be fewer missed important problems, appropriate care, fewer unnecessary procedures and reliable follow-through. Patients should not be asked to assume that more automated activity is always better.
+
+
+## Why workforce and healthcare spending numbers need context
+
+Public-health spending projections from the OECD depend on assumptions and describe different future years. They are not promises that AI will make healthcare cheaper. An EU report also describes health spending and estimates a workforce shortage. A separate survey asks people about unmet care because of cost, distance or waiting. None of these numbers alone tells us how many doctors or nurses can safely be replaced. (C033, C034, C035, C036, C038). [^hc-e118][^hc-e119][^hc-e120][^hc-e125]
+
+A workplace study found that AI assistance increased average productivity in customer support. That is not medical evidence, and the same numerical gain cannot be assumed in healthcare. Any changes to care should be evaluated on people's actual health, access, safety and experience. (C044). [^hc-e150]
+
+The proposed goal is to use better technology to make meaningful care available to more people, not merely to reduce a budget or count more appointments. If extra work is moved onto patients, family members or another service, that should be visible when judging the improvement.
+
 ## Learn more
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.
@@ -392,3 +424,53 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e311]: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/ [Source record E311](../../evidence/SOURCES.md#e311).
 
 [^hc-e335]: Effects of a single-entry intake system on access to outpatient visits to specialist physicians and allied health professionals: a systematic review. https://pubmed.ncbi.nlm.nih.gov/33863800/ [Source record E335](../../evidence/SOURCES.md#e335).
+
+[^hc-e047]: European Commission, European Health Data Space Regulation. https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en [Source record E047](../../evidence/SOURCES.md#e047).
+
+[^hc-e049]: E-hälsomyndigheten, Etableringen av en nationell digital infrastruktur i hälso- och sjukvården. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etableringen-av-en-nationell-digital-infrastruktur-i-halso--och-sjukvarden/ [Source record E049](../../evidence/SOURCES.md#e049).
+
+[^hc-e050]: E-hälsomyndigheten, Utveckla arbetet med nationell vårdförmedling. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/utveckla-arbetet-med-nationell-vardformedling/ [Source record E050](../../evidence/SOURCES.md#e050).
+
+[^hc-e052]: NHS England, NHS accelerates artificial intelligence rollout to cut waiting times and improve care for millions. https://www.england.nhs.uk/2026/07/nhs-accelerates-artificial-intelligence-rollout-to-cut-waiting-times-and-improve-care-for-millions/ [Source record E052](../../evidence/SOURCES.md#e052).
+
+[^hc-e054]: CMS, Interoperability and Prior Authorization Final Rule CMS-0057-F. https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f [Source record E054](../../evidence/SOURCES.md#e054).
+
+[^hc-e056]: German Federal Ministry of Health, Die ePA für alle. https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle [Source record E056](../../evidence/SOURCES.md#e056).
+
+[^hc-e057]: Singapore Ministry of Health, Health Information Act. https://www.moh.gov.sg/others/health-regulation/health-information-protection/ [Source record E057](../../evidence/SOURCES.md#e057).
+
+[^hc-e059]: Japan Digital Agency, Healthcare DX Dashboard. https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx [Source record E059](../../evidence/SOURCES.md#e059).
+
+[^hc-e060]: India Ministry of Health and Family Welfare, SAHI and BODH launch. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3 [Source record E060](../../evidence/SOURCES.md#e060).
+
+[^hc-e076]: CMS, Federal Interoperability. https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/federal-interoperability [Source record E076](../../evidence/SOURCES.md#e076).
+
+[^hc-e062]: WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567 [Source record E062](../../evidence/SOURCES.md#e062).
+
+[^hc-e092]: BRIDGE: benchmarking large language models for understanding real-world clinical practice texts (2026). https://doi.org/10.1038/s41551-026-01719-2 [Source record E092](../../evidence/SOURCES.md#e092).
+
+[^hc-e206]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Source record E206](../../evidence/SOURCES.md#e206).
+
+[^hc-e210]: WHO and OECD. TArGET Health: Tool for the Anticipatory Governance of Emerging Technologies in Health (2026). https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health [Source record E210](../../evidence/SOURCES.md#e210).
+
+[^hc-e112]: Safety of AI-assisted optical diagnosis for leaving colorectal polyps in situ during colonoscopy (PRACTICE): noninferiority randomized trial (2025). https://pubmed.ncbi.nlm.nih.gov/40914178/ [Source record E112](../../evidence/SOURCES.md#e112).
+
+[^hc-e186]: AI-based triage and decision support in mammography and digital tomosynthesis for breast cancer screening: a paired, noninferiority trial (2026). https://doi.org/10.1038/s41591-026-04277-x [Source record E186](../../evidence/SOURCES.md#e186).
+
+[^hc-e187]: AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial (2024). https://pubmed.ncbi.nlm.nih.gov/38684860/ [Source record E187](../../evidence/SOURCES.md#e187).
+
+[^hc-e193]: An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8 [Source record E193](../../evidence/SOURCES.md#e193).
+
+[^hc-e199]: Artificial intelligence and computerized decision support in adult intensive care: A systematic review of randomized controlled trials (2026). https://pubmed.ncbi.nlm.nih.gov/42048766/ [Source record E199](../../evidence/SOURCES.md#e199).
+
+[^hc-e204]: Use of Synchronous, Interruptive Electronic Health Record–Embedded Medication Alerts to Improve Evidence-Based Medication Prescribing: Randomized Comparative Effectiveness Trial of Two Prescriber Alerts (2026). https://www.jmir.org/2026/1/e101057/ [Source record E204](../../evidence/SOURCES.md#e204).
+
+[^hc-e118]: OECD, Health at a Glance 2025: Health spending projections. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html [Source record E118](../../evidence/SOURCES.md#e118).
+
+[^hc-e119]: OECD, Fiscal Sustainability of Health Systems (2024): Long-term projections. https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html [Source record E119](../../evidence/SOURCES.md#e119).
+
+[^hc-e120]: OECD/European Commission, Health at a Glance: Europe 2026, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html [Source record E120](../../evidence/SOURCES.md#e120).
+
+[^hc-e125]: OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html [Source record E125](../../evidence/SOURCES.md#e125).
+
+[^hc-e150]: Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044 [Source record E150](../../evidence/SOURCES.md#e150).
