@@ -43,3 +43,7 @@ For external appraisal, use the [complete review assignment](../../evidence/audi
 ## Audience participation and implementation exercises
 
 The [audience review toolkit](audience-review/README.md) adds an original matched scenario bank, facilitated review protocol, version-bound coded-feedback ledger and accessibility review. It includes practical materials for the [public](../public/GLOSSARY.md), [professionals](../healthcare-professionals/TRAINING_CARDS.md) and [policymakers](../policymakers/DECISION_CARDS.md). Actual reader recruitment, testing and independent review remain pending.
+
+## Issue-linked planning
+
+The [roadmap issue deliverable register](issue-tracker/ISSUE_DELIVERABLES.md) traces the current 25 substantive workstreams to draft artifacts, next actions and independent review dependencies. It is an editorial snapshot, not an automatic issue closure mechanism.
