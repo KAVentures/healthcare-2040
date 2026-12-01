@@ -390,6 +390,69 @@
       ],
       "qualification": "Seasonal forecasting evaluations, a preprint, methods and descriptive guidance are not causal evidence of patient outcomes. WP038 synthetic models use generic counts; no real disease forecast, action threshold or staffing advice. New surveillance ethics and causal evaluation guidance is methodological or normative, not empirical evidence of AI benefit.",
       "review_status": "pending"
+    },
+    {
+      "id": "T17",
+      "title": "National infrastructure, implementation and multilingual coverage",
+      "chapters": {
+        "policymakers": "International infrastructure: implementation evidence, not deployment promises",
+        "healthcare-professionals": "What national infrastructure means for everyday care",
+        "public": "Why countries may take different routes to connected healthcare"
+      },
+      "claims": [
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C027",
+        "C067",
+        "C068"
+      ],
+      "qualification": "Official programmes, law and infrastructure descriptions have jurisdiction-, date- and scope-specific limits. Procurement notices, multilingual benchmarks and a nonclinical governance workshop do not establish clinical use or outcome benefit. Existing extracted claims; no fresh primary-source appraisal.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T18",
+      "title": "Specialty endpoint discipline and actual follow-through",
+      "chapters": {
+        "policymakers": "Specialty evidence: endpoint discipline and receiving-service accountability",
+        "healthcare-professionals": "Reading specialty evidence without overstating it",
+        "public": "What early specialty studies can and cannot tell us"
+      },
+      "claims": [
+        "C032",
+        "C057",
+        "C058",
+        "C061",
+        "C062",
+        "C064"
+      ],
+      "qualification": "Configuration-specific noninferiority, detection, workload, study size, changed pathology reports, heterogeneous ICU review and referral-link use are different evidence types. None independently establishes patient benefit across settings. Independent appraisal pending.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T19",
+      "title": "Expenditure, workforce, access and nonclinical productivity baselines",
+      "chapters": {
+        "policymakers": "Workforce, spending and unmet need: the denominator matters",
+        "healthcare-professionals": "Interpreting the economic argument",
+        "public": "Why workforce and healthcare spending numbers need context"
+      },
+      "claims": [
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C038",
+        "C044"
+      ],
+      "qualification": "Separate public-source projections, aggregate expenditure, method-dependent workforce shortage, survey unmet need, and nonclinical productivity. No projection is an observed future outcome; no customer-support effect size may be imported into clinical estimates.",
+      "review_status": "pending"
     }
   ]
 }
