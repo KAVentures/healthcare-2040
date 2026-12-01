@@ -31,3 +31,19 @@ The 43 evidence reviews linked from the repository homepage now have document-le
 `[^hc-local-NNN]` references are provisional. They identify an existing locator, not necessarily a distinct study or an unregistered publication. Resolve each against the full canonical register, reconcile alternate DOI/PMID/publisher URLs and overlapping study families, then verify authoritative bibliographic metadata, source accessibility, actual claim support and status. Replace with the appropriate canonical ID only after identity is established. The auditor reports these footnotes separately and treats unresolved supplemental sources as review candidates; it also flags external locators without recognized footnotes. It does not certify publication readiness, validate legal dates or guarantee all claims have citations.
 
 Next priorities: all working papers, intervention and implementation guides, standalone blueprint chapters, country-specific supporting documents, and precise source-to-claim verification in the integrated books. The repository-wide audit must be run against the current checkout and its results adjudicated before any complete-coverage claim.
+
+## Reconciliation and reusable migration — 1 December 2026
+
+The third wave adds bibliographies to a working paper, implementation guides, shared foundation and illustrative case studies, governance and country overview. The migration engine refuses to infer external support from a theme alone. Original mathematical derivations and synthetic scenarios without explicit external anchors remain unchanged pending manual review of any factual premises or prior-art statements.
+
+Seventeen supplemental identities were checked against authoritative records and registered as E377–E393. The three affected reviews (medical education, portability standards and federated context) now use canonical footnotes. Publisher/official access and abstract-only/indexed access are separately recorded, including known corrections. This is bibliographic verification, not independent appraisal; no claim-ledger status has been promoted. Release audit snapshots may require regeneration after source-register additions.
+
+To inventory remaining structurally migratable prose from a checkout:
+
+```sh
+node evidence/audit/reference-migration-cli.mjs check . > /tmp/healthcare-2040-migration-plan.json
+node evidence/audit/reference-migration-cli.mjs apply . path/to/reviewed-document.md
+node evidence/audit/prose-reference-audit.mjs . > /tmp/healthcare-2040-prose-references.json
+```
+
+Review every planned change first. Apply requires explicit paths, excludes evidence infrastructure and symlinks, checks input hashes, and refuses unresolved ID or definition failures. Local locator matches found only in notes are candidates, not automatic same-source mappings. This is not a transactional filesystem writer: use a clean version-controlled checkout and review the diff before committing. The pure migration engine passed five synthetic checks; the complete filesystem CLI has not yet been run against the repository. No-reference documents need manual factual/technical prior-art review; missing references cannot be detected exhaustively from ID patterns.
