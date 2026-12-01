@@ -4,9 +4,9 @@ Research-only proposal and deterministic JavaScript prototype. No patient data, 
 
 ## Evidence and service design
 
-A 2023 four-arm randomized trial across 44 primary-care practices with 11,980 patients overdue for follow-up of abnormal screening results reported adjusted 120-day completion of 22.9% usual care, 22.7% EHR reminders alone, 31.0% reminders plus outreach, and 31.4% reminders, outreach and navigation. The last versus usual-care difference was 8.5 percentage points (95% CI 4.8–12.0). Source: https://pubmed.ncbi.nlm.nih.gov/37815566/ . A 2024 stepped-wedge randomized collaborative did not demonstrate improved abnormal-result follow-up: https://pubmed.ncbi.nlm.nih.gov/39476237/ . These are not AI trials or mortality results. Compare strengthened ordinary outreach and patient navigation with bounded intelligence and an actual receiving service. [^hc-local-001][^hc-local-002]
+A 2023 four-arm randomized trial across 44 primary-care practices with 11,980 patients overdue for follow-up of abnormal screening results reported adjusted 120-day completion of 22.9% usual care, 22.7% EHR reminders alone, 31.0% reminders plus outreach, and 31.4% reminders, outreach and navigation. The last versus usual-care difference was 8.5 percentage points (95% CI 4.8–12.0). Source: https://pubmed.ncbi.nlm.nih.gov/37815566/ . A 2024 stepped-wedge randomized collaborative did not demonstrate improved abnormal-result follow-up: https://pubmed.ncbi.nlm.nih.gov/39476237/ . These are not AI trials or mortality results. Compare strengthened ordinary outreach and patient navigation with bounded intelligence and an actual receiving service. [^hc-e456][^hc-e457]
 
-A 2026 continuity scoping review discusses the predominance of relational measures, including usual-provider indices: https://pubmed.ncbi.nlm.nih.gov/42087764/ . A 2024 methods article explains how measures differ by perspective, purpose and visit frequency: https://pubmed.ncbi.nlm.nih.gov/38160391/ . The four references were consulted via indexed abstracts or excerpts and remain supplemental pending canonical extraction and independent appraisal. [^hc-local-003][^hc-local-004]
+A 2026 continuity scoping review discusses the predominance of relational measures, including usual-provider indices: https://pubmed.ncbi.nlm.nih.gov/42087764/ . A 2024 methods article explains how measures differ by perspective, purpose and visit frequency: https://pubmed.ncbi.nlm.nih.gov/38160391/ . The four references are now registered as E456–E459; access limitations and independent appraisal remain explicit. [^hc-e458][^hc-e459]
 
 A primary-care panel is a roster, not just digital users. Separate people, contacts, and independently established eligible obligations. Retain noncontact and missingness. Distinguish relational, informational and management continuity. A reminder, contact or scheduled visit is not a completion. Respect patient decline, document withdrawal and uncertainty, verify actual receiving work, and do not infer clinical urgency from a due date. A person with no known obligations is not necessarily a person with no needs.
 
@@ -31,12 +31,12 @@ If detection is poor, outreach burdensome, receiving capacity insufficient, ordi
 
 ## References
 
-Existing source locators are provisional; this editorial pass does not independently verify them.
+Source identities are registered; independent full-text appraisal remains pending.
 
-[^hc-local-001]: Trial of follow-up of overdue abnormal cancer screening results (2023), PMID 37815566. <https://pubmed.ncbi.nlm.nih.gov/37815566/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+[^hc-e456]: Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/ [Source record E456](../../../evidence/SOURCES.md#e456).
 
-[^hc-local-002]: Stepped-wedge randomized collaborative on abnormal-result follow-up (2024), PMID 39476237. <https://pubmed.ncbi.nlm.nih.gov/39476237/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+[^hc-e457]: Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/ [Source record E457](../../../evidence/SOURCES.md#e457).
 
-[^hc-local-003]: Continuity measurement scoping review (2026), PMID 42087764. <https://pubmed.ncbi.nlm.nih.gov/42087764/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+[^hc-e458]: Continuity of care in UK primary care: a scoping review of measures, challenges, and future interventions. Primary Health Care Research & Development. 2026;27:e55. https://doi.org/10.1017/S1463423626101212 ; https://pubmed.ncbi.nlm.nih.gov/42087764/ [Source record E458](../../../evidence/SOURCES.md#e458).
 
-[^hc-local-004]: Continuity measurement methods article (2024), PMID 38160391. <https://pubmed.ncbi.nlm.nih.gov/38160391/>. Descriptive locator copied from existing panel programme; canonical identity and independent appraisal pending; no fresh primary retrieval in this pass.
+[^hc-e459]: Hersch D, Klemenhagen K, Adam P. Measuring continuity in primary care: how it is done and why it matters. Fam Pract. 2024;41(1):60–64. https://doi.org/10.1093/fampra/cmad122 ; https://pubmed.ncbi.nlm.nih.gov/38160391/ [Source record E459](../../../evidence/SOURCES.md#e459).
