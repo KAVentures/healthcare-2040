@@ -3164,6 +3164,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not a guarantee of causal identification; no effect estimate or AI evaluation."
+    },
+    {
+      "id": "C197",
+      "type": "observation",
+      "text": "In a four-arm cluster randomized trial across 44 US primary care practices, 11,980 eligible patients overdue for abnormal cancer screening follow-up had adjusted 120-day follow-up rates of 22.9% with usual care, 22.7% with reminders, 31.0% with reminders plus outreach and 31.4% with reminders plus outreach and navigation; navigation-package versus usual-care adjusted difference 8.5 percentage points (95% CI 4.8–12.0).",
+      "sources": [
+        "E456"
+      ],
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "setting": "US integrated primary-care networks, overdue defined screening-result cohort",
+      "comparator": "Usual care; reminders alone; outreach package; navigation package",
+      "outcome": "Recommended follow-up within 120 days",
+      "design": "pragmatic cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Unblinded, pandemic context, integrated networks, eligibility and cancer-type mix; process endpoint, no generative AI, mortality or net cost effect; supplements not appraised."
+    },
+    {
+      "id": "C198",
+      "type": "observation",
+      "text": "In a stepped-wedge cluster randomized quality-improvement collaborative across 12 US VA centers (11 teams completed), reported preintervention-to-action follow-up differences were −0.78 points (95% CI −6.88 to 5.31) for colorectal and 0.36 points (−5.19 to 5.90) for lung electronic triggers; overall improvement was not demonstrated.",
+      "sources": [
+        "E457"
+      ],
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "setting": "US VA medical centers; electronic trigger-defined results",
+      "comparator": "Preintervention versus action phase",
+      "outcome": "Change in follow-up of abnormal test results",
+      "design": "stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Per-protocol analysis, heterogeneous site interventions and phase durations, electronic ascertainment, clustering and secular trends require independent review; null superiority result is not equivalence."
+    },
+    {
+      "id": "C199",
+      "type": "observation",
+      "text": "In a cluster randomized trial of 72 primary-care providers in two US systems, 271/369 intervention and 190/364 control patients in the analyzed delayed-evaluation cohort had documented follow-up action by seven-month review (reported RR 1.41, 95% CI 1.25–1.58).",
+      "sources": [
+        "E463"
+      ],
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "setting": "Two US integrated healthcare systems; selected trigger-confirmed delayed diagnostic evaluation",
+      "comparator": "Electronic trigger plus manual review and provider communication versus control",
+      "outcome": "Documented diagnostic follow-up action at final review",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Analyzed trigger-selected cohort not all abnormal findings; post-randomization selection, clustering and manual review burden require appraisal; lung comparison small; no definitive cancer outcome or AI effect."
+    },
+    {
+      "id": "C200",
+      "type": "observation",
+      "text": "In the Australian Future Health Today practice-cluster trial, recorded recommended follow-up at 12 months occurred in 2820/3709 intervention versus 2693/3846 active-control patients (76.0% vs 70.0%); reported adjusted difference 2.6 percentage points (95% CI −2.8 to 7.9), adjusted OR 1.15 (0.87–1.53). Primary superiority was not demonstrated.",
+      "sources": [
+        "E464"
+      ],
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "setting": "40 general practices in Victoria and Tasmania; patients with qualifying abnormal blood-test results",
+      "comparator": "Cancer module with education and support versus active CKD module",
+      "outcome": "Recorded guideline-based follow-up at 12 months",
+      "design": "pragmatic cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Raw percentages are not the adjusted estimate; EMR outcome definition, open/closed cohorts, active comparator and selection of participating practices constrain interpretation; no established cancer-outcome benefit."
+    },
+    {
+      "id": "C201",
+      "type": "observation",
+      "text": "A 2025 review of patient navigation reported follow-up-specific RR 1.23 (95% CI 1.15–1.41; 3 trials, 1008 participants) for abnormal breast screening and RR 1.63 (0.86–2.65; 2 trials, 401 participants) for abnormal cervical screening. Authors rated follow-up evidence low and reported no included study described harms.",
+      "sources": [
+        "E465"
+      ],
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "setting": "Breast and cervical screening/navigation trials",
+      "comparator": "Patient navigation versus control",
+      "outcome": "Follow-up after abnormal screening",
+      "design": "systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Follow-up subsets distinct from larger screening literature; review-authored certainty, not an independent rating by this project; overlap and trial quality need appraisal; absence of described harms is not absence of harm."
     }
   ]
 }
