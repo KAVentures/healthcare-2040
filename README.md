@@ -334,3 +334,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Version-aware evaluation and worked assurance case
 
 [Evaluation register](research/evaluation-register/README.md) · [Hypothetical assurance dossier](governance/assurance/case-example/README.md). Eight selected evidence records distinguish benchmark, clinician-vignette and clinical outcome studies; the separate worked case specifies seven unsubstantiated assurance claims, ten hazards and seven blocked gates. No ranking or deployment authorization is implied.
+
+## First-100-days resource and dependency planning
+
+[Planning prototype](implementation/first-100-days/README.md) · [Local worksheet](implementation/first-100-days/WORKSHEET.md) · [Working note](research/working-papers/first-100-days-dependencies.md). Eighteen proposed work packages, eight fictional resource and delay contexts, dependency and budget conservation. No actual completion, approval or clinical exposure.
