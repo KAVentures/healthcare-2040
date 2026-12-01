@@ -19,6 +19,7 @@ function walk(dir){
 }
 const snapshotScope="evidence/living/impact/passage-index/SCOPE.json";
 const snapshotPath="evidence/living/impact/passage-index/SELECTED_INVENTORY.json";
+const unresolvedPath="evidence/living/impact/passage-index/SELECTED_UNRESOLVED.json";
 const selected=["check-selected","generate-selected"].includes(mode);
 const paths=selected?json(snapshotScope).paths:walk(root).filter(p=>!p.startsWith("evidence/"));
 const safe=p=>{
@@ -41,7 +42,8 @@ else if(mode==="issues"){
  if(args.length)throw Error("Unexpected arguments");
  // Scope snapshots are deliberately separate from a complete checkout inventory.
  const report=JSON.stringify(v,null,2)+"\n";
- if(mode==="generate-selected")writeFileSync(resolve(root,snapshotPath),report);
- else if(read(snapshotPath)!==report)throw Error("Selected inventory is stale");
+ const unresolved=JSON.stringify(index.flatMap(d=>d.passages.filter(p=>p.unresolved.length).map(p=>({path:d.path,line:p.line,heading:p.heading,unresolved:p.unresolved,excerpt:p.excerpt}))),null,2)+"\n";
+ if(mode==="generate-selected"){writeFileSync(resolve(root,snapshotPath),report);writeFileSync(resolve(root,unresolvedPath),unresolved);}
+ else if(read(snapshotPath)!==report||read(unresolvedPath)!==unresolved)throw Error("Selected inventory or unresolved queue is stale");
  console.log(JSON.stringify({scope:paths.length,passages:v.passages,issues:v.issues,unresolved:v.unresolved},null,2));
 }else throw Error("Expected inventory, impact, issues, unresolved, check-selected or generate-selected");
