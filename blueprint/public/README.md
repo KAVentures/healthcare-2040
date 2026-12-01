@@ -30,3 +30,5 @@ We believe technological progress can be used to strengthen healthcare's human p
 - [Healthcare should remain available when technology fails](operational-continuity.md)
 
 - [Collaboration should make care easier, not leave responsibility unclear](mutual-aid.md)
+
+[Plain-language glossary](GLOSSARY.md) · [Help make the guide accessible](ACCESSIBILITY_REVIEW.md). These are working materials for proposed reader review; no actual participant feedback has been collected.
