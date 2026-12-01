@@ -1,0 +1,18 @@
+import fs from "node:fs";
+import test from "node:test";
+import assert from "node:assert/strict";
+import {assess} from "./model.mjs";
+const dossier=JSON.parse(fs.readFileSync(new URL("./dossier.json",import.meta.url),"utf8"));
+const clone=()=>JSON.parse(JSON.stringify(dossier));
+test("valid but blocked worked example",()=>{const x=assess(dossier);assert.deepEqual(x.issues,[]);assert.equal(x.disposition,"do not deploy");assert.equal(x.blockedGates.length,7);});
+test("false authorization rejected",()=>{const x=clone();x.authorization="authorized";assert.ok(assess(x).issues.length);});
+test("scope expansion rejected",()=>{const x=clone();x.scope.actionMode="autonomous";assert.ok(assess(x).issues.length);});
+test("false gate clearance rejected",()=>{const x=clone();x.gates[0].status="passed";assert.ok(assess(x).issues.length);assert.equal(assess(x).disposition,"do not deploy");});
+test("false evidence rejected",()=>{const x=clone();x.claims[0].evidence.push("synthetic pass");assert.ok(assess(x).issues.length);});
+test("false independent review rejected",()=>{const x=clone();x.decision.reviewer="reviewer";assert.ok(assess(x).issues.length);});
+test("missing hazard rejected",()=>{const x=clone();x.hazards.pop();assert.ok(assess(x).issues.length);});
+test("duplicate hazard rejected",()=>{const x=clone();x.hazards[1].id=x.hazards[0].id;assert.ok(assess(x).issues.length);});
+test("active comparator required",()=>{const x=clone();x.comparators=x.comparators.filter(c=>c.id!=="active");assert.ok(assess(x).issues.length);});
+test("version substitution rejected",()=>{const x=clone();x.configuration.modelSnapshot="latest";assert.ok(assess(x).issues.length);});
+test("safety outcome required",()=>{const x=clone();x.outcomes=x.outcomes.filter(o=>o.type!=="clinical-safety");assert.ok(assess(x).issues.length);});
+test("invalid document never approves",()=>assert.equal(assess(null).disposition,"do not deploy"));
