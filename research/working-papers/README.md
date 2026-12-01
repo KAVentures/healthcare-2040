@@ -98,3 +98,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Complementary resources, capacity contracts and the cost of cross-site coordination](multiresource-capacity-contracts.md)
 
 - [Working note — Robust selection, omitted mechanisms and ordinary-care preservation](uncertainty-aware-capacity-selection.md)
+
+- [Working note — Frozen denominators, delayed outcomes and the missingness frontier](prospective-outcome-accountability.md)

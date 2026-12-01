@@ -1,0 +1,1956 @@
+{
+  "12": {
+    "schema": 1,
+    "studyId": "synthetic-outcome-demo",
+    "version": "v1",
+    "cutoff": 12,
+    "reference": "ordinary",
+    "notice": "Declared fictional records; bounds are descriptive missing-outcome identification bounds, not confidence intervals, causal effects, clinical criteria or authorization.",
+    "eventsVisible": 36,
+    "overall": {
+      "label": "overall",
+      "byArm": {
+        "ordinary": {
+          "exposure": {
+            "registered": 12,
+            "assigned": 12,
+            "noRecordedExposure": 1,
+            "assignedOnly": 9,
+            "otherOnly": 1,
+            "mixed": 1,
+            "events": 12
+          },
+          "outcomes": {
+            "completion": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 9,
+              "notAssigned": 0,
+              "notDue": 3,
+              "known": 6,
+              "positive": 3,
+              "negative": 3,
+              "missing": 2,
+              "unverified": 1,
+              "retracted": 0,
+              "unresolved": 3,
+              "observedRate": 0.5,
+              "bounds": {
+                "lower": 0.3333333333333333,
+                "upper": 0.6666666666666666
+              }
+            },
+            "adverse-event": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 0,
+              "notAssigned": 0,
+              "notDue": 12,
+              "known": 0,
+              "positive": 0,
+              "negative": 0,
+              "missing": 0,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 0,
+              "observedRate": null,
+              "bounds": null
+            }
+          }
+        },
+        "candidate": {
+          "exposure": {
+            "registered": 12,
+            "assigned": 12,
+            "noRecordedExposure": 1,
+            "assignedOnly": 9,
+            "otherOnly": 1,
+            "mixed": 1,
+            "events": 12
+          },
+          "outcomes": {
+            "completion": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 9,
+              "notAssigned": 0,
+              "notDue": 3,
+              "known": 4,
+              "positive": 3,
+              "negative": 1,
+              "missing": 4,
+              "unverified": 1,
+              "retracted": 0,
+              "unresolved": 5,
+              "observedRate": 0.75,
+              "bounds": {
+                "lower": 0.3333333333333333,
+                "upper": 0.8888888888888888
+              }
+            },
+            "adverse-event": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 0,
+              "notAssigned": 0,
+              "notDue": 12,
+              "known": 0,
+              "positive": 0,
+              "negative": 0,
+              "missing": 0,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 0,
+              "observedRate": null,
+              "bounds": null
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "candidate": {
+          "completion": {
+            "riskDifference": {
+              "lower": -0.3333333333333333,
+              "upper": 0.5555555555555556
+            },
+            "observedCompleteCaseDifference": 0.25,
+            "favorableDirection": "positive",
+            "boundsEntirelyFavorable": false,
+            "boundsEntirelyUnfavorable": false,
+            "includesZero": true
+          },
+          "adverse-event": null
+        }
+      }
+    },
+    "sites": [
+      {
+        "label": "site-a",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 0,
+              "assignedOnly": 5,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 2,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 1,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0.5,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 6,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 0,
+              "assignedOnly": 5,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 2,
+                "positive": 2,
+                "negative": 0,
+                "missing": 3,
+                "unverified": 1,
+                "retracted": 0,
+                "unresolved": 4,
+                "observedRate": 1,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 1
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 6,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.6666666666666667
+              },
+              "observedCompleteCaseDifference": 0.5,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": null
+          }
+        }
+      },
+      {
+        "label": "site-b",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 1,
+              "assignedOnly": 4,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 3,
+                "known": 2,
+                "positive": 1,
+                "negative": 1,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.5,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 6,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 1,
+              "assignedOnly": 4,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 3,
+                "known": 2,
+                "positive": 1,
+                "negative": 1,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.5,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 6,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": null
+          }
+        }
+      }
+    ],
+    "strata": [
+      {
+        "label": "group-a",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 8,
+              "assigned": 8,
+              "noRecordedExposure": 1,
+              "assignedOnly": 6,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 8
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 2,
+                "known": 3,
+                "positive": 2,
+                "negative": 1,
+                "missing": 2,
+                "unverified": 1,
+                "retracted": 0,
+                "unresolved": 3,
+                "observedRate": 0.6666666666666666,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 0.8333333333333334
+                }
+              },
+              "adverse-event": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 8,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 8,
+              "assigned": 8,
+              "noRecordedExposure": 1,
+              "assignedOnly": 6,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 8
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 2,
+                "known": 2,
+                "positive": 2,
+                "negative": 0,
+                "missing": 3,
+                "unverified": 1,
+                "retracted": 0,
+                "unresolved": 4,
+                "observedRate": 1,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 1
+                }
+              },
+              "adverse-event": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 8,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.5,
+                "upper": 0.6666666666666667
+              },
+              "observedCompleteCaseDifference": 0.33333333333333337,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": null
+          }
+        }
+      },
+      {
+        "label": "group-b",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 4,
+              "assigned": 4,
+              "noRecordedExposure": 0,
+              "assignedOnly": 3,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 4
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 1,
+                "known": 3,
+                "positive": 1,
+                "negative": 2,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": 0.3333333333333333,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 0.3333333333333333
+                }
+              },
+              "adverse-event": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 4,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 4,
+              "assigned": 4,
+              "noRecordedExposure": 0,
+              "assignedOnly": 3,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 4
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 1,
+                "known": 2,
+                "positive": 1,
+                "negative": 1,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.5,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 0,
+                "notAssigned": 0,
+                "notDue": 4,
+                "known": 0,
+                "positive": 0,
+                "negative": 0,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": null,
+                "bounds": null
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": 0,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0.16666666666666669,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": null
+          }
+        }
+      }
+    ]
+  },
+  "20": {
+    "schema": 1,
+    "studyId": "synthetic-outcome-demo",
+    "version": "v1",
+    "cutoff": 20,
+    "reference": "ordinary",
+    "notice": "Declared fictional records; bounds are descriptive missing-outcome identification bounds, not confidence intervals, causal effects, clinical criteria or authorization.",
+    "eventsVisible": 56,
+    "overall": {
+      "label": "overall",
+      "byArm": {
+        "ordinary": {
+          "exposure": {
+            "registered": 12,
+            "assigned": 12,
+            "noRecordedExposure": 1,
+            "assignedOnly": 9,
+            "otherOnly": 1,
+            "mixed": 1,
+            "events": 12
+          },
+          "outcomes": {
+            "completion": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 12,
+              "notAssigned": 0,
+              "notDue": 0,
+              "known": 10,
+              "positive": 6,
+              "negative": 4,
+              "missing": 2,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 2,
+              "observedRate": 0.6,
+              "bounds": {
+                "lower": 0.5,
+                "upper": 0.6666666666666666
+              }
+            },
+            "adverse-event": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 9,
+              "notAssigned": 0,
+              "notDue": 3,
+              "known": 6,
+              "positive": 0,
+              "negative": 6,
+              "missing": 3,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 3,
+              "observedRate": 0,
+              "bounds": {
+                "lower": 0,
+                "upper": 0.3333333333333333
+              }
+            }
+          }
+        },
+        "candidate": {
+          "exposure": {
+            "registered": 12,
+            "assigned": 12,
+            "noRecordedExposure": 1,
+            "assignedOnly": 9,
+            "otherOnly": 1,
+            "mixed": 1,
+            "events": 12
+          },
+          "outcomes": {
+            "completion": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 12,
+              "notAssigned": 0,
+              "notDue": 0,
+              "known": 6,
+              "positive": 5,
+              "negative": 1,
+              "missing": 5,
+              "unverified": 0,
+              "retracted": 1,
+              "unresolved": 6,
+              "observedRate": 0.8333333333333334,
+              "bounds": {
+                "lower": 0.4166666666666667,
+                "upper": 0.9166666666666666
+              }
+            },
+            "adverse-event": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 9,
+              "notAssigned": 0,
+              "notDue": 3,
+              "known": 6,
+              "positive": 0,
+              "negative": 6,
+              "missing": 3,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 3,
+              "observedRate": 0,
+              "bounds": {
+                "lower": 0,
+                "upper": 0.3333333333333333
+              }
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "candidate": {
+          "completion": {
+            "riskDifference": {
+              "lower": -0.24999999999999994,
+              "upper": 0.41666666666666663
+            },
+            "observedCompleteCaseDifference": 0.2333333333333334,
+            "favorableDirection": "positive",
+            "boundsEntirelyFavorable": false,
+            "boundsEntirelyUnfavorable": false,
+            "includesZero": true
+          },
+          "adverse-event": {
+            "riskDifference": {
+              "lower": -0.3333333333333333,
+              "upper": 0.3333333333333333
+            },
+            "observedCompleteCaseDifference": 0,
+            "favorableDirection": "negative",
+            "boundsEntirelyFavorable": false,
+            "boundsEntirelyUnfavorable": false,
+            "includesZero": true
+          }
+        }
+      }
+    },
+    "sites": [
+      {
+        "label": "site-a",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 0,
+              "assignedOnly": 5,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 5,
+                "positive": 3,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.6,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 0,
+                "negative": 4,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 0,
+              "assignedOnly": 5,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 2,
+                "positive": 2,
+                "negative": 0,
+                "missing": 3,
+                "unverified": 0,
+                "retracted": 1,
+                "unresolved": 4,
+                "observedRate": 1,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 1
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 0,
+                "negative": 4,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.5
+              },
+              "observedCompleteCaseDifference": 0.4,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      },
+      {
+        "label": "site-b",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 1,
+              "assignedOnly": 4,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 5,
+                "positive": 3,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.6,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 3,
+                "known": 2,
+                "positive": 0,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 1,
+              "assignedOnly": 4,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 3,
+                "negative": 1,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0.75,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.8333333333333334
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 3,
+                "known": 2,
+                "positive": 0,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.16666666666666663,
+                "upper": 0.33333333333333337
+              },
+              "observedCompleteCaseDifference": 0.15000000000000002,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      }
+    ],
+    "strata": [
+      {
+        "label": "group-a",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 8,
+              "assigned": 8,
+              "noRecordedExposure": 1,
+              "assignedOnly": 6,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 8
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 8,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 6,
+                "positive": 4,
+                "negative": 2,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0.6666666666666666,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.75
+                }
+              },
+              "adverse-event": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 2,
+                "known": 4,
+                "positive": 0,
+                "negative": 4,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 8,
+              "assigned": 8,
+              "noRecordedExposure": 1,
+              "assignedOnly": 6,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 8
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 8,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 3,
+                "positive": 3,
+                "negative": 0,
+                "missing": 4,
+                "unverified": 0,
+                "retracted": 1,
+                "unresolved": 5,
+                "observedRate": 1,
+                "bounds": {
+                  "lower": 0.375,
+                  "upper": 1
+                }
+              },
+              "adverse-event": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 2,
+                "known": 4,
+                "positive": 0,
+                "negative": 4,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.375,
+                "upper": 0.5
+              },
+              "observedCompleteCaseDifference": 0.33333333333333337,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      },
+      {
+        "label": "group-b",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 4,
+              "assigned": 4,
+              "noRecordedExposure": 0,
+              "assignedOnly": 3,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 4
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 4,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 2,
+                "negative": 2,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": 0.5,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.5
+                }
+              },
+              "adverse-event": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 1,
+                "known": 2,
+                "positive": 0,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 4,
+              "assigned": 4,
+              "noRecordedExposure": 0,
+              "assignedOnly": 3,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 4
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 4,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 3,
+                "positive": 2,
+                "negative": 1,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.6666666666666666,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.75
+                }
+              },
+              "adverse-event": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 3,
+                "notAssigned": 0,
+                "notDue": 1,
+                "known": 2,
+                "positive": 0,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": 0,
+                "upper": 0.25
+              },
+              "observedCompleteCaseDifference": 0.16666666666666663,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      }
+    ]
+  },
+  "30": {
+    "schema": 1,
+    "studyId": "synthetic-outcome-demo",
+    "version": "v1",
+    "cutoff": 30,
+    "reference": "ordinary",
+    "notice": "Declared fictional records; bounds are descriptive missing-outcome identification bounds, not confidence intervals, causal effects, clinical criteria or authorization.",
+    "eventsVisible": 62,
+    "overall": {
+      "label": "overall",
+      "byArm": {
+        "ordinary": {
+          "exposure": {
+            "registered": 12,
+            "assigned": 12,
+            "noRecordedExposure": 1,
+            "assignedOnly": 9,
+            "otherOnly": 1,
+            "mixed": 1,
+            "events": 12
+          },
+          "outcomes": {
+            "completion": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 12,
+              "notAssigned": 0,
+              "notDue": 0,
+              "known": 10,
+              "positive": 6,
+              "negative": 4,
+              "missing": 2,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 2,
+              "observedRate": 0.6,
+              "bounds": {
+                "lower": 0.5,
+                "upper": 0.6666666666666666
+              }
+            },
+            "adverse-event": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 12,
+              "notAssigned": 0,
+              "notDue": 0,
+              "known": 9,
+              "positive": 1,
+              "negative": 8,
+              "missing": 3,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 3,
+              "observedRate": 0.1111111111111111,
+              "bounds": {
+                "lower": 0.08333333333333333,
+                "upper": 0.3333333333333333
+              }
+            }
+          }
+        },
+        "candidate": {
+          "exposure": {
+            "registered": 12,
+            "assigned": 12,
+            "noRecordedExposure": 1,
+            "assignedOnly": 9,
+            "otherOnly": 1,
+            "mixed": 1,
+            "events": 12
+          },
+          "outcomes": {
+            "completion": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 12,
+              "notAssigned": 0,
+              "notDue": 0,
+              "known": 6,
+              "positive": 5,
+              "negative": 1,
+              "missing": 5,
+              "unverified": 0,
+              "retracted": 1,
+              "unresolved": 6,
+              "observedRate": 0.8333333333333334,
+              "bounds": {
+                "lower": 0.4166666666666667,
+                "upper": 0.9166666666666666
+              }
+            },
+            "adverse-event": {
+              "registered": 12,
+              "assigned": 12,
+              "mature": 12,
+              "notAssigned": 0,
+              "notDue": 0,
+              "known": 9,
+              "positive": 1,
+              "negative": 8,
+              "missing": 3,
+              "unverified": 0,
+              "retracted": 0,
+              "unresolved": 3,
+              "observedRate": 0.1111111111111111,
+              "bounds": {
+                "lower": 0.08333333333333333,
+                "upper": 0.3333333333333333
+              }
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "candidate": {
+          "completion": {
+            "riskDifference": {
+              "lower": -0.24999999999999994,
+              "upper": 0.41666666666666663
+            },
+            "observedCompleteCaseDifference": 0.2333333333333334,
+            "favorableDirection": "positive",
+            "boundsEntirelyFavorable": false,
+            "boundsEntirelyUnfavorable": false,
+            "includesZero": true
+          },
+          "adverse-event": {
+            "riskDifference": {
+              "lower": -0.25,
+              "upper": 0.25
+            },
+            "observedCompleteCaseDifference": 0,
+            "favorableDirection": "negative",
+            "boundsEntirelyFavorable": false,
+            "boundsEntirelyUnfavorable": false,
+            "includesZero": true
+          }
+        }
+      }
+    },
+    "sites": [
+      {
+        "label": "site-a",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 0,
+              "assignedOnly": 5,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 5,
+                "positive": 3,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.6,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 0,
+                "negative": 4,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 0,
+              "assignedOnly": 5,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 2,
+                "positive": 2,
+                "negative": 0,
+                "missing": 3,
+                "unverified": 0,
+                "retracted": 1,
+                "unresolved": 4,
+                "observedRate": 1,
+                "bounds": {
+                  "lower": 0.3333333333333333,
+                  "upper": 1
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 0,
+                "negative": 4,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.5
+              },
+              "observedCompleteCaseDifference": 0.4,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.3333333333333333,
+                "upper": 0.3333333333333333
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      },
+      {
+        "label": "site-b",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 1,
+              "assignedOnly": 4,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 5,
+                "positive": 3,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.6,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.6666666666666666
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 5,
+                "positive": 1,
+                "negative": 4,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.2,
+                "bounds": {
+                  "lower": 0.16666666666666666,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 6,
+              "assigned": 6,
+              "noRecordedExposure": 1,
+              "assignedOnly": 4,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 6
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 3,
+                "negative": 1,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0.75,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.8333333333333334
+                }
+              },
+              "adverse-event": {
+                "registered": 6,
+                "assigned": 6,
+                "mature": 6,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 5,
+                "positive": 1,
+                "negative": 4,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.2,
+                "bounds": {
+                  "lower": 0.16666666666666666,
+                  "upper": 0.3333333333333333
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.16666666666666663,
+                "upper": 0.33333333333333337
+              },
+              "observedCompleteCaseDifference": 0.15000000000000002,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.16666666666666666,
+                "upper": 0.16666666666666666
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      }
+    ],
+    "strata": [
+      {
+        "label": "group-a",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 8,
+              "assigned": 8,
+              "noRecordedExposure": 1,
+              "assignedOnly": 6,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 8
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 8,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 6,
+                "positive": 4,
+                "negative": 2,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0.6666666666666666,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.75
+                }
+              },
+              "adverse-event": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 8,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 6,
+                "positive": 0,
+                "negative": 6,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.25
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 8,
+              "assigned": 8,
+              "noRecordedExposure": 1,
+              "assignedOnly": 6,
+              "otherOnly": 0,
+              "mixed": 1,
+              "events": 8
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 8,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 3,
+                "positive": 3,
+                "negative": 0,
+                "missing": 4,
+                "unverified": 0,
+                "retracted": 1,
+                "unresolved": 5,
+                "observedRate": 1,
+                "bounds": {
+                  "lower": 0.375,
+                  "upper": 1
+                }
+              },
+              "adverse-event": {
+                "registered": 8,
+                "assigned": 8,
+                "mature": 8,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 6,
+                "positive": 0,
+                "negative": 6,
+                "missing": 2,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 2,
+                "observedRate": 0,
+                "bounds": {
+                  "lower": 0,
+                  "upper": 0.25
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": -0.375,
+                "upper": 0.5
+              },
+              "observedCompleteCaseDifference": 0.33333333333333337,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.25,
+                "upper": 0.25
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      },
+      {
+        "label": "group-b",
+        "byArm": {
+          "ordinary": {
+            "exposure": {
+              "registered": 4,
+              "assigned": 4,
+              "noRecordedExposure": 0,
+              "assignedOnly": 3,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 4
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 4,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 4,
+                "positive": 2,
+                "negative": 2,
+                "missing": 0,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 0,
+                "observedRate": 0.5,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.5
+                }
+              },
+              "adverse-event": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 4,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 3,
+                "positive": 1,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.3333333333333333,
+                "bounds": {
+                  "lower": 0.25,
+                  "upper": 0.5
+                }
+              }
+            }
+          },
+          "candidate": {
+            "exposure": {
+              "registered": 4,
+              "assigned": 4,
+              "noRecordedExposure": 0,
+              "assignedOnly": 3,
+              "otherOnly": 1,
+              "mixed": 0,
+              "events": 4
+            },
+            "outcomes": {
+              "completion": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 4,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 3,
+                "positive": 2,
+                "negative": 1,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.6666666666666666,
+                "bounds": {
+                  "lower": 0.5,
+                  "upper": 0.75
+                }
+              },
+              "adverse-event": {
+                "registered": 4,
+                "assigned": 4,
+                "mature": 4,
+                "notAssigned": 0,
+                "notDue": 0,
+                "known": 3,
+                "positive": 1,
+                "negative": 2,
+                "missing": 1,
+                "unverified": 0,
+                "retracted": 0,
+                "unresolved": 1,
+                "observedRate": 0.3333333333333333,
+                "bounds": {
+                  "lower": 0.25,
+                  "upper": 0.5
+                }
+              }
+            }
+          }
+        },
+        "comparisons": {
+          "candidate": {
+            "completion": {
+              "riskDifference": {
+                "lower": 0,
+                "upper": 0.25
+              },
+              "observedCompleteCaseDifference": 0.16666666666666663,
+              "favorableDirection": "positive",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            },
+            "adverse-event": {
+              "riskDifference": {
+                "lower": -0.25,
+                "upper": 0.25
+              },
+              "observedCompleteCaseDifference": 0,
+              "favorableDirection": "negative",
+              "boundsEntirelyFavorable": false,
+              "boundsEntirelyUnfavorable": false,
+              "includesZero": true
+            }
+          }
+        }
+      }
+    ]
+  }
+}
