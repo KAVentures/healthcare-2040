@@ -1,0 +1,718 @@
+{
+  "split": 480,
+  "finalCutoff": 840,
+  "trainingEpisodes": 200,
+  "holdoutEpisodes": 100,
+  "results": [
+    {
+      "pair": "arrival-assessment",
+      "threshold": 4,
+      "training": {
+        "eligible": 200,
+        "notMature": 49,
+        "mature": 151,
+        "known": 120,
+        "missing": 31,
+        "missingFrom": 0,
+        "missingTo": 31,
+        "within": 82,
+        "observedWithinShare": 0.6833333333333333,
+        "withinBounds": {
+          "lower": 0.543046357615894,
+          "upper": 0.7483443708609272
+        },
+        "observedMedian": 4,
+        "observedP90": 6
+      },
+      "holdout": {
+        "eligible": 100,
+        "notMature": 0,
+        "mature": 100,
+        "known": 80,
+        "missing": 20,
+        "missingFrom": 0,
+        "missingTo": 20,
+        "within": 38,
+        "observedWithinShare": 0.475,
+        "withinBounds": {
+          "lower": 0.38,
+          "upper": 0.58
+        },
+        "observedMedian": 5,
+        "observedP90": 7
+      },
+      "pooled": {
+        "predictedWithinShare": 0.6833333333333333,
+        "observedBounds": {
+          "lower": 0.38,
+          "upper": 0.58
+        },
+        "distanceOutsideBounds": 0.10333333333333339,
+        "observedCompleteCaseAbsoluteError": 0.20833333333333337
+      },
+      "byDay": [
+        {
+          "dayType": "weekday",
+          "pooled": {
+            "predictedWithinShare": 0.6833333333333333,
+            "observedBounds": {
+              "lower": 0.4714285714285714,
+              "upper": 0.6714285714285714
+            },
+            "distanceOutsideBounds": 0.011904761904761973,
+            "observedCompleteCaseAbsoluteError": 0.09404761904761905
+          },
+          "stratified": {
+            "predictedWithinShare": 0.7954545454545454,
+            "observedBounds": {
+              "lower": 0.4714285714285714,
+              "upper": 0.6714285714285714
+            },
+            "distanceOutsideBounds": 0.12402597402597404,
+            "observedCompleteCaseAbsoluteError": 0.2061688311688311
+          }
+        },
+        {
+          "dayType": "weekend",
+          "pooled": {
+            "predictedWithinShare": 0.6833333333333333,
+            "observedBounds": {
+              "lower": 0.16666666666666666,
+              "upper": 0.36666666666666664
+            },
+            "distanceOutsideBounds": 0.3166666666666667,
+            "observedCompleteCaseAbsoluteError": 0.475
+          },
+          "stratified": {
+            "predictedWithinShare": 0.375,
+            "observedBounds": {
+              "lower": 0.16666666666666666,
+              "upper": 0.36666666666666664
+            },
+            "distanceOutsideBounds": 0.00833333333333336,
+            "observedCompleteCaseAbsoluteError": 0.16666666666666666
+          }
+        }
+      ]
+    },
+    {
+      "pair": "diagnostic-turnaround",
+      "threshold": 8,
+      "training": {
+        "eligible": 133,
+        "notMature": 33,
+        "mature": 100,
+        "known": 100,
+        "missing": 0,
+        "missingFrom": 0,
+        "missingTo": 0,
+        "within": 67,
+        "observedWithinShare": 0.67,
+        "withinBounds": {
+          "lower": 0.67,
+          "upper": 0.67
+        },
+        "observedMedian": 7,
+        "observedP90": 11
+      },
+      "holdout": {
+        "eligible": 67,
+        "notMature": 0,
+        "mature": 67,
+        "known": 67,
+        "missing": 0,
+        "missingFrom": 0,
+        "missingTo": 0,
+        "within": 37,
+        "observedWithinShare": 0.5522388059701493,
+        "withinBounds": {
+          "lower": 0.5522388059701493,
+          "upper": 0.5522388059701493
+        },
+        "observedMedian": 8,
+        "observedP90": 13
+      },
+      "pooled": {
+        "predictedWithinShare": 0.67,
+        "observedBounds": {
+          "lower": 0.5522388059701493,
+          "upper": 0.5522388059701493
+        },
+        "distanceOutsideBounds": 0.11776119402985075,
+        "observedCompleteCaseAbsoluteError": 0.11776119402985075
+      },
+      "byDay": [
+        {
+          "dayType": "weekday",
+          "pooled": {
+            "predictedWithinShare": 0.67,
+            "observedBounds": {
+              "lower": 0.6521739130434783,
+              "upper": 0.6521739130434783
+            },
+            "distanceOutsideBounds": 0.01782608695652177,
+            "observedCompleteCaseAbsoluteError": 0.01782608695652177
+          },
+          "stratified": {
+            "predictedWithinShare": 0.6712328767123288,
+            "observedBounds": {
+              "lower": 0.6521739130434783,
+              "upper": 0.6521739130434783
+            },
+            "distanceOutsideBounds": 0.019058963668850515,
+            "observedCompleteCaseAbsoluteError": 0.019058963668850515
+          }
+        },
+        {
+          "dayType": "weekend",
+          "pooled": {
+            "predictedWithinShare": 0.67,
+            "observedBounds": {
+              "lower": 0.3333333333333333,
+              "upper": 0.3333333333333333
+            },
+            "distanceOutsideBounds": 0.3366666666666667,
+            "observedCompleteCaseAbsoluteError": 0.3366666666666667
+          },
+          "stratified": {
+            "predictedWithinShare": 0.6666666666666666,
+            "observedBounds": {
+              "lower": 0.3333333333333333,
+              "upper": 0.3333333333333333
+            },
+            "distanceOutsideBounds": 0.3333333333333333,
+            "observedCompleteCaseAbsoluteError": 0.3333333333333333
+          }
+        }
+      ]
+    },
+    {
+      "pair": "boarding",
+      "threshold": 6,
+      "training": {
+        "eligible": 150,
+        "notMature": 36,
+        "mature": 114,
+        "known": 98,
+        "missing": 16,
+        "missingFrom": 0,
+        "missingTo": 16,
+        "within": 55,
+        "observedWithinShare": 0.5612244897959183,
+        "withinBounds": {
+          "lower": 0.4824561403508772,
+          "upper": 0.6228070175438597
+        },
+        "observedMedian": 6,
+        "observedP90": 8
+      },
+      "holdout": {
+        "eligible": 75,
+        "notMature": 0,
+        "mature": 75,
+        "known": 65,
+        "missing": 10,
+        "missingFrom": 0,
+        "missingTo": 10,
+        "within": 19,
+        "observedWithinShare": 0.2923076923076923,
+        "withinBounds": {
+          "lower": 0.25333333333333335,
+          "upper": 0.38666666666666666
+        },
+        "observedMedian": 8,
+        "observedP90": 10
+      },
+      "pooled": {
+        "predictedWithinShare": 0.5612244897959183,
+        "observedBounds": {
+          "lower": 0.25333333333333335,
+          "upper": 0.38666666666666666
+        },
+        "distanceOutsideBounds": 0.17455782312925167,
+        "observedCompleteCaseAbsoluteError": 0.268916797488226
+      },
+      "byDay": [
+        {
+          "dayType": "weekday",
+          "pooled": {
+            "predictedWithinShare": 0.5612244897959183,
+            "observedBounds": {
+              "lower": 0.3584905660377358,
+              "upper": 0.49056603773584906
+            },
+            "distanceOutsideBounds": 0.07065845206006927,
+            "observedCompleteCaseAbsoluteError": 0.14818101153504876
+          },
+          "stratified": {
+            "predictedWithinShare": 0.5833333333333334,
+            "observedBounds": {
+              "lower": 0.3584905660377358,
+              "upper": 0.49056603773584906
+            },
+            "distanceOutsideBounds": 0.09276729559748431,
+            "observedCompleteCaseAbsoluteError": 0.1702898550724638
+          }
+        },
+        {
+          "dayType": "weekend",
+          "pooled": {
+            "predictedWithinShare": 0.5612244897959183,
+            "observedBounds": {
+              "lower": 0,
+              "upper": 0.13636363636363635
+            },
+            "distanceOutsideBounds": 0.42486085343228197,
+            "observedCompleteCaseAbsoluteError": 0.5612244897959183
+          },
+          "stratified": {
+            "predictedWithinShare": 0.5,
+            "observedBounds": {
+              "lower": 0,
+              "upper": 0.13636363636363635
+            },
+            "distanceOutsideBounds": 0.36363636363636365,
+            "observedCompleteCaseAbsoluteError": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "pair": "ward-to-readiness",
+      "threshold": 36,
+      "training": {
+        "eligible": 150,
+        "notMature": 36,
+        "mature": 114,
+        "known": 90,
+        "missing": 24,
+        "missingFrom": 16,
+        "missingTo": 8,
+        "within": 51,
+        "observedWithinShare": 0.5666666666666667,
+        "withinBounds": {
+          "lower": 0.4473684210526316,
+          "upper": 0.6578947368421053
+        },
+        "observedMedian": 34,
+        "observedP90": 46
+      },
+      "holdout": {
+        "eligible": 75,
+        "notMature": 0,
+        "mature": 75,
+        "known": 60,
+        "missing": 15,
+        "missingFrom": 10,
+        "missingTo": 5,
+        "within": 33,
+        "observedWithinShare": 0.55,
+        "withinBounds": {
+          "lower": 0.44,
+          "upper": 0.64
+        },
+        "observedMedian": 34,
+        "observedP90": 46
+      },
+      "pooled": {
+        "predictedWithinShare": 0.5666666666666667,
+        "observedBounds": {
+          "lower": 0.44,
+          "upper": 0.64
+        },
+        "distanceOutsideBounds": 0,
+        "observedCompleteCaseAbsoluteError": 0.016666666666666607
+      },
+      "byDay": [
+        {
+          "dayType": "weekday",
+          "pooled": {
+            "predictedWithinShare": 0.5666666666666667,
+            "observedBounds": {
+              "lower": 0.4528301886792453,
+              "upper": 0.6415094339622641
+            },
+            "distanceOutsideBounds": 0,
+            "observedCompleteCaseAbsoluteError": 0.00852713178294573
+          },
+          "stratified": {
+            "predictedWithinShare": 0.5522388059701493,
+            "observedBounds": {
+              "lower": 0.4528301886792453,
+              "upper": 0.6415094339622641
+            },
+            "distanceOutsideBounds": 0,
+            "observedCompleteCaseAbsoluteError": 0.005900728913571629
+          }
+        },
+        {
+          "dayType": "weekend",
+          "pooled": {
+            "predictedWithinShare": 0.5666666666666667,
+            "observedBounds": {
+              "lower": 0.4090909090909091,
+              "upper": 0.6363636363636364
+            },
+            "distanceOutsideBounds": 0,
+            "observedCompleteCaseAbsoluteError": 0.03725490196078429
+          },
+          "stratified": {
+            "predictedWithinShare": 0.6086956521739131,
+            "observedBounds": {
+              "lower": 0.4090909090909091,
+              "upper": 0.6363636363636364
+            },
+            "distanceOutsideBounds": 0,
+            "observedCompleteCaseAbsoluteError": 0.07928388746803072
+          }
+        }
+      ]
+    },
+    {
+      "pair": "ready-to-departure",
+      "threshold": 8,
+      "training": {
+        "eligible": 150,
+        "notMature": 36,
+        "mature": 114,
+        "known": 99,
+        "missing": 15,
+        "missingFrom": 8,
+        "missingTo": 7,
+        "within": 68,
+        "observedWithinShare": 0.6868686868686869,
+        "withinBounds": {
+          "lower": 0.5964912280701754,
+          "upper": 0.7280701754385965
+        },
+        "observedMedian": 6,
+        "observedP90": 11
+      },
+      "holdout": {
+        "eligible": 75,
+        "notMature": 0,
+        "mature": 75,
+        "known": 65,
+        "missing": 10,
+        "missingFrom": 5,
+        "missingTo": 5,
+        "within": 40,
+        "observedWithinShare": 0.6153846153846154,
+        "withinBounds": {
+          "lower": 0.5333333333333333,
+          "upper": 0.6666666666666666
+        },
+        "observedMedian": 7,
+        "observedP90": 11
+      },
+      "pooled": {
+        "predictedWithinShare": 0.6868686868686869,
+        "observedBounds": {
+          "lower": 0.5333333333333333,
+          "upper": 0.6666666666666666
+        },
+        "distanceOutsideBounds": 0.02020202020202022,
+        "observedCompleteCaseAbsoluteError": 0.07148407148407143
+      },
+      "byDay": [
+        {
+          "dayType": "weekday",
+          "pooled": {
+            "predictedWithinShare": 0.6868686868686869,
+            "observedBounds": {
+              "lower": 0.5471698113207547,
+              "upper": 0.660377358490566
+            },
+            "distanceOutsideBounds": 0.02649132837812085,
+            "observedCompleteCaseAbsoluteError": 0.06984741027294217
+          },
+          "stratified": {
+            "predictedWithinShare": 0.6666666666666666,
+            "observedBounds": {
+              "lower": 0.5471698113207547,
+              "upper": 0.660377358490566
+            },
+            "distanceOutsideBounds": 0.0062893081761006275,
+            "observedCompleteCaseAbsoluteError": 0.049645390070921946
+          }
+        },
+        {
+          "dayType": "weekend",
+          "pooled": {
+            "predictedWithinShare": 0.6868686868686869,
+            "observedBounds": {
+              "lower": 0.5,
+              "upper": 0.6818181818181818
+            },
+            "distanceOutsideBounds": 0.005050505050505083,
+            "observedCompleteCaseAbsoluteError": 0.07575757575757569
+          },
+          "stratified": {
+            "predictedWithinShare": 0.7407407407407407,
+            "observedBounds": {
+              "lower": 0.5,
+              "upper": 0.6818181818181818
+            },
+            "distanceOutsideBounds": 0.05892255892255893,
+            "observedCompleteCaseAbsoluteError": 0.12962962962962954
+          }
+        }
+      ]
+    },
+    {
+      "pair": "departure-to-receiver",
+      "threshold": 12,
+      "training": {
+        "eligible": 51,
+        "notMature": 12,
+        "mature": 39,
+        "known": 39,
+        "missing": 0,
+        "missingFrom": 0,
+        "missingTo": 0,
+        "within": 34,
+        "observedWithinShare": 0.8717948717948718,
+        "withinBounds": {
+          "lower": 0.8717948717948718,
+          "upper": 0.8717948717948718
+        },
+        "observedMedian": 8,
+        "observedP90": 14
+      },
+      "holdout": {
+        "eligible": 25,
+        "notMature": 0,
+        "mature": 25,
+        "known": 25,
+        "missing": 0,
+        "missingFrom": 0,
+        "missingTo": 0,
+        "within": 12,
+        "observedWithinShare": 0.48,
+        "withinBounds": {
+          "lower": 0.48,
+          "upper": 0.48
+        },
+        "observedMedian": 13,
+        "observedP90": 18
+      },
+      "pooled": {
+        "predictedWithinShare": 0.8717948717948718,
+        "observedBounds": {
+          "lower": 0.48,
+          "upper": 0.48
+        },
+        "distanceOutsideBounds": 0.3917948717948718,
+        "observedCompleteCaseAbsoluteError": 0.3917948717948718
+      },
+      "byDay": [
+        {
+          "dayType": "weekday",
+          "pooled": {
+            "predictedWithinShare": 0.8717948717948718,
+            "observedBounds": {
+              "lower": 0.47058823529411764,
+              "upper": 0.47058823529411764
+            },
+            "distanceOutsideBounds": 0.40120663650075417,
+            "observedCompleteCaseAbsoluteError": 0.40120663650075417
+          },
+          "stratified": {
+            "predictedWithinShare": 0.8571428571428571,
+            "observedBounds": {
+              "lower": 0.47058823529411764,
+              "upper": 0.47058823529411764
+            },
+            "distanceOutsideBounds": 0.38655462184873945,
+            "observedCompleteCaseAbsoluteError": 0.38655462184873945
+          }
+        },
+        {
+          "dayType": "weekend",
+          "pooled": {
+            "predictedWithinShare": 0.8717948717948718,
+            "observedBounds": {
+              "lower": 0.5,
+              "upper": 0.5
+            },
+            "distanceOutsideBounds": 0.3717948717948718,
+            "observedCompleteCaseAbsoluteError": 0.3717948717948718
+          },
+          "stratified": {
+            "predictedWithinShare": 0.9090909090909091,
+            "observedBounds": {
+              "lower": 0.5,
+              "upper": 0.5
+            },
+            "distanceOutsideBounds": 0.40909090909090906,
+            "observedCompleteCaseAbsoluteError": 0.40909090909090906
+          }
+        }
+      ]
+    }
+  ],
+  "trainingCapacity": [
+    {
+      "site": "north",
+      "expectedDays": 20,
+      "recordedDays": 18,
+      "missingRows": 2,
+      "occupancyExceedsStaffedDays": 5,
+      "knownOccupancyStaffedPairs": 17,
+      "fields": {
+        "assessmentSlots": {
+          "knownDays": 17,
+          "missingDays": 3,
+          "sum": 342
+        },
+        "diagnosticSlots": {
+          "knownDays": 18,
+          "missingDays": 2,
+          "sum": 216
+        },
+        "physicalBeds": {
+          "knownDays": 18,
+          "missingDays": 2,
+          "sum": 900
+        },
+        "staffedBeds": {
+          "knownDays": 17,
+          "missingDays": 3,
+          "sum": 724
+        },
+        "occupiedBeds": {
+          "knownDays": 18,
+          "missingDays": 2,
+          "sum": 750
+        },
+        "receiverSlots": {
+          "knownDays": 16,
+          "missingDays": 4,
+          "sum": 80
+        }
+      }
+    },
+    {
+      "site": "south",
+      "expectedDays": 20,
+      "recordedDays": 18,
+      "missingRows": 2,
+      "occupancyExceedsStaffedDays": 5,
+      "knownOccupancyStaffedPairs": 16,
+      "fields": {
+        "assessmentSlots": {
+          "knownDays": 16,
+          "missingDays": 4,
+          "sum": 385
+        },
+        "diagnosticSlots": {
+          "knownDays": 18,
+          "missingDays": 2,
+          "sum": 270
+        },
+        "physicalBeds": {
+          "knownDays": 18,
+          "missingDays": 2,
+          "sum": 1080
+        },
+        "staffedBeds": {
+          "knownDays": 16,
+          "missingDays": 4,
+          "sum": 840
+        },
+        "occupiedBeds": {
+          "knownDays": 18,
+          "missingDays": 2,
+          "sum": 925
+        },
+        "receiverSlots": {
+          "knownDays": 15,
+          "missingDays": 5,
+          "sum": 90
+        }
+      }
+    }
+  ],
+  "finalCapacity": [
+    {
+      "site": "north",
+      "expectedDays": 35,
+      "recordedDays": 31,
+      "missingRows": 4,
+      "occupancyExceedsStaffedDays": 8,
+      "knownOccupancyStaffedPairs": 30,
+      "fields": {
+        "assessmentSlots": {
+          "knownDays": 29,
+          "missingDays": 6,
+          "sum": 584
+        },
+        "diagnosticSlots": {
+          "knownDays": 31,
+          "missingDays": 4,
+          "sum": 372
+        },
+        "physicalBeds": {
+          "knownDays": 31,
+          "missingDays": 4,
+          "sum": 1550
+        },
+        "staffedBeds": {
+          "knownDays": 30,
+          "missingDays": 5,
+          "sum": 1226
+        },
+        "occupiedBeds": {
+          "knownDays": 31,
+          "missingDays": 4,
+          "sum": 1237
+        },
+        "receiverSlots": {
+          "knownDays": 27,
+          "missingDays": 8,
+          "sum": 135
+        }
+      }
+    },
+    {
+      "site": "south",
+      "expectedDays": 35,
+      "recordedDays": 32,
+      "missingRows": 3,
+      "occupancyExceedsStaffedDays": 8,
+      "knownOccupancyStaffedPairs": 30,
+      "fields": {
+        "assessmentSlots": {
+          "knownDays": 29,
+          "missingDays": 6,
+          "sum": 695
+        },
+        "diagnosticSlots": {
+          "knownDays": 32,
+          "missingDays": 3,
+          "sum": 480
+        },
+        "physicalBeds": {
+          "knownDays": 32,
+          "missingDays": 3,
+          "sum": 1920
+        },
+        "staffedBeds": {
+          "knownDays": 30,
+          "missingDays": 5,
+          "sum": 1520
+        },
+        "occupiedBeds": {
+          "knownDays": 32,
+          "missingDays": 3,
+          "sum": 1586
+        },
+        "receiverSlots": {
+          "knownDays": 27,
+          "missingDays": 8,
+          "sum": 162
+        }
+      }
+    }
+  ]
+}
