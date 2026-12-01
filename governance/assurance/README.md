@@ -36,3 +36,7 @@ Evaluate coverage, retained risk, all-case outcomes, human workload, escalation 
 The proper comparison is actual current care or another feasible intervention, including current harms, access failures, delay, rework and resource constraints. This is not a justification for exposing patients to unvalidated harm. It prevents holding a proposed system to an abstract perfection standard while ignoring failures in the existing system. Compare whole-system outcomes under each feasible architecture.
 
 Read [risk and coverage](RISK_COVERAGE.md), [monitor design](MONITOR_DESIGN.md), [episode and common-mode risk](EPISODE_RISK.md), [incident record](INCIDENT_TEMPLATE.md) and [the prospective protocol](../../research/protocols/assurance-comparison.md).
+
+## Worked assurance dossier
+
+The [administrative follow-up preparation example](case-example/README.md) separates proposed controls from demonstrated evidence, documents comparator alternatives, specifies hazards and outcome denominators, and leaves every decision gate blocked. It does not represent an approved service or actual clinical validation.
