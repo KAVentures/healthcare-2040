@@ -24,3 +24,7 @@ The curriculum should distinguish knowledge acquisition, independent transfer, a
 [Evidence update](../../research/evidence-reviews/2026-medical-education-retention.md) · [Comparative protocol](../../research/protocols/education-competence.md) · [Synthetic skill model](../../research/simulations/competence-retention/README.md).
 
 No real students or patients studied. All education, credentialing and clinical authority remain with responsible institutions.
+
+## Role-specific assessment design
+
+The [role matrices](role-matrices/MATRIX.md) and [assessment-accounting prototype](role-matrices/README.md) propose distinct objectives for assisted performance, delayed independent transfer, practical demonstration and recovery. The fictional comparison preserves missingness and coder disagreement without individual certification. Professional and educational experts must independently adapt and validate the actual assessments.
