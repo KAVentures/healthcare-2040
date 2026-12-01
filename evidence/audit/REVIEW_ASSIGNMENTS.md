@@ -1,10 +1,10 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 196 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 201 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 36 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 41 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 53 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 44 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 37 |
@@ -208,5 +208,10 @@ Generated from the current canonical registers. Editorial triage only. 196 claim
 | C194 | B | standard | E373 | T16 | — |
 | C195 | D | first-pass | E374 | T16 | — |
 | C196 | E | first-pass | E375, E376 | T16 | — |
+| C197 | A | first-pass | E456 | T20 | — |
+| C198 | A | first-pass | E457 | T20 | — |
+| C199 | A | first-pass | E463 | T20 | — |
+| C200 | A | first-pass | E464 | T20 | — |
+| C201 | A | first-pass | E465 | T20 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

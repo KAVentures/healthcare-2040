@@ -322,3 +322,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Issue-linked development register
 
 [Roadmap deliverables and next actions](blueprint/editorial/issue-tracker/ISSUE_DELIVERABLES.md) · [Verification workflow](blueprint/editorial/issue-tracker/README.md). Dated snapshot of 25 substantive open workstreams, 25 confirmed primary draft paths and 89 identified artifact paths. All remain subject to the actual issue definitions of done and independent review.
+
+## Bounded comparative follow-up evidence pilot
+
+[Extraction and reviewer handoff](research/evidence-pilots/follow-up/README.md) · [comparison ledger](research/evidence-pilots/follow-up/EXTRACTION.md). Four primary randomized study families, six reported contrasts, eleven selected screening decisions, and five new extracted observations (C197–C201). Includes favorable and null conventional comparators; targeted discovery, no pooled effect or independent appraisal.

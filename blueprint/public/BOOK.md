@@ -402,6 +402,16 @@ The proposed approach is to test improvements using meaningful outcomes for all 
 
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.
 
+## Why a reminder is only the first step
+
+Research on abnormal screening results shows why the organization of ordinary care matters. A US study found that reminders together with active outreach improved timely follow-up in its particular group of patients; reminders on their own did not show that improvement. (C197). [^hc-e456]
+
+Another study used computer searches to identify possible delays, but also relied on people reviewing records and contacting healthcare professionals. More of its selected patients had a recorded follow-up action. That does not prove that the computer alone was responsible. (C199). [^hc-e463]
+
+Not every effort worked. Two other trials of different ways to organize follow-up did not demonstrate an overall improvement on their main comparison. A review of patient navigation also found that relatively few trials measured follow-up after abnormal screening results. (C198, C200, C201). [^hc-e457][^hc-e464][^hc-e465]
+
+The goal is to make sure people actually receive appropriate care, not just another notification. Healthcare should compare promising new tools with a well-organized ordinary service, including accessible ways to contact the team, appropriate follow-up and respect for people's choices. These studies do not establish that an AI system independently improves health or that everyone should receive the same intervention.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -509,3 +519,13 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e370]: Folkhälsomyndigheten, description of respiratory virus surveillance sources. https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/ [Source record E370](../../evidence/SOURCES.md#e370).
 
 [^hc-e374]: WHO. Ethics in public health surveillance (2024). https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance [Source record E374](../../evidence/SOURCES.md#e374).
+
+[^hc-e456]: Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/ [Source record E456](../../evidence/SOURCES.md#e456).
+
+[^hc-e463]: Murphy DR et al. Electronic Trigger-Based Intervention to Reduce Delays in Diagnostic Evaluation for Cancer: A Cluster Randomized Controlled Trial. J Clin Oncol. 2015;33(31):3560–3567. https://doi.org/10.1200/JCO.2015.61.1301 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4622097/ [Source record E463](../../evidence/SOURCES.md#e463).
+
+[^hc-e457]: Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/ [Source record E457](../../evidence/SOURCES.md#e457).
+
+[^hc-e464]: Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/ [Source record E464](../../evidence/SOURCES.md#e464).
+
+[^hc-e465]: Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079 [Source record E465](../../evidence/SOURCES.md#e465).

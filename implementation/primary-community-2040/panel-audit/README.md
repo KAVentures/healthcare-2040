@@ -29,6 +29,10 @@ Select an established local follow-up process. Independently define eligible obl
 
 If detection is poor, outreach burdensome, receiving capacity insufficient, ordinary improvement superior or outcomes worsen, revise or abandon the candidate. A structural audit does not establish clinical quality.
 
+## Strong conventional follow-up comparators
+
+See the [bounded comparative extraction pilot](../../../research/evidence-pilots/follow-up/README.md) and [comparison ledger](../../../research/evidence-pilots/follow-up/EXTRACTION.md). Four selected randomized trial reports distinguish reminders, active outreach, trigger-based manual review, organizational quality improvement and an active comparison. Both positive and null process findings are retained. The studies do not establish generative-AI efficacy, mortality effects, or the costs and capacity of an actual local programme. Independent appraisal and broader search remain pending.
+
 ## References
 
 Source identities are registered; independent full-text appraisal remains pending.

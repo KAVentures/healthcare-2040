@@ -447,6 +447,18 @@ Use the [proposed service-planning dossier](../../implementation/infrastructure/
 
 Read the [workforce toolkit](../../implementation/workforce/README.md), [clinical intervention cards](../../interventions/clinical/README.md), [specialty plans](../../implementation/specialties/README.md) and [education design](../../implementation/institutions/education.md). These are working research materials, not local clinical instructions. See the [editorial claim map](../editorial/CLAIM_MAP.md) for shared evidence and outstanding review.
 
+## A reminder is not a completed follow-up
+
+A US cluster trial compared ordinary care, passive reminders, active outreach and outreach with navigation among patients overdue for defined abnormal cancer screening follow-up. Follow-up at 120 days was higher for the outreach packages; reminders alone did not show improvement. The largest package had an adjusted 8.5-point advantage over usual care (95% CI 4.8–12.0). (C197). [^hc-e456]
+
+In a selected delayed-diagnostic-evaluation cohort, a separate cluster trial using electronic flags, human chart review and clinician communication reported more documented follow-up at final review (271/369 versus 190/364). That workflow cannot be reduced to the performance of the trigger alone. (C199). [^hc-e463]
+
+Other comparisons did not demonstrate improvement. The VA collaborative's phase comparisons for colorectal and lung triggers included zero; the Australian FHT cancer module's adjusted 12-month difference against active control was 2.6 points (95% CI −2.8 to 7.9). Raw arm percentages do not replace the adjusted estimate. (C198, C200). [^hc-e457][^hc-e464]
+
+The patient-navigation review found few follow-up-specific trials and rated that evidence low. No described harms does not establish safety. Distinguish initial screening, actual completed follow-up and patient outcomes. (C201). [^hc-e465]
+
+Practical proposal: evaluate the complete local workflow, including noncontact, refusal, receiving-service capacity, appropriate action, unresolved cases and missing outcomes. Compare strong ordinary outreach and redesign before attributing a benefit to AI. Independent clinical review and local authority remain necessary.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -604,3 +616,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e456]: Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/ [Source record E456](../../evidence/SOURCES.md#e456).
 
 [^hc-e457]: Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/ [Source record E457](../../evidence/SOURCES.md#e457).
+
+[^hc-e463]: Murphy DR et al. Electronic Trigger-Based Intervention to Reduce Delays in Diagnostic Evaluation for Cancer: A Cluster Randomized Controlled Trial. J Clin Oncol. 2015;33(31):3560–3567. https://doi.org/10.1200/JCO.2015.61.1301 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4622097/ [Source record E463](../../evidence/SOURCES.md#e463).
+
+[^hc-e464]: Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/ [Source record E464](../../evidence/SOURCES.md#e464).
+
+[^hc-e465]: Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079 [Source record E465](../../evidence/SOURCES.md#e465).

@@ -453,6 +453,24 @@
       ],
       "qualification": "Separate public-source projections, aggregate expenditure, method-dependent workforce shortage, survey unmet need, and nonclinical productivity. No projection is an observed future outcome; no customer-support effect size may be imported into clinical estimates.",
       "review_status": "pending"
+    },
+    {
+      "id": "T20",
+      "title": "Active follow-up comparators and endpoint discipline",
+      "chapters": {
+        "policymakers": "Active follow-up as a serious conventional comparator",
+        "healthcare-professionals": "A reminder is not a completed follow-up",
+        "public": "Why a reminder is only the first step"
+      },
+      "claims": [
+        "C197",
+        "C198",
+        "C199",
+        "C200",
+        "C201"
+      ],
+      "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization.",
+      "review_status": "pending"
     }
   ]
 }

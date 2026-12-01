@@ -588,6 +588,18 @@ No numerical tolerance, fictional policy, cost assumption or model output author
 
 The [implementation library](../../implementation/national-programme/README.md) contains templates and detailed resources. The [research agenda](../../RESEARCH_AGENDA.md) documents unresolved questions. The [editorial claim map](../editorial/CLAIM_MAP.md) identifies important evidence and review gaps for this manuscript.
 
+## Active follow-up as a serious conventional comparator
+
+A strong comparison for proposed AI-enabled follow-up is not an unattended inbox. In a US practice-cluster trial of 11,980 patients overdue for abnormal screening follow-up, the adjusted 120-day rates were 22.9% with ordinary care, 22.7% with reminders, 31.0% with reminders plus outreach and 31.4% with reminders, outreach and navigation. The last package improved the endpoint by 8.5 percentage points versus usual care (95% CI 4.8–12.0). (C197). [^hc-e456]
+
+A second randomized trial in two US integrated systems used electronic triggers, manual review and active provider communication. Among its analyzed delayed-evaluation cohort, 271 of 369 intervention patients versus 190 of 364 controls had documented follow-up action at seven months (reported RR 1.41, 95% CI 1.25–1.58). This was a selected cohort and a conventional multi-component intervention, not an AI effect. (C199). [^hc-e463]
+
+Two other trials qualify the optimism. A stepped-wedge quality-improvement collaborative did not demonstrate overall follow-up improvement for its colorectal or lung electronic triggers. An Australian practice-cluster trial of the Future Health Today cancer module against an active quality-improvement control reported an adjusted difference of 2.6 points (95% CI −2.8 to 7.9) in 12-month follow-up, despite raw percentages of 76% and 70%. (C198, C200). [^hc-e457][^hc-e464]
+
+A 2025 navigation review reported low-strength follow-up evidence, with three breast trials and two cervical trials; the cervical interval included no difference. It did not establish the absence of harms. Do not equate screening initiation, follow-up, actual treatment and cancer outcomes. (C201). [^hc-e465]
+
+Policy proposal: fund the best feasible ordinary follow-up, active outreach and receiving capacity as meaningful comparators. Use whole-cohort endpoints and account for work by role, exclusions, actual service, clinically important harms, equity and costs. Do not pool these trial effects or import them as local AI-productivity assumptions.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -959,3 +971,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e456]: Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/ [Source record E456](../../evidence/SOURCES.md#e456).
 
 [^hc-e457]: Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/ [Source record E457](../../evidence/SOURCES.md#e457).
+
+[^hc-e463]: Murphy DR et al. Electronic Trigger-Based Intervention to Reduce Delays in Diagnostic Evaluation for Cancer: A Cluster Randomized Controlled Trial. J Clin Oncol. 2015;33(31):3560–3567. https://doi.org/10.1200/JCO.2015.61.1301 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4622097/ [Source record E463](../../evidence/SOURCES.md#e463).
+
+[^hc-e464]: Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/ [Source record E464](../../evidence/SOURCES.md#e464).
+
+[^hc-e465]: Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079 [Source record E465](../../evidence/SOURCES.md#e465).
