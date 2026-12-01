@@ -20,7 +20,8 @@
       "sources": [
         {
           "id": "E003",
-          "locator": "https://doi.org/10.1001/jama.2026.2253"
+          "locator": "https://doi.org/10.1001/jama.2026.2253",
+          "preferred_source_id": "E003"
         }
       ],
       "themes": [
@@ -44,7 +45,8 @@
       "sources": [
         {
           "id": "E003",
-          "locator": "https://doi.org/10.1001/jama.2026.2253"
+          "locator": "https://doi.org/10.1001/jama.2026.2253",
+          "preferred_source_id": "E003"
         }
       ],
       "themes": [
@@ -68,7 +70,8 @@
       "sources": [
         {
           "id": "E016",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/38443894/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38443894/",
+          "preferred_source_id": "E016"
         }
       ],
       "themes": [
@@ -92,7 +95,8 @@
       "sources": [
         {
           "id": "E034",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42130677/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42130677/",
+          "preferred_source_id": "E034"
         }
       ],
       "themes": [
@@ -116,7 +120,8 @@
       "sources": [
         {
           "id": "E037",
-          "locator": "https://doi.org/10.1056/aioa2500945"
+          "locator": "https://doi.org/10.1056/aioa2500945",
+          "preferred_source_id": "E037"
         }
       ],
       "themes": [
@@ -140,10 +145,13 @@
       "sources": [
         {
           "id": "E118",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html",
+          "preferred_source_id": "E118"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T19"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -162,10 +170,13 @@
       "sources": [
         {
           "id": "E119",
-          "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html"
+          "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html",
+          "preferred_source_id": "E119"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T19"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -184,10 +195,13 @@
       "sources": [
         {
           "id": "E120",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html",
+          "preferred_source_id": "E120"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T19"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -206,10 +220,13 @@
       "sources": [
         {
           "id": "E120",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html",
+          "preferred_source_id": "E120"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T19"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -228,7 +245,8 @@
       "sources": [
         {
           "id": "E123",
-          "locator": "https://doi.org/10.7326/M16-0961"
+          "locator": "https://doi.org/10.7326/M16-0961",
+          "preferred_source_id": "E123"
         }
       ],
       "themes": [
@@ -255,11 +273,13 @@
       "sources": [
         {
           "id": "E128",
-          "locator": "https://doi.org/10.1186/s13012-025-01482-z"
+          "locator": "https://doi.org/10.1186/s13012-025-01482-z",
+          "preferred_source_id": "E128"
         },
         {
           "id": "E140",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41514451/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41514451/",
+          "preferred_source_id": "E140"
         }
       ],
       "themes": [
@@ -283,7 +303,8 @@
       "sources": [
         {
           "id": "E135",
-          "locator": "https://doi.org/10.1016/j.ijmedinf.2026.106756"
+          "locator": "https://doi.org/10.1016/j.ijmedinf.2026.106756",
+          "preferred_source_id": "E135"
         }
       ],
       "themes": [
@@ -307,7 +328,8 @@
       "sources": [
         {
           "id": "E134",
-          "locator": "https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines"
+          "locator": "https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines",
+          "preferred_source_id": "E134"
         }
       ],
       "themes": [
@@ -331,11 +353,13 @@
       "sources": [
         {
           "id": "E141",
-          "locator": "https://doi.org/10.1257/jep.33.2.3"
+          "locator": "https://doi.org/10.1257/jep.33.2.3",
+          "preferred_source_id": "E141"
         },
         {
           "id": "E142",
-          "locator": "https://www.nber.org/papers/w32872"
+          "locator": "https://www.nber.org/papers/w32872",
+          "preferred_source_id": "E142"
         }
       ],
       "themes": [
@@ -359,7 +383,8 @@
       "sources": [
         {
           "id": "E143",
-          "locator": "https://doi.org/10.1080/20476965.2020.1813056"
+          "locator": "https://doi.org/10.1080/20476965.2020.1813056",
+          "preferred_source_id": "E143"
         }
       ],
       "themes": [
@@ -383,10 +408,13 @@
       "sources": [
         {
           "id": "E150",
-          "locator": "https://doi.org/10.1093/qje/qjae044"
+          "locator": "https://doi.org/10.1093/qje/qjae044",
+          "preferred_source_id": "E150"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T19"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -405,7 +433,8 @@
       "sources": [
         {
           "id": "E147",
-          "locator": "https://doi.org/10.1186/s12961-024-01220-9"
+          "locator": "https://doi.org/10.1186/s12961-024-01220-9",
+          "preferred_source_id": "E147"
         }
       ],
       "themes": [
@@ -431,7 +460,8 @@
       "sources": [
         {
           "id": "E173",
-          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/"
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/",
+          "preferred_source_id": "E173"
         }
       ],
       "themes": [
@@ -455,7 +485,8 @@
       "sources": [
         {
           "id": "E177",
-          "locator": "https://www.cochrane.org/evidence/CD007491_hospital-home-services-avoid-admission-hospital"
+          "locator": "https://www.cochrane.org/evidence/CD007491_hospital-home-services-avoid-admission-hospital",
+          "preferred_source_id": "E177"
         }
       ],
       "themes": [
@@ -479,7 +510,8 @@
       "sources": [
         {
           "id": "E178",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40355250/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40355250/",
+          "preferred_source_id": "E178"
         }
       ],
       "themes": [
@@ -503,7 +535,8 @@
       "sources": [
         {
           "id": "E183",
-          "locator": "https://mededu.jmir.org/2026/1/e102908/"
+          "locator": "https://mededu.jmir.org/2026/1/e102908/",
+          "preferred_source_id": "E183"
         }
       ],
       "themes": [
@@ -527,7 +560,8 @@
       "sources": [
         {
           "id": "E184",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41843765/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41843765/",
+          "preferred_source_id": "E184"
         }
       ],
       "themes": [
@@ -551,7 +585,8 @@
       "sources": [
         {
           "id": "E216",
-          "locator": "https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/national-accounts/system-of-health-accounts-sha/pong/statistical-news/system-of-health-accounts-2024/"
+          "locator": "https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/national-accounts/system-of-health-accounts-sha/pong/statistical-news/system-of-health-accounts-2024/",
+          "preferred_source_id": "E216"
         }
       ],
       "themes": [
@@ -577,7 +612,8 @@
       "sources": [
         {
           "id": "E217",
-          "locator": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/pong/tabell-och-diagram/kommun--och-regionsektorn-2024/kostnader-per-verksamhetsomrade-for-regioner-20202024-korrigerad-2026-04-28/"
+          "locator": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/pong/tabell-och-diagram/kommun--och-regionsektorn-2024/kostnader-per-verksamhetsomrade-for-regioner-20202024-korrigerad-2026-04-28/",
+          "preferred_source_id": "E217"
         }
       ],
       "themes": [
@@ -603,11 +639,13 @@
       "sources": [
         {
           "id": "E220",
-          "locator": "https://skr.se/pressrum/aktuellt/nyhetsarkiv/svenskvardhargodaresultatochstoraskillnader.12411.html"
+          "locator": "https://skr.se/pressrum/aktuellt/nyhetsarkiv/svenskvardhargodaresultatochstoraskillnader.12411.html",
+          "preferred_source_id": "E220"
         },
         {
           "id": "E221",
-          "locator": "https://extra.skr.se/vantetiderivarden/vantetidsstatistik/aktuelltvardgarantilage.46227.html"
+          "locator": "https://extra.skr.se/vantetiderivarden/vantetidsstatistik/aktuelltvardgarantilage.46227.html",
+          "preferred_source_id": "E221"
         }
       ],
       "themes": [
@@ -631,7 +669,8 @@
       "sources": [
         {
           "id": "E225",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html",
+          "preferred_source_id": "E120"
         }
       ],
       "themes": [
@@ -657,7 +696,8 @@
       "sources": [
         {
           "id": "E226",
-          "locator": "https://www.who.int/publications/i/item/9789240070066"
+          "locator": "https://www.who.int/publications/i/item/9789240070066",
+          "preferred_source_id": "E226"
         }
       ],
       "themes": [
@@ -682,11 +722,13 @@
       "sources": [
         {
           "id": "E229",
-          "locator": "https://doi.org/10.1787/880f3195-en"
+          "locator": "https://doi.org/10.1787/880f3195-en",
+          "preferred_source_id": "E229"
         },
         {
           "id": "E230",
-          "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html"
+          "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html",
+          "preferred_source_id": "E119"
         }
       ],
       "themes": [
@@ -710,7 +752,8 @@
       "sources": [
         {
           "id": "E228",
-          "locator": "https://www.ispor.org/heor-resources/good-practices/article/model-parameter-estimation-and-uncertainty-analysis"
+          "locator": "https://www.ispor.org/heor-resources/good-practices/article/model-parameter-estimation-and-uncertainty-analysis",
+          "preferred_source_id": "E228"
         }
       ],
       "themes": [
@@ -734,7 +777,8 @@
       "sources": [
         {
           "id": "E265",
-          "locator": "https://doi.org/10.1016/j.healthpol.2026.105715"
+          "locator": "https://doi.org/10.1016/j.healthpol.2026.105715",
+          "preferred_source_id": "E265"
         }
       ],
       "themes": [
@@ -760,7 +804,8 @@
       "sources": [
         {
           "id": "E266",
-          "locator": "https://doi.org/10.1016/j.jval.2026.01.014"
+          "locator": "https://doi.org/10.1016/j.jval.2026.01.014",
+          "preferred_source_id": "E266"
         }
       ],
       "themes": [
@@ -787,7 +832,8 @@
       "sources": [
         {
           "id": "E268",
-          "locator": "https://doi.org/10.1016/j.jval.2024.05.006"
+          "locator": "https://doi.org/10.1016/j.jval.2024.05.006",
+          "preferred_source_id": "E268"
         }
       ],
       "themes": [
@@ -811,7 +857,8 @@
       "sources": [
         {
           "id": "E269",
-          "locator": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development"
+          "locator": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development",
+          "preferred_source_id": "E269"
         }
       ],
       "themes": [
@@ -835,7 +882,8 @@
       "sources": [
         {
           "id": "E270",
-          "locator": "https://doi.org/10.1056/NEJMsa1212321"
+          "locator": "https://doi.org/10.1056/NEJMsa1212321",
+          "preferred_source_id": "E270"
         }
       ],
       "themes": [
@@ -859,11 +907,13 @@
       "sources": [
         {
           "id": "E272",
-          "locator": "https://www.who.int/publications/i/item/WHO-UCH-HGF-PolicyBrief-19.6"
+          "locator": "https://www.who.int/publications/i/item/WHO-UCH-HGF-PolicyBrief-19.6",
+          "preferred_source_id": "E272"
         },
         {
           "id": "E273",
-          "locator": "https://eurohealthobservatory.who.int/themes/health-system-functions/financing-and-payment/payment-mechanisms"
+          "locator": "https://eurohealthobservatory.who.int/themes/health-system-functions/financing-and-payment/payment-mechanisms",
+          "preferred_source_id": "E273"
         }
       ],
       "themes": [
@@ -887,7 +937,8 @@
       "sources": [
         {
           "id": "E118",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html",
+          "preferred_source_id": "E118"
         }
       ],
       "themes": [
@@ -911,7 +962,8 @@
       "sources": [
         {
           "id": "E219",
-          "locator": "https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/"
+          "locator": "https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/",
+          "preferred_source_id": "E219"
         }
       ],
       "themes": [
@@ -935,7 +987,8 @@
       "sources": [
         {
           "id": "E301",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/public-expenditure-projections-for-health-and-long-term-care_1867f208.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/public-expenditure-projections-for-health-and-long-term-care_1867f208.html",
+          "preferred_source_id": "E301"
         }
       ],
       "themes": [
@@ -959,7 +1012,8 @@
       "sources": [
         {
           "id": "E336",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42579955/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42579955/",
+          "preferred_source_id": "E336"
         }
       ],
       "themes": [
@@ -983,7 +1037,8 @@
       "sources": [
         {
           "id": "E341",
-          "locator": "https://doi.org/10.2196/85580"
+          "locator": "https://doi.org/10.2196/85580",
+          "preferred_source_id": "E341"
         }
       ],
       "themes": [
@@ -1007,7 +1062,8 @@
       "sources": [
         {
           "id": "E342",
-          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244276/"
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244276/",
+          "preferred_source_id": "E342"
         }
       ],
       "themes": [
@@ -1031,7 +1087,8 @@
       "sources": [
         {
           "id": "E343",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42734144/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42734144/",
+          "preferred_source_id": "E343"
         }
       ],
       "themes": [
@@ -1055,7 +1112,8 @@
       "sources": [
         {
           "id": "E344",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41632136/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41632136/",
+          "preferred_source_id": "E344"
         }
       ],
       "themes": [
@@ -1079,7 +1137,8 @@
       "sources": [
         {
           "id": "E346",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41729180/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41729180/",
+          "preferred_source_id": "E346"
         }
       ],
       "themes": [

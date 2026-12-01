@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "notice": "Editorial identity reconciliation based on exact primary locators and matching registered identities. Stable legacy source IDs remain valid. Does not establish independent trials, duplicate study families across different URLs, claim support, or scientific appraisal.",
+  "groups": [
+    {
+      "canonical": "E005",
+      "aliases": [
+        "E207"
+      ],
+      "reason": "Same WHO Europe announcement, date, title and exact primary locator; preserve the later access note."
+    },
+    {
+      "canonical": "E099",
+      "aliases": [
+        "E288"
+      ],
+      "reason": "Same FDA August 2025 final PCCP guidance, exact primary locator and title; preserve both extraction histories."
+    },
+    {
+      "canonical": "E119",
+      "aliases": [
+        "E230"
+      ],
+      "reason": "Same OECD 2024 long-term projections chapter, exact primary locator; preserve distinct extraction notes."
+    },
+    {
+      "canonical": "E120",
+      "aliases": [
+        "E225"
+      ],
+      "reason": "Same OECD/European Commission 2026 executive summary and primary locator; preserve both extraction notes."
+    },
+    {
+      "canonical": "E128",
+      "aliases": [
+        "E308"
+      ],
+      "reason": "Same learning-health-system systematic review DOI and title; preserve both notes and limited-access status."
+    },
+    {
+      "canonical": "E171",
+      "aliases": [
+        "E277"
+      ],
+      "reason": "Same WHO integrated people-centred care topic page; preserve both notes."
+    },
+    {
+      "canonical": "E206",
+      "aliases": [
+        "E291"
+      ],
+      "reason": "Same OECD/European Commission digital implementation gap chapter, exact primary locator; preserve chapter-specific extraction notes."
+    }
+  ]
+}

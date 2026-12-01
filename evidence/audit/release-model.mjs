@@ -24,14 +24,35 @@ export function compile(input){
  for(const [k,v] of [["sources",s],["theme_ids",themeIds],["recommendations",recIds]])assert(JSON.stringify(uniq(list(a[k])))===JSON.stringify(uniq(v)),`${id}: stale assignment ${k}`);
  queue.push({claim:id,package:a.package,priority:a.priority,sources:s,theme_ids:themeIds,recommendations:recIds,status:a.status,scope:a.scope});}
  const sourceImpact=ids("source").map(source=>{const affected=impact(source);return {source,claims:affected.filter(x=>x.kind==="claim").length,recommendations:affected.filter(x=>x.kind==="recommendation").length,themes:affected.filter(x=>x.kind==="theme").length,affected_ids:affected.map(x=>x.id)};});
- const inventory={nodes:nodes.size,edges:[...edges.values()].reduce((a,d)=>a+d.length,0),sources:ids("source").length,claims:ids("claim").length,recommendations:ids("recommendation").length,themes:ids("theme").length,sources_without_registered_dependents:ids("source").filter(x=>!reverse.get(x).length).length,claims_without_registered_downstream:ids("claim").filter(x=>!reverse.get(x).length).length};
+ const identityGroups=[],aliasMembership=new Map(),sourceById=new Map(sourceList.map(s=>[s.id,s]));
+ for(const group of list(input.sourceAliases?.groups)){
+  const members=[group.canonical,...list(group.aliases)];
+  const valid=typeof group.reason==="string"&&group.reason.trim().length>0&&Array.isArray(group.aliases)&&group.aliases.length>0&&new Set(members).size===members.length&&members.every(id=>sourceById.has(id));
+  assert(valid,`invalid source alias group: ${group.canonical}`);
+  if(!valid)continue;
+  const locator=sourceById.get(group.canonical).locator;
+  const same=!!locator&&members.every(id=>sourceById.get(id).locator===locator);
+  assert(same,`source alias locator mismatch: ${group.canonical}`);
+  const disjoint=members.every(id=>!aliasMembership.has(id));
+  assert(disjoint,`overlapping source alias group: ${group.canonical}`);
+  if(!same||!disjoint)continue;
+  for(const id of members)aliasMembership.set(id,group.canonical);
+  identityGroups.push({canonical:group.canonical,source_ids:members.slice().sort(),locator,reason:group.reason});
+ }
+ const identityImpact=identityGroups.map(g=>{
+  const affected=new Set(g.source_ids.flatMap(id=>impact(id).map(x=>x.id)));
+  const affected_ids=[...affected].sort();
+  return {...g,claims:affected_ids.filter(id=>nodes.get(id).kind==="claim").length,recommendations:affected_ids.filter(id=>nodes.get(id).kind==="recommendation").length,themes:affected_ids.filter(id=>nodes.get(id).kind==="theme").length,affected_ids};
+ });
+ const inventory={nodes:nodes.size,edges:[...edges.values()].reduce((a,d)=>a+d.length,0),sources:ids("source").length,distinct_registered_primary_locators:locators.size,declared_source_alias_groups:identityGroups.length,declared_alias_source_records:identityGroups.reduce((s,g)=>s+g.source_ids.length-1,0),claims:ids("claim").length,recommendations:ids("recommendation").length,themes:ids("theme").length,sources_without_registered_dependents:ids("source").filter(x=>!reverse.get(x).length).length,claims_without_registered_downstream:ids("claim").filter(x=>!reverse.get(x).length).length};
  const duplicates=[...locators.entries()].filter(([,x])=>x.length>1).sort((a,b)=>a[0].localeCompare(b[0])).map(([locator,source_ids])=>({locator,source_ids}));
- for(const d of duplicates)warnings.push(`repeated locator: ${d.source_ids.join(", ")}`);
+ const unresolvedDuplicates=duplicates.filter(d=>!d.source_ids.every(id=>aliasMembership.has(id)&&aliasMembership.get(id)===aliasMembership.get(d.source_ids[0])));
+ for(const d of unresolvedDuplicates)warnings.push(`unreconciled repeated locator: ${d.source_ids.join(", ")}`);
  const unmapped=ids("claim").filter(x=>!reverse.get(x).some(y=>nodes.get(y).kind==="theme"));
  const count=rows=>Object.fromEntries([...new Set(rows)].sort().map(k=>[k,rows.filter(x=>x===k).length]));
- const audit={source_records:inventory.sources,claim_records:inventory.claims,recommendation_records:inventory.recommendations,theme_records:inventory.themes,claim_statuses:count(claims.map(c=>c.status)),claim_certainty:count(claims.map(c=>c.certainty)),duplicate_source_ids:[],duplicate_claim_ids:[],duplicate_recommendation_ids:[],duplicate_theme_ids:[],sources_without_primary_locator:sourceList.filter(s=>!s.locator).map(s=>s.id),duplicate_primary_locator_strings:duplicates,claims_missing_source_reference:claims.filter(c=>!list(c.sources).length).map(c=>c.id),unknown_claim_source_links:[],unknown_recommendation_source_links:[],unknown_recommendation_claim_links:[],unknown_theme_claim_links:[],claims_not_in_theme_registry:unmapped,review_assignment_records:queue.length,review_package_count:assignments.packages.length,unassigned_review_claims:ids("claim").filter(x=>!assignmentMap.has(x)),duplicate_review_claims:[],unknown_review_claims:[],review_assignment_status:"Proposed assignment; independent review pending"};
- const packets=assignments.packages.map(p=>({package:p.id,title:p.title,owners:p.owners,deliverable:p.deliverable,notice:"Proposed work; not independent review or a completed extraction.",claims:queue.filter(a=>a.package===p.id).map(a=>{const c=nodes.get(a.claim).record;return {claim:c.id,priority:a.priority,proposition:c.text,design:c.design,setting:c.setting??null,comparator:c.comparator??null,outcome:c.outcome??null,existing_locator:c.locator,existing_limitations:c.limitations,evidence_status:c.status,certainty:c.certainty,sources:a.sources.map(id=>({id,locator:nodes.get(id)?.record.locator??null})),themes:a.theme_ids,recommendations:a.recommendations,review_status:"pending"};})}));
- return {errors,warnings,audit,inventory,sourceImpact,packets,queue};
+ const audit={source_records:inventory.sources,claim_records:inventory.claims,recommendation_records:inventory.recommendations,theme_records:inventory.themes,claim_statuses:count(claims.map(c=>c.status)),claim_certainty:count(claims.map(c=>c.certainty)),duplicate_source_ids:[],duplicate_claim_ids:[],duplicate_recommendation_ids:[],duplicate_theme_ids:[],sources_without_primary_locator:sourceList.filter(s=>!s.locator).map(s=>s.id),duplicate_primary_locator_strings:duplicates,declared_source_alias_groups:identityGroups,unreconciled_primary_locator_groups:unresolvedDuplicates,claims_missing_source_reference:claims.filter(c=>!list(c.sources).length).map(c=>c.id),unknown_claim_source_links:[],unknown_recommendation_source_links:[],unknown_recommendation_claim_links:[],unknown_theme_claim_links:[],claims_not_in_theme_registry:unmapped,review_assignment_records:queue.length,review_package_count:assignments.packages.length,unassigned_review_claims:ids("claim").filter(x=>!assignmentMap.has(x)),duplicate_review_claims:[],unknown_review_claims:[],review_assignment_status:"Proposed assignment; independent review pending"};
+ const packets=assignments.packages.map(p=>({package:p.id,title:p.title,owners:p.owners,deliverable:p.deliverable,notice:"Proposed work; not independent review or a completed extraction.",claims:queue.filter(a=>a.package===p.id).map(a=>{const c=nodes.get(a.claim).record;return {claim:c.id,priority:a.priority,proposition:c.text,design:c.design,setting:c.setting??null,comparator:c.comparator??null,outcome:c.outcome??null,existing_locator:c.locator,existing_limitations:c.limitations,evidence_status:c.status,certainty:c.certainty,sources:a.sources.map(id=>({id,locator:nodes.get(id)?.record.locator??null,preferred_source_id:aliasMembership.get(id)??id})),themes:a.theme_ids,recommendations:a.recommendations,review_status:"pending"};})}));
+ return {errors,warnings,audit,inventory,sourceImpact,identityImpact,packets,queue};
 }
 
 export function outputs(r){
@@ -40,7 +61,7 @@ export function outputs(r){
  const a=r.audit,i=r.inventory;
  const files={
  "evidence/audit/snapshot-2026-11-30.json":json(a),
- "evidence/living/impact/snapshot-2026-11-30.json":json({notice:"Registered graph; no scientific appraisal. Generated from canonical registers.",inventory:i,source_impact:r.sourceImpact}),
+ "evidence/living/impact/snapshot-2026-11-30.json":json({notice:"Registered graph; no scientific appraisal. Generated from canonical registers.",inventory:i,source_impact:r.sourceImpact,declared_identity_group_impact:r.identityImpact}),
  "evidence/living/impact/SNAPSHOT.md":"# Current structural inventory — evidence release audit\n\nGenerated from canonical registries; not a count of clinical effects. Legacy snapshot filenames are retained for stable links.\n\n| Quantity | Count |\n|---|---:|\n"+Object.entries(i).map(([k,v])=>`| ${k.replaceAll("_"," ")} | ${v} |`).join("\n")+"\n\n[Machine-readable inventory](snapshot-2026-11-30.json). Unmapped records require editorial investigation; independent appraisal remains pending.\n",
  "evidence/audit/REVIEW_ASSIGNMENTS.md":"# Complete claim-to-review assignment\n\nGenerated from the current canonical registers. Editorial triage only. "+a.claim_records+" claims assigned once each; "+a.claims_not_in_theme_registry.length+" have no chapter-theme link. Independent appraisal pending.\n\n| Package | Proposed reviewers | Claims |\n|---|---|---:|\n"+r.packets.map(p=>`| ${p.package}: ${md(p.title)} | ${md(p.owners)} | ${p.claims.length} |`).join("\n")+"\n\n| Claim | Package | Priority | Source IDs | Themes | Recommendations |\n|---|---|---|---|---|---|\n"+r.queue.map(q=>`| ${q.claim} | ${q.package} | ${q.priority} | ${q.sources.join(", ")} | ${q.theme_ids.join(", ")||"Not mapped"} | ${q.recommendations.join(", ")||"—"} |`).join("\n")+"\n\n[Review packets](packets/README.md). Assignment is not completed review.\n"
  };
@@ -70,6 +91,21 @@ export function verify(compile,outputs,input){
  ["duplicate package",x=>x.assignments.packages.push(x.assignments.packages[0])]
  ]){const x=clone(input);mutate(x);const r=compile(x);check(r.errors.length>0,name);let rejected=false;try{outputs(r)}catch{rejected=true;}check(rejected,name+" publication gate");}
  for(const s of a.sourceImpact){check(s.claims+s.recommendations+s.themes===s.affected_ids.length,"impact count "+s.source);check(new Set(s.affected_ids).size===s.affected_ids.length,"impact uniqueness "+s.source);}
+ for(const g of a.identityImpact){
+  check(g.claims+g.recommendations+g.themes===g.affected_ids.length,"alias impact count");
+  check(new Set(g.affected_ids).size===g.affected_ids.length,"alias impact uniqueness");
+  const expected=[...new Set(g.source_ids.flatMap(id=>a.sourceImpact.find(x=>x.source===id).affected_ids))].sort();
+  check(JSON.stringify(expected)===JSON.stringify(g.affected_ids),"alias impact union");
+ }
+ if(input.sourceAliases?.groups?.length){
+  for(const mutate of [
+   x=>x.sourceAliases.groups[0].aliases.push("E999999"),
+   x=>x.sourceAliases.groups[0].aliases.push(x.sourceAliases.groups[0].canonical),
+   x=>x.sourceAliases.groups.push(x.sourceAliases.groups[0]),
+   x=>x.sourceAliases.groups[0].aliases.push(x.sourceAliases.groups[1].canonical),
+   x=>x.sourceAliases.groups[0].reason=""
+  ]){const x=clone(input);mutate(x);check(compile(x).errors.length>0,"invalid alias group rejected");}
+ }
  const x=clone(input);x.claims[0].text+=" (synthetic mutation)";const next=outputs(compile(x)),before=outputs(a);check(Object.keys(next).some(k=>next[k]!==before[k]),"claim text changes packet");
  return n;
 }

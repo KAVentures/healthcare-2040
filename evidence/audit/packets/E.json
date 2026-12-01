@@ -20,11 +20,13 @@
       "sources": [
         {
           "id": "E004",
-          "locator": "https://doi.org/10.1787/a436e12d-en"
+          "locator": "https://doi.org/10.1787/a436e12d-en",
+          "preferred_source_id": "E004"
         },
         {
           "id": "E005",
-          "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care"
+          "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care",
+          "preferred_source_id": "E005"
         }
       ],
       "themes": [
@@ -48,11 +50,13 @@
       "sources": [
         {
           "id": "E169",
-          "locator": "https://www.who.int/publications/i/item/9789240017832"
+          "locator": "https://www.who.int/publications/i/item/9789240017832",
+          "preferred_source_id": "E169"
         },
         {
           "id": "E171",
-          "locator": "https://www.who.int/health-topics/integrated-people-centered-care"
+          "locator": "https://www.who.int/health-topics/integrated-people-centered-care",
+          "preferred_source_id": "E171"
         }
       ],
       "themes": [
@@ -76,7 +80,8 @@
       "sources": [
         {
           "id": "E242",
-          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4"
+          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4",
+          "preferred_source_id": "E242"
         }
       ],
       "themes": [
@@ -100,7 +105,8 @@
       "sources": [
         {
           "id": "E243",
-          "locator": "https://doi.org/10.1038/s41467-024-53081-z"
+          "locator": "https://doi.org/10.1038/s41467-024-53081-z",
+          "preferred_source_id": "E243"
         }
       ],
       "themes": [
@@ -124,7 +130,8 @@
       "sources": [
         {
           "id": "E245",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/43067846/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/43067846/",
+          "preferred_source_id": "E245"
         }
       ],
       "themes": [
@@ -148,7 +155,8 @@
       "sources": [
         {
           "id": "E260",
-          "locator": "https://arxiv.org/abs/2604.09937"
+          "locator": "https://arxiv.org/abs/2604.09937",
+          "preferred_source_id": "E260"
         }
       ],
       "themes": [
@@ -174,11 +182,13 @@
       "sources": [
         {
           "id": "E258",
-          "locator": "https://arxiv.org/abs/2605.02240"
+          "locator": "https://arxiv.org/abs/2605.02240",
+          "preferred_source_id": "E258"
         },
         {
           "id": "E259",
-          "locator": "https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do"
+          "locator": "https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do",
+          "preferred_source_id": "E259"
         }
       ],
       "themes": [
@@ -204,7 +214,8 @@
       "sources": [
         {
           "id": "E307",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42847473/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42847473/",
+          "preferred_source_id": "E307"
         }
       ],
       "themes": [
@@ -228,7 +239,8 @@
       "sources": [
         {
           "id": "E307",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42847473/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42847473/",
+          "preferred_source_id": "E307"
         }
       ],
       "themes": [
@@ -252,7 +264,8 @@
       "sources": [
         {
           "id": "E242",
-          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4"
+          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4",
+          "preferred_source_id": "E242"
         }
       ],
       "themes": [
@@ -276,7 +289,8 @@
       "sources": [
         {
           "id": "E308",
-          "locator": "https://doi.org/10.1186/s13012-025-01482-z"
+          "locator": "https://doi.org/10.1186/s13012-025-01482-z",
+          "preferred_source_id": "E128"
         }
       ],
       "themes": [
@@ -300,7 +314,8 @@
       "sources": [
         {
           "id": "E309",
-          "locator": "https://doi.org/10.1002/lrh2.70016"
+          "locator": "https://doi.org/10.1002/lrh2.70016",
+          "preferred_source_id": "E309"
         }
       ],
       "themes": [
@@ -324,7 +339,8 @@
       "sources": [
         {
           "id": "E310",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/38718835/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38718835/",
+          "preferred_source_id": "E310"
         }
       ],
       "themes": [
@@ -348,7 +364,8 @@
       "sources": [
         {
           "id": "E311",
-          "locator": "https://doi.org/10.1038/s41591-025-03743-2"
+          "locator": "https://doi.org/10.1038/s41591-025-03743-2",
+          "preferred_source_id": "E311"
         }
       ],
       "themes": [
@@ -372,7 +389,8 @@
       "sources": [
         {
           "id": "E312",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/43039361/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/43039361/",
+          "preferred_source_id": "E312"
         }
       ],
       "themes": [
@@ -396,7 +414,8 @@
       "sources": [
         {
           "id": "E313",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41882133/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41882133/",
+          "preferred_source_id": "E313"
         }
       ],
       "themes": [
@@ -420,7 +439,8 @@
       "sources": [
         {
           "id": "E314",
-          "locator": "https://doi.org/10.1136/bmj-2025-087179"
+          "locator": "https://doi.org/10.1136/bmj-2025-087179",
+          "preferred_source_id": "E314"
         }
       ],
       "themes": [
@@ -444,7 +464,8 @@
       "sources": [
         {
           "id": "E315",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41712213/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41712213/",
+          "preferred_source_id": "E315"
         }
       ],
       "themes": [
@@ -468,7 +489,8 @@
       "sources": [
         {
           "id": "E318",
-          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850785"
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850785",
+          "preferred_source_id": "E318"
         }
       ],
       "themes": [
@@ -492,7 +514,8 @@
       "sources": [
         {
           "id": "E333",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/35167689/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/35167689/",
+          "preferred_source_id": "E333"
         }
       ],
       "themes": [
@@ -516,7 +539,8 @@
       "sources": [
         {
           "id": "E360",
-          "locator": "https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html"
+          "locator": "https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html",
+          "preferred_source_id": "E360"
         }
       ],
       "themes": [
@@ -540,7 +564,8 @@
       "sources": [
         {
           "id": "E361",
-          "locator": "https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html"
+          "locator": "https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html",
+          "preferred_source_id": "E361"
         }
       ],
       "themes": [
@@ -564,7 +589,8 @@
       "sources": [
         {
           "id": "E364",
-          "locator": "https://www.medrxiv.org/content/10.1101/2025.10.30.25339155v1.full"
+          "locator": "https://www.medrxiv.org/content/10.1101/2025.10.30.25339155v1.full",
+          "preferred_source_id": "E364"
         }
       ],
       "themes": [
@@ -588,7 +614,8 @@
       "sources": [
         {
           "id": "E365",
-          "locator": "https://doi.org/10.1371/journal.pcbi.1008618"
+          "locator": "https://doi.org/10.1371/journal.pcbi.1008618",
+          "preferred_source_id": "E365"
         }
       ],
       "themes": [
@@ -612,11 +639,13 @@
       "sources": [
         {
           "id": "E366",
-          "locator": "https://doi.org/10.1126/science.1248506"
+          "locator": "https://doi.org/10.1126/science.1248506",
+          "preferred_source_id": "E366"
         },
         {
           "id": "E367",
-          "locator": "https://www.oecd.org/en/publications/health-in-the-21st-century_e3b23f8e-en/full-report/big-data-a-new-dawn-for-public-health_af68dc3a.html"
+          "locator": "https://www.oecd.org/en/publications/health-in-the-21st-century_e3b23f8e-en/full-report/big-data-a-new-dawn-for-public-health_af68dc3a.html",
+          "preferred_source_id": "E367"
         }
       ],
       "themes": [
@@ -640,11 +669,13 @@
       "sources": [
         {
           "id": "E375",
-          "locator": "https://doi.org/10.1093/ije/dyw098"
+          "locator": "https://doi.org/10.1093/ije/dyw098",
+          "preferred_source_id": "E375"
         },
         {
           "id": "E376",
-          "locator": "https://doi.org/10.1093/ije/dyy135"
+          "locator": "https://doi.org/10.1093/ije/dyy135",
+          "preferred_source_id": "E376"
         }
       ],
       "themes": [

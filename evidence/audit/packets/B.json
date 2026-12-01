@@ -20,7 +20,8 @@
       "sources": [
         {
           "id": "E006",
-          "locator": "https://doi.org/10.1038/s41591-026-04503-6"
+          "locator": "https://doi.org/10.1038/s41591-026-04503-6",
+          "preferred_source_id": "E006"
         }
       ],
       "themes": [
@@ -46,7 +47,8 @@
       "sources": [
         {
           "id": "E026",
-          "locator": "https://doi.org/10.1016/S0140-6736(25)02464-X"
+          "locator": "https://doi.org/10.1016/S0140-6736(25)02464-X",
+          "preferred_source_id": "E026"
         }
       ],
       "themes": [
@@ -70,7 +72,8 @@
       "sources": [
         {
           "id": "E107",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/38212308/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38212308/",
+          "preferred_source_id": "E107"
         }
       ],
       "themes": [
@@ -96,10 +99,13 @@
       "sources": [
         {
           "id": "E125",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html",
+          "preferred_source_id": "E125"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T19"
+      ],
       "recommendations": [
         "R005"
       ],
@@ -120,11 +126,13 @@
       "sources": [
         {
           "id": "E121",
-          "locator": "https://www.who.int/publications/i/item/9789240117808/"
+          "locator": "https://www.who.int/publications/i/item/9789240117808/",
+          "preferred_source_id": "E121"
         },
         {
           "id": "E155",
-          "locator": "https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025"
+          "locator": "https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025",
+          "preferred_source_id": "E155"
         }
       ],
       "themes": [
@@ -151,11 +159,13 @@
       "sources": [
         {
           "id": "E121",
-          "locator": "https://www.who.int/publications/i/item/9789240117808/"
+          "locator": "https://www.who.int/publications/i/item/9789240117808/",
+          "preferred_source_id": "E121"
         },
         {
           "id": "E155",
-          "locator": "https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025"
+          "locator": "https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025",
+          "preferred_source_id": "E155"
         }
       ],
       "themes": [
@@ -182,7 +192,8 @@
       "sources": [
         {
           "id": "E156",
-          "locator": "https://doi.org/10.1126/science.aax2342"
+          "locator": "https://doi.org/10.1126/science.aax2342",
+          "preferred_source_id": "E156"
         }
       ],
       "themes": [
@@ -206,7 +217,8 @@
       "sources": [
         {
           "id": "E158",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41662579/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41662579/",
+          "preferred_source_id": "E158"
         }
       ],
       "themes": [
@@ -230,11 +242,13 @@
       "sources": [
         {
           "id": "E162",
-          "locator": "https://doi.org/10.1177/0272989X15583266"
+          "locator": "https://doi.org/10.1177/0272989X15583266",
+          "preferred_source_id": "E162"
         },
         {
           "id": "E163",
-          "locator": "https://doi.org/10.1002/hec.3058"
+          "locator": "https://doi.org/10.1002/hec.3058",
+          "preferred_source_id": "E163"
         }
       ],
       "themes": [
@@ -258,7 +272,8 @@
       "sources": [
         {
           "id": "E189",
-          "locator": "https://doi.org/10.1056/AIoa2400802"
+          "locator": "https://doi.org/10.1056/AIoa2400802",
+          "preferred_source_id": "E189"
         }
       ],
       "themes": [
@@ -282,10 +297,13 @@
       "sources": [
         {
           "id": "E204",
-          "locator": "https://www.jmir.org/2026/1/e101057/"
+          "locator": "https://www.jmir.org/2026/1/e101057/",
+          "preferred_source_id": "E204"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T18"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -304,7 +322,8 @@
       "sources": [
         {
           "id": "E234",
-          "locator": "https://doi.org/10.1038/s41591-026-04253-5"
+          "locator": "https://doi.org/10.1038/s41591-026-04253-5",
+          "preferred_source_id": "E234"
         }
       ],
       "themes": [
@@ -330,7 +349,8 @@
       "sources": [
         {
           "id": "E235",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41848489/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41848489/",
+          "preferred_source_id": "E235"
         }
       ],
       "themes": [
@@ -354,7 +374,8 @@
       "sources": [
         {
           "id": "E236",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/34469766/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/34469766/",
+          "preferred_source_id": "E236"
         }
       ],
       "themes": [
@@ -380,7 +401,8 @@
       "sources": [
         {
           "id": "E237",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/30153985/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/30153985/",
+          "preferred_source_id": "E237"
         }
       ],
       "themes": [
@@ -406,7 +428,8 @@
       "sources": [
         {
           "id": "E239",
-          "locator": "https://doi.org/10.1001/jama.2025.19563"
+          "locator": "https://doi.org/10.1001/jama.2025.19563",
+          "preferred_source_id": "E239"
         }
       ],
       "themes": [
@@ -430,11 +453,13 @@
       "sources": [
         {
           "id": "E239",
-          "locator": "https://doi.org/10.1001/jama.2025.19563"
+          "locator": "https://doi.org/10.1001/jama.2025.19563",
+          "preferred_source_id": "E239"
         },
         {
           "id": "E240",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42982853/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42982853/",
+          "preferred_source_id": "E240"
         }
       ],
       "themes": [
@@ -458,7 +483,8 @@
       "sources": [
         {
           "id": "E302",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40311647/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40311647/",
+          "preferred_source_id": "E302"
         }
       ],
       "themes": [
@@ -482,7 +508,8 @@
       "sources": [
         {
           "id": "E303",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/29499873/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/29499873/",
+          "preferred_source_id": "E303"
         }
       ],
       "themes": [
@@ -506,7 +533,8 @@
       "sources": [
         {
           "id": "E304",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42999997/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42999997/",
+          "preferred_source_id": "E304"
         }
       ],
       "themes": [
@@ -530,7 +558,8 @@
       "sources": [
         {
           "id": "E305",
-          "locator": "https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422"
+          "locator": "https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422",
+          "preferred_source_id": "E305"
         }
       ],
       "themes": [
@@ -554,7 +583,8 @@
       "sources": [
         {
           "id": "E305",
-          "locator": "https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422"
+          "locator": "https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422",
+          "preferred_source_id": "E305"
         }
       ],
       "themes": [
@@ -578,7 +608,8 @@
       "sources": [
         {
           "id": "E316",
-          "locator": "https://www.nature.com/articles/s41598-026-39051-z"
+          "locator": "https://www.nature.com/articles/s41598-026-39051-z",
+          "preferred_source_id": "E316"
         }
       ],
       "themes": [
@@ -602,7 +633,8 @@
       "sources": [
         {
           "id": "E317",
-          "locator": "https://doi.org/10.1097/ccm.0000000000006960"
+          "locator": "https://doi.org/10.1097/ccm.0000000000006960",
+          "preferred_source_id": "E317"
         }
       ],
       "themes": [
@@ -626,7 +658,8 @@
       "sources": [
         {
           "id": "E317",
-          "locator": "https://doi.org/10.1097/ccm.0000000000006960"
+          "locator": "https://doi.org/10.1097/ccm.0000000000006960",
+          "preferred_source_id": "E317"
         }
       ],
       "themes": [
@@ -650,7 +683,8 @@
       "sources": [
         {
           "id": "E319",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42932561/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42932561/",
+          "preferred_source_id": "E319"
         }
       ],
       "themes": [
@@ -674,7 +708,8 @@
       "sources": [
         {
           "id": "E320",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/35864252/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/35864252/",
+          "preferred_source_id": "E320"
         }
       ],
       "themes": [
@@ -698,7 +733,8 @@
       "sources": [
         {
           "id": "E321",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40216669/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40216669/",
+          "preferred_source_id": "E321"
         }
       ],
       "themes": [
@@ -722,7 +758,8 @@
       "sources": [
         {
           "id": "E322",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40423396/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40423396/",
+          "preferred_source_id": "E322"
         }
       ],
       "themes": [
@@ -746,7 +783,8 @@
       "sources": [
         {
           "id": "E323",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41520774/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41520774/",
+          "preferred_source_id": "E323"
         }
       ],
       "themes": [
@@ -770,7 +808,8 @@
       "sources": [
         {
           "id": "E323",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41520774/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41520774/",
+          "preferred_source_id": "E323"
         }
       ],
       "themes": [
@@ -794,7 +833,8 @@
       "sources": [
         {
           "id": "E324",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42065885/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42065885/",
+          "preferred_source_id": "E324"
         }
       ],
       "themes": [
@@ -818,7 +858,8 @@
       "sources": [
         {
           "id": "E327",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/37842171/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/37842171/",
+          "preferred_source_id": "E327"
         }
       ],
       "themes": [
@@ -842,7 +883,8 @@
       "sources": [
         {
           "id": "E325",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42082849/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42082849/",
+          "preferred_source_id": "E325"
         }
       ],
       "themes": [
@@ -866,7 +908,8 @@
       "sources": [
         {
           "id": "E328",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/38032642/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38032642/",
+          "preferred_source_id": "E328"
         }
       ],
       "themes": [
@@ -890,7 +933,8 @@
       "sources": [
         {
           "id": "E329",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/38147502/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38147502/",
+          "preferred_source_id": "E329"
         }
       ],
       "themes": [
@@ -914,7 +958,8 @@
       "sources": [
         {
           "id": "E330",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/37126338/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/37126338/",
+          "preferred_source_id": "E330"
         }
       ],
       "themes": [
@@ -938,7 +983,8 @@
       "sources": [
         {
           "id": "E332",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41130716/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41130716/",
+          "preferred_source_id": "E332"
         }
       ],
       "themes": [
@@ -962,7 +1008,8 @@
       "sources": [
         {
           "id": "E335",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/33863800/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/33863800/",
+          "preferred_source_id": "E335"
         }
       ],
       "themes": [
@@ -986,7 +1033,8 @@
       "sources": [
         {
           "id": "E337",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/component-55.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/component-55.html",
+          "preferred_source_id": "E337"
         }
       ],
       "themes": [
@@ -1010,7 +1058,8 @@
       "sources": [
         {
           "id": "E339",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/27884848/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/27884848/",
+          "preferred_source_id": "E339"
         }
       ],
       "themes": [
@@ -1034,7 +1083,8 @@
       "sources": [
         {
           "id": "E348",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40888742/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40888742/",
+          "preferred_source_id": "E348"
         }
       ],
       "themes": [
@@ -1058,7 +1108,8 @@
       "sources": [
         {
           "id": "E349",
-          "locator": "https://doi.org/10.1016/j.langlo.2026.104096"
+          "locator": "https://doi.org/10.1016/j.langlo.2026.104096",
+          "preferred_source_id": "E349"
         }
       ],
       "themes": [
@@ -1082,7 +1133,8 @@
       "sources": [
         {
           "id": "E350",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/",
+          "preferred_source_id": "E350"
         }
       ],
       "themes": [
@@ -1106,7 +1158,8 @@
       "sources": [
         {
           "id": "E352",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/39715234/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/39715234/",
+          "preferred_source_id": "E352"
         }
       ],
       "themes": [
@@ -1130,7 +1183,8 @@
       "sources": [
         {
           "id": "E353",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41746877/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41746877/",
+          "preferred_source_id": "E353"
         }
       ],
       "themes": [
@@ -1154,7 +1208,8 @@
       "sources": [
         {
           "id": "E354",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/23076925/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/23076925/",
+          "preferred_source_id": "E354"
         }
       ],
       "themes": [
@@ -1178,7 +1233,8 @@
       "sources": [
         {
           "id": "E355",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/33471111/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/33471111/",
+          "preferred_source_id": "E355"
         }
       ],
       "themes": [
@@ -1202,7 +1258,8 @@
       "sources": [
         {
           "id": "E356",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42169099/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42169099/",
+          "preferred_source_id": "E356"
         }
       ],
       "themes": [
@@ -1226,7 +1283,8 @@
       "sources": [
         {
           "id": "E357",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41540194/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41540194/",
+          "preferred_source_id": "E357"
         }
       ],
       "themes": [
@@ -1250,7 +1308,8 @@
       "sources": [
         {
           "id": "E358",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/43067149/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/43067149/",
+          "preferred_source_id": "E358"
         }
       ],
       "themes": [
@@ -1274,7 +1333,8 @@
       "sources": [
         {
           "id": "E371",
-          "locator": "https://www.cdc.gov/wastewater/about-data/"
+          "locator": "https://www.cdc.gov/wastewater/about-data/",
+          "preferred_source_id": "E371"
         }
       ],
       "themes": [
@@ -1298,7 +1358,8 @@
       "sources": [
         {
           "id": "E373",
-          "locator": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+          "locator": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm",
+          "preferred_source_id": "E373"
         }
       ],
       "themes": [

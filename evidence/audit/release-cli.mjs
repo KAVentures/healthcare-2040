@@ -4,7 +4,7 @@ import {compile,outputs,verify} from "./release-model.mjs";
 const root=resolve(process.argv[3]||".");
 const read=p=>readFileSync(resolve(root,p),"utf8");
 const json=p=>JSON.parse(read(p));
-const input={sourceText:read("evidence/SOURCES.md"),claims:json("evidence/claims.json").claims,recommendations:json("evidence/living/recommendations.json").recommendations,themes:json("blueprint/editorial/chapter-registry.json").themes,assignments:json("evidence/audit/REVIEW_ASSIGNMENTS.json")};
+const input={sourceText:read("evidence/SOURCES.md"),claims:json("evidence/claims.json").claims,recommendations:json("evidence/living/recommendations.json").recommendations,themes:json("blueprint/editorial/chapter-registry.json").themes,assignments:json("evidence/audit/REVIEW_ASSIGNMENTS.json"),sourceAliases:json("evidence/audit/SOURCE_ALIASES.json")};
 const mode=process.argv[2]||"check";
 if(!["check","generate","verify"].includes(mode))throw Error("Expected check, generate or verify");
 const r=compile(input);

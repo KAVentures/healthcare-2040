@@ -1,6 +1,6 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 196 claims assigned once each; 24 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 196 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
@@ -26,36 +26,36 @@ Generated from the current canonical registers. Editorial triage only. 196 claim
 | C012 | C | standard | E037 | T04 | — |
 | C013 | A | first-pass | E038 | T02 | R010 |
 | C014 | A | standard | E039 | T05 | — |
-| C015 | D | standard | E047 | Not mapped | — |
-| C016 | D | standard | E049, E050 | Not mapped | — |
-| C017 | D | standard | E052 | Not mapped | — |
-| C018 | D | standard | E054, E076 | Not mapped | — |
-| C019 | D | standard | E056 | Not mapped | — |
-| C020 | D | standard | E057 | Not mapped | — |
-| C021 | D | standard | E059 | Not mapped | — |
-| C022 | D | standard | E060 | Not mapped | — |
-| C023 | D | standard | E062 | Not mapped | — |
+| C015 | D | standard | E047 | T17 | — |
+| C016 | D | standard | E049, E050 | T17 | — |
+| C017 | D | standard | E052 | T17 | — |
+| C018 | D | standard | E054, E076 | T17 | — |
+| C019 | D | standard | E056 | T17 | — |
+| C020 | D | standard | E057 | T17 | — |
+| C021 | D | standard | E059 | T17 | — |
+| C022 | D | standard | E060 | T17 | — |
+| C023 | D | standard | E062 | T17 | — |
 | C024 | A | first-pass | E087 | T02 | R003 |
 | C025 | A | standard | E089 | T02 | — |
 | C026 | A | standard | E090 | T02 | — |
-| C027 | A | standard | E092 | Not mapped | — |
+| C027 | A | standard | E092 | T17 | — |
 | C028 | D | standard | E099 | T07 | — |
 | C029 | B | first-pass | E107 | T02 | R008 |
 | C030 | A | standard | E110 | T02 | — |
 | C031 | A | standard | E114 | T05 | — |
-| C032 | A | standard | E112 | Not mapped | — |
-| C033 | C | standard | E118 | Not mapped | — |
-| C034 | C | standard | E119 | Not mapped | — |
-| C035 | C | standard | E120 | Not mapped | — |
-| C036 | C | standard | E120 | Not mapped | — |
+| C032 | A | standard | E112 | T18 | — |
+| C033 | C | standard | E118 | T19 | — |
+| C034 | C | standard | E119 | T19 | — |
+| C035 | C | standard | E120 | T19 | — |
+| C036 | C | standard | E120 | T19 | — |
 | C037 | C | standard | E123 | T04 | R002, R011 |
-| C038 | B | standard | E125 | Not mapped | R005 |
+| C038 | B | standard | E125 | T19 | R005 |
 | C039 | C | standard | E128, E140 | T10 | — |
 | C040 | C | standard | E135 | T10 | — |
 | C041 | C | standard | E134 | T10 | — |
 | C042 | C | standard | E141, E142 | T04 | — |
 | C043 | C | standard | E143 | T04 | — |
-| C044 | C | standard | E150 | Not mapped | — |
+| C044 | C | standard | E150 | T19 | — |
 | C045 | C | standard | E147 | T04 | R006 |
 | C046 | B | standard | E121, E155 | T01, T08 | R012 |
 | C047 | B | standard | E121, E155 | T01, T08 | R012 |
@@ -68,18 +68,18 @@ Generated from the current canonical registers. Editorial triage only. 196 claim
 | C054 | C | standard | E178 | T06 | — |
 | C055 | C | standard | E183 | T06 | — |
 | C056 | C | standard | E184 | T06 | — |
-| C057 | A | first-pass | E186 | Not mapped | — |
-| C058 | A | standard | E187 | Not mapped | — |
+| C057 | A | first-pass | E186 | T18 | — |
+| C058 | A | standard | E187 | T18 | — |
 | C059 | A | standard | E191 | T02 | — |
 | C060 | B | standard | E189 | T02 | — |
-| C061 | A | standard | E193 | Not mapped | — |
-| C062 | A | standard | E199 | Not mapped | — |
+| C061 | A | standard | E193 | T18 | — |
+| C062 | A | standard | E199 | T18 | — |
 | C063 | A | standard | E196 | T02 | — |
-| C064 | B | standard | E204 | Not mapped | — |
+| C064 | B | standard | E204 | T18 | — |
 | C065 | D | standard | E207, E208 | T07 | — |
 | C066 | D | standard | E206 | T07 | — |
-| C067 | D | standard | E206 | Not mapped | — |
-| C068 | D | standard | E210 | Not mapped | — |
+| C067 | D | standard | E206 | T17 | — |
+| C068 | D | standard | E210 | T17 | — |
 | C069 | A | first-pass | E001, E214, E215 | T02 | — |
 | C070 | C | standard | E216 | T08 | R006 |
 | C071 | C | standard | E217 | T08 | R006 |

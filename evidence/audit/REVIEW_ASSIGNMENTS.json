@@ -244,7 +244,9 @@
       "sources": [
         "E047"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -257,7 +259,9 @@
         "E049",
         "E050"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -269,7 +273,9 @@
       "sources": [
         "E052"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -282,7 +288,9 @@
         "E054",
         "E076"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -294,7 +302,9 @@
       "sources": [
         "E056"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -306,7 +316,9 @@
       "sources": [
         "E057"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -318,7 +330,9 @@
       "sources": [
         "E059"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -330,7 +344,9 @@
       "sources": [
         "E060"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -342,7 +358,9 @@
       "sources": [
         "E062"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -398,7 +416,9 @@
       "sources": [
         "E092"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -468,7 +488,9 @@
       "sources": [
         "E112"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T18"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -480,7 +502,9 @@
       "sources": [
         "E118"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T19"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -492,7 +516,9 @@
       "sources": [
         "E119"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T19"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -504,7 +530,9 @@
       "sources": [
         "E120"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T19"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -516,7 +544,9 @@
       "sources": [
         "E120"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T19"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -545,7 +575,9 @@
       "sources": [
         "E125"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T19"
+      ],
       "recommendations": [
         "R005"
       ],
@@ -631,7 +663,9 @@
       "sources": [
         "E150"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T19"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -823,7 +857,9 @@
       "sources": [
         "E186"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T18"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -835,7 +871,9 @@
       "sources": [
         "E187"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T18"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -875,7 +913,9 @@
       "sources": [
         "E193"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T18"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -887,7 +927,9 @@
       "sources": [
         "E199"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T18"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -913,7 +955,9 @@
       "sources": [
         "E204"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T18"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -954,7 +998,9 @@
       "sources": [
         "E206"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
@@ -966,7 +1012,9 @@
       "sources": [
         "E210"
       ],
-      "theme_ids": [],
+      "theme_ids": [
+        "T17"
+      ],
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."

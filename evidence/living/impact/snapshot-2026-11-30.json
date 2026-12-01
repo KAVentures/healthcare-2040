@@ -1,14 +1,17 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 656,
-    "edges": 482,
+    "nodes": 659,
+    "edges": 506,
     "sources": 432,
+    "distinct_registered_primary_locators": 425,
+    "declared_source_alias_groups": 7,
+    "declared_alias_source_records": 7,
     "claims": 196,
     "recommendations": 12,
-    "themes": 16,
+    "themes": 19,
     "sources_without_registered_dependents": 219,
-    "claims_without_registered_downstream": 23
+    "claims_without_registered_downstream": 0
   },
   "source_impact": [
     {
@@ -388,10 +391,11 @@
       "source": "E047",
       "claims": 1,
       "recommendations": 1,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
         "C015",
-        "R001"
+        "R001",
+        "T17"
       ]
     },
     {
@@ -405,18 +409,20 @@
       "source": "E049",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C016"
+        "C016",
+        "T17"
       ]
     },
     {
       "source": "E050",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C016"
+        "C016",
+        "T17"
       ]
     },
     {
@@ -430,9 +436,10 @@
       "source": "E052",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C017"
+        "C017",
+        "T17"
       ]
     },
     {
@@ -446,9 +453,10 @@
       "source": "E054",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C018"
+        "C018",
+        "T17"
       ]
     },
     {
@@ -462,18 +470,20 @@
       "source": "E056",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C019"
+        "C019",
+        "T17"
       ]
     },
     {
       "source": "E057",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C020"
+        "C020",
+        "T17"
       ]
     },
     {
@@ -487,18 +497,20 @@
       "source": "E059",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C021"
+        "C021",
+        "T17"
       ]
     },
     {
       "source": "E060",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C022"
+        "C022",
+        "T17"
       ]
     },
     {
@@ -512,9 +524,10 @@
       "source": "E062",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C023"
+        "C023",
+        "T17"
       ]
     },
     {
@@ -621,9 +634,10 @@
       "source": "E076",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C018"
+        "C018",
+        "T17"
       ]
     },
     {
@@ -745,9 +759,10 @@
       "source": "E092",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C027"
+        "C027",
+        "T17"
       ]
     },
     {
@@ -901,9 +916,10 @@
       "source": "E112",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C032"
+        "C032",
+        "T18"
       ]
     },
     {
@@ -948,30 +964,33 @@
       "source": "E118",
       "claims": 2,
       "recommendations": 0,
-      "themes": 1,
+      "themes": 2,
       "affected_ids": [
         "C033",
         "C125",
-        "T04"
+        "T04",
+        "T19"
       ]
     },
     {
       "source": "E119",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C034"
+        "C034",
+        "T19"
       ]
     },
     {
       "source": "E120",
       "claims": 2,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
         "C035",
-        "C036"
+        "C036",
+        "T19"
       ]
     },
     {
@@ -1020,10 +1039,11 @@
       "source": "E125",
       "claims": 1,
       "recommendations": 1,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
         "C038",
-        "R005"
+        "R005",
+        "T19"
       ]
     },
     {
@@ -1235,9 +1255,10 @@
       "source": "E150",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C044"
+        "C044",
+        "T19"
       ]
     },
     {
@@ -1528,18 +1549,20 @@
       "source": "E186",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C057"
+        "C057",
+        "T18"
       ]
     },
     {
       "source": "E187",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C058"
+        "C058",
+        "T18"
       ]
     },
     {
@@ -1587,9 +1610,10 @@
       "source": "E193",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C061"
+        "C061",
+        "T18"
       ]
     },
     {
@@ -1634,9 +1658,10 @@
       "source": "E199",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C062"
+        "C062",
+        "T18"
       ]
     },
     {
@@ -1671,9 +1696,10 @@
       "source": "E204",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C064"
+        "C064",
+        "T18"
       ]
     },
     {
@@ -1687,13 +1713,14 @@
       "source": "E206",
       "claims": 3,
       "recommendations": 0,
-      "themes": 2,
+      "themes": 3,
       "affected_ids": [
         "C066",
         "C067",
         "C167",
         "T07",
-        "T12"
+        "T12",
+        "T17"
       ]
     },
     {
@@ -1727,9 +1754,10 @@
       "source": "E210",
       "claims": 1,
       "recommendations": 0,
-      "themes": 0,
+      "themes": 1,
       "affected_ids": [
-        "C068"
+        "C068",
+        "T17"
       ]
     },
     {
@@ -3705,6 +3733,145 @@
       "recommendations": 0,
       "themes": 0,
       "affected_ids": []
+    }
+  ],
+  "declared_identity_group_impact": [
+    {
+      "canonical": "E005",
+      "source_ids": [
+        "E005",
+        "E207"
+      ],
+      "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care",
+      "reason": "Same WHO Europe announcement, date, title and exact primary locator; preserve the later access note.",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 2,
+      "affected_ids": [
+        "C004",
+        "C065",
+        "T07",
+        "T09"
+      ]
+    },
+    {
+      "canonical": "E099",
+      "source_ids": [
+        "E099",
+        "E288"
+      ],
+      "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
+      "reason": "Same FDA August 2025 final PCCP guidance, exact primary locator and title; preserve both extraction histories.",
+      "claims": 2,
+      "recommendations": 1,
+      "themes": 2,
+      "affected_ids": [
+        "C028",
+        "C112",
+        "R009",
+        "T05",
+        "T07"
+      ]
+    },
+    {
+      "canonical": "E119",
+      "source_ids": [
+        "E119",
+        "E230"
+      ],
+      "locator": "https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html",
+      "reason": "Same OECD 2024 long-term projections chapter, exact primary locator; preserve distinct extraction notes.",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 2,
+      "affected_ids": [
+        "C034",
+        "C079",
+        "T09",
+        "T19"
+      ]
+    },
+    {
+      "canonical": "E120",
+      "source_ids": [
+        "E120",
+        "E225"
+      ],
+      "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html",
+      "reason": "Same OECD/European Commission 2026 executive summary and primary locator; preserve both extraction notes.",
+      "claims": 3,
+      "recommendations": 1,
+      "themes": 2,
+      "affected_ids": [
+        "C035",
+        "C036",
+        "C077",
+        "R011",
+        "T09",
+        "T19"
+      ]
+    },
+    {
+      "canonical": "E128",
+      "source_ids": [
+        "E128",
+        "E308"
+      ],
+      "locator": "https://doi.org/10.1186/s13012-025-01482-z",
+      "reason": "Same learning-health-system systematic review DOI and title; preserve both notes and limited-access status.",
+      "claims": 2,
+      "recommendations": 2,
+      "themes": 1,
+      "affected_ids": [
+        "C039",
+        "C137",
+        "R001",
+        "R004",
+        "T10"
+      ]
+    },
+    {
+      "canonical": "E171",
+      "source_ids": [
+        "E171",
+        "E277"
+      ],
+      "locator": "https://www.who.int/health-topics/integrated-people-centered-care",
+      "reason": "Same WHO integrated people-centred care topic page; preserve both notes.",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C051",
+        "C105",
+        "T06"
+      ]
+    },
+    {
+      "canonical": "E206",
+      "source_ids": [
+        "E206",
+        "E291"
+      ],
+      "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+      "reason": "Same OECD/European Commission digital implementation gap chapter, exact primary locator; preserve chapter-specific extraction notes.",
+      "claims": 5,
+      "recommendations": 4,
+      "themes": 3,
+      "affected_ids": [
+        "C066",
+        "C067",
+        "C114",
+        "C115",
+        "C167",
+        "R007",
+        "R009",
+        "R011",
+        "R012",
+        "T07",
+        "T12",
+        "T17"
+      ]
     }
   ]
 }

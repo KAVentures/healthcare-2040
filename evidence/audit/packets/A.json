@@ -20,7 +20,8 @@
       "sources": [
         {
           "id": "E001",
-          "locator": "https://doi.org/10.1038/s41591-026-04431-5"
+          "locator": "https://doi.org/10.1038/s41591-026-04431-5",
+          "preferred_source_id": "E001"
         }
       ],
       "themes": [
@@ -46,7 +47,8 @@
       "sources": [
         {
           "id": "E002",
-          "locator": "https://doi.org/10.1038/s41746-026-02545-1"
+          "locator": "https://doi.org/10.1038/s41746-026-02545-1",
+          "preferred_source_id": "E002"
         }
       ],
       "themes": [
@@ -70,7 +72,8 @@
       "sources": [
         {
           "id": "E028",
-          "locator": "https://doi.org/10.1038/s41746-026-03084-5"
+          "locator": "https://doi.org/10.1038/s41746-026-03084-5",
+          "preferred_source_id": "E028"
         }
       ],
       "themes": [
@@ -94,7 +97,8 @@
       "sources": [
         {
           "id": "E027",
-          "locator": "https://doi.org/10.1038/s41591-026-04501-8"
+          "locator": "https://doi.org/10.1038/s41591-026-04501-8",
+          "preferred_source_id": "E027"
         }
       ],
       "themes": [
@@ -118,7 +122,8 @@
       "sources": [
         {
           "id": "E038",
-          "locator": "https://doi.org/10.1001/jamanetworkopen.2024.40969"
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2024.40969",
+          "preferred_source_id": "E038"
         }
       ],
       "themes": [
@@ -144,7 +149,8 @@
       "sources": [
         {
           "id": "E039",
-          "locator": "https://doi.org/10.1056/AIoa2501001"
+          "locator": "https://doi.org/10.1056/AIoa2501001",
+          "preferred_source_id": "E039"
         }
       ],
       "themes": [
@@ -168,7 +174,8 @@
       "sources": [
         {
           "id": "E087",
-          "locator": "https://doi.org/10.1038/s41746-018-0040-6"
+          "locator": "https://doi.org/10.1038/s41746-018-0040-6",
+          "preferred_source_id": "E087"
         }
       ],
       "themes": [
@@ -194,7 +201,8 @@
       "sources": [
         {
           "id": "E089",
-          "locator": "https://doi.org/10.1038/s44360-025-00007-8"
+          "locator": "https://doi.org/10.1038/s44360-025-00007-8",
+          "preferred_source_id": "E089"
         }
       ],
       "themes": [
@@ -218,7 +226,8 @@
       "sources": [
         {
           "id": "E090",
-          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/"
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/",
+          "preferred_source_id": "E090"
         }
       ],
       "themes": [
@@ -242,10 +251,13 @@
       "sources": [
         {
           "id": "E092",
-          "locator": "https://doi.org/10.1038/s41551-026-01719-2"
+          "locator": "https://doi.org/10.1038/s41551-026-01719-2",
+          "preferred_source_id": "E092"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -264,7 +276,8 @@
       "sources": [
         {
           "id": "E110",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41417282/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41417282/",
+          "preferred_source_id": "E110"
         }
       ],
       "themes": [
@@ -288,7 +301,8 @@
       "sources": [
         {
           "id": "E114",
-          "locator": "https://doi.org/10.1038/s41746-025-01586-2"
+          "locator": "https://doi.org/10.1038/s41746-025-01586-2",
+          "preferred_source_id": "E114"
         }
       ],
       "themes": [
@@ -312,10 +326,13 @@
       "sources": [
         {
           "id": "E112",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/40914178/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40914178/",
+          "preferred_source_id": "E112"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T18"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -334,10 +351,13 @@
       "sources": [
         {
           "id": "E186",
-          "locator": "https://doi.org/10.1038/s41591-026-04277-x"
+          "locator": "https://doi.org/10.1038/s41591-026-04277-x",
+          "preferred_source_id": "E186"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T18"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -356,10 +376,13 @@
       "sources": [
         {
           "id": "E187",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/38684860/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38684860/",
+          "preferred_source_id": "E187"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T18"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -378,7 +401,8 @@
       "sources": [
         {
           "id": "E191",
-          "locator": "https://doi.org/10.1001/jama.2024.10770"
+          "locator": "https://doi.org/10.1001/jama.2024.10770",
+          "preferred_source_id": "E191"
         }
       ],
       "themes": [
@@ -402,10 +426,13 @@
       "sources": [
         {
           "id": "E193",
-          "locator": "https://doi.org/10.1038/s41746-026-02592-8"
+          "locator": "https://doi.org/10.1038/s41746-026-02592-8",
+          "preferred_source_id": "E193"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T18"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -424,10 +451,13 @@
       "sources": [
         {
           "id": "E199",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42048766/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42048766/",
+          "preferred_source_id": "E199"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T18"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -446,7 +476,8 @@
       "sources": [
         {
           "id": "E196",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41470188/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41470188/",
+          "preferred_source_id": "E196"
         }
       ],
       "themes": [
@@ -470,15 +501,18 @@
       "sources": [
         {
           "id": "E001",
-          "locator": "https://doi.org/10.1038/s41591-026-04431-5"
+          "locator": "https://doi.org/10.1038/s41591-026-04431-5",
+          "preferred_source_id": "E001"
         },
         {
           "id": "E214",
-          "locator": "https://doi.org/10.1038/s41591-026-04638-6"
+          "locator": "https://doi.org/10.1038/s41591-026-04638-6",
+          "preferred_source_id": "E214"
         },
         {
           "id": "E215",
-          "locator": "https://doi.org/10.1038/s41591-026-04637-7"
+          "locator": "https://doi.org/10.1038/s41591-026-04637-7",
+          "preferred_source_id": "E215"
         }
       ],
       "themes": [
@@ -502,7 +536,8 @@
       "sources": [
         {
           "id": "E248",
-          "locator": "https://doi.org/10.1126/science.aeh7930"
+          "locator": "https://doi.org/10.1126/science.aeh7930",
+          "preferred_source_id": "E248"
         }
       ],
       "themes": [
@@ -529,7 +564,8 @@
       "sources": [
         {
           "id": "E250",
-          "locator": "https://doi.org/10.1038/s41586-026-10675-5"
+          "locator": "https://doi.org/10.1038/s41586-026-10675-5",
+          "preferred_source_id": "E250"
         }
       ],
       "themes": [
@@ -553,7 +589,8 @@
       "sources": [
         {
           "id": "E252",
-          "locator": "https://doi.org/10.1038/s41586-026-10764-5"
+          "locator": "https://doi.org/10.1038/s41586-026-10764-5",
+          "preferred_source_id": "E252"
         }
       ],
       "themes": [
@@ -577,7 +614,8 @@
       "sources": [
         {
           "id": "E253",
-          "locator": "https://doi.org/10.1038/s41591-026-04371-0"
+          "locator": "https://doi.org/10.1038/s41591-026-04371-0",
+          "preferred_source_id": "E253"
         }
       ],
       "themes": [
@@ -601,7 +639,8 @@
       "sources": [
         {
           "id": "E254",
-          "locator": "https://doi.org/10.1038/s41746-026-02443-6"
+          "locator": "https://doi.org/10.1038/s41746-026-02443-6",
+          "preferred_source_id": "E254"
         }
       ],
       "themes": [
@@ -625,7 +664,8 @@
       "sources": [
         {
           "id": "E255",
-          "locator": "https://doi.org/10.1038/s41746-026-02674-7"
+          "locator": "https://doi.org/10.1038/s41746-026-02674-7",
+          "preferred_source_id": "E255"
         }
       ],
       "themes": [
@@ -649,7 +689,8 @@
       "sources": [
         {
           "id": "E282",
-          "locator": "https://doi.org/10.1038/s41746-026-03455-y"
+          "locator": "https://doi.org/10.1038/s41746-026-03455-y",
+          "preferred_source_id": "E282"
         }
       ],
       "themes": [
@@ -675,7 +716,8 @@
       "sources": [
         {
           "id": "E283",
-          "locator": "https://doi.org/10.1038/s41746-026-02382-2"
+          "locator": "https://doi.org/10.1038/s41746-026-02382-2",
+          "preferred_source_id": "E283"
         }
       ],
       "themes": [
@@ -701,7 +743,8 @@
       "sources": [
         {
           "id": "E283",
-          "locator": "https://doi.org/10.1038/s41746-026-02382-2"
+          "locator": "https://doi.org/10.1038/s41746-026-02382-2",
+          "preferred_source_id": "E283"
         }
       ],
       "themes": [
@@ -727,7 +770,8 @@
       "sources": [
         {
           "id": "E284",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/37460118/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/37460118/",
+          "preferred_source_id": "E284"
         }
       ],
       "themes": [
@@ -751,7 +795,8 @@
       "sources": [
         {
           "id": "E285",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/36574484/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/36574484/",
+          "preferred_source_id": "E285"
         }
       ],
       "themes": [
@@ -775,7 +820,8 @@
       "sources": [
         {
           "id": "E286",
-          "locator": "https://doi.org/10.1038/s41562-024-02024-1"
+          "locator": "https://doi.org/10.1038/s41562-024-02024-1",
+          "preferred_source_id": "E286"
         }
       ],
       "themes": [
@@ -801,7 +847,8 @@
       "sources": [
         {
           "id": "E292",
-          "locator": "https://doi.org/10.1007/s10620-026-10269-1"
+          "locator": "https://doi.org/10.1007/s10620-026-10269-1",
+          "preferred_source_id": "E292"
         }
       ],
       "themes": [
@@ -825,7 +872,8 @@
       "sources": [
         {
           "id": "E292",
-          "locator": "https://doi.org/10.1007/s10620-026-10269-1"
+          "locator": "https://doi.org/10.1007/s10620-026-10269-1",
+          "preferred_source_id": "E292"
         }
       ],
       "themes": [
@@ -849,7 +897,8 @@
       "sources": [
         {
           "id": "E306",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42985432/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42985432/",
+          "preferred_source_id": "E306"
         }
       ],
       "themes": [
@@ -873,7 +922,8 @@
       "sources": [
         {
           "id": "E345",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41234546/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41234546/",
+          "preferred_source_id": "E345"
         }
       ],
       "themes": [
