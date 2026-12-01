@@ -100,3 +100,5 @@ Each paper identifies established prior art and makes no unverified novelty clai
 - [Working note — Robust selection, omitted mechanisms and ordinary-care preservation](uncertainty-aware-capacity-selection.md)
 
 - [Working note — Frozen denominators, delayed outcomes and the missingness frontier](prospective-outcome-accountability.md)
+
+- [Working note — Dependency-constrained preparation and the limits of calendar milestones](first-100-days-dependencies.md)
