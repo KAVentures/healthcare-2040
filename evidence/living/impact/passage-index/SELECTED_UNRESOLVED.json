@@ -1,0 +1,169 @@
+[
+  {
+    "path": "blueprint/policymakers/BOOK.md",
+    "line": 54,
+    "heading": [
+      "Healthcare 2040",
+      "2. What the evidence tells us about technological progress"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/39466245/"
+      }
+    ],
+    "excerpt": "The evidence on general-purpose reasoning is encouraging but more complex. A 50-physician randomized diagnostic-vignette study found that simply providing LLM access did not significantly improve physician scores, although the model alone scored higher than the physician groups on those tasks (C013; [E038](../../eviden"
+  },
+  {
+    "path": "blueprint/policymakers/BOOK.md",
+    "line": 58,
+    "heading": [
+      "Healthcare 2040",
+      "2. What the evidence tells us about technological progress"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/42362867/"
+      }
+    ],
+    "excerpt": "The distinction becomes concrete in a pragmatic randomized primary-care trial involving 16 facilities in Kenya. The intervention did not demonstrate a significant reduction in treatment failure within 14 days (C006; [trial record](https://pubmed.ncbi.nlm.nih.gov/42362867/)). This is a reason to identify better tasks an"
+  },
+  {
+    "path": "research/evidence-reviews/2026-capability-and-safety.md",
+    "line": 44,
+    "heading": [
+      "AI capability and safety in healthcare — evidence review 01",
+      "2. Translation into actual care is heterogeneous",
+      "Decision support: a necessary reminder about endpoint choice"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/42362867/"
+      }
+    ],
+    "excerpt": "Agweyu et al. (E006, [PubMed](https://pubmed.ncbi.nlm.nih.gov/42362867/)) conducted a pragmatic cluster-randomized trial across 16 Kenyan primary-care facilities. The primary 14-day treatment-failure outcome occurred in 102/4,693 (2.2%) analyzed intervention patients and 94/4,654 (2.0%) analyzed controls; the adjusted "
+  },
+  {
+    "path": "research/evidence-reviews/2026-evidence-recheck.md",
+    "line": 23,
+    "heading": [
+      "Selected evidence recheck and counterevidence — review 14",
+      "2. Human–AI collaboration is an experimental variable"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/39466245/"
+      }
+    ],
+    "excerpt": "Sources: [E002](https://doi.org/10.1038/s41746-026-02545-1), [E038 published record](https://pubmed.ncbi.nlm.nih.gov/39466245/). Retrieval level: indexed publisher records and published PubMed record. Full independent appraisal pending. [^hc-e002][^hc-e038]"
+  },
+  {
+    "path": "research/evidence-reviews/2026-evidence-recheck.md",
+    "line": 33,
+    "heading": [
+      "Selected evidence recheck and counterevidence — review 14",
+      "3. Real-world primary care: a consequential null result"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/42362867/"
+      }
+    ],
+    "excerpt": "Source: [E006 PubMed abstract, figure captions and disclosures](https://pubmed.ncbi.nlm.nih.gov/42362867/). Full-text methods and independent appraisal remain outstanding. [^hc-e006]"
+  },
+  {
+    "path": "research/evidence-reviews/2026-national-rollout.md",
+    "line": 7,
+    "heading": [
+      "National rollout: official policy orientation"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulations/cms-interoperability-standards-prior-authorization-drugs-proposed-rule-cms-0062-p"
+      }
+    ],
+    "excerpt": "- United States, CMS-0057-F (E054): https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f . Specific impacted payers and defined requirements. Drug-related 2026 proposal (E224): https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulati"
+  },
+  {
+    "path": "research/evidence-reviews/2026-national-rollout.md",
+    "line": 9,
+    "heading": [
+      "National rollout: official policy orientation"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://www.who.int/publications/i/item/9789240010567"
+      }
+    ],
+    "excerpt": "- WHO DIIG (E062/C023): https://www.who.int/publications/i/item/9789240010567 . Existing costed implementation guidance, including needs, readiness and interoperable systems. [^hc-e062]"
+  },
+  {
+    "path": "research/evidence-reviews/2026-pathway-productivity.md",
+    "line": 11,
+    "heading": [
+      "Pathway productivity and implementation sequencing — review 02",
+      "Findings from the literature"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://doi.org/10.1186/s12913-024-10725-6"
+      }
+    ],
+    "excerpt": "Samadbeik et al. (E016, https://doi.org/10.1186/s12913-024-10725-6) included 39 research syntheses in their 2024 umbrella review. They identified heterogeneous interventions across the care journey, with research concentrated within EDs and relatively less work before and after the ED episode. Effectiveness varied and "
+  },
+  {
+    "path": "research/evidence-reviews/2026-precision-diagnostics.md",
+    "line": 19,
+    "heading": [
+      "Precision medicine and multimodal diagnostic evidence",
+      "Imaging and pathology"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/40036728/"
+      },
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/42174106/"
+      }
+    ],
+    "excerpt": "Articulate Pro, prospective three-centre study, 2026: https://pubmed.ncbi.nlm.nih.gov/42174106/ . Staged assistance changed initial diagnosis or grade group in 21/386 patients, with potential management effects in five. The changes require independent appraisal; not demonstrated patient benefit. CONFIDENT P, prospectiv"
+  },
+  {
+    "path": "research/evidence-reviews/2026-resource-constrained-care.md",
+    "line": 10,
+    "heading": [
+      "Resource-constrained and rural care: targeted evidence update",
+      "Primary and official anchors (registered)"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://pubmed.ncbi.nlm.nih.gov/43025432/"
+      }
+    ],
+    "excerpt": "- Gerber et al., [community health worker-led hypertension management in rural Lesotho](https://pubmed.ncbi.nlm.nih.gov/43025432/), 13 November 2026, DOI 10.1016/j.langlo.2026.104096. Primary PubMed abstract opened. Cluster randomized open-label noninferiority trial, 807 enrolled across 103 villages including two empty"
+  },
+  {
+    "path": "research/evidence-reviews/2026-transition-finance.md",
+    "line": 7,
+    "heading": [
+      "Transition financing: targeted official evidence orientation"
+    ],
+    "unresolved": [
+      {
+        "kind": "unregistered-exact-locator",
+        "token": "https://www.who.int/publications/i/item/9789240117808"
+      }
+    ],
+    "excerpt": "Existing E121, WHO/World Bank Tracking universal health coverage 2025, https://www.who.int/publications/i/item/9789240117808 , separates service coverage and financial protection under revised monitoring indicators. No new numeric extraction. [^hc-e121]"
+  }
+]
