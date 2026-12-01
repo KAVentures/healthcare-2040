@@ -2871,6 +2871,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check primary methodological papers, assumptions about secular trends and comparison series, and limits of causal identification. Independent appraisal remains pending."
+    },
+    {
+      "claim": "C197",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E456"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original protocol and supplement, exact outcome, denominator and effect, clustering, exclusions, missingness, counterevidence and applicability. Independent appraisal pending."
+    },
+    {
+      "claim": "C198",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E457"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original protocol and supplement, exact outcome, denominator and effect, clustering, exclusions, missingness, counterevidence and applicability. Independent appraisal pending."
+    },
+    {
+      "claim": "C199",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E463"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original protocol and supplement, exact outcome, denominator and effect, clustering, exclusions, missingness, counterevidence and applicability. Independent appraisal pending."
+    },
+    {
+      "claim": "C200",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E464"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original protocol and supplement, exact outcome, denominator and effect, clustering, exclusions, missingness, counterevidence and applicability. Independent appraisal pending."
+    },
+    {
+      "claim": "C201",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E465"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original protocol and supplement, exact outcome, denominator and effect, clustering, exclusions, missingness, counterevidence and applicability. Independent appraisal pending."
     }
   ]
 }
