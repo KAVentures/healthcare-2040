@@ -2316,3 +2316,25 @@ Publisher indexed book identity checked; full book not appraised. Prior art for 
 Koh PW et al. WILDS: A Benchmark of in-the-Wild Distribution Shifts. Proceedings of the 38th International Conference on Machine Learning. PMLR 139:5637–5664, 2021. https://proceedings.mlr.press/v139/koh21a.html
 
 Indexed publisher bibliographic record and abstract checked. General distribution-shift evaluation precedent, not clinical evidence or validation of this project's synthetic fold design.
+
+### Follow-up and continuity source reconciliation — 2026-12-01
+
+## E456
+Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/
+
+Primary PubMed abstract retrieved 2026-12-01; 44 US practices, 11,980 patients, four arms, unblinded. Adjusted 120-day follow-up 22.9% usual care, 22.7% reminders, 31.0% reminders plus outreach, 31.4% reminders plus outreach and navigation; latter vs usual care difference 8.5 percentage points (95% CI 4.8–12.0). Process outcome in defined overdue screening cohort; not AI efficacy or mortality evidence. Full independent appraisal pending.
+
+## E457
+Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/
+
+Publisher-indexed results retrieved 2026-12-01; direct PubMed opening did not expose article text. Preintervention vs action estimated difference −0.78 points (95% CI −6.88 to 5.31) for colorectal trigger and 0.36 (−5.19 to 5.90) for lung trigger. No demonstrated improvement in the evaluated collaborative; not proof of equivalence or no effect for all follow-up designs. Independent appraisal pending.
+
+## E458
+Continuity of care in UK primary care: a scoping review of measures, challenges, and future interventions. Primary Health Care Research & Development. 2026;27:e55. https://doi.org/10.1017/S1463423626101212 ; https://pubmed.ncbi.nlm.nih.gov/42087764/
+
+Indexed publisher record retrieved 2026-12-01; direct PubMed opening did not expose full record. UK-specific review of recent primary-care continuity research, including measurement and limitations; not causal evidence of an intervention effect. Independent full-text appraisal pending.
+
+## E459
+Hersch D, Klemenhagen K, Adam P. Measuring continuity in primary care: how it is done and why it matters. Fam Pract. 2024;41(1):60–64. https://doi.org/10.1093/fampra/cmad122 ; https://pubmed.ncbi.nlm.nih.gov/38160391/
+
+Primary PubMed abstract retrieved 2026-12-01. Discusses differences among continuity measures by data source, visit patterns, perspective and intended use; no universally suitable formula. Methodological orientation, not a causal effect estimate. Independent appraisal pending.
