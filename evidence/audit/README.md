@@ -45,3 +45,7 @@ E347–E353, C175–C180 and T14 are registered, with all new claims assigned to
 ## Mental healthcare increment snapshot status
 
 E354–E359, C181–C185 and T15 are registered; E189/C060 reused for Therabot. Generated snapshots remain stale until the release generator is run. Indexed-only access and independent review limitations recorded.
+
+## Current release regeneration — 1 December 2026
+
+The release generator was run against the exact canonical registries in an isolated JavaScript execution. Eleven missing proposed review assignments were added for C186–C196 and the nine outputs were regenerated. The current inventory is 432 source records, 196 claims, 12 recommendations and 16 themes; 196 claims have proposed review assignments. Seven repeated primary locator groups remain visible for deduplication review. 23 claims have no registered theme link. 900 structural checks passed. Legacy snapshot filenames are retained for link stability; their contents describe the current registry at generation rather than an immutable historical snapshot. These are structural checks, not independent review or scientific validity. The filesystem CLI was not executed in this session.
