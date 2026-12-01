@@ -1,6 +1,6 @@
 # Deployment playbook: from current healthcare to AI-native pathways
 
-Initial guide for issues #3, #4, #18 and #19. Builds on DECIDE-AI (E040), SALIENT (E041), FAIIR-H (E042), FAIR-AI (E043) and NHS lessons (E044), rather than replacing them. The steps are proposed project guidance and require local legal/clinical review.
+Initial guide for issues #3, #4, #18 and #19. Builds on DECIDE-AI (E040), SALIENT (E041), FAIIR-H (E042), FAIR-AI (E043) and NHS lessons (E044), rather than replacing them. The steps are proposed project guidance and require local legal/clinical review. [^hc-e040][^hc-e041][^hc-e042][^hc-e043][^hc-e044]
 
 ## Principles
 
@@ -40,3 +40,17 @@ Define timeouts and escalation routes that work at night, during outages and acr
 Version the model, prompts, tools, data mappings, policy and workflow. Identify which changes are material to safety or efficacy; reassess proportionately. Maintain a rollback or safe manual fallback, including training, staffing and data export. Exercise failures before scale. No assumption that a model upgrade is harmless.
 
 See [gates](GATE_RECORD.md), [workflow design record](WORKFLOW_RECORD.md) and [procurement requirements](PROCUREMENT.md).
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e040]: Reporting guideline for the early stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI (2022). https://pmc.ncbi.nlm.nih.gov/articles/PMC9116198/   [Source record E040](../../evidence/SOURCES.md#e040).
+
+[^hc-e041]: Implementation frameworks for end-to-end clinical AI: derivation of the SALIENT framework (2023). https://doi.org/10.1093/jamia/ocad088   [Source record E041](../../evidence/SOURCES.md#e041).
+
+[^hc-e042]: Framework for artificial intelligence implementation research in healthcare: synthesizing current evidence on barriers and facilitators (FAIIR-H, 2026). https://doi.org/10.1038/s41746-026-02705-3   [Source record E042](../../evidence/SOURCES.md#e042).
+
+[^hc-e043]: A practical framework for appropriate implementation and review of artificial intelligence (FAIR-AI) in healthcare (2025). https://pubmed.ncbi.nlm.nih.gov/40790350/   [Source record E043](../../evidence/SOURCES.md#e043).
+
+[^hc-e044]: NHS England. Planning and implementing real-world artificial intelligence (AI) evaluations: lessons from the AI in Health and Care Award. https://www.england.nhs.uk/long-read/planning-and-implementing-real-world-ai-evaluations-lessons-from-the-ai-in-health-and-care-award/   [Source record E044](../../evidence/SOURCES.md#e044).

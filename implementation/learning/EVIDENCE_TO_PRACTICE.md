@@ -1,6 +1,6 @@
 # Accelerate scientific discoveries into appropriate practice
 
-Proposed learning-system module. Clinical guidelines, institutional approval and evidence review remain distinct. See E242 and review 17 for conventional audit-and-feedback evidence.
+Proposed learning-system module. Clinical guidelines, institutional approval and evidence review remain distinct. See E242 and review 17 for conventional audit-and-feedback evidence. [^hc-e242]
 
 ## A candidate learning architecture
 
@@ -29,3 +29,9 @@ Every update has a source version, local scope, decision owner, effective date a
 ## Research
 
 Compare usual evidence translation, improved conventional audit/feedback, and AI-assisted synthesis with equivalent independent review. Examine time to correct decisions and actual appropriate care rather than volume of summaries. Use prespecified endpoints, negative controls where meaningful, independent reviewers and explicit errors and missingness. No unapproved clinical exposure or patient data in the public repository.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e242]: Ivers et al. Audit and feedback: effects on professional practice (Cochrane, 2025). https://doi.org/10.1002/14651858.CD000259.pub4 [Source record E242](../../evidence/SOURCES.md#e242).

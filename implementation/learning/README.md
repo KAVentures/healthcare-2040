@@ -1,6 +1,6 @@
 # AI-enabled learning healthcare system
 
-A proposed operating design for #1, #4, #19, #25 and #26. Not a clinical guideline or automatically authorized clinical learning system. Builds on established learning health systems and living evidence methods (E127–E140).
+A proposed operating design for #1, #4, #19, #25 and #26. Not a clinical guideline or automatically authorized clinical learning system. Builds on established learning health systems and living evidence methods (E127–E140). [^hc-e127][^hc-e128][^hc-e129][^hc-e130][^hc-e131][^hc-e132][^hc-e133][^hc-e134][^hc-e135][^hc-e136][^hc-e137][^hc-e138][^hc-e139][^hc-e140]
 
 ## Goal
 
@@ -60,3 +60,35 @@ Success is independently reviewed evidence that changes care appropriately and i
 ## Discovery and research companion
 
 See the [AI-native medical research architecture](../research-native/README.md), which extends evidence translation into question generation, causal methods, independent verification and research investment. No clinical or biological experimentation authorized.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e127]: Cochrane Handbook, chapter 21: Living systematic reviews. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21 [Source record E127](../../evidence/SOURCES.md#e127).
+
+[^hc-e128]: Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026). https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).
+
+[^hc-e129]: WHO Alliance for Health Policy and Systems Research, Learning health systems: pathways to progress. https://www.who.int/publications/b/58152 [Source record E129](../../evidence/SOURCES.md#e129).
+
+[^hc-e130]: WHO and World Bank, 2025 UHC monitoring report launch, 6 December 2025. https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds [Source record E130](../../evidence/SOURCES.md#e130).
+
+[^hc-e131]: WHO, Evidence, policy, impact: WHO guide for evidence-informed decision-making. https://www.who.int/publications/i/item/9789240039872 [Source record E131](../../evidence/SOURCES.md#e131).
+
+[^hc-e132]: WHO, Global research agenda on knowledge translation and evidence-informed policy-making (2026). https://www.who.int/publications/i/item/9789240118867 [Source record E132](../../evidence/SOURCES.md#e132).
+
+[^hc-e133]: WHO, Supporting the routine use of evidence during the policy-making process: a WHO checklist. https://www.who.int/publications/i/item/9789240056145 [Source record E133](../../evidence/SOURCES.md#e133).
+
+[^hc-e134]: Australian NHMRC, Living evidence and guidelines. https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines [Source record E134](../../evidence/SOURCES.md#e134).
+
+[^hc-e135]: Alhazmi, From digital adoption to health-system transformation: A systematic review of outcomes, implementation barriers, and conditions for scale across global health systems. https://doi.org/10.1016/j.ijmedinf.2026.106756 [Source record E135](../../evidence/SOURCES.md#e135).
+
+[^hc-e136]: Methods for living guidelines: early guidance based on practical experience. Paper 1: Introduction (2023). https://pubmed.ncbi.nlm.nih.gov/36639038/ [Source record E136](../../evidence/SOURCES.md#e136).
+
+[^hc-e137]: Kwan et al., Computerised clinical decision support systems and absolute improvements in care: meta-analysis of controlled clinical trials (2020). https://doi.org/10.1136/bmj.m3962 [Source record E137](../../evidence/SOURCES.md#e137).
+
+[^hc-e138]: WHO, The art and science of promoting evidence-informed decision-making: a global living evidence map. https://www.who.int/publications/i/item/9789240098862 [Source record E138](../../evidence/SOURCES.md#e138).
+
+[^hc-e139]: WHO, Evidence-informed Policy Network: approach. https://www.who.int/initiatives/evidence-informed-policy-network/the-evipnet-approach [Source record E139](../../evidence/SOURCES.md#e139).
+
+[^hc-e140]: Lane et al., Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026), PubMed record. https://pubmed.ncbi.nlm.nih.gov/41514451/ [Source record E140](../../evidence/SOURCES.md#e140).

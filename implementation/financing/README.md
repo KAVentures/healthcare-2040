@@ -15,7 +15,7 @@ Do not mistake these four different quantities for each other:
 
 A provider can improve health outcomes without reducing its cash expenditure. It can reduce expenditure while shifting cost to patients. A payer can reduce claims while delaying necessary care. Each perspective must be visible.
 
-WHO's Digital Implementation Investment Guide (E062), financing assessment guidance (E065, E078), WHO Europe's financing pathways brief (E066), and NICE's evidence standards framework (E080) offer established starting points. Healthcare 2040 adds AI-specific questions about uncertainty in model improvement, assurance and review costs, portability, selective task delegation, interaction with physical capacity, and cross-provider cost distribution.
+WHO's Digital Implementation Investment Guide (E062), financing assessment guidance (E065, E078), WHO Europe's financing pathways brief (E066), and NICE's evidence standards framework (E080) offer established starting points. Healthcare 2040 adds AI-specific questions about uncertainty in model improvement, assurance and review costs, portability, selective task delegation, interaction with physical capacity, and cross-provider cost distribution. [^hc-e062][^hc-e065][^hc-e066][^hc-e078][^hc-e080]
 
 ## Minimum economic evaluation
 
@@ -74,7 +74,7 @@ The model is deliberately illustrative; local parameter extraction, validation, 
 
 ## Abundant intelligence extension
 
-See [universal access and payment design](../abundant-intelligence/README.md), [economic review 19](../../research/evidence-reviews/2026-abundant-intelligence-economics.md), WP012–WP013 and the [synthetic financing model](../../research/simulations/abundant-access/README.md). CHEERS-AI E268 complements CHEERS 2022. Full implementation and operational costs should be measured; the new economic reviews do not establish aggregate national savings.
+See [universal access and payment design](../abundant-intelligence/README.md), [economic review 19](../../research/evidence-reviews/2026-abundant-intelligence-economics.md), WP012–WP013 and the [synthetic financing model](../../research/simulations/abundant-access/README.md). CHEERS-AI E268 complements CHEERS 2022. Full implementation and operational costs should be measured; the new economic reviews do not establish aggregate national savings. [^hc-e268]
 
 ## Robust investment companion
 
@@ -92,3 +92,19 @@ The [administration programme](../administration-2040/README.md) and WP028 disti
 ## Institutional liquidity and transition financing
 
 The [transition-finance programme](transition-finance/README.md) extends the existing budget impact and resource ledger framework with institution-specific affordability, shared financing, jurisdictional differences, reserve constraints and unresolved future cash flows. See [WP040](../../research/working-papers/040-transition-financing.md). No actual budget recommendation.
+
+## References
+
+Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
+
+[^hc-e062]: WHO, Digital Implementation Investment Guide (DIIG). https://www.who.int/publications-detail-redirect/9789240010567 [Source record E062](../../evidence/SOURCES.md#e062).
+
+[^hc-e065]: WHO, Assessing effects of digital technologies on health financing and UHC objectives. https://www.who.int/publications/i/item/9789240076808 [Source record E065](../../evidence/SOURCES.md#e065).
+
+[^hc-e066]: WHO Europe, Building financing pathways for digital health technologies. https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13189-52963-82574 [Source record E066](../../evidence/SOURCES.md#e066).
+
+[^hc-e078]: WHO, Digital technologies for health financing: benefits and risks for UHC. https://www.who.int/publications/i/item/9789240031005 [Source record E078](../../evidence/SOURCES.md#e078).
+
+[^hc-e080]: NICE, Evidence standards framework for digital health technologies. https://www.nice.org.uk/what-nice-does/digital-health/evidence-standards-framework-esf-for-digital-health-technologies [Source record E080](../../evidence/SOURCES.md#e080).
+
+[^hc-e268]: Consolidated Health Economic Evaluation Reporting Standards for Interventions That Use Artificial Intelligence (CHEERS-AI), 2024. https://doi.org/10.1016/j.jval.2024.05.006 [Source record E268](../../evidence/SOURCES.md#e268).

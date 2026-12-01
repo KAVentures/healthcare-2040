@@ -1899,3 +1899,92 @@ Indexed primary article excerpt; direct PMC access blocked. Methods orientation,
 Bernal, Cummins and Gasparrini. The use of controls in interrupted time series studies of public health interventions (2018). https://doi.org/10.1093/ije/dyy135
 
 Indexed primary article excerpt; publisher direct retrieval failed. Design guidance, not assurance that controls eliminate confounding.
+
+### Supplemental source identity reconciliation — 2026-12-01
+
+Bibliographic identity and stated access level checked; independent critical appraisal remains pending. These records do not automatically add or upgrade empirical claims.
+
+## E377
+HL7. FHIR R4 (4.0.1): CapabilityStatement. https://www.hl7.org/fhir/R4/capabilitystatement.html
+
+Official versioned resource identity checked 1 December 2026. A declaration of capabilities does not establish real interoperability.
+
+## E378
+ASTP/ONC. Standardized API for patient and population services, § 170.315(g)(10): certification companion guide and test procedure. https://healthit.gov/test-method/standardized-api-for-patient-and-population-services-acb-atl/
+
+Official page opened; criterion and testing-tool sections inspected. US certification scope only.
+
+## E379
+ASTP/ONC. Standards Version Advancement Process (SVAP). https://healthit.gov/certification-health-it/certification-criteria/standards-version-advancement-process-svap/
+
+Official table inspected, including US Core 9.0.0 (2026 approval) and Bulk Data 2.0.0 (2022 approval). Approval is not universal mandatory adoption.
+
+## E380
+ASTP/ONC. ONC Conformance Test Tools. https://healthit.gov/certification-health-it/certification-process/onc-conformance-test-tools/
+
+Official page inspected; Inferno is identified for § 170.315(g)(10). No claim of clinical effectiveness.
+
+## E381
+European Parliament and Council. Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space. OJ L, 2025/327, 5 March 2025. https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng
+
+Official regulation identity confirmed. Distinct from E047 Commission implementation overview. Detailed article-specific obligations, dates and applicability require legal review.
+
+## E382
+HL7. FHIR R4 (4.0.1): ConceptMap. https://www.hl7.org/fhir/R4/conceptmap.html
+
+Official versioned resource identity confirmed; detailed conformance and local mapping validity not independently appraised.
+
+## E383
+HL7. FHIR R4 (4.0.1): ConceptMapEquivalence code system. https://www.hl7.org/fhir/R4/codesystem-concept-map-equivalence.html
+
+Official versioned code system opened. Mapping relationship semantics are version-specific; this does not establish an actual mapping's correctness.
+
+## E384
+HL7. International Patient Summary Implementation Guide v2.0.1 (STU 2, FHIR R4): Structure of the International Patient Summary. https://www.hl7.org/fhir/uv/ips/en/Structure-of-the-International-Patient-Summary.html
+
+Official versioned informative page opened. Not clinical validation.
+
+## E385
+HL7. International Patient Summary Implementation Guide v2.0.1 (STU 2, FHIR R4): Empty Sections and Missing Data. https://hl7.org/fhir/uv/ips/en/Empty-Sections-and-Missing-Data.html
+
+Official versioned informative page opened, including emptyReason requirements for required sections. Companion page to structure guide, not independent outcome evidence.
+
+## E386
+ASTP/ONC. Trusted Exchange Framework and Common Agreement (TEFCA). https://healthit.gov/policy/tefca/
+
+Official page opened; exchange purposes section inspected. Applicability and individual data permissions require separate verification.
+
+## E387
+Kiesewetter J et al. Learning Clinical Reasoning With Virtual Patients Using Adaptive vs Static Feedback in Individual and Collaborative Learning Modes: Randomized Controlled Trial. JMIR Med Educ. 2026;12:e77606. https://doi.org/10.2196/77606 ; https://mededu.jmir.org/2026/1/e77606/
+
+Publisher abstract and citation inspected. 103 medical students; delayed assessment after one week; improved conceptual and strategic knowledge, not diagnostic accuracy. Automated adaptive feedback is not necessarily a frontier LLM. No independent appraisal.
+
+## E388
+Wang Z, Li N, Liu J, Cui Z, Wang K, Hu J. Effects of artificial intelligence-assisted training on knowledge and clinical skills in medical education: a systematic review and meta-analysis of randomised and quasi-randomised controlled trials. Front Public Health. 2026. https://doi.org/10.3389/fpubh.2026.1999606 ; https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1999606/full
+
+Publisher identity and indexed citation checked. No pooled effect extracted or independent appraisal performed.
+
+## E389
+Turney J, Young TM, Chauhan DR, Beeharry R, Mahmud M. AI Use for Medical Students: Impact on Clinical Skill Acquisition and Retention. A Systematic Review. Adv Med Educ Pract. 2026;17:583763. https://doi.org/10.2147/AMEP.S583763 ; https://pubmed.ncbi.nlm.nih.gov/42006163/
+
+Primary PubMed abstract opened; four included studies, 408 students; heterogeneous findings on higher-order reasoning. No full-text independent appraisal.
+
+## E390
+Budzyń K et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. Lancet Gastroenterol Hepatol. 2025;10(10):896–903. https://doi.org/10.1016/S2468-1253(25)00133-5 ; https://pubmed.ncbi.nlm.nih.gov/40816301/
+
+Indexed primary PubMed bibliographic record checked; direct abstract retrieval failed. Observational design; correction PMID 40946709, https://doi.org/10.1016/S2468-1253(25)00294-8, requires examination. No numerical effect extracted.
+
+## E391
+Makar J, Abdelmalak J, Con D, Hafeez B, Garg M. Use of artificial intelligence improves colonoscopy performance in adenoma detection: a systematic review and meta-analysis. Gastrointest Endosc. 2025;101(1):68–81.e8. https://doi.org/10.1016/j.gie.2024.08.033 ; https://pubmed.ncbi.nlm.nih.gov/39216648/
+
+Primary PubMed abstract opened: 28 randomized trials, 23,861 participants; ADR RR 1.20 (95% CI 1.14–1.27). Overlapping trials with other CADe reviews; not independent replication or evidence of unassisted retention.
+
+## E392
+Bastani H et al. Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proc Natl Acad Sci USA. 2025;122(26):e2422633122. https://doi.org/10.1073/pnas.2422633122
+
+Publisher HTML and change history inspected; August 2025 correction concerns author affiliation. Nonmedical setting; no medical skill inference or independent appraisal.
+
+## E393
+Association of American Medical Colleges. Principles for the Responsible Use of Artificial Intelligence in and for Medical Education. https://www.aamc.org/about-us/mission-areas/medical-education/principles-ai-use
+
+Official guidance identity checked. Normative educational guidance, not randomized outcome evidence.
