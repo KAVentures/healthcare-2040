@@ -1,10 +1,10 @@
 {
-  "base": "390bf8478fe9ebed251bd0bf1057e532c141a7c3",
+  "base": "b16e5fea8cbb89191b68475a079bf8ae9fb45edd",
   "documents": [
     {
       "path": "blueprint/policymakers/BOOK.md",
-      "anchors": 144,
-      "notes": 138,
+      "anchors": 153,
+      "notes": 145,
       "candidates": [
         {
           "line": 130,
@@ -22,10 +22,19 @@
     },
     {
       "path": "blueprint/public/BOOK.md",
-      "anchors": 22,
-      "notes": 21,
+      "anchors": 25,
+      "notes": 22,
+      "candidates": [],
+      "unresolved": []
+    },
+    {
+      "path": "blueprint/public/README.md",
+      "anchors": 3,
+      "notes": 3,
       "candidates": [],
       "unresolved": []
     }
-  ]
+  ],
+  "checks": 7,
+  "verifiedSupplementalTitles": 20
 }

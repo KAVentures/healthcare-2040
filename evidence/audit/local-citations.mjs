@@ -2,7 +2,7 @@ export function sourceMap(s){const m=new Map();for(const x of s.matchAll(/^## (E
 
 export function ids(s){const out=new Set();for(const m of s.matchAll(/\b([EC])(\d{3})\s*[–—-]\s*(?:\1)?(\d{3})\b/g)){const a=+m[2],b=+m[3];if(b>=a&&b-a<400)for(let i=a;i<=b;i++)out.add(m[1]+String(i).padStart(3,"0"));}for(const m of s.matchAll(/\b[EC]\d{3}\b/g))out.add(m[0]);return [...out];}
 
-export function urls(s){return [...new Set([...s.matchAll(/https?:\/\/[^\s<>\])]+/g)].map(m=>m[0].replace(/[.,;:]+$/,"")))];}
+export function urls(s){const out=new Set();for(const m of s.matchAll(/https?:\/\/[^\s<>\]]+/g)){let u=m[0].replace(/[.,;:]+$/,"");while(u.endsWith(")")&&(u.match(/\)/g)||[]).length>(u.match(/\(/g)||[]).length)u=u.slice(0,-1).replace(/[.,;:]+$/,"");if(u.endsWith('"'))u=u.slice(0,-1);out.add(u);}return [...out];}
 
 export function annotate(path,body,registry,claims,manual={},supplemental={}){
  const marker="\n<!-- local-citations:begin -->";if(body.includes(marker))throw Error("already annotated "+path);

@@ -461,9 +461,9 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
 
-[^hc-url-1]: A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA (2023). https://pubmed.ncbi.nlm.nih.gov/37815566/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-1]: A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA (2023). https://pubmed.ncbi.nlm.nih.gov/37815566/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-2]: A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial (2024). https://pubmed.ncbi.nlm.nih.gov/39476237/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-2]: A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial (2024). https://pubmed.ncbi.nlm.nih.gov/39476237/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
 [^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
 

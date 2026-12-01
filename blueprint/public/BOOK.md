@@ -11,7 +11,7 @@ Imagine being able to explain your situation once rather than repeating the same
 
 In some places, people struggle to obtain even basic services. In others, people have access to a healthcare system but spend months waiting for a particular kind of care. Technology cannot solve every problem, but it could change some of the reasons people wait or miss out on help.
 
-Artificial intelligence is becoming better at working with information. It can help organize records, search research, recognize some patterns and prepare explanations. In particular healthcare tasks, systems have already been studied that perform work once requiring a specialized reader or interpreter. Future improvements could make useful medical knowledge much easier to access.
+Artificial intelligence is becoming better at working with information. It can help organize records, search research, recognize some patterns and prepare explanations. In particular healthcare tasks, systems have already been studied that perform work once requiring a specialized reader or interpreter. Future improvements could make useful medical knowledge much easier to access.[^hc-e001][^hc-e003][^hc-e107]
 
 The important question is not how many computers healthcare uses. It is whether people receive appropriate care more easily, experience less hardship, and are treated with dignity. This is the future Healthcare 2040 wants to help build.
 
@@ -366,6 +366,10 @@ The [professional guide](../healthcare-professionals/BOOK.md) explains how clini
 
 References recovered from explicit source/claim identifiers, existing external locators, and recorded editorial mappings. The [evidence policy](../../EVIDENCE_POLICY.md) and [source registry](../../evidence/SOURCES.md) retain appraisal status; citation presence does not establish claim support, independent verification, or clinical authorization. Unmatched locators are expressly unverified.
 
+[^hc-e001]: Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5 [Registry record](../../evidence/SOURCES.md#e001).
+
+[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253 [Registry record](../../evidence/SOURCES.md#e003).
+
 [^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/ [Registry record](../../evidence/SOURCES.md#e107).
 
 [^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Registry record](../../evidence/SOURCES.md#e006).
@@ -392,15 +396,13 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e340]: Impact of distance and/or travel time on healthcare service access in rural and remote areas: A scoping review. https://doi.org/10.1016/j.jth.2024.101819 [Registry record](../../evidence/SOURCES.md#e340).
 
-[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253 [Registry record](../../evidence/SOURCES.md#e003).
-
 [^hc-e007]: Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000 [Registry record](../../evidence/SOURCES.md#e007).
 
 [^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
 
-[^hc-url-1]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study (2024). https://pubmed.ncbi.nlm.nih.gov/38246194/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-1]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study (2024). https://pubmed.ncbi.nlm.nih.gov/38246194/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-2]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease (2025). https://pubmed.ncbi.nlm.nih.gov/40373211/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-2]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease (2025). https://pubmed.ncbi.nlm.nih.gov/40373211/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
 [^hc-e311]: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial. Nature Medicine, 2025. https://pubmed.ncbi.nlm.nih.gov/40461817/ [Registry record](../../evidence/SOURCES.md#e311).
 

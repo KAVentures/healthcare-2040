@@ -485,7 +485,7 @@ The [working note](../../research/working-papers/037-temporal-alert-response.md)
 
 ## Public-health intelligence and proactive population care
 
-A future health system should anticipate population needs using accountable surveillance, qualified epidemiology and actual public-health and healthcare services. CDC FluSight's 2025–2026 ensemble ranked seventh among 39 evaluated models and consistently surpassed the baseline across evaluated jurisdictions. Its preceding seasonal evaluation reported performance losses during rapid trend changes. European RespiCast provides a complementary institutional precedent, with preliminary evidence of overconfidence at longer horizons. The Swedish Public Health Agency already combines multiple surveillance mechanisms. These are not trials of AI-supported health outcomes. The [evidence review](../../research/evidence-reviews/2026-public-health-intelligence.md) describes their limits.[^hc-e360][^hc-e361]
+A future health system should anticipate population needs using accountable surveillance, qualified epidemiology and actual public-health and healthcare services. CDC FluSight's 2025–2026 ensemble ranked seventh among 39 evaluated models and consistently surpassed the baseline across evaluated jurisdictions. Its preceding seasonal evaluation reported performance losses during rapid trend changes. European RespiCast provides a complementary institutional precedent, with preliminary evidence of overconfidence at longer horizons. The Swedish Public Health Agency already combines multiple surveillance mechanisms. These are not trials of AI-supported health outcomes. The [evidence review](../../research/evidence-reviews/2026-public-health-intelligence.md) describes their limits.[^hc-e360][^hc-e361][^hc-e363][^hc-e364][^hc-e370]
 
 The [public-health programme](../../implementation/public-health-2040/README.md) builds on established institutions rather than creating a parallel model-only system. Preserve reporting vintages, ascertainment and denominators. A mature reported count is not necessarily underlying population incidence. Compare conventional and more complex models on common targets, proper probabilistic scores and actual decision value. A forecast cannot create staffed capacity or an accessible preventive service.
 
@@ -501,9 +501,9 @@ The [working note WP039](../../research/working-papers/039-public-health-represe
 
 ## Finance the transition, not just the technology
 
-Medical intelligence may become dramatically less expensive while appropriate clinical care remains constrained by professional time, physical capacity and financing. The 2026 OECD European health report describes government and compulsory arrangements financing about four fifths of EU health expenditure; the WHO universal health coverage framework separately monitors service access and financial protection. The European Observatory's 2026 financing review highlights the increasing overlap between traditionally tax-funded and social insurance arrangements. Adapt financing to the actual system, not a simplified country label.
+Medical intelligence may become dramatically less expensive while appropriate clinical care remains constrained by professional time, physical capacity and financing. The 2026 OECD European health report describes government and compulsory arrangements financing about four fifths of EU health expenditure; the WHO universal health coverage framework separately monitors service access and financial protection. The European Observatory's 2026 financing review highlights the increasing overlap between traditionally tax-funded and social insurance arrangements. Adapt financing to the actual system, not a simplified country label.[^hc-e012][^hc-e121][^hc-url-19][^hc-url-20]
 
-A clinically justified project can be economically attractive and yet unaffordable to the institution that must fund implementation. Sweden's regional and municipal responsibilities illustrate why the location of costs, receiving work and realized benefits matters. Joint investment, authorized transfers and time-limited transition funds deserve empirical investigation alongside ordinary improvements. Separate real resource opportunities, actual institutional cash and health outcomes. An internal transfer changes who can spend but does not reduce consolidated costs.
+A clinically justified project can be economically attractive and yet unaffordable to the institution that must fund implementation. Sweden's regional and municipal responsibilities illustrate why the location of costs, receiving work and realized benefits matters. Joint investment, authorized transfers and time-limited transition funds deserve empirical investigation alongside ordinary improvements. Separate real resource opportunities, actual institutional cash and health outcomes. An internal transfer changes who can spend but does not reduce consolidated costs.[^hc-e218][^hc-url-21]
 
 The [transition finance toolkit](../../implementation/financing/transition-finance/README.md) and [working note](../../research/working-papers/040-transition-financing.md) formalize affordability over time, including common decisions made before future cash-flow uncertainty is resolved. A favorable forecast is not an appropriation, and individually feasible scenarios need not share an implementable initial decision. Use actual independently verified budgets, clinical evidence, opportunity costs and lawful financial authority. Protect access and ordinary care; do not make a clinical decision on synthetic financial results.
 
@@ -552,7 +552,7 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e191]: Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770 [Registry record](../../evidence/SOURCES.md#e191).
 
-[^hc-url-1]: Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://pubmed.ncbi.nlm.nih.gov/39466245/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-1]: Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://pubmed.ncbi.nlm.nih.gov/39466245/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
 [^hc-e089]: Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial (2026). https://doi.org/10.1038/s44360-025-00007-8 [Registry record](../../evidence/SOURCES.md#e089).
 
@@ -566,7 +566,7 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e215]: Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7 [Registry record](../../evidence/SOURCES.md#e215).
 
-[^hc-url-2]: Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://pubmed.ncbi.nlm.nih.gov/42362867/ existing registry locator; not reopened in this session.
+[^hc-url-2]: Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://pubmed.ncbi.nlm.nih.gov/42362867/ Locator recovered from project evidence; independent identity and claim verification pending.
 
 [^hc-e006]: Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 [Registry record](../../evidence/SOURCES.md#e006).
 
@@ -740,9 +740,9 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e339]: Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/ [Registry record](../../evidence/SOURCES.md#e339).
 
-[^hc-url-3]: A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA (2023). https://pubmed.ncbi.nlm.nih.gov/37815566/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-3]: A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA (2023). https://pubmed.ncbi.nlm.nih.gov/37815566/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-4]: A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial (2024). https://pubmed.ncbi.nlm.nih.gov/39476237/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-4]: A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial (2024). https://pubmed.ncbi.nlm.nih.gov/39476237/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
 [^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Registry record](../../evidence/SOURCES.md#e341).
 
@@ -768,9 +768,9 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e351]: Adoption of an Electronic Decision Support Tool for Capacity Building of Community Health Workers: Mixed Methods Study. https://pubmed.ncbi.nlm.nih.gov/41499769/ [Registry record](../../evidence/SOURCES.md#e351).
 
-[^hc-url-5]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study (2024). https://pubmed.ncbi.nlm.nih.gov/38246194/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-5]: Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study (2024). https://pubmed.ncbi.nlm.nih.gov/38246194/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-6]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease (2025). https://pubmed.ncbi.nlm.nih.gov/40373211/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-6]: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease (2025). https://pubmed.ncbi.nlm.nih.gov/40373211/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
 [^hc-e354]: Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/ [Registry record](../../evidence/SOURCES.md#e354).
 
@@ -782,33 +782,39 @@ References recovered from explicit source/claim identifiers, existing external l
 
 [^hc-e358]: Randomized controlled trials evaluating generative artificial intelligence-enabled mental health interventions among samples with clinically significant baseline symptoms: a systematic review and narrative synthesis (2026). https://pubmed.ncbi.nlm.nih.gov/43067149/ [Registry record](../../evidence/SOURCES.md#e358).
 
-[^hc-url-7]: Effect of structured physical activity on prevention of major mobility disability in older adults: the LIFE study randomized clinical trial. JAMA (2014). https://pubmed.ncbi.nlm.nih.gov/24866862/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-7]: Effect of structured physical activity on prevention of major mobility disability in older adults: the LIFE study randomized clinical trial. JAMA (2014). https://pubmed.ncbi.nlm.nih.gov/24866862/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-8]: Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial. JAMA (2025). https://pubmed.ncbi.nlm.nih.gov/40720610/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-8]: Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial. JAMA (2025). https://pubmed.ncbi.nlm.nih.gov/40720610/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-9]: Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial results (2025). https://pubmed.ncbi.nlm.nih.gov/40188830/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-9]: Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial results (2025). https://pubmed.ncbi.nlm.nih.gov/40188830/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-10]: Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial. Nature Aging (2023). https://pubmed.ncbi.nlm.nih.gov/37118425/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-10]: Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial. Nature Aging (2023). https://pubmed.ncbi.nlm.nih.gov/37118425/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-11]: A 12-gene pharmacogenetic panel to prevent adverse drug reactions: an open-label, multicentre, controlled, cluster-randomised crossover implementation study. Lancet (2023). https://pubmed.ncbi.nlm.nih.gov/36739136/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-11]: A 12-gene pharmacogenetic panel to prevent adverse drug reactions: an open-label, multicentre, controlled, cluster-randomised crossover implementation study. Lancet (2023). https://pubmed.ncbi.nlm.nih.gov/36739136/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-12]: Molecularly guided therapy versus chemotherapy after disease control in unfavourable cancer of unknown primary (CUPISCO): an open-label, randomised, phase 2 study (2024). https://pubmed.ncbi.nlm.nih.gov/39096924/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-12]: Molecularly guided therapy versus chemotherapy after disease control in unfavourable cancer of unknown primary (CUPISCO): an open-label, randomised, phase 2 study (2024). https://pubmed.ncbi.nlm.nih.gov/39096924/ Locator recovered from project evidence; independent identity and claim verification pending.
 
-[^hc-url-13]: Molecularly targeted therapy based on tumour molecular profiling versus conventional therapy for advanced cancer (SHIVA): a multicentre, open-label, proof-of-concept, randomised, controlled phase 2 trial (2015). https://pubmed.ncbi.nlm.nih.gov/26342236/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-13]: Molecularly targeted therapy based on tumour molecular profiling versus conventional therapy for advanced cancer (SHIVA): a multicentre, open-label, proof-of-concept, randomised, controlled phase 2 trial (2015). https://pubmed.ncbi.nlm.nih.gov/26342236/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-14]: Effect of Robot-Assisted Radical Cystectomy With Intracorporeal Urinary Diversion vs Open Radical Cystectomy on 90-Day Morbidity and Mortality Among Patients With Bladder Cancer: A Randomized Clinical Trial. JAMA (2022). https://pubmed.ncbi.nlm.nih.gov/35569079/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-14]: Effect of Robot-Assisted Radical Cystectomy With Intracorporeal Urinary Diversion vs Open Radical Cystectomy on 90-Day Morbidity and Mortality Among Patients With Bladder Cancer: A Randomized Clinical Trial. JAMA (2022). https://pubmed.ncbi.nlm.nih.gov/35569079/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-15]: Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer: The ROLARR Randomized Clinical Trial. JAMA (2017). https://pubmed.ncbi.nlm.nih.gov/29067426/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-15]: Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer: The ROLARR Randomized Clinical Trial. JAMA (2017). https://pubmed.ncbi.nlm.nih.gov/29067426/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-16]: Robotic vs Laparoscopic Surgery for Middle and Low Rectal Cancer: The REAL Randomized Clinical Trial (2025). https://pubmed.ncbi.nlm.nih.gov/40455621/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-16]: Robotic vs Laparoscopic Surgery for Middle and Low Rectal Cancer: The REAL Randomized Clinical Trial (2025). https://pubmed.ncbi.nlm.nih.gov/40455621/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-17]: Autonomous robotic laparoscopic surgery for intestinal anastomosis. Science Robotics (2022). https://pubmed.ncbi.nlm.nih.gov/35080901/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-17]: Autonomous robotic laparoscopic surgery for intestinal anastomosis. Science Robotics (2022). https://pubmed.ncbi.nlm.nih.gov/35080901/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
-[^hc-url-18]: SRT-H: A hierarchical framework for autonomous surgery via language-conditioned imitation learning. Science Robotics (2025). https://pubmed.ncbi.nlm.nih.gov/40632876/ primary indexed record located 1 December 2026; no independent appraisal.
+[^hc-url-18]: SRT-H: A hierarchical framework for autonomous surgery via language-conditioned imitation learning. Science Robotics (2025). https://pubmed.ncbi.nlm.nih.gov/40632876/ Title and PMID matched to indexed primary record on 1 December 2026; claim-level full-text review pending.
 
 [^hc-e360]: CDC FluSight 2025–2026 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html [Registry record](../../evidence/SOURCES.md#e360).
 
 [^hc-e361]: CDC FluSight 2024–2025 evaluation. https://www.cdc.gov/flu-forecasting/evaluation/2024-2025-report.html [Registry record](../../evidence/SOURCES.md#e361).
+
+[^hc-e363]: ECDC European Respiratory Diseases Forecasting Hub (RespiCast). https://www.ecdc.europa.eu/en/publications-data/european-respiratory-diseases-forecasting-hub-respicast [Registry record](../../evidence/SOURCES.md#e363).
+
+[^hc-e364]: Performance evaluation of RespiCast ensemble forecasts, 2023/24 (2025 preprint). https://www.medrxiv.org/content/10.1101/2025.10.30.25339155v1.full [Registry record](../../evidence/SOURCES.md#e364).
+
+[^hc-e370]: Folkhälsomyndigheten, description of respiratory virus surveillance sources. https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/ [Registry record](../../evidence/SOURCES.md#e370).
 
 [^hc-e373]: CDC. Updated Guidelines for Evaluating Public Health Surveillance Systems (2001). https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm [Registry record](../../evidence/SOURCES.md#e373).
 
@@ -817,5 +823,13 @@ References recovered from explicit source/claim identifiers, existing external l
 [^hc-e375]: Bernal, Cummins and Gasparrini. Interrupted time series regression for the evaluation of public health interventions: a tutorial (2017). https://doi.org/10.1093/ije/dyw098 [Registry record](../../evidence/SOURCES.md#e375).
 
 [^hc-e376]: Bernal, Cummins and Gasparrini. The use of controls in interrupted time series studies of public health interventions (2018). https://doi.org/10.1093/ije/dyy135 [Registry record](../../evidence/SOURCES.md#e376).
+
+[^hc-url-19]: Source record: https://www.oecd.org/en/publications/2026/11/health-at-a-glance-europe-2026_9f30332f/full-report/financing-of-health-expenditure_35963b25.html. See the dated citation audit for retrieval status.
+
+[^hc-url-20]: Source record: https://eurohealthobservatory.who.int/publications/i/health-financing-in-europe-collection-coverage-pooling-and-purchasing. See the dated citation audit for retrieval status.
+
+[^hc-e012]: OECD/European Commission. Health at a Glance: Europe 2026. https://doi.org/10.1787/64707ff8-en [Registry record](../../evidence/SOURCES.md#e012).
+
+[^hc-url-21]: Source record: https://eurohealthobservatory.who.int/publications/i/sweden-health-system-summary-2024/. See the dated citation audit for retrieval status.
 
 <!-- local-citations:end -->

@@ -6,7 +6,7 @@ Imagine contacting healthcare and being able to explain your situation once, get
 
 That is the future Healthcare 2040 wants to help build.
 
-Artificial intelligence is already useful for some healthcare tasks, such as helping prepare notes and organizing information. Research also suggests that advanced AI can perform well on certain medical reasoning tests. A test is not the same as proving that a system can safely treat people, and AI can make mistakes. We want healthcare to use better tools as they are demonstrated to work, with safeguards that actually protect patients.
+Artificial intelligence is already useful for some healthcare tasks, such as helping prepare notes and organizing information. Research also suggests that advanced AI can perform well on certain medical reasoning tests. A test is not the same as proving that a system can safely treat people, and AI can make mistakes. We want healthcare to use better tools as they are demonstrated to work, with safeguards that actually protect patients.[^hc-e003][^hc-e001][^hc-e038]
 
 ## What could improve
 
@@ -30,3 +30,16 @@ We believe technological progress can be used to strengthen healthcare's human p
 - [Healthcare should remain available when technology fails](operational-continuity.md)
 
 - [Collaboration should make care easier, not leave responsibility unclear](mutual-aid.md)
+<!-- local-citations:begin -->
+
+## References (local footnotes)
+
+References recovered from explicit source/claim identifiers, existing external locators, and recorded editorial mappings. The [evidence policy](../../EVIDENCE_POLICY.md) and [source registry](../../evidence/SOURCES.md) retain appraisal status; citation presence does not establish claim support, independent verification, or clinical authorization. Unmatched locators are expressly unverified.
+
+[^hc-e003]: Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253 [Registry record](../../evidence/SOURCES.md#e003).
+
+[^hc-e001]: Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5 [Registry record](../../evidence/SOURCES.md#e001).
+
+[^hc-e038]: Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 [Registry record](../../evidence/SOURCES.md#e038).
+
+<!-- local-citations:end -->

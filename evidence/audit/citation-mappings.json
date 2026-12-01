@@ -29,7 +29,20 @@
     ],
     "488": [
       "E360",
-      "E361"
+      "E361",
+      "E363",
+      "E364",
+      "E370"
+    ],
+    "504": [
+      "E012",
+      "E121",
+      "https://www.oecd.org/en/publications/2026/11/health-at-a-glance-europe-2026_9f30332f/full-report/financing-of-health-expenditure_35963b25.html",
+      "https://eurohealthobservatory.who.int/publications/i/health-financing-in-europe-collection-coverage-pooling-and-purchasing"
+    ],
+    "506": [
+      "E218",
+      "https://eurohealthobservatory.who.int/publications/i/sweden-health-system-summary-2024/"
     ]
   },
   "blueprint/healthcare-professionals/BOOK.md": {
@@ -42,6 +55,11 @@
     ]
   },
   "blueprint/public/BOOK.md": {
+    "14": [
+      "E001",
+      "E003",
+      "E107"
+    ],
     "48": [
       "C060"
     ],
@@ -78,6 +96,13 @@
       "E354",
       "E355",
       "E189"
+    ]
+  },
+  "blueprint/public/README.md": {
+    "9": [
+      "E003",
+      "E001",
+      "E038"
     ]
   }
 }
