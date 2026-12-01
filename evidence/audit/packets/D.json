@@ -20,10 +20,13 @@
       "sources": [
         {
           "id": "E047",
-          "locator": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en"
+          "locator": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
+          "preferred_source_id": "E047"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -42,14 +45,18 @@
       "sources": [
         {
           "id": "E049",
-          "locator": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etableringen-av-en-nationell-digital-infrastruktur-i-halso--och-sjukvarden/"
+          "locator": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etableringen-av-en-nationell-digital-infrastruktur-i-halso--och-sjukvarden/",
+          "preferred_source_id": "E049"
         },
         {
           "id": "E050",
-          "locator": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/utveckla-arbetet-med-nationell-vardformedling/"
+          "locator": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/utveckla-arbetet-med-nationell-vardformedling/",
+          "preferred_source_id": "E050"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -68,10 +75,13 @@
       "sources": [
         {
           "id": "E052",
-          "locator": "https://www.england.nhs.uk/2026/07/nhs-accelerates-artificial-intelligence-rollout-to-cut-waiting-times-and-improve-care-for-millions/"
+          "locator": "https://www.england.nhs.uk/2026/07/nhs-accelerates-artificial-intelligence-rollout-to-cut-waiting-times-and-improve-care-for-millions/",
+          "preferred_source_id": "E052"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -90,14 +100,18 @@
       "sources": [
         {
           "id": "E054",
-          "locator": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f"
+          "locator": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f",
+          "preferred_source_id": "E054"
         },
         {
           "id": "E076",
-          "locator": "https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/federal-interoperability"
+          "locator": "https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/federal-interoperability",
+          "preferred_source_id": "E076"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -116,10 +130,13 @@
       "sources": [
         {
           "id": "E056",
-          "locator": "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle"
+          "locator": "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle",
+          "preferred_source_id": "E056"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -138,10 +155,13 @@
       "sources": [
         {
           "id": "E057",
-          "locator": "https://www.moh.gov.sg/others/health-regulation/health-information-protection/"
+          "locator": "https://www.moh.gov.sg/others/health-regulation/health-information-protection/",
+          "preferred_source_id": "E057"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -160,10 +180,13 @@
       "sources": [
         {
           "id": "E059",
-          "locator": "https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx"
+          "locator": "https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx",
+          "preferred_source_id": "E059"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -182,10 +205,13 @@
       "sources": [
         {
           "id": "E060",
-          "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3"
+          "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244526&lang=2&reg=3",
+          "preferred_source_id": "E060"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -204,10 +230,13 @@
       "sources": [
         {
           "id": "E062",
-          "locator": "https://www.who.int/publications-detail-redirect/9789240010567"
+          "locator": "https://www.who.int/publications-detail-redirect/9789240010567",
+          "preferred_source_id": "E062"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -226,7 +255,8 @@
       "sources": [
         {
           "id": "E099",
-          "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+          "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
+          "preferred_source_id": "E099"
         }
       ],
       "themes": [
@@ -250,11 +280,13 @@
       "sources": [
         {
           "id": "E207",
-          "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care"
+          "locator": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care",
+          "preferred_source_id": "E005"
         },
         {
           "id": "E208",
-          "locator": "https://www.who.int/europe/news-room/events/item/2026/11/27/default-calendar/introducing-roadmap-for-action-on-ai-in-health-in-the-who-european-region-2026-2033"
+          "locator": "https://www.who.int/europe/news-room/events/item/2026/11/27/default-calendar/introducing-roadmap-for-action-on-ai-in-health-in-the-who-european-region-2026-2033",
+          "preferred_source_id": "E208"
         }
       ],
       "themes": [
@@ -278,7 +310,8 @@
       "sources": [
         {
           "id": "E206",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+          "preferred_source_id": "E206"
         }
       ],
       "themes": [
@@ -302,10 +335,13 @@
       "sources": [
         {
           "id": "E206",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+          "preferred_source_id": "E206"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -324,10 +360,13 @@
       "sources": [
         {
           "id": "E210",
-          "locator": "https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health"
+          "locator": "https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health",
+          "preferred_source_id": "E210"
         }
       ],
-      "themes": [],
+      "themes": [
+        "T17"
+      ],
       "recommendations": [],
       "review_status": "pending"
     },
@@ -346,7 +385,8 @@
       "sources": [
         {
           "id": "E218",
-          "locator": "https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/"
+          "locator": "https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/",
+          "preferred_source_id": "E218"
         }
       ],
       "themes": [
@@ -372,7 +412,8 @@
       "sources": [
         {
           "id": "E219",
-          "locator": "https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/"
+          "locator": "https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/",
+          "preferred_source_id": "E219"
         }
       ],
       "themes": [
@@ -396,11 +437,13 @@
       "sources": [
         {
           "id": "E222",
-          "locator": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary"
+          "locator": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary",
+          "preferred_source_id": "E222"
         },
         {
           "id": "E223",
-          "locator": "https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework"
+          "locator": "https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework",
+          "preferred_source_id": "E223"
         }
       ],
       "themes": [
@@ -424,7 +467,8 @@
       "sources": [
         {
           "id": "E224",
-          "locator": "https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule"
+          "locator": "https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule",
+          "preferred_source_id": "E224"
         }
       ],
       "themes": [
@@ -448,15 +492,18 @@
       "sources": [
         {
           "id": "E274",
-          "locator": "https://doi.org/10.1787/bcdd9304-en"
+          "locator": "https://doi.org/10.1787/bcdd9304-en",
+          "preferred_source_id": "E274"
         },
         {
           "id": "E275",
-          "locator": "https://www.oecd.org/en/about/programmes/strategic-foresight.html"
+          "locator": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
+          "preferred_source_id": "E275"
         },
         {
           "id": "E276",
-          "locator": "https://www.undp.org/future-development/publications/undps-foresight-strategic-planning-toolkit"
+          "locator": "https://www.undp.org/future-development/publications/undps-foresight-strategic-planning-toolkit",
+          "preferred_source_id": "E276"
         }
       ],
       "themes": [
@@ -480,11 +527,13 @@
       "sources": [
         {
           "id": "E277",
-          "locator": "https://www.who.int/health-topics/integrated-people-centered-care"
+          "locator": "https://www.who.int/health-topics/integrated-people-centered-care",
+          "preferred_source_id": "E171"
         },
         {
           "id": "E278",
-          "locator": "https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services"
+          "locator": "https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services",
+          "preferred_source_id": "E278"
         }
       ],
       "themes": [
@@ -508,7 +557,8 @@
       "sources": [
         {
           "id": "E279",
-          "locator": "https://doi.org/10.17226/25982"
+          "locator": "https://doi.org/10.17226/25982",
+          "preferred_source_id": "E279"
         }
       ],
       "themes": [
@@ -534,7 +584,8 @@
       "sources": [
         {
           "id": "E288",
-          "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+          "locator": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
+          "preferred_source_id": "E099"
         }
       ],
       "themes": [
@@ -560,7 +611,8 @@
       "sources": [
         {
           "id": "E291",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+          "preferred_source_id": "E206"
         }
       ],
       "themes": [
@@ -588,7 +640,8 @@
       "sources": [
         {
           "id": "E291",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+          "preferred_source_id": "E206"
         }
       ],
       "themes": [
@@ -614,15 +667,18 @@
       "sources": [
         {
           "id": "E071",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/sweden_e51ede07-en.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/sweden_e51ede07-en.html",
+          "preferred_source_id": "E071"
         },
         {
           "id": "E072",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/germany_99d672fb-en.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/germany_99d672fb-en.html",
+          "preferred_source_id": "E072"
         },
         {
           "id": "E073",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/japan_319bfc39-en.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/japan_319bfc39-en.html",
+          "preferred_source_id": "E073"
         }
       ],
       "themes": [
@@ -646,7 +702,8 @@
       "sources": [
         {
           "id": "E293",
-          "locator": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/notfallreform/faq-notfallreform"
+          "locator": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/notfallreform/faq-notfallreform",
+          "preferred_source_id": "E293"
         }
       ],
       "themes": [
@@ -670,7 +727,8 @@
       "sources": [
         {
           "id": "E294",
-          "locator": "https://www.bundesgesundheitsministerium.de/aerztliche-verguetung/seite"
+          "locator": "https://www.bundesgesundheitsministerium.de/aerztliche-verguetung/seite",
+          "preferred_source_id": "E294"
         }
       ],
       "themes": [
@@ -694,11 +752,13 @@
       "sources": [
         {
           "id": "E295",
-          "locator": "https://www.moh.gov.sg/newsroom/white-paper-on-healthier-sg/"
+          "locator": "https://www.moh.gov.sg/newsroom/white-paper-on-healthier-sg/",
+          "preferred_source_id": "E295"
         },
         {
           "id": "E296",
-          "locator": "https://www.moh.gov.sg/newsroom/national-health-surveys-show-singaporeans-are-embracing-healthier-lifestyles--with-a-need-to-improve-our-diet-quality-/"
+          "locator": "https://www.moh.gov.sg/newsroom/national-health-surveys-show-singaporeans-are-embracing-healthier-lifestyles--with-a-need-to-improve-our-diet-quality-/",
+          "preferred_source_id": "E296"
         }
       ],
       "themes": [
@@ -722,7 +782,8 @@
       "sources": [
         {
           "id": "E297",
-          "locator": "https://www.moh.gov.sg/newsroom/enhancing-quality-and-coordination-of-care/"
+          "locator": "https://www.moh.gov.sg/newsroom/enhancing-quality-and-coordination-of-care/",
+          "preferred_source_id": "E297"
         }
       ],
       "themes": [
@@ -746,7 +807,8 @@
       "sources": [
         {
           "id": "E299",
-          "locator": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160081&id=160081&lang=3&reg=3"
+          "locator": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160081&id=160081&lang=3&reg=3",
+          "preferred_source_id": "E299"
         }
       ],
       "themes": [
@@ -770,7 +832,8 @@
       "sources": [
         {
           "id": "E300",
-          "locator": "https://www.who.int/publications/i/item/9789240110298"
+          "locator": "https://www.who.int/publications/i/item/9789240110298",
+          "preferred_source_id": "E300"
         }
       ],
       "themes": [
@@ -794,7 +857,8 @@
       "sources": [
         {
           "id": "E326",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/42201879/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42201879/",
+          "preferred_source_id": "E326"
         }
       ],
       "themes": [
@@ -818,7 +882,8 @@
       "sources": [
         {
           "id": "E206",
-          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html"
+          "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
+          "preferred_source_id": "E206"
         }
       ],
       "themes": [
@@ -842,7 +907,8 @@
       "sources": [
         {
           "id": "E351",
-          "locator": "https://pubmed.ncbi.nlm.nih.gov/41499769/"
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41499769/",
+          "preferred_source_id": "E351"
         }
       ],
       "themes": [
@@ -866,7 +932,8 @@
       "sources": [
         {
           "id": "E368",
-          "locator": "https://www.who.int/publications/i/item/9789240074064"
+          "locator": "https://www.who.int/publications/i/item/9789240074064",
+          "preferred_source_id": "E368"
         }
       ],
       "themes": [
@@ -890,7 +957,8 @@
       "sources": [
         {
           "id": "E370",
-          "locator": "https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/"
+          "locator": "https://www.folkhalsomyndigheten.se/statistik-och-data/lagesrapporter/luftvagsvirus-lagesrapporter/beskrivning-av-datakallor-for-overvakning-av-luftvagsvirus/",
+          "preferred_source_id": "E370"
         }
       ],
       "themes": [
@@ -914,7 +982,8 @@
       "sources": [
         {
           "id": "E374",
-          "locator": "https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance"
+          "locator": "https://www.who.int/news-room/questions-and-answers/item/q-a-ethics-in-public-health-surveillance",
+          "preferred_source_id": "E374"
         }
       ],
       "themes": [
