@@ -1,5 +1,15 @@
 // Conservative structural migration; does not certify external source identity or scientific support.
-function extractUrls(s){return [...s.matchAll(/https?:\/\/[^\s)>\]`"']+/g)].map(m=>m[0].replace(/[.,;:]+$/,""))}
+function extractUrls(s){
+ const urls=[];
+ for(const m of s.matchAll(/https?:\/\/[^\s<>\[\]`"']+/g)){
+  let u=m[0].replace(/[.,;:]+$/,"");
+  // Strip surrounding Markdown punctuation, not balanced DOI parentheses.
+  let opens=0,closes=0;for(const c of u){if(c==="(")opens++;if(c===")")closes++;}
+  while(u.endsWith(")")&&closes>opens){u=u.slice(0,-1).replace(/[.,;:]+$/,"");closes--;}
+  if(u.length>8)urls.push(u);
+ }
+ return urls;
+}
 function buildRegistry(sourceText,claimsJson){
  const sourceRecords=new Map();for(const block of sourceText.split(/(?=^## E\d{3}[ \t]*\r?$)/m)){const m=block.match(/^## (E\d{3})[ \t]*\r?\n([\s\S]*)/);if(!m)continue;const record=m[2].split(/^#{1,3} /m)[0].trim();sourceRecords.set(m[1],{identity:record.split(/\r?\n/)[0],record})}
  const claims=new Map(JSON.parse(claimsJson).claims.map(c=>[c.id,c.sources])),identityIndex=new Map(),recordIndex=new Map();function insert(index,loc,id){if(!index.has(loc))index.set(loc,new Set());index.get(loc).add(id)}for(const [id,rec] of sourceRecords){for(const loc of extractUrls(rec.identity))insert(identityIndex,loc,id);for(const loc of extractUrls(rec.record))insert(recordIndex,loc,id)}return {sourceRecords,claims,identityIndex,recordIndex}
