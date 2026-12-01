@@ -318,3 +318,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Audience participation and practical implementation exercises
 
 [Audience review toolkit](blueprint/editorial/audience-review/README.md) · [Public glossary](blueprint/public/GLOSSARY.md) · [Accessibility review](blueprint/public/ACCESSIBILITY_REVIEW.md) · [Professional training cards](blueprint/healthcare-professionals/TRAINING_CARDS.md) · [Policy decision cards](blueprint/policymakers/DECISION_CARDS.md). 18 fictional scenarios and 54 audience-specific prompts; actual recruitment and independent review remain pending.
+
+## Issue-linked development register
+
+[Roadmap deliverables and next actions](blueprint/editorial/issue-tracker/ISSUE_DELIVERABLES.md) · [Verification workflow](blueprint/editorial/issue-tracker/README.md). Dated snapshot of 25 substantive open workstreams, 25 confirmed primary draft paths and 89 identified artifact paths. All remain subject to the actual issue definitions of done and independent review.
