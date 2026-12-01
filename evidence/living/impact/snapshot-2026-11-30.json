@@ -1,16 +1,16 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 689,
-    "edges": 506,
-    "sources": 462,
-    "distinct_registered_primary_locators": 455,
+    "nodes": 699,
+    "edges": 516,
+    "sources": 466,
+    "distinct_registered_primary_locators": 459,
     "declared_source_alias_groups": 7,
     "declared_alias_source_records": 7,
-    "claims": 196,
+    "claims": 201,
     "recommendations": 12,
-    "themes": 19,
-    "sources_without_registered_dependents": 249,
+    "themes": 20,
+    "sources_without_registered_dependents": 248,
     "claims_without_registered_downstream": 0
   },
   "source_impact": [
@@ -3897,17 +3897,23 @@
     },
     {
       "source": "E456",
-      "claims": 0,
+      "claims": 1,
       "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "themes": 1,
+      "affected_ids": [
+        "C197",
+        "T20"
+      ]
     },
     {
       "source": "E457",
-      "claims": 0,
+      "claims": 1,
       "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "themes": 1,
+      "affected_ids": [
+        "C198",
+        "T20"
+      ]
     },
     {
       "source": "E458",
@@ -3939,6 +3945,43 @@
     },
     {
       "source": "E462",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E463",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C199",
+        "T20"
+      ]
+    },
+    {
+      "source": "E464",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C200",
+        "T20"
+      ]
+    },
+    {
+      "source": "E465",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C201",
+        "T20"
+      ]
+    },
+    {
+      "source": "E466",
       "claims": 0,
       "recommendations": 0,
       "themes": 0,
