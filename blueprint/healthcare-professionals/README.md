@@ -30,6 +30,9 @@ This working guide is not a clinical protocol. Follow local policies and applica
 
 - [Accountable collaboration across care services](mutual-aid.md)
 
+
+[Professional training and workflow review cards](TRAINING_CARDS.md) · [Audience-review exercises](../editorial/audience-review/README.md). Fictional tabletop learning materials, not clinical certification or deployment authority.
+
 ## References
 
 Source identities are reproduced from the canonical evidence register. Existing source-access and appraisal limitations are unchanged; this migration is not a new appraisal or a complete audit of uncited prose.
