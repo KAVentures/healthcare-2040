@@ -293,3 +293,8 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Operational recovery and continuity after withdrawal
 
 [Implementation design](implementation/infrastructure/federated-context/OPERATIONAL_RECOVERY.md) · [Protocol](research/protocols/operational-recovery-frontier.md) · [Recovery laboratory](research/simulations/operational-recovery-frontier/README.md) · [Working note](research/working-papers/operational-recovery-frontier.md). 104,976 fictional runs and 6,718,464 reproducible period records; no clinical deployment or staffing recommendation.
+
+
+## Mutual aid and receiving-service accountability
+
+[Implementation design](implementation/infrastructure/federated-context/MUTUAL_AID.md) · [Protocol](research/protocols/mutual-aid-accountability.md) · [Laboratory](research/simulations/mutual-aid-accountability/README.md) · [Working note](research/working-papers/mutual-aid-accountability.md). 209,952 fictional runs and 26,873,856 reproducible periods; no clinical deployment or staffing recommendation.

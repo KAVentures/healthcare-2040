@@ -27,3 +27,5 @@ Clinicians may increasingly focus on complex cases, physical examinations and pr
 This working guide is not a clinical protocol. Follow local policies and applicable law; use the [shared blueprint](../shared-foundation/README.md) and [assurance framework](../../governance/AUTONOMY.md) for the reasoning.
 
 - [Continuity when a digital or AI service is withdrawn](operational-continuity.md)
+
+- [Accountable collaboration across care services](mutual-aid.md)

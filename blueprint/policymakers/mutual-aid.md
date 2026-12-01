@@ -1,0 +1,5 @@
+# Shared resilience without exporting unmet need
+
+Working policy chapter for independent review. An AI-native healthcare system should make collaboration across institutions easier without concealing the work or costs transferred to others. Mutual aid needs verified authority, personnel, access to necessary information, genuine available capacity and accountable clinical follow-through. A shared technology platform or acknowledgement alone is not enough.
+
+Require evaluation across both sending and receiving services, with patient outcomes, continuity, unresolved responsibilities, privacy, equity, resource use and effects on ordinary care measured separately. Consider investing in resilient local pathways and conventional staffing as strong alternatives, not only wider technical connectivity. Publish failures and withdrawals. The [research programme](../../implementation/infrastructure/federated-context/MUTUAL_AID.md) uses fictional examples to examine the accounting mechanisms and does not provide operational or national policy prescriptions.

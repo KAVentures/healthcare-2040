@@ -32,3 +32,5 @@ Use the [100-day plan and phase gates](../../implementation/ROADMAP.md). Require
 This is an initial proposed policy framework; legal and empirical details require local research. See [international profiles](../../systems/README.md) and [evidence policy](../../EVIDENCE_POLICY.md).
 
 - [Building healthcare that can safely change course](operational-continuity.md)
+
+- [Shared resilience without exporting unmet need](mutual-aid.md)
