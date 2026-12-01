@@ -2,14 +2,14 @@
   "schema": 1,
   "asOf": "2026-12-01",
   "baseRevision": "408d7539adc142499e2e90f89d9ebcb996f89a82",
-  "notice": "Editorial issue snapshot and proposed next actions. Draft artifact existence does not establish issue completion, scientific validity or clinical approval. Priorities are provisional editorial choices, not GitHub priority labels. Refresh against live issues and verify paths from a checkout.",
+  "notice": "Editorial issue snapshot based on the is:issue is:open search on 1 December 2026. All 25 primary artifact paths were retrieved at the pinned base-derived branch; companion paths are identified for local checkout verification. The issue search returned null in its per-record state field, so open-query-match records the actual query scope rather than an independently fetched state field. Presence of drafts is not issue completion, scientific validity or clinical approval. Priorities are provisional editorial choices, not GitHub labels. Refresh against live issues and verify paths from a checkout.",
   "issues": [
     {
       "workstreamId": "HC2040-01",
       "githubIssue": 1,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/1",
       "title": "Research methodology and independent verification",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "METHODOLOGY.md; evidence schemas; a completed pilot extraction; reproducible search log",
       "priority": "P0",
       "workstream": "Independent verification",
@@ -19,7 +19,7 @@
         "evidence/audit/REVIEW_INTAKE.md",
         "research/evidence-reviews/2026-publication-anchor-recheck.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Prepare a dated, reproducible pilot extraction for a bounded question. Record exact database queries, inclusion decisions, duplicate study families, primary locator, endpoint, denominator and uncertainty. Have independent clinical/methods reviewers appraise it.",
       "externalBlocker": "Two reviewers and lawful primary-source access; no invented review or universal certainty grade.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -29,7 +29,7 @@
       "githubIssue": 2,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/2",
       "title": "State of AI capabilities and safety: longitudinal evidence",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Dated capability/safety evidence review; benchmark version registry; counterevidence; scenario curves and uncertainty",
       "priority": "P0",
       "workstream": "Capability and safety",
@@ -38,7 +38,7 @@
         "research/evidence-reviews/2026-safety-capability-frontier.md",
         "implementation/safety-frontier/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Build a version-level benchmark and clinical evaluation register that separates model release, test date, task, comparator, retrieval/tool settings, dataset contamination risk, clinical outcomes and scope. Recheck the highest-impact current anchors and contrary findings.",
       "externalBlocker": "Primary source access, benchmark artifacts and independent appraisal; no cross-version rankings from incomparable tests.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -48,7 +48,7 @@
       "githubIssue": 3,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/3",
       "title": "AI-native healthcare architecture and autonomy ladder",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Architecture diagrams; task/action risk matrix; autonomy and fallback specifications; implementation cases",
       "priority": "P1",
       "workstream": "Architecture and autonomy",
@@ -58,7 +58,7 @@
         "implementation/deployment/WORKFLOW_RECORD.md",
         "implementation/deployment/GATE_RECORD.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Add concrete versioned action contracts for a narrowly bounded administrative task and a clinical coordination task; map prohibited actions, verification, actual receiver, fallback, material change and observed completion to the autonomy ladder.",
       "externalBlocker": "Locally verified authority, task-specific evidence and independent review before any live clinical use.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -68,7 +68,7 @@
       "githubIssue": 4,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/4",
       "title": "Implementation phases 2026–2040 and first 100 days",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Phased roadmap; dependency map; procurement and evaluation checklists; KPI dictionary",
       "priority": "P1",
       "workstream": "Implementation phases",
@@ -77,7 +77,7 @@
         "implementation/national-programme/README.md",
         "implementation/national-programme/rollout/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Turn the first-100-days plan into a dependency-based implementation record with accountable roles, actual local baseline data, recurring resource needs, evidence gate and decision dates. Work through an explicitly fictional example before a locally reviewed pilot.",
       "externalBlocker": "Actual institution, responsible owners, lawful scope and measured baseline; no date-driven clinical approval.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -87,7 +87,7 @@
       "githubIssue": 5,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/5",
       "title": "Optimal sequencing of AI investments",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Reproducible model and sensitivity analyses; benchmark against published cases; falsification protocol; no unsupported novelty claims",
       "priority": "P1",
       "workstream": "Investment sequencing",
@@ -97,7 +97,7 @@
         "research/simulations/investment/README.md",
         "research/simulations/uncertainty-aware-capacity-selection/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Select a published operational case and reconstruct the identifiable baseline and intervention parameters. Compare a bottleneck-first strategy, strongest conventional improvement, task-first strategy and combined investment; report parameter gaps and sensitivity.",
       "externalBlocker": "Published primary operational data and independently justified model assumptions; no fitting invented parameters to a favorable result.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -107,7 +107,7 @@
       "githubIssue": 6,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/6",
       "title": "From time saved to whole-system productivity",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Evidence review; economic model; metric definitions; prospective study protocol",
       "priority": "P1",
       "workstream": "Task-to-system productivity",
@@ -117,7 +117,7 @@
         "research/simulations/workload-reform-frontier/README.md",
         "implementation/deployment/outcome-accountability/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Build a primary-source extraction table for task time, paid and unpaid work by role, rework, quality, actual completed care, patient burden and cost. Identify where existing evidence does not measure conversion of time into benefit.",
       "externalBlocker": "Actual time and service measurements, independent appraisal and local workforce participation.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -127,7 +127,7 @@
       "githubIssue": 7,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/7",
       "title": "Human–AI task allocation and future healthcare workforce",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Task taxonomy; allocation scenarios; competency roadmap; empirical validation design",
       "priority": "P1",
       "workstream": "Workforce and competence",
@@ -137,7 +137,7 @@
         "blueprint/healthcare-professionals/TRAINING_CARDS.md",
         "research/protocols/education-competence.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Create role-specific proposed competency matrices for physicians, nurses, allied staff and administrators, with separate assisted performance, independent retention, practical competence and fallback assessment; define comparative evaluation.",
       "externalBlocker": "Role experts, education and workforce representatives, suitable clinical assessment and local professional authority.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -147,7 +147,7 @@
       "githubIssue": 8,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/8",
       "title": "Emergency department, inpatient flow and hospital operations",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Reproducible synthetic model first; calibration plan; clinical balancing metrics; operational playbook",
       "priority": "P1",
       "workstream": "Emergency and hospital flow",
@@ -157,7 +157,7 @@
         "implementation/hospital-2040/OPERATIONAL_MEASUREMENT.md",
         "research/protocols/hospital-operating-model.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Prepare a calibration dossier for a real ED/inpatient pathway: distributions and time windows for arrivals, assessment, diagnostics, staffed-bed boarding, discharge and receiving care; explicitly document missing data and held-out validation design.",
       "externalBlocker": "Authorized aggregated service data, calibration and independent verification; synthetic results cannot estimate local waiting or safety.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -167,7 +167,7 @@
       "githubIssue": 9,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/9",
       "title": "Primary care, access and continuous patient navigation",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Evidence matrix; pathway designs; staged pilots; patient-facing safeguards",
       "priority": "P1",
       "workstream": "Primary care and navigation",
@@ -177,7 +177,7 @@
         "research/protocols/primary-community-2040.md",
         "research/protocols/longitudinal-panel-accountability.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Define a prospective access and follow-up comparison including nonusers, contact, actual receiving work, eligible denominator, missingness and patient choice. Use the newly registered positive and null conventional follow-up trials as distinct comparators.",
       "externalBlocker": "Local pathway owners, independent reference sampling, actual outcome and access data; no AI effect inferred from conventional trials.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -187,7 +187,7 @@
       "githubIssue": 10,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/10",
       "title": "Diagnostics, treatment and longitudinal follow-up",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Intervention cards with evidence and boundaries; prospective endpoints; evaluation protocols",
       "priority": "P1",
       "workstream": "Diagnostics and follow-up",
@@ -197,7 +197,7 @@
         "research/evidence-reviews/2026-precision-diagnostics.md",
         "implementation/deployment/outcome-accountability/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Choose a narrowly specified diagnostic pathway and construct an endpoint ladder from information acquisition to clinically appropriate completed care, paired new and corrected errors, downstream resource needs and clinically meaningful harms. Recheck the primary sources and corrections.",
       "externalBlocker": "Independent clinical and methods appraisal; actual task-specific endpoint definitions and authority.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -207,7 +207,7 @@
       "githubIssue": 11,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/11",
       "title": "Prevention, public health, mental health and community care",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Evidence reviews; example pathways; equity and safety measures",
       "priority": "P1",
       "workstream": "Prevention and community care",
@@ -217,7 +217,7 @@
         "implementation/public-health-2040/REPRESENTATIVENESS.md",
         "research/protocols/longitudinal-panel-accountability.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Develop an integrated comparison of strengthened ordinary outreach and bounded support with complete eligible cohorts, refusal, noncontact, actual service, delayed outcomes and safeguards for privacy and voluntary participation.",
       "externalBlocker": "Patient/community participation, clinical and public-health review, actual programme capacity and consent/data governance where applicable.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -227,7 +227,7 @@
       "githubIssue": 12,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/12",
       "title": "Administration, documentation and financial workflows",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Intervention cards; cost/benefit template; deployment gates; audit methods",
       "priority": "P1",
       "workstream": "Administration",
@@ -237,7 +237,7 @@
         "research/simulations/administrative-burden/README.md",
         "research/protocols/administrative-redesign.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Create a standard extraction sheet for documentation, coding or referral workflow studies that separates time, accuracy, actual cycle time, rework by role, reimbursement redistribution and patient burden; include counterevidence and conventional simplification.",
       "externalBlocker": "Primary study access, local baseline workflow and independent appraisal; no revenue transfer classified as societal savings.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -247,7 +247,7 @@
       "githubIssue": 13,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/13",
       "title": "International comparison and causal transportability",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Comparative matrix; transportability protocol; source and target evidence requirements",
       "priority": "P1",
       "workstream": "Transportability",
@@ -257,7 +257,7 @@
         "systems/COMPARATIVE_IMPLEMENTATION_2040.md",
         "research/simulations/transportability-bounds/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Select one source/target service pair and complete a transfer dossier with explicit causal mechanism, effect modifiers, overlap, actual scope, population, access, capacity, language, financing and outcome definitions. Identify nontransportable elements.",
       "externalBlocker": "Locally qualified experts and source/target data; no copying effect sizes between incomparable contexts.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -267,7 +267,7 @@
       "githubIssue": 14,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/14",
       "title": "Sweden implementation roadmap",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Sourced Sweden profile; role-specific roadmap; regional pilot design; legal verification",
       "priority": "P1",
       "workstream": "Sweden",
@@ -277,7 +277,7 @@
         "systems/COMPARATIVE_PILOT_MATRIX.md",
         "research/evidence-reviews/2026-clinical-authority.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Produce a Sweden-specific pilot readiness worksheet for a region/municipality interface with sourced current responsibilities, national infrastructure availability, actual receiving capacity, baseline data requirements, clinical authority and independent legal verification.",
       "externalBlocker": "Regional and municipal operator input, current official legal text and local review; no assumed equivalence across regions.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -287,7 +287,7 @@
       "githubIssue": 15,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/15",
       "title": "England/NHS and US implementation roadmaps",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Two sourced profiles and locally tailored phased plans",
       "priority": "P1",
       "workstream": "England and United States",
@@ -297,7 +297,7 @@
         "systems/COMPARATIVE_PILOT_MATRIX.md",
         "research/evidence-reviews/2026-international-infrastructure.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Deepen separate England and US decision cards for a locally defined workflow, distinguishing announced national plans, actual commissioning/payment and infrastructure availability, relevant payer or provider scope and review requirements.",
       "externalBlocker": "Local expert confirmation and current official source extraction; distinguish devolved UK systems and US payer/provider heterogeneity.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -307,7 +307,7 @@
       "githubIssue": 16,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/16",
       "title": "Germany, Singapore, Japan and India implementation roadmaps",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Four sourced profiles; transportability comparisons; context-specific deployment gates",
       "priority": "P1",
       "workstream": "Germany, Singapore, Japan, India",
@@ -318,7 +318,7 @@
         "systems/japan/IMPLEMENTATION_2040.md",
         "systems/india/IMPLEMENTATION_2040.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Develop one evidence-linked service pilot dossier for each jurisdiction with context-specific clinical authority, payment/ownership, language and access, actual infrastructure, ordinary alternatives and recurring costs; verify source versions and current obligations.",
       "externalBlocker": "Local reviewers and current official sources in relevant languages; avoid treating country-level policies as delivered care.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -328,7 +328,7 @@
       "githubIssue": 17,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/17",
       "title": "Resource-constrained and rural healthcare systems",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Multiple setting archetypes; cost and access scenarios; implementation and evaluation plans",
       "priority": "P1",
       "workstream": "Resource-constrained and rural settings",
@@ -338,7 +338,7 @@
         "research/simulations/rural-service-continuity/README.md",
         "research/protocols/resource-constrained-care.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Create two clearly distinguished local-service archetypes using actual source-grounded constraints where available; account for power, connectivity, staff, medicines, transport, offline reconciliation and patient choice. Compare conventional investments.",
       "externalBlocker": "Local ownership and contextual data, independent appraisal and operational feasibility; no universal LMIC assumptions.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -348,7 +348,7 @@
       "githubIssue": 18,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/18",
       "title": "Safety engineering, oversight, liability and patient rights",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Safety case template; monitoring and escalation playbook; legal crosswalk; failure-mode analysis",
       "priority": "P0",
       "workstream": "Safety and accountability",
@@ -359,7 +359,7 @@
         "research/evidence-reviews/2026-clinical-authority.md",
         "implementation/deployment/outcome-accountability/README.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Prepare an independently reviewable safety-case example with meaningful clinical harms, exposure denominators, ordinary-care harms, comparative oversight, common-mode failures, material change, incident ownership and actual fallback resources; map legal questions separately.",
       "externalBlocker": "Clinical safety and local legal reviewers; real service validation and accountable authorization remain required.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -369,7 +369,7 @@
       "githubIssue": 19,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/19",
       "title": "Data, interoperability, infrastructure and vendor portability",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Reference architecture; interoperability tests; procurement requirements; resilience plan",
       "priority": "P1",
       "workstream": "Infrastructure and portability",
@@ -379,7 +379,7 @@
         "research/simulations/dependency-resilience/README.md",
         "research/protocols/vendor-portability.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Define a version-pinned, synthetic interface conformance test suite for a minimal reusable context contract, covering missingness, source provenance, permissions, semantic mapping, vendor replacement and downtime. Separate schema success from real interoperability.",
       "externalBlocker": "Authoritative standards and exact version review, authorized local test environment and independent security/interoperability evaluation.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -389,7 +389,7 @@
       "githubIssue": 20,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/20",
       "title": "Healthcare economics, financing and incentives",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Economic framework; reproducible spreadsheet/code or model; evidence-backed parameter register",
       "priority": "P1",
       "workstream": "Economics and incentives",
@@ -399,7 +399,7 @@
         "research/simulations/projection-2040/README.md",
         "research/evidence-reviews/2026-transition-finance.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Build a versioned economic parameter register with units, setting, currency/year, access level and uncertainty. Populate only sourced baseline values; model unknowns as ranges, preserve actor-specific cash flows and compare conventional alternatives.",
       "externalBlocker": "Primary economic and local budget data, health-economics review and actual affordability constraints; no synthetic national savings forecast.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -409,7 +409,7 @@
       "githubIssue": 22,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/22",
       "title": "Policymaker edition and implementation toolkit",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Full draft with executive summary, country annexes, decision cards and review checklist",
       "priority": "P1",
       "workstream": "Policy edition",
@@ -419,7 +419,7 @@
         "blueprint/policymakers/POLICY_AGENDA.md",
         "systems/NATIONAL_DECISION_CARDS.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Review six decision cards against the shared claim ledger and actual country implementation evidence. Have independent policy, clinical and economics reviewers use the decision record to identify missing assumptions and alternative options.",
       "externalBlocker": "Independent review, local authority and cost/effectiveness evidence; workshop materials are not endorsed policy.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -429,7 +429,7 @@
       "githubIssue": 23,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/23",
       "title": "Healthcare professionals edition",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Full draft; workflow cards; training modules; clinical review record",
       "priority": "P1",
       "workstream": "Professional edition",
@@ -439,7 +439,7 @@
         "blueprint/editorial/audience-review/README.md",
         "implementation/deployment/WORKFLOW_RECORD.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Run a proposed review round of selected professional cards with multiple roles, measure clarity and unresolved responsibility, collect independent clinical reviewer feedback and revise the guide without implying certification.",
       "externalBlocker": "Recruitment, consent/appropriate governance, independent clinical review and versioned participant feedback.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -449,7 +449,7 @@
       "githubIssue": 24,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/24",
       "title": "Public edition and patient participation",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Full draft; patient glossary; accessibility review; feedback and corrections procedure",
       "priority": "P1",
       "workstream": "Public edition",
@@ -459,7 +459,7 @@
         "blueprint/public/ACCESSIBILITY_REVIEW.md",
         "blueprint/editorial/audience-review/FACILITATOR.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Prepare an accessible review candidate and run a proposed reader review including people with varied language/access needs and nondigital preferences. Test material distinctions and revision traceability; evaluate actual accessible output.",
       "externalBlocker": "Participant recruitment and appropriate data handling, accessibility expertise, actual comprehension evidence; no simulated feedback reported as real.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -469,7 +469,7 @@
       "githubIssue": 25,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/25",
       "title": "Living evidence infrastructure and reproducibility",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Schema validator; source audit; release checklist; reproducibility instructions",
       "priority": "P0",
       "workstream": "Evidence infrastructure",
@@ -480,7 +480,7 @@
         "evidence/audit/REVIEW_INTAKE.md",
         "evidence/audit/reference-migration.mjs"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Run complete checkout source, prose reference and generated-output audits; inspect remaining potential uncited statements and related study identities. Extend passage-level impact tracing beyond claim-linked source IDs. Record actual execution and unresolved candidates.",
       "externalBlocker": "Repository-wide execution and manual review; structural validation does not establish claim support or independent appraisal.",
       "closureStatus": "open-review-and-evaluation-pending"
@@ -490,7 +490,7 @@
       "githubIssue": 26,
       "url": "https://github.com/KAVentures/healthcare-2040/issues/26",
       "title": "External review, publication and dissemination",
-      "observedIssueState": null,
+      "observedIssueState": "open-query-match",
       "deliverables": "Reviewer protocol; public correction policy; release artifacts; dissemination plan",
       "priority": "P0",
       "workstream": "External review and publication",
@@ -501,7 +501,7 @@
         "blueprint/editorial/audience-review/README.md",
         "blueprint/editorial/PUBLIC_CORRECTIONS.md"
       ],
-      "artifactStatus": "draft-material-identified",
+      "artifactStatus": "primary-artifact-presence-confirmed",
       "nextAction": "Freeze a candidate revision; prepare reviewer packets and invite qualified independent reviewers with conflict and scope declarations, participant review and correction process. Incorporate material feedback before accessible dissemination.",
       "externalBlocker": "Human reviewers and accountable editor, actual appraisal, permissions and accessibility review; no fabricated endorsement or publication metadata.",
       "closureStatus": "open-review-and-evaluation-pending"
