@@ -1,16 +1,16 @@
-# Structural inventory — evidence release audit, 30 November 2026
+# Current structural inventory — evidence release audit
 
-Generated from canonical registries; not a count of clinical effects.
+Generated from canonical registries; not a count of clinical effects. Legacy snapshot filenames are retained for stable links.
 
 | Quantity | Count |
 |---|---:|
-| nodes | 532 |
-| edges | 424 |
-| sources | 340 |
-| claims | 168 |
+| nodes | 656 |
+| edges | 482 |
+| sources | 432 |
+| claims | 196 |
 | recommendations | 12 |
-| themes | 12 |
-| sources without registered dependents | 157 |
+| themes | 16 |
+| sources without registered dependents | 219 |
 | claims without registered downstream | 23 |
 
 [Machine-readable inventory](snapshot-2026-11-30.json). Unmapped records require editorial investigation; independent appraisal remains pending.
