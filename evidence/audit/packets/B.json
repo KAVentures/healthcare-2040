@@ -1018,6 +1018,294 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C175",
+      "priority": "standard",
+      "proposition": "In an open-label randomized trial of home-based hypertension care in rural South Africa, two bundled community-worker and remote nurse-supported arrangements had reported mean systolic blood pressure differences of −7.9 mmHg (95% CI −10.5 to −5.3) and −9.1 mmHg (−11.7 to −6.4) versus clinic-based care at six months.",
+      "design": "randomized controlled trial",
+      "setting": "Rural South Africa, adults with hypertension",
+      "comparator": "Clinic-based management",
+      "outcome": "Six-month systolic blood pressure",
+      "existing_locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "existing_limitations": "Indexed primary abstract; direct HTML blocked. Bundled intervention, not an isolated AI effect; full methods, conflicts and safety pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E348",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40888742/"
+        }
+      ],
+      "themes": [
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C176",
+      "priority": "first-pass",
+      "proposition": "A cluster-randomized noninferiority trial in rural Lesotho enrolled 807 adults with treated, controlled hypertension. The adjusted absolute difference in blood pressure control at 12 months was 5.1 percentage points (95% CI −0.9 to 11.2); the prespecified −10-point margin was met.",
+      "design": "cluster randomized noninferiority trial",
+      "setting": "103 rural villages in Lesotho, two empty clusters",
+      "comparator": "Nurse-led facility care",
+      "outcome": "12-month blood pressure control",
+      "existing_locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "existing_limitations": "Primary PubMed abstract opened, PMID 43025432. Open-label defined package and population; no extrapolation to other patients, tasks or legal authority; full appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E349",
+          "locator": "https://doi.org/10.1016/j.langlo.2026.104096"
+        }
+      ],
+      "themes": [
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C177",
+      "priority": "standard",
+      "proposition": "The indexed VITAL trial abstract reports maintained viral suppression and engagement for a bundled digitally supported differentiated rural HIV service in Lesotho versus enhanced digital documentation.",
+      "design": "cluster randomized noninferiority trial",
+      "setting": "18 rural nurse-led clinics",
+      "comparator": "Enhanced standard care with digital documentation",
+      "outcome": "Viral suppression and care engagement",
+      "existing_locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "existing_limitations": "Indexed abstract; direct retrieval blocked. Verify exact margin, estimates, safety, missingness and methods; no generalized AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E350",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/"
+        }
+      ],
+      "themes": [
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C179",
+      "priority": "first-pass",
+      "proposition": "The indexed DYNAMIC cluster-randomized trial abstract reports observed antibiotic prescribing of 37.3% versus 76.4%, with adjusted risk ratio 0.5 (95% CI 0.4–0.7), for a digital decision-support package in Tanzanian pediatric primary care.",
+      "design": "cluster randomized trial",
+      "setting": "Tanzanian primary-care facilities",
+      "comparator": "Usual care",
+      "outcome": "Antibiotic prescribing",
+      "existing_locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "existing_limitations": "Bundled point-of-care tests, training and mentorship; prescribing alone is not patient benefit. Related ePOCT+ publications may overlap.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E352",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/39715234/"
+        }
+      ],
+      "themes": [
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C180",
+      "priority": "standard",
+      "proposition": "A pragmatic cluster nonrandomized trial of ePOCT+ in 32 Rwandan health centers reported average uptake of 70% during intervention periods.",
+      "design": "nonrandomized controlled trial",
+      "setting": "Rwandan health centers",
+      "comparator": "Geographically allocated comparison group",
+      "outcome": "Intervention uptake",
+      "existing_locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "existing_limitations": "Indexed abstract; no causal treatment effect extracted. Verify denominator, variation, methods and applicability.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E353",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41746877/"
+        }
+      ],
+      "themes": [
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C181",
+      "priority": "first-pass",
+      "proposition": "The indexed Cochrane review abstract reports greater short-term improvement in depression with collaborative care (SMD −0.34, 95% CI −0.41 to −0.27) and favorable medium- and long-term results.",
+      "design": "systematic review",
+      "setting": "Adults with depression in included studies",
+      "comparator": "Study comparators",
+      "outcome": "Depression outcomes",
+      "existing_locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "existing_limitations": "Indexed primary abstract excerpt; variable risk of bias, exact outcome definitions and applicability require appraisal; conventional comparator not AI.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E354",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/23076925/"
+        }
+      ],
+      "themes": [
+        "T15"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C182",
+      "priority": "standard",
+      "proposition": "The indexed individual participant data network meta-analysis conclusion reports greater effectiveness for guided than unguided internet CBT for depression, with more substantial benefit in moderate-to-severe depression.",
+      "design": "individual participant data network meta-analysis",
+      "setting": "Participants in included depression trials",
+      "comparator": "Unguided internet CBT",
+      "outcome": "Depressive symptoms",
+      "existing_locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "existing_limitations": "Indexed excerpt; full design, modifiers, comparator and overlap pending; not a frontier AI trial.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E355",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/33471111/"
+        }
+      ],
+      "themes": [
+        "T15"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C183",
+      "priority": "standard",
+      "proposition": "A 2026 network meta-analysis conclusion suggests that lower-intensity supported internet CBT may achieve similar effectiveness to therapist-guided internet CBT when initial human contact is present.",
+      "design": "network meta-analysis",
+      "setting": "Internet CBT depression trials",
+      "comparator": "Different levels of support",
+      "outcome": "Effectiveness and dropout",
+      "existing_locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "existing_limitations": "Indexed conclusion only; verify effect intervals and comparison design; similarity does not establish equivalence or justify eliminating support.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E356",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42169099/"
+        }
+      ],
+      "themes": [
+        "T15"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C184",
+      "priority": "first-pass",
+      "proposition": "The indexed randomized trial abstract reports more frequent and longer engagement in the generative-AI intervention arm, with similar measured symptom and safety outcomes across groups.",
+      "design": "randomized controlled trial",
+      "setting": "Participants in the defined trial",
+      "comparator": "Trial comparison arm",
+      "outcome": "Engagement, symptoms and safety measures",
+      "existing_locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "existing_limitations": "Indexed excerpt; direct HTML blocked. Verify sample, comparator, estimates and harms; no equivalence or safety guarantee.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E357",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41540194/"
+        }
+      ],
+      "themes": [
+        "T15"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C185",
+      "priority": "first-pass",
+      "proposition": "A November 2026 systematic review and narrative synthesis abstract describes variable trial design and quality and calls for more rigorous evaluation of meaningful benefit, safety, acceptability and effectiveness in clinical populations.",
+      "design": "systematic review and narrative synthesis",
+      "setting": "Trials with clinically significant baseline symptoms",
+      "comparator": "Trial-specific comparators",
+      "outcome": "Mental health intervention outcomes",
+      "existing_locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "existing_limitations": "Indexed excerpt; no pooled estimate, full-text critical appraisal or certainty grade; trial overlap pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E358",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/43067149/"
+        }
+      ],
+      "themes": [
+        "T15"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C193",
+      "priority": "first-pass",
+      "proposition": "CDC notes that converting wastewater observations into numbers of ill people is difficult and requires knowledge of varying shedding and other factors.",
+      "design": "official guidance",
+      "setting": "Wastewater surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Interpretation limits",
+      "existing_locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "existing_limitations": "Not a quantitative incidence estimate or an individual inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E371",
+          "locator": "https://www.cdc.gov/wastewater/about-data/"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C194",
+      "priority": "standard",
+      "proposition": "CDC surveillance evaluation guidance identifies representativeness, timeliness, data quality, sensitivity and other attributes as distinct considerations and notes possible tradeoffs among attributes.",
+      "design": "official guidance",
+      "setting": "Surveillance system evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Guidance on system attributes",
+      "existing_locator": "Official HTML, introduction and Task D",
+      "existing_limitations": "Historical guidance; not evidence that a specific AI service improves health.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E373",
+          "locator": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+        }
+      ],
+      "themes": [
+        "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
