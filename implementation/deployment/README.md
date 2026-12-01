@@ -41,6 +41,11 @@ Version the model, prompts, tools, data mappings, policy and workflow. Identify 
 
 See [gates](GATE_RECORD.md), [workflow design record](WORKFLOW_RECORD.md) and [procurement requirements](PROCUREMENT.md).
 
+
+## Prospective outcome accounting
+
+The [outcome-accountability ledger](outcome-accountability/README.md) is a research prototype for frozen declared cohort denominators, recorded exposure, delayed or retracted outcomes and historical reporting. Its binary missing-outcome bounds are descriptive, not confidence intervals or causal estimates. No automated deployment gate, clinical decision or real patient records are supported.
+
 ## References
 
 Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
