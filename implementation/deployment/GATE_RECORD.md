@@ -29,3 +29,5 @@ Complete for each intended use and version, adapting evidence requirements to ri
 Record criterion-by-criterion result: pass, fail, insufficient evidence, not applicable with rationale. Document dissent and conflicts. The decision must state exact authorized scope, conditions, monitoring and next review. Do not label an insufficiently powered study as passing an outcome gate merely because it shows no statistically significant harm.
 
 If the initiative is rejected or paused, record reason, continuity plan, remediation and re-evaluation requirements. Publish a non-sensitive summary when possible.
+
+For research on denominator preservation and historical outcome reconciliation, see the [prospective outcome-accountability prototype](outcome-accountability/README.md). It distinguishes assigned, exposed, mature and adjudicated units. It is not a gate approval mechanism or a substitute for clinical and statistical review.
