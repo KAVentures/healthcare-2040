@@ -44,3 +44,7 @@ First establish the evidence protocol and capability review (#1–2), architectu
 - How quickly are safety controls and real-world assurance improving relative to capability, and what observable evidence warrants a higher autonomy level?
 
 See [hypotheses](research/hypotheses/README.md) for proposed falsification tests.
+
+## Current issue-linked development register
+
+See the [25-workstream deliverable register](blueprint/editorial/issue-tracker/ISSUE_DELIVERABLES.md) for the exact requested deliverables, confirmed primary draft artifacts, proposed next actions and unresolved blockers as of 1 December 2026. Verify companion paths and refresh the live issue state before acting. File presence and generated output do not establish completion.
