@@ -20,3 +20,7 @@ This timing is a modeling convention. The ED slot parameter represents stylized 
 The eight scenarios compare individual resource changes, complementary investments, ordinary redesign, and a short disruption with and without a hypothetical fallback. Weekend and surge assumptions are identical except for stated resource changes. The sensitivity grid varies assessment, staffed beds, community capacity and disruption multipliers with other integrated assumptions fixed. No probabilities or actual benefits are inferred.
 
 The JavaScript implementation used to prepare the CSVs checked daily and cumulative conservation on every generated trajectory. Python code and test definitions are supplied, including a comparison with the staged summary CSV, but have not been executed. Independent verification and real calibration are outstanding. See [WP023](../../working-papers/023-hospital-flow-conservation.md).
+
+## Calibration preparation companion
+
+The [hospital calibration dossier](../../../implementation/hospital-2040/calibration/README.md) provides a temporal holdout and missingness exercise plus a local data preparation worksheet. It does not fit the flow model to any actual hospital or validate the existing fictional parameters.

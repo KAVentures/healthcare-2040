@@ -28,3 +28,7 @@ A useful dashboard supports questions, not automated clinical decisions. It shou
 ## Independent reconciliation sample
 
 Select a prespecified sample across departments, shifts, ordinary routes and unusual failures. Trace each from source records through actual outcomes, including nonuse and deferred work. Compare the reported status with independently verified state. Record false completion, missed obligations, duplicate actions, wrong ownership, missing sources and inappropriate changes. Examine whether the new workflow improves or worsens real work and patient outcomes. A favorable structural audit does not replace clinical assessment.
+
+## Calibration preparation
+
+Use the [local calibration dossier](calibration/LOCAL_DOSSIER.md) to freeze the service perimeter, actual resource definitions, observation windows, data coverage and temporal holdout. The [fictional prototype](calibration/README.md) separates timestamp-pair completeness and maturity from actual observed timing, rather than inferring waits from aggregate stock counts.

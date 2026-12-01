@@ -40,3 +40,7 @@ Evidence: [hospital evidence update](../../research/evidence-reviews/2026-hospit
 ## Cross-setting service boundary
 
 The [cross-setting programme](../cross-setting-2040/README.md) links hospital transition obligations to actual receiving services, with a comparative protocol and synthetic feedback model. It is not a clinical transfer policy.
+
+## Local calibration and held-out validation
+
+The [calibration dossier](calibration/README.md) and [local worksheet](calibration/LOCAL_DOSSIER.md) specify data definitions, temporal separation, missing timestamps, simple baseline estimators and actual resource measurement before fitting a real hospital model. The executable fixture is fictional and does not establish a calibrated hospital or clinical readiness.
