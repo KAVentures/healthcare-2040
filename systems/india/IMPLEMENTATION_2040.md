@@ -40,6 +40,10 @@ Choose one district and one pathway with actual local leadership. Collect an app
 
 Primary candidate outcome is appropriate completed care in the eligible cohort, with patient-relevant outcomes independently specified. Include nonuse, missing data, language barriers, missed escalation, actual clinical and physical capacity, financial burden, device failure and sustainability. Avoid extrapolating one district to the entire country. Preserve human and non-digital access and publish authorized aggregate negative findings.
 
+## Field-study preparation
+
+The [local pilot dossier](../field-pilots/INDIA.md), [official-source recheck](../field-pilots/SOURCE_CHECK.md), [comparative protocol](../field-pilots/PROTOCOL.md) and [readiness workbook](../field-pilots/READINESS.md) define a narrow research proposal, strong ordinary comparator, actual resource requirements and explicit blocked local gates. No local site, contract, clinical authority or empirical effect is established.
+
 ## References
 
 Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
