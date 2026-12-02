@@ -32,7 +32,7 @@ The grid runs 3,456 deterministic configurations for 20 periods, or 69,120 model
 
 ## Verification
 
-The exact pure model was executed in isolated JavaScript while preparing the branch; an initial grid check passed 13,824 assertions for cohort arithmetic, stage counts and joint cash balance. The committed regression suite adds historical and edge-case checks. See [test model](test_model.mjs). No independent reproduction, calibrated data or native CI result is asserted.
+The exact pure model was executed in isolated JavaScript while preparing the branch; an initial grid check passed 13,824 assertions for cohort arithmetic, stage counts and joint cash balance. The committed regression suite was also executed in isolated JavaScript with imports/exports removed and a simple equivalent assertion adapter: 26,964 assertions passed, after correcting an off-by-one expectation in the zero-based fictional event timeline. Historical prefix invariance, transfer cancellation and capacity edge cases were checked. See [test model](test_model.mjs). No independent reproduction, calibrated data or native CI result is asserted.
 
 ## References
 
