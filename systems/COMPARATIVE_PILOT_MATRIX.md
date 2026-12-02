@@ -23,3 +23,7 @@ Measure both time to a decision and time to observed patient benefit. Record non
 A pathway investment may have a positive joint resource benefit while being financially unattractive to the institution that must implement it. A transparent, lawful cross-boundary agreement might unlock beneficial adoption, provided actual patient outcomes and safety criteria are met. Test the hypothesis with prospective measured actor-level costs and effects; a synthetic transfer interval does not establish policy effectiveness.
 
 See the [economic working note](../research/working-papers/006-cross-boundary-incentives.md) and [protocol](../research/protocols/cross-boundary-implementation.md).
+
+## Sweden-specific study preparation
+
+The [Swedish region–municipality transition dossier](sweden/transition-pilot/README.md) expands the Swedish comparison into a narrow proposed study, with a dated legal/infrastructure orientation, explicit nontransportability of existing ambulatory trial effects, local gate worksheet and fictional cross-actor resource and cash-flow model. The same outcome definitions, responsibilities and costs must not be presumed for other countries.
