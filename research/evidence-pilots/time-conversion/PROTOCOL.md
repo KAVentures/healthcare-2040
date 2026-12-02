@@ -39,11 +39,11 @@ For every comparison period record: owner; assignment; eligible shifts and patie
 
 Hold if denominator, version, fallback, patient choice or safety review is absent. Continue evaluation when estimates are imprecise and the local oversight body judges continuation permissible. Consider scale only when intended benefit and balancing outcomes support it under local authority, with capacity and cost verified. No universal approval or staffing decision follows from the synthetic accounting model.
 
+The endpoint separation and comparator proposals are motivated by the four study families, not validated by them. [^hc-e003][^hc-e007][^hc-e037][^hc-e341]
+
 ## References
 
 [^hc-e003]: https://doi.org/10.1001/jama.2026.2253 [E003](../../../evidence/SOURCES.md#e003).
 [^hc-e007]: https://doi.org/10.1056/AIoa2501000 [E007](../../../evidence/SOURCES.md#e007).
 [^hc-e037]: https://doi.org/10.1056/aioa2500945 [E037](../../../evidence/SOURCES.md#e037).
 [^hc-e341]: https://doi.org/10.2196/85580 [E341](../../../evidence/SOURCES.md#e341).
-
-The endpoint separation and comparator proposals are motivated by the four study families, not validated by them. [^hc-e003][^hc-e007][^hc-e037][^hc-e341]
