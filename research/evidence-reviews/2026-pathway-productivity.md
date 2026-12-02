@@ -24,6 +24,10 @@ The three-arm pragmatic randomized trial E007 (https://doi.org/10.1056/AIoa25010
 
 Afshar et al. (E037, https://doi.org/10.1056/aioa2500945) randomized 66 outpatient practitioners in a stepped-wedge pragmatic study. Ambient AI was associated with lower work exhaustion/interpersonal disengagement (difference -0.44 points, 95% CI -0.62 to -0.25) and 0.36 fewer hours of note time per day (95% CI 0.17–0.55 fewer hours). Professional fulfillment did not significantly improve under the study's interpretation. Work-outside-work results were sensitive to exclusion of extreme observations. These outcomes support burden relief as a legitimate benefit independent of throughput. The trial is not sufficient to establish downstream patient outcomes, all-documentation safety or capacity gains in other services. [^hc-e037]
 
+### Targeted re-extraction, 2 December 2026
+
+The [time-conversion pilot](../evidence-pilots/time-conversion/README.md) extracts 14 contrasts from four existing study families, including total cycle time and after-hours outcomes. It retains separate units, null results and provisional preprint estimates; it does not calculate a causal time-to-throughput conversion rate. A [prospective accounting protocol](../evidence-pilots/time-conversion/PROTOCOL.md) and [synthetic model](../evidence-pilots/time-conversion/MODEL.md) define role-specific time allocation, missingness and burden transfer. E003 and E341 were retrieved as article HTML; E037 as an abstract; E007 final full text remains blocked. [^hc-e003][^hc-e007][^hc-e037]
+
 ### Evidence conclusion
 
 There is sufficient basis for testing AI documentation and selected process improvements, but not for universal claims of capacity or cost savings. A hospital should neither reject an intervention solely because visits do not rise, nor count liberated minutes automatically as cash savings. Quantify how time is used and evaluate the patient and staff effects.
