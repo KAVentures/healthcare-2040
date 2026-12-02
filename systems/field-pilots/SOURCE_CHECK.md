@@ -6,7 +6,7 @@
 
 Searches used combinations of these phrases: German ePA opt-out and discharge management, SGB V §39, KBV discharge management; Healthier SG screening, Health Information Act commencement and NEHR implementation support; Japan Healthcare DX, electronic prescription data definitions, community-based integrated care; India ABDM voluntary consent (only PDF candidates retrieved for that specific search, not analyzed), eSanjeevani assisted telemedicine and official milestones; WHO DIIG and community health workers; Kenya 2026 randomized primary-care AI trial.
 
-Opened complete HTML for SGB V §39, German ePA ministry page and Singapore HIA implementation-support page. India C-DAC page and Nature article could not be opened; PubMed returned a browser challenge. Their indexed official/primary excerpts were sufficient for the narrowly described contextual statements only. No claims are based on the unexamined PDF search results.
+Opened complete HTML for SGB V §39, German ePA ministry page and Singapore HIA implementation-support page. India C-DAC and Nature publisher pages could not be opened; PubMed returned a browser challenge. The subsequent PMC HTML retrieval succeeded for the Kenya trial; see [focused extraction](KENYA_EXTRACTION.md). The India service description remains based on indexed official excerpts. No claims are based on the unexamined PDF search results.
 
 ## Germany
 
@@ -38,7 +38,7 @@ No ABDM consent-policy claim is added from the PDF-only search. Before selecting
 
 WHO's DIIG describes needs-based costed planning, the community health worker guide addresses integration into health systems, and the digital-intervention guideline considers multiple implementation and outcome dimensions. These are established methods and policy resources, not validation of the proposed interventions. [^field-who1][^field-who2][^field-who3]
 
-The indexed primary and PubMed excerpts for the Kenya pragmatic cluster-randomized trial describe 16 clinics and a 14-day independently adjudicated treatment-failure composite. The primary outcome did not demonstrate improvement in this particular AI-assisted implementation. No numerical effect extracted because full text and PubMed opening failed. It does not show that a distinct referral intervention in another setting will fail or succeed, nor establish general safety. [^field-ke1]
+The indexed primary and PubMed excerpts for the Kenya pragmatic cluster-randomized trial describe 16 clinics and a 14-day independently adjudicated treatment-failure composite. The primary outcome did not demonstrate improvement in this particular AI-assisted implementation. A subsequent PMC full-text retrieval permitted focused extraction of the primary and secondary outcomes and a denominator reconciliation; see [KENYA_EXTRACTION.md](KENYA_EXTRACTION.md). It does not show that a distinct referral intervention in another setting will fail or succeed, nor establish general safety. [^field-ke1]
 
 ## Local and release verification queue
 
@@ -97,4 +97,4 @@ No live deployment or policy decision is authorized by this source review.
 
 [^field-who3]: WHO. Recommendations on digital interventions for health system strengthening. https://www.who.int/publications/i/item/9789241550505 [Source record E064](../../evidence/SOURCES.md#e064).
 
-[^field-ke1]: Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine 32, 3032–3039 (2026). https://doi.org/10.1038/s41591-026-04503-6 [Source record E006](../../evidence/SOURCES.md#e006).
+[^field-ke1]: Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine 32, 3032–3039 (2026). https://doi.org/10.1038/s41591-026-04503-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13472850/ [Source record E006](../../evidence/SOURCES.md#e006).
