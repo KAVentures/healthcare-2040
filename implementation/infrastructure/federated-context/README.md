@@ -49,3 +49,7 @@ See [standards orientation](../../../research/evidence-reviews/2026-federated-co
 ## Mutual aid extension
 
 [Accountable cross-institutional resolution](MUTUAL_AID.md) · [Synthetic laboratory](../../../research/simulations/mutual-aid-accountability/README.md).
+
+## Version-pinned exchange and replacement research
+
+The [context-exchange laboratory](../../../implementation/infrastructure/context-exchange/README.md) adds a strict fictional request/response contract, declared permission and mapping histories, two synthetic export representations and a recovery replay. The [source check](../../../implementation/infrastructure/context-exchange/SOURCE_CHECK.md) pins official FHIR R4 4.0.1 references; the [acceptance worksheet](../../../implementation/infrastructure/context-exchange/ACCEPTANCE.md) requires actual local conformance, permission, semantic and service evidence. The laboratory is not a FHIR implementation or clinical release certification; no actual authority or clinical validation follows.
