@@ -358,3 +358,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Closed-loop coordination and whole-roster ascertainment
 
 [Versioned contracts and replay](implementation/deployment/closed-loop-contracts/README.md) · [Conventional evidence recheck](implementation/deployment/closed-loop-contracts/EVIDENCE.md) · [Prospective protocol](implementation/deployment/closed-loop-contracts/PROTOCOL.md) · [Local dossier](implementation/deployment/closed-loop-contracts/LOCAL_DOSSIER.md) · [Ascertainment bounds](implementation/deployment/closed-loop-contracts/ASCERTAINMENT.md). Two narrow fictional contracts, 42 challenge cases and 399 events; 1,000 exhaustive tiny and 1,215 larger synthetic ascertainment configurations. No clinical deployment or empirical AI effect.
+
+## Swedish region–municipality transition pilot
+
+[Research package](systems/sweden/transition-pilot/README.md) · [Dated official-source check](systems/sweden/transition-pilot/SOURCE_CHECK.md) · [Local pathway](systems/sweden/transition-pilot/PATHWAY.md) · [Comparative protocol](systems/sweden/transition-pilot/PROTOCOL.md) · [Transfer dossier](systems/sweden/transition-pilot/TRANSFER.md) · [Resource and cost laboratory](systems/sweden/transition-pilot/MODEL.md). 864 fictional contexts and 3,456 matched configurations; no actual Swedish capacity, cost, legal authorization or clinical effectiveness estimate.
