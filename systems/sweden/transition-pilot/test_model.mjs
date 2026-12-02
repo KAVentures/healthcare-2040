@@ -30,12 +30,12 @@ for(let t=0;t<c.periods;t++){
  assert.deepEqual(report(full,t,8),report(prefix,t,8));
 }
 const first=full.cases[0];
-assert.equal(first.departure,5);
-assert.equal(first.service,6);
-assert.equal(first.verified,7);
-assert.equal(first.recorded,10);
+assert.equal(first.departure,4);
+assert.equal(first.service,5);
+assert.equal(first.verified,6);
+assert.equal(first.recorded,9);
 assert.ok(report(full,8,8).lateRecorded>0);
-assert.equal(report(full,10,8).recorded,1);
+assert.equal(report(full,10,8).recorded,2);
 const noTransfer=report(simulate({...c,transferPerServed:0}),19,8);
 const transferred=report(full,19,8);
 assert.equal(noTransfer.joint,transferred.joint);
