@@ -53,9 +53,9 @@ export function validateValue(x){
  return x;
 }
 export function validateRequest(x){
- exact(x,["contract","orientation","synthetic","id","subject","actor","purpose","cutoff","needs"],"request");
+ exact(x,["contract","orientation","synthetic","id","subject","actor","purpose","cutoff","mappingRevision","needs"],"request");
  need(x.contract===CONTRACT&&x.orientation===ORIENTATION&&x.synthetic===true,"research contract/version mismatch");
- need(token(x.id)&&token(x.subject)&&token(x.actor)&&purposes.includes(x.purpose)&&nat(x.cutoff),"invalid request");
+ need(token(x.id)&&token(x.subject)&&token(x.actor)&&purposes.includes(x.purpose)&&nat(x.cutoff)&&token(x.mappingRevision),"invalid request");
  need(Array.isArray(x.needs)&&x.needs.length>0&&x.needs.length<=100,"invalid needs");
  const ids=new Set();
  for(const n of x.needs){
