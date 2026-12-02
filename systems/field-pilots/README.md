@@ -10,7 +10,7 @@ Independent research package, 3 December 2026. Refs HC2040-13, HC2040-16, HC2040
 | [India](INDIA.md) | Assisted consultation to actual appropriate referral completion | Assisted telemedicine and referral strengthening without AI |
 | [Remote and district archetypes](RURAL.md) | Locally sustainable continuity and receiving care | Ordinary communication, supplies, workforce and transport |
 
-[Official source recheck](SOURCE_CHECK.md) · [Prospective protocol](PROTOCOL.md) · [Economic and readiness workbook](READINESS.md) · [Data contract](DATA.md) · [Cross-site comparability laboratory](MODEL.md) · [Synthetic challenge suite](SCENARIOS.md).
+[Official source recheck](SOURCE_CHECK.md) · [Kenya randomized trial extraction](KENYA_EXTRACTION.md) · [Prospective protocol](PROTOCOL.md) · [Economic and readiness workbook](READINESS.md) · [Data contract](DATA.md) · [Cross-site comparability laboratory](MODEL.md) · [Synthetic challenge suite](SCENARIOS.md).
 
 The new executable work concerns versioned evidence, prospective gate records, comparable endpoint definitions, and logical bounds under missing outcomes. It is not a clinical algorithm or actual gate approval system. It cannot certify lawfulness or independently adjudicate source evidence. Each country is a separate study setting: no pooling of different outcomes, no country rankings, no clinical effect transport from infrastructure indicators. All local deployment gates remain blocked.
 
