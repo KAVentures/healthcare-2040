@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-02",
+  "scope": "purposive existing source re-extraction, not systematic",
+  "studies": [
+    {
+      "id": "E003",
+      "family": "rotenstein-multisite",
+      "design": "controlled observational difference-in-differences",
+      "access": "article HTML",
+      "locator": "https://doi.org/10.1001/jama.2026.2253",
+      "section": "Results, Figure 1",
+      "population": "8581 clinicians; 1809 adopters, 6772 nonadopters; 181273 clinician-months",
+      "outcomes": [
+        [
+          "documentation time",
+          "min/8 scheduled patient hours",
+          -16,
+          -18.3,
+          -13.7,
+          "adjusted association"
+        ],
+        [
+          "total EHR time",
+          "min/8 scheduled patient hours",
+          -13.4,
+          -17.7,
+          -9.1,
+          "adjusted association"
+        ],
+        [
+          "outside-hours EHR time",
+          "min/8 scheduled patient hours",
+          -3.1,
+          -6.8,
+          0.5,
+          "adjusted association"
+        ],
+        [
+          "weekly visits",
+          "visits/clinician/week",
+          0.5,
+          0.2,
+          0.8,
+          "adjusted association"
+        ]
+      ],
+      "limits": "Nonrandom adoption; fixed effects, changing utilization, possible time-varying confounding; visits are not appropriate completed pathways."
+    },
+    {
+      "id": "E007",
+      "family": "ucla-three-arm",
+      "design": "pragmatic parallel randomized",
+      "access": "indexed publisher and related preprint abstract; final article HTML blocked",
+      "locator": "https://doi.org/10.1056/AIoa2501000",
+      "section": "Preprint abstract; final publication indexed",
+      "population": "238 physicians across 14 specialties; single center",
+      "outcomes": [
+        [
+          "Nabla time-in-note vs usual care",
+          "relative percent",
+          -9.5,
+          -17.2,
+          -1.8,
+          "preprint randomized contrast"
+        ],
+        [
+          "DAX time-in-note vs usual care",
+          "relative percent",
+          -1.7,
+          -9.4,
+          5.9,
+          "preprint randomized contrast"
+        ]
+      ],
+      "limits": "Numerical intervals from same-family preprint (https://pubmed.ncbi.nlm.nih.gov/40672471/); verify against final article before publication. Products and releases not interchangeable."
+    },
+    {
+      "id": "E037",
+      "family": "wisconsin-stepped-wedge",
+      "design": "individually randomized stepped wedge",
+      "access": "primary PubMed abstract",
+      "locator": "https://doi.org/10.1056/aioa2500945",
+      "section": "Abstract; PMID 41625485",
+      "population": "66 practitioners; 24 weeks; 71487 notes, of which 27092 AI generated",
+      "outcomes": [
+        [
+          "work exhaustion/disengagement",
+          "scale points",
+          -0.44,
+          -0.62,
+          -0.25,
+          "ITT contrast"
+        ],
+        [
+          "professional fulfillment",
+          "scale points",
+          0.14,
+          0.004,
+          0.28,
+          "authors interpret as nonsignificant"
+        ],
+        [
+          "note time",
+          "hours/day",
+          -0.36,
+          -0.55,
+          -0.17,
+          "secondary"
+        ],
+        [
+          "work outside work",
+          "hours/day",
+          -0.5,
+          -0.9,
+          -0.09,
+          "secondary; sensitive to extreme observations"
+        ]
+      ],
+      "limits": "Verify multiplicity rule in full protocol; work outside work not significant after excluding top 3% daily observations. Notes not independent randomized units."
+    },
+    {
+      "id": "E341",
+      "family": "singapore-time-motion",
+      "design": "prospective observational time-motion",
+      "access": "publisher HTML",
+      "locator": "https://doi.org/10.2196/85580",
+      "section": "Table 3",
+      "population": "9 clinicians; 169 consultations",
+      "outcomes": [
+        [
+          "documentation time",
+          "min/consultation",
+          -0.8,
+          -1.5,
+          -0.05,
+          "adjusted association"
+        ],
+        [
+          "eye contact",
+          "percentage points",
+          7.4,
+          1.9,
+          13,
+          "adjusted association"
+        ],
+        [
+          "consultation duration",
+          "min/consultation",
+          -0.7,
+          -2.6,
+          1.1,
+          "adjusted association"
+        ],
+        [
+          "total cycle time",
+          "min/consultation",
+          -0.6,
+          -2.6,
+          1.4,
+          "adjusted association"
+        ]
+      ],
+      "limits": "Small nonrandom study; clinician-level clustering; total cycle includes preclerking, visit, documentation, not complete pathway."
+    }
+  ]
+}
