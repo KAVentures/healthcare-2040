@@ -48,6 +48,10 @@ Identify actual locally binding resources before investment: staffing, essential
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
 
+## Field-study preparation
+
+The [local pilot dossier](../field-pilots/RURAL.md), [official-source recheck](../field-pilots/SOURCE_CHECK.md), [comparative protocol](../field-pilots/PROTOCOL.md) and [readiness workbook](../field-pilots/READINESS.md) define a narrow research proposal, strong ordinary comparator, actual resource requirements and explicit blocked local gates. No local site, contract, clinical authority or empirical effect is established.
+
 ## References
 
 Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.

@@ -38,6 +38,10 @@ Remainder of first year: conduct authorized research or implement evidence-suppo
 
 Unnecessary follow-up, weak clinical outcomes, exclusion of people without digital access, unmanageable alerts, unreviewed changes and correlated shared-component failures can defeat a favorable model result. Measure meaningful outcomes by eligible cohort, actual follow-up and affordability, not app use alone. Maintain patient choice and accessible help. Publish negative findings and correction. No patient data or asserted evaluation of the existing beta.
 
+## Field-study preparation
+
+The [local pilot dossier](../field-pilots/SINGAPORE.md), [official-source recheck](../field-pilots/SOURCE_CHECK.md), [comparative protocol](../field-pilots/PROTOCOL.md) and [readiness workbook](../field-pilots/READINESS.md) define a narrow research proposal, strong ordinary comparator, actual resource requirements and explicit blocked local gates. No local site, contract, clinical authority or empirical effect is established.
+
 ## References
 
 Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.

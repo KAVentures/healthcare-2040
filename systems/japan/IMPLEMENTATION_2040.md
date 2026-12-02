@@ -39,6 +39,10 @@ Identify a participating hospital and a specific home/community receiving servic
 
 Measure eligible patients, complete transitions, clinically meaningful outcomes, costs and time by actor, caregiver burden, accessible alternatives, record failures and actual receiving capacity. Compare urban and rural sites only under explicit eligibility and context. If a candidate reduces digital work but worsens continuity, clinical outcomes or caregiver burden, revise or retire it. Actual clinical, legal and economic review remains required.
 
+## Field-study preparation
+
+The [local pilot dossier](../field-pilots/JAPAN.md), [official-source recheck](../field-pilots/SOURCE_CHECK.md), [comparative protocol](../field-pilots/PROTOCOL.md) and [readiness workbook](../field-pilots/READINESS.md) define a narrow research proposal, strong ordinary comparator, actual resource requirements and explicit blocked local gates. No local site, contract, clinical authority or empirical effect is established.
+
 ## References
 
 Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.

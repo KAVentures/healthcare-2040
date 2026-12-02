@@ -34,3 +34,7 @@ For each candidate use the [transfer dossier](TRANSFER_DOSSIER.md) and, where me
 Use the same decision mechanism across contexts, but not the same costs, output assumptions or implementation dates. Verify local authority, independent evidence, prerequisites, actual annual funds, ongoing obligations and receiving capacity. Compare appropriate conventional alternatives.
 
 See the [national rollout companion](../implementation/national-programme/rollout/README.md) and [WP041](../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
+
+## Field-study preparation and explicit nonpooling
+
+The [new field-pilot package](field-pilots/README.md) adds four country-specific study proposals and two distinct resource-constrained service archetypes, with dated official-source orientation, local economic and readiness fields, and a synthetic evidence ledger. A [comparison protocol](field-pilots/PROTOCOL.md) distinguishes endpoint definition, actual local evidence and causal transport; no cross-country ranking is made. The [Kenya extraction](field-pilots/KENYA_EXTRACTION.md) preserves the null primary result, secondary outcomes and exclusion-related uncertainty.
