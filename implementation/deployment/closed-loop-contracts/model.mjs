@@ -23,6 +23,7 @@ export function sameRevisions(a,b){return JSON.stringify(a)===JSON.stringify(b)}
 export function actionReasons(s,c,e,d){
  const out=[];
  if(e.contract!==s.contract)out.push("contract-version-mismatch");
+ if(e.role!==c.ownerRole)out.push("execution-role-mismatch");
  if(!c.allowed.includes(e.action)||c.forbidden.includes(e.action))out.push("action-out-of-scope");
  if(s.invalidated)out.push("workflow-invalidated");
  if(s.declined||s.withdrawn)out.push("patient-choice-block");
@@ -56,7 +57,7 @@ export function applyEvent(s,c,e){
   return pass();
  }
  case "draft":{
-  if(e.contract!==s.contract||!c.allowed.includes(e.action)||c.forbidden.includes(e.action))return fail("draft-out-of-scope");
+  if(e.contract!==s.contract||!c.allowed.includes(e.action)||c.forbidden.includes(e.action)||e.role!==c.ownerRole)return fail("draft-out-of-scope");
   if(s.invalidated||s.declined||s.withdrawn)return fail("draft-not-permitted");
   if(s.drafts.has(e.draftId))return fail("duplicate-draft");
   const x=inputSnapshot(s,c,e.recorded);
@@ -79,7 +80,7 @@ export function applyEvent(s,c,e){
   return pass();
  }
  case "action-outcome":{
-  if(!op)return fail("unknown-operation");
+  if(!op||e.role!==c.ownerRole)return fail("unknown-operation-or-reconciliation-role");
   if(op.outcome==="rejected"||op.outcome==="delivery-confirmed")return fail("terminal-outcome-already-recorded");
   if(op.outcome==="accepted"&&!["accepted","delivery-confirmed"].includes(e.status))return fail("accepted-outcome-conflict");
   if(e.status==="delivery-confirmed"&&c.receiverRequired)return fail("delivery-not-clinical-resolution");
@@ -101,7 +102,7 @@ export function applyEvent(s,c,e){
  }
  case "closure":{
   if(!c.clinicalClosure||!op||e.role!==c.reviewRole)return fail("closure-out-of-scope");
-  if(e.status==="verified"&&(op.outcome!=="accepted"||op.receiver!=="accepted"||op.service!=="completed"||op.serviceActor===e.actor||op.actor===e.actor||op.epoch!==s.epoch||s.invalidated||s.declined||s.withdrawn))return fail("closure-chain-or-independence-missing");
+  if(e.status==="verified"&&(inputSnapshot(s,c,e.recorded).reasons.length||op.outcome!=="accepted"||op.receiver!=="accepted"||op.service!=="completed"||op.serviceActor===e.actor||op.actor===e.actor||op.epoch!==s.epoch||s.invalidated||s.declined||s.withdrawn))return fail("closure-chain-or-independence-missing");
   op.closure=e.status;op.lastRecord=e.observed;return pass();
  }
  case "decline":
