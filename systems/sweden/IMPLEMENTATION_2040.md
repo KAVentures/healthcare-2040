@@ -87,6 +87,10 @@ Map regional and municipal cash and staffing commitments separately. Verify actu
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
 
+## Region–municipality pilot preparation
+
+The [new local study dossier](transition-pilot/README.md) provides a dated [official-source orientation](transition-pilot/SOURCE_CHECK.md), [pathway and capacity worksheet](transition-pilot/PATHWAY.md), [comparative protocol](transition-pilot/PROTOCOL.md), [transfer dossier](transition-pilot/TRANSFER.md) and [synthetic resource and cash-flow model](transition-pilot/MODEL.md). It distinguishes local readiness from national arrangements and actual care from recorded coordination. No specific site, actual agreement, clinical approval, cost or effect estimate is established.
+
 ## References
 
 Source identities are reproduced from the canonical evidence register. Existing access and appraisal limitations are unchanged; current legal applicability, effective dates and local implementation still require verification. This structural migration is not a new appraisal or a complete audit of uncited prose.
