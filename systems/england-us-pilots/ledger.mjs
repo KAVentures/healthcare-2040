@@ -130,7 +130,7 @@ export function handle(s,e){
   if(e.status==="reversed"&&(!nat(e.validUntil)||e.validUntil<e.observed))return fail("missing-reversal-validity");
   op.appeal.decision={...e};op.lastObserved=e.observed;return pass();
  case "action":{
-  if(!op||!op.decision||!role(v.owner)||!active(s,e.recorded)||op.epoch!==s.epoch||!v.action.includes(e.status)||op.action)return fail("action-scope");
+  if(!op||!op.decision||!role(v.owner)||!active(s,e.recorded)||op.epoch!==s.epoch||op.revision!==s.facts.revision||!v.action.includes(e.status)||op.action)return fail("action-scope");
   const effective=isUS?(op.appeal?.decision?.status==="reversed"?op.appeal.decision:op.decision):op.decision;
   if(isUS&&e.status==="treatment-booked"&&(!["approved","reversed"].includes(effective.status)||effective.validUntil<e.observed))return fail("authorization-not-current");
   if(isUS&&e.status==="alternative-agreed"&&!(["denied","approved"].includes(op.decision.status)))return fail("alternative-unresolved");
@@ -145,6 +145,7 @@ export function handle(s,e){
  }
  case "closure":
   if(!op||!role(v.adjudicator)||e.actor===op.service?.actor||e.actor===op.submitActor)return fail("closure-review-not-independent");
+  if(e.status==="not-completed"&&e.observed!==s.row.due)return fail("negative-endpoint-not-at-horizon");
   if(e.status==="verified"&&(!op.action||op.service?.status!=="delivered"||op.epoch!==s.epoch||s.choice||s.invalidated))return fail("closure-chain-incomplete");
   op.closure={...e};op.lastObserved=e.observed;return pass();
  case "choice":
