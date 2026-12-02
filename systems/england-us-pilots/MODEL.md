@@ -15,7 +15,7 @@ From repository root:
 
 A declared unique fictional roster preserves country, site, group, assigned arm, version, opening and maturity. Each event records unique ID, case, type, observed and recorded time, actor, role, declared evidence reference and version. These strings are not authentication, legal permission or verified clinical evidence. The model rejects structurally invalid histories; a disallowed business transition is recorded as blocked, not applied. Histories replay by recorded time, observed time and lexical ID. Same-time ordering is a toy convention, not distributed causal ordering.
 
-The state machine binds an independently reviewed draft to current source revision and registered version; uncertain receipt is not a successful retry. An information request requires a new reviewed revision in this model. A clinical or coverage response is distinct from locally authorized action, actual service and independent closure. Country-specific roles are illustrative, not professional or legal authority.
+The state machine binds an independently reviewed draft to current source revision and registered version; uncertain receipt is not a successful retry. An information request requires a new reviewed revision in this model. A subsequent source revision also blocks follow-through on the old operation in the toy model. A negative endpoint requires independent adjudication at the declared maturity horizon; earlier noncompletion is not conclusive. A clinical or coverage response is distinct from locally authorized action, actual service and independent closure. Country-specific roles are illustrative, not professional or legal authority.
 
 | Event | Meaning | Important limitation |
 |---|---|---|
