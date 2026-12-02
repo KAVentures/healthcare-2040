@@ -27,3 +27,7 @@ See the [economic working note](../research/working-papers/006-cross-boundary-in
 ## Sweden-specific study preparation
 
 The [Swedish region–municipality transition dossier](sweden/transition-pilot/README.md) expands the Swedish comparison into a narrow proposed study, with a dated legal/infrastructure orientation, explicit nontransportability of existing ambulatory trial effects, local gate worksheet and fictional cross-actor resource and cash-flow model. The same outcome definitions, responsibilities and costs must not be presumed for other countries.
+
+## England and US pilot preparation
+
+The [two new pilot dossiers](england-us-pilots/README.md) specify distinct local specialist-advice and non-drug authorization workflows, with a [dated official-source orientation](england-us-pilots/SOURCE_CHECK.md), [comparative research protocol](england-us-pilots/PROTOCOL.md), versioned fictional event ledger and matched abstract resource model. They share measurement concepts but are not a cross-country ranking or numerical transfer of effects.
