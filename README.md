@@ -350,3 +350,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Exact-locator reconciliation
 
 [Nine verified alternate locators](evidence/living/impact/passage-index/LOCATOR_RECONCILIATION_2026-12-01.md) resolve the 12 prior occurrences in the selected passage audit, with eight affected documents rerun. No new source records or clinical conclusions.
+
+## Evidence-to-service time conversion
+
+[Primary evidence extraction](research/evidence-pilots/time-conversion/README.md) · [Prospective measurement protocol](research/evidence-pilots/time-conversion/PROTOCOL.md) · [Synthetic accounting model](research/evidence-pilots/time-conversion/MODEL.md). Four existing study families, 14 reported contrasts, including provisional preprint estimates and null findings; 288 fictional two-role shift comparisons. No causal conversion estimate, staffing guidance or independent appraisal.
