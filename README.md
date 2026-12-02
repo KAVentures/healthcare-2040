@@ -366,3 +366,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## England and United States: locally accountable implementation pilots
 
 [Comparative research package](systems/england-us-pilots/README.md) · [Dated official-source recheck](systems/england-us-pilots/SOURCE_CHECK.md) · [England specialist advice](systems/england-us-pilots/ENGLAND.md) · [US non-drug prior authorization](systems/england-us-pilots/UNITED_STATES.md) · [Comparative protocol](systems/england-us-pilots/PROTOCOL.md) · [Resource laboratory](systems/england-us-pilots/RESOURCES.md). 47 fictional challenge cases, 348 events, 1,024 synthetic contexts and 4,096 matched configurations; no real effects, payer decisions or clinical authorization.
+
+## International field-study and rural readiness dossiers
+
+[Research package](systems/field-pilots/README.md) · [Official-source recheck](systems/field-pilots/SOURCE_CHECK.md) · [Germany](systems/field-pilots/GERMANY.md) · [Singapore](systems/field-pilots/SINGAPORE.md) · [Japan](systems/field-pilots/JAPAN.md) · [India](systems/field-pilots/INDIA.md) · [Two rural archetypes](systems/field-pilots/RURAL.md) · [Comparative protocol](systems/field-pilots/PROTOCOL.md) · [Kenya trial extraction](systems/field-pilots/KENYA_EXTRACTION.md) · [Versioned evidence laboratory](systems/field-pilots/MODEL.md). Seven fictional studies, 224 cohort rows, 69 gate evidence records and 182 outcome events. No actual local authority, empirical cross-country comparison or clinical approval.
