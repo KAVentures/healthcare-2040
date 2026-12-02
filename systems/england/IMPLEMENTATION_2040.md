@@ -1,6 +1,6 @@
 # England: AI-native neighbourhood and hospital pathways
 
-Proposed companion to the [country roadmap](README.md). Based on the existing ten-year plan and neighbourhood health framework (E222–E223). Not an NHS-endorsed plan or policy forecast. Devolved UK systems require separate treatment.
+Proposed companion to the [country roadmap](README.md). Based on the existing ten-year plan and neighbourhood health framework (E222–E223). [^hc-e222][^hc-e223] Not an NHS-endorsed plan or policy forecast. Devolved UK systems require separate treatment.
 
 ## Opportunity
 
@@ -35,3 +35,13 @@ Swedish region–municipality experience may inform ownership and cost sharing; 
 Protect funding for actual neighbourhood and hospital receiving services, not merely a digital front door. Confirm current local commissioning and provider responsibilities. Evaluate ordinary neighbourhood redesign alongside intelligence-enabled options. This applies to England; devolved UK health systems require separate review.
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
+
+## Local pilot preparation
+
+The [specialist advice and referral dossier](../england-us-pilots/ENGLAND.md) defines a proposed local study with verified service ownership, patient-relevant outcomes, stronger ordinary comparators, actual receiving capacity and independent review. The [official-source recheck](../england-us-pilots/SOURCE_CHECK.md) documents retrieval scope and limits; the [comparative protocol](../england-us-pilots/PROTOCOL.md) is not an approved study. No local site, contractual scope, authority or actual benefit has been established.
+
+## References
+
+[^hc-e222]: Department of Health and Social Care. Fit for the future: 10 Year Health Plan for England, executive summary. https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary [Source record E222](../../evidence/SOURCES.md#e222).
+
+[^hc-e223]: Department of Health and Social Care and NHS England. Neighbourhood health framework. https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework [Source record E223](../../evidence/SOURCES.md#e223).
