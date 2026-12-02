@@ -39,7 +39,7 @@ The toy model uses a simplified validity marker for treatment booking; it does n
 
 47 deliberate fictional cases and 348 events; 22 England cases and 25 US cases. At cutoff 40, 21 and 24 respectively are mature. Five and six respectively have currently recorded verified completion; one per setting has declared negative adjudication. There are 25 blocked transitions in total. These deliberately constructed challenge counts are not incidence, efficacy or cross-country comparisons. Assignment labels are fictional.
 
-The 5,403 adapted assertions passed on exact committed pure module and regression bodies executed in isolated JavaScript with module syntax removed and a simple equivalent assertion adapter. They include all expected terminal states, 43 historical cutoffs, prefix and reverse-order invariance, and denominator checks. Native Node/CI was not awaited. Independent reproduction and review remain necessary.
+The 5,407 adapted assertions passed on exact committed pure module and regression bodies executed in isolated JavaScript with module syntax removed and a simple equivalent assertion adapter. They include all expected terminal states, 43 historical cutoffs, prefix and reverse-order invariance, and denominator checks. Native Node/CI was not awaited. Independent reproduction and review remain necessary.
 
 Logical completion ranges divide verified positives by the mature cohort and add all unknown states to the upper numerator. They assume the declared cohort and adjudications are correct; they are not sampling intervals, causal estimates or proof of equivalence. Choice, unknown and invalidation are retained; real endpoints may handle competing events differently.
 
