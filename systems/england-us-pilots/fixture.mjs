@@ -50,7 +50,7 @@ export function fixture(){
    case "wrong-version":facts();draft(2,{version:"obsolete"});review();submit();break;
    case "expired-facts":facts(1,"verified",3);draft();review();submit();break;
    case "unknown-retry":facts();draft();review();submit();receipt(5,"unknown");operation=id+"-op2";submit(8);break;
-   case "independent-negative":case "negative":prepared();decision(us?"denied":"returned");closure(17,"not-completed");break;
+   case "independent-negative":case "negative":prepared();decision(us?"denied":"returned");closure(20,"not-completed");break;
    case "pending":facts();break;
    case "denied-only":prepared();decision("denied");break;
    case "missing-denial-reason":prepared();decision("denied",6,{reason:""});break;
