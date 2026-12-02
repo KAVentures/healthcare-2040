@@ -26,7 +26,7 @@ Afshar et al. (E037, https://doi.org/10.1056/aioa2500945) randomized 66 outpatie
 
 ### Targeted re-extraction, 2 December 2026
 
-The [time-conversion pilot](../evidence-pilots/time-conversion/README.md) extracts 14 contrasts from four existing study families, including total cycle time and after-hours outcomes. It retains separate units, null results and provisional preprint estimates; it does not calculate a causal time-to-throughput conversion rate. A [prospective accounting protocol](../evidence-pilots/time-conversion/PROTOCOL.md) and [synthetic model](../evidence-pilots/time-conversion/MODEL.md) define role-specific time allocation, missingness and burden transfer. E003 and E341 were retrieved as article HTML; E037 as an abstract; E007 final full text remains blocked. [^hc-e003][^hc-e007][^hc-e037]
+The [time-conversion pilot](../evidence-pilots/time-conversion/README.md) extracts 14 contrasts from four existing study families, including total cycle time and after-hours outcomes. It retains separate units, null results and provisional preprint estimates; it does not calculate a causal time-to-throughput conversion rate. A [prospective accounting protocol](../evidence-pilots/time-conversion/PROTOCOL.md) and [synthetic model](../evidence-pilots/time-conversion/MODEL.md) define role-specific time allocation, missingness and burden transfer. E003 and E341 were retrieved as article HTML; E037 as an abstract; E007 final full text remains blocked. [^hc-e003][^hc-e007][^hc-e037][^hc-e341]
 
 ### Evidence conclusion
 
@@ -77,3 +77,5 @@ Source identities are reproduced from the canonical evidence register. Existing 
 [^hc-e036]: NHS England. Model discharge pathway. https://www.england.nhs.uk/long-read/model-discharge-pathway/ [Source record E036](../../evidence/SOURCES.md#e036).
 
 [^hc-e037]: Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Source record E037](../../evidence/SOURCES.md#e037).
+
+[^hc-e341]: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580 [Source record E341](../../evidence/SOURCES.md#e341).
