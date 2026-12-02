@@ -362,3 +362,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Swedish region–municipality transition pilot
 
 [Research package](systems/sweden/transition-pilot/README.md) · [Dated official-source check](systems/sweden/transition-pilot/SOURCE_CHECK.md) · [Local pathway](systems/sweden/transition-pilot/PATHWAY.md) · [Comparative protocol](systems/sweden/transition-pilot/PROTOCOL.md) · [Transfer dossier](systems/sweden/transition-pilot/TRANSFER.md) · [Resource and cost laboratory](systems/sweden/transition-pilot/MODEL.md). 864 fictional contexts and 3,456 matched configurations; no actual Swedish capacity, cost, legal authorization or clinical effectiveness estimate.
+
+## England and United States: locally accountable implementation pilots
+
+[Comparative research package](systems/england-us-pilots/README.md) · [Dated official-source recheck](systems/england-us-pilots/SOURCE_CHECK.md) · [England specialist advice](systems/england-us-pilots/ENGLAND.md) · [US non-drug prior authorization](systems/england-us-pilots/UNITED_STATES.md) · [Comparative protocol](systems/england-us-pilots/PROTOCOL.md) · [Resource laboratory](systems/england-us-pilots/RESOURCES.md). 47 fictional challenge cases, 348 events, 1,024 synthetic contexts and 4,096 matched configurations; no real effects, payer decisions or clinical authorization.
