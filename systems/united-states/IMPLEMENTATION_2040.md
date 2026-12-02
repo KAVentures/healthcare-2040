@@ -4,7 +4,7 @@ Proposed companion to the [country roadmap](README.md). Not legal advice, a nati
 
 ## Starting point
 
-Payer and provider boundaries create administrative transactions that can consume work and delay treatment. CMS-0057-F establishes specific interoperability and prior authorization obligations for impacted payers and defined services (E054/E076). The April 2026 drug-related proposal (E224) must be distinguished from final rules; check current applicability, dates, amendments and state requirements before implementation.
+Payer and provider boundaries create administrative transactions that can consume work and delay treatment. CMS-0057-F establishes specific interoperability and prior authorization obligations for impacted payers and defined services (E054/E076). [^hc-e054][^hc-e076] The April 2026 drug-related proposal (E224) must be distinguished from final rules; check current applicability, dates, amendments and state requirements before implementation. [^hc-e224]
 
 A more capable model may make documentation preparation and coordination much cheaper. But automating a complex or inappropriate rule can accelerate the wrong outcome. The first aim is simplification and correct, transparent processing, not a higher rate of denials.
 
@@ -33,3 +33,15 @@ This is a research agenda. No calendar milestone changes legal scope. Do not tre
 Map payer and provider commitments to specific transactions and applicable requirements. Budget independent evidence assessment, integration, appeals and correction as well as recurrent receiving care. Compare deterministic simplification before adding a model. No extension of clinical or coverage authority follows.
 
 See the [national rollout companion](../../implementation/national-programme/rollout/README.md) and [WP041](../../research/working-papers/041-national-rollout-sequencing.md). Its deterministic project profiles are fictional and not estimates of these healthcare systems. No actual budget, staffing prescription or new clinical authority follows.
+
+## Local pilot preparation
+
+The [non-drug authorization dossier](../england-us-pilots/UNITED_STATES.md) distinguishes payer decisions, technical receipt, actual treatment, appeal and verified outcome. See the [dated source recheck](../england-us-pilots/SOURCE_CHECK.md) and [comparative protocol](../england-us-pilots/PROTOCOL.md). No particular payer, service, actual contract, legal determination or clinical authority is established.
+
+## References
+
+[^hc-e054]: CMS. Interoperability and Prior Authorization Final Rule CMS-0057-F fact sheet. https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f [Source record E054](../../evidence/SOURCES.md#e054).
+
+[^hc-e076]: CMS. Interoperability and Prior Authorization Final Rule (CMS-0057-F). https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/policies-regulations/cms-interoperability-prior-authorization-final-rule-cms-0057-f [Source record E076](../../evidence/SOURCES.md#e076).
+
+[^hc-e224]: CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule [Source record E224](../../evidence/SOURCES.md#e224).
