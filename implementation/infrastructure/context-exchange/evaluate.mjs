@@ -3,7 +3,7 @@ import {need,token,nat,exact,clone,canon,uniqueKey,refKey,logicalKey,subset,sort
 // A denial produces only requested source/category and abstract reason codes.
 // The function never authenticates the caller or grants real access.
 export function grantAt(grants,request,needRow){
- const matching=grants.filter(g=>g.source===needRow.source&&g.subject===request.subject&&g.actor===request.actor&&g.purpose===request.purpose&&g.recorded<=request.cutoff);
+ const matching=grants.filter(g=>g.recorded<=request.cutoff);
  const groups=new Map();
  for(const g of matching){
   if(!groups.has(g.id))groups.set(g.id,[]);
@@ -13,10 +13,11 @@ export function grantAt(grants,request,needRow){
  for(const [id,chain] of groups){
   chain.sort((a,b)=>a.revision-b.revision);
   // A grant's category history may change; only its latest current scope counts.
-  if(!chain.some(g=>g.categories.includes(needRow.category)))continue;
+  if(!chain.some(g=>g.source===needRow.source&&g.subject===request.subject&&g.actor===request.actor&&g.purpose===request.purpose&&g.categories.includes(needRow.category)))continue;
   for(let i=0;i<chain.length;i++){
    const x=chain[i],prev=chain[i-1];
    if(x.revision!==(prev?prev.revision+1:1)||x.supersedes!==(prev?prev.revision:null)||prev&&x.recorded<prev.recorded)return {ok:false,reason:"invalid-grant-chain"};
+   if(prev&&["source","subject","actor","purpose"].some(k=>prev[k]!==x[k]))return {ok:false,reason:"grant-identity-changed"};
    if(prev?.status==="revoked")return {ok:false,reason:"revoked-grant-reused"};
   }
   candidates.push(chain.at(-1));
@@ -102,7 +103,7 @@ export function evaluateNeed(p,n){
  if(r.records.some(x=>!subset(x.labels,g.grant.allowedLabels)))return reject(n,"restricted","label-not-permitted");
  const chain=currentRecords(r.records);
  if(!chain.ok)return reject(n,"unknown",chain.reason);
- const current=chain.current.map(x=>normalizeRecord(x,p.mappings));
+ const current=chain.current.map(x=>normalizeRecord(x,p.mappings.filter(m=>m.revision===q.mappingRevision)));
  const declaredCoverage=r.state==="complete"||r.state==="empty";
  // Explicit empty means only "source declared no items in the bounded scope".
  // It does not imply absence of a clinical condition.
@@ -117,7 +118,7 @@ export function evaluate(p){
  const unsolicited=p.responses.filter(x=>x.recorded<=q.cutoff&&(x.request!==q.id||!requested.has(uniqueKey([x.source,x.category])))).length;
  const rows=q.needs.map(n=>evaluateNeed(p,n)).sort((a,b)=>uniqueKey([a.source,a.category]).localeCompare(uniqueKey([b.source,b.category])));
  const required=rows.filter(x=>x.required);
- return {synthetic:true,contract:q.contract,orientation:q.orientation,request:q.id,subject:q.subject,actor:q.actor,purpose:q.purpose,cutoff:q.cutoff,
+ return {synthetic:true,contract:q.contract,orientation:q.orientation,request:q.id,subject:q.subject,actor:q.actor,purpose:q.purpose,cutoff:q.cutoff,mappingRevision:q.mappingRevision,
   rows,unsolicited,requiredCount:required.length,declaredCovered:required.filter(x=>x.declaredCoverage).length,usableCount:required.filter(x=>x.usable).length,
   allRequiredUsable:required.length>0&&required.every(x=>x.usable)&&unsolicited===0,clinicalAuthorization:false};
 }
