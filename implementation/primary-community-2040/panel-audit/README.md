@@ -33,6 +33,10 @@ If detection is poor, outreach burdensome, receiving capacity insufficient, ordi
 
 See the [bounded comparative extraction pilot](../../../research/evidence-pilots/follow-up/README.md) and [comparison ledger](../../../research/evidence-pilots/follow-up/EXTRACTION.md). Four selected randomized trial reports distinguish reminders, active outreach, trigger-based manual review, organizational quality improvement and an active comparison. Both positive and null process findings are retained. The studies do not establish generative-AI efficacy, mortality effects, or the costs and capacity of an actual local programme. Independent appraisal and broader search remain pending.
 
+## Whole-source-roster prospective extension
+
+The [closed-loop research protocol](../../deployment/closed-loop-contracts/PROTOCOL.md) compares strengthened ordinary follow-up, deterministic support and a bounded candidate with independently reviewed flagged, unflagged and unknown-flag strata. The [logical bounds](../../deployment/closed-loop-contracts/ASCERTAINMENT.md) preserve uncertainty about eligibility and completion; they do not supply sampling inference or actual clinical rates. The [conventional evidence recheck](../../deployment/closed-loop-contracts/EVIDENCE.md) preserves distinct trial endpoints and positive and null findings. No new clinical authorization or AI effect is implied.
+
 ## References
 
 Source identities are registered; independent full-text appraisal remains pending.

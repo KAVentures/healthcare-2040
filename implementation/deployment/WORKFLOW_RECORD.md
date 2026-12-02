@@ -30,3 +30,7 @@ This is an illustrative architecture, not proof of compliance or permission to s
 ## Example: result follow-up coordination
 
 A system may identify an outstanding acknowledgment and create a draft task for the responsible care team. A clinical interpretation, urgency change or patient-specific treatment decision is a separate task and requires separate evidence and authorization. A closed administrative task must not be mistaken for clinical resolution. Monitor time to acknowledgment and appropriate action, unresolved cases, escalation and harm. Do not rely on an unmonitored message to close the loop.
+
+## Version-bound closed-loop research prototype
+
+The [closed-loop contracts package](closed-loop-contracts/README.md) refines these two examples into distinct fictional contract versions, exact draft and approval binding, event replay, independent receiving and closure states, patient choice and escalation. Its [data contract](closed-loop-contracts/DATA.md) specifies limitations and its [local dossier](closed-loop-contracts/LOCAL_DOSSIER.md) leaves every real gate blocked. No actual permission or clinical timing follows.

@@ -354,3 +354,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Evidence-to-service time conversion
 
 [Primary evidence extraction](research/evidence-pilots/time-conversion/README.md) · [Prospective measurement protocol](research/evidence-pilots/time-conversion/PROTOCOL.md) · [Synthetic accounting model](research/evidence-pilots/time-conversion/MODEL.md). Four existing study families, 14 reported contrasts, including provisional preprint estimates and null findings; 288 fictional two-role shift comparisons. No causal conversion estimate, staffing guidance or independent appraisal.
+
+## Closed-loop coordination and whole-roster ascertainment
+
+[Versioned contracts and replay](implementation/deployment/closed-loop-contracts/README.md) · [Conventional evidence recheck](implementation/deployment/closed-loop-contracts/EVIDENCE.md) · [Prospective protocol](implementation/deployment/closed-loop-contracts/PROTOCOL.md) · [Local dossier](implementation/deployment/closed-loop-contracts/LOCAL_DOSSIER.md) · [Ascertainment bounds](implementation/deployment/closed-loop-contracts/ASCERTAINMENT.md). Two narrow fictional contracts, 42 challenge cases and 399 events; 1,000 exhaustive tiny and 1,215 larger synthetic ascertainment configurations. No clinical deployment or empirical AI effect.
