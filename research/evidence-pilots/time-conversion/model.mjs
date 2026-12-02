@@ -9,7 +9,7 @@ export function validateShift(row) {
 }
 export function summarize(rows) {
   if(!Array.isArray(rows)||!rows.length) throw new Error("nonempty roster required");
-  const seen=new Set(), roles={};
+  const seen=new Set(), roles=Object.create(null);
   for(const row of rows) {
     validateShift(row);
     if(seen.has(row.id)) throw new Error("duplicate shift");
