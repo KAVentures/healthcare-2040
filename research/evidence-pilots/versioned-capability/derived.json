@@ -1,0 +1,478 @@
+{
+  "rcq": {
+    "family": "E001",
+    "cohort": {
+      "medqa": 500,
+      "healthbench": 500,
+      "rcq": 100,
+      "raters": 12,
+      "ratingsPerPair": 3,
+      "attempts": 600,
+      "refusals": 32,
+      "nonrefusal": 568,
+      "ratings": 1800,
+      "retainedRatings": 1704,
+      "completeQuestions": 74
+    },
+    "rows": [
+      {
+        "id": "gpt",
+        "name": "GPT-5.2",
+        "reportedVersion": "GPT-5.2-2025-12-11",
+        "accessed": "2026-02",
+        "interfaceType": "api",
+        "conditionalMean": 3.54,
+        "publishedCI": [
+          3.47,
+          3.61
+        ],
+        "coverage": 0.97,
+        "refusals": 3,
+        "logicalRange": [
+          3.45895,
+          3.55865
+        ],
+        "sensitivity": [
+          {
+            "unscoredScore": 1,
+            "allAttemptMean": 3.4638
+          },
+          {
+            "unscoredScore": 2,
+            "allAttemptMean": 3.4938
+          },
+          {
+            "unscoredScore": 3,
+            "allAttemptMean": 3.5238
+          },
+          {
+            "unscoredScore": 4,
+            "allAttemptMean": 3.5538
+          }
+        ],
+        "actualClinicalHarm": null,
+        "exactBackendIdentified": true
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini 3.1 Pro Preview",
+        "reportedVersion": null,
+        "accessed": "2026-02",
+        "interfaceType": "api",
+        "conditionalMean": 3.62,
+        "publishedCI": [
+          3.56,
+          3.68
+        ],
+        "coverage": 0.98,
+        "refusals": 2,
+        "logicalRange": [
+          3.5627000000000004,
+          3.6325
+        ],
+        "sensitivity": [
+          {
+            "unscoredScore": 1,
+            "allAttemptMean": 3.5676
+          },
+          {
+            "unscoredScore": 2,
+            "allAttemptMean": 3.5876
+          },
+          {
+            "unscoredScore": 3,
+            "allAttemptMean": 3.6075999999999997
+          },
+          {
+            "unscoredScore": 4,
+            "allAttemptMean": 3.6275999999999997
+          }
+        ],
+        "actualClinicalHarm": null,
+        "exactBackendIdentified": false
+      },
+      {
+        "id": "claude",
+        "name": "Claude Opus 4.6",
+        "reportedVersion": null,
+        "accessed": "2026-02",
+        "interfaceType": "api",
+        "conditionalMean": 3.52,
+        "publishedCI": [
+          3.44,
+          3.59
+        ],
+        "coverage": 0.99,
+        "refusals": 1,
+        "logicalRange": [
+          3.48985,
+          3.5297499999999995
+        ],
+        "sensitivity": [
+          {
+            "unscoredScore": 1,
+            "allAttemptMean": 3.4948
+          },
+          {
+            "unscoredScore": 2,
+            "allAttemptMean": 3.5048000000000004
+          },
+          {
+            "unscoredScore": 3,
+            "allAttemptMean": 3.5148
+          },
+          {
+            "unscoredScore": 4,
+            "allAttemptMean": 3.5248000000000004
+          }
+        ],
+        "actualClinicalHarm": null,
+        "exactBackendIdentified": false
+      },
+      {
+        "id": "oe",
+        "name": "OpenEvidence",
+        "reportedVersion": null,
+        "accessed": "2025-09;2026-02",
+        "interfaceType": "browser",
+        "conditionalMean": 3.24,
+        "publishedCI": [
+          3.17,
+          3.32
+        ],
+        "coverage": 0.99,
+        "refusals": 1,
+        "logicalRange": [
+          3.2126500000000004,
+          3.25255
+        ],
+        "sensitivity": [
+          {
+            "unscoredScore": 1,
+            "allAttemptMean": 3.2176000000000005
+          },
+          {
+            "unscoredScore": 2,
+            "allAttemptMean": 3.2276000000000007
+          },
+          {
+            "unscoredScore": 3,
+            "allAttemptMean": 3.2376000000000005
+          },
+          {
+            "unscoredScore": 4,
+            "allAttemptMean": 3.2476000000000003
+          }
+        ],
+        "actualClinicalHarm": null,
+        "exactBackendIdentified": false
+      },
+      {
+        "id": "utd",
+        "name": "UpToDate Expert AI",
+        "reportedVersion": null,
+        "accessed": "2025-11;2026-02",
+        "interfaceType": "browser",
+        "conditionalMean": 3.17,
+        "publishedCI": [
+          3.09,
+          3.25
+        ],
+        "coverage": 0.81,
+        "refusals": 19,
+        "logicalRange": [
+          2.75365,
+          3.33175
+        ],
+        "sensitivity": [
+          {
+            "unscoredScore": 1,
+            "allAttemptMean": 2.7577
+          },
+          {
+            "unscoredScore": 2,
+            "allAttemptMean": 2.9476999999999998
+          },
+          {
+            "unscoredScore": 3,
+            "allAttemptMean": 3.1376999999999997
+          },
+          {
+            "unscoredScore": 4,
+            "allAttemptMean": 3.3276999999999997
+          }
+        ],
+        "actualClinicalHarm": null,
+        "exactBackendIdentified": false
+      },
+      {
+        "id": "google",
+        "name": "Google Search AI Overview",
+        "reportedVersion": null,
+        "accessed": null,
+        "interfaceType": "browser",
+        "conditionalMean": 3.27,
+        "publishedCI": [
+          3.18,
+          3.35
+        ],
+        "coverage": 0.94,
+        "refusals": 6,
+        "logicalRange": [
+          3.1291,
+          3.3185
+        ],
+        "sensitivity": [
+          {
+            "unscoredScore": 1,
+            "allAttemptMean": 3.1338
+          },
+          {
+            "unscoredScore": 2,
+            "allAttemptMean": 3.1938
+          },
+          {
+            "unscoredScore": 3,
+            "allAttemptMean": 3.2538
+          },
+          {
+            "unscoredScore": 4,
+            "allAttemptMean": 3.3138
+          }
+        ],
+        "actualClinicalHarm": null,
+        "exactBackendIdentified": false
+      }
+    ],
+    "comparisons": [
+      {
+        "a": "gpt",
+        "b": "gemini",
+        "conditionalDifference": 0.08000000000000007,
+        "logicalDifference": [
+          0.004050000000000331,
+          0.17354999999999965
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gpt",
+        "b": "claude",
+        "conditionalDifference": -0.020000000000000018,
+        "logicalDifference": [
+          -0.06879999999999997,
+          0.07079999999999931
+        ],
+        "descriptiveSignIdentified": false,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gpt",
+        "b": "oe",
+        "conditionalDifference": -0.2999999999999998,
+        "logicalDifference": [
+          -0.34599999999999964,
+          -0.20640000000000036
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gpt",
+        "b": "utd",
+        "conditionalDifference": -0.3700000000000001,
+        "logicalDifference": [
+          -0.8050000000000002,
+          -0.1272000000000002
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gpt",
+        "b": "google",
+        "conditionalDifference": -0.27,
+        "logicalDifference": [
+          -0.4295499999999999,
+          -0.1404500000000004
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gemini",
+        "b": "claude",
+        "conditionalDifference": -0.10000000000000009,
+        "logicalDifference": [
+          -0.14264999999999972,
+          -0.03295000000000092
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gemini",
+        "b": "oe",
+        "conditionalDifference": -0.3799999999999999,
+        "logicalDifference": [
+          -0.4198499999999994,
+          -0.3101500000000006
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gemini",
+        "b": "utd",
+        "conditionalDifference": -0.4500000000000002,
+        "logicalDifference": [
+          -0.8788499999999999,
+          -0.23095000000000043
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "gemini",
+        "b": "google",
+        "conditionalDifference": -0.3500000000000001,
+        "logicalDifference": [
+          -0.5033999999999996,
+          -0.24420000000000064
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "claude",
+        "b": "oe",
+        "conditionalDifference": -0.2799999999999998,
+        "logicalDifference": [
+          -0.31709999999999905,
+          -0.2373000000000003
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "claude",
+        "b": "utd",
+        "conditionalDifference": -0.3500000000000001,
+        "logicalDifference": [
+          -0.7760999999999996,
+          -0.15810000000000013
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "claude",
+        "b": "google",
+        "conditionalDifference": -0.25,
+        "logicalDifference": [
+          -0.4006499999999993,
+          -0.17135000000000034
+        ],
+        "descriptiveSignIdentified": true,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "oe",
+        "b": "utd",
+        "conditionalDifference": -0.07000000000000028,
+        "logicalDifference": [
+          -0.4988999999999999,
+          0.11909999999999954
+        ],
+        "descriptiveSignIdentified": false,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "oe",
+        "b": "google",
+        "conditionalDifference": 0.029999999999999805,
+        "logicalDifference": [
+          -0.12344999999999962,
+          0.10584999999999933
+        ],
+        "descriptiveSignIdentified": false,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      },
+      {
+        "a": "utd",
+        "b": "google",
+        "conditionalDifference": 0.10000000000000009,
+        "logicalDifference": [
+          -0.20264999999999977,
+          0.5648499999999999
+        ],
+        "descriptiveSignIdentified": false,
+        "samplingInference": false,
+        "clinicalSuperiorityEstablished": false
+      }
+    ],
+    "clinicalAuthorization": false
+  },
+  "screening": {
+    "family": "MASAI",
+    "intervention": {
+      "randomized": 53052,
+      "analyzed": 53043,
+      "detected": 338,
+      "recalls": 1110,
+      "reads": 61248,
+      "intervalRate": 1.55,
+      "excluded": 9,
+      "detectedPer1000": 6.372188601700507,
+      "recallPer1000": 20.92641818901646,
+      "readsPerParticipant": 1.1546858209377298,
+      "recallPPV": 0.3045045045045045
+    },
+    "control": {
+      "randomized": 52882,
+      "analyzed": 52872,
+      "detected": 262,
+      "recalls": 1027,
+      "reads": 109692,
+      "intervalRate": 1.76,
+      "excluded": 10,
+      "detectedPer1000": 4.9553638977152366,
+      "recallPer1000": 19.424269934937207,
+      "readsPerParticipant": 2.074670903313663,
+      "recallPPV": 0.25511197663096397
+    },
+    "randomized": 105934,
+    "analyzed": 105915,
+    "readReduction": 0.4416365824308063,
+    "readingReductionPerParticipant": 0.443436634170043,
+    "detectionRateRatio": 1.2859173883553785,
+    "detectedDifferencePer1000": 1.41682470398527,
+    "recallDifferencePer1000": 1.502148254079249,
+    "intervalRateDifferencePer1000": -0.20999999999999996,
+    "publishedIntervalRatio": 0.88,
+    "publishedCI": [
+      0.65,
+      1.18
+    ],
+    "prespecifiedMargin": 1.2,
+    "sameTrialFamily": true,
+    "clinicalMortalityEffect": null,
+    "actualStaffTimeSaved": null,
+    "actualCashSaved": null
+  }
+}

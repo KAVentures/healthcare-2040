@@ -2381,3 +2381,60 @@ Primary review HTML accessed 2026-12-01, abstract, table and discussion. Follow-
 Comparing clinical decision support systems for improving follow-up of abnormal cervical cancer screening test results. J Biomed Inform. 2025. https://pubmed.ncbi.nlm.nih.gov/40935221/ ; https://www.sciencedirect.com/science/article/pii/S1532046425001376
 
 Indexed primary title and abstracts inspected 2026-12-01. Direct PubMed and publisher opening did not provide article text. Describes two decision-support implementations within the multisite Atlas trial (E456); treat as related report, not another independent randomized trial. Detailed metadata and comparison extraction pending.
+
+## Versioned capability and interoperability source reconciliation — 2026-12-03
+
+## E467
+Lång et al. Artificial intelligence-supported screen reading versus standard double reading in the Mammography Screening with Artificial Intelligence trial (MASAI): a clinical safety analysis. Lancet Oncology (2023). https://doi.org/10.1016/S1470-2045(23)00298-X ; https://pubmed.ncbi.nlm.nih.gov/37541274/
+
+Indexed primary abstract and institutional bibliographic record checked 2026-12-03. Earlier prespecified analysis of the SAME trial family as E026 and E468. No independent replication; no full-text appraisal.
+
+## E468
+Hernström et al. Screening performance and characteristics of breast cancer detected in the Mammography Screening with Artificial Intelligence trial (MASAI). Lancet Digital Health (2025). https://doi.org/10.1016/S2589-7500(24)00267-X ; https://pubmed.ncbi.nlm.nih.gov/39904652/
+
+Indexed primary abstract and publisher table excerpts checked 2026-12-03. Same trial family as E026 and E467; screening detection and reading counts distinct from interval-cancer primary endpoint. Indexed correction DOI https://doi.org/10.1016/j.landig.2025.02.005 requires separate verification; no correction content inferred.
+
+## E469
+HL7. FHIR R4 (4.0.1): RESTful API, version-aware update. https://hl7.org/fhir/R4/http.html
+
+Official version-pinned HTML rechecked 2026-12-03. Version-aware update and precondition-failure behavior; not proof of actual server conformance or business-level execution.
+
+## E470
+HL7. FHIR R4 (4.0.1): Bundle. https://www.hl7.org/fhir/R4/bundle.html ; https://hl7.org/fhir/R4/bundle.html
+
+Official version-pinned HTML rechecked 2026-12-03. Bundle storage differs from processing a transaction; no actual transaction tested.
+
+## E471
+HL7. FHIR R4 (4.0.1): References. https://hl7.org/fhir/R4/references.html
+
+Official version-pinned HTML rechecked 2026-12-03. Reference syntax and version-specific identity; no actual server resolution or identity validation.
+
+## E472
+HL7. FHIR R4 (4.0.1): Observation. https://hl7.org/fhir/R4/observation.html
+
+Official version-pinned HTML, constraint obs-6, rechecked 2026-12-03. Separates value and explicit absence; no real clinical meaning or local profile established.
+
+## E473
+HL7. FHIR R4 (4.0.1): Consent. https://hl7.org/fhir/R4/consent.html
+
+Official version-pinned HTML rechecked 2026-12-03. Encoded directive and enforceability depend on policy domain; not a legal opinion or actual consent.
+
+## E474
+HL7. FHIR R4 (4.0.1): Security Labels. https://hl7.org/fhir/R4/security-labels.html
+
+Official version-pinned HTML rechecked 2026-12-03. Labels require an applicable policy/security framework; no actual access-control enforcement tested.
+
+## E475
+Sveriges riksdag. Hälso- och sjukvårdslag (2017:30). https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/
+
+Official indexed statutory identity confirmed 2026-12-03. Existing Sweden transition-pilot source; applicable consolidated wording, commencement, amendments and local duties require independent legal review.
+
+## E476
+Sveriges riksdag. Lag (2017:612) om samverkan vid utskrivning från sluten hälso- och sjukvård. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2017612-om-samverkan-vid-utskrivning-fran_sfs-2017-612/ ; https://data.riksdagen.se/dokument/sfs-2017-612.html
+
+Official indexed statutory identity confirmed 2026-12-03. Existing transition-pilot source; no new determination of payment liability or current local applicability.
+
+## E477
+Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/ ; https://data.riksdagen.se/dokument/sfs-2022-913.html
+
+Official indexed statutory identity confirmed 2026-12-03. Existing transition-pilot source; actual lawful access, scope and applicable rules require independent legal review.

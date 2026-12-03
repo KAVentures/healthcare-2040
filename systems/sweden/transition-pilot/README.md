@@ -23,8 +23,8 @@ No real site, patient, local agreement, contract, budget, capacity, clinical dec
 
 ## References
 
-[^se-discharge]: Sveriges riksdag. Lag (2017:612) om samverkan vid utskrivning från sluten hälso- och sjukvård. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2017612-om-samverkan-vid-utskrivning-fran_sfs-2017-612/
-[^se-hsl]: Sveriges riksdag. Hälso- och sjukvårdslag (2017:30). https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/
-[^se-sharing]: Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/
+[^se-discharge]: Sveriges riksdag. Lag (2017:612) om samverkan vid utskrivning från sluten hälso- och sjukvård. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2017612-om-samverkan-vid-utskrivning-fran_sfs-2017-612/ [Source record E476](../../../evidence/SOURCES.md#e476).
+[^se-hsl]: Sveriges riksdag. Hälso- och sjukvårdslag (2017:30). https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/ [Source record E475](../../../evidence/SOURCES.md#e475).
+[^se-sharing]: Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/ [Source record E477](../../../evidence/SOURCES.md#e477).
 
 Project links: [Sweden implementation programme](../IMPLEMENTATION_2040.md), [workflow contracts](../../../implementation/deployment/closed-loop-contracts/README.md), [time-conversion protocol](../../../research/evidence-pilots/time-conversion/PROTOCOL.md), [source-to-target dossier](../../TRANSFER_DOSSIER.md).

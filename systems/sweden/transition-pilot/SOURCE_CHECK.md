@@ -60,14 +60,14 @@ E-hälsomyndigheten's assignment page describes continued development of nationa
 | Which NDI functions are live in this particular setting? | Verified available functions and actual onboarding | Unknown |
 | Are the proposed study and AI configuration lawful? | Independent legal, ethics, clinical, procurement and data protection reviews | Blocked |
 
-All factual source notes are provisional until independently reviewed. No source was promoted to the canonical evidence registry in this round; local footnotes preserve identifiers and locators without creating duplicate canonical records. Reconcile with existing source IDs before a publication release.
+All factual source notes are provisional until independently reviewed. The original round retained local footnotes. On 3 December 2026, the three statutory identities were rechecked against official indexed records and registered as E475–E477; seven other local footnote identities remain pending. No legal appraisal or claim promotion follows.
 
 ## References
 
-[^se-hsl]: Sveriges riksdag. Hälso- och sjukvårdslag (2017:30), ch 12 §§1–3, ch 16 §1. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/
+[^se-hsl]: Sveriges riksdag. Hälso- och sjukvårdslag (2017:30), ch 12 §§1–3, ch 16 §1. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/ [Source record E475](../../../evidence/SOURCES.md#e475).
 [^se-committee]: Sveriges riksdag. Stärkt medicinsk kompetens i kommunal hälso- och sjukvård, Betänkande 2025/26:SoU32. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/starkt-medicinsk-kompetens-i-kommunal-halso-och_hd01sou32/html/
-[^se-discharge]: Sveriges riksdag. Lag (2017:612) om samverkan vid utskrivning från sluten hälso- och sjukvård, ch 2–5. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2017612-om-samverkan-vid-utskrivning-fran_sfs-2017-612/
-[^se-sharing]: Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation, ch 2–3. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/
+[^se-discharge]: Sveriges riksdag. Lag (2017:612) om samverkan vid utskrivning från sluten hälso- och sjukvård, ch 2–5. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2017612-om-samverkan-vid-utskrivning-fran_sfs-2017-612/ [Source record E476](../../../evidence/SOURCES.md#e476).
+[^se-sharing]: Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation, ch 2–3. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/ [Source record E477](../../../evidence/SOURCES.md#e477).
 [^se-social-care]: Socialstyrelsen. Sammanhållen vård- och omsorgsdokumentation – samlat stöd för omsorgsgivare. https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/sammanhallen-vard--och-omsorgsdokumentation--samlat-stod/samlat-stod-for-omsorgsgivare/
 [^se-social-health]: Socialstyrelsen. Sammanhållen vård- och omsorgsdokumentation – samlat stöd för vårdgivare. https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/sammanhallen-vard--och-omsorgsdokumentation--samlat-stod/samlat-stod-for-vardgivare/
 [^se-social-legal]: Socialstyrelsen. Sammanhållen vård- och omsorgsdokumentation, juridiskt stöd. https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/juridiskt-stod-for-dokumentation/sammanhallen-vard-och-omsorgsdokumentation/

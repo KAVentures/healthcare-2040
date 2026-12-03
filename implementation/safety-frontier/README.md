@@ -19,3 +19,7 @@ Read [review 21](../../research/evidence-reviews/2026-safety-capability-frontier
 Safety is not a fixed property of AI as a category. It depends on task, population, context quality, model, tools, review, permissions, execution, actual response and clinical outcome. Each can improve. A validated system can eventually be preferable to existing care on a defined task, and delay then has a cost. But the evidence must establish the comparison. Human and automated review should both be evaluated for their contribution rather than treated as inherently safe.
 
 This framework extends the existing autonomy ladder. It does not redefine regulatory categories, introduce clinical decision thresholds or authorize patient exposure.
+
+## Versioned evidence pilot
+
+[Version-level extraction and longitudinal comparison protocol](../../research/evidence-pilots/versioned-capability/README.md) adds explicit known/unknown release fields, all-request coverage sensitivity, paired-marginal bounds and a separate actual screening-trial endpoint ladder. It is not a clinical evaluation or a model leaderboard.

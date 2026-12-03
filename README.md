@@ -374,3 +374,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Version-pinned context exchange and replacement laboratory
 
 [Research package](implementation/infrastructure/context-exchange/README.md) · [FHIR R4 source orientation](implementation/infrastructure/context-exchange/SOURCE_CHECK.md) · [Synthetic contract](implementation/infrastructure/context-exchange/CONTRACT.md) · [Migration fidelity](implementation/infrastructure/context-exchange/MIGRATION.md) · [Recovery](implementation/infrastructure/context-exchange/RECOVERY.md) · [Local acceptance](implementation/infrastructure/context-exchange/ACCEPTANCE.md) · [Comparative protocol](implementation/infrastructure/context-exchange/PROTOCOL.md). 47 context challenges, 600 factorial configurations and 15 recovery scenarios. Fictional interfaces only; no FHIR certification, real clinical authority or actual data.
+
+## Version-level capability evidence and clinical endpoint translation
+
+[Research pilot](research/evidence-pilots/versioned-capability/README.md) · [E001 benchmark extraction](research/evidence-pilots/versioned-capability/E001.md) · [Diagnostic collaboration](research/evidence-pilots/versioned-capability/E002.md) · [MASAI trial family](research/evidence-pilots/versioned-capability/MASAI.md) · [Longitudinal protocol](research/evidence-pilots/versioned-capability/PROTOCOL.md) · [Reproducible arithmetic](research/evidence-pilots/versioned-capability/MODEL.md). Exact reported configurations and missingness preserved; no current leaderboard or clinical authority.
