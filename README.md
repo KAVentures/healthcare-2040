@@ -424,3 +424,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Language access and completed communication
 
 [Research package](research/evidence-pilots/language-access/README.md) · [Comparative evidence](research/evidence-pilots/language-access/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/language-access/PROTOCOL.md) · [Local worksheet](research/evidence-pilots/language-access/FIELD_RECORD.md) · [Model](research/evidence-pilots/language-access/MODEL.md). Separates translation accuracy, actual delivery, comprehension and qualified clarification; six registered sources and fictional version-aware capacity exercises. No replacement authorization for professional language support.
+
+## Current independent-review workbench
+
+[Post-PR76 pinned reviewer workbench](evidence/audit/reviewer-workbench/README.md) · [Reviewer instructions](evidence/audit/reviewer-workbench/REVIEWER_GUIDE.md) · [Scope and limitations](evidence/audit/reviewer-workbench/VERIFICATION.md). All 201 registered claims have proposed review packets; 57 selected documents have exact line-level candidate inventories. No independent review, final publication or clinical authorization is asserted.
