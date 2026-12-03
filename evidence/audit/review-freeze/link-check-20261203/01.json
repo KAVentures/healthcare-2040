@@ -1,0 +1,65 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "EVIDENCE_POLICY.md",
+      "blob": "81ee0eed260c68ec7abc877964b4b82a0e5ed1a9",
+      "state": "retrieved"
+    },
+    {
+      "path": "RESEARCH_AGENDA.md",
+      "blob": "870ee9ba80b899b0de4d6c397cd82e259e762106",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/editorial/CLAIM_MAP.md",
+      "blob": "aa74dd95fe267c50145edba94d398b0a25ddf1d5",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/healthcare-professionals/TRAINING_CARDS.md",
+      "blob": "8badc9e83f93bccc58676da6a067d76c8f7ab89e",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/policymakers/ACCELERATION_CASE.md",
+      "blob": "5fe86388eb34d82bccfe65627e83329cd6b39553",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/policymakers/DECISION_CARDS.md",
+      "blob": "65ae6b91890bdf4cbb818d46638dc5c784dfda5c",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/policymakers/POLICY_AGENDA.md",
+      "blob": "ddfdd192fcb6c971e457268e9e6b8231fd30076c",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/public/GLOSSARY.md",
+      "blob": "a9eca7476213e0c7dfcb404c6500bb3b86d459a3",
+      "state": "retrieved"
+    },
+    {
+      "path": "evidence/audit/REVIEW_ASSIGNMENTS.md",
+      "blob": "14808b48dfbea47167c142569786404660915fb0",
+      "state": "retrieved"
+    },
+    {
+      "path": "evidence/audit/packets/README.md",
+      "blob": "8d7fe4bce622cbc338bac5bd6365cdf134b1cd3f",
+      "state": "retrieved"
+    },
+    {
+      "path": "evidence/living/impact/passage-index/README.md",
+      "blob": "b4837b01cd0b27047d8bf802619f1007c0151d7b",
+      "state": "retrieved"
+    },
+    {
+      "path": "governance/AUTONOMY.md",
+      "blob": "42f90c1db9345e5472cc4316136e9efcbe374507",
+      "state": "retrieved"
+    }
+  ]
+}
