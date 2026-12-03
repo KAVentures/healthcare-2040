@@ -41,10 +41,10 @@ Who can clinically determine an obligation and adjudicate its resolution? Which 
 
 ## References
 
-[^sg-screen]: Singapore MOH. Healthier SG Screening. https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/healthier-sg-screening/
-[^sg-doctor]: Singapore MOH. Community health post expansion and heartland public health screening programme plans, 3 February 2026. https://www.moh.gov.sg/newsroom/community-health-post-expansion-and-heartland-public-health-screening-programme-pla/
-[^sg-nehr]: National Electronic Health Record for healthcare providers. https://www.healthinfo.gov.sg/nehr/
-[^sg-hia]: Singapore Health Information Act 2026. https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212
-[^sg-support]: HIA implementation support. https://www.healthinfo.gov.sg/implementation-support/
+[^sg-screen]: Singapore MOH. Healthier SG Screening. https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/healthier-sg-screening/ [Source record E498](../../evidence/SOURCES.md#e498).
+[^sg-doctor]: Singapore MOH. Community health post expansion and heartland public health screening programme plans, 3 February 2026. https://www.moh.gov.sg/newsroom/community-health-post-expansion-and-heartland-public-health-screening-programme-pla/ [Source record E499](../../evidence/SOURCES.md#e499).
+[^sg-nehr]: National Electronic Health Record for healthcare providers. https://www.healthinfo.gov.sg/nehr/ [Source record E502](../../evidence/SOURCES.md#e502).
+[^sg-hia]: Singapore Health Information Act 2026. https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212 [Source record E500](../../evidence/SOURCES.md#e500).
+[^sg-support]: HIA implementation support. https://www.healthinfo.gov.sg/implementation-support/ [Source record E501](../../evidence/SOURCES.md#e501).
 
 [Source recheck](SOURCE_CHECK.md), [country implementation](../singapore/IMPLEMENTATION_2040.md), [field protocol](PROTOCOL.md). Proposed clinical evaluation, not an actual screening recommendation.
