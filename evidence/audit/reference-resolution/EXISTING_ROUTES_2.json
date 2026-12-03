@@ -1,0 +1,140 @@
+{
+  "notice": "Additional selected scope; existing footnote locations only, not independent source support.",
+  "base": "4d89a673d72d89c27857ddc218cec19c69ef79ca",
+  "documents": [
+    {
+      "path": "implementation/primary-community-2040/README.md",
+      "blob": "1ad0d9399479f85bdfb61ffc19a2a58ecf2fdd66",
+      "definitions": 0,
+      "linked": 0,
+      "issues": []
+    },
+    {
+      "path": "implementation/research-native/README.md",
+      "blob": "b52b8499df9b22836536b356ff810755d241322d",
+      "definitions": 0,
+      "linked": 0,
+      "issues": []
+    },
+    {
+      "path": "implementation/prevention/POLICY_PROGRAMME.md",
+      "blob": "0a9804e88f238ac14026969d2d427049d1256ebb",
+      "definitions": 0,
+      "linked": 0,
+      "issues": []
+    },
+    {
+      "path": "implementation/learning/EVIDENCE_TO_PRACTICE.md",
+      "blob": "c613331519651826d7a6a1aadd910546a85b8b9d",
+      "definitions": 1,
+      "linked": 1,
+      "issues": []
+    },
+    {
+      "path": "governance/AUTONOMY.md",
+      "blob": "42f90c1db9345e5472cc4316136e9efcbe374507",
+      "definitions": 2,
+      "linked": 2,
+      "issues": []
+    },
+    {
+      "path": "blueprint/policymakers/BOOK.md",
+      "blob": "439e5fdbb8aaf066c19c09a76716004989225074",
+      "definitions": 198,
+      "linked": 198,
+      "issues": []
+    },
+    {
+      "path": "blueprint/healthcare-professionals/BOOK.md",
+      "blob": "310626a0f21128af02829633d0dc68b58c570b0e",
+      "definitions": 91,
+      "linked": 91,
+      "issues": []
+    }
+  ],
+  "unavailable": [],
+  "previouslyUnlocated": 13,
+  "newlyLocated": 0,
+  "stillWithoutSelectedFootnote": [
+    "E083",
+    "E085",
+    "E086",
+    "E233",
+    "E238",
+    "E241",
+    "E244",
+    "E246",
+    "E247",
+    "E280",
+    "E281",
+    "E458",
+    "E459"
+  ],
+  "rows": [
+    {
+      "id": "E083",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E085",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E086",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E233",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E238",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E241",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E244",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E246",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E247",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E280",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E281",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E458",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E459",
+      "locations": [],
+      "review": "pending"
+    }
+  ]
+}
