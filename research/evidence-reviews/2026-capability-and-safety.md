@@ -131,3 +131,7 @@ Source identities are reproduced from the canonical evidence register. Existing 
 [^hc-e031]: Assessing safety and trustworthiness of large language models in medicine. Communications Medicine (2026). https://doi.org/10.1038/s43856-026-01881-3 [Source record E031](../../evidence/SOURCES.md#e031).
 
 [^hc-e032]: Safety and security of large language models in healthcare. Nature (2026). https://doi.org/10.1038/s41586-026-10687-1 [Source record E032](../../evidence/SOURCES.md#e032).
+
+## Version-specific extraction and trial-family follow-up — 3 December 2026
+
+The [new evidence pilot](../evidence-pilots/versioned-capability/README.md) expands the original E001, E002 and E026 evidence families without pooling their different endpoints. It records E001 refusal denominators and conditional ratings, indexed critique and reply, and the MASAI earlier companion reports E467–E468. The latter are reports from the same trial, not independent replications. See the [extraction](../evidence-pilots/versioned-capability/MASAI.md) for access and correction-status limitations. No clinical safety equivalence or independent review is established.
