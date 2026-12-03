@@ -15,7 +15,7 @@ This package connects the India and rural field-study proposals to published ope
 | [model.mjs](model.mjs) | Pure arithmetic, not clinical or operational decision software |
 | [test_model.mjs](test_model.mjs) | Regression tests |
 
-No observed patient benefit, causal AI effect, local staffing or budget, current service authority or independent appraisal is established. The comparison between rural arms cannot be interpreted as a randomized patient-level contrast. National utilization cannot supply an eligible-needs denominator.
+Verification: 103,963 adapted arithmetic assertions passed; the committed aggregate derived record matched. The historical 36-region table reconciles; the five-state prose/table discrepancy remains flagged. No observed patient benefit, causal AI effect, local staffing or budget, current service authority or independent appraisal is established. The comparison between rural arms cannot be interpreted as a randomized patient-level contrast. National utilization cannot supply an eligible-needs denominator.
 
 ## References
 
