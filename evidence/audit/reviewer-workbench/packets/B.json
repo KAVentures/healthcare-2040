@@ -1,0 +1,1488 @@
+{
+  "base": "160d13e5b8c25da2e129684f53441bcabacce1bd",
+  "package": {
+    "id": "B",
+    "title": "Pathway outcomes, prevention and access",
+    "owners": "Clinical service, public health, patient and trial methods reviewers",
+    "deliverable": "Verify eligible denominators, intervention uptake, missingness, meaningful endpoints, actual referral/response, alternatives, adverse outcomes and equity. Do not equate screening completion or detection with long-term health improvement."
+  },
+  "claims": [
+    {
+      "id": "C006",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "A pragmatic cluster-randomized primary-care trial in Kenya reported adjusted odds ratio for treatment failure 0.77 (95% CI 0.55–1.08; p=0.13) for LLM-assisted care versus control.",
+      "design": "cluster-randomized trial",
+      "setting": "16 Kenyan primary care facilities",
+      "comparator": "Usual clinical officer-led care",
+      "outcome": "14-day treatment failure",
+      "locator": "PubMed abstract, figures and competing-interest statement, rechecked 2026-11-30 (PMID 42362867)",
+      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending. 30 November 2026 abstract recheck: 9,691 enrolled, 103 clinical-officer clusters, and 9,347 in reported primary endpoint denominators; the abstract does not explain every excluded observation. Check the full participant flow, estimand and clustering before independent appraisal. No significant primary outcome improvement.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E006",
+          "record": "Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 ; https://pubmed.ncbi.nlm.nih.gov/42362867/\nPublisher retrieval initially failed; abstract/primary-source indexed results subsequently checked via https://pubmed.ncbi.nlm.nih.gov/42362867/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC13472850/. See the capability review for adjusted primary outcome and limitations; full-text critical appraisal remains pending."
+        }
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C007",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The Swedish MASAI trial reported noninferior interval cancer rates for AI-supported mammography versus standard double reading, with ratio 0.88 (95% CI 0.65–1.18) and prespecified 20% margin.",
+      "design": "randomized noninferiority trial",
+      "setting": "Swedish population-based mammography screening",
+      "comparator": "Standard double reading without AI",
+      "outcome": "Interval cancer rate",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "limitations": "Specific workflow and population; no claim of autonomous LLM safety or mortality benefit. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E026",
+          "record": "Gommers et al. Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study. Lancet (2026). https://doi.org/10.1016/S0140-6736(25)02464-X ; abstract: https://pubmed.ncbi.nlm.nih.gov/41620232/\nPopulation-based randomized noninferiority screening trial; abstract checked. Supports a particular human-AI screening workflow, not broad clinical autonomy."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C029",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "In the ACCESS randomized trial, 81 youth were assigned to point-of-care autonomous diabetic eye examination and 83 to conventional referral/education; reported examination completion was 100% (95% CI 95.5–100) versus 22% (95% CI 14.2–32.4).",
+      "design": "randomized trial",
+      "setting": "Academic pediatric diabetes center",
+      "comparator": "Referral and education",
+      "outcome": "Exam completion",
+      "locator": "Indexed primary abstract; review 06",
+      "limitations": "Trial-specific access outcome; no long-term visual outcome or universal regulatory indication inferred. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E107",
+          "record": "Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/\n\nIndexed primary abstract, 164 participants randomized in academic pediatric diabetes care; trial-specific screening completion, not a general indication or evidence of improved visual outcomes."
+        }
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C038",
+      "package": "B",
+      "priority": "standard",
+      "wording": "OECD reported self-reported unmet medical needs due to cost, distance or waiting in 3.4% of the population across 28 comparable countries in 2024.",
+      "design": "official statistics",
+      "setting": "28 OECD countries with comparable data",
+      "comparator": "Not applicable",
+      "outcome": "Self-reported unmet need",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "limitations": "Survey measure, not provider backlog or individual wait duration.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E125",
+          "record": "OECD, Health at a Glance 2025: Unmet needs for healthcare. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/unmet-needs-for-healthcare_c994e8b1.html\n\nIndexed official chapter; self-reported unmet needs due to cost, distance or waiting, comparable countries only."
+        }
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "themeIds": [
+        "T19"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C046",
+      "package": "B",
+      "priority": "standard",
+      "wording": "WHO's summary of the 2025 UHC monitoring report estimates that 4.6 billion people lacked essential health service coverage in 2023.",
+      "design": "official estimate",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Service coverage estimate",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "limitations": "Same underlying report; revised indicator; not a count of potential AI beneficiaries.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E121",
+          "record": "WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ ; https://www.who.int/publications/i/item/9789240117808\n\nOfficial report landing page, not full report appraisal. Revised 2025 indicators; preserve coverage and financial protection separately.\n\nReconciliation note (1 December 2026): Exact WHO publication identifier 9789240117808; trailing slash variation does not create another source."
+        },
+        {
+          "id": "E155",
+          "record": "WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025\n\nOfficial page opened, summary of E121 (same report). Separate years and definitions for service coverage and financial hardship."
+        }
+      ],
+      "recommendations": [
+        "R012"
+      ],
+      "themeIds": [
+        "T01",
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C047",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The same report estimates that 2.1 billion people experienced financial hardship due to out-of-pocket health spending in 2022.",
+      "design": "official estimate",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Financial hardship estimate",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "limitations": "Different reference year and population concept from C046; do not add them.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E121",
+          "record": "WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ ; https://www.who.int/publications/i/item/9789240117808\n\nOfficial report landing page, not full report appraisal. Revised 2025 indicators; preserve coverage and financial protection separately.\n\nReconciliation note (1 December 2026): Exact WHO publication identifier 9789240117808; trailing slash variation does not create another source."
+        },
+        {
+          "id": "E155",
+          "record": "WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025\n\nOfficial page opened, summary of E121 (same report). Separate years and definitions for service coverage and financial hardship."
+        }
+      ],
+      "recommendations": [
+        "R012"
+      ],
+      "themeIds": [
+        "T01",
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C048",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A study of a US population health algorithm found that a cost-prediction proxy was associated with racial disparities in assessed health need; its analysis estimated that remedying the disparity would raise the share of Black patients receiving additional help from 17.7% to 46.5%.",
+      "design": "observational algorithm analysis",
+      "setting": "One US population health algorithm",
+      "comparator": "Alternative risk assessment in study analysis",
+      "outcome": "Additional-help selection and illness burden",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "limitations": "Not randomized patient outcomes or an estimate of bias for all systems.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E156",
+          "record": "Obermeyer, Powers, Vogeli and Mullainathan, Dissecting racial bias in an algorithm used to manage the health of populations (2019). https://doi.org/10.1126/science.aax2342\n\nPrimary PubMed abstract opened (PMID 31649194). US population health algorithm; cost proxy rather than illness. Results are not universal AI bias estimates."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C049",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A systematic review of observational studies of European public healthcare eHealth services reported social gradients in access and use.",
+      "design": "systematic review of observational studies",
+      "setting": "European public healthcare systems",
+      "comparator": "Observational comparisons",
+      "outcome": "eHealth access/use",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "limitations": "Indexed abstract only; no causal AI effect or pooled estimate extracted.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E158",
+          "record": "Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies (2026). https://pubmed.ncbi.nlm.nih.gov/41662579/\n\nIndexed abstract consulted; direct retrieval restricted. Observational associations, not an AI causal effect."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C050",
+      "package": "B",
+      "priority": "standard",
+      "wording": "Distributional cost-effectiveness analysis is an established framework for considering inequality in the distribution of health outcomes and opportunity costs.",
+      "design": "methodology",
+      "setting": "Health economic evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Methodological framework",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "limitations": "Requires outcome/cost data and explicit normative assumptions; not a clinical AI efficacy estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E162",
+          "record": "Asaria, Griffin and Cookson, Distributional Cost-Effectiveness Analysis: A Tutorial (2016). https://doi.org/10.1177/0272989X15583266\n\nIndexed primary article; established framework for distributional health-economic evaluation."
+        },
+        {
+          "id": "E163",
+          "record": "Asaria et al., Distributional Cost-Effectiveness Analysis of Health Care Programmes: A Methodological Case Study of the UK Bowel Cancer Screening Programme. https://doi.org/10.1002/hec.3058\n\nIndexed primary article; model-based example of intervention-generated inequality. Not clinical AI evidence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C060",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A randomized generative mental health tool trial assigned 210 adults to four-week Therabot access or waitlist, reporting greater short-term symptom improvements in the intervention groups.",
+      "design": "randomized controlled trial",
+      "setting": "Adults meeting trial symptom or risk criteria",
+      "comparator": "Waitlist",
+      "outcome": "Symptom change",
+      "locator": "Opened PubMed abstract",
+      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety. PubMed abstract rechecked 2026-11-30: 106 versus 104 randomized; symptom outcomes at 4 and 8 weeks, waitlist control without app access during the study. Self-rated alliance is not a randomized comparison with a human therapist. Full safety and attrition appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E189",
+          "record": "Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802\n\nOpened PubMed abstract PMID 42932588; 210 adults, waitlist comparator, 4-week intervention and 8-week follow-up. No inference of equivalence to therapists or safety in emergencies."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C064",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2026 randomized EHR-alert comparison reported use of its embedded pharmacist referral link in 14 of 385 alerts offering the link.",
+      "design": "randomized comparative effectiveness trial",
+      "setting": "Specified prescribing alert workflow",
+      "comparator": "Alert without link",
+      "outcome": "Referral link uptake",
+      "locator": "Indexed primary record; review 12",
+      "limitations": "One process measure; not clinical AI efficacy or pharmacist effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E204",
+          "record": "Use of Synchronous, Interruptive Electronic Health Record–Embedded Medication Alerts to Improve Evidence-Based Medication Prescribing: Randomized Comparative Effectiveness Trial of Two Prescriber Alerts (2026). https://www.jmir.org/2026/1/e101057/\n\nIndexed article, published 19 November 2026; evaluates alert workflow, not necessarily AI. Pharmacy referral uptake low in the studied arm."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T18"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C081",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The 2026 LungIMPACT randomized trial did not demonstrate significant shortening of time to CT or lung cancer diagnosis using immediate AI chest X-ray prioritization.",
+      "design": "randomized controlled trial",
+      "setting": "Primary-care-requested chest radiographs, UK",
+      "comparator": "Standard reporting workflow",
+      "outcome": "Time to CT and diagnosis",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "limitations": "Indexed primary article; no universal conclusion about AI diagnostic assistance.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E234",
+          "record": "AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial (2026). https://doi.org/10.1038/s41591-026-04253-5\n\nIndexed primary article; direct PubMed and PMC retrieval restricted. No significant shortening of time to CT or diagnosis under the tested prioritization workflow."
+        }
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C082",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2026 randomized single-centre low-dose CT study reported more Lung-RADS-positive nodules (16.9% versus 10.3%) and more follow-up CT recommendations (15.3% versus 7.4%) with AI-assisted interpretation.",
+      "design": "randomized controlled trial",
+      "setting": "Asymptomatic health-check participants",
+      "comparator": "Conventional interpretation",
+      "outcome": "Nodule detection and follow-up recommendations",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "limitations": "Indexed abstract; not evidence of mortality benefit or estimate of overdiagnosis.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E235",
+          "record": "Artificial Intelligence-Assisted Lung Nodule Evaluation on Low-Dose Chest CT in Asymptomatic Individuals: A Prospective Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/41848489/\n\nIndexed primary abstract; single-centre health-check population, detection and follow-up recommendations. Not mortality evidence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C083",
+      "package": "B",
+      "priority": "standard",
+      "wording": "LOOP reported AF detection of 31.8% with implantable monitoring versus 12.2% with usual care but no significant reduction in stroke or systemic arterial embolism.",
+      "design": "randomized controlled trial",
+      "setting": "Older adults with stroke risk factors",
+      "comparator": "Usual care",
+      "outcome": "AF detection and clinical events",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E236",
+          "record": "Svendsen et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial (2021). https://pubmed.ncbi.nlm.nih.gov/34469766/\n\nIndexed primary abstract; direct retrieval restricted. Continuous monitoring, not a generative AI trial."
+        }
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C084",
+      "package": "B",
+      "priority": "standard",
+      "wording": "TIM-HF2 reported mean days lost per year of 17.8 versus 24.2 with structured remote management versus usual care in its defined heart-failure population.",
+      "design": "randomized controlled trial",
+      "setting": "Selected heart-failure patients in Germany",
+      "comparator": "Usual care",
+      "outcome": "Days lost to cardiovascular admission or death",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "limitations": "Full analysis set, composite endpoint; not AI-specific or general remote-monitoring effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E237",
+          "record": "Koehler et al. Efficacy of telemedical interventional management in patients with heart failure (TIM-HF2): a randomised, controlled, parallel-group, unmasked trial (2018). https://pubmed.ncbi.nlm.nih.gov/30153985/\n\nOpened primary abstract, randomized 1571, full analysis set 1538. Structured service, not a generative AI intervention."
+        }
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C085",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "In a 368-participant randomized trial, referral to an AI-led diabetes prevention programme achieved a prespecified 12-month composite outcome in 31.7%, versus 31.9% for human-led programme referral, meeting the trial's 15-percentage-point noninferiority margin.",
+      "design": "randomized noninferiority trial",
+      "setting": "Adults with prediabetes and overweight or obesity",
+      "comparator": "Human-coach-led programme referral",
+      "outcome": "Composite lifestyle/HbA1c endpoint",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "limitations": "Not equivalence on diabetes incidence, mortality or all forms of coaching; margin needs independent appraisal. 30 November 2026 publisher HTML recheck: 58/183 versus 59/185 randomized participants achieved the composite; difference −0.2 percentage points, one-sided 95% lower confidence bound −8.2 percentage points. The composite also required HbA1c below 6.5% throughout follow-up. Initiation and completion are distinct from the clinical composite. Formal margin and missingness appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [
+        "E239"
+      ],
+      "sources": [
+        {
+          "id": "E239",
+          "record": "Mathioudakis N et al. An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial. JAMA. 2025;334(23):2079–2089. https://doi.org/10.1001/jama.2025.19563 ; https://pubmed.ncbi.nlm.nih.gov/41144242/\n\nRechecked 2026-12-03, publisher HTML Methods and Results. NCT05056376; 368 randomized, composite surrogate endpoint, missing 12-month visits classified as nonachievement in primary analysis; 15 percentage-point noninferiority margin. E240 and E518 report the same trial family. No independent appraisal, diabetes incidence effect or realized cost savings established."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C086",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A secondary report of the same diabetes prevention trial described earlier initiation with AI-led referral, while preference responses indicated substantial interest in human coaching.",
+      "design": "secondary analysis",
+      "setting": "Same 368-person randomized cohort",
+      "comparator": "Human-coach-led programme",
+      "outcome": "Initiation and preference",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "limitations": "Not independent replication; preference and engagement are not clinical effectiveness.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [
+        "E240",
+        "E239"
+      ],
+      "sources": [
+        {
+          "id": "E240",
+          "record": "Lalani B, Eaton C, Zade D et al. Patient engagement, acceptability, and preference of artificial intelligence versus human coaching for diabetes prevention. npj Digit Med. 2026;9:849. https://doi.org/10.1038/s41746-026-03063-w ; https://pubmed.ncbi.nlm.nih.gov/42982853/\n\nRechecked PubMed abstract and figure captions 2026-12-03; publisher early accepted version also identified, direct PMC blocked. Same NCT05056376 cohort as E239, 272 preference/acceptability survey respondents (142 AI, 130 human). Engagement differs from clinical benefit; post-intervention preference is not a randomized choice strategy."
+        },
+        {
+          "id": "E239",
+          "record": "Mathioudakis N et al. An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial. JAMA. 2025;334(23):2079–2089. https://doi.org/10.1001/jama.2025.19563 ; https://pubmed.ncbi.nlm.nih.gov/41144242/\n\nRechecked 2026-12-03, publisher HTML Methods and Results. NCT05056376; 368 randomized, composite surrogate endpoint, missing 12-month visits classified as nonachievement in primary analysis; 15 percentage-point noninferiority margin. E240 and E518 report the same trial family. No independent appraisal, diabetes incidence effect or realized cost savings established."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C128",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The DPP/DPPOS 2025 analysis reported diabetes incidence hazard ratio 0.76 (95% CI 0.68–0.85) for the original intensive lifestyle group versus placebo, and 0.83 (0.74–0.93) for the original metformin group, over approximately 21 years of follow-up.",
+      "design": "Randomized trial and extended follow-up",
+      "setting": "US DPP cohort, 3195 participants in analysis",
+      "comparator": "Original placebo assignment",
+      "outcome": "Diabetes incidence",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "limitations": "Interventions changed during follow-up, all groups offered lifestyle classes; not an AI trial or constant annual effect. Erratum listed; independent appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E302",
+          "record": "Knowler et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13:469–481. https://pubmed.ncbi.nlm.nih.gov/40311647/\n\nPrimary PubMed abstract opened; 3195 analyzed, extended follow-up with changed interventions and crossover access to lifestyle classes. Erratum listed; consult corrected article before formal appraisal. Not an AI trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C129",
+      "package": "B",
+      "priority": "standard",
+      "wording": "TASMINH4 reported adjusted 12-month systolic blood pressure differences versus usual care of −3.5 mm Hg (95% CI −5.8 to −1.2) with self-monitoring and −4.7 mm Hg (−7.0 to −2.4) with telemonitoring.",
+      "design": "Open randomized trial",
+      "setting": "UK hypertension management trial",
+      "comparator": "Usual care",
+      "outcome": "Systolic blood pressure",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "limitations": "Indexed abstract only; not AI or direct evidence of fewer cardiovascular events. Do not compare intervention arms by subtracting separate confidence intervals.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E303",
+          "record": "McManus et al. TASMINH4: Efficacy of self-monitored blood pressure, with or without telemonitoring, for titration of antihypertensive medication. Lancet 2018. https://pubmed.ncbi.nlm.nih.gov/29499873/\n\nIndexed abstract consulted, direct retrieval minimal. Ordinary self-monitoring/telemonitoring comparator precedent, not AI or cardiovascular event evidence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C130",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "ENGAGE-HF randomized 134 participants; adjusted 90-day medication optimization score was 83.7% versus 74.0% (p=0.010), while KCCQ clinical summary score difference was not statistically significant (p=0.40).",
+      "design": "Open randomized trial",
+      "setting": "Three academic centers, selected recently hospitalized HF population",
+      "comparator": "Usual care",
+      "outcome": "Medication optimization and health status",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "limitations": "Coordinated app/dashboard intervention, not isolated AI. Short follow-up, no inference of mortality reduction or clinical equivalence.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E304",
+          "record": "Dorsch et al. A Multicenter Randomized Controlled Trial of a Digital Health Intervention for Medication Optimization in Heart Failure: The ENGAGE-HF Trial Outcomes. Circ Heart Fail. 8 November 2026. https://pubmed.ncbi.nlm.nih.gov/42999997/\n\nOpened abstract; 134 randomized, app and clinician dashboard with study coordinators. Not a standalone AI intervention or mortality trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C131",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "In LINK-HF2, heart failure hospitalization exploratory HR was 0.90 (95% CI 0.43–1.84; p=0.76) and composite unplanned hospitalization, emergency visit or death HR 1.03 (0.63–1.70; p=0.89).",
+      "design": "Randomized feasibility trial",
+      "setting": "Five US VA centers; 171 analyzed over approximately 90 days",
+      "comparator": "Monitoring without shared notifications",
+      "outcome": "Exploratory clinical events",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "limitations": "Imprecise, no demonstrated reduction or equivalence. Publisher indexed results; protocol and participant flow require full appraisal.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E305",
+          "record": "Sideris et al. Artificial Intelligence–Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial. JACC Heart Failure, 9 October 2026. https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422\n\nIndexed publisher results text; 171 analyzed, feasibility study, exploratory clinical endpoints. Direct PubMed retrieval minimal. Full protocol and prespecified vs post hoc analysis appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C132",
+      "package": "B",
+      "priority": "standard",
+      "wording": "LINK-HF2 reported median monitoring adherence of 72.4% of follow-up days; among 108 unique communicated notifications, 16 (14.8%) lacked documented successful patient contact.",
+      "design": "Trial process outcomes",
+      "setting": "Same LINK-HF2 study as C131",
+      "comparator": "Not applicable",
+      "outcome": "Adherence and notification response",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "limitations": "Notification denominator, not patients or independent clinical events. Does not estimate all missed deterioration or clinical harms.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E305",
+          "record": "Sideris et al. Artificial Intelligence–Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial. JACC Heart Failure, 9 October 2026. https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422\n\nIndexed publisher results text; 171 analyzed, feasibility study, exploratory clinical endpoints. Direct PubMed retrieval minimal. Full protocol and prespecified vs post hoc analysis appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C145",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A pragmatic cluster-randomized trial of passive AI risk-trajectory display included 10,422 inpatient visits and found no statistically significant difference in its primary outcome of time free of deterioration events.",
+      "design": "cluster randomized trial",
+      "setting": "Acute cardiology medical-surgical ward",
+      "comparator": "Usual care",
+      "outcome": "Time free of deterioration events",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "limitations": "Passive display without mandated response; null superiority result is not equivalence or evidence against other configurations.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E316",
+          "record": "A randomized controlled trial of artificial intelligence-based analytics for clinical deterioration. Scientific Reports, 2026. https://www.nature.com/articles/s41598-026-39051-z\n\nIndexed publisher and PMC excerpts; PMID 41644641. Direct PubMed blocked. Passive risk display, cluster randomization; full appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C146",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A review of automated ward deterioration alerts included 18 studies (349,818 participants), of which two were randomized; two before-and-after studies yielded cardiac arrest RR 0.60 (95% CI 0.43–0.85).",
+      "design": "systematic review",
+      "setting": "Adult general wards",
+      "comparator": "Study-specific usual escalation",
+      "outcome": "In-hospital cardiac arrest",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "limitations": "The cardiac arrest estimate comes from two nonrandomized studies, not the entire review population; substantial potential confounding.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E317",
+          "record": "Effects of Real-Time Automated Clinical Deterioration Alert and Trigger Systems on Clinical Outcomes in Adult General Ward Patients: A Systematic Review and Meta-Analysis. Critical Care Medicine, 2026. https://doi.org/10.1097/ccm.0000000000006960\n\nIndexed primary abstract and PMC article excerpts, PMID 41222414. Search to April 2024. Outcome-specific subsets; primarily nonrandomized designs."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C147",
+      "package": "B",
+      "priority": "standard",
+      "wording": "In the same review, six studies with 45,287 participants yielded mortality RR 0.80 (95% CI 0.62–1.05), with I² 84%.",
+      "design": "systematic review",
+      "setting": "Adult general wards",
+      "comparator": "Study-specific comparator",
+      "outcome": "In-hospital mortality",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "limitations": "No statistically significant mortality reduction; substantial heterogeneity; overlapping evidence with C146.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E317",
+          "record": "Effects of Real-Time Automated Clinical Deterioration Alert and Trigger Systems on Clinical Outcomes in Adult General Ward Patients: A Systematic Review and Meta-Analysis. Critical Care Medicine, 2026. https://doi.org/10.1097/ccm.0000000000006960\n\nIndexed primary abstract and PMC article excerpts, PMID 41222414. Search to April 2024. Outcome-specific subsets; primarily nonrandomized designs."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C149",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A multisite quality improvement study of AI-informed emergency triage decision support reported median arrival-to-initial-care-area time changing from 12 to 8 minutes and ED departure time from 311 to 292 minutes.",
+      "design": "quality improvement study",
+      "setting": "Participating emergency departments",
+      "comparator": "Preintervention practice",
+      "outcome": "Operational time measures",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "limitations": "Association; concurrent changes, case mix, clinical outcomes and transferability require review.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E319",
+          "record": "Impact of Artificial Intelligence-Based Triage Decision Support on Emergency Department Care. 2025. https://pubmed.ncbi.nlm.nih.gov/42932561/\n\nIndexed primary abstract; multisite quality improvement study. No randomized causal effect inferred."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C150",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The TREWS prospective multisite cohort examined associations between outcomes and provider interaction with a deployed sepsis alert system.",
+      "design": "prospective cohort",
+      "setting": "Participating hospitals",
+      "comparator": "Different provider interaction patterns",
+      "outcome": "Patient outcomes and provider interaction",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "limitations": "Provider response is not randomized; selection and confounding prevent attributing the association to the alert alone.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E320",
+          "record": "Prospective, multi-site study of patient outcomes after implementation of the TREWS machine learning-based early warning system for sepsis. Nature Medicine, 2022. https://pubmed.ncbi.nlm.nih.gov/35864252/\n\nIndexed primary abstract; prospective cohort with provider interaction as exposure. Confounding and selection require appraisal; direct PubMed blocked."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C151",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A randomized evaluation of IMPaCT community health worker support enrolled 1,230 adults and reported a relative reduction in hospital days at six months of 172.3 days per 1,000 members per month (95% CI reduction 24.53–320.05).",
+      "design": "randomized trial",
+      "setting": "Adults from low-income ZIP codes in an integrated delivery system",
+      "comparator": "Usual care",
+      "outcome": "Hospital days",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Study-specific intervention; not an AI effect, a general savings estimate or proof of lower mortality. Indexed abstract only.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E321",
+          "record": "Effects of a Standardized Community Health Worker Intervention on Health Care Utilization Within an Integrated Delivery System. 2025. https://pubmed.ncbi.nlm.nih.gov/40216669/\n\nIndexed primary abstract; direct PubMed browser challenge. 1,230 randomized. Independent full study appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C152",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A cluster randomized study of a digital care-plan nudge in 76 primary-care practices reported a post-hoc 2.8 percentage-point increase in appointment completion (95% CI 1.8–3.8).",
+      "design": "cluster randomized trial",
+      "setting": "Primary-care practices in four US states",
+      "comparator": "Usual care",
+      "outcome": "Appointment completion",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Post-hoc outcome; not a patient health outcome, general AI result or proof of clinical appropriateness.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E322",
+          "record": "A Digital Care Plan Nudge to Improve Primary Care Outcomes. 2025. https://pubmed.ncbi.nlm.nih.gov/40423396/\n\nIndexed primary abstract; direct PubMed browser challenge. Cluster randomized; appointment completion result post hoc."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C153",
+      "package": "B",
+      "priority": "standard",
+      "wording": "In a Cambodian cluster randomized trial of electronic decision support in 30 primary health centres and 4,752 participants, adjusted antibiotic-prescribing OR was 0.64 (95% CI 0.20–1.99; p=0.44).",
+      "design": "cluster randomized trial",
+      "setting": "Patients aged at least one year with acute febrile illness in participating centres",
+      "comparator": "Routine care",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Wide interval; no statistically significant reduction, not equivalence. Intervention included point-of-care tests, not a frontier LLM.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [
+        "E323"
+      ],
+      "sources": [
+        {
+          "id": "E323",
+          "record": "Wynberg E et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis. 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/ ; https://doi.org/10.1016/j.ijid.2026.108382\n\nPrimary PubMed abstract rechecked 2026-12-03; indexed PMC excerpts, direct PMC unavailable. Thirty facilities, 4752 enrolled; crude prescription 56.1% versus 60.5%, adjusted OR 0.64 (0.20–1.99). No significant reduction established. Not a frontier LLM trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C154",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The same Cambodian trial reported that 45.6% of participants for whom the algorithm did not recommend antibiotics received a prescription.",
+      "design": "descriptive trial subgroup",
+      "setting": "Intervention arm subset",
+      "comparator": "Not applicable",
+      "outcome": "Discordance with recommendation",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Does not establish that each discordant prescription was clinically incorrect. Same study as C153.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [
+        "E323"
+      ],
+      "sources": [
+        {
+          "id": "E323",
+          "record": "Wynberg E et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis. 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/ ; https://doi.org/10.1016/j.ijid.2026.108382\n\nPrimary PubMed abstract rechecked 2026-12-03; indexed PMC excerpts, direct PMC unavailable. Thirty facilities, 4752 enrolled; crude prescription 56.1% versus 60.5%, adjusted OR 0.64 (0.20–1.99). No significant reduction established. Not a frontier LLM trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C155",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A propensity-weighted cross-sectional study of pediatric respiratory tract infections reported a 12.1 percentage-point lower antibiotic prescribing rate for primary-care telemedicine than in-person visits (95% CI reduction 5.0–19.3).",
+      "design": "cross-sectional observational study",
+      "setting": "Pediatric primary care in participating practices",
+      "comparator": "In-person visits",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Residual confounding and selection; prescribing rate is not alone quality. Not an AI effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E324",
+          "record": "Primary Care Telemedicine vs In-Person Antibiotic Prescribing for Pediatric Respiratory Tract Infections. 2026. https://pubmed.ncbi.nlm.nih.gov/42065885/\n\nIndexed primary abstract; cross-sectional propensity-weighted analysis, no randomized effect."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C156",
+      "package": "B",
+      "priority": "standard",
+      "wording": "An observational study of English primary-care acute respiratory infection consultations estimated adjusted odds of antibiotic prescribing in adults of 1.23 (95% CI 1.18–1.29) for remote versus face-to-face consultation.",
+      "design": "observational study",
+      "setting": "Adult acute respiratory infection consultations, England, 2021–2022",
+      "comparator": "Face-to-face",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Different population, exposure, period and methods from C155; no causal cross-study comparison.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E327",
+          "record": "Antibiotic prescribing in remote versus face-to-face consultations for acute respiratory infections in primary care in England: an observational study using target maximum likelihood estimation. 2023. https://pubmed.ncbi.nlm.nih.gov/37842171/\n\nIndexed primary abstract; observational adjusted estimates, different population and exposure from E324."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C157",
+      "package": "B",
+      "priority": "standard",
+      "wording": "An observational study of primary-care visits in 2022 reported associations between telemedicine and additional antibiotic orders, follow-up primary-care visits and hospital visits versus in-person care.",
+      "design": "observational study",
+      "setting": "Participating adult primary-care service",
+      "comparator": "In-person visits",
+      "outcome": "Subsequent healthcare use",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "limitations": "Selection, case mix and confounding; does not establish avoidable use or causal harm.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E325",
+          "record": "Downstream Healthcare Use Associated with Primary Care In-Person and Telemedicine Visits in 2022. 2026. https://pubmed.ncbi.nlm.nih.gov/42082849/\n\nIndexed primary abstract; observational associations, selection and confounding."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C159",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2023 network meta-analysis of 126 randomized trials with 97,408 participants reported lower odds of 30-day readmission for low- and medium-complexity transition interventions versus usual care.",
+      "design": "network meta-analysis",
+      "setting": "Hospital-to-community transition trials",
+      "comparator": "Usual care",
+      "outcome": "30-day readmission",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "limitations": "Indexed article excerpt; intervention categories, indirect comparisons, trial overlap and certainty require independent appraisal; not an AI effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E328",
+          "record": "Transitional Care Interventions From Hospital to Community to Reduce Health Care Use and Improve Patient Outcomes: A Systematic Review and Network Meta-Analysis. https://pubmed.ncbi.nlm.nih.gov/38032642/\n\nIndexed source excerpts consulted; independent appraisal pending. 2023 network meta-analysis; 126 trials and 97,408 participants according to indexed full-text excerpt. Lower-complexity and medium-complexity interventions were associated with lower 30-day readmission odds versus usual care. Network assumptions, intervention definitions and heterogeneity require appraisal."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T11"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C160",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2023 meta-analysis of patient- and family-centred transition interventions reported a readmission incidence rate ratio of 0.86 (95% CI 0.75–0.98; I² 73%).",
+      "design": "systematic review and meta-analysis",
+      "setting": "Adults discharged from hospital to home",
+      "comparator": "Usual care",
+      "outcome": "Hospital readmission incidence",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "limitations": "Substantial heterogeneity and possible overlap with E328. Not a fixed effect for a new service.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E329",
+          "record": "Patient- and family-centred care transition interventions for adults: a systematic review and meta-analysis of RCTs. https://pubmed.ncbi.nlm.nih.gov/38147502/\n\nIndexed source excerpts consulted; independent appraisal pending. 2023 meta-analysis; readmission incidence rate ratio 0.86 (95% CI 0.75–0.98), heterogeneity I² 73%. Not an AI effect; potential overlap with other reviews."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T11"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C161",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The TARGET-READ randomized clinical trial did not find a statistically significant reduction in the composite 30-day unplanned readmission or death outcome under the tested multimodal intervention.",
+      "design": "randomized controlled trial",
+      "setting": "High-risk adult patients in four Swiss teaching hospitals",
+      "comparator": "Usual care",
+      "outcome": "30-day unplanned readmission or death",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "limitations": "Null superiority result does not establish equivalence or exclude benefit in other settings; not an AI trial.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E330",
+          "record": "Effects of a Multimodal Transitional Care Intervention in Patients at High Risk of Readmission: The TARGET-READ Randomized Clinical Trial. https://pubmed.ncbi.nlm.nih.gov/37126338/\n\nIndexed source excerpts consulted; independent appraisal pending. 2023 multicentre Swiss randomized trial; no significant reduction in composite 30-day unplanned readmission or death. Does not establish equivalence or rule out other interventions."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T11"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C162",
+      "package": "B",
+      "priority": "standard",
+      "wording": "An umbrella review of discharge planning found weak or lacking evidence for associations with quality of life, emergency visits, mortality and overall patient health.",
+      "design": "umbrella review",
+      "setting": "Discharge planning reviews",
+      "comparator": "Study-specific comparators",
+      "outcome": "Patient and service outcomes",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "limitations": "Indexed abstract; strength-of-evidence methods and overlap need appraisal. No universal null effect established.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E332",
+          "record": "Hospital Discharge Planning—An Investigation of Outcomes and Interventions. https://pubmed.ncbi.nlm.nih.gov/41130716/\n\nIndexed source excerpts consulted; independent appraisal pending. Umbrella review; indexed abstract describes weak or lacking evidence for associations with quality of life, ED visits, mortality and overall health. Review-level overlap and strength-of-evidence methods require appraisal."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T11"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C164",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A systematic review of single-entry specialist intake reported consistent associations with shorter time from referral to first specialist assessment.",
+      "design": "systematic review",
+      "setting": "Specialist outpatient referrals",
+      "comparator": "Usual referral arrangements",
+      "outcome": "First assessment wait",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "limitations": "Not complete care or causal AI effect; study design and bias require appraisal.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E335",
+          "record": "Effects of a single-entry intake system on access to outpatient visits to specialist physicians and allied health professionals: a systematic review. https://pubmed.ncbi.nlm.nih.gov/33863800/\n\n2021 systematic review; indexed full-text excerpt reports consistent association with shorter referral-to-first-specialist-assessment waiting. Search through December 2019; independent appraisal of study design, bias, implementation and other endpoints pending. Indexed excerpts consulted; independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T12"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C166",
+      "package": "B",
+      "priority": "standard",
+      "wording": "OECD's Europe 2026 report describes unmet medical need due to financial, waiting or geographic barriers as nearly twice as high in the lowest income group as the rest of the population on average in the EU in 2025.",
+      "design": "official descriptive report",
+      "setting": "EU populations",
+      "comparator": "Lowest income group versus remainder",
+      "outcome": "Reported unmet medical need",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "limitations": "Survey definitions and country heterogeneity require review; not causal.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E337",
+          "record": "Health at a Glance: Europe 2026 — Accessibility: Affordability, availability and use of services. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/component-55.html\n\nOfficial indexed report section; describes financial, waiting and geographic barriers and nearly twice as high unmet medical need in the lowest income group compared with the rest of the population on average in the EU in 2025. Descriptive, not intervention efficacy. Indexed excerpts consulted; independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T12"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C168",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A systematic review reported that 77% of included studies identified a distance-decay association, while other studies found different or reverse associations.",
+      "design": "systematic review",
+      "setting": "Adults in global north countries",
+      "comparator": "Study-specific distance or travel contrasts",
+      "outcome": "Health and attendance outcomes",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "limitations": "Percentage of studies, not patient-level effect; heterogeneous settings and confounding.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E339",
+          "record": "Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. https://pubmed.ncbi.nlm.nih.gov/27884848/\n\n2016 systematic review; indexed abstract describes mixed results and 77% of included studies reporting distance-decay associations. Study count percentage is not a patient-level effect estimate. Indexed excerpts consulted; independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T12"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C175",
+      "package": "B",
+      "priority": "standard",
+      "wording": "In an open-label randomized trial of home-based hypertension care in rural South Africa, two bundled community-worker and remote nurse-supported arrangements had reported mean systolic blood pressure differences of −7.9 mmHg (95% CI −10.5 to −5.3) and −9.1 mmHg (−11.7 to −6.4) versus clinic-based care at six months.",
+      "design": "randomized controlled trial",
+      "setting": "Rural South Africa, adults with hypertension",
+      "comparator": "Clinic-based management",
+      "outcome": "Six-month systolic blood pressure",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "limitations": "Indexed primary abstract; direct HTML blocked. Bundled intervention, not an isolated AI effect; full methods, conflicts and safety pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E348",
+          "record": "Home-Based Care for Hypertension in Rural South Africa. https://pubmed.ncbi.nlm.nih.gov/40888742/\n\nIndexed primary abstract of randomized open-label bundled care trial; direct PubMed HTML blocked. Independent full-text appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T14"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C176",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "A cluster-randomized noninferiority trial in rural Lesotho enrolled 807 adults with treated, controlled hypertension. The adjusted absolute difference in blood pressure control at 12 months was 5.1 percentage points (95% CI −0.9 to 11.2); the prespecified −10-point margin was met.",
+      "design": "cluster randomized noninferiority trial",
+      "setting": "103 rural villages in Lesotho, two empty clusters",
+      "comparator": "Nurse-led facility care",
+      "outcome": "12-month blood pressure control",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "limitations": "Primary PubMed abstract opened, PMID 43025432. Open-label defined package and population; no extrapolation to other patients, tasks or legal authority; full appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E349",
+          "record": "Gerber et al. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial. https://doi.org/10.1016/j.langlo.2026.104096 ; https://pubmed.ncbi.nlm.nih.gov/43025432/\n\nPrimary PubMed abstract opened (PMID 43025432; 13 November 2026). Defined population with treated controlled hypertension; 807 enrolled. Funding and declarations in abstract. Independent full-text appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T14"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C177",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The indexed VITAL trial abstract reports maintained viral suppression and engagement for a bundled digitally supported differentiated rural HIV service in Lesotho versus enhanced digital documentation.",
+      "design": "cluster randomized noninferiority trial",
+      "setting": "18 rural nurse-led clinics",
+      "comparator": "Enhanced standard care with digital documentation",
+      "outcome": "Viral suppression and care engagement",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "limitations": "Indexed abstract; direct retrieval blocked. Verify exact margin, estimates, safety, missingness and methods; no generalized AI effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E350",
+          "record": "Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial. https://pubmed.ncbi.nlm.nih.gov/42005925/\n\nIndexed primary abstract; direct HTML blocked. Bundled intervention in 18 rural nurse-led clinics versus enhanced digital documentation. Verify margin, estimates and harms."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T14"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C179",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The indexed DYNAMIC cluster-randomized trial abstract reports observed antibiotic prescribing of 37.3% versus 76.4%, with adjusted risk ratio 0.5 (95% CI 0.4–0.7), for a digital decision-support package in Tanzanian pediatric primary care.",
+      "design": "cluster randomized trial",
+      "setting": "Tanzanian primary-care facilities",
+      "comparator": "Usual care",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "limitations": "Bundled point-of-care tests, training and mentorship; prescribing alone is not patient benefit. Related ePOCT+ publications may overlap.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E352",
+          "record": "A cluster randomized trial assessing the effect of a digital health algorithm on quality of care in Tanzania (DYNAMIC study). https://pubmed.ncbi.nlm.nih.gov/39715234/\n\nIndexed primary abstract. Clinical decision-support package with point-of-care tests, training and mentorship. Potential overlap with related ePOCT+ reports; verify before pooling."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T14"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C180",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A pragmatic cluster nonrandomized trial of ePOCT+ in 32 Rwandan health centers reported average uptake of 70% during intervention periods.",
+      "design": "nonrandomized controlled trial",
+      "setting": "Rwandan health centers",
+      "comparator": "Geographically allocated comparison group",
+      "outcome": "Intervention uptake",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "limitations": "Indexed abstract; no causal treatment effect extracted. Verify denominator, variation, methods and applicability.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [
+        "E353"
+      ],
+      "sources": [
+        {
+          "id": "E353",
+          "record": "Kulinkina AV et al. Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. PLoS Med. 2026;23:e1004692. https://pubmed.ncbi.nlm.nih.gov/41746877/ ; https://doi.org/10.1371/journal.pmed.1004692\n\nIndexed primary abstract and PMC/publisher main-text excerpts rechecked 2026-12-03. Geographically allocated, 32 facilities, 47,822 new consultations; selected per-protocol and ITT sensitivity analyses differ. Day-7 failure noninferiority does not erase higher severe-outcome and hospitalization estimates in intervention-control comparison. Abstract and main text differ on lower PP prescription difference confidence bound. Full supplement appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T14"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C181",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The indexed Cochrane review abstract reports greater short-term improvement in depression with collaborative care (SMD −0.34, 95% CI −0.41 to −0.27) and favorable medium- and long-term results.",
+      "design": "systematic review",
+      "setting": "Adults with depression in included studies",
+      "comparator": "Study comparators",
+      "outcome": "Depression outcomes",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "limitations": "Indexed primary abstract excerpt; variable risk of bias, exact outcome definitions and applicability require appraisal; conventional comparator not AI.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E354",
+          "record": "Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/\n\nIndexed primary abstract excerpt; direct HTML returned only HHS disclosure. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T15"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C182",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The indexed individual participant data network meta-analysis conclusion reports greater effectiveness for guided than unguided internet CBT for depression, with more substantial benefit in moderate-to-severe depression.",
+      "design": "individual participant data network meta-analysis",
+      "setting": "Participants in included depression trials",
+      "comparator": "Unguided internet CBT",
+      "outcome": "Depressive symptoms",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "limitations": "Indexed excerpt; full design, modifiers, comparator and overlap pending; not a frontier AI trial.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E355",
+          "record": "Karyotaki et al. Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021). https://pubmed.ncbi.nlm.nih.gov/33471111/\n\nIndexed primary abstract excerpt; direct HTML blocked. Overlap with other iCBT reviews requires appraisal."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T15"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C183",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2026 network meta-analysis conclusion suggests that lower-intensity supported internet CBT may achieve similar effectiveness to therapist-guided internet CBT when initial human contact is present.",
+      "design": "network meta-analysis",
+      "setting": "Internet CBT depression trials",
+      "comparator": "Different levels of support",
+      "outcome": "Effectiveness and dropout",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "limitations": "Indexed conclusion only; verify effect intervals and comparison design; similarity does not establish equivalence or justify eliminating support.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E356",
+          "record": "Impact of support levels on effectiveness and drop-out of internet-based interventions for depression: network meta-analysis (2026). https://pubmed.ncbi.nlm.nih.gov/42169099/\n\nIndexed conclusion only; direct HTML blocked. Verify network contrasts, uncertainty and support definitions."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T15"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C184",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The indexed randomized trial abstract reports more frequent and longer engagement in the generative-AI intervention arm, with similar measured symptom and safety outcomes across groups.",
+      "design": "randomized controlled trial",
+      "setting": "Participants in the defined trial",
+      "comparator": "Trial comparison arm",
+      "outcome": "Engagement, symptoms and safety measures",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "limitations": "Indexed excerpt; direct HTML blocked. Verify sample, comparator, estimates and harms; no equivalence or safety guarantee.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E357",
+          "record": "Increasing engagement with cognitive-behavioral therapy (CBT) using generative AI: a randomized controlled trial (RCT) (2026). https://pubmed.ncbi.nlm.nih.gov/41540194/\n\nIndexed abstract excerpt; direct HTML blocked. Verify trial endpoints and comparator; no equivalence claim."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T15"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C185",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "A November 2026 systematic review and narrative synthesis abstract describes variable trial design and quality and calls for more rigorous evaluation of meaningful benefit, safety, acceptability and effectiveness in clinical populations.",
+      "design": "systematic review and narrative synthesis",
+      "setting": "Trials with clinically significant baseline symptoms",
+      "comparator": "Trial-specific comparators",
+      "outcome": "Mental health intervention outcomes",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "limitations": "Indexed excerpt; no pooled estimate, full-text critical appraisal or certainty grade; trial overlap pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E358",
+          "record": "Randomized controlled trials evaluating generative artificial intelligence-enabled mental health interventions among samples with clinically significant baseline symptoms: a systematic review and narrative synthesis (2026). https://pubmed.ncbi.nlm.nih.gov/43067149/\n\nIndexed abstract excerpt; direct HTML blocked. Variable trial quality and further safety research needed; no pooled estimate extracted."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T15"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C193",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "CDC notes that converting wastewater observations into numbers of ill people is difficult and requires knowledge of varying shedding and other factors.",
+      "design": "official guidance",
+      "setting": "Wastewater surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Interpretation limits",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "limitations": "Not a quantitative incidence estimate or an individual inference.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E371",
+          "record": "CDC About wastewater data. https://www.cdc.gov/wastewater/about-data/\n\nIndexed official guidance excerpt on limitations of estimating numbers ill. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T16"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C194",
+      "package": "B",
+      "priority": "standard",
+      "wording": "CDC surveillance evaluation guidance identifies representativeness, timeliness, data quality, sensitivity and other attributes as distinct considerations and notes possible tradeoffs among attributes.",
+      "design": "official guidance",
+      "setting": "Surveillance system evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Guidance on system attributes",
+      "locator": "Official HTML, introduction and Task D",
+      "limitations": "Historical guidance; not evidence that a specific AI service improves health.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E373",
+          "record": "CDC. Updated Guidelines for Evaluating Public Health Surveillance Systems (2001). https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm\n\nOfficial HTML opened, summary and evaluation attributes. Historical US guidance, not an AI intervention study."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T16"
+      ],
+      "independentReview": "pending"
+    }
+  ],
+  "notice": "Unreviewed source records and proposed assignments; no proof of support or appointment."
+}
