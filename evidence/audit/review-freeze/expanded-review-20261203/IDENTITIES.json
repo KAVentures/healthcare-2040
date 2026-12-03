@@ -1,0 +1,60 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "documents": 43,
+  "definitions": 502,
+  "definitionsWithIdentifiers": 306,
+  "identifierOccurrences": 326,
+  "counts": {
+    "assigned-identity": 323,
+    "assigned-and-shared": 3
+  },
+  "candidates": [
+    {
+      "path": "research/evidence-reviews/2026-learning-cycle-acceleration.md",
+      "line": 43,
+      "key": "doi:10.1186/s13012-025-01482-z",
+      "assigned": [
+        "E308"
+      ],
+      "identities": [
+        "E128",
+        "E308"
+      ],
+      "noteMentions": [],
+      "state": "assigned-and-shared",
+      "declaredAliasGroup": "E128"
+    },
+    {
+      "path": "research/evidence-reviews/2026-learning-healthcare.md",
+      "line": 56,
+      "key": "doi:10.1186/s13012-025-01482-z",
+      "assigned": [
+        "E128"
+      ],
+      "identities": [
+        "E128",
+        "E308"
+      ],
+      "noteMentions": [],
+      "state": "assigned-and-shared",
+      "declaredAliasGroup": "E128"
+    },
+    {
+      "path": "research/evidence-reviews/2026-structural-baseline.md",
+      "line": 73,
+      "key": "doi:10.1186/s13012-025-01482-z",
+      "assigned": [
+        "E128"
+      ],
+      "identities": [
+        "E128",
+        "E308"
+      ],
+      "noteMentions": [],
+      "state": "assigned-and-shared",
+      "declaredAliasGroup": "E128"
+    }
+  ],
+  "scientificSupportAssessed": false,
+  "externalVerification": false
+}
