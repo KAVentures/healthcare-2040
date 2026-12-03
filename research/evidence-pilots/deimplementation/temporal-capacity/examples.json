@@ -1,0 +1,199 @@
+[
+  {
+    "p": {
+      "days": 10,
+      "capacity": [
+        12,
+        10,
+        6
+      ],
+      "ordinary": 4,
+      "recovery": 1,
+      "audit": 2,
+      "burst": 4,
+      "outage": 2,
+      "deadline": 2,
+      "tail": 3,
+      "phase": 1,
+      "pattern": 2
+    },
+    "results": [
+      {
+        "policy": "audit-first",
+        "arrivals": [
+          48,
+          14,
+          20
+        ],
+        "done": [
+          48,
+          14,
+          20
+        ],
+        "open": [
+          0,
+          0,
+          0
+        ],
+        "late": [
+          0,
+          13,
+          0
+        ],
+        "expiredOpen": [
+          0,
+          0,
+          0
+        ],
+        "maxOpen": [
+          2,
+          9,
+          0
+        ],
+        "used": [
+          96,
+          102,
+          34
+        ],
+        "unused": 116,
+        "stoppedDays": 0,
+        "blockedDays": 10,
+        "daily": [],
+        "clinicalClear": false,
+        "auditClear": true
+      },
+      {
+        "policy": "ordinary-first",
+        "arrivals": [
+          48,
+          14,
+          20
+        ],
+        "done": [
+          48,
+          14,
+          20
+        ],
+        "open": [
+          0,
+          0,
+          0
+        ],
+        "late": [
+          0,
+          13,
+          0
+        ],
+        "expiredOpen": [
+          0,
+          0,
+          0
+        ],
+        "maxOpen": [
+          0,
+          9,
+          1
+        ],
+        "used": [
+          96,
+          102,
+          34
+        ],
+        "unused": 116,
+        "stoppedDays": 0,
+        "blockedDays": 10,
+        "daily": [],
+        "clinicalClear": false,
+        "auditClear": true
+      },
+      {
+        "policy": "protected",
+        "arrivals": [
+          48,
+          14,
+          20
+        ],
+        "done": [
+          48,
+          14,
+          20
+        ],
+        "open": [
+          0,
+          0,
+          0
+        ],
+        "late": [
+          0,
+          1,
+          16
+        ],
+        "expiredOpen": [
+          0,
+          0,
+          0
+        ],
+        "maxOpen": [
+          0,
+          3,
+          9
+        ],
+        "used": [
+          96,
+          102,
+          34
+        ],
+        "unused": 116,
+        "stoppedDays": 2,
+        "blockedDays": 2,
+        "daily": [],
+        "clinicalClear": false,
+        "auditClear": false
+      },
+      {
+        "policy": "adaptive",
+        "arrivals": [
+          48,
+          14,
+          20
+        ],
+        "done": [
+          48,
+          14,
+          6
+        ],
+        "open": [
+          0,
+          0,
+          14
+        ],
+        "late": [
+          0,
+          1,
+          6
+        ],
+        "expiredOpen": [
+          0,
+          0,
+          14
+        ],
+        "maxOpen": [
+          0,
+          3,
+          20
+        ],
+        "used": [
+          82,
+          74,
+          20
+        ],
+        "unused": 172,
+        "stoppedDays": 10,
+        "blockedDays": 2,
+        "daily": [],
+        "clinicalClear": false,
+        "auditClear": false
+      }
+    ]
+  }
+]
