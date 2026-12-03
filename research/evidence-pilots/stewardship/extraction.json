@@ -1,0 +1,208 @@
+{
+  "schema": "hc2040-stewardship/0.1",
+  "checked": "2026-12-03",
+  "studies": [
+    {
+      "id": "E323",
+      "setting": "Cambodia",
+      "design": "cluster-randomized",
+      "facilities": 30,
+      "age": "1 year or older",
+      "enrolled": {
+        "intervention": 2324,
+        "control": 2428
+      },
+      "prescribing": {
+        "intervention": 56.1,
+        "control": 60.5,
+        "adjusted": {
+          "scale": "OR",
+          "value": 0.64,
+          "ci": [
+            0.2,
+            1.99
+          ]
+        },
+        "p": 0.44
+      },
+      "discordantPrescribingPercent": 45.6,
+      "overallReferralPercent": 2,
+      "overallRecoveryDay7Percent": 94.3,
+      "armRecovery": null,
+      "access": "primary PubMed abstract opened; indexed PMC excerpts; direct PMC unavailable"
+    },
+    {
+      "id": "E353",
+      "setting": "Rwanda",
+      "design": "cluster-nonrandomized-geographic",
+      "facilities": 32,
+      "screened": 85212,
+      "enrolled": 59921,
+      "newConsultations": 47822,
+      "ppDay0": 33576,
+      "uptakePercent": 70,
+      "age": "14 years or younger",
+      "comparisons": [
+        {
+          "id": "between-sites-PP",
+          "prescribing": {
+            "intervention": 24.5,
+            "control": 70.5,
+            "difference": -46,
+            "ci": [
+              -52.5,
+              -39.5
+            ],
+            "mainTextLower": -52.2
+          },
+          "failure": {
+            "scale": "RR",
+            "value": 1.07,
+            "ci": [
+              0.97,
+              1.18
+            ]
+          }
+        },
+        {
+          "id": "before-after-PP",
+          "prescribing": {
+            "intervention": 27.5,
+            "control": 70.5,
+            "difference": -43,
+            "ci": [
+              -49.7,
+              -36.4
+            ]
+          },
+          "failure": {
+            "scale": "RR",
+            "value": 1,
+            "ci": [
+              0.92,
+              1.1
+            ]
+          }
+        },
+        {
+          "id": "between-sites-ITT-sensitivity",
+          "prescribing": {
+            "intervention": 43.3,
+            "control": 80,
+            "difference": -36.7,
+            "ci": [
+              -42.1,
+              -31.3
+            ]
+          },
+          "failure": {
+            "scale": "RR",
+            "value": 1.14,
+            "ci": [
+              1.02,
+              1.26
+            ]
+          }
+        },
+        {
+          "id": "before-after-ITT-sensitivity",
+          "prescribing": {
+            "intervention": 53.3,
+            "control": 80,
+            "difference": -26.7,
+            "ci": [
+              -32.2,
+              -21.4
+            ]
+          },
+          "failure": {
+            "scale": "RR",
+            "value": 1.09,
+            "ci": [
+              1.02,
+              1.18
+            ]
+          }
+        }
+      ],
+      "failureMargin": 1.3,
+      "betweenSitesPPSecondary": [
+        {
+          "id": "referral",
+          "value": 2.11,
+          "ci": [
+            1.2,
+            3.7
+          ]
+        },
+        {
+          "id": "primary-hospitalization",
+          "value": 2.02,
+          "ci": [
+            1.21,
+            3.38
+          ]
+        },
+        {
+          "id": "secondary-hospitalization",
+          "value": 1.93,
+          "ci": [
+            1.17,
+            3.16
+          ]
+        },
+        {
+          "id": "severe-outcome",
+          "value": 1.88,
+          "ci": [
+            1.11,
+            3.15
+          ]
+        }
+      ],
+      "referralAdherenceUpperPercent": 15,
+      "access": "indexed primary abstract and main text; tables/supplements not fully appraised"
+    },
+    {
+      "id": "E524",
+      "setting": "Tanzania",
+      "design": "cluster-randomized",
+      "facilities": 40,
+      "included": {
+        "intervention": 23593,
+        "control": 20713
+      },
+      "ppPrescribing": {
+        "intervention": 16381,
+        "control": 17205
+      },
+      "ittPrescribing": {
+        "intervention": 21680,
+        "control": 18789
+      },
+      "prescribing": {
+        "intervention": 23.2,
+        "control": 70.1,
+        "adjustedDifference": -46.4,
+        "ci": [
+          -57.6,
+          -35.2
+        ]
+      },
+      "failure": {
+        "scale": "RR",
+        "value": 0.97,
+        "ci": [
+          0.85,
+          1.1
+        ]
+      },
+      "failureMargin": 1.3,
+      "age": "under 15 years",
+      "access": "indexed primary abstract and figure captions; full supplement not inspected"
+    }
+  ],
+  "resistanceOutcome": null,
+  "isolatedAlgorithmEffect": null,
+  "pooledEffect": null
+}
