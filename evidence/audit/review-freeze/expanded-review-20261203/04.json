@@ -1,0 +1,1758 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "summary": {
+    "documents": 10,
+    "lines": 629,
+    "definitions": 106,
+    "linkedDefinitions": 106,
+    "anchors": 188,
+    "citedSources": [
+      "E006",
+      "E026",
+      "E037",
+      "E070",
+      "E110",
+      "E118",
+      "E119",
+      "E120",
+      "E121",
+      "E122",
+      "E123",
+      "E124",
+      "E125",
+      "E126",
+      "E127",
+      "E128",
+      "E129",
+      "E130",
+      "E177",
+      "E178",
+      "E179",
+      "E180",
+      "E186",
+      "E187",
+      "E188",
+      "E189",
+      "E190",
+      "E191",
+      "E192",
+      "E193",
+      "E194",
+      "E195",
+      "E196",
+      "E197",
+      "E198",
+      "E199",
+      "E200",
+      "E201",
+      "E202",
+      "E203",
+      "E204",
+      "E205",
+      "E206",
+      "E253",
+      "E255",
+      "E282",
+      "E283",
+      "E284",
+      "E285",
+      "E286",
+      "E287",
+      "E288",
+      "E289",
+      "E290",
+      "E292",
+      "E300",
+      "E321",
+      "E322",
+      "E323",
+      "E324",
+      "E325",
+      "E326",
+      "E327",
+      "E335",
+      "E336",
+      "E337",
+      "E338",
+      "E339",
+      "E340",
+      "E347",
+      "E348",
+      "E349",
+      "E350",
+      "E351",
+      "E352",
+      "E353",
+      "E360",
+      "E361",
+      "E362",
+      "E363",
+      "E364",
+      "E365",
+      "E366",
+      "E367",
+      "E368",
+      "E369",
+      "E370",
+      "E371",
+      "E372",
+      "E373",
+      "E374",
+      "E375",
+      "E376",
+      "E433",
+      "E434",
+      "E435",
+      "E436",
+      "E437",
+      "E438",
+      "E439",
+      "E440",
+      "E446"
+    ],
+    "explicitSources": [
+      "E026",
+      "E037",
+      "E070",
+      "E110",
+      "E118",
+      "E119",
+      "E120",
+      "E121",
+      "E122",
+      "E123",
+      "E124",
+      "E125",
+      "E126",
+      "E127",
+      "E128",
+      "E129",
+      "E130",
+      "E177",
+      "E178",
+      "E179",
+      "E180",
+      "E186",
+      "E187",
+      "E188",
+      "E189",
+      "E190",
+      "E191",
+      "E192",
+      "E193",
+      "E194",
+      "E195",
+      "E196",
+      "E197",
+      "E198",
+      "E199",
+      "E200",
+      "E201",
+      "E202",
+      "E203",
+      "E204",
+      "E205",
+      "E206",
+      "E253",
+      "E255",
+      "E282",
+      "E283",
+      "E284",
+      "E285",
+      "E286",
+      "E287",
+      "E288",
+      "E289",
+      "E290",
+      "E292",
+      "E300",
+      "E321",
+      "E322",
+      "E323",
+      "E324",
+      "E325",
+      "E326",
+      "E327",
+      "E335",
+      "E336",
+      "E337",
+      "E338",
+      "E339",
+      "E340",
+      "E347",
+      "E348",
+      "E349",
+      "E350",
+      "E351",
+      "E352",
+      "E353",
+      "E360",
+      "E372",
+      "E373",
+      "E374",
+      "E375",
+      "E376"
+    ],
+    "explicitClaims": [
+      "C006",
+      "C012",
+      "C030",
+      "C175",
+      "C176",
+      "C177",
+      "C178",
+      "C179",
+      "C180",
+      "C186",
+      "C193",
+      "C194",
+      "C195",
+      "C196"
+    ],
+    "issues": [],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  },
+  "documents": [
+    {
+      "blob": "5983ae9a5e67a34bdfbc1dab4a9ae5362d9d6f9c",
+      "path": "research/evidence-reviews/2026-precision-diagnostics.md",
+      "lineCount": 58,
+      "definitions": 13,
+      "anchors": 13,
+      "linkedDefinitions": 13,
+      "citedSources": [
+        "E026",
+        "E193",
+        "E194",
+        "E253",
+        "E255",
+        "E433",
+        "E434",
+        "E435",
+        "E436",
+        "E437",
+        "E438",
+        "E439",
+        "E440"
+      ],
+      "explicitSources": [
+        "E026",
+        "E253",
+        "E255"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e026",
+          "line": 33,
+          "ids": [
+            "E026"
+          ],
+          "uses": [
+            17
+          ]
+        },
+        {
+          "key": "hc-e253",
+          "line": 35,
+          "ids": [
+            "E253"
+          ],
+          "uses": [
+            23
+          ]
+        },
+        {
+          "key": "hc-e255",
+          "line": 37,
+          "ids": [
+            "E255"
+          ],
+          "uses": [
+            23
+          ]
+        },
+        {
+          "key": "hc-e193",
+          "line": 39,
+          "ids": [
+            "E193"
+          ],
+          "uses": [
+            19
+          ]
+        },
+        {
+          "key": "hc-e194",
+          "line": 41,
+          "ids": [
+            "E194"
+          ],
+          "uses": [
+            19
+          ]
+        },
+        {
+          "key": "hc-e433",
+          "line": 43,
+          "ids": [
+            "E433"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e434",
+          "line": 45,
+          "ids": [
+            "E434"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e435",
+          "line": 47,
+          "ids": [
+            "E435"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e436",
+          "line": 49,
+          "ids": [
+            "E436"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e437",
+          "line": 51,
+          "ids": [
+            "E437"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e438",
+          "line": 53,
+          "ids": [
+            "E438"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e439",
+          "line": 55,
+          "ids": [
+            "E439"
+          ],
+          "uses": [
+            17
+          ]
+        },
+        {
+          "key": "hc-e440",
+          "line": 57,
+          "ids": [
+            "E440"
+          ],
+          "uses": [
+            17
+          ]
+        }
+      ],
+      "relativeLinkCount": 13
+    },
+    {
+      "blob": "68ce7ba43705f698ea27cb47c99712960bd29976",
+      "path": "research/evidence-reviews/2026-primary-community-transformation.md",
+      "lineCount": 60,
+      "definitions": 12,
+      "anchors": 15,
+      "linkedDefinitions": 12,
+      "citedSources": [
+        "E006",
+        "E177",
+        "E178",
+        "E179",
+        "E180",
+        "E321",
+        "E322",
+        "E323",
+        "E324",
+        "E325",
+        "E326",
+        "E327"
+      ],
+      "explicitSources": [
+        "E177",
+        "E178",
+        "E179",
+        "E180",
+        "E321",
+        "E322",
+        "E323",
+        "E324",
+        "E325",
+        "E326",
+        "E327"
+      ],
+      "explicitClaims": [
+        "C006"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e006",
+          "line": 37,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            17
+          ]
+        },
+        {
+          "key": "hc-e177",
+          "line": 39,
+          "ids": [
+            "E177"
+          ],
+          "uses": [
+            27
+          ]
+        },
+        {
+          "key": "hc-e178",
+          "line": 41,
+          "ids": [
+            "E178"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e179",
+          "line": 43,
+          "ids": [
+            "E179"
+          ],
+          "uses": [
+            27
+          ]
+        },
+        {
+          "key": "hc-e180",
+          "line": 45,
+          "ids": [
+            "E180"
+          ],
+          "uses": [
+            27
+          ]
+        },
+        {
+          "key": "hc-e321",
+          "line": 47,
+          "ids": [
+            "E321"
+          ],
+          "uses": [
+            3,
+            9
+          ]
+        },
+        {
+          "key": "hc-e322",
+          "line": 49,
+          "ids": [
+            "E322"
+          ],
+          "uses": [
+            3,
+            11
+          ]
+        },
+        {
+          "key": "hc-e323",
+          "line": 51,
+          "ids": [
+            "E323"
+          ],
+          "uses": [
+            3,
+            15
+          ]
+        },
+        {
+          "key": "hc-e324",
+          "line": 53,
+          "ids": [
+            "E324"
+          ],
+          "uses": [
+            21
+          ]
+        },
+        {
+          "key": "hc-e325",
+          "line": 55,
+          "ids": [
+            "E325"
+          ],
+          "uses": [
+            21
+          ]
+        },
+        {
+          "key": "hc-e326",
+          "line": 57,
+          "ids": [
+            "E326"
+          ],
+          "uses": [
+            21
+          ]
+        },
+        {
+          "key": "hc-e327",
+          "line": 59,
+          "ids": [
+            "E327"
+          ],
+          "uses": [
+            21
+          ]
+        }
+      ],
+      "relativeLinkCount": 12
+    },
+    {
+      "blob": "545cc96160bcc565815b1df37a2f759aee2a7587",
+      "path": "research/evidence-reviews/2026-public-health-intelligence.md",
+      "lineCount": 66,
+      "definitions": 14,
+      "anchors": 27,
+      "linkedDefinitions": 14,
+      "citedSources": [
+        "E360",
+        "E361",
+        "E362",
+        "E363",
+        "E364",
+        "E365",
+        "E366",
+        "E367",
+        "E368",
+        "E369",
+        "E370",
+        "E371",
+        "E372",
+        "E446"
+      ],
+      "explicitSources": [
+        "E360",
+        "E372"
+      ],
+      "explicitClaims": [
+        "C186",
+        "C193"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e360",
+          "line": 39,
+          "ids": [
+            "E360"
+          ],
+          "uses": [
+            7,
+            33
+          ]
+        },
+        {
+          "key": "hc-e361",
+          "line": 41,
+          "ids": [
+            "E361"
+          ],
+          "uses": [
+            9,
+            33
+          ]
+        },
+        {
+          "key": "hc-e362",
+          "line": 43,
+          "ids": [
+            "E362"
+          ],
+          "uses": [
+            9,
+            33
+          ]
+        },
+        {
+          "key": "hc-e363",
+          "line": 45,
+          "ids": [
+            "E363"
+          ],
+          "uses": [
+            13,
+            33
+          ]
+        },
+        {
+          "key": "hc-e364",
+          "line": 47,
+          "ids": [
+            "E364"
+          ],
+          "uses": [
+            13,
+            33
+          ]
+        },
+        {
+          "key": "hc-e365",
+          "line": 49,
+          "ids": [
+            "E365"
+          ],
+          "uses": [
+            17,
+            33
+          ]
+        },
+        {
+          "key": "hc-e366",
+          "line": 51,
+          "ids": [
+            "E366"
+          ],
+          "uses": [
+            17,
+            33
+          ]
+        },
+        {
+          "key": "hc-e367",
+          "line": 53,
+          "ids": [
+            "E367"
+          ],
+          "uses": [
+            17,
+            33
+          ]
+        },
+        {
+          "key": "hc-e368",
+          "line": 55,
+          "ids": [
+            "E368"
+          ],
+          "uses": [
+            21,
+            33
+          ]
+        },
+        {
+          "key": "hc-e369",
+          "line": 57,
+          "ids": [
+            "E369"
+          ],
+          "uses": [
+            21,
+            33
+          ]
+        },
+        {
+          "key": "hc-e370",
+          "line": 59,
+          "ids": [
+            "E370"
+          ],
+          "uses": [
+            23,
+            33
+          ]
+        },
+        {
+          "key": "hc-e371",
+          "line": 61,
+          "ids": [
+            "E371"
+          ],
+          "uses": [
+            25,
+            33
+          ]
+        },
+        {
+          "key": "hc-e372",
+          "line": 63,
+          "ids": [
+            "E372"
+          ],
+          "uses": [
+            11,
+            33
+          ]
+        },
+        {
+          "key": "hc-e446",
+          "line": 65,
+          "ids": [
+            "E446"
+          ],
+          "uses": [
+            23
+          ]
+        }
+      ],
+      "relativeLinkCount": 14
+    },
+    {
+      "blob": "005ee4dd45d08e8e7677b160c98e9bd5ca0fc85a",
+      "path": "research/evidence-reviews/2026-public-health-representativeness.md",
+      "lineCount": 29,
+      "definitions": 4,
+      "anchors": 8,
+      "linkedDefinitions": 4,
+      "citedSources": [
+        "E373",
+        "E374",
+        "E375",
+        "E376"
+      ],
+      "explicitSources": [
+        "E373",
+        "E374",
+        "E375",
+        "E376"
+      ],
+      "explicitClaims": [
+        "C194",
+        "C195",
+        "C196"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e373",
+          "line": 22,
+          "ids": [
+            "E373"
+          ],
+          "uses": [
+            5,
+            10
+          ]
+        },
+        {
+          "key": "hc-e374",
+          "line": 24,
+          "ids": [
+            "E374"
+          ],
+          "uses": [
+            6,
+            12
+          ]
+        },
+        {
+          "key": "hc-e375",
+          "line": 26,
+          "ids": [
+            "E375"
+          ],
+          "uses": [
+            7,
+            14
+          ]
+        },
+        {
+          "key": "hc-e376",
+          "line": 28,
+          "ids": [
+            "E376"
+          ],
+          "uses": [
+            8,
+            14
+          ]
+        }
+      ],
+      "relativeLinkCount": 4
+    },
+    {
+      "blob": "412615c6fe307e3e34f4dc9f201bd4a71a86bd4b",
+      "path": "research/evidence-reviews/2026-regional-network-access.md",
+      "lineCount": 75,
+      "definitions": 7,
+      "anchors": 13,
+      "linkedDefinitions": 7,
+      "citedSources": [
+        "E206",
+        "E335",
+        "E336",
+        "E337",
+        "E338",
+        "E339",
+        "E340"
+      ],
+      "explicitSources": [
+        "E206",
+        "E335",
+        "E336",
+        "E337",
+        "E338",
+        "E339",
+        "E340"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e206",
+          "line": 62,
+          "ids": [
+            "E206"
+          ],
+          "uses": [
+            35
+          ]
+        },
+        {
+          "key": "hc-e335",
+          "line": 64,
+          "ids": [
+            "E335"
+          ],
+          "uses": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "hc-e336",
+          "line": 66,
+          "ids": [
+            "E336"
+          ],
+          "uses": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "hc-e337",
+          "line": 68,
+          "ids": [
+            "E337"
+          ],
+          "uses": [
+            21,
+            22
+          ]
+        },
+        {
+          "key": "hc-e338",
+          "line": 70,
+          "ids": [
+            "E338"
+          ],
+          "uses": [
+            28,
+            29
+          ]
+        },
+        {
+          "key": "hc-e339",
+          "line": 72,
+          "ids": [
+            "E339"
+          ],
+          "uses": [
+            42,
+            43
+          ]
+        },
+        {
+          "key": "hc-e340",
+          "line": 74,
+          "ids": [
+            "E340"
+          ],
+          "uses": [
+            49,
+            50
+          ]
+        }
+      ],
+      "relativeLinkCount": 7
+    },
+    {
+      "blob": "73cf9600f3386e74e2f20d019af78f49831b8c92",
+      "path": "research/evidence-reviews/2026-resource-constrained-care.md",
+      "lineCount": 41,
+      "definitions": 8,
+      "anchors": 16,
+      "linkedDefinitions": 8,
+      "citedSources": [
+        "E300",
+        "E347",
+        "E348",
+        "E349",
+        "E350",
+        "E351",
+        "E352",
+        "E353"
+      ],
+      "explicitSources": [
+        "E300",
+        "E347",
+        "E348",
+        "E349",
+        "E350",
+        "E351",
+        "E352",
+        "E353"
+      ],
+      "explicitClaims": [
+        "C175",
+        "C176",
+        "C177",
+        "C178",
+        "C179",
+        "C180"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e300",
+          "line": 26,
+          "ids": [
+            "E300"
+          ],
+          "uses": [
+            7,
+            20
+          ]
+        },
+        {
+          "key": "hc-e347",
+          "line": 28,
+          "ids": [
+            "E347"
+          ],
+          "uses": [
+            8,
+            20
+          ]
+        },
+        {
+          "key": "hc-e348",
+          "line": 30,
+          "ids": [
+            "E348"
+          ],
+          "uses": [
+            9,
+            20
+          ]
+        },
+        {
+          "key": "hc-e349",
+          "line": 32,
+          "ids": [
+            "E349"
+          ],
+          "uses": [
+            10,
+            20
+          ]
+        },
+        {
+          "key": "hc-e350",
+          "line": 34,
+          "ids": [
+            "E350"
+          ],
+          "uses": [
+            11,
+            20
+          ]
+        },
+        {
+          "key": "hc-e351",
+          "line": 36,
+          "ids": [
+            "E351"
+          ],
+          "uses": [
+            12,
+            20
+          ]
+        },
+        {
+          "key": "hc-e352",
+          "line": 38,
+          "ids": [
+            "E352"
+          ],
+          "uses": [
+            13,
+            20
+          ]
+        },
+        {
+          "key": "hc-e353",
+          "line": 40,
+          "ids": [
+            "E353"
+          ],
+          "uses": [
+            14,
+            20
+          ]
+        }
+      ],
+      "relativeLinkCount": 8
+    },
+    {
+      "blob": "058cddfe9257cfdd66ed9acc94384d155d150f3e",
+      "path": "research/evidence-reviews/2026-safety-capability-frontier.md",
+      "lineCount": 70,
+      "definitions": 9,
+      "anchors": 18,
+      "linkedDefinitions": 9,
+      "citedSources": [
+        "E282",
+        "E283",
+        "E284",
+        "E285",
+        "E286",
+        "E287",
+        "E288",
+        "E289",
+        "E290"
+      ],
+      "explicitSources": [
+        "E282",
+        "E283",
+        "E284",
+        "E285",
+        "E286",
+        "E287",
+        "E288",
+        "E289",
+        "E290"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e282",
+          "line": 53,
+          "ids": [
+            "E282"
+          ],
+          "uses": [
+            7,
+            47
+          ]
+        },
+        {
+          "key": "hc-e283",
+          "line": 55,
+          "ids": [
+            "E283"
+          ],
+          "uses": [
+            15,
+            47
+          ]
+        },
+        {
+          "key": "hc-e284",
+          "line": 57,
+          "ids": [
+            "E284"
+          ],
+          "uses": [
+            21,
+            47
+          ]
+        },
+        {
+          "key": "hc-e285",
+          "line": 59,
+          "ids": [
+            "E285"
+          ],
+          "uses": [
+            21,
+            47
+          ]
+        },
+        {
+          "key": "hc-e286",
+          "line": 61,
+          "ids": [
+            "E286"
+          ],
+          "uses": [
+            17,
+            47
+          ]
+        },
+        {
+          "key": "hc-e287",
+          "line": 63,
+          "ids": [
+            "E287"
+          ],
+          "uses": [
+            25,
+            47
+          ]
+        },
+        {
+          "key": "hc-e288",
+          "line": 65,
+          "ids": [
+            "E288"
+          ],
+          "uses": [
+            37,
+            47
+          ]
+        },
+        {
+          "key": "hc-e289",
+          "line": 67,
+          "ids": [
+            "E289"
+          ],
+          "uses": [
+            37,
+            47
+          ]
+        },
+        {
+          "key": "hc-e290",
+          "line": 69,
+          "ids": [
+            "E290"
+          ],
+          "uses": [
+            37,
+            47
+          ]
+        }
+      ],
+      "relativeLinkCount": 9
+    },
+    {
+      "blob": "6bdb04bd3c76765af8c6f715bcfb1e907015572a",
+      "path": "research/evidence-reviews/2026-specialty-endpoints-update.md",
+      "lineCount": 46,
+      "definitions": 5,
+      "anchors": 10,
+      "linkedDefinitions": 5,
+      "citedSources": [
+        "E037",
+        "E110",
+        "E189",
+        "E196",
+        "E292"
+      ],
+      "explicitSources": [
+        "E037",
+        "E110",
+        "E189",
+        "E196",
+        "E292"
+      ],
+      "explicitClaims": [
+        "C012",
+        "C030"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e037",
+          "line": 37,
+          "ids": [
+            "E037"
+          ],
+          "uses": [
+            23,
+            31
+          ]
+        },
+        {
+          "key": "hc-e110",
+          "line": 39,
+          "ids": [
+            "E110"
+          ],
+          "uses": [
+            7,
+            31
+          ]
+        },
+        {
+          "key": "hc-e189",
+          "line": 41,
+          "ids": [
+            "E189"
+          ],
+          "uses": [
+            13,
+            31
+          ]
+        },
+        {
+          "key": "hc-e196",
+          "line": 43,
+          "ids": [
+            "E196"
+          ],
+          "uses": [
+            19,
+            31
+          ]
+        },
+        {
+          "key": "hc-e292",
+          "line": 45,
+          "ids": [
+            "E292"
+          ],
+          "uses": [
+            7,
+            31
+          ]
+        }
+      ],
+      "relativeLinkCount": 5
+    },
+    {
+      "blob": "db8d82eb61d0cf2ded92c71fa4d8e249fe3fcf67",
+      "path": "research/evidence-reviews/2026-specialty-transformation.md",
+      "lineCount": 106,
+      "definitions": 20,
+      "anchors": 40,
+      "linkedDefinitions": 20,
+      "citedSources": [
+        "E186",
+        "E187",
+        "E188",
+        "E189",
+        "E190",
+        "E191",
+        "E192",
+        "E193",
+        "E194",
+        "E195",
+        "E196",
+        "E197",
+        "E198",
+        "E199",
+        "E200",
+        "E201",
+        "E202",
+        "E203",
+        "E204",
+        "E205"
+      ],
+      "explicitSources": [
+        "E186",
+        "E187",
+        "E188",
+        "E189",
+        "E190",
+        "E191",
+        "E192",
+        "E193",
+        "E194",
+        "E195",
+        "E196",
+        "E197",
+        "E198",
+        "E199",
+        "E200",
+        "E201",
+        "E202",
+        "E203",
+        "E204",
+        "E205"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e186",
+          "line": 67,
+          "ids": [
+            "E186"
+          ],
+          "uses": [
+            15,
+            61
+          ]
+        },
+        {
+          "key": "hc-e187",
+          "line": 69,
+          "ids": [
+            "E187"
+          ],
+          "uses": [
+            23,
+            61
+          ]
+        },
+        {
+          "key": "hc-e188",
+          "line": 71,
+          "ids": [
+            "E188"
+          ],
+          "uses": [
+            23,
+            61
+          ]
+        },
+        {
+          "key": "hc-e189",
+          "line": 73,
+          "ids": [
+            "E189"
+          ],
+          "uses": [
+            35,
+            61
+          ]
+        },
+        {
+          "key": "hc-e190",
+          "line": 75,
+          "ids": [
+            "E190"
+          ],
+          "uses": [
+            35,
+            61
+          ]
+        },
+        {
+          "key": "hc-e191",
+          "line": 77,
+          "ids": [
+            "E191"
+          ],
+          "uses": [
+            29,
+            61
+          ]
+        },
+        {
+          "key": "hc-e192",
+          "line": 79,
+          "ids": [
+            "E192"
+          ],
+          "uses": [
+            29,
+            61
+          ]
+        },
+        {
+          "key": "hc-e193",
+          "line": 81,
+          "ids": [
+            "E193"
+          ],
+          "uses": [
+            17,
+            61
+          ]
+        },
+        {
+          "key": "hc-e194",
+          "line": 83,
+          "ids": [
+            "E194"
+          ],
+          "uses": [
+            17,
+            61
+          ]
+        },
+        {
+          "key": "hc-e195",
+          "line": 85,
+          "ids": [
+            "E195"
+          ],
+          "uses": [
+            43,
+            61
+          ]
+        },
+        {
+          "key": "hc-e196",
+          "line": 87,
+          "ids": [
+            "E196"
+          ],
+          "uses": [
+            43,
+            61
+          ]
+        },
+        {
+          "key": "hc-e197",
+          "line": 89,
+          "ids": [
+            "E197"
+          ],
+          "uses": [
+            41,
+            61
+          ]
+        },
+        {
+          "key": "hc-e198",
+          "line": 91,
+          "ids": [
+            "E198"
+          ],
+          "uses": [
+            45,
+            61
+          ]
+        },
+        {
+          "key": "hc-e199",
+          "line": 93,
+          "ids": [
+            "E199"
+          ],
+          "uses": [
+            25,
+            61
+          ]
+        },
+        {
+          "key": "hc-e200",
+          "line": 95,
+          "ids": [
+            "E200"
+          ],
+          "uses": [
+            25,
+            61
+          ]
+        },
+        {
+          "key": "hc-e201",
+          "line": 97,
+          "ids": [
+            "E201"
+          ],
+          "uses": [
+            49,
+            61
+          ]
+        },
+        {
+          "key": "hc-e202",
+          "line": 99,
+          "ids": [
+            "E202"
+          ],
+          "uses": [
+            51,
+            61
+          ]
+        },
+        {
+          "key": "hc-e203",
+          "line": 101,
+          "ids": [
+            "E203"
+          ],
+          "uses": [
+            53,
+            61
+          ]
+        },
+        {
+          "key": "hc-e204",
+          "line": 103,
+          "ids": [
+            "E204"
+          ],
+          "uses": [
+            53,
+            61
+          ]
+        },
+        {
+          "key": "hc-e205",
+          "line": 105,
+          "ids": [
+            "E205"
+          ],
+          "uses": [
+            51,
+            61
+          ]
+        }
+      ],
+      "relativeLinkCount": 20
+    },
+    {
+      "blob": "23de3fbdd153d586c47124c8e6d9c975951fea62",
+      "path": "research/evidence-reviews/2026-structural-baseline.md",
+      "lineCount": 78,
+      "definitions": 14,
+      "anchors": 28,
+      "linkedDefinitions": 14,
+      "citedSources": [
+        "E070",
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E122",
+        "E123",
+        "E124",
+        "E125",
+        "E126",
+        "E127",
+        "E128",
+        "E129",
+        "E130"
+      ],
+      "explicitSources": [
+        "E070",
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E122",
+        "E123",
+        "E124",
+        "E125",
+        "E126",
+        "E127",
+        "E128",
+        "E129",
+        "E130"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e070",
+          "line": 51,
+          "ids": [
+            "E070"
+          ],
+          "uses": [
+            19
+          ]
+        },
+        {
+          "key": "hc-e118",
+          "line": 53,
+          "ids": [
+            "E118"
+          ],
+          "uses": [
+            11,
+            45
+          ]
+        },
+        {
+          "key": "hc-e119",
+          "line": 55,
+          "ids": [
+            "E119"
+          ],
+          "uses": [
+            13,
+            45
+          ]
+        },
+        {
+          "key": "hc-e120",
+          "line": 57,
+          "ids": [
+            "E120"
+          ],
+          "uses": [
+            15,
+            19,
+            45
+          ]
+        },
+        {
+          "key": "hc-e121",
+          "line": 59,
+          "ids": [
+            "E121"
+          ],
+          "uses": [
+            29,
+            45
+          ]
+        },
+        {
+          "key": "hc-e122",
+          "line": 61,
+          "ids": [
+            "E122"
+          ],
+          "uses": [
+            29,
+            45
+          ]
+        },
+        {
+          "key": "hc-e123",
+          "line": 63,
+          "ids": [
+            "E123"
+          ],
+          "uses": [
+            21,
+            45
+          ]
+        },
+        {
+          "key": "hc-e124",
+          "line": 65,
+          "ids": [
+            "E124"
+          ],
+          "uses": [
+            23,
+            45
+          ]
+        },
+        {
+          "key": "hc-e125",
+          "line": 67,
+          "ids": [
+            "E125"
+          ],
+          "uses": [
+            27,
+            45
+          ]
+        },
+        {
+          "key": "hc-e126",
+          "line": 69,
+          "ids": [
+            "E126"
+          ],
+          "uses": [
+            23,
+            45
+          ]
+        },
+        {
+          "key": "hc-e127",
+          "line": 71,
+          "ids": [
+            "E127"
+          ],
+          "uses": [
+            41,
+            45
+          ]
+        },
+        {
+          "key": "hc-e128",
+          "line": 73,
+          "ids": [
+            "E128"
+          ],
+          "uses": [
+            41,
+            45
+          ]
+        },
+        {
+          "key": "hc-e129",
+          "line": 75,
+          "ids": [
+            "E129"
+          ],
+          "uses": [
+            41,
+            45
+          ]
+        },
+        {
+          "key": "hc-e130",
+          "line": 77,
+          "ids": [
+            "E130"
+          ],
+          "uses": [
+            29,
+            45
+          ]
+        }
+      ],
+      "relativeLinkCount": 14
+    }
+  ]
+}
