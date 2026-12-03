@@ -1,0 +1,7764 @@
+{
+  "schema": "hc2040-review-freeze/0.1",
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "scope": "three integrated manuscripts and two editorial controls",
+  "documents": [
+    {
+      "blob": "d08f6297c029f6563f49f48480d2a899c3b05021",
+      "path": "blueprint/policymakers/BOOK.md",
+      "lineCount": 980,
+      "definitions": 187,
+      "anchors": 203,
+      "linkedDefinitions": 187,
+      "citedSources": [
+        "E001",
+        "E003",
+        "E006",
+        "E038",
+        "E047",
+        "E049",
+        "E050",
+        "E052",
+        "E054",
+        "E056",
+        "E057",
+        "E059",
+        "E060",
+        "E062",
+        "E071",
+        "E072",
+        "E073",
+        "E076",
+        "E087",
+        "E089",
+        "E090",
+        "E092",
+        "E107",
+        "E110",
+        "E112",
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E123",
+        "E125",
+        "E150",
+        "E155",
+        "E173",
+        "E183",
+        "E186",
+        "E187",
+        "E189",
+        "E191",
+        "E193",
+        "E199",
+        "E204",
+        "E206",
+        "E210",
+        "E214",
+        "E215",
+        "E216",
+        "E217",
+        "E218",
+        "E219",
+        "E222",
+        "E223",
+        "E224",
+        "E225",
+        "E226",
+        "E234",
+        "E236",
+        "E239",
+        "E242",
+        "E243",
+        "E245",
+        "E248",
+        "E250",
+        "E252",
+        "E253",
+        "E258",
+        "E259",
+        "E260",
+        "E265",
+        "E266",
+        "E269",
+        "E270",
+        "E274",
+        "E275",
+        "E276",
+        "E277",
+        "E278",
+        "E282",
+        "E283",
+        "E284",
+        "E285",
+        "E288",
+        "E291",
+        "E292",
+        "E293",
+        "E294",
+        "E295",
+        "E296",
+        "E297",
+        "E299",
+        "E301",
+        "E302",
+        "E303",
+        "E304",
+        "E305",
+        "E307",
+        "E310",
+        "E311",
+        "E312",
+        "E313",
+        "E314",
+        "E315",
+        "E316",
+        "E317",
+        "E318",
+        "E321",
+        "E322",
+        "E323",
+        "E324",
+        "E325",
+        "E327",
+        "E328",
+        "E329",
+        "E330",
+        "E332",
+        "E333",
+        "E335",
+        "E336",
+        "E337",
+        "E339",
+        "E341",
+        "E342",
+        "E343",
+        "E344",
+        "E345",
+        "E346",
+        "E348",
+        "E349",
+        "E350",
+        "E351",
+        "E352",
+        "E353",
+        "E354",
+        "E355",
+        "E356",
+        "E357",
+        "E358",
+        "E360",
+        "E361",
+        "E364",
+        "E370",
+        "E373",
+        "E374",
+        "E375",
+        "E376",
+        "E377",
+        "E384",
+        "E386",
+        "E387",
+        "E388",
+        "E389",
+        "E394",
+        "E395",
+        "E396",
+        "E397",
+        "E398",
+        "E399",
+        "E400",
+        "E402",
+        "E406",
+        "E407",
+        "E411",
+        "E412",
+        "E413",
+        "E416",
+        "E419",
+        "E420",
+        "E422",
+        "E423",
+        "E428",
+        "E429",
+        "E430",
+        "E432",
+        "E433",
+        "E436",
+        "E437",
+        "E441",
+        "E442",
+        "E444",
+        "E453",
+        "E454",
+        "E455",
+        "E456",
+        "E457",
+        "E463",
+        "E464",
+        "E465"
+      ],
+      "explicitSources": [
+        "E038",
+        "E107",
+        "E121",
+        "E191",
+        "E291",
+        "E316"
+      ],
+      "explicitClaims": [
+        "C001",
+        "C005",
+        "C006",
+        "C013",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026",
+        "C027",
+        "C029",
+        "C030",
+        "C032",
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C037",
+        "C038",
+        "C044",
+        "C046",
+        "C047",
+        "C052",
+        "C057",
+        "C058",
+        "C059",
+        "C060",
+        "C061",
+        "C062",
+        "C064",
+        "C067",
+        "C068",
+        "C069",
+        "C070",
+        "C071",
+        "C072",
+        "C075",
+        "C076",
+        "C077",
+        "C078",
+        "C081",
+        "C083",
+        "C085",
+        "C088",
+        "C089",
+        "C090",
+        "C091",
+        "C093",
+        "C095",
+        "C096",
+        "C098",
+        "C099",
+        "C101",
+        "C102",
+        "C104",
+        "C105",
+        "C107",
+        "C108",
+        "C109",
+        "C110",
+        "C111",
+        "C112",
+        "C114",
+        "C115",
+        "C116",
+        "C117",
+        "C118",
+        "C119",
+        "C120",
+        "C121",
+        "C122",
+        "C123",
+        "C125",
+        "C126",
+        "C127",
+        "C128",
+        "C129",
+        "C130",
+        "C131",
+        "C132",
+        "C134",
+        "C135",
+        "C136",
+        "C139",
+        "C140",
+        "C141",
+        "C142",
+        "C143",
+        "C144",
+        "C145",
+        "C146",
+        "C147",
+        "C148",
+        "C151",
+        "C152",
+        "C153",
+        "C154",
+        "C155",
+        "C157",
+        "C159",
+        "C160",
+        "C161",
+        "C162",
+        "C163",
+        "C164",
+        "C165",
+        "C166",
+        "C167",
+        "C168",
+        "C169",
+        "C170",
+        "C171",
+        "C174",
+        "C175",
+        "C177",
+        "C178",
+        "C179",
+        "C180",
+        "C181",
+        "C183",
+        "C184",
+        "C185",
+        "C194",
+        "C195",
+        "C196",
+        "C197",
+        "C198",
+        "C199",
+        "C200",
+        "C201"
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "hc-e001",
+          "line": 607,
+          "ids": [
+            "E001"
+          ],
+          "uses": [
+            {
+              "line": 56,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e003",
+          "line": 609,
+          "ids": [
+            "E003"
+          ],
+          "uses": [
+            {
+              "line": 126,
+              "heading": "4. The economics of cheap medical intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e006",
+          "line": 611,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            {
+              "line": 58,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e038",
+          "line": 613,
+          "ids": [
+            "E038"
+          ],
+          "uses": [
+            {
+              "line": 54,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e056",
+          "line": 615,
+          "ids": [
+            "E056"
+          ],
+          "uses": [
+            {
+              "line": 308,
+              "heading": "Different institutions require different implementation sequences"
+            },
+            {
+              "line": 532,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e071",
+          "line": 617,
+          "ids": [
+            "E071"
+          ],
+          "uses": [
+            {
+              "line": 306,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e072",
+          "line": 619,
+          "ids": [
+            "E072"
+          ],
+          "uses": [
+            {
+              "line": 306,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e073",
+          "line": 621,
+          "ids": [
+            "E073"
+          ],
+          "uses": [
+            {
+              "line": 306,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e087",
+          "line": 623,
+          "ids": [
+            "E087"
+          ],
+          "uses": [
+            {
+              "line": 48,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e089",
+          "line": 625,
+          "ids": [
+            "E089"
+          ],
+          "uses": [
+            {
+              "line": 54,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e090",
+          "line": 627,
+          "ids": [
+            "E090"
+          ],
+          "uses": [
+            {
+              "line": 54,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e107",
+          "line": 629,
+          "ids": [
+            "E107"
+          ],
+          "uses": [
+            {
+              "line": 48,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e110",
+          "line": 631,
+          "ids": [
+            "E110"
+          ],
+          "uses": [
+            {
+              "line": 74,
+              "heading": "An intervention can work without improving the ultimate endpoint"
+            }
+          ]
+        },
+        {
+          "key": "hc-e118",
+          "line": 633,
+          "ids": [
+            "E118"
+          ],
+          "uses": [
+            {
+              "line": 172,
+              "heading": "What could happen to healthcare expenditure by 2040?"
+            },
+            {
+              "line": 556,
+              "heading": "Workforce, spending and unmet need: the denominator matters"
+            }
+          ]
+        },
+        {
+          "key": "hc-e121",
+          "line": 635,
+          "ids": [
+            "E121"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "1. Why a new operating model is needed"
+            },
+            {
+              "line": 504,
+              "heading": "Finance the transition, not just the technology"
+            }
+          ]
+        },
+        {
+          "key": "hc-e123",
+          "line": 637,
+          "ids": [
+            "E123"
+          ],
+          "uses": [
+            {
+              "line": 124,
+              "heading": "4. The economics of cheap medical intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e155",
+          "line": 639,
+          "ids": [
+            "E155"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "1. Why a new operating model is needed"
+            }
+          ]
+        },
+        {
+          "key": "hc-e173",
+          "line": 641,
+          "ids": [
+            "E173"
+          ],
+          "uses": [
+            {
+              "line": 94,
+              "heading": "3. Design around the patient pathway"
+            }
+          ]
+        },
+        {
+          "key": "hc-e189",
+          "line": 643,
+          "ids": [
+            "E189"
+          ],
+          "uses": [
+            {
+              "line": 78,
+              "heading": "An intervention can work without improving the ultimate endpoint"
+            },
+            {
+              "line": 454,
+              "heading": "Mental healthcare and continuity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e191",
+          "line": 645,
+          "ids": [
+            "E191"
+          ],
+          "uses": [
+            {
+              "line": 52,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e206",
+          "line": 647,
+          "ids": [
+            "E206"
+          ],
+          "uses": [
+            {
+              "line": 406,
+              "heading": "Regional access and shared capacity"
+            },
+            {
+              "line": 536,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e214",
+          "line": 649,
+          "ids": [
+            "E214"
+          ],
+          "uses": [
+            {
+              "line": 56,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e215",
+          "line": 651,
+          "ids": [
+            "E215"
+          ],
+          "uses": [
+            {
+              "line": 56,
+              "heading": "2. What the evidence tells us about technological progress"
+            }
+          ]
+        },
+        {
+          "key": "hc-e216",
+          "line": 653,
+          "ids": [
+            "E216"
+          ],
+          "uses": [
+            {
+              "line": 288,
+              "heading": "A concrete starting point: Sweden"
+            }
+          ]
+        },
+        {
+          "key": "hc-e217",
+          "line": 655,
+          "ids": [
+            "E217"
+          ],
+          "uses": [
+            {
+              "line": 288,
+              "heading": "A concrete starting point: Sweden"
+            }
+          ]
+        },
+        {
+          "key": "hc-e218",
+          "line": 657,
+          "ids": [
+            "E218"
+          ],
+          "uses": [
+            {
+              "line": 290,
+              "heading": "A concrete starting point: Sweden"
+            },
+            {
+              "line": 512,
+              "heading": "Sequence national investments rather than announce deployment targets"
+            }
+          ]
+        },
+        {
+          "key": "hc-e219",
+          "line": 659,
+          "ids": [
+            "E219"
+          ],
+          "uses": [
+            {
+              "line": 174,
+              "heading": "What could happen to healthcare expenditure by 2040?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e222",
+          "line": 661,
+          "ids": [
+            "E222"
+          ],
+          "uses": [
+            {
+              "line": 294,
+              "heading": "A concrete starting point: Sweden"
+            },
+            {
+              "line": 512,
+              "heading": "Sequence national investments rather than announce deployment targets"
+            }
+          ]
+        },
+        {
+          "key": "hc-e223",
+          "line": 663,
+          "ids": [
+            "E223"
+          ],
+          "uses": [
+            {
+              "line": 294,
+              "heading": "A concrete starting point: Sweden"
+            }
+          ]
+        },
+        {
+          "key": "hc-e224",
+          "line": 665,
+          "ids": [
+            "E224"
+          ],
+          "uses": [
+            {
+              "line": 294,
+              "heading": "A concrete starting point: Sweden"
+            }
+          ]
+        },
+        {
+          "key": "hc-e225",
+          "line": 667,
+          "ids": [
+            "E225"
+          ],
+          "uses": [
+            {
+              "line": 148,
+              "heading": "A more demanding quantitative test"
+            }
+          ]
+        },
+        {
+          "key": "hc-e226",
+          "line": 669,
+          "ids": [
+            "E226"
+          ],
+          "uses": [
+            {
+              "line": 148,
+              "heading": "A more demanding quantitative test"
+            }
+          ]
+        },
+        {
+          "key": "hc-e234",
+          "line": 671,
+          "ids": [
+            "E234"
+          ],
+          "uses": [
+            {
+              "line": 104,
+              "heading": "Shift healthcare earlier, not merely faster"
+            }
+          ]
+        },
+        {
+          "key": "hc-e236",
+          "line": 673,
+          "ids": [
+            "E236"
+          ],
+          "uses": [
+            {
+              "line": 104,
+              "heading": "Shift healthcare earlier, not merely faster"
+            }
+          ]
+        },
+        {
+          "key": "hc-e239",
+          "line": 675,
+          "ids": [
+            "E239"
+          ],
+          "uses": [
+            {
+              "line": 102,
+              "heading": "Shift healthcare earlier, not merely faster"
+            },
+            {
+              "line": 114,
+              "heading": "Make prevention a complete service rather than a prediction"
+            }
+          ]
+        },
+        {
+          "key": "hc-e242",
+          "line": 677,
+          "ids": [
+            "E242"
+          ],
+          "uses": [
+            {
+              "line": 376,
+              "heading": "From periodic guideline updates to continuous institutional learning"
+            }
+          ]
+        },
+        {
+          "key": "hc-e243",
+          "line": 679,
+          "ids": [
+            "E243"
+          ],
+          "uses": [
+            {
+              "line": 108,
+              "heading": "Shift healthcare earlier, not merely faster"
+            }
+          ]
+        },
+        {
+          "key": "hc-e245",
+          "line": 681,
+          "ids": [
+            "E245"
+          ],
+          "uses": [
+            {
+              "line": 108,
+              "heading": "Shift healthcare earlier, not merely faster"
+            }
+          ]
+        },
+        {
+          "key": "hc-e248",
+          "line": 683,
+          "ids": [
+            "E248"
+          ],
+          "uses": [
+            {
+              "line": 66,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e250",
+          "line": 685,
+          "ids": [
+            "E250"
+          ],
+          "uses": [
+            {
+              "line": 66,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e252",
+          "line": 687,
+          "ids": [
+            "E252"
+          ],
+          "uses": [
+            {
+              "line": 66,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e253",
+          "line": 689,
+          "ids": [
+            "E253"
+          ],
+          "uses": [
+            {
+              "line": 66,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e258",
+          "line": 691,
+          "ids": [
+            "E258"
+          ],
+          "uses": [
+            {
+              "line": 68,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e259",
+          "line": 693,
+          "ids": [
+            "E259"
+          ],
+          "uses": [
+            {
+              "line": 68,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e260",
+          "line": 695,
+          "ids": [
+            "E260"
+          ],
+          "uses": [
+            {
+              "line": 68,
+              "heading": "Prepare for agents that reason and act"
+            }
+          ]
+        },
+        {
+          "key": "hc-e265",
+          "line": 697,
+          "ids": [
+            "E265"
+          ],
+          "uses": [
+            {
+              "line": 140,
+              "heading": "When useful medical intelligence becomes abundant"
+            },
+            {
+              "line": 162,
+              "heading": "A financing compact for the transition"
+            }
+          ]
+        },
+        {
+          "key": "hc-e266",
+          "line": 699,
+          "ids": [
+            "E266"
+          ],
+          "uses": [
+            {
+              "line": 140,
+              "heading": "When useful medical intelligence becomes abundant"
+            },
+            {
+              "line": 162,
+              "heading": "A financing compact for the transition"
+            }
+          ]
+        },
+        {
+          "key": "hc-e269",
+          "line": 701,
+          "ids": [
+            "E269"
+          ],
+          "uses": [
+            {
+              "line": 138,
+              "heading": "When useful medical intelligence becomes abundant"
+            }
+          ]
+        },
+        {
+          "key": "hc-e270",
+          "line": 703,
+          "ids": [
+            "E270"
+          ],
+          "uses": [
+            {
+              "line": 142,
+              "heading": "When useful medical intelligence becomes abundant"
+            }
+          ]
+        },
+        {
+          "key": "hc-e274",
+          "line": 705,
+          "ids": [
+            "E274"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Work backwards from abundant cognitive capability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e275",
+          "line": 707,
+          "ids": [
+            "E275"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Work backwards from abundant cognitive capability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e276",
+          "line": 709,
+          "ids": [
+            "E276"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Work backwards from abundant cognitive capability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e277",
+          "line": 711,
+          "ids": [
+            "E277"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Work backwards from abundant cognitive capability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e278",
+          "line": 713,
+          "ids": [
+            "E278"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Work backwards from abundant cognitive capability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e282",
+          "line": 715,
+          "ids": [
+            "E282"
+          ],
+          "uses": [
+            {
+              "line": 194,
+              "heading": "Safety can advance through several mechanisms at once"
+            }
+          ]
+        },
+        {
+          "key": "hc-e283",
+          "line": 717,
+          "ids": [
+            "E283"
+          ],
+          "uses": [
+            {
+              "line": 196,
+              "heading": "Safety can advance through several mechanisms at once"
+            }
+          ]
+        },
+        {
+          "key": "hc-e284",
+          "line": 719,
+          "ids": [
+            "E284"
+          ],
+          "uses": [
+            {
+              "line": 196,
+              "heading": "Safety can advance through several mechanisms at once"
+            }
+          ]
+        },
+        {
+          "key": "hc-e285",
+          "line": 721,
+          "ids": [
+            "E285"
+          ],
+          "uses": [
+            {
+              "line": 196,
+              "heading": "Safety can advance through several mechanisms at once"
+            }
+          ]
+        },
+        {
+          "key": "hc-e288",
+          "line": 723,
+          "ids": [
+            "E288"
+          ],
+          "uses": [
+            {
+              "line": 198,
+              "heading": "Safety can advance through several mechanisms at once"
+            }
+          ]
+        },
+        {
+          "key": "hc-e291",
+          "line": 725,
+          "ids": [
+            "E291"
+          ],
+          "uses": [
+            {
+              "line": 264,
+              "heading": "Build the institutional capacity to keep up"
+            }
+          ]
+        },
+        {
+          "key": "hc-e292",
+          "line": 727,
+          "ids": [
+            "E292"
+          ],
+          "uses": [
+            {
+              "line": 74,
+              "heading": "An intervention can work without improving the ultimate endpoint"
+            }
+          ]
+        },
+        {
+          "key": "hc-e293",
+          "line": 729,
+          "ids": [
+            "E293"
+          ],
+          "uses": [
+            {
+              "line": 308,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e294",
+          "line": 731,
+          "ids": [
+            "E294"
+          ],
+          "uses": [
+            {
+              "line": 308,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e295",
+          "line": 733,
+          "ids": [
+            "E295"
+          ],
+          "uses": [
+            {
+              "line": 308,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e296",
+          "line": 735,
+          "ids": [
+            "E296"
+          ],
+          "uses": [
+            {
+              "line": 308,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e297",
+          "line": 737,
+          "ids": [
+            "E297"
+          ],
+          "uses": [
+            {
+              "line": 308,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e299",
+          "line": 739,
+          "ids": [
+            "E299"
+          ],
+          "uses": [
+            {
+              "line": 310,
+              "heading": "Different institutions require different implementation sequences"
+            }
+          ]
+        },
+        {
+          "key": "hc-e301",
+          "line": 741,
+          "ids": [
+            "E301"
+          ],
+          "uses": [
+            {
+              "line": 172,
+              "heading": "What could happen to healthcare expenditure by 2040?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e302",
+          "line": 743,
+          "ids": [
+            "E302"
+          ],
+          "uses": [
+            {
+              "line": 114,
+              "heading": "Make prevention a complete service rather than a prediction"
+            }
+          ]
+        },
+        {
+          "key": "hc-e303",
+          "line": 745,
+          "ids": [
+            "E303"
+          ],
+          "uses": [
+            {
+              "line": 116,
+              "heading": "Make prevention a complete service rather than a prediction"
+            }
+          ]
+        },
+        {
+          "key": "hc-e304",
+          "line": 747,
+          "ids": [
+            "E304"
+          ],
+          "uses": [
+            {
+              "line": 116,
+              "heading": "Make prevention a complete service rather than a prediction"
+            }
+          ]
+        },
+        {
+          "key": "hc-e305",
+          "line": 749,
+          "ids": [
+            "E305"
+          ],
+          "uses": [
+            {
+              "line": 116,
+              "heading": "Make prevention a complete service rather than a prediction"
+            }
+          ]
+        },
+        {
+          "key": "hc-e307",
+          "line": 751,
+          "ids": [
+            "E307"
+          ],
+          "uses": [
+            {
+              "line": 374,
+              "heading": "From periodic guideline updates to continuous institutional learning"
+            }
+          ]
+        },
+        {
+          "key": "hc-e310",
+          "line": 753,
+          "ids": [
+            "E310"
+          ],
+          "uses": [
+            {
+              "line": 384,
+              "heading": "A second dividend: accelerating scientific discovery"
+            }
+          ]
+        },
+        {
+          "key": "hc-e311",
+          "line": 755,
+          "ids": [
+            "E311"
+          ],
+          "uses": [
+            {
+              "line": 384,
+              "heading": "A second dividend: accelerating scientific discovery"
+            },
+            {
+              "line": 446,
+              "heading": "Accelerate therapeutic discovery and actual translation"
+            }
+          ]
+        },
+        {
+          "key": "hc-e312",
+          "line": 757,
+          "ids": [
+            "E312"
+          ],
+          "uses": [
+            {
+              "line": 384,
+              "heading": "A second dividend: accelerating scientific discovery"
+            }
+          ]
+        },
+        {
+          "key": "hc-e313",
+          "line": 759,
+          "ids": [
+            "E313"
+          ],
+          "uses": [
+            {
+              "line": 384,
+              "heading": "A second dividend: accelerating scientific discovery"
+            }
+          ]
+        },
+        {
+          "key": "hc-e314",
+          "line": 761,
+          "ids": [
+            "E314"
+          ],
+          "uses": [
+            {
+              "line": 388,
+              "heading": "A second dividend: accelerating scientific discovery"
+            }
+          ]
+        },
+        {
+          "key": "hc-e315",
+          "line": 763,
+          "ids": [
+            "E315"
+          ],
+          "uses": [
+            {
+              "line": 388,
+              "heading": "A second dividend: accelerating scientific discovery"
+            }
+          ]
+        },
+        {
+          "key": "hc-e316",
+          "line": 765,
+          "ids": [
+            "E316"
+          ],
+          "uses": [
+            {
+              "line": 226,
+              "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+            },
+            {
+              "line": 480,
+              "heading": "Emergency medicine, intensive care and real-time clinical intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e317",
+          "line": 767,
+          "ids": [
+            "E317"
+          ],
+          "uses": [
+            {
+              "line": 226,
+              "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e318",
+          "line": 769,
+          "ids": [
+            "E318"
+          ],
+          "uses": [
+            {
+              "line": 226,
+              "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e321",
+          "line": 771,
+          "ids": [
+            "E321"
+          ],
+          "uses": [
+            {
+              "line": 242,
+              "heading": "Primary care as a continuous service rather than a series of contacts"
+            }
+          ]
+        },
+        {
+          "key": "hc-e322",
+          "line": 773,
+          "ids": [
+            "E322"
+          ],
+          "uses": [
+            {
+              "line": 242,
+              "heading": "Primary care as a continuous service rather than a series of contacts"
+            }
+          ]
+        },
+        {
+          "key": "hc-e323",
+          "line": 775,
+          "ids": [
+            "E323"
+          ],
+          "uses": [
+            {
+              "line": 242,
+              "heading": "Primary care as a continuous service rather than a series of contacts"
+            }
+          ]
+        },
+        {
+          "key": "hc-e324",
+          "line": 777,
+          "ids": [
+            "E324"
+          ],
+          "uses": [
+            {
+              "line": 242,
+              "heading": "Primary care as a continuous service rather than a series of contacts"
+            }
+          ]
+        },
+        {
+          "key": "hc-e325",
+          "line": 779,
+          "ids": [
+            "E325"
+          ],
+          "uses": [
+            {
+              "line": 242,
+              "heading": "Primary care as a continuous service rather than a series of contacts"
+            }
+          ]
+        },
+        {
+          "key": "hc-e327",
+          "line": 781,
+          "ids": [
+            "E327"
+          ],
+          "uses": [
+            {
+              "line": 242,
+              "heading": "Primary care as a continuous service rather than a series of contacts"
+            }
+          ]
+        },
+        {
+          "key": "hc-e328",
+          "line": 783,
+          "ids": [
+            "E328"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "Cross-setting service design"
+            }
+          ]
+        },
+        {
+          "key": "hc-e329",
+          "line": 785,
+          "ids": [
+            "E329"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "Cross-setting service design"
+            }
+          ]
+        },
+        {
+          "key": "hc-e330",
+          "line": 787,
+          "ids": [
+            "E330"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "Cross-setting service design"
+            }
+          ]
+        },
+        {
+          "key": "hc-e332",
+          "line": 789,
+          "ids": [
+            "E332"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "Cross-setting service design"
+            }
+          ]
+        },
+        {
+          "key": "hc-e333",
+          "line": 791,
+          "ids": [
+            "E333"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "Cross-setting service design"
+            }
+          ]
+        },
+        {
+          "key": "hc-e335",
+          "line": 793,
+          "ids": [
+            "E335"
+          ],
+          "uses": [
+            {
+              "line": 406,
+              "heading": "Regional access and shared capacity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e336",
+          "line": 795,
+          "ids": [
+            "E336"
+          ],
+          "uses": [
+            {
+              "line": 406,
+              "heading": "Regional access and shared capacity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e337",
+          "line": 797,
+          "ids": [
+            "E337"
+          ],
+          "uses": [
+            {
+              "line": 406,
+              "heading": "Regional access and shared capacity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e339",
+          "line": 799,
+          "ids": [
+            "E339"
+          ],
+          "uses": [
+            {
+              "line": 406,
+              "heading": "Regional access and shared capacity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e341",
+          "line": 801,
+          "ids": [
+            "E341"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Administrative redesign"
+            }
+          ]
+        },
+        {
+          "key": "hc-e342",
+          "line": 803,
+          "ids": [
+            "E342"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Administrative redesign"
+            }
+          ]
+        },
+        {
+          "key": "hc-e343",
+          "line": 805,
+          "ids": [
+            "E343"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Administrative redesign"
+            }
+          ]
+        },
+        {
+          "key": "hc-e344",
+          "line": 807,
+          "ids": [
+            "E344"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Administrative redesign"
+            }
+          ]
+        },
+        {
+          "key": "hc-e345",
+          "line": 809,
+          "ids": [
+            "E345"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Administrative redesign"
+            }
+          ]
+        },
+        {
+          "key": "hc-e346",
+          "line": 811,
+          "ids": [
+            "E346"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Administrative redesign"
+            }
+          ]
+        },
+        {
+          "key": "hc-e348",
+          "line": 813,
+          "ids": [
+            "E348"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Rural and resource-constrained service packages"
+            }
+          ]
+        },
+        {
+          "key": "hc-e349",
+          "line": 815,
+          "ids": [
+            "E349"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Rural and resource-constrained service packages"
+            }
+          ]
+        },
+        {
+          "key": "hc-e350",
+          "line": 817,
+          "ids": [
+            "E350"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Rural and resource-constrained service packages"
+            }
+          ]
+        },
+        {
+          "key": "hc-e351",
+          "line": 819,
+          "ids": [
+            "E351"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Rural and resource-constrained service packages"
+            }
+          ]
+        },
+        {
+          "key": "hc-e352",
+          "line": 821,
+          "ids": [
+            "E352"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Rural and resource-constrained service packages"
+            }
+          ]
+        },
+        {
+          "key": "hc-e353",
+          "line": 823,
+          "ids": [
+            "E353"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Rural and resource-constrained service packages"
+            }
+          ]
+        },
+        {
+          "key": "hc-e354",
+          "line": 825,
+          "ids": [
+            "E354"
+          ],
+          "uses": [
+            {
+              "line": 454,
+              "heading": "Mental healthcare and continuity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e355",
+          "line": 827,
+          "ids": [
+            "E355"
+          ],
+          "uses": [
+            {
+              "line": 454,
+              "heading": "Mental healthcare and continuity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e356",
+          "line": 829,
+          "ids": [
+            "E356"
+          ],
+          "uses": [
+            {
+              "line": 454,
+              "heading": "Mental healthcare and continuity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e357",
+          "line": 831,
+          "ids": [
+            "E357"
+          ],
+          "uses": [
+            {
+              "line": 454,
+              "heading": "Mental healthcare and continuity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e358",
+          "line": 833,
+          "ids": [
+            "E358"
+          ],
+          "uses": [
+            {
+              "line": 454,
+              "heading": "Mental healthcare and continuity"
+            }
+          ]
+        },
+        {
+          "key": "hc-e373",
+          "line": 835,
+          "ids": [
+            "E373"
+          ],
+          "uses": [
+            {
+              "line": 496,
+              "heading": "Representative observation and evaluating public-health programmes"
+            }
+          ]
+        },
+        {
+          "key": "hc-e374",
+          "line": 837,
+          "ids": [
+            "E374"
+          ],
+          "uses": [
+            {
+              "line": 496,
+              "heading": "Representative observation and evaluating public-health programmes"
+            }
+          ]
+        },
+        {
+          "key": "hc-e375",
+          "line": 839,
+          "ids": [
+            "E375"
+          ],
+          "uses": [
+            {
+              "line": 498,
+              "heading": "Representative observation and evaluating public-health programmes"
+            }
+          ]
+        },
+        {
+          "key": "hc-e376",
+          "line": 841,
+          "ids": [
+            "E376"
+          ],
+          "uses": [
+            {
+              "line": 498,
+              "heading": "Representative observation and evaluating public-health programmes"
+            }
+          ]
+        },
+        {
+          "key": "hc-e047",
+          "line": 843,
+          "ids": [
+            "E047"
+          ],
+          "uses": [
+            {
+              "line": 520,
+              "heading": "Build portable clinical context, not dependence on a particular model"
+            },
+            {
+              "line": 528,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e049",
+          "line": 845,
+          "ids": [
+            "E049"
+          ],
+          "uses": [
+            {
+              "line": 528,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e050",
+          "line": 847,
+          "ids": [
+            "E050"
+          ],
+          "uses": [
+            {
+              "line": 528,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e052",
+          "line": 849,
+          "ids": [
+            "E052"
+          ],
+          "uses": [
+            {
+              "line": 530,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e054",
+          "line": 851,
+          "ids": [
+            "E054"
+          ],
+          "uses": [
+            {
+              "line": 512,
+              "heading": "Sequence national investments rather than announce deployment targets"
+            },
+            {
+              "line": 530,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e076",
+          "line": 853,
+          "ids": [
+            "E076"
+          ],
+          "uses": [
+            {
+              "line": 530,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e057",
+          "line": 855,
+          "ids": [
+            "E057"
+          ],
+          "uses": [
+            {
+              "line": 532,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e059",
+          "line": 857,
+          "ids": [
+            "E059"
+          ],
+          "uses": [
+            {
+              "line": 532,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e060",
+          "line": 859,
+          "ids": [
+            "E060"
+          ],
+          "uses": [
+            {
+              "line": 532,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e062",
+          "line": 861,
+          "ids": [
+            "E062"
+          ],
+          "uses": [
+            {
+              "line": 534,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e092",
+          "line": 863,
+          "ids": [
+            "E092"
+          ],
+          "uses": [
+            {
+              "line": 534,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e210",
+          "line": 865,
+          "ids": [
+            "E210"
+          ],
+          "uses": [
+            {
+              "line": 536,
+              "heading": "International infrastructure: implementation evidence, not deployment promises"
+            }
+          ]
+        },
+        {
+          "key": "hc-e112",
+          "line": 867,
+          "ids": [
+            "E112"
+          ],
+          "uses": [
+            {
+              "line": 543,
+              "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e186",
+          "line": 869,
+          "ids": [
+            "E186"
+          ],
+          "uses": [
+            {
+              "line": 545,
+              "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e187",
+          "line": 871,
+          "ids": [
+            "E187"
+          ],
+          "uses": [
+            {
+              "line": 547,
+              "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e193",
+          "line": 873,
+          "ids": [
+            "E193"
+          ],
+          "uses": [
+            {
+              "line": 547,
+              "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e199",
+          "line": 875,
+          "ids": [
+            "E199"
+          ],
+          "uses": [
+            {
+              "line": 549,
+              "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e204",
+          "line": 877,
+          "ids": [
+            "E204"
+          ],
+          "uses": [
+            {
+              "line": 549,
+              "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+            }
+          ]
+        },
+        {
+          "key": "hc-e119",
+          "line": 879,
+          "ids": [
+            "E119"
+          ],
+          "uses": [
+            {
+              "line": 556,
+              "heading": "Workforce, spending and unmet need: the denominator matters"
+            }
+          ]
+        },
+        {
+          "key": "hc-e120",
+          "line": 881,
+          "ids": [
+            "E120"
+          ],
+          "uses": [
+            {
+              "line": 558,
+              "heading": "Workforce, spending and unmet need: the denominator matters"
+            }
+          ]
+        },
+        {
+          "key": "hc-e125",
+          "line": 883,
+          "ids": [
+            "E125"
+          ],
+          "uses": [
+            {
+              "line": 558,
+              "heading": "Workforce, spending and unmet need: the denominator matters"
+            }
+          ]
+        },
+        {
+          "key": "hc-e150",
+          "line": 885,
+          "ids": [
+            "E150"
+          ],
+          "uses": [
+            {
+              "line": 560,
+              "heading": "Workforce, spending and unmet need: the denominator matters"
+            }
+          ]
+        },
+        {
+          "key": "hc-e453",
+          "line": 887,
+          "ids": [
+            "E453"
+          ],
+          "uses": [
+            {
+              "line": 568,
+              "heading": "Capacity decisions under uncertainty: separate selection from evaluation"
+            }
+          ]
+        },
+        {
+          "key": "hc-e454",
+          "line": 889,
+          "ids": [
+            "E454"
+          ],
+          "uses": [
+            {
+              "line": 568,
+              "heading": "Capacity decisions under uncertainty: separate selection from evaluation"
+            }
+          ]
+        },
+        {
+          "key": "hc-e455",
+          "line": 891,
+          "ids": [
+            "E455"
+          ],
+          "uses": [
+            {
+              "line": 568,
+              "heading": "Capacity decisions under uncertainty: separate selection from evaluation"
+            }
+          ]
+        },
+        {
+          "key": "hc-e183",
+          "line": 893,
+          "ids": [
+            "E183"
+          ],
+          "uses": [
+            {
+              "line": 426,
+              "heading": "Education and the competence needed for a changing profession"
+            }
+          ]
+        },
+        {
+          "key": "hc-e387",
+          "line": 895,
+          "ids": [
+            "E387"
+          ],
+          "uses": [
+            {
+              "line": 426,
+              "heading": "Education and the competence needed for a changing profession"
+            }
+          ]
+        },
+        {
+          "key": "hc-e388",
+          "line": 897,
+          "ids": [
+            "E388"
+          ],
+          "uses": [
+            {
+              "line": 426,
+              "heading": "Education and the competence needed for a changing profession"
+            }
+          ]
+        },
+        {
+          "key": "hc-e389",
+          "line": 899,
+          "ids": [
+            "E389"
+          ],
+          "uses": [
+            {
+              "line": 426,
+              "heading": "Education and the competence needed for a changing profession"
+            }
+          ]
+        },
+        {
+          "key": "hc-e394",
+          "line": 901,
+          "ids": [
+            "E394"
+          ],
+          "uses": [
+            {
+              "line": 440,
+              "heading": "Professional licensing and clinical authority when medical intelligence improves"
+            }
+          ]
+        },
+        {
+          "key": "hc-e395",
+          "line": 903,
+          "ids": [
+            "E395"
+          ],
+          "uses": [
+            {
+              "line": 440,
+              "heading": "Professional licensing and clinical authority when medical intelligence improves"
+            }
+          ]
+        },
+        {
+          "key": "hc-e396",
+          "line": 905,
+          "ids": [
+            "E396"
+          ],
+          "uses": [
+            {
+              "line": 440,
+              "heading": "Professional licensing and clinical authority when medical intelligence improves"
+            }
+          ]
+        },
+        {
+          "key": "hc-e397",
+          "line": 907,
+          "ids": [
+            "E397"
+          ],
+          "uses": [
+            {
+              "line": 440,
+              "heading": "Professional licensing and clinical authority when medical intelligence improves"
+            }
+          ]
+        },
+        {
+          "key": "hc-e398",
+          "line": 909,
+          "ids": [
+            "E398"
+          ],
+          "uses": [
+            {
+              "line": 440,
+              "heading": "Professional licensing and clinical authority when medical intelligence improves"
+            }
+          ]
+        },
+        {
+          "key": "hc-e399",
+          "line": 911,
+          "ids": [
+            "E399"
+          ],
+          "uses": [
+            {
+              "line": 440,
+              "heading": "Professional licensing and clinical authority when medical intelligence improves"
+            }
+          ]
+        },
+        {
+          "key": "hc-e400",
+          "line": 913,
+          "ids": [
+            "E400"
+          ],
+          "uses": [
+            {
+              "line": 446,
+              "heading": "Accelerate therapeutic discovery and actual translation"
+            }
+          ]
+        },
+        {
+          "key": "hc-e402",
+          "line": 915,
+          "ids": [
+            "E402"
+          ],
+          "uses": [
+            {
+              "line": 446,
+              "heading": "Accelerate therapeutic discovery and actual translation"
+            }
+          ]
+        },
+        {
+          "key": "hc-e413",
+          "line": 917,
+          "ids": [
+            "E413"
+          ],
+          "uses": [
+            {
+              "line": 460,
+              "heading": "Healthy lifespan, functional ability and longevity research"
+            }
+          ]
+        },
+        {
+          "key": "hc-e406",
+          "line": 919,
+          "ids": [
+            "E406"
+          ],
+          "uses": [
+            {
+              "line": 462,
+              "heading": "Healthy lifespan, functional ability and longevity research"
+            }
+          ]
+        },
+        {
+          "key": "hc-e407",
+          "line": 921,
+          "ids": [
+            "E407"
+          ],
+          "uses": [
+            {
+              "line": 462,
+              "heading": "Healthy lifespan, functional ability and longevity research"
+            }
+          ]
+        },
+        {
+          "key": "hc-e411",
+          "line": 923,
+          "ids": [
+            "E411"
+          ],
+          "uses": [
+            {
+              "line": 462,
+              "heading": "Healthy lifespan, functional ability and longevity research"
+            }
+          ]
+        },
+        {
+          "key": "hc-e412",
+          "line": 925,
+          "ids": [
+            "E412"
+          ],
+          "uses": [
+            {
+              "line": 462,
+              "heading": "Healthy lifespan, functional ability and longevity research"
+            }
+          ]
+        },
+        {
+          "key": "hc-e433",
+          "line": 927,
+          "ids": [
+            "E433"
+          ],
+          "uses": [
+            {
+              "line": 468,
+              "heading": "Precision medicine and multimodal diagnostics"
+            }
+          ]
+        },
+        {
+          "key": "hc-e436",
+          "line": 929,
+          "ids": [
+            "E436"
+          ],
+          "uses": [
+            {
+              "line": 468,
+              "heading": "Precision medicine and multimodal diagnostics"
+            }
+          ]
+        },
+        {
+          "key": "hc-e437",
+          "line": 931,
+          "ids": [
+            "E437"
+          ],
+          "uses": [
+            {
+              "line": 468,
+              "heading": "Precision medicine and multimodal diagnostics"
+            }
+          ]
+        },
+        {
+          "key": "hc-e416",
+          "line": 933,
+          "ids": [
+            "E416"
+          ],
+          "uses": [
+            {
+              "line": 474,
+              "heading": "Physical care, surgical robotics and intelligent assistance"
+            }
+          ]
+        },
+        {
+          "key": "hc-e419",
+          "line": 935,
+          "ids": [
+            "E419"
+          ],
+          "uses": [
+            {
+              "line": 474,
+              "heading": "Physical care, surgical robotics and intelligent assistance"
+            }
+          ]
+        },
+        {
+          "key": "hc-e420",
+          "line": 937,
+          "ids": [
+            "E420"
+          ],
+          "uses": [
+            {
+              "line": 474,
+              "heading": "Physical care, surgical robotics and intelligent assistance"
+            }
+          ]
+        },
+        {
+          "key": "hc-e422",
+          "line": 939,
+          "ids": [
+            "E422"
+          ],
+          "uses": [
+            {
+              "line": 474,
+              "heading": "Physical care, surgical robotics and intelligent assistance"
+            }
+          ]
+        },
+        {
+          "key": "hc-e423",
+          "line": 941,
+          "ids": [
+            "E423"
+          ],
+          "uses": [
+            {
+              "line": 474,
+              "heading": "Physical care, surgical robotics and intelligent assistance"
+            }
+          ]
+        },
+        {
+          "key": "hc-e441",
+          "line": 943,
+          "ids": [
+            "E441"
+          ],
+          "uses": [
+            {
+              "line": 480,
+              "heading": "Emergency medicine, intensive care and real-time clinical intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e442",
+          "line": 945,
+          "ids": [
+            "E442"
+          ],
+          "uses": [
+            {
+              "line": 480,
+              "heading": "Emergency medicine, intensive care and real-time clinical intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e444",
+          "line": 947,
+          "ids": [
+            "E444"
+          ],
+          "uses": [
+            {
+              "line": 480,
+              "heading": "Emergency medicine, intensive care and real-time clinical intelligence"
+            }
+          ]
+        },
+        {
+          "key": "hc-e360",
+          "line": 949,
+          "ids": [
+            "E360"
+          ],
+          "uses": [
+            {
+              "line": 488,
+              "heading": "Public-health intelligence and proactive population care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e361",
+          "line": 951,
+          "ids": [
+            "E361"
+          ],
+          "uses": [
+            {
+              "line": 488,
+              "heading": "Public-health intelligence and proactive population care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e364",
+          "line": 953,
+          "ids": [
+            "E364"
+          ],
+          "uses": [
+            {
+              "line": 488,
+              "heading": "Public-health intelligence and proactive population care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e370",
+          "line": 955,
+          "ids": [
+            "E370"
+          ],
+          "uses": [
+            {
+              "line": 488,
+              "heading": "Public-health intelligence and proactive population care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e428",
+          "line": 957,
+          "ids": [
+            "E428"
+          ],
+          "uses": [
+            {
+              "line": 504,
+              "heading": "Finance the transition, not just the technology"
+            }
+          ]
+        },
+        {
+          "key": "hc-e429",
+          "line": 959,
+          "ids": [
+            "E429"
+          ],
+          "uses": [
+            {
+              "line": 504,
+              "heading": "Finance the transition, not just the technology"
+            }
+          ]
+        },
+        {
+          "key": "hc-e430",
+          "line": 961,
+          "ids": [
+            "E430"
+          ],
+          "uses": [
+            {
+              "line": 506,
+              "heading": "Finance the transition, not just the technology"
+            }
+          ]
+        },
+        {
+          "key": "hc-e432",
+          "line": 963,
+          "ids": [
+            "E432"
+          ],
+          "uses": [
+            {
+              "line": 512,
+              "heading": "Sequence national investments rather than announce deployment targets"
+            }
+          ]
+        },
+        {
+          "key": "hc-e377",
+          "line": 965,
+          "ids": [
+            "E377"
+          ],
+          "uses": [
+            {
+              "line": 520,
+              "heading": "Build portable clinical context, not dependence on a particular model"
+            }
+          ]
+        },
+        {
+          "key": "hc-e384",
+          "line": 967,
+          "ids": [
+            "E384"
+          ],
+          "uses": [
+            {
+              "line": 520,
+              "heading": "Build portable clinical context, not dependence on a particular model"
+            }
+          ]
+        },
+        {
+          "key": "hc-e386",
+          "line": 969,
+          "ids": [
+            "E386"
+          ],
+          "uses": [
+            {
+              "line": 520,
+              "heading": "Build portable clinical context, not dependence on a particular model"
+            }
+          ]
+        },
+        {
+          "key": "hc-e456",
+          "line": 971,
+          "ids": [
+            "E456"
+          ],
+          "uses": [
+            {
+              "line": 414,
+              "heading": "Closing the longitudinal follow-up gap"
+            },
+            {
+              "line": 593,
+              "heading": "Active follow-up as a serious conventional comparator"
+            }
+          ]
+        },
+        {
+          "key": "hc-e457",
+          "line": 973,
+          "ids": [
+            "E457"
+          ],
+          "uses": [
+            {
+              "line": 414,
+              "heading": "Closing the longitudinal follow-up gap"
+            },
+            {
+              "line": 597,
+              "heading": "Active follow-up as a serious conventional comparator"
+            }
+          ]
+        },
+        {
+          "key": "hc-e463",
+          "line": 975,
+          "ids": [
+            "E463"
+          ],
+          "uses": [
+            {
+              "line": 595,
+              "heading": "Active follow-up as a serious conventional comparator"
+            }
+          ]
+        },
+        {
+          "key": "hc-e464",
+          "line": 977,
+          "ids": [
+            "E464"
+          ],
+          "uses": [
+            {
+              "line": 597,
+              "heading": "Active follow-up as a serious conventional comparator"
+            }
+          ]
+        },
+        {
+          "key": "hc-e465",
+          "line": 979,
+          "ids": [
+            "E465"
+          ],
+          "uses": [
+            {
+              "line": 599,
+              "heading": "Active follow-up as a serious conventional comparator"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 6,
+          "target": "../../evidence/SOURCES.md",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 6,
+          "target": "../../evidence/claims.json",
+          "resolved": "evidence/claims.json"
+        },
+        {
+          "line": 20,
+          "target": "POLICY_AGENDA.md",
+          "resolved": "blueprint/policymakers/POLICY_AGENDA.md"
+        },
+        {
+          "line": 28,
+          "target": "../../evidence/claims.json",
+          "resolved": "evidence/claims.json"
+        },
+        {
+          "line": 28,
+          "target": "../../evidence/SOURCES.md#e121",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 44,
+          "target": "ACCELERATION_CASE.md",
+          "resolved": "blueprint/policymakers/ACCELERATION_CASE.md"
+        },
+        {
+          "line": 48,
+          "target": "../../evidence/SOURCES.md#e107",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 52,
+          "target": "../../evidence/SOURCES.md#e191",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 54,
+          "target": "../../evidence/SOURCES.md#e038",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 58,
+          "target": "../../research/evidence-reviews/2026-evidence-recheck.md",
+          "resolved": "research/evidence-reviews/2026-evidence-recheck.md"
+        },
+        {
+          "line": 70,
+          "target": "../../implementation/clinical-agents/README.md",
+          "resolved": "implementation/clinical-agents/README.md"
+        },
+        {
+          "line": 86,
+          "target": "../../implementation/specialties/DECISION_PLAYBOOK.md",
+          "resolved": "implementation/specialties/DECISION_PLAYBOOK.md"
+        },
+        {
+          "line": 106,
+          "target": "../../implementation/prevention/README.md",
+          "resolved": "implementation/prevention/README.md"
+        },
+        {
+          "line": 106,
+          "target": "../../research/simulations/screening-capacity/README.md",
+          "resolved": "research/simulations/screening-capacity/README.md"
+        },
+        {
+          "line": 118,
+          "target": "../../implementation/prevention/POLICY_PROGRAMME.md",
+          "resolved": "implementation/prevention/POLICY_PROGRAMME.md"
+        },
+        {
+          "line": 118,
+          "target": "../../research/simulations/longitudinal-prevention/README.md",
+          "resolved": "research/simulations/longitudinal-prevention/README.md"
+        },
+        {
+          "line": 134,
+          "target": "../../research/working-papers/001-investment-complementarity.md",
+          "resolved": "research/working-papers/001-investment-complementarity.md"
+        },
+        {
+          "line": 134,
+          "target": "../../research/working-papers/002-cheaper-cognition.md",
+          "resolved": "research/working-papers/002-cheaper-cognition.md"
+        },
+        {
+          "line": 134,
+          "target": "../../implementation/financing/README.md",
+          "resolved": "implementation/financing/README.md"
+        },
+        {
+          "line": 144,
+          "target": "../../research/simulations/abundant-access/README.md",
+          "resolved": "research/simulations/abundant-access/README.md"
+        },
+        {
+          "line": 144,
+          "target": "../../research/working-papers/013-portfolio-dividend.md",
+          "resolved": "research/working-papers/013-portfolio-dividend.md"
+        },
+        {
+          "line": 144,
+          "target": "../../implementation/abundant-intelligence/README.md",
+          "resolved": "implementation/abundant-intelligence/README.md"
+        },
+        {
+          "line": 152,
+          "target": "../../research/simulations/multiresource-2040/README.md",
+          "resolved": "research/simulations/multiresource-2040/README.md"
+        },
+        {
+          "line": 152,
+          "target": "../../implementation/transition/QUANTITATIVE_DECISIONS.md",
+          "resolved": "implementation/transition/QUANTITATIVE_DECISIONS.md"
+        },
+        {
+          "line": 176,
+          "target": "../../research/simulations/projection-2040/README.md",
+          "resolved": "research/simulations/projection-2040/README.md"
+        },
+        {
+          "line": 190,
+          "target": "../../governance/AUTONOMY.md",
+          "resolved": "governance/AUTONOMY.md"
+        },
+        {
+          "line": 190,
+          "target": "../../governance/assurance/README.md",
+          "resolved": "governance/assurance/README.md"
+        },
+        {
+          "line": 190,
+          "target": "../../implementation/autonomy-transition/README.md",
+          "resolved": "implementation/autonomy-transition/README.md"
+        },
+        {
+          "line": 198,
+          "target": "../../implementation/safety-frontier/README.md",
+          "resolved": "implementation/safety-frontier/README.md"
+        },
+        {
+          "line": 212,
+          "target": "../../implementation/institutions/README.md",
+          "resolved": "implementation/institutions/README.md"
+        },
+        {
+          "line": 212,
+          "target": "../../implementation/specialties/README.md",
+          "resolved": "implementation/specialties/README.md"
+        },
+        {
+          "line": 212,
+          "target": "../../implementation/workforce/README.md",
+          "resolved": "implementation/workforce/README.md"
+        },
+        {
+          "line": 230,
+          "target": "../../implementation/hospital-2040/README.md",
+          "resolved": "implementation/hospital-2040/README.md"
+        },
+        {
+          "line": 236,
+          "target": "../../research/simulations/hospital-flow/README.md",
+          "resolved": "research/simulations/hospital-flow/README.md"
+        },
+        {
+          "line": 244,
+          "target": "../../implementation/primary-community-2040/README.md",
+          "resolved": "implementation/primary-community-2040/README.md"
+        },
+        {
+          "line": 260,
+          "target": "../../implementation/national-programme/README.md",
+          "resolved": "implementation/national-programme/README.md"
+        },
+        {
+          "line": 260,
+          "target": "../../implementation/infrastructure/README.md",
+          "resolved": "implementation/infrastructure/README.md"
+        },
+        {
+          "line": 260,
+          "target": "../../research/working-papers/005-evaluation-reuse.md",
+          "resolved": "research/working-papers/005-evaluation-reuse.md"
+        },
+        {
+          "line": 270,
+          "target": "../../implementation/national-programme/README.md",
+          "resolved": "implementation/national-programme/README.md"
+        },
+        {
+          "line": 284,
+          "target": "../../systems/README.md",
+          "resolved": "systems/README.md"
+        },
+        {
+          "line": 284,
+          "target": "../../implementation/equity/README.md",
+          "resolved": "implementation/equity/README.md"
+        },
+        {
+          "line": 284,
+          "target": "../../research/working-papers/004-access-and-denominators.md",
+          "resolved": "research/working-papers/004-access-and-denominators.md"
+        },
+        {
+          "line": 294,
+          "target": "../../systems/COMPARATIVE_PILOT_MATRIX.md",
+          "resolved": "systems/COMPARATIVE_PILOT_MATRIX.md"
+        },
+        {
+          "line": 294,
+          "target": "../../systems/sweden/IMPLEMENTATION_2040.md",
+          "resolved": "systems/sweden/IMPLEMENTATION_2040.md"
+        },
+        {
+          "line": 300,
+          "target": "../../systems/NATIONAL_DECISION_CARDS.md",
+          "resolved": "systems/NATIONAL_DECISION_CARDS.md"
+        },
+        {
+          "line": 312,
+          "target": "../../systems/COMPARATIVE_IMPLEMENTATION_2040.md",
+          "resolved": "systems/COMPARATIVE_IMPLEMENTATION_2040.md"
+        },
+        {
+          "line": 316,
+          "target": "../../research/working-papers/018-transportability-bounds.md",
+          "resolved": "research/working-papers/018-transportability-bounds.md"
+        },
+        {
+          "line": 328,
+          "target": "../../implementation/national-programme/FIRST_100_DAYS.md",
+          "resolved": "implementation/national-programme/FIRST_100_DAYS.md"
+        },
+        {
+          "line": 328,
+          "target": "../../implementation/ROADMAP.md",
+          "resolved": "implementation/ROADMAP.md"
+        },
+        {
+          "line": 328,
+          "target": "../../implementation/transition/SCORECARD.md",
+          "resolved": "implementation/transition/SCORECARD.md"
+        },
+        {
+          "line": 336,
+          "target": "../../implementation/end-state/README.md",
+          "resolved": "implementation/end-state/README.md"
+        },
+        {
+          "line": 342,
+          "target": "../../implementation/national-programme/PORTFOLIO_AND_BUDGET.md",
+          "resolved": "implementation/national-programme/PORTFOLIO_AND_BUDGET.md"
+        },
+        {
+          "line": 350,
+          "target": "../../implementation/national-programme/OUTCOME_REPORT.md",
+          "resolved": "implementation/national-programme/OUTCOME_REPORT.md"
+        },
+        {
+          "line": 356,
+          "target": "../../research/simulations/robust-investment/RESULTS.md",
+          "resolved": "research/simulations/robust-investment/RESULTS.md"
+        },
+        {
+          "line": 378,
+          "target": "../../implementation/learning/ACCELERATION_PROGRAMME.md",
+          "resolved": "implementation/learning/ACCELERATION_PROGRAMME.md"
+        },
+        {
+          "line": 386,
+          "target": "../../implementation/research-native/README.md",
+          "resolved": "implementation/research-native/README.md"
+        },
+        {
+          "line": 390,
+          "target": "../../research/simulations/discovery-verification/README.md",
+          "resolved": "research/simulations/discovery-verification/README.md"
+        },
+        {
+          "line": 400,
+          "target": "../../implementation/cross-setting-2040/README.md",
+          "resolved": "implementation/cross-setting-2040/README.md"
+        },
+        {
+          "line": 400,
+          "target": "../../research/simulations/transition-interface/README.md",
+          "resolved": "research/simulations/transition-interface/README.md"
+        },
+        {
+          "line": 408,
+          "target": "../../research/simulations/regional-access/README.md",
+          "resolved": "research/simulations/regional-access/README.md"
+        },
+        {
+          "line": 410,
+          "target": "../../implementation/regional-networks-2040/README.md",
+          "resolved": "implementation/regional-networks-2040/README.md"
+        },
+        {
+          "line": 414,
+          "target": "../../implementation/primary-community-2040/panel-audit/README.md",
+          "resolved": "implementation/primary-community-2040/panel-audit/README.md"
+        },
+        {
+          "line": 416,
+          "target": "../../research/working-papers/027-panel-denominators.md",
+          "resolved": "research/working-papers/027-panel-denominators.md"
+        },
+        {
+          "line": 422,
+          "target": "../../implementation/administration-2040/README.md",
+          "resolved": "implementation/administration-2040/README.md"
+        },
+        {
+          "line": 426,
+          "target": "../../research/evidence-reviews/2026-medical-education-retention.md",
+          "resolved": "research/evidence-reviews/2026-medical-education-retention.md"
+        },
+        {
+          "line": 428,
+          "target": "../../implementation/education-2040/README.md",
+          "resolved": "implementation/education-2040/README.md"
+        },
+        {
+          "line": 428,
+          "target": "../../research/working-papers/030-competence-retention.md",
+          "resolved": "research/working-papers/030-competence-retention.md"
+        },
+        {
+          "line": 434,
+          "target": "../../implementation/resource-constrained-2040/README.md",
+          "resolved": "implementation/resource-constrained-2040/README.md"
+        },
+        {
+          "line": 440,
+          "target": "../../research/evidence-reviews/2026-clinical-authority.md",
+          "resolved": "research/evidence-reviews/2026-clinical-authority.md"
+        },
+        {
+          "line": 442,
+          "target": "../../implementation/responsibility-2040/README.md",
+          "resolved": "implementation/responsibility-2040/README.md"
+        },
+        {
+          "line": 446,
+          "target": "../../research/evidence-reviews/2026-therapeutic-innovation.md",
+          "resolved": "research/evidence-reviews/2026-therapeutic-innovation.md"
+        },
+        {
+          "line": 448,
+          "target": "../../implementation/therapeutics-2040/README.md",
+          "resolved": "implementation/therapeutics-2040/README.md"
+        },
+        {
+          "line": 450,
+          "target": "../../research/working-papers/032-therapeutic-translation.md",
+          "resolved": "research/working-papers/032-therapeutic-translation.md"
+        },
+        {
+          "line": 456,
+          "target": "../../implementation/mental-health-2040/README.md",
+          "resolved": "implementation/mental-health-2040/README.md"
+        },
+        {
+          "line": 462,
+          "target": "../../research/evidence-reviews/2026-healthy-lifespan.md",
+          "resolved": "research/evidence-reviews/2026-healthy-lifespan.md"
+        },
+        {
+          "line": 464,
+          "target": "../../implementation/healthy-lifespan-2040/README.md",
+          "resolved": "implementation/healthy-lifespan-2040/README.md"
+        },
+        {
+          "line": 464,
+          "target": "../../research/working-papers/034-healthy-lifespan.md",
+          "resolved": "research/working-papers/034-healthy-lifespan.md"
+        },
+        {
+          "line": 468,
+          "target": "../../research/evidence-reviews/2026-precision-diagnostics.md",
+          "resolved": "research/evidence-reviews/2026-precision-diagnostics.md"
+        },
+        {
+          "line": 470,
+          "target": "../../implementation/precision-medicine-2040/README.md",
+          "resolved": "implementation/precision-medicine-2040/README.md"
+        },
+        {
+          "line": 470,
+          "target": "../../research/working-papers/035-diagnostic-information.md",
+          "resolved": "research/working-papers/035-diagnostic-information.md"
+        },
+        {
+          "line": 474,
+          "target": "../../research/evidence-reviews/2026-physical-care-robotics.md",
+          "resolved": "research/evidence-reviews/2026-physical-care-robotics.md"
+        },
+        {
+          "line": 476,
+          "target": "../../implementation/physical-care-2040/README.md",
+          "resolved": "implementation/physical-care-2040/README.md"
+        },
+        {
+          "line": 476,
+          "target": "../../research/working-papers/036-physical-care-capacity.md",
+          "resolved": "research/working-papers/036-physical-care-capacity.md"
+        },
+        {
+          "line": 480,
+          "target": "../../research/evidence-reviews/2026-acute-care-monitoring.md",
+          "resolved": "research/evidence-reviews/2026-acute-care-monitoring.md"
+        },
+        {
+          "line": 482,
+          "target": "../../implementation/acute-care-2040/README.md",
+          "resolved": "implementation/acute-care-2040/README.md"
+        },
+        {
+          "line": 484,
+          "target": "../../research/working-papers/037-temporal-alert-response.md",
+          "resolved": "research/working-papers/037-temporal-alert-response.md"
+        },
+        {
+          "line": 488,
+          "target": "../../research/evidence-reviews/2026-public-health-intelligence.md",
+          "resolved": "research/evidence-reviews/2026-public-health-intelligence.md"
+        },
+        {
+          "line": 490,
+          "target": "../../implementation/public-health-2040/README.md",
+          "resolved": "implementation/public-health-2040/README.md"
+        },
+        {
+          "line": 492,
+          "target": "../../research/working-papers/038-public-health-observation-planning.md",
+          "resolved": "research/working-papers/038-public-health-observation-planning.md"
+        },
+        {
+          "line": 496,
+          "target": "../../implementation/public-health-2040/REPRESENTATIVENESS.md",
+          "resolved": "implementation/public-health-2040/REPRESENTATIVENESS.md"
+        },
+        {
+          "line": 498,
+          "target": "../../implementation/public-health-2040/INTERVENTION_EVALUATION.md",
+          "resolved": "implementation/public-health-2040/INTERVENTION_EVALUATION.md"
+        },
+        {
+          "line": 500,
+          "target": "../../research/working-papers/039-public-health-representativeness.md",
+          "resolved": "research/working-papers/039-public-health-representativeness.md"
+        },
+        {
+          "line": 508,
+          "target": "../../implementation/financing/transition-finance/README.md",
+          "resolved": "implementation/financing/transition-finance/README.md"
+        },
+        {
+          "line": 508,
+          "target": "../../research/working-papers/040-transition-financing.md",
+          "resolved": "research/working-papers/040-transition-financing.md"
+        },
+        {
+          "line": 512,
+          "target": "../../implementation/national-programme/rollout/README.md",
+          "resolved": "implementation/national-programme/rollout/README.md"
+        },
+        {
+          "line": 514,
+          "target": "../../research/working-papers/041-national-rollout-sequencing.md",
+          "resolved": "research/working-papers/041-national-rollout-sequencing.md"
+        },
+        {
+          "line": 522,
+          "target": "../../implementation/infrastructure/federated-context/README.md",
+          "resolved": "implementation/infrastructure/federated-context/README.md"
+        },
+        {
+          "line": 522,
+          "target": "../../research/working-papers/042-federated-context.md",
+          "resolved": "research/working-papers/042-federated-context.md"
+        },
+        {
+          "line": 570,
+          "target": "../../research/simulations/uncertainty-aware-capacity-selection/README.md",
+          "resolved": "research/simulations/uncertainty-aware-capacity-selection/README.md"
+        },
+        {
+          "line": 574,
+          "target": "../../implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md",
+          "resolved": "implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md"
+        },
+        {
+          "line": 574,
+          "target": "../../research/protocols/uncertainty-aware-capacity-selection.md",
+          "resolved": "research/protocols/uncertainty-aware-capacity-selection.md"
+        },
+        {
+          "line": 589,
+          "target": "../../implementation/national-programme/README.md",
+          "resolved": "implementation/national-programme/README.md"
+        },
+        {
+          "line": 589,
+          "target": "../../RESEARCH_AGENDA.md",
+          "resolved": "RESEARCH_AGENDA.md"
+        },
+        {
+          "line": 589,
+          "target": "../editorial/CLAIM_MAP.md",
+          "resolved": "blueprint/editorial/CLAIM_MAP.md"
+        },
+        {
+          "line": 607,
+          "target": "../../evidence/SOURCES.md#e001",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 609,
+          "target": "../../evidence/SOURCES.md#e003",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 611,
+          "target": "../../evidence/SOURCES.md#e006",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 613,
+          "target": "../../evidence/SOURCES.md#e038",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 615,
+          "target": "../../evidence/SOURCES.md#e056",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 617,
+          "target": "../../evidence/SOURCES.md#e071",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 619,
+          "target": "../../evidence/SOURCES.md#e072",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 621,
+          "target": "../../evidence/SOURCES.md#e073",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 623,
+          "target": "../../evidence/SOURCES.md#e087",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 625,
+          "target": "../../evidence/SOURCES.md#e089",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 627,
+          "target": "../../evidence/SOURCES.md#e090",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 629,
+          "target": "../../evidence/SOURCES.md#e107",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 631,
+          "target": "../../evidence/SOURCES.md#e110",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 633,
+          "target": "../../evidence/SOURCES.md#e118",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 635,
+          "target": "../../evidence/SOURCES.md#e121",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 637,
+          "target": "../../evidence/SOURCES.md#e123",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 639,
+          "target": "../../evidence/SOURCES.md#e155",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 641,
+          "target": "../../evidence/SOURCES.md#e173",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 643,
+          "target": "../../evidence/SOURCES.md#e189",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 645,
+          "target": "../../evidence/SOURCES.md#e191",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 647,
+          "target": "../../evidence/SOURCES.md#e206",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 649,
+          "target": "../../evidence/SOURCES.md#e214",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 651,
+          "target": "../../evidence/SOURCES.md#e215",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 653,
+          "target": "../../evidence/SOURCES.md#e216",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 655,
+          "target": "../../evidence/SOURCES.md#e217",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 657,
+          "target": "../../evidence/SOURCES.md#e218",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 659,
+          "target": "../../evidence/SOURCES.md#e219",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 661,
+          "target": "../../evidence/SOURCES.md#e222",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 663,
+          "target": "../../evidence/SOURCES.md#e223",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 665,
+          "target": "../../evidence/SOURCES.md#e224",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 667,
+          "target": "../../evidence/SOURCES.md#e225",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 669,
+          "target": "../../evidence/SOURCES.md#e226",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 671,
+          "target": "../../evidence/SOURCES.md#e234",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 673,
+          "target": "../../evidence/SOURCES.md#e236",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 675,
+          "target": "../../evidence/SOURCES.md#e239",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 677,
+          "target": "../../evidence/SOURCES.md#e242",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 679,
+          "target": "../../evidence/SOURCES.md#e243",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 681,
+          "target": "../../evidence/SOURCES.md#e245",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 683,
+          "target": "../../evidence/SOURCES.md#e248",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 685,
+          "target": "../../evidence/SOURCES.md#e250",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 687,
+          "target": "../../evidence/SOURCES.md#e252",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 689,
+          "target": "../../evidence/SOURCES.md#e253",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 691,
+          "target": "../../evidence/SOURCES.md#e258",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 693,
+          "target": "../../evidence/SOURCES.md#e259",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 695,
+          "target": "../../evidence/SOURCES.md#e260",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 697,
+          "target": "../../evidence/SOURCES.md#e265",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 699,
+          "target": "../../evidence/SOURCES.md#e266",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 701,
+          "target": "../../evidence/SOURCES.md#e269",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 703,
+          "target": "../../evidence/SOURCES.md#e270",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 705,
+          "target": "../../evidence/SOURCES.md#e274",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 707,
+          "target": "../../evidence/SOURCES.md#e275",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 709,
+          "target": "../../evidence/SOURCES.md#e276",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 711,
+          "target": "../../evidence/SOURCES.md#e277",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 713,
+          "target": "../../evidence/SOURCES.md#e278",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 715,
+          "target": "../../evidence/SOURCES.md#e282",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 717,
+          "target": "../../evidence/SOURCES.md#e283",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 719,
+          "target": "../../evidence/SOURCES.md#e284",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 721,
+          "target": "../../evidence/SOURCES.md#e285",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 723,
+          "target": "../../evidence/SOURCES.md#e288",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 725,
+          "target": "../../evidence/SOURCES.md#e291",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 727,
+          "target": "../../evidence/SOURCES.md#e292",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 729,
+          "target": "../../evidence/SOURCES.md#e293",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 731,
+          "target": "../../evidence/SOURCES.md#e294",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 733,
+          "target": "../../evidence/SOURCES.md#e295",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 735,
+          "target": "../../evidence/SOURCES.md#e296",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 737,
+          "target": "../../evidence/SOURCES.md#e297",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 739,
+          "target": "../../evidence/SOURCES.md#e299",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 741,
+          "target": "../../evidence/SOURCES.md#e301",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 743,
+          "target": "../../evidence/SOURCES.md#e302",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 745,
+          "target": "../../evidence/SOURCES.md#e303",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 747,
+          "target": "../../evidence/SOURCES.md#e304",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 749,
+          "target": "../../evidence/SOURCES.md#e305",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 751,
+          "target": "../../evidence/SOURCES.md#e307",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 753,
+          "target": "../../evidence/SOURCES.md#e310",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 755,
+          "target": "../../evidence/SOURCES.md#e311",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 757,
+          "target": "../../evidence/SOURCES.md#e312",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 759,
+          "target": "../../evidence/SOURCES.md#e313",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 761,
+          "target": "../../evidence/SOURCES.md#e314",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 763,
+          "target": "../../evidence/SOURCES.md#e315",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 765,
+          "target": "../../evidence/SOURCES.md#e316",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 767,
+          "target": "../../evidence/SOURCES.md#e317",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 769,
+          "target": "../../evidence/SOURCES.md#e318",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 771,
+          "target": "../../evidence/SOURCES.md#e321",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 773,
+          "target": "../../evidence/SOURCES.md#e322",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 775,
+          "target": "../../evidence/SOURCES.md#e323",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 777,
+          "target": "../../evidence/SOURCES.md#e324",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 779,
+          "target": "../../evidence/SOURCES.md#e325",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 781,
+          "target": "../../evidence/SOURCES.md#e327",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 783,
+          "target": "../../evidence/SOURCES.md#e328",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 785,
+          "target": "../../evidence/SOURCES.md#e329",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 787,
+          "target": "../../evidence/SOURCES.md#e330",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 789,
+          "target": "../../evidence/SOURCES.md#e332",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 791,
+          "target": "../../evidence/SOURCES.md#e333",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 793,
+          "target": "../../evidence/SOURCES.md#e335",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 795,
+          "target": "../../evidence/SOURCES.md#e336",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 797,
+          "target": "../../evidence/SOURCES.md#e337",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 799,
+          "target": "../../evidence/SOURCES.md#e339",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 801,
+          "target": "../../evidence/SOURCES.md#e341",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 803,
+          "target": "../../evidence/SOURCES.md#e342",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 805,
+          "target": "../../evidence/SOURCES.md#e343",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 807,
+          "target": "../../evidence/SOURCES.md#e344",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 809,
+          "target": "../../evidence/SOURCES.md#e345",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 811,
+          "target": "../../evidence/SOURCES.md#e346",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 813,
+          "target": "../../evidence/SOURCES.md#e348",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 815,
+          "target": "../../evidence/SOURCES.md#e349",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 817,
+          "target": "../../evidence/SOURCES.md#e350",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 819,
+          "target": "../../evidence/SOURCES.md#e351",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 821,
+          "target": "../../evidence/SOURCES.md#e352",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 823,
+          "target": "../../evidence/SOURCES.md#e353",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 825,
+          "target": "../../evidence/SOURCES.md#e354",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 827,
+          "target": "../../evidence/SOURCES.md#e355",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 829,
+          "target": "../../evidence/SOURCES.md#e356",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 831,
+          "target": "../../evidence/SOURCES.md#e357",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 833,
+          "target": "../../evidence/SOURCES.md#e358",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 835,
+          "target": "../../evidence/SOURCES.md#e373",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 837,
+          "target": "../../evidence/SOURCES.md#e374",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 839,
+          "target": "../../evidence/SOURCES.md#e375",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 841,
+          "target": "../../evidence/SOURCES.md#e376",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 843,
+          "target": "../../evidence/SOURCES.md#e047",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 845,
+          "target": "../../evidence/SOURCES.md#e049",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 847,
+          "target": "../../evidence/SOURCES.md#e050",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 849,
+          "target": "../../evidence/SOURCES.md#e052",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 851,
+          "target": "../../evidence/SOURCES.md#e054",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 853,
+          "target": "../../evidence/SOURCES.md#e076",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 855,
+          "target": "../../evidence/SOURCES.md#e057",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 857,
+          "target": "../../evidence/SOURCES.md#e059",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 859,
+          "target": "../../evidence/SOURCES.md#e060",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 861,
+          "target": "../../evidence/SOURCES.md#e062",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 863,
+          "target": "../../evidence/SOURCES.md#e092",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 865,
+          "target": "../../evidence/SOURCES.md#e210",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 867,
+          "target": "../../evidence/SOURCES.md#e112",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 869,
+          "target": "../../evidence/SOURCES.md#e186",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 871,
+          "target": "../../evidence/SOURCES.md#e187",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 873,
+          "target": "../../evidence/SOURCES.md#e193",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 875,
+          "target": "../../evidence/SOURCES.md#e199",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 877,
+          "target": "../../evidence/SOURCES.md#e204",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 879,
+          "target": "../../evidence/SOURCES.md#e119",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 881,
+          "target": "../../evidence/SOURCES.md#e120",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 883,
+          "target": "../../evidence/SOURCES.md#e125",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 885,
+          "target": "../../evidence/SOURCES.md#e150",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 887,
+          "target": "../../evidence/SOURCES.md#e453",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 889,
+          "target": "../../evidence/SOURCES.md#e454",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 891,
+          "target": "../../evidence/SOURCES.md#e455",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 893,
+          "target": "../../evidence/SOURCES.md#e183",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 895,
+          "target": "../../evidence/SOURCES.md#e387",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 897,
+          "target": "../../evidence/SOURCES.md#e388",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 899,
+          "target": "../../evidence/SOURCES.md#e389",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 901,
+          "target": "../../evidence/SOURCES.md#e394",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 903,
+          "target": "../../evidence/SOURCES.md#e395",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 905,
+          "target": "../../evidence/SOURCES.md#e396",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 907,
+          "target": "../../evidence/SOURCES.md#e397",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 909,
+          "target": "../../evidence/SOURCES.md#e398",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 911,
+          "target": "../../evidence/SOURCES.md#e399",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 913,
+          "target": "../../evidence/SOURCES.md#e400",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 915,
+          "target": "../../evidence/SOURCES.md#e402",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 917,
+          "target": "../../evidence/SOURCES.md#e413",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 919,
+          "target": "../../evidence/SOURCES.md#e406",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 921,
+          "target": "../../evidence/SOURCES.md#e407",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 923,
+          "target": "../../evidence/SOURCES.md#e411",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 925,
+          "target": "../../evidence/SOURCES.md#e412",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 927,
+          "target": "../../evidence/SOURCES.md#e433",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 929,
+          "target": "../../evidence/SOURCES.md#e436",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 931,
+          "target": "../../evidence/SOURCES.md#e437",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 933,
+          "target": "../../evidence/SOURCES.md#e416",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 935,
+          "target": "../../evidence/SOURCES.md#e419",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 937,
+          "target": "../../evidence/SOURCES.md#e420",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 939,
+          "target": "../../evidence/SOURCES.md#e422",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 941,
+          "target": "../../evidence/SOURCES.md#e423",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 943,
+          "target": "../../evidence/SOURCES.md#e441",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 945,
+          "target": "../../evidence/SOURCES.md#e442",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 947,
+          "target": "../../evidence/SOURCES.md#e444",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 949,
+          "target": "../../evidence/SOURCES.md#e360",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 951,
+          "target": "../../evidence/SOURCES.md#e361",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 953,
+          "target": "../../evidence/SOURCES.md#e364",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 955,
+          "target": "../../evidence/SOURCES.md#e370",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 957,
+          "target": "../../evidence/SOURCES.md#e428",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 959,
+          "target": "../../evidence/SOURCES.md#e429",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 961,
+          "target": "../../evidence/SOURCES.md#e430",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 963,
+          "target": "../../evidence/SOURCES.md#e432",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 965,
+          "target": "../../evidence/SOURCES.md#e377",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 967,
+          "target": "../../evidence/SOURCES.md#e384",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 969,
+          "target": "../../evidence/SOURCES.md#e386",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 971,
+          "target": "../../evidence/SOURCES.md#e456",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 973,
+          "target": "../../evidence/SOURCES.md#e457",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 975,
+          "target": "../../evidence/SOURCES.md#e463",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 977,
+          "target": "../../evidence/SOURCES.md#e464",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 979,
+          "target": "../../evidence/SOURCES.md#e465",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "7660c50bb2b4dbe515ea4a57f229ed0e0f35663b",
+      "path": "blueprint/healthcare-professionals/BOOK.md",
+      "lineCount": 625,
+      "definitions": 80,
+      "anchors": 84,
+      "linkedDefinitions": 80,
+      "citedSources": [
+        "E006",
+        "E037",
+        "E038",
+        "E047",
+        "E049",
+        "E050",
+        "E052",
+        "E054",
+        "E056",
+        "E057",
+        "E059",
+        "E060",
+        "E062",
+        "E076",
+        "E092",
+        "E107",
+        "E112",
+        "E118",
+        "E119",
+        "E120",
+        "E125",
+        "E150",
+        "E186",
+        "E187",
+        "E189",
+        "E193",
+        "E196",
+        "E199",
+        "E204",
+        "E206",
+        "E210",
+        "E218",
+        "E239",
+        "E248",
+        "E291",
+        "E292",
+        "E304",
+        "E305",
+        "E316",
+        "E318",
+        "E321",
+        "E323",
+        "E328",
+        "E329",
+        "E330",
+        "E332",
+        "E333",
+        "E335",
+        "E336",
+        "E337",
+        "E339",
+        "E341",
+        "E342",
+        "E343",
+        "E344",
+        "E345",
+        "E346",
+        "E348",
+        "E349",
+        "E350",
+        "E351",
+        "E352",
+        "E353",
+        "E354",
+        "E355",
+        "E356",
+        "E357",
+        "E358",
+        "E382",
+        "E383",
+        "E385",
+        "E394",
+        "E396",
+        "E398",
+        "E455",
+        "E456",
+        "E457",
+        "E463",
+        "E464",
+        "E465"
+      ],
+      "explicitSources": [],
+      "explicitClaims": [
+        "C006",
+        "C012",
+        "C013",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C027",
+        "C029",
+        "C032",
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C038",
+        "C044",
+        "C057",
+        "C058",
+        "C060",
+        "C061",
+        "C062",
+        "C063",
+        "C064",
+        "C067",
+        "C068",
+        "C072",
+        "C085",
+        "C090",
+        "C115",
+        "C116",
+        "C130",
+        "C131",
+        "C132",
+        "C145",
+        "C148",
+        "C151",
+        "C153",
+        "C159",
+        "C163",
+        "C164",
+        "C168",
+        "C169",
+        "C174",
+        "C175",
+        "C180",
+        "C181",
+        "C185",
+        "C197",
+        "C198",
+        "C199",
+        "C200",
+        "C201"
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "hc-e006",
+          "line": 466,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            {
+              "line": 26,
+              "heading": "2. What AI is already showing us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e037",
+          "line": 468,
+          "ids": [
+            "E037"
+          ],
+          "uses": [
+            {
+              "line": 38,
+              "heading": "Read the evidence as a clinician"
+            }
+          ]
+        },
+        {
+          "key": "hc-e038",
+          "line": 470,
+          "ids": [
+            "E038"
+          ],
+          "uses": [
+            {
+              "line": 24,
+              "heading": "2. What AI is already showing us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e107",
+          "line": 472,
+          "ids": [
+            "E107"
+          ],
+          "uses": [
+            {
+              "line": 22,
+              "heading": "2. What AI is already showing us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e189",
+          "line": 474,
+          "ids": [
+            "E189"
+          ],
+          "uses": [
+            {
+              "line": 36,
+              "heading": "Read the evidence as a clinician"
+            },
+            {
+              "line": 334,
+              "heading": "Supporting mental healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e196",
+          "line": 476,
+          "ids": [
+            "E196"
+          ],
+          "uses": [
+            {
+              "line": 146,
+              "heading": "What implementation looks like in four clinical settings"
+            }
+          ]
+        },
+        {
+          "key": "hc-e206",
+          "line": 478,
+          "ids": [
+            "E206"
+          ],
+          "uses": [
+            {
+              "line": 292,
+              "heading": "Regional coordination"
+            },
+            {
+              "line": 400,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e218",
+          "line": 480,
+          "ids": [
+            "E218"
+          ],
+          "uses": [
+            {
+              "line": 100,
+              "heading": "Working across organizational boundaries"
+            }
+          ]
+        },
+        {
+          "key": "hc-e239",
+          "line": 482,
+          "ids": [
+            "E239"
+          ],
+          "uses": [
+            {
+              "line": 126,
+              "heading": "Earlier care and a learning clinical service"
+            }
+          ]
+        },
+        {
+          "key": "hc-e248",
+          "line": 484,
+          "ids": [
+            "E248"
+          ],
+          "uses": [
+            {
+              "line": 56,
+              "heading": "Working with increasingly capable medical agents"
+            }
+          ]
+        },
+        {
+          "key": "hc-e291",
+          "line": 486,
+          "ids": [
+            "E291"
+          ],
+          "uses": [
+            {
+              "line": 244,
+              "heading": "What to ask of your organization"
+            }
+          ]
+        },
+        {
+          "key": "hc-e292",
+          "line": 488,
+          "ids": [
+            "E292"
+          ],
+          "uses": [
+            {
+              "line": 34,
+              "heading": "Read the evidence as a clinician"
+            }
+          ]
+        },
+        {
+          "key": "hc-e304",
+          "line": 490,
+          "ids": [
+            "E304"
+          ],
+          "uses": [
+            {
+              "line": 164,
+              "heading": "Prevention and continuity: the work after the signal"
+            }
+          ]
+        },
+        {
+          "key": "hc-e305",
+          "line": 492,
+          "ids": [
+            "E305"
+          ],
+          "uses": [
+            {
+              "line": 164,
+              "heading": "Prevention and continuity: the work after the signal"
+            }
+          ]
+        },
+        {
+          "key": "hc-e316",
+          "line": 494,
+          "ids": [
+            "E316"
+          ],
+          "uses": [
+            {
+              "line": 172,
+              "heading": "A hospital where the next step is not lost"
+            }
+          ]
+        },
+        {
+          "key": "hc-e318",
+          "line": 496,
+          "ids": [
+            "E318"
+          ],
+          "uses": [
+            {
+              "line": 172,
+              "heading": "A hospital where the next step is not lost"
+            }
+          ]
+        },
+        {
+          "key": "hc-e321",
+          "line": 498,
+          "ids": [
+            "E321"
+          ],
+          "uses": [
+            {
+              "line": 180,
+              "heading": "Work within a genuinely longitudinal service"
+            }
+          ]
+        },
+        {
+          "key": "hc-e323",
+          "line": 500,
+          "ids": [
+            "E323"
+          ],
+          "uses": [
+            {
+              "line": 180,
+              "heading": "Work within a genuinely longitudinal service"
+            }
+          ]
+        },
+        {
+          "key": "hc-e328",
+          "line": 502,
+          "ids": [
+            "E328"
+          ],
+          "uses": [
+            {
+              "line": 282,
+              "heading": "Cross-setting responsibility"
+            }
+          ]
+        },
+        {
+          "key": "hc-e329",
+          "line": 504,
+          "ids": [
+            "E329"
+          ],
+          "uses": [
+            {
+              "line": 282,
+              "heading": "Cross-setting responsibility"
+            }
+          ]
+        },
+        {
+          "key": "hc-e330",
+          "line": 506,
+          "ids": [
+            "E330"
+          ],
+          "uses": [
+            {
+              "line": 282,
+              "heading": "Cross-setting responsibility"
+            }
+          ]
+        },
+        {
+          "key": "hc-e332",
+          "line": 508,
+          "ids": [
+            "E332"
+          ],
+          "uses": [
+            {
+              "line": 282,
+              "heading": "Cross-setting responsibility"
+            }
+          ]
+        },
+        {
+          "key": "hc-e333",
+          "line": 510,
+          "ids": [
+            "E333"
+          ],
+          "uses": [
+            {
+              "line": 282,
+              "heading": "Cross-setting responsibility"
+            }
+          ]
+        },
+        {
+          "key": "hc-e335",
+          "line": 512,
+          "ids": [
+            "E335"
+          ],
+          "uses": [
+            {
+              "line": 292,
+              "heading": "Regional coordination"
+            }
+          ]
+        },
+        {
+          "key": "hc-e336",
+          "line": 514,
+          "ids": [
+            "E336"
+          ],
+          "uses": [
+            {
+              "line": 292,
+              "heading": "Regional coordination"
+            }
+          ]
+        },
+        {
+          "key": "hc-e337",
+          "line": 516,
+          "ids": [
+            "E337"
+          ],
+          "uses": [
+            {
+              "line": 292,
+              "heading": "Regional coordination"
+            }
+          ]
+        },
+        {
+          "key": "hc-e339",
+          "line": 518,
+          "ids": [
+            "E339"
+          ],
+          "uses": [
+            {
+              "line": 292,
+              "heading": "Regional coordination"
+            }
+          ]
+        },
+        {
+          "key": "hc-e341",
+          "line": 520,
+          "ids": [
+            "E341"
+          ],
+          "uses": [
+            {
+              "line": 304,
+              "heading": "Less administrative work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e342",
+          "line": 522,
+          "ids": [
+            "E342"
+          ],
+          "uses": [
+            {
+              "line": 304,
+              "heading": "Less administrative work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e343",
+          "line": 524,
+          "ids": [
+            "E343"
+          ],
+          "uses": [
+            {
+              "line": 304,
+              "heading": "Less administrative work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e344",
+          "line": 526,
+          "ids": [
+            "E344"
+          ],
+          "uses": [
+            {
+              "line": 304,
+              "heading": "Less administrative work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e345",
+          "line": 528,
+          "ids": [
+            "E345"
+          ],
+          "uses": [
+            {
+              "line": 304,
+              "heading": "Less administrative work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e346",
+          "line": 530,
+          "ids": [
+            "E346"
+          ],
+          "uses": [
+            {
+              "line": 304,
+              "heading": "Less administrative work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e348",
+          "line": 532,
+          "ids": [
+            "E348"
+          ],
+          "uses": [
+            {
+              "line": 314,
+              "heading": "Supporting community care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e349",
+          "line": 534,
+          "ids": [
+            "E349"
+          ],
+          "uses": [
+            {
+              "line": 314,
+              "heading": "Supporting community care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e350",
+          "line": 536,
+          "ids": [
+            "E350"
+          ],
+          "uses": [
+            {
+              "line": 314,
+              "heading": "Supporting community care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e351",
+          "line": 538,
+          "ids": [
+            "E351"
+          ],
+          "uses": [
+            {
+              "line": 314,
+              "heading": "Supporting community care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e352",
+          "line": 540,
+          "ids": [
+            "E352"
+          ],
+          "uses": [
+            {
+              "line": 314,
+              "heading": "Supporting community care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e353",
+          "line": 542,
+          "ids": [
+            "E353"
+          ],
+          "uses": [
+            {
+              "line": 314,
+              "heading": "Supporting community care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e354",
+          "line": 544,
+          "ids": [
+            "E354"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Supporting mental healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e355",
+          "line": 546,
+          "ids": [
+            "E355"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Supporting mental healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e356",
+          "line": 548,
+          "ids": [
+            "E356"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Supporting mental healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e357",
+          "line": 550,
+          "ids": [
+            "E357"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Supporting mental healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e358",
+          "line": 552,
+          "ids": [
+            "E358"
+          ],
+          "uses": [
+            {
+              "line": 334,
+              "heading": "Supporting mental healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e047",
+          "line": 554,
+          "ids": [
+            "E047"
+          ],
+          "uses": [
+            {
+              "line": 394,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e049",
+          "line": 556,
+          "ids": [
+            "E049"
+          ],
+          "uses": [
+            {
+              "line": 394,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e050",
+          "line": 558,
+          "ids": [
+            "E050"
+          ],
+          "uses": [
+            {
+              "line": 394,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e052",
+          "line": 560,
+          "ids": [
+            "E052"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e054",
+          "line": 562,
+          "ids": [
+            "E054"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e056",
+          "line": 564,
+          "ids": [
+            "E056"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e057",
+          "line": 566,
+          "ids": [
+            "E057"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e059",
+          "line": 568,
+          "ids": [
+            "E059"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e060",
+          "line": 570,
+          "ids": [
+            "E060"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e076",
+          "line": 572,
+          "ids": [
+            "E076"
+          ],
+          "uses": [
+            {
+              "line": 396,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e062",
+          "line": 574,
+          "ids": [
+            "E062"
+          ],
+          "uses": [
+            {
+              "line": 398,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e092",
+          "line": 576,
+          "ids": [
+            "E092"
+          ],
+          "uses": [
+            {
+              "line": 398,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e210",
+          "line": 578,
+          "ids": [
+            "E210"
+          ],
+          "uses": [
+            {
+              "line": 400,
+              "heading": "What national infrastructure means for everyday care"
+            }
+          ]
+        },
+        {
+          "key": "hc-e112",
+          "line": 580,
+          "ids": [
+            "E112"
+          ],
+          "uses": [
+            {
+              "line": 407,
+              "heading": "Reading specialty evidence without overstating it"
+            }
+          ]
+        },
+        {
+          "key": "hc-e186",
+          "line": 582,
+          "ids": [
+            "E186"
+          ],
+          "uses": [
+            {
+              "line": 409,
+              "heading": "Reading specialty evidence without overstating it"
+            }
+          ]
+        },
+        {
+          "key": "hc-e187",
+          "line": 584,
+          "ids": [
+            "E187"
+          ],
+          "uses": [
+            {
+              "line": 411,
+              "heading": "Reading specialty evidence without overstating it"
+            }
+          ]
+        },
+        {
+          "key": "hc-e193",
+          "line": 586,
+          "ids": [
+            "E193"
+          ],
+          "uses": [
+            {
+              "line": 411,
+              "heading": "Reading specialty evidence without overstating it"
+            }
+          ]
+        },
+        {
+          "key": "hc-e199",
+          "line": 588,
+          "ids": [
+            "E199"
+          ],
+          "uses": [
+            {
+              "line": 413,
+              "heading": "Reading specialty evidence without overstating it"
+            }
+          ]
+        },
+        {
+          "key": "hc-e204",
+          "line": 590,
+          "ids": [
+            "E204"
+          ],
+          "uses": [
+            {
+              "line": 413,
+              "heading": "Reading specialty evidence without overstating it"
+            }
+          ]
+        },
+        {
+          "key": "hc-e118",
+          "line": 592,
+          "ids": [
+            "E118"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Interpreting the economic argument"
+            }
+          ]
+        },
+        {
+          "key": "hc-e119",
+          "line": 594,
+          "ids": [
+            "E119"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Interpreting the economic argument"
+            }
+          ]
+        },
+        {
+          "key": "hc-e120",
+          "line": 596,
+          "ids": [
+            "E120"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Interpreting the economic argument"
+            }
+          ]
+        },
+        {
+          "key": "hc-e125",
+          "line": 598,
+          "ids": [
+            "E125"
+          ],
+          "uses": [
+            {
+              "line": 420,
+              "heading": "Interpreting the economic argument"
+            }
+          ]
+        },
+        {
+          "key": "hc-e150",
+          "line": 600,
+          "ids": [
+            "E150"
+          ],
+          "uses": [
+            {
+              "line": 422,
+              "heading": "Interpreting the economic argument"
+            }
+          ]
+        },
+        {
+          "key": "hc-e455",
+          "line": 602,
+          "ids": [
+            "E455"
+          ],
+          "uses": [
+            {
+              "line": 432,
+              "heading": "Ask which assumptions a proposed service depends on"
+            }
+          ]
+        },
+        {
+          "key": "hc-e394",
+          "line": 604,
+          "ids": [
+            "E394"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "What responsibility means as AI takes on more work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e396",
+          "line": 606,
+          "ids": [
+            "E396"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "What responsibility means as AI takes on more work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e398",
+          "line": 608,
+          "ids": [
+            "E398"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "What responsibility means as AI takes on more work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e382",
+          "line": 610,
+          "ids": [
+            "E382"
+          ],
+          "uses": [
+            {
+              "line": 388,
+              "heading": "Read clinical context with its source and limitations"
+            }
+          ]
+        },
+        {
+          "key": "hc-e383",
+          "line": 612,
+          "ids": [
+            "E383"
+          ],
+          "uses": [
+            {
+              "line": 388,
+              "heading": "Read clinical context with its source and limitations"
+            }
+          ]
+        },
+        {
+          "key": "hc-e385",
+          "line": 614,
+          "ids": [
+            "E385"
+          ],
+          "uses": [
+            {
+              "line": 388,
+              "heading": "Read clinical context with its source and limitations"
+            }
+          ]
+        },
+        {
+          "key": "hc-e456",
+          "line": 616,
+          "ids": [
+            "E456"
+          ],
+          "uses": [
+            {
+              "line": 298,
+              "heading": "Make follow-up a real responsibility"
+            },
+            {
+              "line": 452,
+              "heading": "A reminder is not a completed follow-up"
+            }
+          ]
+        },
+        {
+          "key": "hc-e457",
+          "line": 618,
+          "ids": [
+            "E457"
+          ],
+          "uses": [
+            {
+              "line": 298,
+              "heading": "Make follow-up a real responsibility"
+            },
+            {
+              "line": 456,
+              "heading": "A reminder is not a completed follow-up"
+            }
+          ]
+        },
+        {
+          "key": "hc-e463",
+          "line": 620,
+          "ids": [
+            "E463"
+          ],
+          "uses": [
+            {
+              "line": 454,
+              "heading": "A reminder is not a completed follow-up"
+            }
+          ]
+        },
+        {
+          "key": "hc-e464",
+          "line": 622,
+          "ids": [
+            "E464"
+          ],
+          "uses": [
+            {
+              "line": 456,
+              "heading": "A reminder is not a completed follow-up"
+            }
+          ]
+        },
+        {
+          "key": "hc-e465",
+          "line": 624,
+          "ids": [
+            "E465"
+          ],
+          "uses": [
+            {
+              "line": 458,
+              "heading": "A reminder is not a completed follow-up"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 58,
+          "target": "../../implementation/clinical-agents/README.md",
+          "resolved": "implementation/clinical-agents/README.md"
+        },
+        {
+          "line": 76,
+          "target": "../../implementation/end-state/README.md",
+          "resolved": "implementation/end-state/README.md"
+        },
+        {
+          "line": 102,
+          "target": "../../systems/sweden/REGION_MUNICIPAL_PILOT.md",
+          "resolved": "systems/sweden/REGION_MUNICIPAL_PILOT.md"
+        },
+        {
+          "line": 108,
+          "target": "../../research/simulations/multiresource-2040/README.md",
+          "resolved": "research/simulations/multiresource-2040/README.md"
+        },
+        {
+          "line": 122,
+          "target": "../../implementation/specialties/README.md",
+          "resolved": "implementation/specialties/README.md"
+        },
+        {
+          "line": 128,
+          "target": "../../implementation/prevention/README.md",
+          "resolved": "implementation/prevention/README.md"
+        },
+        {
+          "line": 150,
+          "target": "../../implementation/specialties/DECISION_PLAYBOOK.md",
+          "resolved": "implementation/specialties/DECISION_PLAYBOOK.md"
+        },
+        {
+          "line": 158,
+          "target": "../../systems/COMPARATIVE_IMPLEMENTATION_2040.md",
+          "resolved": "systems/COMPARATIVE_IMPLEMENTATION_2040.md"
+        },
+        {
+          "line": 166,
+          "target": "../../implementation/prevention/LONGITUDINAL_SERVICE.md",
+          "resolved": "implementation/prevention/LONGITUDINAL_SERVICE.md"
+        },
+        {
+          "line": 174,
+          "target": "../../implementation/hospital-2040/README.md",
+          "resolved": "implementation/hospital-2040/README.md"
+        },
+        {
+          "line": 182,
+          "target": "../../implementation/primary-community-2040/README.md",
+          "resolved": "implementation/primary-community-2040/README.md"
+        },
+        {
+          "line": 200,
+          "target": "../../implementation/safety-frontier/README.md",
+          "resolved": "implementation/safety-frontier/README.md"
+        },
+        {
+          "line": 236,
+          "target": "../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md",
+          "resolved": "implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md"
+        },
+        {
+          "line": 246,
+          "target": "../../implementation/national-programme/README.md",
+          "resolved": "implementation/national-programme/README.md"
+        },
+        {
+          "line": 246,
+          "target": "../../implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md",
+          "resolved": "implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md"
+        },
+        {
+          "line": 268,
+          "target": "../../implementation/research-native/README.md",
+          "resolved": "implementation/research-native/README.md"
+        },
+        {
+          "line": 286,
+          "target": "../../implementation/cross-setting-2040/README.md",
+          "resolved": "implementation/cross-setting-2040/README.md"
+        },
+        {
+          "line": 294,
+          "target": "../../implementation/regional-networks-2040/README.md",
+          "resolved": "implementation/regional-networks-2040/README.md"
+        },
+        {
+          "line": 298,
+          "target": "../../implementation/primary-community-2040/panel-audit/README.md",
+          "resolved": "implementation/primary-community-2040/panel-audit/README.md"
+        },
+        {
+          "line": 304,
+          "target": "../../implementation/administration-2040/INTERVENTIONS.md",
+          "resolved": "implementation/administration-2040/INTERVENTIONS.md"
+        },
+        {
+          "line": 310,
+          "target": "../../implementation/education-2040/README.md",
+          "resolved": "implementation/education-2040/README.md"
+        },
+        {
+          "line": 316,
+          "target": "../../implementation/resource-constrained-2040/README.md",
+          "resolved": "implementation/resource-constrained-2040/README.md"
+        },
+        {
+          "line": 324,
+          "target": "../../implementation/responsibility-2040/README.md",
+          "resolved": "implementation/responsibility-2040/README.md"
+        },
+        {
+          "line": 330,
+          "target": "../../implementation/therapeutics-2040/README.md",
+          "resolved": "implementation/therapeutics-2040/README.md"
+        },
+        {
+          "line": 336,
+          "target": "../../implementation/mental-health-2040/README.md",
+          "resolved": "implementation/mental-health-2040/README.md"
+        },
+        {
+          "line": 340,
+          "target": "../../implementation/healthy-lifespan-2040/README.md",
+          "resolved": "implementation/healthy-lifespan-2040/README.md"
+        },
+        {
+          "line": 348,
+          "target": "../../implementation/precision-medicine-2040/README.md",
+          "resolved": "implementation/precision-medicine-2040/README.md"
+        },
+        {
+          "line": 354,
+          "target": "../../implementation/physical-care-2040/README.md",
+          "resolved": "implementation/physical-care-2040/README.md"
+        },
+        {
+          "line": 360,
+          "target": "../../implementation/acute-care-2040/README.md",
+          "resolved": "implementation/acute-care-2040/README.md"
+        },
+        {
+          "line": 366,
+          "target": "../../implementation/public-health-2040/README.md",
+          "resolved": "implementation/public-health-2040/README.md"
+        },
+        {
+          "line": 372,
+          "target": "../../implementation/public-health-2040/INTERVENTION_EVALUATION.md",
+          "resolved": "implementation/public-health-2040/INTERVENTION_EVALUATION.md"
+        },
+        {
+          "line": 378,
+          "target": "../../implementation/financing/transition-finance/README.md",
+          "resolved": "implementation/financing/transition-finance/README.md"
+        },
+        {
+          "line": 384,
+          "target": "../../implementation/national-programme/rollout/README.md",
+          "resolved": "implementation/national-programme/rollout/README.md"
+        },
+        {
+          "line": 390,
+          "target": "../../implementation/infrastructure/federated-context/README.md",
+          "resolved": "implementation/infrastructure/federated-context/README.md"
+        },
+        {
+          "line": 430,
+          "target": "../../research/simulations/uncertainty-aware-capacity-selection/RESULTS.md",
+          "resolved": "research/simulations/uncertainty-aware-capacity-selection/RESULTS.md"
+        },
+        {
+          "line": 434,
+          "target": "../../implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md",
+          "resolved": "implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md"
+        },
+        {
+          "line": 448,
+          "target": "../../implementation/workforce/README.md",
+          "resolved": "implementation/workforce/README.md"
+        },
+        {
+          "line": 448,
+          "target": "../../interventions/clinical/README.md",
+          "resolved": "interventions/clinical/README.md"
+        },
+        {
+          "line": 448,
+          "target": "../../implementation/specialties/README.md",
+          "resolved": "implementation/specialties/README.md"
+        },
+        {
+          "line": 448,
+          "target": "../../implementation/institutions/education.md",
+          "resolved": "implementation/institutions/education.md"
+        },
+        {
+          "line": 448,
+          "target": "../editorial/CLAIM_MAP.md",
+          "resolved": "blueprint/editorial/CLAIM_MAP.md"
+        },
+        {
+          "line": 466,
+          "target": "../../evidence/SOURCES.md#e006",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 468,
+          "target": "../../evidence/SOURCES.md#e037",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 470,
+          "target": "../../evidence/SOURCES.md#e038",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 472,
+          "target": "../../evidence/SOURCES.md#e107",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 474,
+          "target": "../../evidence/SOURCES.md#e189",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 476,
+          "target": "../../evidence/SOURCES.md#e196",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 478,
+          "target": "../../evidence/SOURCES.md#e206",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 480,
+          "target": "../../evidence/SOURCES.md#e218",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 482,
+          "target": "../../evidence/SOURCES.md#e239",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 484,
+          "target": "../../evidence/SOURCES.md#e248",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 486,
+          "target": "../../evidence/SOURCES.md#e291",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 488,
+          "target": "../../evidence/SOURCES.md#e292",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 490,
+          "target": "../../evidence/SOURCES.md#e304",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 492,
+          "target": "../../evidence/SOURCES.md#e305",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 494,
+          "target": "../../evidence/SOURCES.md#e316",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 496,
+          "target": "../../evidence/SOURCES.md#e318",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 498,
+          "target": "../../evidence/SOURCES.md#e321",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 500,
+          "target": "../../evidence/SOURCES.md#e323",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 502,
+          "target": "../../evidence/SOURCES.md#e328",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 504,
+          "target": "../../evidence/SOURCES.md#e329",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 506,
+          "target": "../../evidence/SOURCES.md#e330",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 508,
+          "target": "../../evidence/SOURCES.md#e332",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 510,
+          "target": "../../evidence/SOURCES.md#e333",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 512,
+          "target": "../../evidence/SOURCES.md#e335",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 514,
+          "target": "../../evidence/SOURCES.md#e336",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 516,
+          "target": "../../evidence/SOURCES.md#e337",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 518,
+          "target": "../../evidence/SOURCES.md#e339",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 520,
+          "target": "../../evidence/SOURCES.md#e341",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 522,
+          "target": "../../evidence/SOURCES.md#e342",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 524,
+          "target": "../../evidence/SOURCES.md#e343",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 526,
+          "target": "../../evidence/SOURCES.md#e344",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 528,
+          "target": "../../evidence/SOURCES.md#e345",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 530,
+          "target": "../../evidence/SOURCES.md#e346",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 532,
+          "target": "../../evidence/SOURCES.md#e348",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 534,
+          "target": "../../evidence/SOURCES.md#e349",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 536,
+          "target": "../../evidence/SOURCES.md#e350",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 538,
+          "target": "../../evidence/SOURCES.md#e351",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 540,
+          "target": "../../evidence/SOURCES.md#e352",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 542,
+          "target": "../../evidence/SOURCES.md#e353",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 544,
+          "target": "../../evidence/SOURCES.md#e354",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 546,
+          "target": "../../evidence/SOURCES.md#e355",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 548,
+          "target": "../../evidence/SOURCES.md#e356",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 550,
+          "target": "../../evidence/SOURCES.md#e357",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 552,
+          "target": "../../evidence/SOURCES.md#e358",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 554,
+          "target": "../../evidence/SOURCES.md#e047",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 556,
+          "target": "../../evidence/SOURCES.md#e049",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 558,
+          "target": "../../evidence/SOURCES.md#e050",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 560,
+          "target": "../../evidence/SOURCES.md#e052",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 562,
+          "target": "../../evidence/SOURCES.md#e054",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 564,
+          "target": "../../evidence/SOURCES.md#e056",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 566,
+          "target": "../../evidence/SOURCES.md#e057",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 568,
+          "target": "../../evidence/SOURCES.md#e059",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 570,
+          "target": "../../evidence/SOURCES.md#e060",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 572,
+          "target": "../../evidence/SOURCES.md#e076",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 574,
+          "target": "../../evidence/SOURCES.md#e062",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 576,
+          "target": "../../evidence/SOURCES.md#e092",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 578,
+          "target": "../../evidence/SOURCES.md#e210",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 580,
+          "target": "../../evidence/SOURCES.md#e112",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 582,
+          "target": "../../evidence/SOURCES.md#e186",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 584,
+          "target": "../../evidence/SOURCES.md#e187",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 586,
+          "target": "../../evidence/SOURCES.md#e193",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 588,
+          "target": "../../evidence/SOURCES.md#e199",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 590,
+          "target": "../../evidence/SOURCES.md#e204",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 592,
+          "target": "../../evidence/SOURCES.md#e118",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 594,
+          "target": "../../evidence/SOURCES.md#e119",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 596,
+          "target": "../../evidence/SOURCES.md#e120",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 598,
+          "target": "../../evidence/SOURCES.md#e125",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 600,
+          "target": "../../evidence/SOURCES.md#e150",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 602,
+          "target": "../../evidence/SOURCES.md#e455",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 604,
+          "target": "../../evidence/SOURCES.md#e394",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 606,
+          "target": "../../evidence/SOURCES.md#e396",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 608,
+          "target": "../../evidence/SOURCES.md#e398",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 610,
+          "target": "../../evidence/SOURCES.md#e382",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 612,
+          "target": "../../evidence/SOURCES.md#e383",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 614,
+          "target": "../../evidence/SOURCES.md#e385",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 616,
+          "target": "../../evidence/SOURCES.md#e456",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 618,
+          "target": "../../evidence/SOURCES.md#e457",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 620,
+          "target": "../../evidence/SOURCES.md#e463",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 622,
+          "target": "../../evidence/SOURCES.md#e464",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 624,
+          "target": "../../evidence/SOURCES.md#e465",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "120f519aca8afd905e1964aa218f2a753051ea5a",
+      "path": "blueprint/public/BOOK.md",
+      "lineCount": 532,
+      "definitions": 57,
+      "anchors": 58,
+      "linkedDefinitions": 57,
+      "citedSources": [
+        "E006",
+        "E038",
+        "E047",
+        "E049",
+        "E050",
+        "E052",
+        "E054",
+        "E056",
+        "E057",
+        "E059",
+        "E060",
+        "E062",
+        "E076",
+        "E092",
+        "E107",
+        "E112",
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E125",
+        "E150",
+        "E155",
+        "E186",
+        "E187",
+        "E189",
+        "E191",
+        "E193",
+        "E199",
+        "E204",
+        "E206",
+        "E210",
+        "E239",
+        "E248",
+        "E292",
+        "E302",
+        "E310",
+        "E311",
+        "E335",
+        "E360",
+        "E361",
+        "E370",
+        "E374",
+        "E400",
+        "E402",
+        "E411",
+        "E412",
+        "E416",
+        "E419",
+        "E422",
+        "E423",
+        "E424",
+        "E456",
+        "E457",
+        "E463",
+        "E464",
+        "E465"
+      ],
+      "explicitSources": [],
+      "explicitClaims": [
+        "C006",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C027",
+        "C029",
+        "C032",
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C038",
+        "C044",
+        "C046",
+        "C047",
+        "C057",
+        "C058",
+        "C061",
+        "C062",
+        "C064",
+        "C067",
+        "C068",
+        "C197",
+        "C198",
+        "C199",
+        "C200",
+        "C201"
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "hc-e006",
+          "line": 419,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            {
+              "line": 40,
+              "heading": "2. What is changing already?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e038",
+          "line": 421,
+          "ids": [
+            "E038"
+          ],
+          "uses": [
+            {
+              "line": 98,
+              "heading": "Medical intelligence that can follow through"
+            }
+          ]
+        },
+        {
+          "key": "hc-e107",
+          "line": 423,
+          "ids": [
+            "E107"
+          ],
+          "uses": [
+            {
+              "line": 34,
+              "heading": "2. What is changing already?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e121",
+          "line": 425,
+          "ids": [
+            "E121"
+          ],
+          "uses": [
+            {
+              "line": 118,
+              "heading": "6. Make useful expertise available to more people"
+            }
+          ]
+        },
+        {
+          "key": "hc-e155",
+          "line": 427,
+          "ids": [
+            "E155"
+          ],
+          "uses": [
+            {
+              "line": 118,
+              "heading": "6. Make useful expertise available to more people"
+            }
+          ]
+        },
+        {
+          "key": "hc-e189",
+          "line": 429,
+          "ids": [
+            "E189"
+          ],
+          "uses": [
+            {
+              "line": 48,
+              "heading": "Why finding more is not always helping more"
+            }
+          ]
+        },
+        {
+          "key": "hc-e191",
+          "line": 431,
+          "ids": [
+            "E191"
+          ],
+          "uses": [
+            {
+              "line": 38,
+              "heading": "2. What is changing already?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e239",
+          "line": 433,
+          "ids": [
+            "E239"
+          ],
+          "uses": [
+            {
+              "line": 68,
+              "heading": "Helping people stay well"
+            }
+          ]
+        },
+        {
+          "key": "hc-e248",
+          "line": 435,
+          "ids": [
+            "E248"
+          ],
+          "uses": [
+            {
+              "line": 98,
+              "heading": "Medical intelligence that can follow through"
+            }
+          ]
+        },
+        {
+          "key": "hc-e292",
+          "line": 437,
+          "ids": [
+            "E292"
+          ],
+          "uses": [
+            {
+              "line": 44,
+              "heading": "Why finding more is not always helping more"
+            }
+          ]
+        },
+        {
+          "key": "hc-e302",
+          "line": 439,
+          "ids": [
+            "E302"
+          ],
+          "uses": [
+            {
+              "line": 176,
+              "heading": "Helping people stay well, not just find illness sooner"
+            }
+          ]
+        },
+        {
+          "key": "hc-e310",
+          "line": 441,
+          "ids": [
+            "E310"
+          ],
+          "uses": [
+            {
+              "line": 250,
+              "heading": "Could AI help discover better treatments?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e311",
+          "line": 443,
+          "ids": [
+            "E311"
+          ],
+          "uses": [
+            {
+              "line": 250,
+              "heading": "Could AI help discover better treatments?"
+            },
+            {
+              "line": 298,
+              "heading": "Could AI help create better treatments?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e335",
+          "line": 445,
+          "ids": [
+            "E335"
+          ],
+          "uses": [
+            {
+              "line": 266,
+              "heading": "Expertise closer to home"
+            }
+          ]
+        },
+        {
+          "key": "hc-e047",
+          "line": 447,
+          "ids": [
+            "E047"
+          ],
+          "uses": [
+            {
+              "line": 362,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e049",
+          "line": 449,
+          "ids": [
+            "E049"
+          ],
+          "uses": [
+            {
+              "line": 362,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e050",
+          "line": 451,
+          "ids": [
+            "E050"
+          ],
+          "uses": [
+            {
+              "line": 362,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e052",
+          "line": 453,
+          "ids": [
+            "E052"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e054",
+          "line": 455,
+          "ids": [
+            "E054"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e056",
+          "line": 457,
+          "ids": [
+            "E056"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e057",
+          "line": 459,
+          "ids": [
+            "E057"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e059",
+          "line": 461,
+          "ids": [
+            "E059"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e060",
+          "line": 463,
+          "ids": [
+            "E060"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e076",
+          "line": 465,
+          "ids": [
+            "E076"
+          ],
+          "uses": [
+            {
+              "line": 364,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e062",
+          "line": 467,
+          "ids": [
+            "E062"
+          ],
+          "uses": [
+            {
+              "line": 366,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e092",
+          "line": 469,
+          "ids": [
+            "E092"
+          ],
+          "uses": [
+            {
+              "line": 366,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e206",
+          "line": 471,
+          "ids": [
+            "E206"
+          ],
+          "uses": [
+            {
+              "line": 368,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e210",
+          "line": 473,
+          "ids": [
+            "E210"
+          ],
+          "uses": [
+            {
+              "line": 368,
+              "heading": "Why countries may take different routes to connected healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e112",
+          "line": 475,
+          "ids": [
+            "E112"
+          ],
+          "uses": [
+            {
+              "line": 375,
+              "heading": "What early specialty studies can and cannot tell us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e186",
+          "line": 477,
+          "ids": [
+            "E186"
+          ],
+          "uses": [
+            {
+              "line": 375,
+              "heading": "What early specialty studies can and cannot tell us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e187",
+          "line": 479,
+          "ids": [
+            "E187"
+          ],
+          "uses": [
+            {
+              "line": 377,
+              "heading": "What early specialty studies can and cannot tell us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e193",
+          "line": 481,
+          "ids": [
+            "E193"
+          ],
+          "uses": [
+            {
+              "line": 377,
+              "heading": "What early specialty studies can and cannot tell us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e199",
+          "line": 483,
+          "ids": [
+            "E199"
+          ],
+          "uses": [
+            {
+              "line": 379,
+              "heading": "What early specialty studies can and cannot tell us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e204",
+          "line": 485,
+          "ids": [
+            "E204"
+          ],
+          "uses": [
+            {
+              "line": 379,
+              "heading": "What early specialty studies can and cannot tell us"
+            }
+          ]
+        },
+        {
+          "key": "hc-e118",
+          "line": 487,
+          "ids": [
+            "E118"
+          ],
+          "uses": [
+            {
+              "line": 386,
+              "heading": "Why workforce and healthcare spending numbers need context"
+            }
+          ]
+        },
+        {
+          "key": "hc-e119",
+          "line": 489,
+          "ids": [
+            "E119"
+          ],
+          "uses": [
+            {
+              "line": 386,
+              "heading": "Why workforce and healthcare spending numbers need context"
+            }
+          ]
+        },
+        {
+          "key": "hc-e120",
+          "line": 491,
+          "ids": [
+            "E120"
+          ],
+          "uses": [
+            {
+              "line": 386,
+              "heading": "Why workforce and healthcare spending numbers need context"
+            }
+          ]
+        },
+        {
+          "key": "hc-e125",
+          "line": 493,
+          "ids": [
+            "E125"
+          ],
+          "uses": [
+            {
+              "line": 386,
+              "heading": "Why workforce and healthcare spending numbers need context"
+            }
+          ]
+        },
+        {
+          "key": "hc-e150",
+          "line": 495,
+          "ids": [
+            "E150"
+          ],
+          "uses": [
+            {
+              "line": 388,
+              "heading": "Why workforce and healthcare spending numbers need context"
+            }
+          ]
+        },
+        {
+          "key": "hc-e400",
+          "line": 497,
+          "ids": [
+            "E400"
+          ],
+          "uses": [
+            {
+              "line": 298,
+              "heading": "Could AI help create better treatments?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e402",
+          "line": 499,
+          "ids": [
+            "E402"
+          ],
+          "uses": [
+            {
+              "line": 298,
+              "heading": "Could AI help create better treatments?"
+            }
+          ]
+        },
+        {
+          "key": "hc-e411",
+          "line": 501,
+          "ids": [
+            "E411"
+          ],
+          "uses": [
+            {
+              "line": 312,
+              "heading": "Living longer and living well"
+            }
+          ]
+        },
+        {
+          "key": "hc-e412",
+          "line": 503,
+          "ids": [
+            "E412"
+          ],
+          "uses": [
+            {
+              "line": 312,
+              "heading": "Living longer and living well"
+            }
+          ]
+        },
+        {
+          "key": "hc-e416",
+          "line": 505,
+          "ids": [
+            "E416"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "Robots and the future of physical healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e419",
+          "line": 507,
+          "ids": [
+            "E419"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "Robots and the future of physical healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e424",
+          "line": 509,
+          "ids": [
+            "E424"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "Robots and the future of physical healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e422",
+          "line": 511,
+          "ids": [
+            "E422"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "Robots and the future of physical healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e423",
+          "line": 513,
+          "ids": [
+            "E423"
+          ],
+          "uses": [
+            {
+              "line": 320,
+              "heading": "Robots and the future of physical healthcare"
+            }
+          ]
+        },
+        {
+          "key": "hc-e360",
+          "line": 515,
+          "ids": [
+            "E360"
+          ],
+          "uses": [
+            {
+              "line": 332,
+              "heading": "Anticipating population needs"
+            }
+          ]
+        },
+        {
+          "key": "hc-e361",
+          "line": 517,
+          "ids": [
+            "E361"
+          ],
+          "uses": [
+            {
+              "line": 332,
+              "heading": "Anticipating population needs"
+            }
+          ]
+        },
+        {
+          "key": "hc-e370",
+          "line": 519,
+          "ids": [
+            "E370"
+          ],
+          "uses": [
+            {
+              "line": 332,
+              "heading": "Anticipating population needs"
+            }
+          ]
+        },
+        {
+          "key": "hc-e374",
+          "line": 521,
+          "ids": [
+            "E374"
+          ],
+          "uses": [
+            {
+              "line": 340,
+              "heading": "Knowing whether public-health services really work"
+            }
+          ]
+        },
+        {
+          "key": "hc-e456",
+          "line": 523,
+          "ids": [
+            "E456"
+          ],
+          "uses": [
+            {
+              "line": 407,
+              "heading": "Why a reminder is only the first step"
+            }
+          ]
+        },
+        {
+          "key": "hc-e463",
+          "line": 525,
+          "ids": [
+            "E463"
+          ],
+          "uses": [
+            {
+              "line": 409,
+              "heading": "Why a reminder is only the first step"
+            }
+          ]
+        },
+        {
+          "key": "hc-e457",
+          "line": 527,
+          "ids": [
+            "E457"
+          ],
+          "uses": [
+            {
+              "line": 411,
+              "heading": "Why a reminder is only the first step"
+            }
+          ]
+        },
+        {
+          "key": "hc-e464",
+          "line": 529,
+          "ids": [
+            "E464"
+          ],
+          "uses": [
+            {
+              "line": 411,
+              "heading": "Why a reminder is only the first step"
+            }
+          ]
+        },
+        {
+          "key": "hc-e465",
+          "line": 531,
+          "ids": [
+            "E465"
+          ],
+          "uses": [
+            {
+              "line": 411,
+              "heading": "Why a reminder is only the first step"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 396,
+          "target": "../../research/simulations/uncertainty-aware-capacity-selection/RESULTS.md",
+          "resolved": "research/simulations/uncertainty-aware-capacity-selection/RESULTS.md"
+        },
+        {
+          "line": 403,
+          "target": "../healthcare-professionals/BOOK.md",
+          "resolved": "blueprint/healthcare-professionals/BOOK.md"
+        },
+        {
+          "line": 403,
+          "target": "../policymakers/BOOK.md",
+          "resolved": "blueprint/policymakers/BOOK.md"
+        },
+        {
+          "line": 403,
+          "target": "../../EVIDENCE_POLICY.md",
+          "resolved": "EVIDENCE_POLICY.md"
+        },
+        {
+          "line": 403,
+          "target": "../editorial/CLAIM_MAP.md",
+          "resolved": "blueprint/editorial/CLAIM_MAP.md"
+        },
+        {
+          "line": 419,
+          "target": "../../evidence/SOURCES.md#e006",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 421,
+          "target": "../../evidence/SOURCES.md#e038",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 423,
+          "target": "../../evidence/SOURCES.md#e107",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 425,
+          "target": "../../evidence/SOURCES.md#e121",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 427,
+          "target": "../../evidence/SOURCES.md#e155",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 429,
+          "target": "../../evidence/SOURCES.md#e189",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 431,
+          "target": "../../evidence/SOURCES.md#e191",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 433,
+          "target": "../../evidence/SOURCES.md#e239",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 435,
+          "target": "../../evidence/SOURCES.md#e248",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 437,
+          "target": "../../evidence/SOURCES.md#e292",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 439,
+          "target": "../../evidence/SOURCES.md#e302",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 441,
+          "target": "../../evidence/SOURCES.md#e310",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 443,
+          "target": "../../evidence/SOURCES.md#e311",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 445,
+          "target": "../../evidence/SOURCES.md#e335",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 447,
+          "target": "../../evidence/SOURCES.md#e047",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 449,
+          "target": "../../evidence/SOURCES.md#e049",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 451,
+          "target": "../../evidence/SOURCES.md#e050",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 453,
+          "target": "../../evidence/SOURCES.md#e052",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 455,
+          "target": "../../evidence/SOURCES.md#e054",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 457,
+          "target": "../../evidence/SOURCES.md#e056",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 459,
+          "target": "../../evidence/SOURCES.md#e057",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 461,
+          "target": "../../evidence/SOURCES.md#e059",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 463,
+          "target": "../../evidence/SOURCES.md#e060",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 465,
+          "target": "../../evidence/SOURCES.md#e076",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 467,
+          "target": "../../evidence/SOURCES.md#e062",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 469,
+          "target": "../../evidence/SOURCES.md#e092",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 471,
+          "target": "../../evidence/SOURCES.md#e206",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 473,
+          "target": "../../evidence/SOURCES.md#e210",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 475,
+          "target": "../../evidence/SOURCES.md#e112",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 477,
+          "target": "../../evidence/SOURCES.md#e186",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 479,
+          "target": "../../evidence/SOURCES.md#e187",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 481,
+          "target": "../../evidence/SOURCES.md#e193",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 483,
+          "target": "../../evidence/SOURCES.md#e199",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 485,
+          "target": "../../evidence/SOURCES.md#e204",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 487,
+          "target": "../../evidence/SOURCES.md#e118",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 489,
+          "target": "../../evidence/SOURCES.md#e119",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 491,
+          "target": "../../evidence/SOURCES.md#e120",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 493,
+          "target": "../../evidence/SOURCES.md#e125",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 495,
+          "target": "../../evidence/SOURCES.md#e150",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 497,
+          "target": "../../evidence/SOURCES.md#e400",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 499,
+          "target": "../../evidence/SOURCES.md#e402",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 501,
+          "target": "../../evidence/SOURCES.md#e411",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 503,
+          "target": "../../evidence/SOURCES.md#e412",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 505,
+          "target": "../../evidence/SOURCES.md#e416",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 507,
+          "target": "../../evidence/SOURCES.md#e419",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 509,
+          "target": "../../evidence/SOURCES.md#e424",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 511,
+          "target": "../../evidence/SOURCES.md#e422",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 513,
+          "target": "../../evidence/SOURCES.md#e423",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 515,
+          "target": "../../evidence/SOURCES.md#e360",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 517,
+          "target": "../../evidence/SOURCES.md#e361",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 519,
+          "target": "../../evidence/SOURCES.md#e370",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 521,
+          "target": "../../evidence/SOURCES.md#e374",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 523,
+          "target": "../../evidence/SOURCES.md#e456",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 525,
+          "target": "../../evidence/SOURCES.md#e463",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 527,
+          "target": "../../evidence/SOURCES.md#e457",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 529,
+          "target": "../../evidence/SOURCES.md#e464",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 531,
+          "target": "../../evidence/SOURCES.md#e465",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "8fa9024532813926176d48907b135d45e7a4d194",
+      "path": "blueprint/editorial/PUBLICATION_READINESS.md",
+      "lineCount": 69,
+      "definitions": 0,
+      "anchors": 0,
+      "linkedDefinitions": 0,
+      "citedSources": [],
+      "explicitSources": [],
+      "explicitClaims": [
+        "C001",
+        "C006",
+        "C007",
+        "C013",
+        "C029",
+        "C070",
+        "C076",
+        "C085",
+        "C090",
+        "C098",
+        "C103",
+        "C107",
+        "C109",
+        "C114",
+        "C115",
+        "C116",
+        "C117"
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [],
+      "relativeLinks": [
+        {
+          "line": 47,
+          "target": "../../evidence/audit/REVIEW_ASSIGNMENTS.md",
+          "resolved": "evidence/audit/REVIEW_ASSIGNMENTS.md"
+        },
+        {
+          "line": 47,
+          "target": "../../research/evidence-reviews/2026-publication-anchor-recheck.md",
+          "resolved": "research/evidence-reviews/2026-publication-anchor-recheck.md"
+        },
+        {
+          "line": 56,
+          "target": "EXTERNAL_REVIEW_PROTOCOL.md",
+          "resolved": "blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md"
+        },
+        {
+          "line": 56,
+          "target": "PUBLIC_CORRECTIONS.md",
+          "resolved": "blueprint/editorial/PUBLIC_CORRECTIONS.md"
+        },
+        {
+          "line": 56,
+          "target": "RELEASE_CHECKLIST.md",
+          "resolved": "blueprint/editorial/RELEASE_CHECKLIST.md"
+        },
+        {
+          "line": 56,
+          "target": "../../evidence/audit/packets/README.md",
+          "resolved": "evidence/audit/packets/README.md"
+        },
+        {
+          "line": 56,
+          "target": "../../research/evidence-reviews/2026-transition-regional-anchor-recheck.md",
+          "resolved": "research/evidence-reviews/2026-transition-regional-anchor-recheck.md"
+        },
+        {
+          "line": 60,
+          "target": "audience-review/README.md",
+          "resolved": "blueprint/editorial/audience-review/README.md"
+        },
+        {
+          "line": 60,
+          "target": "../public/GLOSSARY.md",
+          "resolved": "blueprint/public/GLOSSARY.md"
+        },
+        {
+          "line": 60,
+          "target": "../healthcare-professionals/TRAINING_CARDS.md",
+          "resolved": "blueprint/healthcare-professionals/TRAINING_CARDS.md"
+        },
+        {
+          "line": 60,
+          "target": "../policymakers/DECISION_CARDS.md",
+          "resolved": "blueprint/policymakers/DECISION_CARDS.md"
+        },
+        {
+          "line": 64,
+          "target": "../../research/evidence-pilots/follow-up/README.md",
+          "resolved": "research/evidence-pilots/follow-up/README.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "d600b3dfc15ee4f59426f6a35a0e27d5ee6cbc07",
+      "path": "blueprint/editorial/PUBLIC_CORRECTIONS.md",
+      "lineCount": 16,
+      "definitions": 0,
+      "anchors": 0,
+      "linkedDefinitions": 0,
+      "citedSources": [],
+      "explicitSources": [],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [],
+      "relativeLinks": [
+        {
+          "line": 15,
+          "target": "../../evidence/living/impact/passage-index/README.md",
+          "resolved": "evidence/living/impact/passage-index/README.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    }
+  ],
+  "summary": {
+    "documents": 5,
+    "lines": 2222,
+    "definitions": 324,
+    "linkedDefinitions": 324,
+    "anchors": 345,
+    "citedSources": [
+      "E001",
+      "E003",
+      "E006",
+      "E037",
+      "E038",
+      "E047",
+      "E049",
+      "E050",
+      "E052",
+      "E054",
+      "E056",
+      "E057",
+      "E059",
+      "E060",
+      "E062",
+      "E071",
+      "E072",
+      "E073",
+      "E076",
+      "E087",
+      "E089",
+      "E090",
+      "E092",
+      "E107",
+      "E110",
+      "E112",
+      "E118",
+      "E119",
+      "E120",
+      "E121",
+      "E123",
+      "E125",
+      "E150",
+      "E155",
+      "E173",
+      "E183",
+      "E186",
+      "E187",
+      "E189",
+      "E191",
+      "E193",
+      "E196",
+      "E199",
+      "E204",
+      "E206",
+      "E210",
+      "E214",
+      "E215",
+      "E216",
+      "E217",
+      "E218",
+      "E219",
+      "E222",
+      "E223",
+      "E224",
+      "E225",
+      "E226",
+      "E234",
+      "E236",
+      "E239",
+      "E242",
+      "E243",
+      "E245",
+      "E248",
+      "E250",
+      "E252",
+      "E253",
+      "E258",
+      "E259",
+      "E260",
+      "E265",
+      "E266",
+      "E269",
+      "E270",
+      "E274",
+      "E275",
+      "E276",
+      "E277",
+      "E278",
+      "E282",
+      "E283",
+      "E284",
+      "E285",
+      "E288",
+      "E291",
+      "E292",
+      "E293",
+      "E294",
+      "E295",
+      "E296",
+      "E297",
+      "E299",
+      "E301",
+      "E302",
+      "E303",
+      "E304",
+      "E305",
+      "E307",
+      "E310",
+      "E311",
+      "E312",
+      "E313",
+      "E314",
+      "E315",
+      "E316",
+      "E317",
+      "E318",
+      "E321",
+      "E322",
+      "E323",
+      "E324",
+      "E325",
+      "E327",
+      "E328",
+      "E329",
+      "E330",
+      "E332",
+      "E333",
+      "E335",
+      "E336",
+      "E337",
+      "E339",
+      "E341",
+      "E342",
+      "E343",
+      "E344",
+      "E345",
+      "E346",
+      "E348",
+      "E349",
+      "E350",
+      "E351",
+      "E352",
+      "E353",
+      "E354",
+      "E355",
+      "E356",
+      "E357",
+      "E358",
+      "E360",
+      "E361",
+      "E364",
+      "E370",
+      "E373",
+      "E374",
+      "E375",
+      "E376",
+      "E377",
+      "E382",
+      "E383",
+      "E384",
+      "E385",
+      "E386",
+      "E387",
+      "E388",
+      "E389",
+      "E394",
+      "E395",
+      "E396",
+      "E397",
+      "E398",
+      "E399",
+      "E400",
+      "E402",
+      "E406",
+      "E407",
+      "E411",
+      "E412",
+      "E413",
+      "E416",
+      "E419",
+      "E420",
+      "E422",
+      "E423",
+      "E424",
+      "E428",
+      "E429",
+      "E430",
+      "E432",
+      "E433",
+      "E436",
+      "E437",
+      "E441",
+      "E442",
+      "E444",
+      "E453",
+      "E454",
+      "E455",
+      "E456",
+      "E457",
+      "E463",
+      "E464",
+      "E465"
+    ],
+    "explicitSources": [
+      "E038",
+      "E107",
+      "E121",
+      "E191",
+      "E291",
+      "E316"
+    ],
+    "explicitClaims": [
+      "C001",
+      "C005",
+      "C006",
+      "C007",
+      "C012",
+      "C013",
+      "C015",
+      "C016",
+      "C017",
+      "C018",
+      "C019",
+      "C020",
+      "C021",
+      "C022",
+      "C023",
+      "C024",
+      "C025",
+      "C026",
+      "C027",
+      "C029",
+      "C030",
+      "C032",
+      "C033",
+      "C034",
+      "C035",
+      "C036",
+      "C037",
+      "C038",
+      "C044",
+      "C046",
+      "C047",
+      "C052",
+      "C057",
+      "C058",
+      "C059",
+      "C060",
+      "C061",
+      "C062",
+      "C063",
+      "C064",
+      "C067",
+      "C068",
+      "C069",
+      "C070",
+      "C071",
+      "C072",
+      "C075",
+      "C076",
+      "C077",
+      "C078",
+      "C081",
+      "C083",
+      "C085",
+      "C088",
+      "C089",
+      "C090",
+      "C091",
+      "C093",
+      "C095",
+      "C096",
+      "C098",
+      "C099",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C114",
+      "C115",
+      "C116",
+      "C117",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C125",
+      "C126",
+      "C127",
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C134",
+      "C135",
+      "C136",
+      "C139",
+      "C140",
+      "C141",
+      "C142",
+      "C143",
+      "C144",
+      "C145",
+      "C146",
+      "C147",
+      "C148",
+      "C151",
+      "C152",
+      "C153",
+      "C154",
+      "C155",
+      "C157",
+      "C159",
+      "C160",
+      "C161",
+      "C162",
+      "C163",
+      "C164",
+      "C165",
+      "C166",
+      "C167",
+      "C168",
+      "C169",
+      "C170",
+      "C171",
+      "C174",
+      "C175",
+      "C177",
+      "C178",
+      "C179",
+      "C180",
+      "C181",
+      "C183",
+      "C184",
+      "C185",
+      "C194",
+      "C195",
+      "C196",
+      "C197",
+      "C198",
+      "C199",
+      "C200",
+      "C201"
+    ],
+    "issues": [],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  }
+}
