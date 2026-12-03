@@ -40,3 +40,7 @@ Read [risk and coverage](RISK_COVERAGE.md), [monitor design](MONITOR_DESIGN.md),
 ## Worked assurance dossier
 
 The [administrative follow-up preparation example](case-example/README.md) separates proposed controls from demonstrated evidence, documents comparator alternatives, specifies hazards and outcome denominators, and leaves every decision gate blocked. It does not represent an approved service or actual clinical validation.
+
+## Evidence-grounded oversight evaluation — 3 December 2026
+
+The [oversight-failure research pilot](../../research/evidence-pilots/oversight-failure/README.md) rechecks E008–E010 and supplies a prospective evaluation design for individual review, independent assessment, system monitoring and actual fallback. It distinguishes detection from correction, introduced errors and actual harm; deliberate stress tests do not estimate clinical incidence. No local threshold or release is authorized.
