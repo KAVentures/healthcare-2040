@@ -35,3 +35,7 @@ Maintain Markdown canonical manuscripts and a versioned public correction log. A
 ## Current candidate workbench
 
 The [post-PR76 workbench](../../evidence/audit/reviewer-workbench/README.md) provides five proposed claim packets, exact selected passage candidates, source-record drift and reviewer navigation. Its [reviewer guide](../../evidence/audit/reviewer-workbench/REVIEWER_GUIDE.md) and blank record support actual independent assessment, not automated approval. No reviewers have been appointed; scope and full primary-source appraisal remain incomplete.
+
+## Claim integration supplement
+
+Use the [current integration supplement](../../evidence/audit/claim-integration/README.md) alongside the historical workbench. It adds 26 unappraised registered observations, four previously unmatched claim pointers, and source-routing and report-family notes. Current canonical assignments supersede the historical queue for new work; the historical freeze remains available. Reviewers must verify the exact current candidate and primary material, not infer approval from a structural link.
