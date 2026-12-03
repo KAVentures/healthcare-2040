@@ -52,6 +52,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Multisource patient safety surveillance](research/evidence-pilots/multisource-safety-surveillance/README.md) · [Prospective protocol](research/evidence-pilots/multisource-safety-surveillance/PROTOCOL.md)
 
+[Clinical AI lifecycle assurance](research/evidence-pilots/lifecycle-assurance/README.md) · [Prospective protocol](research/evidence-pilots/lifecycle-assurance/PROTOCOL.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)
