@@ -1,0 +1,51 @@
+{
+  "contexts": 65536,
+  "comparisons": 262144,
+  "checks": 1835008,
+  "stats": {
+    "unchanged": {
+      "rows": 65536,
+      "positiveNet": 0,
+      "redeployment": 0,
+      "omissionLe1pct": 65536,
+      "upperLe1pct": 16384,
+      "positiveAndUpper": 0,
+      "minNet": 0,
+      "maxNet": 0,
+      "maxOmission": 0
+    },
+    "narrow-review": {
+      "rows": 65536,
+      "positiveNet": 14144,
+      "redeployment": 10608,
+      "omissionLe1pct": 57344,
+      "upperLe1pct": 0,
+      "positiveAndUpper": 0,
+      "minNet": -1957.3999999999996,
+      "maxNet": 1243.8,
+      "maxOmission": 0.036
+    },
+    "broad-review": {
+      "rows": 65536,
+      "positiveNet": 6144,
+      "redeployment": 4608,
+      "omissionLe1pct": 48128,
+      "upperLe1pct": 0,
+      "positiveAndUpper": 0,
+      "minNet": -6652.099999999999,
+      "maxNet": 1963.08,
+      "maxOmission": 0.10079999999999999
+    },
+    "high-coverage": {
+      "rows": 65536,
+      "positiveNet": 2432,
+      "redeployment": 1824,
+      "omissionLe1pct": 45056,
+      "upperLe1pct": 0,
+      "positiveAndUpper": 0,
+      "minNet": -13432,
+      "maxNet": 633.6,
+      "maxOmission": 0.144
+    }
+  }
+}

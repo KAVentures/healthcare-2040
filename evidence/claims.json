@@ -3859,6 +3859,87 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "No survival benefit demonstrated; crude proportions differ from adjusted hazard ratio; full appraisal pending."
+    },
+    {
+      "id": "C240",
+      "type": "observation",
+      "text": "Accountable justification and peer comparison were associated with adjusted differences versus control of −7.0 percentage points (95% CI −9.1 to −2.9) and −5.2 points (−6.9 to −1.6), respectively.",
+      "sources": [
+        "E537"
+      ],
+      "locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary abstract Results",
+      "setting": "47 US primary care practices",
+      "comparator": "Behavioral interventions plus education vs education",
+      "outcome": "Inappropriate antibiotic prescription at selected adult respiratory visits",
+      "design": "cluster randomized factorial trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Process outcome; control decline, exclusions and no direct AI comparison."
+    },
+    {
+      "id": "C241",
+      "type": "observation",
+      "text": "After withdrawal, adjusted relative changes versus control were +6.5 percentage points (95% CI 4.2–8.8) for accountable justification and +3.9 (1.1–6.7) for peer comparison.",
+      "sources": [
+        "E538"
+      ],
+      "locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary PMC Results",
+      "setting": "7,489 postintervention visits; follow-up of E537",
+      "comparator": "Post-withdrawal trajectory versus control",
+      "outcome": "Inappropriate prescribing",
+      "design": "prespecified postintervention follow-up",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Five clinicians excluded; not an independent trial."
+    },
+    {
+      "id": "C242",
+      "type": "observation",
+      "text": "The published abstract reports an adjusted reduction of 8.7 PSA tests per 100 patients (95% CI 7.1–10.2 reduction) and an increase of 0.47 per 100 (95% CI 0.04–1.20) in HbA1c above 9% among previously overtreated patients.",
+      "sources": [
+        "E539",
+        "E540"
+      ],
+      "locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary abstract Results",
+      "setting": "60 clinics in one US health system",
+      "comparator": "Behavioral CDS and education versus education",
+      "outcome": "Utilization and glycemic balancing outcomes",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Linked correction E540 requires reconciliation; provisional abstract extraction."
+    },
+    {
+      "id": "C243",
+      "type": "observation",
+      "text": "The combined low-value care outcome occurred in 7,627/37,116 control and 7,416/46,381 intervention patient-months (adjusted OR 0.79, 95% CI 0.65–0.97); no significant individual-condition contrasts.",
+      "sources": [
+        "E541"
+      ],
+      "locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary abstract Results",
+      "setting": "Eight clinics; 8,030 older adults",
+      "comparator": "Commitment and education package vs control period",
+      "outcome": "Patient-month with targeted low-value service",
+      "design": "stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Repeated observations; composite not component-specific."
+    },
+    {
+      "id": "C244",
+      "type": "observation",
+      "text": "The 20-trial pooled OR for provider education plus audit and feedback vs no intervention was 0.73 (95% CI 0.63–0.84), prediction interval 0.41–1.30, I² 86%.",
+      "sources": [
+        "E542"
+      ],
+      "locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; publisher Results, education with audit and feedback",
+      "setting": "Primary care systematic review",
+      "comparator": "Education and audit/feedback vs no intervention",
+      "outcome": "Targeted low-value care",
+      "design": "systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review-rated moderate certainty; heterogeneity and prediction interval limit transfer; not an AI effect."
     }
   ]
 }

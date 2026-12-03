@@ -444,6 +444,10 @@ The goal is to make sure people actually receive appropriate care, not just anot
 
 A new AI-supported service might start in clinics at different times. That can be a useful comparison when the order is randomized and changes in care over time are considered (C235).[^hc-e532] Benefits may take time to emerge, so one immediate average can be misleading (C237).[^hc-e534] In a large non-AI emergency-surgery improvement trial, researchers did not show a survival benefit from the programme (C239).[^hc-e536] Our proposal is to count everyone eligible, including people who cannot use digital services, ask whether care actually happened and keep a staffed ordinary-care option. [How the research would work](../../research/evidence-pilots/phased-rollout/README.md).
 
+## Less unnecessary care, not less care when you need it
+
+A future service should help patients avoid unnecessary steps while keeping beneficial care accessible. A non-AI study found less targeted low-value care across several conditions together, but did not show a clear effect for each separately.[^hc-e541] Another reported a possible downside in a diabetes measure; a published correction still needs review.[^hc-e539][^hc-e540] Proposed safeguards include explanations, human review and a way to restore care if a decision was wrong. [Research programme](../../research/evidence-pilots/deimplementation/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -593,3 +597,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e534]: Kenny A, Voldal EC, Xia F, Heagerty PJ, Hughes JP. Analysis of stepped wedge cluster randomized trials in the presence of a time-varying treatment effect. Stat Med. 2022;41(22):4311–4339. https://doi.org/10.1002/sim.9511 [Source record E534](../../evidence/SOURCES.md#e534).
 
 [^hc-e536]: Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2 [Source record E536](../../evidence/SOURCES.md#e536).
+
+[^hc-e539]: Persell SD, Petito LC, Lee JY et al. Reducing Care Overuse in Older Patients Using Professional Norms and Accountability: A Cluster Randomized Controlled Trial. Ann Intern Med. 2024;177:324–334. https://doi.org/10.7326/M23-2183 [Source record E539](../../evidence/SOURCES.md#e539).
+
+[^hc-e540]: Correction: Reducing Care Overuse in Older Patients Using Professional Norms and Accountability. Ann Intern Med. 2024;177:692. https://doi.org/10.7326/L24-0117 [Source record E540](../../evidence/SOURCES.md#e540).
+
+[^hc-e541]: Kullgren JT, Kim HM, Slowey M et al. Using Behavioral Economics to Reduce Low-Value Care Among Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2024;184:281–290. https://doi.org/10.1001/jamainternmed.2023.7703 [Source record E541](../../evidence/SOURCES.md#e541).
