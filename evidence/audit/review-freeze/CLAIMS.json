@@ -1,0 +1,4125 @@
+{
+  "schema": "hc2040-review-freeze/0.1",
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "notice": "Historical version-pinned claim wording and assignments; no reviewers appointed or independent appraisal asserted.",
+  "inputs": [
+    {
+      "path": "evidence/SOURCES.md",
+      "blob": "d37db30d32f6848a8311c95ba9ca84611e883b3b"
+    },
+    {
+      "path": "evidence/claims.json",
+      "blob": "ba80f2d576eff44deba625d646c9dcb9b18715ff"
+    },
+    {
+      "path": "evidence/audit/REVIEW_ASSIGNMENTS.json",
+      "blob": "2ed1f8d33b76e25f6e8612d34fe41d5a89781b77"
+    },
+    {
+      "path": "evidence/living/recommendations.json",
+      "blob": "f183747e687dbe2c031a52076cb48edde09d23ed"
+    },
+    {
+      "path": "blueprint/editorial/chapter-registry.json",
+      "blob": "e9f65334d5551d04ddd6ec892ad3245b878e1ce2"
+    },
+    {
+      "path": "evidence/audit/SOURCE_ALIASES.json",
+      "blob": "fe8dea02287c1c479b147870e7351241679f6f1f"
+    },
+    {
+      "path": "evidence/audit/review-intake.mjs",
+      "blob": "f685f1197ba91e2afcace2e3efcf1348e555fded"
+    }
+  ],
+  "packages": [
+    {
+      "id": "A",
+      "title": "Clinical capability, diagnosis and verification",
+      "owners": "Independent clinical specialists, diagnostic methods and clinical trial statisticians",
+      "deliverable": "Verify actual endpoints and comparators, assess risk of bias, benchmark contamination, clinical severity, source access, population applicability, confidence intervals, and distinguish retrospective/simulated evaluations from prospective care.",
+      "claimCount": 41,
+      "firstPassCount": 17
+    },
+    {
+      "id": "B",
+      "title": "Pathway outcomes, prevention and access",
+      "owners": "Clinical service, public health, patient and trial methods reviewers",
+      "deliverable": "Verify eligible denominators, intervention uptake, missingness, meaningful endpoints, actual referral/response, alternatives, adverse outcomes and equity. Do not equate screening completion or detection with long-term health improvement.",
+      "claimCount": 53,
+      "firstPassCount": 14
+    },
+    {
+      "id": "C",
+      "title": "Economics, workforce and operations",
+      "owners": "Health economists, operations researchers, service managers and workforce representatives",
+      "deliverable": "Distinguish time, capacity, cash and outcomes; assess costs, confounding, review overlap, denominator and price year, real staffing and receiving resources. Independently run and inspect associated mathematical and simulation work.",
+      "claimCount": 44,
+      "firstPassCount": 4
+    },
+    {
+      "id": "D",
+      "title": "Institutions, jurisdiction and infrastructure",
+      "owners": "Local health-system experts, legal/regulatory experts and informatics reviewers",
+      "deliverable": "Verify dates, exact scope, primary legal sources where applicable, policy versus enacted obligations, local responsibilities, procurement and institutional feasibility. Do not treat readiness surveys as clinical outcomes.",
+      "claimCount": 37,
+      "firstPassCount": 3
+    },
+    {
+      "id": "E",
+      "title": "Learning, programme and publication accountability",
+      "owners": "Independent methods, editorial, research-access and service governance reviewers",
+      "deliverable": "Verify methodological and execution claims, trial-access metrics, audit and feedback, publication context and actual accountability. Confirm every assertion affected by editorial or version changes.",
+      "claimCount": 26,
+      "firstPassCount": 4
+    }
+  ],
+  "claims": [
+    {
+      "claim": "C001",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A comparative 2026 study reported general-purpose frontier LLM advantages over two specialized clinical AI tools on selected medical benchmarks and clinician-rated queries.",
+      "sources": [
+        "E001"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter. Published methodological correspondence E214 and reply E215 raise benchmark contamination and evaluator-affinity concerns; rechecked indexed records only. The authors maintain their conclusion for the real-query evaluation under their study conditions. No procurement-wide superiority or clinical outcome inference.",
+      "type": "observation",
+      "design": "benchmark",
+      "setting": "Medical benchmark and de-identified clinician queries",
+      "comparator": "Two specialized tools",
+      "outcome": "Benchmark and clinician-rated performance",
+      "locator": "Abstract and study design",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C002",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized study involving 70 clinicians evaluated alternative clinician–AI diagnostic reasoning workflows.",
+      "sources": [
+        "E002"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Task-level performance cannot establish safety or effectiveness of autonomous clinical care.",
+      "type": "observation",
+      "design": "randomized task study",
+      "setting": "Diagnostic reasoning tasks",
+      "comparator": "Alternative collaborative workflows and conventional resources",
+      "outcome": "Task diagnostic performance",
+      "locator": "Abstract",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C003",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A multisite longitudinal cohort study found associations between AI scribe adoption, lower documentation/EHR time and a modest increase in visits.",
+      "sources": [
+        "E003"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Confounding, local implementation and downstream capacity; no causal system-wide guarantee.",
+      "type": "observation",
+      "design": "observational",
+      "setting": "Five academic medical centers",
+      "comparator": "Adoption-related comparison",
+      "outcome": "EHR time, documentation time and visit quantity",
+      "locator": "Abstract, findings",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C004",
+      "package": "E",
+      "priority": "standard",
+      "wording": "Deploy interventions in readiness-based phases, increasing task-level autonomy only after appropriate local gates.",
+      "sources": [
+        "E004",
+        "E005"
+      ],
+      "status": "discovery",
+      "certainty": "not assessed",
+      "limitations": "Requires local evidence and independent review.",
+      "type": "proposal",
+      "design": "proposed framework",
+      "setting": "Local health system",
+      "comparator": "Calendar-based or product-based rollout",
+      "outcome": "Access, quality, safety, cost, equity",
+      "locator": "Project synthesis; policy context only",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C005",
+      "package": "C",
+      "priority": "standard",
+      "wording": "In a five-center observational analysis of 8,581 ambulatory clinicians, AI scribe adoption was associated with 16.0 fewer minutes of documentation per eight scheduled patient hours (95% CI 13.7–18.3) and 0.49 additional weekly visits (95% CI 0.17–0.81).",
+      "sources": [
+        "E003"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate.",
+      "type": "observation",
+      "design": "observational",
+      "setting": "US ambulatory academic care",
+      "comparator": "Adoption-related difference-in-differences comparison",
+      "outcome": "Documentation time, weekly visits",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C006",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "A pragmatic cluster-randomized primary-care trial in Kenya reported adjusted odds ratio for treatment failure 0.77 (95% CI 0.55–1.08; p=0.13) for LLM-assisted care versus control.",
+      "sources": [
+        "E006"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending. 30 November 2026 abstract recheck: 9,691 enrolled, 103 clinical-officer clusters, and 9,347 in reported primary endpoint denominators; the abstract does not explain every excluded observation. Check the full participant flow, estimand and clustering before independent appraisal. No significant primary outcome improvement.",
+      "type": "observation",
+      "design": "cluster-randomized trial",
+      "setting": "16 Kenyan primary care facilities",
+      "comparator": "Usual clinical officer-led care",
+      "outcome": "14-day treatment failure",
+      "locator": "PubMed abstract, figures and competing-interest statement, rechecked 2026-11-30 (PMID 42362867)",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C007",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The Swedish MASAI trial reported noninferior interval cancer rates for AI-supported mammography versus standard double reading, with ratio 0.88 (95% CI 0.65–1.18) and prespecified 20% margin.",
+      "sources": [
+        "E026"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific workflow and population; no claim of autonomous LLM safety or mortality benefit. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "type": "observation",
+      "design": "randomized noninferiority trial",
+      "setting": "Swedish population-based mammography screening",
+      "comparator": "Standard double reading without AI",
+      "outcome": "Interval cancer rate",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C008",
+      "package": "A",
+      "priority": "standard",
+      "wording": "MedVAL reported mean F1 increasing from 66% to 83% across ten language models after evaluator distillation on its medical-text validation benchmark.",
+      "sources": [
+        "E028"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Early-access manuscript; independent replication, clinical integration, rare-error detection, and transfer to new tasks are not established.",
+      "type": "observation",
+      "design": "benchmark",
+      "setting": "840 physician-annotated outputs across six clinical text use cases",
+      "comparator": "Baseline evaluators",
+      "outcome": "Risk-aware text validation F1",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C009",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A 2026 frontier-model multimodal robustness study reported sensitivity to input perturbations and shortcut behavior on medical benchmarks.",
+      "sources": [
+        "E027"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Full text restricted; no prospective outcomes and no assumption findings generalize to every model or task.",
+      "type": "observation",
+      "design": "benchmark stress test",
+      "setting": "Medical multimodal benchmark tasks",
+      "comparator": "Perturbed versus baseline inputs",
+      "outcome": "Robustness and reasoning",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C010",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2024 umbrella review of ED patient flow included 39 research syntheses, identified heterogeneous interventions, and noted a relative concentration of studies within the ED rather than pre- and post-ED pathways.",
+      "sources": [
+        "E016"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Mixed designs and outcomes; overlap and formal appraisal pending.",
+      "type": "observation",
+      "design": "umbrella review",
+      "setting": "International emergency care literature",
+      "comparator": "Varied interventions",
+      "outcome": "Patient flow and quadruple aim",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C011",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 systematic review of boarding included 21 US-based studies and identified associations between prolonged boarding and worse patient and staff outcomes.",
+      "sources": [
+        "E034"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Associations, heterogeneous populations and definitions; causal effects uncertain.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "US emergency care 2014–2024",
+      "comparator": "Varying boarding exposure",
+      "outcome": "Patient and staff safety",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C012",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A stepped-wedge randomized trial of 66 ambulatory practitioners reported a 0.44-point decrease in work exhaustion/interpersonal disengagement (95% CI 0.25–0.62 decrease) and 0.36 fewer hours per day spent on notes (95% CI 0.17–0.55 fewer hours) with ambient AI.",
+      "sources": [
+        "E037"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not all wellbeing outcomes improved; work-outside-work result sensitive to extreme observations; not throughput or clinical outcome evidence.",
+      "type": "observation",
+      "design": "randomized stepped-wedge trial",
+      "setting": "Ambulatory clinics in two US states",
+      "comparator": "Usual documentation",
+      "outcome": "Work exhaustion, note time",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C013",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A randomized clinical reasoning case study of 50 physicians found no statistically significant improvement from providing LLM access compared with conventional resources, while the LLM alone performed better than the physician groups.",
+      "sources": [
+        "E038"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not real-world diagnosis or clinical outcome evidence; specific model, cases and workflow.",
+      "type": "observation",
+      "design": "randomized task trial",
+      "setting": "Controlled clinical reasoning cases",
+      "comparator": "Conventional resources vs LLM assistance",
+      "outcome": "Diagnostic reasoning rubric",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C014",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized vignette study of 44 AI-literacy-trained physicians reported an adjusted 14.0-percentage-point reduction in composite diagnostic reasoning accuracy (95% CI 9.1–18.9 points lower) after exposure to deliberately erroneous LLM suggestions versus correct suggestions.",
+      "sources": [
+        "E039"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Deliberately introduced errors are not an estimate of natural AI error rates; limited sample and setting.",
+      "type": "observation",
+      "design": "randomized task trial",
+      "setting": "Physicians in Pakistan, controlled vignettes",
+      "comparator": "Correct versus partly deliberately erroneous AI suggestions",
+      "outcome": "Composite diagnostic reasoning accuracy",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C015",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The Commission describes EHDS first priority data category exchange in March 2029 and second category exchange in March 2031.",
+      "sources": [
+        "E047"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Official implementation timeline; verify legal scope and amendments.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "EU",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C016",
+      "package": "D",
+      "priority": "standard",
+      "wording": "E-hälsomyndigheten describes national infrastructure development including a patient-data index and national care brokerage support.",
+      "sources": [
+        "E049",
+        "E050"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Assignment descriptions, not evidence of full deployment or effectiveness.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "Sweden",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C017",
+      "package": "D",
+      "priority": "standard",
+      "wording": "NHS England announced technology modernization priorities including AI-assisted navigation and notetaking, supported by a broad three-year £10bn technology allocation.",
+      "sources": [
+        "E052"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Programme statement; not AI-only funding or realized savings.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "England",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C018",
+      "package": "D",
+      "priority": "standard",
+      "wording": "CMS-0057-F establishes defined interoperability and prior authorization requirements for specified impacted payers.",
+      "sources": [
+        "E054",
+        "E076"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Scope-specific rule; check exact timing and applicability.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "United States",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C019",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Germany's ministry describes ePA for all and opt-out participation.",
+      "sources": [
+        "E056"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Official information, not evidence of clinical effectiveness.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "Germany",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C020",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Singapore's MOH describes HIA contribution obligations for specified licensed providers and pharmacies.",
+      "sources": [
+        "E057"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Check commencement and transition details.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C021",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Japan's Healthcare DX dashboard tracks electronic records, prescriptions, eligibility and information sharing measures.",
+      "sources": [
+        "E059"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Dashboard update 30 September 2026; no inference of outcome benefit.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "Japan",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C022",
+      "package": "D",
+      "priority": "standard",
+      "wording": "India's Ministry of Health reports launching SAHI and BODH on 17 February 2026.",
+      "sources": [
+        "E060"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Launch announcement, not evidence of local clinical reliability.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "India",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C023",
+      "package": "D",
+      "priority": "standard",
+      "wording": "WHO DIIG provides a process for needs-based, costed digital-health implementation planning.",
+      "sources": [
+        "E062"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Guidance, not intervention efficacy evidence.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Policy or infrastructure context",
+      "locator": "Official indexed source summary; see review 04",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C024",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A prospective pivotal diabetic-retinopathy detection study enrolled 900 subjects and reported sensitivity 87.2% (95% CI 81.8–91.2), specificity 90.7% (95% CI 88.3–92.7), imageability 96.1% (95% CI 94.6–97.3).",
+      "sources": [
+        "E087"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Manufacturer-linked authors; no generalized autonomy or patient outcome claim.",
+      "type": "observation",
+      "design": "prospective diagnostic accuracy study",
+      "setting": "Primary-care offices, defined diabetic retinal screening",
+      "comparator": "Reference center grading",
+      "outcome": "Task diagnostic accuracy",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C025",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized clinical reasoning study in a lower-middle-income setting reported 58 completing physicians, adjusted score difference 27.5 percentage points (95% CI 22.8–32.2) with GPT-4o access versus conventional resources.",
+      "sources": [
+        "E089"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; not routine patient outcomes or transportable effect.",
+      "type": "observation",
+      "design": "randomized task trial",
+      "setting": "Controlled physician reasoning tasks",
+      "comparator": "Conventional resources",
+      "outcome": "Diagnostic reasoning score",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C026",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized simulated management-reasoning trial of 92 physicians reported a 6.5-point mean improvement (95% CI 2.7–10.2) with GPT-4 assistance.",
+      "sources": [
+        "E090"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; workflow and model specific; not clinical outcomes.",
+      "type": "observation",
+      "design": "randomized task trial",
+      "setting": "Clinical vignettes",
+      "comparator": "Conventional resources",
+      "outcome": "Management reasoning score",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C027",
+      "package": "A",
+      "priority": "standard",
+      "wording": "BRIDGE describes 87 multilingual clinical-text tasks from 59 data sources across nine languages.",
+      "sources": [
+        "E092"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Does not establish representative prospective performance or outcomes.",
+      "type": "observation",
+      "design": "benchmark",
+      "setting": "Clinical text benchmark",
+      "comparator": "Not applicable",
+      "outcome": "Benchmark scope",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C028",
+      "package": "D",
+      "priority": "standard",
+      "wording": "FDA published final guidance in August 2025 concerning predetermined change control plans for AI-enabled device software functions.",
+      "sources": [
+        "E099"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Scope-specific; not permission for arbitrary upgrades or use outside applicable rules.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "US medical-device framework",
+      "comparator": "Not applicable",
+      "outcome": "Regulatory guidance",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C029",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "In the ACCESS randomized trial, 81 youth were assigned to point-of-care autonomous diabetic eye examination and 83 to conventional referral/education; reported examination completion was 100% (95% CI 95.5–100) versus 22% (95% CI 14.2–32.4).",
+      "sources": [
+        "E107"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Trial-specific access outcome; no long-term visual outcome or universal regulatory indication inferred. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "type": "observation",
+      "design": "randomized trial",
+      "setting": "Academic pediatric diabetes center",
+      "comparator": "Referral and education",
+      "outcome": "Exam completion",
+      "locator": "Indexed primary abstract; review 06",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C030",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A meta-analysis of 38 randomized trials reported adenoma detection rate ratio 1.19 (95% CI 1.14–1.25) for AI-assisted versus conventional colonoscopy.",
+      "sources": [
+        "E110"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Intermediate endpoint; full bias and heterogeneity assessment pending; no mortality benefit inferred. Newer synthesis E292/C116–C117 distinguishes advanced and non-neoplastic outcomes; do not infer advanced-lesion or mortality benefit from overall detection.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Colonoscopy trial populations",
+      "comparator": "Conventional colonoscopy",
+      "outcome": "Adenoma detection",
+      "locator": "Indexed primary abstract; review 06",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C031",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A controlled patient-portal message evaluation reported participants missed an average 2.67 of four deliberately erroneous AI drafts.",
+      "sources": [
+        "E114"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an estimate of naturally occurring error prevalence or prospective patient outcomes.",
+      "type": "observation",
+      "design": "simulation",
+      "setting": "Controlled clinical message evaluation",
+      "comparator": "Draft review",
+      "outcome": "Detection of seeded errors",
+      "locator": "Indexed primary abstract; review 06",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C032",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The PRACTICE randomized noninferiority trial reported an adenoma detection difference of -1.8 percentage points (95% CI -8.9 to 4.9) for its defined AI-assisted optical-diagnosis strategy versus resect-all, with a prespecified 10-point margin.",
+      "sources": [
+        "E112"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not long-term oncological safety, universal indication or evidence of other devices.",
+      "type": "observation",
+      "design": "randomized noninferiority trial",
+      "setting": "Specified colonoscopy workflow in four Italian centers",
+      "comparator": "Resect-all strategy",
+      "outcome": "Adenoma detection",
+      "locator": "Indexed primary abstract; review 06",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C033",
+      "package": "C",
+      "priority": "standard",
+      "wording": "OECD's 2025 public-source health spending base projection reaches 8.4% of GDP in 2045, 1.5 percentage points higher; the model assumes up to 10% relative health-sector productivity improvement by 2045.",
+      "sources": [
+        "E118"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Projection, not observed expenditure or causal AI effect.",
+      "type": "projection",
+      "design": "official projection",
+      "setting": "OECD country averages",
+      "comparator": "Scenario assumptions",
+      "outcome": "Public-source spending share",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C034",
+      "package": "C",
+      "priority": "standard",
+      "wording": "OECD's 2024 fiscal sustainability report projected public-source health spending at 8.6% of GDP in 2040 in its base scenario (Table 3.2).",
+      "sources": [
+        "E119"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different baseline, horizon and assumptions from E118; not total health spending.",
+      "type": "projection",
+      "design": "official projection",
+      "setting": "OECD average",
+      "comparator": "Model alternatives",
+      "outcome": "Public-source spending share",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C035",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The 2026 OECD/European Commission executive summary reports EU health expenditure at 10.2% of GDP in 2024.",
+      "sources": [
+        "E120"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Aggregate, not a country estimate or public-source expenditure projection.",
+      "type": "observation",
+      "design": "official statistics",
+      "setting": "European Union",
+      "comparator": "Not applicable",
+      "outcome": "Total health expenditure",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C036",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The 2026 OECD/European Commission report estimates a shortage of nearly 1.2 million doctors, nurses and midwives in the EU in 2024.",
+      "sources": [
+        "E120"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Method-dependent, not a vacancy count or an estimate of AI replacement.",
+      "type": "observation",
+      "design": "official estimate",
+      "setting": "European Union",
+      "comparator": "Not applicable",
+      "outcome": "Estimated workforce shortage",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C037",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2016 direct observation study of 57 US ambulatory physicians and 430 hours reported 27.0% office-day time in direct clinical face time and 49.2% in EHR/desk work.",
+      "sources": [
+        "E123"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-selected practices, old data; desk work is not necessarily unnecessary or automatable.",
+      "type": "observation",
+      "design": "observational time-and-motion study",
+      "setting": "Four US ambulatory specialties",
+      "comparator": "Descriptive",
+      "outcome": "Observed time allocation",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C038",
+      "package": "B",
+      "priority": "standard",
+      "wording": "OECD reported self-reported unmet medical needs due to cost, distance or waiting in 3.4% of the population across 28 comparable countries in 2024.",
+      "sources": [
+        "E125"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Survey measure, not provider backlog or individual wait duration.",
+      "type": "observation",
+      "design": "official statistics",
+      "setting": "28 OECD countries with comparable data",
+      "comparator": "Not applicable",
+      "outcome": "Self-reported unmet need",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C039",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 systematic synthesis of learning health system guidance identified six infrastructure pillars and ten improvement steps across knowledge-to-practice, practice-to-data and data-to-knowledge phases.",
+      "sources": [
+        "E128",
+        "E140"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same study represented by two source records; not a causal effect estimate.",
+      "type": "observation",
+      "design": "systematic review of guidance",
+      "setting": "Implementation-focused learning health systems",
+      "comparator": "Not applicable",
+      "outcome": "Consolidated guidance",
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C040",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A digital health transformation review published online October 6, 2026 included 46 reports; the primary empirical synthesis reported sparse evidence on population health, cost, safety and equity.",
+      "sources": [
+        "E135"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous qualitative/observational evidence; issue date January 2027; no pooled causal estimate.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Global digital health literature",
+      "comparator": "Not applicable",
+      "outcome": "Evidence distribution and implementation conditions",
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C041",
+      "package": "C",
+      "priority": "standard",
+      "wording": "NHMRC living evidence guidance recommends a prioritized, iterative surveillance and update approach, with search frequency depending on topic priority, activity and resources.",
+      "sources": [
+        "E134"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical efficacy evidence or a universal mandatory schedule.",
+      "type": "observation",
+      "design": "official methods guidance",
+      "setting": "Guideline development",
+      "comparator": "Not applicable",
+      "outcome": "Methodological guidance",
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C042",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The task-based framework of Acemoglu and Restrepo distinguishes automation of tasks from creation of new tasks and other effects on labor demand.",
+      "sources": [
+        "E141",
+        "E142"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No clinical or physician employment estimate.",
+      "type": "observation",
+      "design": "economic theory",
+      "setting": "General economic theory",
+      "comparator": "Not applicable",
+      "outcome": "Mechanisms of task allocation",
+      "locator": "Indexed publisher/primary record; review 09",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C043",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A systematic review of Theory of Constraints applications in healthcare predates contemporary generative AI.",
+      "sources": [
+        "E143"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No quantitative causal synthesis extracted; full appraisal pending.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Healthcare operations literature",
+      "comparator": "Varied interventions",
+      "outcome": "Constraint-based improvement",
+      "locator": "Indexed publisher/primary record; review 09",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C044",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2025 study of 5,172 customer-support agents reported a 15% average increase in issues resolved per hour with access to generative AI assistance.",
+      "sources": [
+        "E150"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Nonclinical setting; heterogeneous effects; cannot transport numerical estimate to patient care.",
+      "type": "observation",
+      "design": "field study",
+      "setting": "Customer support",
+      "comparator": "No AI assistance under staggered introduction",
+      "outcome": "Issues resolved per hour",
+      "locator": "Indexed publisher/primary record; review 09",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C045",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A scoping review identifies methods incorporating implementation considerations into health economic evaluation, including value-of-information and value-of-implementation approaches.",
+      "sources": [
+        "E147"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No empirical estimate of AI value or appropriate delay.",
+      "type": "observation",
+      "design": "scoping review",
+      "setting": "Health technology evaluation literature",
+      "comparator": "Not applicable",
+      "outcome": "Methods",
+      "locator": "Indexed publisher/primary record; review 09",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C046",
+      "package": "B",
+      "priority": "standard",
+      "wording": "WHO's summary of the 2025 UHC monitoring report estimates that 4.6 billion people lacked essential health service coverage in 2023.",
+      "sources": [
+        "E121",
+        "E155"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same underlying report; revised indicator; not a count of potential AI beneficiaries.",
+      "type": "observation",
+      "design": "official estimate",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Service coverage estimate",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C047",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The same report estimates that 2.1 billion people experienced financial hardship due to out-of-pocket health spending in 2022.",
+      "sources": [
+        "E121",
+        "E155"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different reference year and population concept from C046; do not add them.",
+      "type": "observation",
+      "design": "official estimate",
+      "setting": "Global",
+      "comparator": "Not applicable",
+      "outcome": "Financial hardship estimate",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C048",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A study of a US population health algorithm found that a cost-prediction proxy was associated with racial disparities in assessed health need; its analysis estimated that remedying the disparity would raise the share of Black patients receiving additional help from 17.7% to 46.5%.",
+      "sources": [
+        "E156"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not randomized patient outcomes or an estimate of bias for all systems.",
+      "type": "observation",
+      "design": "observational algorithm analysis",
+      "setting": "One US population health algorithm",
+      "comparator": "Alternative risk assessment in study analysis",
+      "outcome": "Additional-help selection and illness burden",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C049",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A systematic review of observational studies of European public healthcare eHealth services reported social gradients in access and use.",
+      "sources": [
+        "E158"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; no causal AI effect or pooled estimate extracted.",
+      "type": "observation",
+      "design": "systematic review of observational studies",
+      "setting": "European public healthcare systems",
+      "comparator": "Observational comparisons",
+      "outcome": "eHealth access/use",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C050",
+      "package": "B",
+      "priority": "standard",
+      "wording": "Distributional cost-effectiveness analysis is an established framework for considering inequality in the distribution of health outcomes and opportunity costs.",
+      "sources": [
+        "E162",
+        "E163"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Requires outcome/cost data and explicit normative assumptions; not a clinical AI efficacy estimate.",
+      "type": "observation",
+      "design": "methodology",
+      "setting": "Health economic evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Methodological framework",
+      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C051",
+      "package": "E",
+      "priority": "standard",
+      "wording": "WHO's integrated people-centred services framework and WHO–UNICEF primary health care operational framework provide existing foundations for coordinated longitudinal services.",
+      "sources": [
+        "E169",
+        "E171"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical AI efficacy evidence.",
+      "type": "observation",
+      "design": "official guidance",
+      "setting": "Global health-system design",
+      "comparator": "Not applicable",
+      "outcome": "Policy framework",
+      "locator": "Official summary or indexed primary record; review 11",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C052",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A UK NHS pre/post time-series evaluation of a hospital command centre found no consistent significant measurable improvement across its patient-flow and data-quality indicators.",
+      "sources": [
+        "E173"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Limited indicators, secular changes and one setting; no universal causal conclusion.",
+      "type": "observation",
+      "design": "observational time-series study",
+      "setting": "One NHS hospital programme",
+      "comparator": "Preimplementation periods",
+      "outcome": "Flow and data quality",
+      "locator": "Official summary or indexed primary record; review 11",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C053",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The 2024 Cochrane admission avoidance hospital-at-home review reported six-month mortality RR 0.88 (95% CI 0.68–1.13; five trials, 1502 participants) for selected older populations.",
+      "sources": [
+        "E177"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Original review moderate certainty; not proof of equivalence or AI benefit.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Selected older patients",
+      "comparator": "Inpatient care",
+      "outcome": "Six-month mortality",
+      "locator": "Official summary or indexed primary record; review 11",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C054",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2025 systematic review reported associations between higher personal GP continuity and lower mortality, admission and ED use.",
+      "sources": [
+        "E178"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Observational associations; residual confounding possible.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Primary care populations",
+      "comparator": "Higher versus lower personal continuity",
+      "outcome": "Mortality and utilization",
+      "locator": "Official summary or indexed primary record; review 11",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C055",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 randomized crossover educational pilot reported higher immediate self-directed learning rubric performance with curriculum-aligned AI but no significant delayed retention difference in its primary analysis.",
+      "sources": [
+        "E183"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Immediate educational performance is not clinical competence; full appraisal pending.",
+      "type": "observation",
+      "design": "randomized crossover pilot",
+      "setting": "Preclinical pathology learners",
+      "comparator": "Traditional preparation",
+      "outcome": "Learning rubric and retention",
+      "locator": "Official summary or indexed primary record; review 11",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C056",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 simulated trauma education pilot found no improvement in performance from unstructured LLM use and raised possible group-reasoning disruption.",
+      "sources": [
+        "E184"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small pilot and particular instructional design; no general effect inference.",
+      "type": "observation",
+      "design": "randomized pilot",
+      "setting": "Medical student simulation",
+      "comparator": "No LLM assistance",
+      "outcome": "Simulated performance",
+      "locator": "Official summary or indexed primary record; review 11",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C057",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A 2026 paired breast screening study reported 63.6% lower reading workload and a relative cancer detection increase of 15.2% (95% CI 6.6–24.4%); recall increased 14.8% (95% CI 9.0–20.6%) and did not meet noninferiority.",
+      "sources": [
+        "E186"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed publisher record; not patient survival, universal reader substitution or total cost.",
+      "type": "observation",
+      "design": "paired noninferiority study",
+      "setting": "Specific mammography and tomosynthesis workflow",
+      "comparator": "Standard reading",
+      "outcome": "Workload, detection and recall",
+      "locator": "Indexed primary record; review 12",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C058",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A pragmatic randomized AI-ECG alert trial involved 39 physicians and 15,965 patients.",
+      "sources": [
+        "E187"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Exact endpoint effects and full appraisal pending; not autonomous treatment.",
+      "type": "observation",
+      "design": "pragmatic randomized trial",
+      "setting": "Hospital ECG alert workflow",
+      "comparator": "Usual care",
+      "outcome": "Clinical outcomes",
+      "locator": "Indexed primary record; review 12",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C059",
+      "package": "A",
+      "priority": "standard",
+      "wording": "In the 2024 gestational-age diagnostic study, 399 paired primary-window results showed mean absolute error 3.19 versus 3.03 days, difference 0.16 (95% CI −0.14 to 0.45), meeting the study equivalence margin.",
+      "sources": [
+        "E191"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific task and device; no full ultrasound equivalence or maternal/neonatal outcomes.",
+      "type": "observation",
+      "design": "prospective diagnostic accuracy study",
+      "setting": "Selected pregnancies at sites in Zambia and North Carolina, primary window 14–27 weeks",
+      "comparator": "Expert biometry",
+      "outcome": "Gestational-age estimation error",
+      "locator": "Opened JAMA Table 2",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C060",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A randomized generative mental health tool trial assigned 210 adults to four-week Therabot access or waitlist, reporting greater short-term symptom improvements in the intervention groups.",
+      "sources": [
+        "E189"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety. PubMed abstract rechecked 2026-11-30: 106 versus 104 randomized; symptom outcomes at 4 and 8 weeks, waitlist control without app access during the study. Self-rated alliance is not a randomized comparison with a human therapist. Full safety and attrition appraisal pending.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Adults meeting trial symptom or risk criteria",
+      "comparator": "Waitlist",
+      "outcome": "Symptom change",
+      "locator": "Opened PubMed abstract",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C061",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The Articulate Pro staged pathology second-read evaluation reported changes to diagnosis or grade group in 21 of 386 cases, with five changes potentially relevant to management.",
+      "sources": [
+        "E193"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Changes are not independently established clinical benefits; indexed source only.",
+      "type": "observation",
+      "design": "prospective nonrandomized study",
+      "setting": "NHS prostate biopsy reporting",
+      "comparator": "Initial unassisted intended report",
+      "outcome": "Changed decisions",
+      "locator": "Indexed primary record; review 12",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C062",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A 2026 review of adult intensive-care AI and computerized decision support randomized studies reported mostly inconsistent clinical outcome effects, with mortality reduction reported in two trials.",
+      "sources": [
+        "E199"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous AI and non-AI tools, indexed abstract only.",
+      "type": "observation",
+      "design": "systematic review of RCTs",
+      "setting": "Adult intensive care",
+      "comparator": "Varied controls",
+      "outcome": "Clinical outcomes",
+      "locator": "Indexed primary record; review 12",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C063",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A dermatology diagnostic meta-analysis reported reduced AI performance for darker skin tones and nonspecialist settings.",
+      "sources": [
+        "E196"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; full subgroup and bias extraction pending. Indexed abstract PMID 41470188 rechecked; direct full-study subgroup and bias assessment pending.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Skin-lesion diagnostic studies",
+      "comparator": "Reference diagnosis",
+      "outcome": "Diagnostic performance",
+      "locator": "Indexed primary record; review 12",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C064",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2026 randomized EHR-alert comparison reported use of its embedded pharmacist referral link in 14 of 385 alerts offering the link.",
+      "sources": [
+        "E204"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "One process measure; not clinical AI efficacy or pharmacist effect.",
+      "type": "observation",
+      "design": "randomized comparative effectiveness trial",
+      "setting": "Specified prescribing alert workflow",
+      "comparator": "Alert without link",
+      "outcome": "Referral link uptake",
+      "locator": "Indexed primary record; review 12",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C065",
+      "package": "D",
+      "priority": "standard",
+      "wording": "WHO Europe announced on 29 October 2026 that all 53 member states adopted a regional roadmap for AI in health covering 2026–2033.",
+      "sources": [
+        "E207",
+        "E208"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same roadmap; not clinical outcomes.",
+      "type": "observation",
+      "design": "official announcement",
+      "setting": "WHO European Region",
+      "comparator": "Not applicable",
+      "outcome": "Policy adoption",
+      "locator": "Opened official source; review 13",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C066",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The 2026 OECD/European Commission chapter reports that five of 24 surveyed EU/EEA countries had a dedicated health-AI strategy, seven an approach to adapting HTA, two AI-specific procurement guidance, and five an approach to health-AI regulatory sandboxes.",
+      "sources": [
+        "E206"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Survey and definitions; not measured implementation or clinical outcomes.",
+      "type": "observation",
+      "design": "official survey synthesis",
+      "setting": "24 surveyed EU/EEA countries",
+      "comparator": "Not applicable",
+      "outcome": "Reported national readiness arrangements",
+      "locator": "Opened official source; review 13",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C067",
+      "package": "D",
+      "priority": "standard",
+      "wording": "OECD reported 3.19 per 1,000 EU health-sector competition notices explicitly mentioning AI in 2025 and 3.41 per 1,000 during 1 January–15 October 2026.",
+      "sources": [
+        "E206"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not actual adoption or expenditure; explicitly named AI only; incomplete 2026 period.",
+      "type": "observation",
+      "design": "official administrative analysis",
+      "setting": "EU major procurement notices",
+      "comparator": "Descriptive",
+      "outcome": "AI visibility in competition notices",
+      "locator": "Opened official source; review 13",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C068",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The OECD/WHO TArGET Health governance discussion tool was piloted in a Ghana workshop in May 2026; the authors state the workshop did not formally validate the tool.",
+      "sources": [
+        "E210"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Pilot concerned genetic biocontrol, not healthcare AI outcomes.",
+      "type": "observation",
+      "design": "official methods resource",
+      "setting": "Facilitated emerging-technology governance workshop",
+      "comparator": "Not applicable",
+      "outcome": "Development and pilot usability feedback",
+      "locator": "Opened official source; review 13",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C069",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A published methodological correspondence questioned the breadth of conclusions from the 2026 general-purpose versus clinical AI comparison; the authors' reply acknowledged potential contamination and evaluator-affinity concerns in supplementary benchmarks while maintaining their conclusion for the real clinical query evaluation under their study conditions.",
+      "sources": [
+        "E001",
+        "E214",
+        "E215"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Neither letter is a new empirical validation; full texts and independent appraisal pending.",
+      "type": "observation",
+      "design": "published correspondence and author reply",
+      "setting": "Published debate concerning a comparative clinical AI evaluation",
+      "comparator": "Original study and methodological critique",
+      "outcome": "Interpretation and generalizability",
+      "locator": "Indexed publisher records, direct full-text retrieval blocked; rechecked 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C070",
+      "package": "C",
+      "priority": "standard",
+      "wording": "Statistics Sweden reported 2024 current health expenditure of SEK 719 billion, 11.2% of GDP; general government financed 86% and households 13%.",
+      "sources": [
+        "E216"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Rounded financing shares, nominal expenditure; not a regional budget or estimate of AI-addressable expenditure.",
+      "type": "observation",
+      "design": "official national accounts",
+      "setting": "Sweden, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Current health expenditure and financing",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C071",
+      "package": "C",
+      "priority": "standard",
+      "wording": "SCB's corrected regional accounts table reports SEK 348,711 million in 2024 regional healthcare net costs excluding medicines under the pharmaceutical benefits scheme, of which SEK 64,689 million was primary care.",
+      "sources": [
+        "E217"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Current prices, net costs and exclusion specified; do not add to or directly equate with SHA total.",
+      "type": "observation",
+      "design": "official regional accounts",
+      "setting": "Swedish regions, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Net cost by activity",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C072",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Socialstyrelsen describes amendments effective 1 July 2026 clarifying region–municipality cooperation, primary-care responsibilities and access when needed to physician and nurse medical assessment around the clock in municipal healthcare.",
+      "sources": [
+        "E218"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific legal application requires primary legislation and local review; no AI delegation authority implied.",
+      "type": "observation",
+      "design": "official legal guidance",
+      "setting": "Sweden, 2026",
+      "comparator": "Not applicable",
+      "outcome": "Official explanation of statutory amendments",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C073",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Socialstyrelsen published a 2026 report on projected primary-care staffing benchmarks through 2040 under current work patterns.",
+      "sources": [
+        "E219"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No specific staffing numbers extracted; not an AI-adjusted forecast or fixed staffing requirement.",
+      "type": "observation",
+      "design": "official projection context",
+      "setting": "Sweden, primary care",
+      "comparator": "Not applicable",
+      "outcome": "Workforce planning",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C074",
+      "package": "C",
+      "priority": "standard",
+      "wording": "SKR reported that in May 2026, 73% of patients waiting for an operation or other intervention had waited less than the 90-day guarantee limit, versus 68% one year earlier.",
+      "sources": [
+        "E220",
+        "E221"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Stock of waiting patients, not completed-episode wait probability; definition and reporting completeness require review.",
+      "type": "observation",
+      "design": "official association descriptive statistics",
+      "setting": "Swedish waiting-list snapshot",
+      "comparator": "May 2025",
+      "outcome": "Waiting-list status",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C075",
+      "package": "D",
+      "priority": "standard",
+      "wording": "England's 10 Year Health Plan prioritizes shifts from hospital to community, analogue to digital, and sickness to prevention; the 2026 neighbourhood framework further describes planned community service changes.",
+      "sources": [
+        "E222",
+        "E223"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Planned changes rather than measured effects; not UK-wide.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "England",
+      "comparator": "Not applicable",
+      "outcome": "Policy priorities",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C076",
+      "package": "D",
+      "priority": "standard",
+      "wording": "CMS released a proposed rule in April 2026 addressing interoperability and prior authorization for drugs, extending beyond the non-drug focus of the 2024 final rule.",
+      "sources": [
+        "E224"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Do not treat as enacted; check current final rule, covered payer and service, and legal requirements.",
+      "type": "observation",
+      "design": "official proposal",
+      "setting": "United States, specified proposed scope",
+      "comparator": "Existing final rule",
+      "outcome": "Proposed regulatory change",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C077",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD/European Commission 2026 executive summary reports a 25% increase in doctor numbers over 2014–2024 and an estimated shortage of nearly 1.2 million doctors, nurses and midwives in the EU in 2024.",
+      "sources": [
+        "E225"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Shortage is a modeled estimate; not a count of vacant posts or an estimate of automatable work.",
+      "type": "observation",
+      "design": "official descriptive synthesis",
+      "setting": "EU workforce, 2014–2024",
+      "comparator": "Descriptive change",
+      "outcome": "Workforce supply and estimated shortage",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C078",
+      "package": "C",
+      "priority": "standard",
+      "wording": "WHO's WISN method uses activity time standards applied to healthcare workload components to assess staffing needs.",
+      "sources": [
+        "E226"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Full manual not extracted; the project's synthetic model is not a WISN implementation.",
+      "type": "observation",
+      "design": "official methodological guidance",
+      "setting": "Health workforce planning",
+      "comparator": "Not applicable",
+      "outcome": "Method",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C079",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD 2024 long-term fiscal chapter projects public-source health expenditure reaching 8.6% of GDP in 2040 under its base policy scenario.",
+      "sources": [
+        "E229",
+        "E230"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Source chapter's assumptions and aggregation matter; not total health spending, a realized outcome or an AI forecast.",
+      "type": "observation",
+      "design": "official model-based projection",
+      "setting": "OECD country average, conditional projection",
+      "comparator": "2018 baseline",
+      "outcome": "Public-source expenditure share of GDP",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C080",
+      "package": "C",
+      "priority": "standard",
+      "wording": "ISPOR-SMDM modeling guidance distinguishes parameter uncertainty, stochastic uncertainty, heterogeneity and structural uncertainty.",
+      "sources": [
+        "E228"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No endorsement or validation of the project's models.",
+      "type": "observation",
+      "design": "expert task force report",
+      "setting": "Health decision modeling",
+      "comparator": "Not applicable",
+      "outcome": "Methodological guidance",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C081",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The 2026 LungIMPACT randomized trial did not demonstrate significant shortening of time to CT or lung cancer diagnosis using immediate AI chest X-ray prioritization.",
+      "sources": [
+        "E234"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary article; no universal conclusion about AI diagnostic assistance.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Primary-care-requested chest radiographs, UK",
+      "comparator": "Standard reporting workflow",
+      "outcome": "Time to CT and diagnosis",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C082",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2026 randomized single-centre low-dose CT study reported more Lung-RADS-positive nodules (16.9% versus 10.3%) and more follow-up CT recommendations (15.3% versus 7.4%) with AI-assisted interpretation.",
+      "sources": [
+        "E235"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; not evidence of mortality benefit or estimate of overdiagnosis.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Asymptomatic health-check participants",
+      "comparator": "Conventional interpretation",
+      "outcome": "Nodule detection and follow-up recommendations",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C083",
+      "package": "B",
+      "priority": "standard",
+      "wording": "LOOP reported AF detection of 31.8% with implantable monitoring versus 12.2% with usual care but no significant reduction in stroke or systemic arterial embolism.",
+      "sources": [
+        "E236"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Older adults with stroke risk factors",
+      "comparator": "Usual care",
+      "outcome": "AF detection and clinical events",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C084",
+      "package": "B",
+      "priority": "standard",
+      "wording": "TIM-HF2 reported mean days lost per year of 17.8 versus 24.2 with structured remote management versus usual care in its defined heart-failure population.",
+      "sources": [
+        "E237"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Full analysis set, composite endpoint; not AI-specific or general remote-monitoring effect.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Selected heart-failure patients in Germany",
+      "comparator": "Usual care",
+      "outcome": "Days lost to cardiovascular admission or death",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C085",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "In a 368-participant randomized trial, referral to an AI-led diabetes prevention programme achieved a prespecified 12-month composite outcome in 31.7%, versus 31.9% for human-led programme referral, meeting the trial's 15-percentage-point noninferiority margin.",
+      "sources": [
+        "E239"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not equivalence on diabetes incidence, mortality or all forms of coaching; margin needs independent appraisal. 30 November 2026 publisher HTML recheck: 58/183 versus 59/185 randomized participants achieved the composite; difference −0.2 percentage points, one-sided 95% lower confidence bound −8.2 percentage points. The composite also required HbA1c below 6.5% throughout follow-up. Initiation and completion are distinct from the clinical composite. Formal margin and missingness appraisal pending.",
+      "type": "observation",
+      "design": "randomized noninferiority trial",
+      "setting": "Adults with prediabetes and overweight or obesity",
+      "comparator": "Human-coach-led programme referral",
+      "outcome": "Composite lifestyle/HbA1c endpoint",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C086",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A secondary report of the same diabetes prevention trial described earlier initiation with AI-led referral, while preference responses indicated substantial interest in human coaching.",
+      "sources": [
+        "E239",
+        "E240"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not independent replication; preference and engagement are not clinical effectiveness.",
+      "type": "observation",
+      "design": "secondary analysis",
+      "setting": "Same 368-person randomized cohort",
+      "comparator": "Human-coach-led programme",
+      "outcome": "Initiation and preference",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C087",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The 2025 Cochrane audit-and-feedback review reported a mean absolute 6.2-percentage-point increase in desired professional practice (95% CI 4.1–8.2; review-rated moderate certainty).",
+      "sources": [
+        "E242"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous effects; not an AI-specific estimate or patient outcome; certainty not independently assessed here.",
+      "type": "observation",
+      "design": "systematic review of randomized trials",
+      "setting": "Healthcare professional practice",
+      "comparator": "Varied controls",
+      "outcome": "Desired practice",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C088",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The 2024 TrialGPT study reported 42.6% shorter screening time in its user study.",
+      "sources": [
+        "E243"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not evidence of enrollment, final eligibility or patient benefit.",
+      "type": "observation",
+      "design": "technical evaluation and user study",
+      "setting": "Clinical-trial matching tasks",
+      "comparator": "Unaided screening",
+      "outcome": "Screening time",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C089",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A 2026 multicentre retrospective TrialGPT 2.0 evaluation reported at least one clinician-recommended trial in the top ten for approximately 91% of 288 cases and a 55% screening-time reduction.",
+      "sources": [
+        "E245"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; not prospective recruitment or complete eligibility assessment.",
+      "type": "observation",
+      "design": "retrospective evaluation",
+      "setting": "Retrospective multicentre cases",
+      "comparator": "Study comparator",
+      "outcome": "Retrieval and screening time",
+      "locator": "Indexed primary record or opened abstract; review 17",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C090",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "The published sequential-diagnosis benchmark reports AI accuracy of 83.2% on NEJM case conference cases and 80.3% on MIMIC-IV-ED cases, versus participating generalist physicians' 36.1% and 46.8%, respectively.",
+      "sources": [
+        "E248"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Published abstract checked; full methods, reference access, selection, cost assumptions, judge validity and generalization require appraisal. No clinical outcome or autonomous-care comparison. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "type": "observation",
+      "design": "developer-led comparative benchmark",
+      "setting": "Interactive controlled diagnostic benchmarks",
+      "comparator": "Participating generalist physicians",
+      "outcome": "Diagnostic accuracy",
+      "locator": "Published PubMed abstract PMID 42912144, opened 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C091",
+      "package": "A",
+      "priority": "standard",
+      "wording": "MIRA achieved reported diagnostic accuracy of 87.8% versus 78.1% for board-certified physicians and 71.1% for a mixed physician cohort in its selected sandboxed diagnostic evaluation.",
+      "sources": [
+        "E250"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary excerpts; case sampling and comparator details pending. Not patient care.",
+      "type": "observation",
+      "design": "comparative simulation",
+      "setting": "Simulated encounters with retrospective cases",
+      "comparator": "Physician comparator groups",
+      "outcome": "Diagnostic accuracy",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C092",
+      "package": "A",
+      "priority": "standard",
+      "wording": "AMIE disease-management research evaluated three virtual visits with 100 simulated patients and randomized encounter order.",
+      "sources": [
+        "E252"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical trial of real patient outcomes; full extraction pending.",
+      "type": "observation",
+      "design": "randomized-order simulation",
+      "setting": "Simulated longitudinal consultations",
+      "comparator": "Primary care physicians",
+      "outcome": "Multivisit management evaluation",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C093",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A multimodal AMIE study evaluated 105 simulated telehealth encounters in a randomized blinded exploratory comparison.",
+      "sources": [
+        "E253"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not randomized patient trial.",
+      "type": "observation",
+      "design": "comparative simulation",
+      "setting": "Simulated consultations",
+      "comparator": "Primary care physicians",
+      "outcome": "Exploratory dialogue evaluation",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C094",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A 2026 benchmark study of OpenManus and Manus found limited gains in several medical reasoning tasks alongside increased computational demands.",
+      "sources": [
+        "E254"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Older configurations, heterogeneous tasks, no general estimate of agent improvement.",
+      "type": "observation",
+      "design": "comparative benchmark",
+      "setting": "AgentClinic, MedAgentsBench and HLE benchmark configurations",
+      "comparator": "Backbone models and alternative configurations",
+      "outcome": "Accuracy and resources",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C095",
+      "package": "E",
+      "priority": "first-pass",
+      "wording": "HealthAdminBench reports best end-to-end task success of 36.3% among tested configurations in its 135-task simulated administrative benchmark.",
+      "sources": [
+        "E260"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not actual payer decisions, clinical care or permanent capability ceiling.",
+      "type": "observation",
+      "design": "preprint benchmark",
+      "setting": "Simulated EHR, payer and fax workflows",
+      "comparator": "Alternative computer-use configurations",
+      "outcome": "End-to-end task success",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C096",
+      "package": "E",
+      "priority": "first-pass",
+      "wording": "Stanford's account of PhysicianBench reports that 62% of GPT-5.5 and 73% of Claude Opus 4.6 action-execution failures involved recording the intended action in a note without executing it in the EHR.",
+      "sources": [
+        "E258",
+        "E259"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Subset denominator; not percentage of all tasks. Primary detailed extraction outstanding.",
+      "type": "observation",
+      "design": "institutional report of benchmark",
+      "setting": "Long-horizon EHR benchmark",
+      "comparator": "Specified model configurations",
+      "outcome": "Failure subtype among action-execution failures",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C097",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The AgentClinic benchmark evaluates simulated interactive tool-using clinical agents across nine specialties and seven languages.",
+      "sources": [
+        "E255"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Simulated patient and judge behavior may influence results; no population-level clinical inference.",
+      "type": "observation",
+      "design": "benchmark methods",
+      "setting": "Simulated clinical environments",
+      "comparator": "Alternative agent models",
+      "outcome": "Benchmark scope",
+      "locator": "Indexed primary or institutional records, review 18",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C098",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A 2026 systematic review found 98 unique medical-AI economic evaluations across 91 included records; 36% clearly favored AI economically, rising to 44% among 51 evaluations classified as high quality.",
+      "sources": [
+        "E265"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Opened abstract; classification and case mix matter; no pooled savings or prediction for a new tool. 30 November 2026 PubMed abstract recheck confirms the 91-record/98-evaluation distinction and percentages. Authors used JBI dominance ranking and assessed quality using JBI and CHEERS-AI. This does not establish a pooled causal or budget impact estimate.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Included economic evaluations across varied settings",
+      "comparator": "Study-specific alternatives",
+      "outcome": "Review-classified economic preference",
+      "locator": "Opened PubMed abstract PMID 42501469",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C099",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A 2026 review of 117 medical-AI economic evaluations reported implementation costs in 28% and operational costs in 57% of included studies.",
+      "sources": [
+        "E266"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary record; no estimate of the size or direction of individual omitted costs; overlapping reviews likely. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Economic evaluations searched through April 2025",
+      "comparator": "Not applicable",
+      "outcome": "Completeness of cost reporting",
+      "locator": "Indexed primary or official record; review 19",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C100",
+      "package": "C",
+      "priority": "standard",
+      "wording": "CHEERS-AI extends economic evaluation reporting guidance for interventions using AI.",
+      "sources": [
+        "E268"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an economic-effect estimate or methodological certification.",
+      "type": "observation",
+      "design": "methods guidance",
+      "setting": "Health economic evaluation reporting",
+      "comparator": "CHEERS framework",
+      "outcome": "Reporting standards",
+      "locator": "Indexed primary or official record; review 19",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C101",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The Stanford 2025 AI Index reports that the price of inference at a GPT-3.5-equivalent MMLU score fell from $20 to $0.07 per million tokens between November 2022 and October 2024.",
+      "sources": [
+        "E269"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not equal clinical performance, equivalent agent task cost, total service cost, or future price trend.",
+      "type": "observation",
+      "design": "descriptive benchmark-price analysis",
+      "setting": "Historical general-language benchmark price comparison",
+      "comparator": "Different systems at comparable MMLU score",
+      "outcome": "Price per million tokens",
+      "locator": "Indexed primary or official record; review 19",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C102",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The Oregon randomized insurance expansion study reported increased service use, reduced financial strain and lower depression rates but no significant improvement in its measured physical health outcomes over two years.",
+      "sources": [
+        "E270"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an AI study; no general inference about contemporary access expansions or long-term effects.",
+      "type": "observation",
+      "design": "randomized insurance experiment",
+      "setting": "Low-income uninsured adults in Oregon, historical lottery",
+      "comparator": "Control",
+      "outcome": "Use, financial and health outcomes",
+      "locator": "Indexed primary or official record; review 19",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C103",
+      "package": "C",
+      "priority": "standard",
+      "wording": "WHO strategic purchasing guidance links purchasing decisions to population health needs and provider performance.",
+      "sources": [
+        "E272",
+        "E273"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Policy and institutional context determine applicability; not evidence for a specific AI payment model.",
+      "type": "observation",
+      "design": "official methods guidance",
+      "setting": "Health financing systems",
+      "comparator": "Not applicable",
+      "outcome": "Purchasing framework",
+      "locator": "Indexed primary or official record; review 19",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C104",
+      "package": "D",
+      "priority": "standard",
+      "wording": "OECD strategic foresight guidance describes backcasting from a desired future and stress-testing policies across multiple scenarios.",
+      "sources": [
+        "E274",
+        "E275",
+        "E276"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No evidence that a specific healthcare transformation will succeed.",
+      "type": "observation",
+      "design": "official methodological guidance",
+      "setting": "Public policy planning",
+      "comparator": "Not applicable",
+      "outcome": "Planning methodology",
+      "locator": "Official indexed source overview; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C105",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The World Health Assembly adopted WHO's Framework on Integrated People-Centred Health Services in May 2016.",
+      "sources": [
+        "E277",
+        "E278"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same underlying framework; implementation and effects differ locally.",
+      "type": "observation",
+      "design": "official policy",
+      "setting": "Global health policy",
+      "comparator": "Not applicable",
+      "outcome": "Policy framework adoption",
+      "locator": "Official indexed source overview; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C106",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The National Academies' 2021 Future of Nursing report considers workforce, education, technology and equity together.",
+      "sources": [
+        "E279"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an estimate of AI substitution or global staffing requirements.",
+      "type": "observation",
+      "design": "expert consensus report",
+      "setting": "US nursing and health policy",
+      "comparator": "Not applicable",
+      "outcome": "Consensus recommendations",
+      "locator": "Official indexed source overview; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C107",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In RadSaFE-200, clean clinician-written evidence increased mean accuracy from 73.5% to 94.1%, decreased high-risk errors from 12.0% to 2.6% and decreased dangerous overconfidence from 8.0% to 1.6% across the tested conditions and models.",
+      "sources": [
+        "E282"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed publisher abstract only; not routine retrieval, observed clinical harms or a longitudinal safety trend. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "type": "observation",
+      "design": "comparative benchmark",
+      "setting": "200-question radiology text benchmark",
+      "comparator": "Baseline and idealized clean evidence",
+      "outcome": "Accuracy, option-level risk and overconfidence",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C108",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "Wang et al.'s 2026 systematic review found no statistically significant pooled diagnostic/interpretation accuracy advantage for human–LLM collaboration versus human-only (two studies, random-effects RR 1.59, 95% CI 0.08–32.74).",
+      "sources": [
+        "E283"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small k, extremely imprecise and heterogeneous; not equivalence or current frontier estimate.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Studies searched through June 2025",
+      "comparator": "Human-only",
+      "outcome": "Diagnostic or interpretation accuracy",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C109",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "The same review reported a composite diagnostic/management score improvement of 4.88 percentage points (95% CI 0.65–9.12) in two studies, with a prediction interval spanning negative and positive effects.",
+      "sources": [
+        "E283"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same review as C108; endpoints not interchangeable with patient outcomes.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Two included trials",
+      "comparator": "Human-only",
+      "outcome": "Composite scores",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C110",
+      "package": "A",
+      "priority": "standard",
+      "wording": "Newman-Toker et al. estimated 795,000 annual serious misdiagnosis-related harms in the US, with a plausible range of 598,000–1,023,000.",
+      "sources": [
+        "E284"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a direct count, not contemporary local incidence, not the fraction preventable by AI.",
+      "type": "observation",
+      "design": "epidemiological modeling",
+      "setting": "US, model-based national extrapolation",
+      "comparator": "Not applicable",
+      "outcome": "Permanent morbidity or mortality associated with diagnostic error",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C111",
+      "package": "A",
+      "priority": "standard",
+      "wording": "AHRQ's 2022 emergency-department diagnostic error review estimated 5.7% of visits involved at least one diagnostic error (95% CI 4.4–7.1).",
+      "sources": [
+        "E285"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Sparse disease-agnostic evidence and heterogeneous methods; not comparable with benchmark question error rates.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "ED evidence synthesis and extrapolation",
+      "comparator": "Not applicable",
+      "outcome": "Diagnostic errors per visit",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C112",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The FDA's August 2025 final PCCP guidance describes planned device modifications, validation and implementation methodology and impact assessment, reviewed within applicable marketing submissions.",
+      "sources": [
+        "E288"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not authorization of arbitrary model changes or clinical workflows; confirm applicability.",
+      "type": "observation",
+      "design": "official guidance",
+      "setting": "US AI-enabled device submission pathways",
+      "comparator": "Not applicable",
+      "outcome": "Change control guidance",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C113",
+      "package": "A",
+      "priority": "standard",
+      "wording": "Vaccaro et al. synthesized 106 experiments with 370 effect sizes and reported that combined human–AI performance was on average worse than the better standalone alternative.",
+      "sources": [
+        "E286"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a medical-only finding or estimate of future clinical effects.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Cross-domain human–AI experiments from 2020–2023",
+      "comparator": "Best standalone participant",
+      "outcome": "Task performance",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C114",
+      "package": "D",
+      "priority": "first-pass",
+      "wording": "Among 24 surveyed EU/EEA countries, the OECD's November 2026 report describes five with a dedicated health-AI strategy, seven with a national approach to AI health technology assessment, two with AI-specific procurement guidance and five with a national approach to a health-AI regulatory sandbox.",
+      "sources": [
+        "E291"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-reported/compiled policy status, not effective implementation, clinical performance or comprehensive country ranking; draws on the same OECD survey as E004.",
+      "type": "observation",
+      "design": "official descriptive synthesis",
+      "setting": "24 EU/EEA countries in OECD survey",
+      "comparator": "Not applicable",
+      "outcome": "Reported national readiness approaches",
+      "locator": "Official HTML chapter, Box 1.4 and section 1.6.4; accessed 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C115",
+      "package": "D",
+      "priority": "first-pass",
+      "wording": "The same report describes seven of 24 surveyed EU/EEA countries with a national approach to health workforce AI competency or awareness and ten reporting partial steps.",
+      "sources": [
+        "E291"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No direct competency assessment or estimate of training effectiveness; same underlying survey as C114.",
+      "type": "observation",
+      "design": "official descriptive synthesis",
+      "setting": "24 EU/EEA countries in OECD survey",
+      "comparator": "Not applicable",
+      "outcome": "Reported national workforce preparation",
+      "locator": "Official HTML chapter, Box 1.4 and section 1.6.4; accessed 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C116",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "An October 2026 meta-analysis reported higher overall adenoma detection with computer-aided detection (63 trials; RR 1.16, 95% CI 1.12–1.20; I² 61.2%) but no clear increase in advanced adenoma detection (25 trials; RR 1.03, 95% CI 0.97–1.10).",
+      "sources": [
+        "E292"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different trial subsets, likely overlap with C030; abstract rechecked, independent full-text appraisal pending. No cancer incidence or mortality effect established.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Randomized comparisons of real-time computer-aided detection in colonoscopy",
+      "comparator": "Colonoscopy without computer-aided detection",
+      "outcome": "Overall and advanced adenoma detection",
+      "locator": "Published PubMed abstract PMID 42842165, opened 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C117",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "The same meta-analysis reported no clear difference in advanced colorectal neoplasia detection (5 trials; RR 1.02, 95% CI 0.95–1.09) and higher non-neoplastic lesion detection (9 trials; RR 1.16, 95% CI 1.03–1.31).",
+      "sources": [
+        "E292"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different outcome-specific trial sets; not proof of equivalence or measured downstream harms. Same review as C116.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Randomized comparisons of real-time computer-aided detection in colonoscopy",
+      "comparator": "Colonoscopy without computer-aided detection",
+      "outcome": "Advanced colorectal neoplasia and non-neoplastic lesion detection",
+      "locator": "Published PubMed abstract PMID 42842165, opened 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C118",
+      "package": "D",
+      "priority": "standard",
+      "wording": "OECD Health at a Glance 2025 country notes report hospital bed counts per 1,000 inhabitants of 7.7 in Germany, 12.5 in Japan and 1.9 in Sweden, compared with an OECD average of 4.2.",
+      "sources": [
+        "E071",
+        "E072",
+        "E073"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not directly comparable with available staffed acute beds, service quality, occupancy or a local marginal capacity estimate. Check exact indicator year and definitions.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "OECD country comparison; 2023 or nearest applicable year",
+      "comparator": "Not applicable",
+      "outcome": "National hospital bed density",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C119",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The German health ministry's FAQ reports Bundestag passage of emergency-care reform on 15 October 2026 and describes plans for closer ambulatory, hospital and emergency-service coordination.",
+      "sources": [
+        "E293"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Passage by Bundestag is not verification of commencement of each obligation, local implementation or clinical outcomes.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "Germany",
+      "comparator": "Not applicable",
+      "outcome": "Legislative and policy status",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C120",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The German health ministry describes statutory ambulatory physician remuneration using the EBM and morbidity-related overall remuneration negotiated between insurers and physician associations.",
+      "sources": [
+        "E294"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not the complete remuneration system, all services or an AI-specific reimbursement entitlement.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "German statutory ambulatory care",
+      "comparator": "Not applicable",
+      "outcome": "Payment mechanism",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C121",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Singapore's Healthier SG white paper describes family-doctor enrolment and an annual service fee for participating private family doctors; a later ministry statement describes a Health Plan AI beta on HealthHub from 27 July 2026 to 27 January 2027.",
+      "sources": [
+        "E295",
+        "E296"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No clinical outcome or safety effect of the beta established; verify actual current participation, eligibility, scope and payments locally.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Programme design and reported beta period",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C122",
+      "package": "D",
+      "priority": "standard",
+      "wording": "Singapore's Ministry of Health announced up to S$45 million over four years for its NEHR Connect Grant, with rollout from July 2026.",
+      "sources": [
+        "E297"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Upper announced allocation, not money already paid, full programme cost or benefit estimate.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "Singapore",
+      "comparator": "Not applicable",
+      "outcome": "Announced infrastructure funding",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C123",
+      "package": "D",
+      "priority": "standard",
+      "wording": "India's Press Information Bureau reported over 97.61 crore ABHA IDs and over 119.95 crore linked health records as of 17 September 2026.",
+      "sources": [
+        "E299"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Over 976.1 million IDs and 1.1995 billion records; record count is not people, active use, completeness, access to care or clinical outcome.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "India, administrative digital-health reporting",
+      "comparator": "Not applicable",
+      "outcome": "Account and linked-record counts",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C124",
+      "package": "D",
+      "priority": "standard",
+      "wording": "WHO provides a stepwise policy implementation guide for integrating community health workers into health systems.",
+      "sources": [
+        "E300"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a comparative evaluation of AI-assisted community health work.",
+      "type": "observation",
+      "design": "official descriptive source or guidance",
+      "setting": "National and subnational health systems",
+      "comparator": "Not applicable",
+      "outcome": "Implementation guidance",
+      "locator": "Official indexed HTML source(s), consulted 2026-11-30; see source register",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C125",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD 2025 base scenario projects average real annual per-capita public health expenditure growth of 2.6% over 2024–2045, versus 2.3% in its cost-control scenario and 2.7% in its cost-pressure scenario.",
+      "sources": [
+        "E118"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "The OECD model includes productivity, income, demographics and technology; these are not measured AI effects or a forecast for any single country.",
+      "type": "observation",
+      "design": "official conditional projection",
+      "setting": "OECD, public-source current expenditure",
+      "comparator": "Published policy scenarios or baseline",
+      "outcome": "Conditional projections",
+      "locator": "Official HTML opened 2026-11-30; projection assumptions as specified",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C126",
+      "package": "C",
+      "priority": "standard",
+      "wording": "Socialstyrelsen's June 2026 announcement describes Swedish primary-care staffing needs in 2040 of roughly 9,500–10,900 district nurses, 5,000–6,900 occupational therapists, 7,900–8,700 physiotherapists and 3,600–3,800 psychologists, with a separate mental-health staffing scenario of up to about 4,800 psychologists.",
+      "sources": [
+        "E219"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Persons, not necessarily FTE; based on 2023 staffing and organization, explicitly excluding unmeasurable future changes in technology, work methods and responsibilities. Full report appraisal pending.",
+      "type": "observation",
+      "design": "official conditional projection",
+      "setting": "Sweden, primary care",
+      "comparator": "Published policy scenarios or baseline",
+      "outcome": "Conditional staffing projections",
+      "locator": "Official HTML opened 2026-11-30; projection assumptions as specified",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C127",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD/European Commission November 2026 chapter reproduces the 2024 Ageing Report baseline projection of EU public long-term-care expenditure increasing from 1.7% of GDP in 2022 to 2.6% in 2070.",
+      "sources": [
+        "E301"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Long-term care includes medical and social components under this definition; not the System of Health Accounts total or an AI forecast. Coverage changes could alter the projection.",
+      "type": "observation",
+      "design": "official conditional projection",
+      "setting": "GDP-weighted EU aggregate",
+      "comparator": "Published policy scenarios or baseline",
+      "outcome": "Conditional public LTC expenditure projection",
+      "locator": "Official HTML opened 2026-11-30; projection assumptions as specified",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C128",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The DPP/DPPOS 2025 analysis reported diabetes incidence hazard ratio 0.76 (95% CI 0.68–0.85) for the original intensive lifestyle group versus placebo, and 0.83 (0.74–0.93) for the original metformin group, over approximately 21 years of follow-up.",
+      "sources": [
+        "E302"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Interventions changed during follow-up, all groups offered lifestyle classes; not an AI trial or constant annual effect. Erratum listed; independent appraisal pending.",
+      "type": "observation",
+      "design": "Randomized trial and extended follow-up",
+      "setting": "US DPP cohort, 3195 participants in analysis",
+      "comparator": "Original placebo assignment",
+      "outcome": "Diabetes incidence",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C129",
+      "package": "B",
+      "priority": "standard",
+      "wording": "TASMINH4 reported adjusted 12-month systolic blood pressure differences versus usual care of −3.5 mm Hg (95% CI −5.8 to −1.2) with self-monitoring and −4.7 mm Hg (−7.0 to −2.4) with telemonitoring.",
+      "sources": [
+        "E303"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract only; not AI or direct evidence of fewer cardiovascular events. Do not compare intervention arms by subtracting separate confidence intervals.",
+      "type": "observation",
+      "design": "Open randomized trial",
+      "setting": "UK hypertension management trial",
+      "comparator": "Usual care",
+      "outcome": "Systolic blood pressure",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C130",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "ENGAGE-HF randomized 134 participants; adjusted 90-day medication optimization score was 83.7% versus 74.0% (p=0.010), while KCCQ clinical summary score difference was not statistically significant (p=0.40).",
+      "sources": [
+        "E304"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Coordinated app/dashboard intervention, not isolated AI. Short follow-up, no inference of mortality reduction or clinical equivalence.",
+      "type": "observation",
+      "design": "Open randomized trial",
+      "setting": "Three academic centers, selected recently hospitalized HF population",
+      "comparator": "Usual care",
+      "outcome": "Medication optimization and health status",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C131",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "In LINK-HF2, heart failure hospitalization exploratory HR was 0.90 (95% CI 0.43–1.84; p=0.76) and composite unplanned hospitalization, emergency visit or death HR 1.03 (0.63–1.70; p=0.89).",
+      "sources": [
+        "E305"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Imprecise, no demonstrated reduction or equivalence. Publisher indexed results; protocol and participant flow require full appraisal.",
+      "type": "observation",
+      "design": "Randomized feasibility trial",
+      "setting": "Five US VA centers; 171 analyzed over approximately 90 days",
+      "comparator": "Monitoring without shared notifications",
+      "outcome": "Exploratory clinical events",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C132",
+      "package": "B",
+      "priority": "standard",
+      "wording": "LINK-HF2 reported median monitoring adherence of 72.4% of follow-up days; among 108 unique communicated notifications, 16 (14.8%) lacked documented successful patient contact.",
+      "sources": [
+        "E305"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Notification denominator, not patients or independent clinical events. Does not estimate all missed deterioration or clinical harms.",
+      "type": "observation",
+      "design": "Trial process outcomes",
+      "setting": "Same LINK-HF2 study as C131",
+      "comparator": "Not applicable",
+      "outcome": "Adherence and notification response",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C133",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The 2026 cardiovascular AI randomized-trial review included 25 trials; 17 were classified as favorable (superiority or noninferiority), and 84% were judged high risk of bias or some concerns.",
+      "sources": [
+        "E306"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not pooled treatment effect, probability of future success, or exclusively patient-outcome trials. Overlap with other reviews possible.",
+      "type": "observation",
+      "design": "Systematic review",
+      "setting": "Cardiovascular AI trials searched through 10 April 2026",
+      "comparator": "Study-specific usual care",
+      "outcome": "Review classifications",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C134",
+      "package": "E",
+      "priority": "standard",
+      "wording": "An October 2026 living rapid review of biomedical evidence synthesis tools reported poor median recall (17%) for search automation, while tools identifying randomized trials had median recall 98% and precision 92%.",
+      "sources": [
+        "E307"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Task medians are from different evaluations; no common denominator or current frontier estimate. Direct publisher HTML blocked; indexed abstract only.",
+      "type": "observation",
+      "design": "evidence synthesis",
+      "setting": "Heterogeneous evidence synthesis tool evaluations, literature searched through October 2025",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Study retrieval and design identification",
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C135",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The same review reported median agreement with human reviewers of 71% for tools assessing risk of bias using Cochrane RoB version 1.",
+      "sources": [
+        "E307"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Agreement is not correctness or clinical benefit; other bias tools performed less well. Same review as C134.",
+      "type": "observation",
+      "design": "evidence synthesis",
+      "setting": "Evidence synthesis tool evaluations",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Risk-of-bias assessment agreement",
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C136",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The 2025 Cochrane audit-and-feedback review included 292 studies with 678 arms and reported a mean absolute increase in desired practice of 6.2 percentage points (95% CI 4.1–8.2; review-rated moderate certainty).",
+      "sources": [
+        "E242"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not AI-specific, not a patient health outcome, and variable effects across studies; review-rated certainty not independent project appraisal.",
+      "type": "observation",
+      "design": "evidence synthesis",
+      "setting": "Audit and feedback in heterogeneous professional practice settings",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Desired professional practice",
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C137",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A recent implementation-focused learning-health-system review synthesized guidance into six pillars and ten steps for implementation, scale-up and sustainment.",
+      "sources": [
+        "E308"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed publisher record; no measured effect of following the framework.",
+      "type": "observation",
+      "design": "evidence synthesis",
+      "setting": "Learning health system guidance",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Framework synthesis",
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C138",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A proposed pragmatic clinical trial prioritization framework considers importance and timeliness, institutional feasibility, and willingness to act on findings.",
+      "sources": [
+        "E309"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Conceptual framework, not tested effectiveness or trial authorization.",
+      "type": "observation",
+      "design": "methodological framework",
+      "setting": "Health system pragmatic trial participation",
+      "comparator": "Study-specific or not applicable",
+      "outcome": "Proposed decision criteria",
+      "locator": "Indexed primary abstract, publisher record or full article excerpts as documented; consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C139",
+      "package": "E",
+      "priority": "standard",
+      "wording": "AlphaFold 3 authors reported improved predictive accuracy on several molecular interaction benchmark tasks compared with specialized prior tools.",
+      "sources": [
+        "E310"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Structural predictions are not experimental confirmation of mechanism, safety, treatment efficacy or drug development productivity.",
+      "type": "observation",
+      "design": "Computational benchmark",
+      "setting": "Biomolecular structure prediction",
+      "comparator": "Prior task-specific tools",
+      "outcome": "Predictive accuracy",
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C140",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A 71-participant randomized phase 2a trial evaluated the AI-discovered drug candidate rentosertib in idiopathic pulmonary fibrosis; the primary endpoint was the proportion with at least one treatment-emergent adverse event.",
+      "sources": [
+        "E311"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small, short trial; 16 of 71 participants withdrew across groups. No established definitive safety, efficacy, approval or comparative AI discovery success rate.",
+      "type": "observation",
+      "design": "Early phase randomized trial",
+      "setting": "Selected IPF trial population",
+      "comparator": "Placebo and study-specific treatment groups",
+      "outcome": "Treatment-emergent adverse events",
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C141",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The November 2026 OpenScientist paper reports agentic biomedical analyses including evaluation in a hidden survival cohort, external cohort hypothesis checks and comparison with independent human analysis.",
+      "sources": [
+        "E312"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a randomized evaluation of research productivity across institutions or prospective evidence of improved care. Selection, leakage, reproducibility and generalizability require independent appraisal.",
+      "type": "observation",
+      "design": "Computational and biomedical research evaluation",
+      "setting": "Selected clinical and biomedical research tasks",
+      "comparator": "Study-specific references, external data and independent analysis",
+      "outcome": "Research output and validation tasks",
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C142",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The AI Scientist paper reports an automated workflow for generating machine-learning research ideas, executing experiments, analyzing results and preparing manuscripts.",
+      "sources": [
+        "E313"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical research efficacy, scientific truth, independent replication or evidence of safe autonomous medical discovery.",
+      "type": "observation",
+      "design": "Computer science research evaluation",
+      "setting": "AI research tasks",
+      "comparator": "Study-specific evaluation designs",
+      "outcome": "Automated research outputs",
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C143",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The TARGET reporting guideline calls for explicit target trial specification, mapping to observational data, causal estimands, identifying assumptions, uncertainty and sensitivity analyses.",
+      "sources": [
+        "E314"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Reporting compliance cannot eliminate unmeasured confounding, measurement bias, positivity violations or other identification problems.",
+      "type": "observation",
+      "design": "Consensus reporting guideline",
+      "setting": "Observational emulation of a target trial",
+      "comparator": "Not applicable",
+      "outcome": "Reporting transparency",
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C144",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A 2026 review of target trial emulation studies reported 134 studies (56.5%) with a prespecified protocol and 127 (53.6%) that did not review existing randomized trials.",
+      "sources": [
+        "E315"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review-specific selection and extraction; not a measured error rate for all observational research or AI-generated studies.",
+      "type": "observation",
+      "design": "Methodological review",
+      "setting": "Published observational target trial emulations",
+      "comparator": "Not applicable",
+      "outcome": "Reported methodological practices",
+      "locator": "Indexed primary abstract or article excerpts, consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C145",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A pragmatic cluster-randomized trial of passive AI risk-trajectory display included 10,422 inpatient visits and found no statistically significant difference in its primary outcome of time free of deterioration events.",
+      "sources": [
+        "E316"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Passive display without mandated response; null superiority result is not equivalence or evidence against other configurations.",
+      "type": "observation",
+      "design": "cluster randomized trial",
+      "setting": "Acute cardiology medical-surgical ward",
+      "comparator": "Usual care",
+      "outcome": "Time free of deterioration events",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C146",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A review of automated ward deterioration alerts included 18 studies (349,818 participants), of which two were randomized; two before-and-after studies yielded cardiac arrest RR 0.60 (95% CI 0.43–0.85).",
+      "sources": [
+        "E317"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "The cardiac arrest estimate comes from two nonrandomized studies, not the entire review population; substantial potential confounding.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Adult general wards",
+      "comparator": "Study-specific usual escalation",
+      "outcome": "In-hospital cardiac arrest",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C147",
+      "package": "B",
+      "priority": "standard",
+      "wording": "In the same review, six studies with 45,287 participants yielded mortality RR 0.80 (95% CI 0.62–1.05), with I² 84%.",
+      "sources": [
+        "E317"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No statistically significant mortality reduction; substantial heterogeneity; overlapping evidence with C146.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Adult general wards",
+      "comparator": "Study-specific comparator",
+      "outcome": "In-hospital mortality",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C148",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A cluster randomized trial involving 66 physicians and 301 patients reported a 13.0 percentage-point adjusted improvement in SEP-1 compliance (95% CI 2.5–23.4) using AI-enabled chart abstraction and targeted feedback.",
+      "sources": [
+        "E318"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a patient outcome or validation of autonomous sepsis treatment; local metric, clustering and implementation details require appraisal.",
+      "type": "observation",
+      "design": "cluster randomized trial",
+      "setting": "Two academic emergency departments in one US health system",
+      "comparator": "Study-specific control",
+      "outcome": "Process measure compliance",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C149",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A multisite quality improvement study of AI-informed emergency triage decision support reported median arrival-to-initial-care-area time changing from 12 to 8 minutes and ED departure time from 311 to 292 minutes.",
+      "sources": [
+        "E319"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Association; concurrent changes, case mix, clinical outcomes and transferability require review.",
+      "type": "observation",
+      "design": "quality improvement study",
+      "setting": "Participating emergency departments",
+      "comparator": "Preintervention practice",
+      "outcome": "Operational time measures",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C150",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The TREWS prospective multisite cohort examined associations between outcomes and provider interaction with a deployed sepsis alert system.",
+      "sources": [
+        "E320"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Provider response is not randomized; selection and confounding prevent attributing the association to the alert alone.",
+      "type": "observation",
+      "design": "prospective cohort",
+      "setting": "Participating hospitals",
+      "comparator": "Different provider interaction patterns",
+      "outcome": "Patient outcomes and provider interaction",
+      "locator": "Indexed primary abstract and/or publisher/PMC excerpts, 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C151",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A randomized evaluation of IMPaCT community health worker support enrolled 1,230 adults and reported a relative reduction in hospital days at six months of 172.3 days per 1,000 members per month (95% CI reduction 24.53–320.05).",
+      "sources": [
+        "E321"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Study-specific intervention; not an AI effect, a general savings estimate or proof of lower mortality. Indexed abstract only.",
+      "type": "observation",
+      "design": "randomized trial",
+      "setting": "Adults from low-income ZIP codes in an integrated delivery system",
+      "comparator": "Usual care",
+      "outcome": "Hospital days",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C152",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A cluster randomized study of a digital care-plan nudge in 76 primary-care practices reported a post-hoc 2.8 percentage-point increase in appointment completion (95% CI 1.8–3.8).",
+      "sources": [
+        "E322"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Post-hoc outcome; not a patient health outcome, general AI result or proof of clinical appropriateness.",
+      "type": "observation",
+      "design": "cluster randomized trial",
+      "setting": "Primary-care practices in four US states",
+      "comparator": "Usual care",
+      "outcome": "Appointment completion",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C153",
+      "package": "B",
+      "priority": "standard",
+      "wording": "In a Cambodian cluster randomized trial of electronic decision support in 30 primary health centres and 4,752 participants, adjusted antibiotic-prescribing OR was 0.64 (95% CI 0.20–1.99; p=0.44).",
+      "sources": [
+        "E323"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Wide interval; no statistically significant reduction, not equivalence. Intervention included point-of-care tests, not a frontier LLM.",
+      "type": "observation",
+      "design": "cluster randomized trial",
+      "setting": "Patients aged at least one year with acute febrile illness in participating centres",
+      "comparator": "Routine care",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C154",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The same Cambodian trial reported that 45.6% of participants for whom the algorithm did not recommend antibiotics received a prescription.",
+      "sources": [
+        "E323"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Does not establish that each discordant prescription was clinically incorrect. Same study as C153.",
+      "type": "observation",
+      "design": "descriptive trial subgroup",
+      "setting": "Intervention arm subset",
+      "comparator": "Not applicable",
+      "outcome": "Discordance with recommendation",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C155",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A propensity-weighted cross-sectional study of pediatric respiratory tract infections reported a 12.1 percentage-point lower antibiotic prescribing rate for primary-care telemedicine than in-person visits (95% CI reduction 5.0–19.3).",
+      "sources": [
+        "E324"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Residual confounding and selection; prescribing rate is not alone quality. Not an AI effect.",
+      "type": "observation",
+      "design": "cross-sectional observational study",
+      "setting": "Pediatric primary care in participating practices",
+      "comparator": "In-person visits",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C156",
+      "package": "B",
+      "priority": "standard",
+      "wording": "An observational study of English primary-care acute respiratory infection consultations estimated adjusted odds of antibiotic prescribing in adults of 1.23 (95% CI 1.18–1.29) for remote versus face-to-face consultation.",
+      "sources": [
+        "E327"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different population, exposure, period and methods from C155; no causal cross-study comparison.",
+      "type": "observation",
+      "design": "observational study",
+      "setting": "Adult acute respiratory infection consultations, England, 2021–2022",
+      "comparator": "Face-to-face",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C157",
+      "package": "B",
+      "priority": "standard",
+      "wording": "An observational study of primary-care visits in 2022 reported associations between telemedicine and additional antibiotic orders, follow-up primary-care visits and hospital visits versus in-person care.",
+      "sources": [
+        "E325"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection, case mix and confounding; does not establish avoidable use or causal harm.",
+      "type": "observation",
+      "design": "observational study",
+      "setting": "Participating adult primary-care service",
+      "comparator": "In-person visits",
+      "outcome": "Subsequent healthcare use",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C158",
+      "package": "D",
+      "priority": "standard",
+      "wording": "A 2026 systematic review of telemedicine in primary health care included 22 heterogeneous studies and described acceptability alongside technical, workload and digital-equity concerns.",
+      "sources": [
+        "E326"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; intervention-specific evidence and independent appraisal needed.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Universal health system primary care studies",
+      "comparator": "Study-specific alternatives",
+      "outcome": "Implementation and outcomes",
+      "locator": "Primary abstract opened for E323; other indexed abstracts consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C159",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2023 network meta-analysis of 126 randomized trials with 97,408 participants reported lower odds of 30-day readmission for low- and medium-complexity transition interventions versus usual care.",
+      "sources": [
+        "E328"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed article excerpt; intervention categories, indirect comparisons, trial overlap and certainty require independent appraisal; not an AI effect.",
+      "type": "observation",
+      "design": "network meta-analysis",
+      "setting": "Hospital-to-community transition trials",
+      "comparator": "Usual care",
+      "outcome": "30-day readmission",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C160",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2023 meta-analysis of patient- and family-centred transition interventions reported a readmission incidence rate ratio of 0.86 (95% CI 0.75–0.98; I² 73%).",
+      "sources": [
+        "E329"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Substantial heterogeneity and possible overlap with E328. Not a fixed effect for a new service.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Adults discharged from hospital to home",
+      "comparator": "Usual care",
+      "outcome": "Hospital readmission incidence",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C161",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The TARGET-READ randomized clinical trial did not find a statistically significant reduction in the composite 30-day unplanned readmission or death outcome under the tested multimodal intervention.",
+      "sources": [
+        "E330"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Null superiority result does not establish equivalence or exclude benefit in other settings; not an AI trial.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "High-risk adult patients in four Swiss teaching hospitals",
+      "comparator": "Usual care",
+      "outcome": "30-day unplanned readmission or death",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C162",
+      "package": "B",
+      "priority": "standard",
+      "wording": "An umbrella review of discharge planning found weak or lacking evidence for associations with quality of life, emergency visits, mortality and overall patient health.",
+      "sources": [
+        "E332"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; strength-of-evidence methods and overlap need appraisal. No universal null effect established.",
+      "type": "observation",
+      "design": "umbrella review",
+      "setting": "Discharge planning reviews",
+      "comparator": "Study-specific comparators",
+      "outcome": "Patient and service outcomes",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C163",
+      "package": "E",
+      "priority": "standard",
+      "wording": "A systematic review of health-information-technology-based discharge transition interventions identified gaps in available research and called for theory-driven design and evaluation.",
+      "sources": [
+        "E333"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No pooled effect extracted; technology-specific findings cannot be transported to a frontier AI-enabled service.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "HIT-supported discharge transitions",
+      "comparator": "Study-specific comparators",
+      "outcome": "Research design and outcomes",
+      "locator": "Indexed primary abstract or article excerpt consulted 2026-11-30; full independent appraisal pending",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C164",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A systematic review of single-entry specialist intake reported consistent associations with shorter time from referral to first specialist assessment.",
+      "sources": [
+        "E335"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not complete care or causal AI effect; study design and bias require appraisal.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Specialist outpatient referrals",
+      "comparator": "Usual referral arrangements",
+      "outcome": "First assessment wait",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C165",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A 2026 systematic review of hospital planning reforms reported increased travel distances with centralization and reduced length of stay (SMD -0.09, 95% CI -0.17 to -0.01).",
+      "sources": [
+        "E336"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different outcome populations and designs; does not establish universal centralization benefit.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "OECD hospital reforms",
+      "comparator": "Study-specific arrangements",
+      "outcome": "Travel and length of stay",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C166",
+      "package": "B",
+      "priority": "standard",
+      "wording": "OECD's Europe 2026 report describes unmet medical need due to financial, waiting or geographic barriers as nearly twice as high in the lowest income group as the rest of the population on average in the EU in 2025.",
+      "sources": [
+        "E337"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Survey definitions and country heterogeneity require review; not causal.",
+      "type": "observation",
+      "design": "official descriptive report",
+      "setting": "EU populations",
+      "comparator": "Lowest income group versus remainder",
+      "outcome": "Reported unmet medical need",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C167",
+      "package": "D",
+      "priority": "standard",
+      "wording": "OECD's Europe 2026 digital implementation chapter reports higher chronic-condition prevalence with low versus tertiary education in 2024, alongside lower recent EHR uptake among people with low education.",
+      "sources": [
+        "E206"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Distinct denominators; cannot infer individual causation or AI effect.",
+      "type": "observation",
+      "design": "official descriptive report",
+      "setting": "EU population; EHR uptake ages 16–74",
+      "comparator": "Education groups",
+      "outcome": "Chronic conditions and EHR uptake",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C168",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A systematic review reported that 77% of included studies identified a distance-decay association, while other studies found different or reverse associations.",
+      "sources": [
+        "E339"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Percentage of studies, not patient-level effect; heterogeneous settings and confounding.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Adults in global north countries",
+      "comparator": "Study-specific distance or travel contrasts",
+      "outcome": "Health and attendance outcomes",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C169",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A Singapore within-clinician observational time-motion study of 169 consultations reported an adjusted documentation-time difference of -0.8 minutes (95% CI -1.5 to -0.05) with an ambient scribe, and no significant total-cycle-time difference (-0.6 minutes, 95% CI -2.6 to 1.4).",
+      "sources": [
+        "E341"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Publisher HTML Table 3; nonrandom allocation and small clinician sample; not proof of no total-cycle effect.",
+      "type": "observation",
+      "design": "prospective observational QI",
+      "setting": "Nine outpatient clinicians in one Singapore center",
+      "comparator": "Sessions without scribe",
+      "outcome": "Documentation and total cycle time",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C170",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A web-based randomized crossover coding trial in Sweden and Norway analyzed 15 participants and 300 notes; for longer notes, the reported median coding-time difference was 123 seconds (95% CI 81–164), whereas shorter-note time and accuracy differences were not statistically significant.",
+      "sources": [
+        "E342"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "PMC HTML abstract and results; small selected sample, web task not full hospital workflow; no equivalence claim.",
+      "type": "observation",
+      "design": "randomized crossover trial",
+      "setting": "Scandinavian coding participants, selected texts",
+      "comparator": "Coding without tool",
+      "outcome": "Coding time and accuracy",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C171",
+      "package": "C",
+      "priority": "standard",
+      "wording": "An inpatient ambient-scribe pre/post quality improvement evaluation reported daily note time of 41.9 versus 41.6 minutes (p=.77).",
+      "sources": [
+        "E343"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; uncontrolled comparison and no equivalence claim.",
+      "type": "observation",
+      "design": "pre/post QI",
+      "setting": "Participating acute care facilities",
+      "comparator": "Before implementation",
+      "outcome": "Daily time in notes",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C172",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A multicenter radiation oncology quality improvement study of 6,551 cases associated integrated prior-authorization workflow with lower denial rates and shorter authorization times.",
+      "sources": [
+        "E344"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstract and publisher excerpt; no isolated AI causal effect; clinical access and safety need separate evaluation.",
+      "type": "observation",
+      "design": "quality improvement study",
+      "setting": "Participating radiation oncology practice",
+      "comparator": "Before software implementation",
+      "outcome": "Denials and authorization time",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C173",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "An evaluation of ambient digital scribes using simulated ambulatory encounters reported differences in note errors across platforms.",
+      "sources": [
+        "E345"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; no patient-level clinical harm rate or actual deployment effect.",
+      "type": "observation",
+      "design": "simulation evaluation",
+      "setting": "Simulated ambulatory encounters",
+      "comparator": "Alternative platforms",
+      "outcome": "Note errors",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C174",
+      "package": "C",
+      "priority": "standard",
+      "wording": "An open-label randomized crossover trial of two ambient scribe tools involving 160 outpatient clinicians reported no meaningful between-tool differences in after-hours documentation or patient-related burnout.",
+      "sources": [
+        "E346"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; not a comparison with no AI; no equivalence claim.",
+      "type": "observation",
+      "design": "randomized crossover trial",
+      "setting": "Outpatient clinicians at a tertiary center",
+      "comparator": "Alternative ambient scribe",
+      "outcome": "After-hours documentation and patient-related burnout",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C175",
+      "package": "B",
+      "priority": "standard",
+      "wording": "In an open-label randomized trial of home-based hypertension care in rural South Africa, two bundled community-worker and remote nurse-supported arrangements had reported mean systolic blood pressure differences of −7.9 mmHg (95% CI −10.5 to −5.3) and −9.1 mmHg (−11.7 to −6.4) versus clinic-based care at six months.",
+      "sources": [
+        "E348"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstract; direct HTML blocked. Bundled intervention, not an isolated AI effect; full methods, conflicts and safety pending.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Rural South Africa, adults with hypertension",
+      "comparator": "Clinic-based management",
+      "outcome": "Six-month systolic blood pressure",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C176",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "A cluster-randomized noninferiority trial in rural Lesotho enrolled 807 adults with treated, controlled hypertension. The adjusted absolute difference in blood pressure control at 12 months was 5.1 percentage points (95% CI −0.9 to 11.2); the prespecified −10-point margin was met.",
+      "sources": [
+        "E349"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary PubMed abstract opened, PMID 43025432. Open-label defined package and population; no extrapolation to other patients, tasks or legal authority; full appraisal pending.",
+      "type": "observation",
+      "design": "cluster randomized noninferiority trial",
+      "setting": "103 rural villages in Lesotho, two empty clusters",
+      "comparator": "Nurse-led facility care",
+      "outcome": "12-month blood pressure control",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C177",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The indexed VITAL trial abstract reports maintained viral suppression and engagement for a bundled digitally supported differentiated rural HIV service in Lesotho versus enhanced digital documentation.",
+      "sources": [
+        "E350"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; direct retrieval blocked. Verify exact margin, estimates, safety, missingness and methods; no generalized AI effect.",
+      "type": "observation",
+      "design": "cluster randomized noninferiority trial",
+      "setting": "18 rural nurse-led clinics",
+      "comparator": "Enhanced standard care with digital documentation",
+      "outcome": "Viral suppression and care engagement",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C178",
+      "package": "D",
+      "priority": "standard",
+      "wording": "A mixed-methods study reported monthly active use of a decision-support subscription among community workers and midwives at 3.57% in 2021, 1.07% in 2022 and 1.50% up to 2023.",
+      "sources": [
+        "E351"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; tool-specific denominator and context; use does not establish learning or patient outcomes.",
+      "type": "observation",
+      "design": "mixed methods",
+      "setting": "Rural and remote primary-care sites in study",
+      "comparator": "Reported periods",
+      "outcome": "Monthly active use",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C179",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The indexed DYNAMIC cluster-randomized trial abstract reports observed antibiotic prescribing of 37.3% versus 76.4%, with adjusted risk ratio 0.5 (95% CI 0.4–0.7), for a digital decision-support package in Tanzanian pediatric primary care.",
+      "sources": [
+        "E352"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Bundled point-of-care tests, training and mentorship; prescribing alone is not patient benefit. Related ePOCT+ publications may overlap.",
+      "type": "observation",
+      "design": "cluster randomized trial",
+      "setting": "Tanzanian primary-care facilities",
+      "comparator": "Usual care",
+      "outcome": "Antibiotic prescribing",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C180",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A pragmatic cluster nonrandomized trial of ePOCT+ in 32 Rwandan health centers reported average uptake of 70% during intervention periods.",
+      "sources": [
+        "E353"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; no causal treatment effect extracted. Verify denominator, variation, methods and applicability.",
+      "type": "observation",
+      "design": "nonrandomized controlled trial",
+      "setting": "Rwandan health centers",
+      "comparator": "Geographically allocated comparison group",
+      "outcome": "Intervention uptake",
+      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C181",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The indexed Cochrane review abstract reports greater short-term improvement in depression with collaborative care (SMD −0.34, 95% CI −0.41 to −0.27) and favorable medium- and long-term results.",
+      "sources": [
+        "E354"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstract excerpt; variable risk of bias, exact outcome definitions and applicability require appraisal; conventional comparator not AI.",
+      "type": "observation",
+      "design": "systematic review",
+      "setting": "Adults with depression in included studies",
+      "comparator": "Study comparators",
+      "outcome": "Depression outcomes",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C182",
+      "package": "B",
+      "priority": "standard",
+      "wording": "The indexed individual participant data network meta-analysis conclusion reports greater effectiveness for guided than unguided internet CBT for depression, with more substantial benefit in moderate-to-severe depression.",
+      "sources": [
+        "E355"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed excerpt; full design, modifiers, comparator and overlap pending; not a frontier AI trial.",
+      "type": "observation",
+      "design": "individual participant data network meta-analysis",
+      "setting": "Participants in included depression trials",
+      "comparator": "Unguided internet CBT",
+      "outcome": "Depressive symptoms",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C183",
+      "package": "B",
+      "priority": "standard",
+      "wording": "A 2026 network meta-analysis conclusion suggests that lower-intensity supported internet CBT may achieve similar effectiveness to therapist-guided internet CBT when initial human contact is present.",
+      "sources": [
+        "E356"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed conclusion only; verify effect intervals and comparison design; similarity does not establish equivalence or justify eliminating support.",
+      "type": "observation",
+      "design": "network meta-analysis",
+      "setting": "Internet CBT depression trials",
+      "comparator": "Different levels of support",
+      "outcome": "Effectiveness and dropout",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C184",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "The indexed randomized trial abstract reports more frequent and longer engagement in the generative-AI intervention arm, with similar measured symptom and safety outcomes across groups.",
+      "sources": [
+        "E357"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed excerpt; direct HTML blocked. Verify sample, comparator, estimates and harms; no equivalence or safety guarantee.",
+      "type": "observation",
+      "design": "randomized controlled trial",
+      "setting": "Participants in the defined trial",
+      "comparator": "Trial comparison arm",
+      "outcome": "Engagement, symptoms and safety measures",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C185",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "A November 2026 systematic review and narrative synthesis abstract describes variable trial design and quality and calls for more rigorous evaluation of meaningful benefit, safety, acceptability and effectiveness in clinical populations.",
+      "sources": [
+        "E358"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed excerpt; no pooled estimate, full-text critical appraisal or certainty grade; trial overlap pending.",
+      "type": "observation",
+      "design": "systematic review and narrative synthesis",
+      "setting": "Trials with clinically significant baseline symptoms",
+      "comparator": "Trial-specific comparators",
+      "outcome": "Mental health intervention outcomes",
+      "locator": "Indexed primary abstract excerpt, 2026-11-30; direct access limitation documented",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C186",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The CDC 2025–2026 FluSight report ranks its ensemble seventh among 39 evaluated models overall and among twelve consistently outperforming the baseline across jurisdictions.",
+      "sources": [
+        "E360"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific season and targets; not evidence of health or policy intervention benefit.",
+      "type": "observation",
+      "design": "official forecasting evaluation",
+      "setting": "US influenza hospital admissions",
+      "comparator": "Submitted forecast models and baseline",
+      "outcome": "Comparative forecast performance",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C187",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The CDC 2024–2025 evaluation describes declines in forecast performance during rapid changes in influenza trends.",
+      "sources": [
+        "E361"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Season-specific; no universal ensemble performance.",
+      "type": "observation",
+      "design": "official forecasting evaluation",
+      "setting": "US influenza hospital admissions",
+      "comparator": "Forecasts over time",
+      "outcome": "Performance during changing trends",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C188",
+      "package": "E",
+      "priority": "first-pass",
+      "wording": "The indexed RespiCast preprint reports short-horizon interval reliability and a tendency toward overconfidence at longer horizons.",
+      "sources": [
+        "E364"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Peer-review status, complete results and full methods not verified.",
+      "type": "observation",
+      "design": "preprint forecasting evaluation",
+      "setting": "European respiratory syndromic indicators, 2023/24",
+      "comparator": "Ensemble forecasts and later observed targets",
+      "outcome": "Interval coverage",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C189",
+      "package": "E",
+      "priority": "standard",
+      "wording": "Weighted interval score combines median error and interval scores as an established proper score approximating CRPS.",
+      "sources": [
+        "E365"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical or decision utility; target and common evaluation set matter.",
+      "type": "observation",
+      "design": "methodological article",
+      "setting": "Probabilistic forecasts",
+      "comparator": "Forecasts evaluated against realized targets",
+      "outcome": "Forecast quality",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C190",
+      "package": "E",
+      "priority": "standard",
+      "wording": "The OECD describes a historical instance in which Google Flu Trends substantially overpredicted the CDC influenza-like illness surveillance target.",
+      "sources": [
+        "E366",
+        "E367"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Historical example, not general modern AI performance; primary article separately registered.",
+      "type": "observation",
+      "design": "official secondary account",
+      "setting": "US digital proxy surveillance",
+      "comparator": "CDC surveillance reports",
+      "outcome": "Prediction error",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C191",
+      "package": "D",
+      "priority": "standard",
+      "wording": "WHO's collaborative surveillance publication describes multisource and multisector collaboration as a capability for strengthening health emergency preparedness.",
+      "sources": [
+        "E368"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Descriptive framework, not evaluated efficacy; underlying report not examined.",
+      "type": "observation",
+      "design": "official guidance landing page",
+      "setting": "Public-health surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Conceptual framework",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C192",
+      "package": "D",
+      "priority": "standard",
+      "wording": "The Swedish Public Health Agency describes multiple respiratory-virus surveillance sources including wastewater data and established reporting arrangements.",
+      "sources": [
+        "E370"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Source description only; no estimate of AI effect or surveillance completeness.",
+      "type": "observation",
+      "design": "official descriptive guidance",
+      "setting": "Swedish respiratory surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Observation mechanisms",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C193",
+      "package": "B",
+      "priority": "first-pass",
+      "wording": "CDC notes that converting wastewater observations into numbers of ill people is difficult and requires knowledge of varying shedding and other factors.",
+      "sources": [
+        "E371"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a quantitative incidence estimate or an individual inference.",
+      "type": "observation",
+      "design": "official guidance",
+      "setting": "Wastewater surveillance",
+      "comparator": "Not applicable",
+      "outcome": "Interpretation limits",
+      "locator": "Indexed official or primary web excerpt, 2026-11-30; access limitations in source register and supplemental review",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C194",
+      "package": "B",
+      "priority": "standard",
+      "wording": "CDC surveillance evaluation guidance identifies representativeness, timeliness, data quality, sensitivity and other attributes as distinct considerations and notes possible tradeoffs among attributes.",
+      "sources": [
+        "E373"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Historical guidance; not evidence that a specific AI service improves health.",
+      "type": "observation",
+      "design": "official guidance",
+      "setting": "Surveillance system evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Guidance on system attributes",
+      "locator": "Official HTML, introduction and Task D",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C195",
+      "package": "D",
+      "priority": "first-pass",
+      "wording": "WHO surveillance ethics guidance emphasizes community engagement, oversight of harms and appropriate limitations on secondary data use.",
+      "sources": [
+        "E374"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Normative guidance; local legal requirements and actual effects need separate review.",
+      "type": "observation",
+      "design": "official guidance",
+      "setting": "Public-health surveillance ethics",
+      "comparator": "Not applicable",
+      "outcome": "Governance considerations",
+      "locator": "Official HTML, community engagement, harms, sharing and oversight",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C196",
+      "package": "E",
+      "priority": "first-pass",
+      "wording": "Interrupted time-series methodology addresses population-level interventions introduced at defined times; model specification and time-varying confounding can threaten validity, and a suitable comparison series may help address concurrent events.",
+      "sources": [
+        "E375",
+        "E376"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a guarantee of causal identification; no effect estimate or AI evaluation.",
+      "type": "observation",
+      "design": "methodological articles",
+      "setting": "Population-level intervention evaluation",
+      "comparator": "Not applicable",
+      "outcome": "Study-design validity",
+      "locator": "Indexed primary article excerpts; direct full retrieval limited",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C197",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In a four-arm cluster randomized trial across 44 US primary care practices, 11,980 eligible patients overdue for abnormal cancer screening follow-up had adjusted 120-day follow-up rates of 22.9% with usual care, 22.7% with reminders, 31.0% with reminders plus outreach and 31.4% with reminders plus outreach and navigation; navigation-package versus usual-care adjusted difference 8.5 percentage points (95% CI 4.8–12.0).",
+      "sources": [
+        "E456"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Unblinded, pandemic context, integrated networks, eligibility and cancer-type mix; process endpoint, no generative AI, mortality or net cost effect; supplements not appraised.",
+      "type": "observation",
+      "design": "pragmatic cluster randomized trial",
+      "setting": "US integrated primary-care networks, overdue defined screening-result cohort",
+      "comparator": "Usual care; reminders alone; outreach package; navigation package",
+      "outcome": "Recommended follow-up within 120 days",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C198",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In a stepped-wedge cluster randomized quality-improvement collaborative across 12 US VA centers (11 teams completed), reported preintervention-to-action follow-up differences were −0.78 points (95% CI −6.88 to 5.31) for colorectal and 0.36 points (−5.19 to 5.90) for lung electronic triggers; overall improvement was not demonstrated.",
+      "sources": [
+        "E457"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Per-protocol analysis, heterogeneous site interventions and phase durations, electronic ascertainment, clustering and secular trends require independent review; null superiority result is not equivalence.",
+      "type": "observation",
+      "design": "stepped-wedge cluster randomized trial",
+      "setting": "US VA medical centers; electronic trigger-defined results",
+      "comparator": "Preintervention versus action phase",
+      "outcome": "Change in follow-up of abnormal test results",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C199",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In a cluster randomized trial of 72 primary-care providers in two US systems, 271/369 intervention and 190/364 control patients in the analyzed delayed-evaluation cohort had documented follow-up action by seven-month review (reported RR 1.41, 95% CI 1.25–1.58).",
+      "sources": [
+        "E463"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Analyzed trigger-selected cohort not all abnormal findings; post-randomization selection, clustering and manual review burden require appraisal; lung comparison small; no definitive cancer outcome or AI effect.",
+      "type": "observation",
+      "design": "cluster randomized trial",
+      "setting": "Two US integrated healthcare systems; selected trigger-confirmed delayed diagnostic evaluation",
+      "comparator": "Electronic trigger plus manual review and provider communication versus control",
+      "outcome": "Documented diagnostic follow-up action at final review",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C200",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In the Australian Future Health Today practice-cluster trial, recorded recommended follow-up at 12 months occurred in 2820/3709 intervention versus 2693/3846 active-control patients (76.0% vs 70.0%); reported adjusted difference 2.6 percentage points (95% CI −2.8 to 7.9), adjusted OR 1.15 (0.87–1.53). Primary superiority was not demonstrated.",
+      "sources": [
+        "E464"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Raw percentages are not the adjusted estimate; EMR outcome definition, open/closed cohorts, active comparator and selection of participating practices constrain interpretation; no established cancer-outcome benefit.",
+      "type": "observation",
+      "design": "pragmatic cluster randomized trial",
+      "setting": "40 general practices in Victoria and Tasmania; patients with qualifying abnormal blood-test results",
+      "comparator": "Cancer module with education and support versus active CKD module",
+      "outcome": "Recorded guideline-based follow-up at 12 months",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    },
+    {
+      "claim": "C201",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A 2025 review of patient navigation reported follow-up-specific RR 1.23 (95% CI 1.15–1.41; 3 trials, 1008 participants) for abnormal breast screening and RR 1.63 (0.86–2.65; 2 trials, 401 participants) for abnormal cervical screening. Authors rated follow-up evidence low and reported no included study described harms.",
+      "sources": [
+        "E465"
+      ],
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Follow-up subsets distinct from larger screening literature; review-authored certainty, not an independent rating by this project; overlap and trial quality need appraisal; absence of described harms is not absence of harm.",
+      "type": "observation",
+      "design": "systematic review and meta-analysis",
+      "setting": "Breast and cervical screening/navigation trials",
+      "comparator": "Patient navigation versus control",
+      "outcome": "Follow-up after abnormal screening",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "review": "pending",
+      "scientificSupportAssessed": false
+    }
+  ]
+}

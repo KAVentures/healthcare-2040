@@ -1,0 +1,1018 @@
+{
+  "schema": "hc2040-review-freeze/0.1",
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "scope": "recent empirical studies of administration, telemedicine and screening investment",
+  "documents": [
+    {
+      "blob": "07012e880a36dfc6d95788dfb81cf57ba01b3cec",
+      "path": "research/evidence-pilots/administrative-workflows/SOURCE_CHECK.md",
+      "lineCount": 32,
+      "definitions": 7,
+      "anchors": 7,
+      "linkedDefinitions": 7,
+      "citedSources": [
+        "E342",
+        "E343",
+        "E344",
+        "E345",
+        "E346",
+        "E511",
+        "E512"
+      ],
+      "explicitSources": [
+        "E342",
+        "E343",
+        "E344",
+        "E345",
+        "E346",
+        "E511",
+        "E512"
+      ],
+      "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E342",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E343",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E345",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E346",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E512",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E342",
+          "line": 9,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 10,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E343",
+          "line": 11,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E345",
+          "line": 12,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E346",
+          "line": 13,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 14,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E512",
+          "line": 15,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E342",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E512",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E342",
+          "line": 19,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 19,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 19,
+          "heading": "Dated primary-source administrative evidence recheck"
+        }
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e342",
+          "line": 23,
+          "ids": [
+            "E342"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e344",
+          "line": 24,
+          "ids": [
+            "E344"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e343",
+          "line": 25,
+          "ids": [
+            "E343"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e345",
+          "line": 26,
+          "ids": [
+            "E345"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e346",
+          "line": 27,
+          "ids": [
+            "E346"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e511",
+          "line": 28,
+          "ids": [
+            "E511"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e512",
+          "line": 29,
+          "ids": [
+            "E512"
+          ],
+          "uses": [
+            {
+              "line": 17,
+              "heading": "Dated primary-source administrative evidence recheck"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 23,
+          "target": "../../../evidence/SOURCES.md#e342",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 24,
+          "target": "../../../evidence/SOURCES.md#e344",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 25,
+          "target": "../../../evidence/SOURCES.md#e343",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 26,
+          "target": "../../../evidence/SOURCES.md#e345",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 27,
+          "target": "../../../evidence/SOURCES.md#e346",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 28,
+          "target": "../../../evidence/SOURCES.md#e511",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 29,
+          "target": "../../../evidence/SOURCES.md#e512",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "c9e9b7129c5635f89d7d823bc897bf81cf62c102",
+      "path": "research/evidence-pilots/administrative-workflows/EXTRACTION.md",
+      "lineCount": 41,
+      "definitions": 5,
+      "anchors": 7,
+      "linkedDefinitions": 5,
+      "citedSources": [
+        "E342",
+        "E343",
+        "E344",
+        "E345",
+        "E511"
+      ],
+      "explicitSources": [
+        "E342",
+        "E343",
+        "E344",
+        "E345",
+        "E511"
+      ],
+      "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E342",
+          "line": 3,
+          "heading": "Coding crossover (E342)"
+        },
+        {
+          "id": "E344",
+          "line": 14,
+          "heading": "Radiation oncology authorization (E344)"
+        },
+        {
+          "id": "E343",
+          "line": 28,
+          "heading": "Documentation evidence and counterevidence"
+        },
+        {
+          "id": "E345",
+          "line": 28,
+          "heading": "Documentation evidence and counterevidence"
+        },
+        {
+          "id": "E511",
+          "line": 30,
+          "heading": "Documentation evidence and counterevidence"
+        }
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e342",
+          "line": 36,
+          "ids": [
+            "E342"
+          ],
+          "uses": [
+            {
+              "line": 5,
+              "heading": "Coding crossover (E342)"
+            },
+            {
+              "line": 12,
+              "heading": "Coding crossover (E342)"
+            }
+          ]
+        },
+        {
+          "key": "e344",
+          "line": 37,
+          "ids": [
+            "E344"
+          ],
+          "uses": [
+            {
+              "line": 22,
+              "heading": "Radiation oncology authorization (E344)"
+            },
+            {
+              "line": 24,
+              "heading": "Radiation oncology authorization (E344)"
+            }
+          ]
+        },
+        {
+          "key": "e343",
+          "line": 38,
+          "ids": [
+            "E343"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "Documentation evidence and counterevidence"
+            }
+          ]
+        },
+        {
+          "key": "e345",
+          "line": 39,
+          "ids": [
+            "E345"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "Documentation evidence and counterevidence"
+            }
+          ]
+        },
+        {
+          "key": "e511",
+          "line": 40,
+          "ids": [
+            "E511"
+          ],
+          "uses": [
+            {
+              "line": 30,
+              "heading": "Documentation evidence and counterevidence"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 36,
+          "target": "../../../evidence/SOURCES.md#e342",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 37,
+          "target": "../../../evidence/SOURCES.md#e344",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 38,
+          "target": "../../../evidence/SOURCES.md#e343",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 39,
+          "target": "../../../evidence/SOURCES.md#e345",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 40,
+          "target": "../../../evidence/SOURCES.md#e511",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "42aed7605aca437cb50d46bcce15929d95e48ca1",
+      "path": "research/evidence-pilots/assisted-telemedicine/SOURCE_CHECK.md",
+      "lineCount": 32,
+      "definitions": 6,
+      "anchors": 6,
+      "linkedDefinitions": 6,
+      "citedSources": [
+        "E006",
+        "E505",
+        "E507",
+        "E508",
+        "E509",
+        "E510"
+      ],
+      "explicitSources": [
+        "E006",
+        "E505",
+        "E507",
+        "E508",
+        "E509",
+        "E510"
+      ],
+      "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E508",
+          "line": 5,
+          "heading": "Dated primary and official-source retrieval"
+        },
+        {
+          "id": "E510",
+          "line": 5,
+          "heading": "Dated primary and official-source retrieval"
+        },
+        {
+          "id": "E508",
+          "line": 11,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E509",
+          "line": 12,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E510",
+          "line": 13,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E507",
+          "line": 14,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E505",
+          "line": 15,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E006",
+          "line": 16,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E006",
+          "line": 18,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E509",
+          "line": 18,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E508",
+          "line": 22,
+          "heading": "Verification limits"
+        },
+        {
+          "id": "E509",
+          "line": 22,
+          "heading": "Verification limits"
+        }
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e508",
+          "line": 26,
+          "ids": [
+            "E508"
+          ],
+          "uses": [
+            {
+              "line": 5,
+              "heading": "Dated primary and official-source retrieval"
+            }
+          ]
+        },
+        {
+          "key": "e509",
+          "line": 27,
+          "ids": [
+            "E509"
+          ],
+          "uses": [
+            {
+              "line": 5,
+              "heading": "Dated primary and official-source retrieval"
+            }
+          ]
+        },
+        {
+          "key": "e510",
+          "line": 28,
+          "ids": [
+            "E510"
+          ],
+          "uses": [
+            {
+              "line": 5,
+              "heading": "Dated primary and official-source retrieval"
+            }
+          ]
+        },
+        {
+          "key": "e507",
+          "line": 29,
+          "ids": [
+            "E507"
+          ],
+          "uses": [
+            {
+              "line": 5,
+              "heading": "Dated primary and official-source retrieval"
+            }
+          ]
+        },
+        {
+          "key": "e505",
+          "line": 30,
+          "ids": [
+            "E505"
+          ],
+          "uses": [
+            {
+              "line": 5,
+              "heading": "Dated primary and official-source retrieval"
+            }
+          ]
+        },
+        {
+          "key": "e006",
+          "line": 31,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            {
+              "line": 18,
+              "heading": "Inclusion decisions"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 26,
+          "target": "../../../evidence/SOURCES.md#e508",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 27,
+          "target": "../../../evidence/SOURCES.md#e509",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 28,
+          "target": "../../../evidence/SOURCES.md#e510",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 29,
+          "target": "../../../evidence/SOURCES.md#e507",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 30,
+          "target": "../../../evidence/SOURCES.md#e505",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 31,
+          "target": "../../../evidence/SOURCES.md#e006",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "e49bad0f47f6a3af586522b92f704e63905108e1",
+      "path": "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "lineCount": 53,
+      "definitions": 4,
+      "anchors": 5,
+      "linkedDefinitions": 4,
+      "citedSources": [
+        "E507",
+        "E508",
+        "E509",
+        "E510"
+      ],
+      "explicitSources": [
+        "E508",
+        "E509"
+      ],
+      "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E508",
+          "line": 5,
+          "heading": "National adoption (E508)"
+        },
+        {
+          "id": "E509",
+          "line": 24,
+          "heading": "Rural service bundle (E509)"
+        }
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e508",
+          "line": 49,
+          "ids": [
+            "E508"
+          ],
+          "uses": [
+            {
+              "line": 18,
+              "heading": "National adoption (E508)"
+            }
+          ]
+        },
+        {
+          "key": "e509",
+          "line": 50,
+          "ids": [
+            "E509"
+          ],
+          "uses": [
+            {
+              "line": 35,
+              "heading": "Rural service bundle (E509)"
+            },
+            {
+              "line": 37,
+              "heading": "Rural service bundle (E509)"
+            }
+          ]
+        },
+        {
+          "key": "e510",
+          "line": 51,
+          "ids": [
+            "E510"
+          ],
+          "uses": [
+            {
+              "line": 41,
+              "heading": "Referral-quality questions"
+            }
+          ]
+        },
+        {
+          "key": "e507",
+          "line": 52,
+          "ids": [
+            "E507"
+          ],
+          "uses": [
+            {
+              "line": 22,
+              "heading": "National adoption (E508)"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 3,
+          "target": "extraction.json",
+          "resolved": "research/evidence-pilots/assisted-telemedicine/extraction.json"
+        },
+        {
+          "line": 49,
+          "target": "../../../evidence/SOURCES.md#e508",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 50,
+          "target": "../../../evidence/SOURCES.md#e509",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 51,
+          "target": "../../../evidence/SOURCES.md#e510",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 52,
+          "target": "../../../evidence/SOURCES.md#e507",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "14ab7f67ec95aa609c07940342d4ef1ba727170c",
+      "path": "research/evidence-pilots/screening-investment/SOURCE_CHECK.md",
+      "lineCount": 42,
+      "definitions": 4,
+      "anchors": 4,
+      "linkedDefinitions": 4,
+      "citedSources": [
+        "E026",
+        "E467",
+        "E468",
+        "E478"
+      ],
+      "explicitSources": [
+        "E026",
+        "E456",
+        "E457",
+        "E463",
+        "E464",
+        "E467",
+        "E468",
+        "E478"
+      ],
+      "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E468",
+          "line": 19,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E026",
+          "line": 20,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E467",
+          "line": 21,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E478",
+          "line": 22,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E468",
+          "line": 23,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E456",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E457",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E463",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E464",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        }
+      ],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e467",
+          "line": 36,
+          "ids": [
+            "E467"
+          ],
+          "uses": [
+            {
+              "line": 41,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e468",
+          "line": 37,
+          "ids": [
+            "E468"
+          ],
+          "uses": [
+            {
+              "line": 32,
+              "heading": "Identified parameters and missingness"
+            }
+          ]
+        },
+        {
+          "key": "e026",
+          "line": 38,
+          "ids": [
+            "E026"
+          ],
+          "uses": [
+            {
+              "line": 32,
+              "heading": "Identified parameters and missingness"
+            }
+          ]
+        },
+        {
+          "key": "e478",
+          "line": 39,
+          "ids": [
+            "E478"
+          ],
+          "uses": [
+            {
+              "line": 30,
+              "heading": "Identified parameters and missingness"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 36,
+          "target": "../../../evidence/SOURCES.md#e467",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 37,
+          "target": "../../../evidence/SOURCES.md#e468",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 38,
+          "target": "../../../evidence/SOURCES.md#e026",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 39,
+          "target": "../../../evidence/SOURCES.md#e478",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "3c23e245e4119632f7e64835ddd70ca0e13d22b3",
+      "path": "research/evidence-pilots/screening-investment/ECONOMICS.md",
+      "lineCount": 42,
+      "definitions": 1,
+      "anchors": 2,
+      "linkedDefinitions": 1,
+      "citedSources": [
+        "E478"
+      ],
+      "explicitSources": [],
+      "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e478",
+          "line": 40,
+          "ids": [
+            "E478"
+          ],
+          "uses": [
+            {
+              "line": 7,
+              "heading": "Published model extraction"
+            },
+            {
+              "line": 28,
+              "heading": "Scope of sensitivity analysis"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 40,
+          "target": "../../../evidence/SOURCES.md#e478",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 41,
+          "target": "SOURCE_CHECK.md",
+          "resolved": "research/evidence-pilots/screening-investment/SOURCE_CHECK.md"
+        },
+        {
+          "line": 41,
+          "target": "OPERATIONS.md",
+          "resolved": "research/evidence-pilots/screening-investment/OPERATIONS.md"
+        },
+        {
+          "line": 41,
+          "target": "MODEL.md",
+          "resolved": "research/evidence-pilots/screening-investment/MODEL.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    }
+  ],
+  "summary": {
+    "documents": 6,
+    "lines": 242,
+    "definitions": 27,
+    "linkedDefinitions": 27,
+    "anchors": 31,
+    "citedSources": [
+      "E006",
+      "E026",
+      "E342",
+      "E343",
+      "E344",
+      "E345",
+      "E346",
+      "E467",
+      "E468",
+      "E478",
+      "E505",
+      "E507",
+      "E508",
+      "E509",
+      "E510",
+      "E511",
+      "E512"
+    ],
+    "explicitSources": [
+      "E006",
+      "E026",
+      "E342",
+      "E343",
+      "E344",
+      "E345",
+      "E346",
+      "E456",
+      "E457",
+      "E463",
+      "E464",
+      "E467",
+      "E468",
+      "E478",
+      "E505",
+      "E507",
+      "E508",
+      "E509",
+      "E510",
+      "E511",
+      "E512"
+    ],
+    "explicitClaims": [],
+    "issues": [],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  }
+}

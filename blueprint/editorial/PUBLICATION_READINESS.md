@@ -66,3 +66,7 @@ The current structural evidence inventory contains 462 source records, 196 regis
 ## Selected locator reconciliation
 
 All 12 previously unresolved exact-locator occurrences across the 46-document selected audit have been reconciled to nine existing source identities; the eight affected documents were rerun. The release inventory remains 466 source records and 201 claims. All 994 structural release checks passed; no independent appraisal, sentence-level citation completeness or final publication approval is implied.
+
+## Version-pinned candidate for independent review — 3 December 2026
+
+The [review-freeze package](../../evidence/audit/review-freeze/README.md) pins the candidate after PR #67, preserving all 201 registered claim records and 23 selected documents with actual Git blob identities. The [review plan](../../evidence/audit/review-freeze/REVIEW_PLAN.md) allocates proposed review questions, including unresolved empirical discrepancies. It provides reproducible lexical, change-detection and packet tools, but no actual reviewer appointments, scientific sign-off, full checkout audit or permission to publish.

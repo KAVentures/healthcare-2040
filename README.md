@@ -390,3 +390,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Administrative workflow evidence and paired record verification
 
 [Research package](research/evidence-pilots/administrative-workflows/README.md) · [Study extraction](research/evidence-pilots/administrative-workflows/EXTRACTION.md) · [Comparative protocol](research/evidence-pilots/administrative-workflows/PROTOCOL.md) · [Local measurement worksheet](research/evidence-pilots/administrative-workflows/FIELD_RECORD.md) · [Reproducible audit models](research/evidence-pilots/administrative-workflows/MODEL.md). Separates observed administrative task performance, draft and final record accuracy, actual completed care, and cross-role time and payment flows. No clinical or financial authority.
+
+## Version-pinned independent-review preparation
+
+[Review candidate](evidence/audit/review-freeze/README.md) · [Reviewer plan](evidence/audit/review-freeze/REVIEW_PLAN.md) · [Selected inventory](evidence/audit/review-freeze/STATUS.json) · [Limitations](evidence/audit/review-freeze/LIMITATIONS.md). All 201 registered claims and 23 selected documents are pinned to the revision following PR #67. The selected lexical inventory includes 429 definitions and 489 anchors. No independent reviewer has been appointed, and the snapshot is not publication approval.
