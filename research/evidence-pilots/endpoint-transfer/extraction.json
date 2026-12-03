@@ -1,0 +1,137 @@
+{
+  "schema": "hc2040-endpoint-transfer/0.1",
+  "checked": "2026-12-03",
+  "prescreen": {
+    "source": "E244",
+    "trial": "NCT06561217",
+    "charts": 355,
+    "lung": 195,
+    "colorectal": 160,
+    "criteria": 12,
+    "abstract": {
+      "assisted": 76.5,
+      "human": 71.1
+    },
+    "results": {
+      "assisted": 76.1,
+      "human": 71.5,
+      "ai": 59.9
+    },
+    "time": {
+      "assisted": 37.4,
+      "human": 37.8,
+      "p": 0.513
+    },
+    "registrationAfterCompletion": true,
+    "actualEnrollment": null
+  },
+  "linkHF": {
+    "source": "E241",
+    "trial": "NCT04502563",
+    "randomized": {
+      "intervention": 85,
+      "control": 91
+    },
+    "analyzed": {
+      "intervention": 80,
+      "control": 91
+    },
+    "hospitalized": {
+      "intervention": 13,
+      "control": 17,
+      "hr": 0.9,
+      "ci": [
+        0.43,
+        1.84
+      ]
+    },
+    "composite": {
+      "intervention": 29,
+      "control": 34,
+      "hr": 1.03,
+      "ci": [
+        0.63,
+        1.7
+      ]
+    },
+    "alertDays": {
+      "hr": 0.76,
+      "ci": [
+        0.6,
+        0.97
+      ],
+      "postHoc": true,
+      "sensitivityRR": 0.71,
+      "sensitivityCI": [
+        0.44,
+        1.15
+      ]
+    },
+    "notifications": {
+      "generated": 206,
+      "communicated": 108,
+      "suppressed": 98,
+      "contactWithin1": 70,
+      "within2Additional": 12,
+      "within3Additional": 5,
+      "within5Additional": 5,
+      "noContact": 16
+    },
+    "actualAppropriateAction": null
+  },
+  "timHF": {
+    "sources": [
+      "E237",
+      "E238"
+    ],
+    "trial": "NCT01878630",
+    "originalAnalysis": {
+      "intervention": 765,
+      "control": 773
+    },
+    "extension": {
+      "intervention": 671,
+      "control": 673
+    },
+    "daysLostPercent": {
+      "intervention": 5.95,
+      "control": 6.64,
+      "reportedRatio": 0.79,
+      "ci": [
+        0.78,
+        1.21
+      ]
+    },
+    "combined": {
+      "intervention": 9.28,
+      "control": 11.78,
+      "reportedRatio": 0.79,
+      "ci": [
+        0.62,
+        1
+      ],
+      "p": 0.0486
+    },
+    "notPoweredForExtension": true
+  },
+  "outreach": {
+    "source": "E247",
+    "trial": "NCT06192862",
+    "randomized": 500,
+    "allocationRatio": "1:1",
+    "month3": {
+      "intervention": 36,
+      "control": 27.6,
+      "p": 0.043
+    },
+    "month6": {
+      "intervention": 45.6,
+      "control": 36.4,
+      "p": 0.045
+    },
+    "exactOutcomeDenominators": null,
+    "cancerMortalityEffect": null
+  },
+  "pooledEffect": null,
+  "clinicalAuthorization": false
+}
