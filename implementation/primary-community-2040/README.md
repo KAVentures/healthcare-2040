@@ -38,3 +38,7 @@ The [cross-setting programme](../cross-setting-2040/README.md) connects primary 
 ## Mental healthcare companion
 
 [Voluntary access and continuity](../mental-health-2040/README.md) examines established care comparators, digital participation, human support, withdrawal, reassessment and referral capacity. Research proposals only; no clinical treatment authorization.
+
+## Treatment access and stewardship evaluation
+
+The [stewardship research pilot](../../research/evidence-pilots/stewardship/README.md) compares three distinct algorithm-plus-service studies and supplies a proposed evaluation of actual treatment, receiving service, follow-up, and independently observed recovery. The fictional capacity exercise is not a clinical guideline or resource estimate.
