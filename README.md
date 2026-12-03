@@ -400,3 +400,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Oversight failure and assurance evaluation
 
 [Research package](research/evidence-pilots/oversight-failure/README.md) · [Evidence recheck](research/evidence-pilots/oversight-failure/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/oversight-failure/PROTOCOL.md). Rechecks three registered studies, separates stress failures from real clinical incidence and tests joint correction/introduced-error accounting. No deployment approval.
+
+## Service continuity and recovery assurance
+
+[Research package](research/evidence-pilots/service-continuity/README.md) · [Historical evidence](research/evidence-pilots/service-continuity/EVIDENCE.md) · [Recovery contract](research/evidence-pilots/service-continuity/CONTRACT.md) · [Continuity protocol](research/evidence-pilots/service-continuity/PROTOCOL.md) · [Model results](research/evidence-pilots/service-continuity/MODEL.md). Separates technical restoration, independently verified current-version obligations, actual receiving capability and regional spillover. No live clinical approval.

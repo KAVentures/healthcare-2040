@@ -2624,3 +2624,29 @@ Publisher HTML, Methods, Results Tables 2–3, Discussion inspected 2026-12-03. 
 Ambient digital scribes in health care: a scoping review and evaluation checklist. Lancet Digital Health (2026). https://doi.org/10.1016/j.landig.2026.101109 ; https://pubmed.ncbi.nlm.nih.gov/43103916/
 
 Indexed primary abstract checked 2026-12-03; direct PubMed browser challenge. Search through 10 February 2026, identifies reporting gaps including acoustic capture conditions. Full checklist and included study extraction not inspected; not a new independent intervention trial.
+
+
+## E513
+Ransomware Attack Associated With Disruptions at Adjacent Emergency Departments in the US. JAMA Netw Open (2023). https://doi.org/10.1001/jamanetworkopen.2023.12270 ; https://pubmed.ncbi.nlm.nih.gov/37155166/
+
+Indexed primary abstract and publisher/PMC excerpts checked 2026-12-03; direct HTML blocked. Before/during/after comparison at two adjacent EDs during a 2021 disruption at four hospitals; association, not a causal estimate for AI-specific outages.
+
+## E514
+Ransomware Attacks, ED Visits and Inpatient Admissions in Targeted and Nearby Hospitals. JAMA. 2024;331(24):2129–2131. https://doi.org/10.1001/jama.2024.7752 ; https://pubmed.ncbi.nlm.nih.gov/38809568/
+
+Indexed primary excerpts checked 2026-12-03; direct HTML blocked. California 2014–2020 event-study comparison; distinct historical exposure and design from E513; no transferable AI-specific rate.
+
+## E515
+Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6620179/
+
+Primary HTML Methods, Table 1, Results and Discussion inspected 2026-12-03. Mixed-methods study; incomplete paper records prevent measurement of actual result reporting time. Reported testing turnaround increase is not end-to-end communication or patient harm.
+
+## E516
+Larsen E, Fong A, Wernz C, Ratwani RM. Implications of electronic health record downtime: an analysis of patient safety event reports. J Am Med Inform Assoc. 2018;25(2):187–191. https://doi.org/10.1093/jamia/ocx057 ; https://pubmed.ncbi.nlm.nih.gov/28575417/
+
+Primary PubMed abstract inspected 2026-12-03. Selected narratives among safety reports; report fractions are not rates per patient or outage. No full-text appraisal.
+
+## E517
+ASTP/ONC. 2025 SAFER Guide: Contingency Planning. https://healthit.gov/resources/2025-safer-guide-contingency-planning/ ; https://healthit.gov/clinical-quality-and-safety/safer-guides/selecting-or-upgrading-health-it/
+
+Official indexed HTML landing/overview checked 2026-12-03. Resource page updated May 6, 2026. Guidance identity and scope only; underlying PDF not appraised, no legal compliance or clinical readiness established.

@@ -1,0 +1,260 @@
+{
+  "schema": "hc2040-service-continuity/0.1",
+  "checked": "2026-12-03",
+  "adjacentED": {
+    "source": "E513",
+    "access": "indexed primary publisher and PMC excerpts; direct openings blocked",
+    "design": "before/during/after cohort comparison",
+    "yearOfEvent": 2021,
+    "affectedHospitals": 4,
+    "observedAdjacentEDs": 2,
+    "periodDays": 28,
+    "measures": [
+      {
+        "id": "daily-ed-census",
+        "before": 218.4,
+        "during": 251.4,
+        "reportedRelativeChange": 15.1,
+        "unit": "daily mean visits"
+      },
+      {
+        "id": "ambulance-arrivals",
+        "before": 1741,
+        "during": 2354,
+        "reportedRelativeChange": 35.2,
+        "unit": "period count"
+      },
+      {
+        "id": "admissions",
+        "before": 1614,
+        "during": 1722,
+        "reportedRelativeChange": 6.7,
+        "unit": "period count"
+      },
+      {
+        "id": "left-without-being-seen",
+        "before": 158,
+        "during": 360,
+        "reportedRelativeChange": 127.8,
+        "unit": "period count"
+      },
+      {
+        "id": "left-against-medical-advice",
+        "before": 107,
+        "during": 161,
+        "reportedRelativeChange": 50.4,
+        "unit": "period count"
+      },
+      {
+        "id": "waiting-room",
+        "before": 21,
+        "during": 31,
+        "reportedRelativeChange": 47.6,
+        "unit": "median minutes"
+      },
+      {
+        "id": "admitted-los",
+        "before": 614,
+        "during": 822,
+        "reportedRelativeChange": 33.9,
+        "unit": "median minutes"
+      },
+      {
+        "id": "discharged-los",
+        "before": 290,
+        "during": 307,
+        "reportedRelativeChange": 5.9,
+        "unit": "median minutes"
+      }
+    ],
+    "clinicalHarm": null
+  },
+  "eventStudy": {
+    "source": "E514",
+    "access": "indexed primary excerpts; direct HTML blocked",
+    "period": "2014–2020",
+    "design": "two-stage difference-in-differences event study",
+    "contrasts": [
+      {
+        "endpoint": "ed-visits",
+        "week": 1,
+        "percent": -8.1,
+        "ci": [
+          -14.4,
+          -1.8
+        ]
+      },
+      {
+        "endpoint": "ed-visits",
+        "week": 2,
+        "percent": -16.21,
+        "ci": [
+          -26.58,
+          -5.84
+        ]
+      },
+      {
+        "endpoint": "admissions",
+        "week": 1,
+        "percent": -8.16,
+        "ci": [
+          -19.92,
+          3.6
+        ]
+      },
+      {
+        "endpoint": "admissions",
+        "week": 2,
+        "percent": -16.62,
+        "ci": [
+          -31.28,
+          -2
+        ]
+      }
+    ],
+    "clinicalHarm": null
+  },
+  "lab": {
+    "source": "E515",
+    "access": "PMC full HTML Methods and Results Tables 1 and 3",
+    "reportedTestTypes": 15,
+    "reportedDelayedTypes": 11,
+    "reportedSignificantDelayedTypes": 9,
+    "reportedMeanDelayMinutes": 20,
+    "reportedMeanRelativeDelayPercent": 62,
+    "interviewParticipants": 17,
+    "interviewSessions": 7,
+    "rows": [
+      {
+        "id": "amylase",
+        "normal": 100,
+        "downtime": 8,
+        "percent": 44.74,
+        "markedSignificant": true
+      },
+      {
+        "id": "bmp",
+        "normal": 1118,
+        "downtime": 47,
+        "percent": 38.5,
+        "markedSignificant": true
+      },
+      {
+        "id": "urine-hcg",
+        "normal": 635,
+        "downtime": 8,
+        "percent": 15.88,
+        "markedSignificant": true
+      },
+      {
+        "id": "cbc-diff",
+        "normal": 2285,
+        "downtime": 45,
+        "percent": 32.5,
+        "markedSignificant": true
+      },
+      {
+        "id": "cmp",
+        "normal": 1154,
+        "downtime": 26,
+        "percent": 19.21,
+        "markedSignificant": true
+      },
+      {
+        "id": "drug-screen",
+        "normal": 202,
+        "downtime": 5,
+        "percent": 41.46,
+        "markedSignificant": false
+      },
+      {
+        "id": "lipase",
+        "normal": 581,
+        "downtime": 19,
+        "percent": 57.65,
+        "markedSignificant": true
+      },
+      {
+        "id": "magnesium",
+        "normal": 808,
+        "downtime": 28,
+        "percent": 173.02,
+        "markedSignificant": true
+      },
+      {
+        "id": "phosphorus",
+        "normal": 411,
+        "downtime": 14,
+        "percent": 146.54,
+        "markedSignificant": false
+      },
+      {
+        "id": "pt-inr",
+        "normal": 696,
+        "downtime": 21,
+        "percent": -37.1,
+        "markedSignificant": false
+      },
+      {
+        "id": "ptt",
+        "normal": 122,
+        "downtime": 7,
+        "percent": -8.25,
+        "markedSignificant": false
+      },
+      {
+        "id": "troponin-i",
+        "normal": 1183,
+        "downtime": 35,
+        "percent": 100.65,
+        "markedSignificant": true
+      },
+      {
+        "id": "urine-complete",
+        "normal": 33,
+        "downtime": 10,
+        "percent": -37.28,
+        "markedSignificant": false
+      },
+      {
+        "id": "urine-microscopic",
+        "normal": 1042,
+        "downtime": 9,
+        "percent": -20.83,
+        "markedSignificant": false
+      },
+      {
+        "id": "urine-reflex",
+        "normal": 6,
+        "downtime": 11,
+        "percent": 10.99,
+        "markedSignificant": true
+      }
+    ],
+    "actualReportingTime": null,
+    "clinicalHarm": null
+  },
+  "incidentReports": {
+    "source": "E516",
+    "access": "PubMed abstract",
+    "allReports": 80381,
+    "identifiedDowntimeReports": 76,
+    "labReports": 37,
+    "medicationReports": 11,
+    "procedureAbsentOrNotFollowed": 35,
+    "procedureSuccessfullyExecuted": 21,
+    "figureCategoryCount": 79,
+    "clinicalIncidence": null
+  },
+  "guidance": {
+    "source": "E517",
+    "access": "official indexed HTML landing and overview only",
+    "underlyingPdfAppraised": false
+  },
+  "limitations": [
+    "No patient-level causal inference.",
+    "Counts, means, medians and modeled percentage contrasts are not interchangeable.",
+    "No AI-specific incident rates or transferable local parameters.",
+    "No clinical thresholds or real deployment authority."
+  ]
+}

@@ -44,3 +44,7 @@ The [administrative follow-up preparation example](case-example/README.md) separ
 ## Evidence-grounded oversight evaluation — 3 December 2026
 
 The [oversight-failure research pilot](../../research/evidence-pilots/oversight-failure/README.md) rechecks E008–E010 and supplies a prospective evaluation design for individual review, independent assessment, system monitoring and actual fallback. It distinguishes detection from correction, introduced errors and actual harm; deliberate stress tests do not estimate clinical incidence. No local threshold or release is authorized.
+
+## Continuity and recovery — 3 December 2026
+
+The [service continuity pilot](../../research/evidence-pilots/service-continuity/README.md) adds historical downtime evidence, fictional version-bound reconciliation and a two-service capacity exercise. It distinguishes technical restoration from reconciled obligations and actual authorized clinical reopening. The [field worksheet](../../research/evidence-pilots/service-continuity/FIELD_RECORD.md) requires local independent evidence of ordinary and receiving capacity. No model output grants clinical authority.

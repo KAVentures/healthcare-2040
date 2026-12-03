@@ -1,0 +1,3384 @@
+{
+  "evidence": {
+    "adjacentED": {
+      "source": "E513",
+      "measures": [
+        {
+          "id": "daily-ed-census",
+          "before": 218.4,
+          "during": 251.4,
+          "reportedRelativeChange": 15.1,
+          "unit": "daily mean visits",
+          "rawChange": 33,
+          "derivedRelativeChange": 15.1098901098901
+        },
+        {
+          "id": "ambulance-arrivals",
+          "before": 1741,
+          "during": 2354,
+          "reportedRelativeChange": 35.2,
+          "unit": "period count",
+          "rawChange": 613,
+          "derivedRelativeChange": 35.20964962665134
+        },
+        {
+          "id": "admissions",
+          "before": 1614,
+          "during": 1722,
+          "reportedRelativeChange": 6.7,
+          "unit": "period count",
+          "rawChange": 108,
+          "derivedRelativeChange": 6.691449814126393
+        },
+        {
+          "id": "left-without-being-seen",
+          "before": 158,
+          "during": 360,
+          "reportedRelativeChange": 127.8,
+          "unit": "period count",
+          "rawChange": 202,
+          "derivedRelativeChange": 127.8481012658228
+        },
+        {
+          "id": "left-against-medical-advice",
+          "before": 107,
+          "during": 161,
+          "reportedRelativeChange": 50.4,
+          "unit": "period count",
+          "rawChange": 54,
+          "derivedRelativeChange": 50.46728971962617
+        },
+        {
+          "id": "waiting-room",
+          "before": 21,
+          "during": 31,
+          "reportedRelativeChange": 47.6,
+          "unit": "median minutes",
+          "rawChange": 10,
+          "derivedRelativeChange": 47.61904761904763
+        },
+        {
+          "id": "admitted-los",
+          "before": 614,
+          "during": 822,
+          "reportedRelativeChange": 33.9,
+          "unit": "median minutes",
+          "rawChange": 208,
+          "derivedRelativeChange": 33.87622149837133
+        },
+        {
+          "id": "discharged-los",
+          "before": 290,
+          "during": 307,
+          "reportedRelativeChange": 5.9,
+          "unit": "median minutes",
+          "rawChange": 17,
+          "derivedRelativeChange": 5.862068965517242
+        }
+      ],
+      "clinicalHarm": null
+    },
+    "eventStudy": {
+      "source": "E514",
+      "contrasts": [
+        {
+          "endpoint": "ed-visits",
+          "week": 1,
+          "percent": -8.1,
+          "ci": [
+            -14.4,
+            -1.8
+          ]
+        },
+        {
+          "endpoint": "ed-visits",
+          "week": 2,
+          "percent": -16.21,
+          "ci": [
+            -26.58,
+            -5.84
+          ]
+        },
+        {
+          "endpoint": "admissions",
+          "week": 1,
+          "percent": -8.16,
+          "ci": [
+            -19.92,
+            3.6
+          ]
+        },
+        {
+          "endpoint": "admissions",
+          "week": 2,
+          "percent": -16.62,
+          "ci": [
+            -31.28,
+            -2
+          ]
+        }
+      ],
+      "rawDisplacedVisits": null,
+      "clinicalHarm": null
+    },
+    "lab": {
+      "source": "E515",
+      "normalRecordedTests": 10376,
+      "downtimeRecordedTests": 293,
+      "testTypes": 15,
+      "positiveContrasts": 11,
+      "markedSignificant": 9,
+      "simpleUnweightedMeanPercent": 38.51199999999999,
+      "reportedMeanRelativeDelayPercent": 62,
+      "actualReportingTime": null,
+      "clinicalHarm": null,
+      "causalInference": false
+    },
+    "incidentReports": {
+      "source": "E516",
+      "reportFraction": 0.0009454970702031574,
+      "labFraction": 0.4868421052631579,
+      "medicationFraction": 0.14473684210526316,
+      "procedureAbsentOrNotFollowedFraction": 0.4605263157894737,
+      "procedureSuccessfullyExecutedFraction": 0.27631578947368424,
+      "remainingProcedureRecords": 20,
+      "figureCategoryCount": 79,
+      "clinicalIncidence": null
+    },
+    "clinicalAuthorization": false
+  },
+  "ledger": [
+    {
+      "synthetic": true,
+      "configuration": "fictional-v1",
+      "cutoff": 5,
+      "mode": "suspended",
+      "reconciliation": null,
+      "eligible": 3,
+      "mature": 1,
+      "pending": 2,
+      "verified": 1,
+      "verifiedByDue": 1,
+      "unresolvedMature": 0,
+      "conditionalTimelyRange": [
+        1,
+        1
+      ],
+      "rejectedEvents": 1,
+      "duplicateObservations": 1,
+      "distinctAttempts": 3,
+      "decisions": [
+        {
+          "id": "event-01",
+          "type": "register",
+          "at": 0,
+          "recorded": 0,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-02",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-03",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "duplicate-send-observation"
+        },
+        {
+          "id": "event-04",
+          "type": "receipt",
+          "at": 2,
+          "recorded": 2,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-05",
+          "type": "handle",
+          "at": 3,
+          "recorded": 3,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-06",
+          "type": "verify",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-07",
+          "type": "register",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-08",
+          "type": "suspend",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-09",
+          "type": "send",
+          "at": 5,
+          "recorded": 5,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-10",
+          "type": "register",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "event-08",
+          "at": 5,
+          "recorded": 5,
+          "mode": "suspended"
+        }
+      ],
+      "bySite": [
+        {
+          "site": "local",
+          "eligible": 2,
+          "mature": 1,
+          "verified": 1,
+          "verifiedByDue": 1,
+          "unresolved": 0
+        },
+        {
+          "site": "neighbor",
+          "eligible": 1,
+          "mature": 0,
+          "verified": 0,
+          "verifiedByDue": 0,
+          "unresolved": 0
+        }
+      ],
+      "obligations": [
+        {
+          "id": "a",
+          "site": "local",
+          "opened": 0,
+          "due": 5,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "a1",
+            "at": 4,
+            "recorded": 4,
+            "evidence": "a-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "a1",
+              "obligation": "a",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 0,
+              "sent": 1,
+              "sendObservations": 2,
+              "receipt": {
+                "at": 2,
+                "evidence": "a-receipt"
+              },
+              "handling": {
+                "at": 3,
+                "evidence": "a-handle"
+              },
+              "verification": {
+                "at": 4,
+                "recorded": 4,
+                "evidence": "a-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "b",
+          "site": "local",
+          "opened": 0,
+          "due": 12,
+          "current": "v1",
+          "mature": false,
+          "attempts": 2,
+          "currentAttempts": 2,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "b1",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 4,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": true
+            },
+            {
+              "id": "b2",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 5,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "c",
+          "site": "neighbor",
+          "opened": 0,
+          "due": 14,
+          "current": "v1",
+          "mature": false,
+          "attempts": 0,
+          "currentAttempts": 0,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [],
+          "actualPatientOutcome": null
+        }
+      ],
+      "clinicalAuthorization": false,
+      "actualHarm": null
+    },
+    {
+      "synthetic": true,
+      "configuration": "fictional-v1",
+      "cutoff": 12,
+      "mode": "restored-unreconciled",
+      "reconciliation": null,
+      "eligible": 4,
+      "mature": 2,
+      "pending": 2,
+      "verified": 1,
+      "verifiedByDue": 1,
+      "unresolvedMature": 1,
+      "conditionalTimelyRange": [
+        0.5,
+        1
+      ],
+      "rejectedEvents": 6,
+      "duplicateObservations": 1,
+      "distinctAttempts": 5,
+      "decisions": [
+        {
+          "id": "event-01",
+          "type": "register",
+          "at": 0,
+          "recorded": 0,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-02",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-03",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "duplicate-send-observation"
+        },
+        {
+          "id": "event-04",
+          "type": "receipt",
+          "at": 2,
+          "recorded": 2,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-05",
+          "type": "handle",
+          "at": 3,
+          "recorded": 3,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-06",
+          "type": "verify",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-07",
+          "type": "register",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-08",
+          "type": "suspend",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-09",
+          "type": "send",
+          "at": 5,
+          "recorded": 5,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-10",
+          "type": "register",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-11",
+          "type": "send",
+          "at": 6,
+          "recorded": 6,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-12",
+          "type": "receipt",
+          "at": 6,
+          "recorded": 6,
+          "accepted": false,
+          "reason": "receiver-mismatch"
+        },
+        {
+          "id": "event-13",
+          "type": "receipt",
+          "at": 7,
+          "recorded": 7,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-14",
+          "type": "handle",
+          "at": 8,
+          "recorded": 8,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-15",
+          "type": "verify",
+          "at": 9,
+          "recorded": 9,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-16",
+          "type": "restore",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-17",
+          "type": "register",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-18",
+          "type": "send",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-19",
+          "type": "reconcile",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "distinct-reviewer-required"
+        },
+        {
+          "id": "event-20",
+          "type": "reconcile",
+          "at": 11,
+          "recorded": 11,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-21",
+          "type": "revise",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-22",
+          "type": "reopen",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "reconciliation-required"
+        },
+        {
+          "id": "event-23",
+          "type": "receipt",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "stale-attempt"
+        },
+        {
+          "id": "event-24",
+          "type": "register",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-25",
+          "type": "send",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "event-08",
+          "at": 5,
+          "recorded": 5,
+          "mode": "suspended"
+        },
+        {
+          "event": "event-16",
+          "at": 10,
+          "recorded": 10,
+          "mode": "restored-unreconciled"
+        }
+      ],
+      "bySite": [
+        {
+          "site": "local",
+          "eligible": 3,
+          "mature": 2,
+          "verified": 1,
+          "verifiedByDue": 1,
+          "unresolved": 1
+        },
+        {
+          "site": "neighbor",
+          "eligible": 1,
+          "mature": 0,
+          "verified": 0,
+          "verifiedByDue": 0,
+          "unresolved": 0
+        }
+      ],
+      "obligations": [
+        {
+          "id": "a",
+          "site": "local",
+          "opened": 0,
+          "due": 5,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "a1",
+            "at": 4,
+            "recorded": 4,
+            "evidence": "a-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "a1",
+              "obligation": "a",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 0,
+              "sent": 1,
+              "sendObservations": 2,
+              "receipt": {
+                "at": 2,
+                "evidence": "a-receipt"
+              },
+              "handling": {
+                "at": 3,
+                "evidence": "a-handle"
+              },
+              "verification": {
+                "at": 4,
+                "recorded": 4,
+                "evidence": "a-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "b",
+          "site": "local",
+          "opened": 0,
+          "due": 12,
+          "current": "v2",
+          "mature": true,
+          "attempts": 3,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 1,
+          "staleAttempts": 2,
+          "attemptRows": [
+            {
+              "id": "b1",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 4,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": false
+            },
+            {
+              "id": "b2",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 5,
+              "sent": 6,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 7,
+                "evidence": "b-receipt"
+              },
+              "handling": {
+                "at": 8,
+                "evidence": "b-handle"
+              },
+              "verification": {
+                "at": 9,
+                "recorded": 9,
+                "evidence": "b-verification",
+                "actor": "reviewer"
+              },
+              "current": false
+            },
+            {
+              "id": "b3",
+              "obligation": "b",
+              "version": "v2",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 12,
+              "sent": 12,
+              "sendObservations": 1,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "c",
+          "site": "neighbor",
+          "opened": 0,
+          "due": 14,
+          "current": "v1",
+          "mature": false,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "c1",
+              "obligation": "c",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "neighbor-receiver",
+              "sender": "sender",
+              "registered": 10,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "d",
+          "site": "local",
+          "opened": 10,
+          "due": 22,
+          "current": "v1",
+          "mature": false,
+          "attempts": 0,
+          "currentAttempts": 0,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [],
+          "actualPatientOutcome": null
+        }
+      ],
+      "clinicalAuthorization": false,
+      "actualHarm": null
+    },
+    {
+      "synthetic": true,
+      "configuration": "fictional-v1",
+      "cutoff": 16,
+      "mode": "available",
+      "reconciliation": null,
+      "eligible": 4,
+      "mature": 3,
+      "pending": 1,
+      "verified": 2,
+      "verifiedByDue": 1,
+      "unresolvedMature": 1,
+      "conditionalTimelyRange": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "rejectedEvents": 6,
+      "duplicateObservations": 1,
+      "distinctAttempts": 5,
+      "decisions": [
+        {
+          "id": "event-01",
+          "type": "register",
+          "at": 0,
+          "recorded": 0,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-02",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-03",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "duplicate-send-observation"
+        },
+        {
+          "id": "event-04",
+          "type": "receipt",
+          "at": 2,
+          "recorded": 2,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-05",
+          "type": "handle",
+          "at": 3,
+          "recorded": 3,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-06",
+          "type": "verify",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-07",
+          "type": "register",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-08",
+          "type": "suspend",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-09",
+          "type": "send",
+          "at": 5,
+          "recorded": 5,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-10",
+          "type": "register",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-11",
+          "type": "send",
+          "at": 6,
+          "recorded": 6,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-12",
+          "type": "receipt",
+          "at": 6,
+          "recorded": 6,
+          "accepted": false,
+          "reason": "receiver-mismatch"
+        },
+        {
+          "id": "event-13",
+          "type": "receipt",
+          "at": 7,
+          "recorded": 7,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-14",
+          "type": "handle",
+          "at": 8,
+          "recorded": 8,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-15",
+          "type": "verify",
+          "at": 9,
+          "recorded": 9,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-16",
+          "type": "restore",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-17",
+          "type": "register",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-18",
+          "type": "send",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-19",
+          "type": "reconcile",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "distinct-reviewer-required"
+        },
+        {
+          "id": "event-20",
+          "type": "reconcile",
+          "at": 11,
+          "recorded": 11,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-21",
+          "type": "revise",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-22",
+          "type": "reopen",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "reconciliation-required"
+        },
+        {
+          "id": "event-23",
+          "type": "receipt",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "stale-attempt"
+        },
+        {
+          "id": "event-24",
+          "type": "register",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-25",
+          "type": "send",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-26",
+          "type": "receipt",
+          "at": 13,
+          "recorded": 13,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-27",
+          "type": "handle",
+          "at": 14,
+          "recorded": 14,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-28",
+          "type": "verify",
+          "at": 15,
+          "recorded": 15,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-29",
+          "type": "reconcile",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-30",
+          "type": "reopen",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "fictional-structural-reopen"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "event-08",
+          "at": 5,
+          "recorded": 5,
+          "mode": "suspended"
+        },
+        {
+          "event": "event-16",
+          "at": 10,
+          "recorded": 10,
+          "mode": "restored-unreconciled"
+        },
+        {
+          "event": "event-30",
+          "at": 16,
+          "recorded": 16,
+          "mode": "available"
+        }
+      ],
+      "bySite": [
+        {
+          "site": "local",
+          "eligible": 3,
+          "mature": 2,
+          "verified": 2,
+          "verifiedByDue": 1,
+          "unresolved": 0
+        },
+        {
+          "site": "neighbor",
+          "eligible": 1,
+          "mature": 1,
+          "verified": 0,
+          "verifiedByDue": 0,
+          "unresolved": 1
+        }
+      ],
+      "obligations": [
+        {
+          "id": "a",
+          "site": "local",
+          "opened": 0,
+          "due": 5,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "a1",
+            "at": 4,
+            "recorded": 4,
+            "evidence": "a-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "a1",
+              "obligation": "a",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 0,
+              "sent": 1,
+              "sendObservations": 2,
+              "receipt": {
+                "at": 2,
+                "evidence": "a-receipt"
+              },
+              "handling": {
+                "at": 3,
+                "evidence": "a-handle"
+              },
+              "verification": {
+                "at": 4,
+                "recorded": 4,
+                "evidence": "a-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "b",
+          "site": "local",
+          "opened": 0,
+          "due": 12,
+          "current": "v2",
+          "mature": true,
+          "attempts": 3,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v2",
+            "attempt": "b3",
+            "at": 15,
+            "recorded": 15,
+            "evidence": "b2-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 1,
+          "staleAttempts": 2,
+          "attemptRows": [
+            {
+              "id": "b1",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 4,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": false
+            },
+            {
+              "id": "b2",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 5,
+              "sent": 6,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 7,
+                "evidence": "b-receipt"
+              },
+              "handling": {
+                "at": 8,
+                "evidence": "b-handle"
+              },
+              "verification": {
+                "at": 9,
+                "recorded": 9,
+                "evidence": "b-verification",
+                "actor": "reviewer"
+              },
+              "current": false
+            },
+            {
+              "id": "b3",
+              "obligation": "b",
+              "version": "v2",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 12,
+              "sent": 12,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 13,
+                "evidence": "b2-receipt"
+              },
+              "handling": {
+                "at": 14,
+                "evidence": "b2-handle"
+              },
+              "verification": {
+                "at": 15,
+                "recorded": 15,
+                "evidence": "b2-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "c",
+          "site": "neighbor",
+          "opened": 0,
+          "due": 14,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "c1",
+              "obligation": "c",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "neighbor-receiver",
+              "sender": "sender",
+              "registered": 10,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "d",
+          "site": "local",
+          "opened": 10,
+          "due": 22,
+          "current": "v1",
+          "mature": false,
+          "attempts": 0,
+          "currentAttempts": 0,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [],
+          "actualPatientOutcome": null
+        }
+      ],
+      "clinicalAuthorization": false,
+      "actualHarm": null
+    },
+    {
+      "synthetic": true,
+      "configuration": "fictional-v1",
+      "cutoff": 22,
+      "mode": "available",
+      "reconciliation": null,
+      "eligible": 5,
+      "mature": 4,
+      "pending": 1,
+      "verified": 3,
+      "verifiedByDue": 1,
+      "unresolvedMature": 1,
+      "conditionalTimelyRange": [
+        0.25,
+        0.5
+      ],
+      "rejectedEvents": 6,
+      "duplicateObservations": 1,
+      "distinctAttempts": 6,
+      "decisions": [
+        {
+          "id": "event-01",
+          "type": "register",
+          "at": 0,
+          "recorded": 0,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-02",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-03",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "duplicate-send-observation"
+        },
+        {
+          "id": "event-04",
+          "type": "receipt",
+          "at": 2,
+          "recorded": 2,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-05",
+          "type": "handle",
+          "at": 3,
+          "recorded": 3,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-06",
+          "type": "verify",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-07",
+          "type": "register",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-08",
+          "type": "suspend",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-09",
+          "type": "send",
+          "at": 5,
+          "recorded": 5,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-10",
+          "type": "register",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-11",
+          "type": "send",
+          "at": 6,
+          "recorded": 6,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-12",
+          "type": "receipt",
+          "at": 6,
+          "recorded": 6,
+          "accepted": false,
+          "reason": "receiver-mismatch"
+        },
+        {
+          "id": "event-13",
+          "type": "receipt",
+          "at": 7,
+          "recorded": 7,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-14",
+          "type": "handle",
+          "at": 8,
+          "recorded": 8,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-15",
+          "type": "verify",
+          "at": 9,
+          "recorded": 9,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-16",
+          "type": "restore",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-17",
+          "type": "register",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-18",
+          "type": "send",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-19",
+          "type": "reconcile",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "distinct-reviewer-required"
+        },
+        {
+          "id": "event-20",
+          "type": "reconcile",
+          "at": 11,
+          "recorded": 11,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-21",
+          "type": "revise",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-22",
+          "type": "reopen",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "reconciliation-required"
+        },
+        {
+          "id": "event-23",
+          "type": "receipt",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "stale-attempt"
+        },
+        {
+          "id": "event-24",
+          "type": "register",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-25",
+          "type": "send",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-26",
+          "type": "receipt",
+          "at": 13,
+          "recorded": 13,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-27",
+          "type": "handle",
+          "at": 14,
+          "recorded": 14,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-28",
+          "type": "verify",
+          "at": 15,
+          "recorded": 15,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-29",
+          "type": "reconcile",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-30",
+          "type": "reopen",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "fictional-structural-reopen"
+        },
+        {
+          "id": "event-31",
+          "type": "send",
+          "at": 17,
+          "recorded": 17,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-32",
+          "type": "receipt",
+          "at": 18,
+          "recorded": 18,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-33",
+          "type": "handle",
+          "at": 19,
+          "recorded": 19,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-34",
+          "type": "verify",
+          "at": 19,
+          "recorded": 19,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-35",
+          "type": "register",
+          "at": 20,
+          "recorded": 20,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-36",
+          "type": "send",
+          "at": 20,
+          "recorded": 20,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-37",
+          "type": "receipt",
+          "at": 21,
+          "recorded": 21,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-38",
+          "type": "handle",
+          "at": 22,
+          "recorded": 22,
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "event-08",
+          "at": 5,
+          "recorded": 5,
+          "mode": "suspended"
+        },
+        {
+          "event": "event-16",
+          "at": 10,
+          "recorded": 10,
+          "mode": "restored-unreconciled"
+        },
+        {
+          "event": "event-30",
+          "at": 16,
+          "recorded": 16,
+          "mode": "available"
+        }
+      ],
+      "bySite": [
+        {
+          "site": "local",
+          "eligible": 3,
+          "mature": 3,
+          "verified": 2,
+          "verifiedByDue": 1,
+          "unresolved": 1
+        },
+        {
+          "site": "neighbor",
+          "eligible": 2,
+          "mature": 1,
+          "verified": 1,
+          "verifiedByDue": 0,
+          "unresolved": 0
+        }
+      ],
+      "obligations": [
+        {
+          "id": "a",
+          "site": "local",
+          "opened": 0,
+          "due": 5,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "a1",
+            "at": 4,
+            "recorded": 4,
+            "evidence": "a-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "a1",
+              "obligation": "a",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 0,
+              "sent": 1,
+              "sendObservations": 2,
+              "receipt": {
+                "at": 2,
+                "evidence": "a-receipt"
+              },
+              "handling": {
+                "at": 3,
+                "evidence": "a-handle"
+              },
+              "verification": {
+                "at": 4,
+                "recorded": 4,
+                "evidence": "a-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "b",
+          "site": "local",
+          "opened": 0,
+          "due": 12,
+          "current": "v2",
+          "mature": true,
+          "attempts": 3,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v2",
+            "attempt": "b3",
+            "at": 15,
+            "recorded": 15,
+            "evidence": "b2-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 1,
+          "staleAttempts": 2,
+          "attemptRows": [
+            {
+              "id": "b1",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 4,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": false
+            },
+            {
+              "id": "b2",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 5,
+              "sent": 6,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 7,
+                "evidence": "b-receipt"
+              },
+              "handling": {
+                "at": 8,
+                "evidence": "b-handle"
+              },
+              "verification": {
+                "at": 9,
+                "recorded": 9,
+                "evidence": "b-verification",
+                "actor": "reviewer"
+              },
+              "current": false
+            },
+            {
+              "id": "b3",
+              "obligation": "b",
+              "version": "v2",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 12,
+              "sent": 12,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 13,
+                "evidence": "b2-receipt"
+              },
+              "handling": {
+                "at": 14,
+                "evidence": "b2-handle"
+              },
+              "verification": {
+                "at": 15,
+                "recorded": 15,
+                "evidence": "b2-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "c",
+          "site": "neighbor",
+          "opened": 0,
+          "due": 14,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v1",
+            "attempt": "c1",
+            "at": 19,
+            "recorded": 19,
+            "evidence": "c-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "c1",
+              "obligation": "c",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "neighbor-receiver",
+              "sender": "sender",
+              "registered": 10,
+              "sent": 17,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 18,
+                "evidence": "c-receipt"
+              },
+              "handling": {
+                "at": 19,
+                "evidence": "c-handle"
+              },
+              "verification": {
+                "at": 19,
+                "recorded": 19,
+                "evidence": "c-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "d",
+          "site": "local",
+          "opened": 10,
+          "due": 22,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "d1",
+              "obligation": "d",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 20,
+              "sent": 20,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 21,
+                "evidence": "d-receipt"
+              },
+              "handling": {
+                "at": 22,
+                "evidence": "d-handle"
+              },
+              "verification": null,
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "e",
+          "site": "neighbor",
+          "opened": 20,
+          "due": 28,
+          "current": "v1",
+          "mature": false,
+          "attempts": 0,
+          "currentAttempts": 0,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [],
+          "actualPatientOutcome": null
+        }
+      ],
+      "clinicalAuthorization": false,
+      "actualHarm": null
+    },
+    {
+      "synthetic": true,
+      "configuration": "fictional-v1",
+      "cutoff": 25,
+      "mode": "available",
+      "reconciliation": null,
+      "eligible": 5,
+      "mature": 4,
+      "pending": 1,
+      "verified": 4,
+      "verifiedByDue": 2,
+      "unresolvedMature": 0,
+      "conditionalTimelyRange": [
+        0.5,
+        0.5
+      ],
+      "rejectedEvents": 6,
+      "duplicateObservations": 1,
+      "distinctAttempts": 6,
+      "decisions": [
+        {
+          "id": "event-01",
+          "type": "register",
+          "at": 0,
+          "recorded": 0,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-02",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-03",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "duplicate-send-observation"
+        },
+        {
+          "id": "event-04",
+          "type": "receipt",
+          "at": 2,
+          "recorded": 2,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-05",
+          "type": "handle",
+          "at": 3,
+          "recorded": 3,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-06",
+          "type": "verify",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-07",
+          "type": "register",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-08",
+          "type": "suspend",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-09",
+          "type": "send",
+          "at": 5,
+          "recorded": 5,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-10",
+          "type": "register",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-11",
+          "type": "send",
+          "at": 6,
+          "recorded": 6,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-12",
+          "type": "receipt",
+          "at": 6,
+          "recorded": 6,
+          "accepted": false,
+          "reason": "receiver-mismatch"
+        },
+        {
+          "id": "event-13",
+          "type": "receipt",
+          "at": 7,
+          "recorded": 7,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-14",
+          "type": "handle",
+          "at": 8,
+          "recorded": 8,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-15",
+          "type": "verify",
+          "at": 9,
+          "recorded": 9,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-16",
+          "type": "restore",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-17",
+          "type": "register",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-18",
+          "type": "send",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-19",
+          "type": "reconcile",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "distinct-reviewer-required"
+        },
+        {
+          "id": "event-20",
+          "type": "reconcile",
+          "at": 11,
+          "recorded": 11,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-21",
+          "type": "revise",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-22",
+          "type": "reopen",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "reconciliation-required"
+        },
+        {
+          "id": "event-23",
+          "type": "receipt",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "stale-attempt"
+        },
+        {
+          "id": "event-24",
+          "type": "register",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-25",
+          "type": "send",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-26",
+          "type": "receipt",
+          "at": 13,
+          "recorded": 13,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-27",
+          "type": "handle",
+          "at": 14,
+          "recorded": 14,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-28",
+          "type": "verify",
+          "at": 15,
+          "recorded": 15,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-29",
+          "type": "reconcile",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-30",
+          "type": "reopen",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "fictional-structural-reopen"
+        },
+        {
+          "id": "event-31",
+          "type": "send",
+          "at": 17,
+          "recorded": 17,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-32",
+          "type": "receipt",
+          "at": 18,
+          "recorded": 18,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-33",
+          "type": "handle",
+          "at": 19,
+          "recorded": 19,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-34",
+          "type": "verify",
+          "at": 19,
+          "recorded": 19,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-35",
+          "type": "register",
+          "at": 20,
+          "recorded": 20,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-36",
+          "type": "send",
+          "at": 20,
+          "recorded": 20,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-37",
+          "type": "receipt",
+          "at": 21,
+          "recorded": 21,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-38",
+          "type": "handle",
+          "at": 22,
+          "recorded": 22,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-39",
+          "type": "verify",
+          "at": 22,
+          "recorded": 25,
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "event-08",
+          "at": 5,
+          "recorded": 5,
+          "mode": "suspended"
+        },
+        {
+          "event": "event-16",
+          "at": 10,
+          "recorded": 10,
+          "mode": "restored-unreconciled"
+        },
+        {
+          "event": "event-30",
+          "at": 16,
+          "recorded": 16,
+          "mode": "available"
+        }
+      ],
+      "bySite": [
+        {
+          "site": "local",
+          "eligible": 3,
+          "mature": 3,
+          "verified": 3,
+          "verifiedByDue": 2,
+          "unresolved": 0
+        },
+        {
+          "site": "neighbor",
+          "eligible": 2,
+          "mature": 1,
+          "verified": 1,
+          "verifiedByDue": 0,
+          "unresolved": 0
+        }
+      ],
+      "obligations": [
+        {
+          "id": "a",
+          "site": "local",
+          "opened": 0,
+          "due": 5,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "a1",
+            "at": 4,
+            "recorded": 4,
+            "evidence": "a-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "a1",
+              "obligation": "a",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 0,
+              "sent": 1,
+              "sendObservations": 2,
+              "receipt": {
+                "at": 2,
+                "evidence": "a-receipt"
+              },
+              "handling": {
+                "at": 3,
+                "evidence": "a-handle"
+              },
+              "verification": {
+                "at": 4,
+                "recorded": 4,
+                "evidence": "a-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "b",
+          "site": "local",
+          "opened": 0,
+          "due": 12,
+          "current": "v2",
+          "mature": true,
+          "attempts": 3,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v2",
+            "attempt": "b3",
+            "at": 15,
+            "recorded": 15,
+            "evidence": "b2-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 1,
+          "staleAttempts": 2,
+          "attemptRows": [
+            {
+              "id": "b1",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 4,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": false
+            },
+            {
+              "id": "b2",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 5,
+              "sent": 6,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 7,
+                "evidence": "b-receipt"
+              },
+              "handling": {
+                "at": 8,
+                "evidence": "b-handle"
+              },
+              "verification": {
+                "at": 9,
+                "recorded": 9,
+                "evidence": "b-verification",
+                "actor": "reviewer"
+              },
+              "current": false
+            },
+            {
+              "id": "b3",
+              "obligation": "b",
+              "version": "v2",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 12,
+              "sent": 12,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 13,
+                "evidence": "b2-receipt"
+              },
+              "handling": {
+                "at": 14,
+                "evidence": "b2-handle"
+              },
+              "verification": {
+                "at": 15,
+                "recorded": 15,
+                "evidence": "b2-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "c",
+          "site": "neighbor",
+          "opened": 0,
+          "due": 14,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v1",
+            "attempt": "c1",
+            "at": 19,
+            "recorded": 19,
+            "evidence": "c-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "c1",
+              "obligation": "c",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "neighbor-receiver",
+              "sender": "sender",
+              "registered": 10,
+              "sent": 17,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 18,
+                "evidence": "c-receipt"
+              },
+              "handling": {
+                "at": 19,
+                "evidence": "c-handle"
+              },
+              "verification": {
+                "at": 19,
+                "recorded": 19,
+                "evidence": "c-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "d",
+          "site": "local",
+          "opened": 10,
+          "due": 22,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "d1",
+            "at": 22,
+            "recorded": 25,
+            "evidence": "d-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "d1",
+              "obligation": "d",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 20,
+              "sent": 20,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 21,
+                "evidence": "d-receipt"
+              },
+              "handling": {
+                "at": 22,
+                "evidence": "d-handle"
+              },
+              "verification": {
+                "at": 22,
+                "recorded": 25,
+                "evidence": "d-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "e",
+          "site": "neighbor",
+          "opened": 20,
+          "due": 28,
+          "current": "v1",
+          "mature": false,
+          "attempts": 0,
+          "currentAttempts": 0,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [],
+          "actualPatientOutcome": null
+        }
+      ],
+      "clinicalAuthorization": false,
+      "actualHarm": null
+    },
+    {
+      "synthetic": true,
+      "configuration": "fictional-v1",
+      "cutoff": 30,
+      "mode": "available",
+      "reconciliation": null,
+      "eligible": 5,
+      "mature": 5,
+      "pending": 0,
+      "verified": 4,
+      "verifiedByDue": 2,
+      "unresolvedMature": 1,
+      "conditionalTimelyRange": [
+        0.4,
+        0.6
+      ],
+      "rejectedEvents": 6,
+      "duplicateObservations": 1,
+      "distinctAttempts": 6,
+      "decisions": [
+        {
+          "id": "event-01",
+          "type": "register",
+          "at": 0,
+          "recorded": 0,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-02",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-03",
+          "type": "send",
+          "at": 1,
+          "recorded": 1,
+          "accepted": true,
+          "reason": "duplicate-send-observation"
+        },
+        {
+          "id": "event-04",
+          "type": "receipt",
+          "at": 2,
+          "recorded": 2,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-05",
+          "type": "handle",
+          "at": 3,
+          "recorded": 3,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-06",
+          "type": "verify",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-07",
+          "type": "register",
+          "at": 4,
+          "recorded": 4,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-08",
+          "type": "suspend",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-09",
+          "type": "send",
+          "at": 5,
+          "recorded": 5,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-10",
+          "type": "register",
+          "at": 5,
+          "recorded": 5,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-11",
+          "type": "send",
+          "at": 6,
+          "recorded": 6,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-12",
+          "type": "receipt",
+          "at": 6,
+          "recorded": 6,
+          "accepted": false,
+          "reason": "receiver-mismatch"
+        },
+        {
+          "id": "event-13",
+          "type": "receipt",
+          "at": 7,
+          "recorded": 7,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-14",
+          "type": "handle",
+          "at": 8,
+          "recorded": 8,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-15",
+          "type": "verify",
+          "at": 9,
+          "recorded": 9,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-16",
+          "type": "restore",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-17",
+          "type": "register",
+          "at": 10,
+          "recorded": 10,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-18",
+          "type": "send",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "candidate-blocked"
+        },
+        {
+          "id": "event-19",
+          "type": "reconcile",
+          "at": 10,
+          "recorded": 10,
+          "accepted": false,
+          "reason": "distinct-reviewer-required"
+        },
+        {
+          "id": "event-20",
+          "type": "reconcile",
+          "at": 11,
+          "recorded": 11,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-21",
+          "type": "revise",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-22",
+          "type": "reopen",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "reconciliation-required"
+        },
+        {
+          "id": "event-23",
+          "type": "receipt",
+          "at": 12,
+          "recorded": 12,
+          "accepted": false,
+          "reason": "stale-attempt"
+        },
+        {
+          "id": "event-24",
+          "type": "register",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-25",
+          "type": "send",
+          "at": 12,
+          "recorded": 12,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-26",
+          "type": "receipt",
+          "at": 13,
+          "recorded": 13,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-27",
+          "type": "handle",
+          "at": 14,
+          "recorded": 14,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-28",
+          "type": "verify",
+          "at": 15,
+          "recorded": 15,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-29",
+          "type": "reconcile",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-30",
+          "type": "reopen",
+          "at": 16,
+          "recorded": 16,
+          "accepted": true,
+          "reason": "fictional-structural-reopen"
+        },
+        {
+          "id": "event-31",
+          "type": "send",
+          "at": 17,
+          "recorded": 17,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-32",
+          "type": "receipt",
+          "at": 18,
+          "recorded": 18,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-33",
+          "type": "handle",
+          "at": 19,
+          "recorded": 19,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-34",
+          "type": "verify",
+          "at": 19,
+          "recorded": 19,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-35",
+          "type": "register",
+          "at": 20,
+          "recorded": 20,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-36",
+          "type": "send",
+          "at": 20,
+          "recorded": 20,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-37",
+          "type": "receipt",
+          "at": 21,
+          "recorded": 21,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-38",
+          "type": "handle",
+          "at": 22,
+          "recorded": 22,
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "event-39",
+          "type": "verify",
+          "at": 22,
+          "recorded": 25,
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "event-08",
+          "at": 5,
+          "recorded": 5,
+          "mode": "suspended"
+        },
+        {
+          "event": "event-16",
+          "at": 10,
+          "recorded": 10,
+          "mode": "restored-unreconciled"
+        },
+        {
+          "event": "event-30",
+          "at": 16,
+          "recorded": 16,
+          "mode": "available"
+        }
+      ],
+      "bySite": [
+        {
+          "site": "local",
+          "eligible": 3,
+          "mature": 3,
+          "verified": 3,
+          "verifiedByDue": 2,
+          "unresolved": 0
+        },
+        {
+          "site": "neighbor",
+          "eligible": 2,
+          "mature": 2,
+          "verified": 1,
+          "verifiedByDue": 0,
+          "unresolved": 1
+        }
+      ],
+      "obligations": [
+        {
+          "id": "a",
+          "site": "local",
+          "opened": 0,
+          "due": 5,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "a1",
+            "at": 4,
+            "recorded": 4,
+            "evidence": "a-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "a1",
+              "obligation": "a",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 0,
+              "sent": 1,
+              "sendObservations": 2,
+              "receipt": {
+                "at": 2,
+                "evidence": "a-receipt"
+              },
+              "handling": {
+                "at": 3,
+                "evidence": "a-handle"
+              },
+              "verification": {
+                "at": 4,
+                "recorded": 4,
+                "evidence": "a-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "b",
+          "site": "local",
+          "opened": 0,
+          "due": 12,
+          "current": "v2",
+          "mature": true,
+          "attempts": 3,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v2",
+            "attempt": "b3",
+            "at": 15,
+            "recorded": 15,
+            "evidence": "b2-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 1,
+          "staleAttempts": 2,
+          "attemptRows": [
+            {
+              "id": "b1",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 4,
+              "sent": null,
+              "sendObservations": 0,
+              "receipt": null,
+              "handling": null,
+              "verification": null,
+              "current": false
+            },
+            {
+              "id": "b2",
+              "obligation": "b",
+              "version": "v1",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 5,
+              "sent": 6,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 7,
+                "evidence": "b-receipt"
+              },
+              "handling": {
+                "at": 8,
+                "evidence": "b-handle"
+              },
+              "verification": {
+                "at": 9,
+                "recorded": 9,
+                "evidence": "b-verification",
+                "actor": "reviewer"
+              },
+              "current": false
+            },
+            {
+              "id": "b3",
+              "obligation": "b",
+              "version": "v2",
+              "channel": "ordinary",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 12,
+              "sent": 12,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 13,
+                "evidence": "b2-receipt"
+              },
+              "handling": {
+                "at": 14,
+                "evidence": "b2-handle"
+              },
+              "verification": {
+                "at": 15,
+                "recorded": 15,
+                "evidence": "b2-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "c",
+          "site": "neighbor",
+          "opened": 0,
+          "due": 14,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": false,
+          "verification": {
+            "version": "v1",
+            "attempt": "c1",
+            "at": 19,
+            "recorded": 19,
+            "evidence": "c-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "c1",
+              "obligation": "c",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "neighbor-receiver",
+              "sender": "sender",
+              "registered": 10,
+              "sent": 17,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 18,
+                "evidence": "c-receipt"
+              },
+              "handling": {
+                "at": 19,
+                "evidence": "c-handle"
+              },
+              "verification": {
+                "at": 19,
+                "recorded": 19,
+                "evidence": "c-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "d",
+          "site": "local",
+          "opened": 10,
+          "due": 22,
+          "current": "v1",
+          "mature": true,
+          "attempts": 1,
+          "currentAttempts": 1,
+          "sent": true,
+          "received": true,
+          "handled": true,
+          "verified": true,
+          "verifiedByDue": true,
+          "verification": {
+            "version": "v1",
+            "attempt": "d1",
+            "at": 22,
+            "recorded": 25,
+            "evidence": "d-verification",
+            "actor": "reviewer"
+          },
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [
+            {
+              "id": "d1",
+              "obligation": "d",
+              "version": "v1",
+              "channel": "candidate",
+              "receiver": "local-receiver",
+              "sender": "sender",
+              "registered": 20,
+              "sent": 20,
+              "sendObservations": 1,
+              "receipt": {
+                "at": 21,
+                "evidence": "d-receipt"
+              },
+              "handling": {
+                "at": 22,
+                "evidence": "d-handle"
+              },
+              "verification": {
+                "at": 22,
+                "recorded": 25,
+                "evidence": "d-verification",
+                "actor": "reviewer"
+              },
+              "current": true
+            }
+          ],
+          "actualPatientOutcome": null
+        },
+        {
+          "id": "e",
+          "site": "neighbor",
+          "opened": 20,
+          "due": 28,
+          "current": "v1",
+          "mature": true,
+          "attempts": 0,
+          "currentAttempts": 0,
+          "sent": false,
+          "received": false,
+          "handled": false,
+          "verified": false,
+          "verifiedByDue": false,
+          "verification": null,
+          "previousVerifications": 0,
+          "staleAttempts": 0,
+          "attemptRows": [],
+          "actualPatientOutcome": null
+        }
+      ],
+      "clinicalAuthorization": false,
+      "actualHarm": null
+    }
+  ],
+  "capacity": {
+    "synthetic": true,
+    "context": "fictional-base",
+    "cutoff": 13,
+    "horizon": 4,
+    "eligible": 112,
+    "mature": 80,
+    "byOrigin": [
+      {
+        "origin": "local",
+        "eligible": 70,
+        "mature": 50,
+        "pending": 20,
+        "declaredTimelyCompletion": 35,
+        "recordedTimelyCompletion": 35,
+        "unrecordedTimelyCompletion": 0,
+        "transferred": 12
+      },
+      {
+        "origin": "neighbor",
+        "eligible": 42,
+        "mature": 30,
+        "pending": 12,
+        "declaredTimelyCompletion": 11,
+        "recordedTimelyCompletion": 11,
+        "unrecordedTimelyCompletion": 0,
+        "transferred": 0
+      }
+    ],
+    "bySite": [
+      {
+        "site": "local",
+        "totalBacklogArea": 189,
+        "receivedTransferCount": 0,
+        "used": {
+          "source": 51,
+          "receiver": 41,
+          "reconciliation": 36
+        },
+        "unmetOrdinary": {
+          "source": 0,
+          "receiver": 0,
+          "reconciliation": 0
+        }
+      },
+      {
+        "site": "neighbor",
+        "totalBacklogArea": 216,
+        "receivedTransferCount": 12,
+        "used": {
+          "source": 53,
+          "receiver": 37,
+          "reconciliation": 33
+        },
+        "unmetOrdinary": {
+          "source": 0,
+          "receiver": 0,
+          "reconciliation": 0
+        }
+      }
+    ],
+    "declaredTimelyCompletion": 46,
+    "recordedTimelyCompletion": 46,
+    "technicalAvailabilityPeriods": 8,
+    "actualClinicalOutcome": null,
+    "clinicalAuthorization": false
+  },
+  "grid": {
+    "synthetic": true,
+    "contexts": 384,
+    "runs": 768,
+    "periods": 10752,
+    "transferComparedWithNone": {
+      "better": 98,
+      "equal": 156,
+      "worse": 130,
+      "neighborWorse": 170,
+      "localBetterNeighborWorse": 130
+    },
+    "actualClinicalOutcome": null,
+    "clinicalAuthorization": false
+  }
+}

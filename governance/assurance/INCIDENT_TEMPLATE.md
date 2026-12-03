@@ -17,3 +17,7 @@ Use authorized secure local systems, not a public GitHub repository, for identif
 - Privacy-preserving learning summary and communication.
 
 Do not assume the model alone caused the incident. Investigate system contributors and common-mode failures. Record near misses and false alarms separately. Protect reporting culture without removing accountability.
+
+## Continuity companion
+
+The [proposed continuity assessment](../../research/evidence-pilots/service-continuity/PROTOCOL.md) and [blank local worksheet](../../research/evidence-pilots/service-continuity/FIELD_RECORD.md) separate technical availability, actual receiving work, independent reconciliation, ordinary-care displacement and regional effects. The fictional recovery contract is not a real emergency procedure.
