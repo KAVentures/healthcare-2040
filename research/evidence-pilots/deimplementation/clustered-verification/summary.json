@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "rows": 124416,
+    "pairedWeightComparisons": 62208,
+    "differingDecisions": 84,
+    "strictObservedSignReversals": 4218,
+    "logicalPass": 47309,
+    "confidencePass": 256,
+    "byWeight": [
+      {
+        "weighting": "participant",
+        "rows": 62208,
+        "logicalPass": 21641,
+        "confidencePass": 86
+      },
+      {
+        "weighting": "cluster",
+        "rows": 62208,
+        "logicalPass": 25668,
+        "confidencePass": 170
+      }
+    ],
+    "byPattern": [
+      {
+        "pattern": "equal",
+        "rows": 31104,
+        "logicalPass": 13234,
+        "confidencePass": 0
+      },
+      {
+        "pattern": "alternating",
+        "rows": 31104,
+        "logicalPass": 10014,
+        "confidencePass": 0
+      },
+      {
+        "pattern": "dominant",
+        "rows": 31104,
+        "logicalPass": 17193,
+        "confidencePass": 256
+      },
+      {
+        "pattern": "staircase",
+        "rows": 31104,
+        "logicalPass": 6868,
+        "confidencePass": 0
+      }
+    ],
+    "auditSettings": 288,
+    "auditWithZeroUpper": 32
+  },
+  "audit": {
+    "checks": 31547,
+    "maxFailure": 0.0625
+  }
+}

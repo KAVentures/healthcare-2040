@@ -1,0 +1,38 @@
+{
+  "status": "proposed synthetic research contract",
+  "cluster": {
+    "required": [
+      "id",
+      "n",
+      "o",
+      "h",
+      "fp",
+      "fn"
+    ],
+    "constraints": [
+      "n positive integer",
+      "0<=h<=o<=n",
+      "0<=fp<=h",
+      "0<=fn<=o-h",
+      "unique cluster per assigned arm"
+    ],
+    "unknown": "n-o",
+    "trueEventLower": "h-fp",
+    "trueEventUpper": "h+fn+n-o"
+  },
+  "weights": [
+    "participant",
+    "cluster"
+  ],
+  "pairWeights": [
+    "pair",
+    "participant-pair"
+  ],
+  "audit": {
+    "sampling": "simple random without replacement from frozen label stratum",
+    "assumption": "zero independently verified errors",
+    "nonzeroBranch": "use full stratum ceiling or alternative approved design",
+    "globalErrorAllocation": "separate from inference"
+  },
+  "privacy": "no identifiable clinical data"
+}
