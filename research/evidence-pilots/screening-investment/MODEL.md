@@ -43,6 +43,10 @@ The 768 contexts cover eight plans (6,144 evaluations), with 3,712 feasible runs
 
 The [derived record](derived.json) is generated from exact source aggregate inputs and invented context definitions. Results do not establish clinical benefit, real capacity, actual cost saving, optimal investment, acceptable risk or operational readiness.
 
+## Verification
+
+The exact committed arithmetic and sequencing modules and regression bodies were executed in an isolated JavaScript runtime with module imports removed, committed JSON values injected and a small assertion adapter in place of Node assertions. 1,276,086 assertions passed, covering 864 economic sensitivity combinations, 648 resource bridge combinations, 3,712 feasible service runs, 44,544 modeled periods, explicit invalid schedules, resource and cohort conservation, delayed visibility, and equality with the derived record. The assertion count measures repeated structural checks, not independent evidence. The filesystem CLI and native CI were not executed here.
+
 ## References
 
 [^e468]: Hernström et al. MASAI screening performance analysis. https://doi.org/10.1016/S2589-7500(24)00267-X [E468](../../../evidence/SOURCES.md#e468).
