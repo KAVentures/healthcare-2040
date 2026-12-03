@@ -78,84 +78,184 @@
         "rows": [
           {
             "id": "A",
-            "control": 0.09807355516637478,
-            "intervention": 0.0449438202247191,
-            "difference": -0.05312973494165568,
-            "ratio": 0.4582664526484751
+            "control": {
+              "n": 571,
+              "denied": 56
+            },
+            "intervention": {
+              "n": 178,
+              "denied": 8
+            },
+            "contrast": {
+              "control": 0.09807355516637478,
+              "intervention": 0.0449438202247191,
+              "difference": -0.05312973494165568,
+              "ratio": 0.4582664526484751
+            }
           },
           {
             "id": "B",
-            "control": 0.18067226890756302,
-            "intervention": 0.06315789473684211,
-            "difference": -0.11751437417072091,
-            "ratio": 0.3495716034271726
+            "control": {
+              "n": 238,
+              "denied": 43
+            },
+            "intervention": {
+              "n": 95,
+              "denied": 6
+            },
+            "contrast": {
+              "control": 0.18067226890756302,
+              "intervention": 0.06315789473684211,
+              "difference": -0.11751437417072091,
+              "ratio": 0.3495716034271726
+            }
           },
           {
             "id": "C",
-            "control": 0.08549222797927461,
-            "intervention": 0.04639175257731959,
-            "difference": -0.03910047540195502,
-            "ratio": 0.542642924086223
+            "control": {
+              "n": 386,
+              "denied": 33
+            },
+            "intervention": {
+              "n": 194,
+              "denied": 9
+            },
+            "contrast": {
+              "control": 0.08549222797927461,
+              "intervention": 0.04639175257731959,
+              "difference": -0.03910047540195502,
+              "ratio": 0.542642924086223
+            }
           },
           {
             "id": "D",
-            "control": 0.20574162679425836,
-            "intervention": 0.03571428571428571,
-            "difference": -0.17002734107997264,
-            "ratio": 0.17358803986710963
+            "control": {
+              "n": 209,
+              "denied": 43
+            },
+            "intervention": {
+              "n": 112,
+              "denied": 4
+            },
+            "contrast": {
+              "control": 0.20574162679425836,
+              "intervention": 0.03571428571428571,
+              "difference": -0.17002734107997264,
+              "ratio": 0.17358803986710963
+            }
           },
           {
             "id": "E",
-            "control": 0.13333333333333333,
-            "intervention": 0.015151515151515152,
-            "difference": -0.11818181818181818,
-            "ratio": 0.11363636363636365
+            "control": {
+              "n": 90,
+              "denied": 12
+            },
+            "intervention": {
+              "n": 66,
+              "denied": 1
+            },
+            "contrast": {
+              "control": 0.13333333333333333,
+              "intervention": 0.015151515151515152,
+              "difference": -0.11818181818181818,
+              "ratio": 0.11363636363636365
+            }
           },
           {
             "id": "F",
-            "control": 0.21212121212121213,
-            "intervention": 0.037037037037037035,
-            "difference": -0.1750841750841751,
-            "ratio": 0.1746031746031746
+            "control": {
+              "n": 132,
+              "denied": 28
+            },
+            "intervention": {
+              "n": 27,
+              "denied": 1
+            },
+            "contrast": {
+              "control": 0.21212121212121213,
+              "intervention": 0.037037037037037035,
+              "difference": -0.1750841750841751,
+              "ratio": 0.1746031746031746
+            }
           },
           {
             "id": "G",
-            "control": 0.03854875283446712,
-            "intervention": 0.015915119363395226,
-            "difference": -0.022633633471071894,
-            "ratio": 0.41285691995631146
+            "control": {
+              "n": 441,
+              "denied": 17
+            },
+            "intervention": {
+              "n": 377,
+              "denied": 6
+            },
+            "contrast": {
+              "control": 0.03854875283446712,
+              "intervention": 0.015915119363395226,
+              "difference": -0.022633633471071894,
+              "ratio": 0.41285691995631146
+            }
           },
           {
             "id": "not-listed",
-            "control": 0.03940413262854397,
-            "intervention": 0.0206794682422452,
-            "difference": -0.01872466438629877,
-            "ratio": 0.5248045538062471
+            "control": {
+              "n": 2081,
+              "denied": 82
+            },
+            "intervention": {
+              "n": 1354,
+              "denied": 28
+            },
+            "contrast": {
+              "control": 0.03940413262854397,
+              "intervention": 0.0206794682422452,
+              "difference": -0.01872466438629877,
+              "ratio": 0.5248045538062471
+            }
           }
         ],
-        "controlWeightContrast": null,
-        "interventionWeightContrast": null,
+        "controlWeightContrast": -0.046197910123262076,
+        "interventionWeightContrast": -0.03897747021210353,
         "causalAdjustment": false
       },
       "locationStrata": {
         "rows": [
           {
             "id": "academic",
-            "control": 0.08321870701513068,
-            "intervention": 0.013850415512465374,
-            "difference": -0.0693682915026653,
-            "ratio": 0.16643391863739382
+            "control": {
+              "n": 1454,
+              "denied": 121
+            },
+            "intervention": {
+              "n": 1444,
+              "denied": 20
+            },
+            "contrast": {
+              "control": 0.08321870701513068,
+              "intervention": 0.013850415512465374,
+              "difference": -0.0693682915026653,
+              "ratio": 0.16643391863739382
+            }
           },
           {
             "id": "satellite",
-            "control": 0.0716406829992576,
-            "intervention": 0.04483837330552659,
-            "difference": -0.026802309693731013,
-            "ratio": 0.6258786408553816
+            "control": {
+              "n": 2694,
+              "denied": 193
+            },
+            "intervention": {
+              "n": 959,
+              "denied": 43
+            },
+            "contrast": {
+              "control": 0.0716406829992576,
+              "intervention": 0.04483837330552659,
+              "difference": -0.026802309693731013,
+              "ratio": 0.6258786408553816
+            }
           }
         ],
-        "controlWeightContrast": null,
-        "interventionWeightContrast": null,
+        "controlWeightContrast": -0.041722979305638064,
+        "interventionWeightContrast": -0.052380868883119734,
         "causalAdjustment": false
       },
       "actualTreatmentCompletion": null,
