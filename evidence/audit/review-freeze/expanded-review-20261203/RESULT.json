@@ -1,0 +1,15 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "scope": "All distinct direct Markdown links from root README to research/evidence-reviews at pinned revision",
+  "documents": 43,
+  "lines": 2877,
+  "definitions": 502,
+  "linkedDefinitions": 502,
+  "anchors": 734,
+  "distinctCitedSourceIds": 408,
+  "distinctExplicitClaimIds": 43,
+  "unknownSourceMentions": [],
+  "issues": [],
+  "scientificSupportAssessed": false,
+  "externalLinksChecked": false
+}
