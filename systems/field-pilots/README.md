@@ -17,3 +17,7 @@ The new executable work concerns versioned evidence, prospective gate records, c
 ## References
 
 Project context: [country implementation matrix](../COMPARATIVE_IMPLEMENTATION_2040.md), [international field study](../../research/protocols/international-field-studies.md), [closed-loop contracts](../../implementation/deployment/closed-loop-contracts/README.md), [Sweden transition pilot](../sweden/transition-pilot/README.md), [England and US pilots](../england-us-pilots/README.md). External references are attached to the relevant individual dossiers and the source recheck.
+
+## Published assisted-care evidence
+
+The [assisted telemedicine evidence pilot](../../research/evidence-pilots/assisted-telemedicine/README.md) adds historical national utilization data, a nonrandomized rural service-bundle comparison, and a referral-quality viewpoint. It retains differing denominators and unknown downstream outcomes; it does not establish a causal AI effect. The local pilots remain unapproved.
