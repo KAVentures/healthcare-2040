@@ -38,3 +38,7 @@ The existing [prose-reference audit](../../../evidence/audit/PROSE_REFERENCES.md
 ## Subsequent reconciliation — 3 December 2026
 
 The above table is a historical snapshot. A subsequent official HTML recheck established E469–E474 for the six R4 pages; official indexed statutory identities established E475–E477 for se-hsl, se-discharge and se-sharing. The source-check footnotes now link those identities. Thirty of the original 39 unresolved document-local keys remain pending (seven Swedish, ten England/US, thirteen international field-pilot). The nine reconciled identities are not independent evidence of clinical outcomes, legal applicability or real conformance. See [canonical source register](../../../evidence/SOURCES.md). Full-checkout validation and independent review remain outstanding.
+
+## Swedish queue completion — 3 December 2026
+
+The seven remaining Swedish local footnotes were reconciled into six official source identities E479–E484; the two NPÖ locators lead to the same service description. The original 39-key queue has now had 16 keys resolved; 23 remain (ten England/US, thirteen international field-pilot). Source identity is not independent legal review or actual local service readiness. The current source-check document records the links. The original table remains a historical snapshot.
