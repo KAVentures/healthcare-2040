@@ -450,3 +450,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Comparative safety and common-mode uncertainty
 
 [Research package](research/evidence-pilots/deimplementation/comparative-safety/README.md) · [Prospective protocol](research/evidence-pilots/deimplementation/comparative-safety/PROTOCOL.md) · [Sensitivity results](research/evidence-pilots/deimplementation/comparative-safety/RESULTS.md). 18,000 fictional independent-binomial comparison settings and 2,880 conditional common-mode zero-event settings. Separate statistical and clinical gates; no clinical deployment or empirical AI effect.
+
+## Cluster-weighted safety and independent outcome verification
+
+[Research package](research/evidence-pilots/deimplementation/clustered-verification/README.md) · [Methods](research/evidence-pilots/deimplementation/clustered-verification/METHODS.md) · [Verification design](research/evidence-pilots/deimplementation/clustered-verification/VERIFICATION_DESIGN.md) · [Results](research/evidence-pilots/deimplementation/clustered-verification/RESULTS.md). 124,416 fictional cluster settings and 288 finite-population audit settings, not empirical effects or clinical authorization.

@@ -2821,3 +2821,13 @@ Indexed primary abstract, publisher and PMC excerpts checked 2026-12-03; overlap
 Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/
 
 Indexed primary abstract and publisher Summary checked 2026-12-03. Nine Dutch ICUs, different baseline alert deployment. Process endpoint, not patient harm or general AI effect.
+
+## E552
+Hoeffding W. Probability Inequalities for Sums of Bounded Random Variables. J Am Stat Assoc. 1963;58:13–30. https://doi.org/10.1080/01621459.1963.10500830
+
+Primary publisher abstract and bibliographic metadata checked 2026-12-04. Bounded independent-variable concentration methodology; full article not independently appraised, no clinical effect evidence.
+
+## E553
+Kahan BC et al. Estimands in cluster-randomized trials: choosing analyses that answer the right question. Int J Epidemiol. 2023;52(1):107–118. https://pubmed.ncbi.nlm.nih.gov/35834775/
+
+Primary PubMed indexed abstract and Oxford Academic indexed article passage checked 2026-12-04; direct publisher open unavailable. Estimands and informative cluster size; no clinical AI effect evidence.
