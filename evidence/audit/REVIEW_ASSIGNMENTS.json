@@ -3372,6 +3372,126 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C228",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E244"
+      ],
+      "theme_ids": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R007"
+      ],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C229",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E244"
+      ],
+      "theme_ids": [
+        "T04",
+        "T18"
+      ],
+      "recommendations": [
+        "R002"
+      ],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C230",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E241"
+      ],
+      "theme_ids": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C231",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E241"
+      ],
+      "theme_ids": [
+        "T03",
+        "T05",
+        "T20"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C232",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E241"
+      ],
+      "theme_ids": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C233",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E237",
+        "E238"
+      ],
+      "theme_ids": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C234",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E247"
+      ],
+      "theme_ids": [
+        "T03",
+        "T08",
+        "T18"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "status": "independent review pending",
+      "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
     }
   ]
 }
