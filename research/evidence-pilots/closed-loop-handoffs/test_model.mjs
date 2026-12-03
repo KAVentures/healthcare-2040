@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluate,levels,policies,summarize} from './model.mjs';
+const x={error:.04,drift:.05,sourceAccess:.75,refresh:.5,acceptance:.85,capacity:.7,common:.15,hops:4,budget:4};
+test('no source error or drift preserves information',()=>{const a=evaluate({...x,error:0,drift:0},policies[2]);assert.equal(a.current,1);});
+test('common outage disables refresh for entire chain',()=>{const a=evaluate({...x,common:1},policies[2]);assert.ok(Math.abs(a.current-a.bad)<1e-12);});
+test('zero work budget cannot produce a completed chain',()=>assert.equal(evaluate({...x,budget:0},policies[1]).joint,0));
+test('more stages without refresh cannot increase correctness',()=>{const a=evaluate({...x,refresh:0,hops:1},policies[2]);const b=evaluate({...x,refresh:0,hops:8},policies[2]);assert.ok(b.current<=a.current);});
+test('decomposition conserves mass',()=>{for(const p of policies){const a=evaluate(x,p);assert.ok(Math.abs(a.stale+a.unaccepted+a.unexecuted+a.joint-1)<1e-10);}});
+test('invalid inputs rejected',()=>assert.throws(()=>evaluate({...x,sourceAccess:1.1},policies[1])));
+test('small matched grid',()=>{const a=summarize({...Object.fromEntries(Object.entries(levels).map(([k,v])=>[k,[v[0]]])),hops:[1,2],budget:[1,4]},policies);assert.equal(a.contexts,4);assert.equal(a.evaluations,16);assert.equal(a.checks,112);});
+test('saved grid dimensions',async()=>{const fs=await import('node:fs/promises');const s=JSON.parse(await fs.readFile(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(s.contexts,1250000);assert.equal(s.evaluations,5000000);assert.equal(s.checks,35000000);});

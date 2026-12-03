@@ -2831,3 +2831,33 @@ Primary publisher abstract and bibliographic metadata checked 2026-12-04. Bounde
 Kahan BC et al. Estimands in cluster-randomized trials: choosing analyses that answer the right question. Int J Epidemiol. 2023;52(1):107–118. https://pubmed.ncbi.nlm.nih.gov/35834775/
 
 Primary PubMed indexed abstract and Oxford Academic indexed article passage checked 2026-12-04; direct publisher open unavailable. Estimands and informative cluster size; no clinical AI effect evidence.
+
+## E554
+Starmer AJ et al. Changes in Medical Errors after Implementation of a Handoff Program. N Engl J Med. 2014;371:1803–1812. https://doi.org/10.1056/NEJMsa1405556 ; https://pubmed.ncbi.nlm.nih.gov/25372088/
+
+PubMed primary abstract opened and publisher indexed text inspected 2026-12-04; direct publisher page inaccessible. Nine hospitals; before-after bundled intervention; multiple events per admission possible.
+
+## E555
+Tam P, Nijjar AP, Fok M et al. Structured patient handoff on an internal medicine ward: A cluster randomized control trial. PLoS One. 2018;13:e0195216. https://doi.org/10.1371/journal.pone.0195216
+
+Publisher HTML abstract, Methods and Results opened 2026-12-04. 18 teams, 1,168 patients, 8,652 patient-nights. Registration after recruitment began; medical-error analysis restricted to handed-off patients with available charts.
+
+## E556
+Meersch M, Weiss R, Küllmar M et al. Effect of Intraoperative Handovers of Anesthesia Care on Mortality, Readmission, or Postoperative Complications Among Adults: The HandiCAP Randomized Clinical Trial. JAMA. 2022;327:2403–2412. https://doi.org/10.1001/jama.2022.9451 ; https://pubmed.ncbi.nlm.nih.gov/35665794/
+
+Primary PubMed record opened, indexed publisher and PMC text consulted 2026-12-04; direct publisher open failed. 1,817 randomized, 1,772 completed trial. Superiority comparison, not equivalence.
+
+## E557
+Hartman V, Zhang X, Poddar R et al. Developing and Evaluating Large Language Model–Generated Emergency Medicine Handoff Notes. JAMA Netw Open. 2024;7:e2448723. https://doi.org/10.1001/jamanetworkopen.2024.48723 ; https://pubmed.ncbi.nlm.nih.gov/39625719/
+
+Publisher HTML Methods, Results, Tables 2–4 and disclosures opened 2026-12-04. Single-centre record cohort; 50 matched notes for manual assessment, three physician reviewers. One author disclosed equity and a related patent. Potential safety judgments, not observed patient harms.
+
+## E558
+Rust P, Frings J, Meister S, Schulte FC, Prinz C, Fehring L. Effects of large language model-generated, patient-oriented discharge summaries on patient activation: a single-centre, single-blind, randomised controlled trial in Germany. Lancet Digit Health. 2026;8:100991. https://doi.org/10.1016/j.landig.2026.100991 ; https://pubmed.ncbi.nlm.nih.gov/42150962/
+
+Indexed primary PubMed and publisher abstracts inspected 2026-12-04; direct openings blocked/unavailable. 128 assigned, physician-reviewed GPT-4o (2024-11-20) summaries; activation at discharge, not clinical outcomes. Full appraisal pending.
+
+## E559
+The effect of a checklist on the quality of patient handover from the operating room to the intensive care unit: A randomized controlled trial. J Crit Care. 2016;32:170–174. https://doi.org/10.1016/j.jcrc.2015.12.016 ; https://pubmed.ncbi.nlm.nih.gov/26818630/
+
+Indexed primary PubMed abstract and publisher methods snippet inspected 2026-12-04; direct PubMed challenge. 121 handovers. Indexed abstract labels one percentile interval inconsistently; retain medians and p-value only. Author list and full table to recheck.
