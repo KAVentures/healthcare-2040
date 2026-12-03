@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluate,gridRows} from './model.mjs';
+const base={"sequences":4,"shape":"constant","secular":0,"spill":0,"missing":"complete","uptake":1,"trend":0,"volume":"equal"};
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9, `${a} != ${b}`);
+test('constant direct effect recovered',()=>close(evaluate(base).oracleFE,.05));
+test('complete outcomes collapse bounds',()=>{let x=evaluate(base);close(x.lower,x.crudeObserved);close(x.upper,x.crudeObserved)});
+test('no spillover or missingness leaves coefficients identical',()=>{let x=evaluate(base);close(x.oracleFE,x.actualFE);close(x.actualFE,x.observedFE)});
+test('volume changes episode-weighted contrast but not FE',()=>close(evaluate(base).observedFE,evaluate({...base,volume:'late'}).observedFE));
+test('calendar effects absorbed under additive common trend',()=>close(evaluate(base).oracleFE,evaluate({...base,secular:.04}).oracleFE));
+test('all grid scenarios finite and ordered',()=>{for(const s of [2,3,4,5])for(const shape of ['constant','ramp','delayed','fade'])for(const p of gridRows(s,shape)){const x=evaluate(p);assert.ok(Object.values(x).every(Number.isFinite));assert.ok(x.lower<=x.upper+1e-9);close(x.weightSum,1);close(x.target+x.timingBias+x.spilloverShift+x.missingShift,x.observedFE);assert.ok(x.support>=0&&x.support<1)}});

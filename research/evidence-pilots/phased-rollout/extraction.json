@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-03",
+  "status": "targeted source check, independent review pending",
+  "records": [
+    {
+      "id": "E532",
+      "citation": "Hemming K, Haines TP, Chilton PJ, Girling AJ, Lilford RJ. The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting. BMJ. 2015;350:h391.",
+      "doi": "https://doi.org/10.1136/bmj.h391",
+      "access": "Publisher HTML design and analysis sections checked 2026-12-03. Methodology, not AI effectiveness."
+    },
+    {
+      "id": "E533",
+      "citation": "Hemming K, Taljaard M, McKenzie JE et al. Reporting of stepped wedge cluster randomised trials: extension of the CONSORT 2010 statement with explanation and elaboration. BMJ. 2018;363:k1614.",
+      "doi": "https://doi.org/10.1136/bmj.k1614",
+      "access": "Indexed publisher reporting guidance checked 2026-12-03. Reporting completeness is not risk-of-bias assessment."
+    },
+    {
+      "id": "E534",
+      "citation": "Kenny A, Voldal EC, Xia F, Heagerty PJ, Hughes JP. Analysis of stepped wedge cluster randomized trials in the presence of a time-varying treatment effect. Stat Med. 2022;41(22):4311–4339.",
+      "doi": "https://doi.org/10.1002/sim.9511",
+      "access": "Primary PubMed abstract and indexed primary full text checked 2026-12-03. Mathematical model assumptions limit applicability."
+    },
+    {
+      "id": "E535",
+      "citation": "Kenny A, Voldal EC, Xia F, Chan KCG, Heagerty PJ, Hughes JP. Factors affecting power in stepped wedge trials when the treatment effect varies with time. Trials. 2026;27:241.",
+      "doi": "https://doi.org/10.1186/s13063-026-09558-x",
+      "access": "Publisher HTML abstract and methods overview inspected 2026-12-03. Design-specific methodological power results."
+    },
+    {
+      "id": "E536",
+      "citation": "Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221.",
+      "doi": "https://doi.org/10.1016/S0140-6736(18)32521-2",
+      "access": "Primary PubMed abstract inspected 2026-12-03. Non-AI bundle, 93 hospitals and 15 geographical clusters. Full trial appraisal pending."
+    }
+  ],
+  "epoch": {
+    "assessed": 22754,
+    "eligible": 15873,
+    "hospitals": 93,
+    "geographic_clusters": 15,
+    "intervention": {
+      "analyzed": 7374,
+      "deaths": 1210,
+      "missing": 9,
+      "observed_risk": 0.16409004610794684
+    },
+    "usual_care": {
+      "analyzed": 8482,
+      "deaths": 1393,
+      "missing": 8,
+      "observed_risk": 0.1642301344022636
+    },
+    "reported_hazard_ratio": 1.11,
+    "reported_95_ci": [
+      0.96,
+      1.28
+    ],
+    "crude_difference": -0.00014008829431677583
+  }
+}

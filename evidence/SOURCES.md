@@ -2721,3 +2721,28 @@ Indexed primary abstract and main text checked 2026-12-03; direct PMC challenge.
 Flores G et al. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012. https://pubmed.ncbi.nlm.nih.gov/22424655/
 
 Indexed primary abstract checked 2026-12-03. 57 encounters, 1884 recorded interpretation errors; potential consequences among errors, not an incidence rate per patient. No independent appraisal.
+
+## E532
+Hemming K, Haines TP, Chilton PJ, Girling AJ, Lilford RJ. The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting. BMJ. 2015;350:h391. https://doi.org/10.1136/bmj.h391
+
+Publisher HTML design and analysis sections checked 2026-12-03. Methodology, not AI effectiveness.
+
+## E533
+Hemming K, Taljaard M, McKenzie JE et al. Reporting of stepped wedge cluster randomised trials: extension of the CONSORT 2010 statement with explanation and elaboration. BMJ. 2018;363:k1614. https://doi.org/10.1136/bmj.k1614
+
+Indexed publisher reporting guidance checked 2026-12-03. Reporting completeness is not risk-of-bias assessment.
+
+## E534
+Kenny A, Voldal EC, Xia F, Heagerty PJ, Hughes JP. Analysis of stepped wedge cluster randomized trials in the presence of a time-varying treatment effect. Stat Med. 2022;41(22):4311–4339. https://doi.org/10.1002/sim.9511
+
+Primary PubMed abstract and indexed primary full text checked 2026-12-03. Mathematical model assumptions limit applicability.
+
+## E535
+Kenny A, Voldal EC, Xia F, Chan KCG, Heagerty PJ, Hughes JP. Factors affecting power in stepped wedge trials when the treatment effect varies with time. Trials. 2026;27:241. https://doi.org/10.1186/s13063-026-09558-x
+
+Publisher HTML abstract and methods overview inspected 2026-12-03. Design-specific methodological power results.
+
+## E536
+Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2
+
+Primary PubMed abstract inspected 2026-12-03. Non-AI bundle, 93 hospitals and 15 geographical clusters. Full trial appraisal pending.
