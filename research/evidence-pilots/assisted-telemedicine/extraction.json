@@ -1,0 +1,343 @@
+{
+  "schema": "hc2040-assisted-telemedicine/0.1",
+  "checked": "2026-12-03",
+  "national": {
+    "source": "E508",
+    "period": "2019-11 to 2023-09",
+    "access": "publisher HTML Methods, Results, Tables 2 and 3, Discussion and Limitations",
+    "table2": {
+      "period": "as of 2022",
+      "unit": "registered AB-HWC facilities",
+      "reportedNational": {
+        "registered": 139389,
+        "operational": 108840,
+        "reportedPercent": 78.1
+      },
+      "regions": [
+        {
+          "region": "Andaman and Nicobar Islands",
+          "registered": 125,
+          "operational": 33,
+          "reportedPercent": 26.4
+        },
+        {
+          "region": "Andhra Pradesh",
+          "registered": 10306,
+          "operational": 9990,
+          "reportedPercent": 96.9
+        },
+        {
+          "region": "Arunachal Pradesh",
+          "registered": 309,
+          "operational": 48,
+          "reportedPercent": 15.5
+        },
+        {
+          "region": "Assam",
+          "registered": 3592,
+          "operational": 2994,
+          "reportedPercent": 83.4
+        },
+        {
+          "region": "Bihar",
+          "registered": 11433,
+          "operational": 9530,
+          "reportedPercent": 83.4
+        },
+        {
+          "region": "Chandigarh",
+          "registered": 59,
+          "operational": 47,
+          "reportedPercent": 79.7
+        },
+        {
+          "region": "Chhattisgarh",
+          "registered": 4853,
+          "operational": 3905,
+          "reportedPercent": 80.5
+        },
+        {
+          "region": "Delhi",
+          "registered": 0,
+          "operational": 0,
+          "reportedPercent": null
+        },
+        {
+          "region": "Goa",
+          "registered": 28,
+          "operational": 6,
+          "reportedPercent": 21.4
+        },
+        {
+          "region": "Gujarat",
+          "registered": 8642,
+          "operational": 7437,
+          "reportedPercent": 86.1
+        },
+        {
+          "region": "Haryana",
+          "registered": 1586,
+          "operational": 1125,
+          "reportedPercent": 70.9
+        },
+        {
+          "region": "Himachal Pradesh",
+          "registered": 1578,
+          "operational": 1075,
+          "reportedPercent": 68.1
+        },
+        {
+          "region": "Jammu and Kashmir",
+          "registered": 2472,
+          "operational": 1632,
+          "reportedPercent": 66
+        },
+        {
+          "region": "Jharkhand",
+          "registered": 2691,
+          "operational": 1555,
+          "reportedPercent": 57.8
+        },
+        {
+          "region": "Karnataka",
+          "registered": 9310,
+          "operational": 8065,
+          "reportedPercent": 86.6
+        },
+        {
+          "region": "Kerala",
+          "registered": 1248,
+          "operational": 868,
+          "reportedPercent": 69.6
+        },
+        {
+          "region": "Ladakh",
+          "registered": 268,
+          "operational": 150,
+          "reportedPercent": 56
+        },
+        {
+          "region": "Lakshadweep",
+          "registered": 10,
+          "operational": 8,
+          "reportedPercent": 80
+        },
+        {
+          "region": "Madhya Pradesh",
+          "registered": 10421,
+          "operational": 8938,
+          "reportedPercent": 85.8
+        },
+        {
+          "region": "Maharashtra",
+          "registered": 11089,
+          "operational": 8447,
+          "reportedPercent": 76.2
+        },
+        {
+          "region": "Manipur",
+          "registered": 262,
+          "operational": 224,
+          "reportedPercent": 85.5
+        },
+        {
+          "region": "Meghalaya",
+          "registered": 563,
+          "operational": 462,
+          "reportedPercent": 82.1
+        },
+        {
+          "region": "Mizoram",
+          "registered": 356,
+          "operational": 166,
+          "reportedPercent": 46.6
+        },
+        {
+          "region": "Nagaland",
+          "registered": 406,
+          "operational": 28,
+          "reportedPercent": 6.9
+        },
+        {
+          "region": "Odisha",
+          "registered": 5891,
+          "operational": 4863,
+          "reportedPercent": 82.5
+        },
+        {
+          "region": "Puducherry",
+          "registered": 111,
+          "operational": 63,
+          "reportedPercent": 56.8
+        },
+        {
+          "region": "Punjab",
+          "registered": 2686,
+          "operational": 1586,
+          "reportedPercent": 59
+        },
+        {
+          "region": "Rajasthan",
+          "registered": 9171,
+          "operational": 5594,
+          "reportedPercent": 61
+        },
+        {
+          "region": "Sikkim",
+          "registered": 174,
+          "operational": 155,
+          "reportedPercent": 89.1
+        },
+        {
+          "region": "Tamil Nadu",
+          "registered": 8054,
+          "operational": 6432,
+          "reportedPercent": 79.9
+        },
+        {
+          "region": "Telangana",
+          "registered": 5973,
+          "operational": 5895,
+          "reportedPercent": 98.7
+        },
+        {
+          "region": "The DNH and DD",
+          "registered": 97,
+          "operational": 94,
+          "reportedPercent": 96.9
+        },
+        {
+          "region": "Tripura",
+          "registered": 710,
+          "operational": 466,
+          "reportedPercent": 65.6
+        },
+        {
+          "region": "Uttar Pradesh",
+          "registered": 16037,
+          "operational": 10117,
+          "reportedPercent": 63.1
+        },
+        {
+          "region": "Uttarakhand",
+          "registered": 1380,
+          "operational": 896,
+          "reportedPercent": 64.9
+        },
+        {
+          "region": "West Bengal",
+          "registered": 7498,
+          "operational": 5946,
+          "reportedPercent": 79.3
+        }
+      ]
+    },
+    "table3": {
+      "period": "2020-01 to 2023-09",
+      "unit": "teleconsultations",
+      "topTotal": [
+        [
+          "Andhra Pradesh",
+          43499765
+        ],
+        [
+          "West Bengal",
+          22868786
+        ],
+        [
+          "Tamil Nadu",
+          21531609
+        ],
+        [
+          "Karnataka",
+          14754405
+        ],
+        [
+          "Uttar Pradesh",
+          12267662
+        ]
+      ],
+      "topNamesInProse": [
+        "Tamil Nadu",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "reportedProseSharePercent": 70.6
+    },
+    "reportedConsultationsLowerBound": 163000000,
+    "reportedAssistedShareLowerBound": 0.93,
+    "reportedHubs2020": 397,
+    "reportedHubsSeptember2023": 14036,
+    "reportedSpokes2020": 6868,
+    "reportedSpokesSeptember2023": 108610,
+    "reportedPractitionersSeptember2023": 29114,
+    "reportedActiveInteractionSecondsSeptember2023": 75,
+    "uniqueUsers": null,
+    "eligibleNeed": null,
+    "completedReferral": null,
+    "actualPatientOutcome": null
+  },
+  "administrative": {
+    "source": "E507",
+    "date": "2026-10-06",
+    "cumulativeConsultationMilestone": 500000000,
+    "unit": "consultations",
+    "uniqueUsers": null,
+    "completedReferral": null
+  },
+  "rural": {
+    "source": "E509",
+    "studyPeriod": "2024-03 to 2026-01",
+    "quantitativePeriod": "2024-12 to 2025-09",
+    "registration": "CTRI/2024/10/076070",
+    "design": "nonrandomized two-PHC catchment comparison",
+    "intervention": {
+      "villages": 5,
+      "records": 4401,
+      "consultations": 4401,
+      "firstVisits": 2824,
+      "followupVisits": 1577,
+      "femalePercent": 47
+    },
+    "comparison": {
+      "villages": 5,
+      "records": 3973,
+      "formalVisits": 1528,
+      "femalePercent": 64.3
+    },
+    "reportedChiSquare": 3825.28,
+    "reportedP": "<0.001",
+    "reportedNoReferralPercent": 98.6,
+    "ecg": {
+      "selected": 74,
+      "abnormal": 16
+    },
+    "qualitative": {
+      "preInterviews": 24,
+      "postInterviews": 28,
+      "workers": 7,
+      "codedResponses": 860
+    },
+    "model": {
+      "reportedName": "TabPFN 2.5",
+      "internalAccuracyApprox": 0.9,
+      "trainingBufferMilestone": 4000,
+      "patientLevelHeldOut": false,
+      "temporalLeakagePrevention": false,
+      "systematicSafetyTracking": false,
+      "acceptModifyCounts": null
+    },
+    "uniqueEligiblePersons": null,
+    "actualReferralCompletion": null,
+    "clinicalOutcome": null,
+    "isolatedAIEffect": null
+  },
+  "viewpoint": {
+    "source": "E510",
+    "type": "viewpoint",
+    "populationRepresentative": false,
+    "quantitativeNationalInference": false
+  }
+}
