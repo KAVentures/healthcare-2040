@@ -41,7 +41,7 @@ Do not deploy if a source restriction cannot be honored, a correction fails to r
 
 [^jp-dx]: Japan Digital Agency. Healthcare DX dashboard. https://www.digital.go.jp/en/resources/govdashboard/healthcare-dx [E059](../../evidence/SOURCES.md#e059).
 [^jp-rx]: Japan Digital Agency. E-Prescription Adoption Dashboard. https://www.digital.go.jp/en/resources/govdashboard/electronic-prescription [E298](../../evidence/SOURCES.md#e298).
-[^jp-definition]: Japan Digital Agency. Data definition: E-Prescription Adoption Dashboard. https://www.digital.go.jp/en/resources/govdashboard/electronic-prescription/description
-[^jp-community]: MHLW. 地域包括ケアシステム. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/index.html
+[^jp-definition]: Japan Digital Agency. Data definition: E-Prescription Adoption Dashboard. https://www.digital.go.jp/en/resources/govdashboard/electronic-prescription/description [Source record E503](../../evidence/SOURCES.md#e503).
+[^jp-community]: MHLW. 地域包括ケアシステム. https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/index.html [Source record E504](../../evidence/SOURCES.md#e504).
 
 [Access limits](SOURCE_CHECK.md), [country programme](../japan/IMPLEMENTATION_2040.md), [field protocol](PROTOCOL.md).
