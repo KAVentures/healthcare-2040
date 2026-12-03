@@ -1,16 +1,16 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 790,
-    "edges": 619,
+    "nodes": 797,
+    "edges": 649,
     "sources": 531,
     "distinct_registered_primary_locators": 524,
     "declared_source_alias_groups": 7,
     "declared_alias_source_records": 7,
-    "claims": 227,
+    "claims": 234,
     "recommendations": 12,
     "themes": 20,
-    "sources_without_registered_dependents": 288,
+    "sources_without_registered_dependents": 284,
     "claims_without_registered_downstream": 0
   },
   "source_impact": [
@@ -2010,21 +2010,28 @@
     },
     {
       "source": "E237",
-      "claims": 1,
+      "claims": 2,
       "recommendations": 1,
-      "themes": 1,
+      "themes": 2,
       "affected_ids": [
         "C084",
+        "C233",
         "R008",
-        "T02"
+        "T02",
+        "T18"
       ]
     },
     {
       "source": "E238",
-      "claims": 0,
-      "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 2,
+      "affected_ids": [
+        "C233",
+        "R008",
+        "T02",
+        "T18"
+      ]
     },
     {
       "source": "E239",
@@ -2055,10 +2062,21 @@
     },
     {
       "source": "E241",
-      "claims": 0,
-      "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "claims": 3,
+      "recommendations": 2,
+      "themes": 5,
+      "affected_ids": [
+        "C230",
+        "C231",
+        "C232",
+        "R008",
+        "R010",
+        "T02",
+        "T03",
+        "T05",
+        "T18",
+        "T20"
+      ]
     },
     {
       "source": "E242",
@@ -2085,10 +2103,18 @@
     },
     {
       "source": "E244",
-      "claims": 0,
-      "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "claims": 2,
+      "recommendations": 2,
+      "themes": 3,
+      "affected_ids": [
+        "C228",
+        "C229",
+        "R002",
+        "R007",
+        "T02",
+        "T04",
+        "T18"
+      ]
     },
     {
       "source": "E245",
@@ -2109,10 +2135,16 @@
     },
     {
       "source": "E247",
-      "claims": 0,
-      "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "claims": 1,
+      "recommendations": 1,
+      "themes": 3,
+      "affected_ids": [
+        "C234",
+        "R005",
+        "T03",
+        "T08",
+        "T18"
+      ]
     },
     {
       "source": "E248",
