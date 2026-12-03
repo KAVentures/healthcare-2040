@@ -638,7 +638,7 @@ Compare simplification, a non-AI active comparator, and incremental AI support. 
 
 ## Attention is a shared safety resource
 
-A proposed procurement gate should evaluate all assigned work, including unflagged episodes and unrelated necessary tasks, rather than alert acceptance alone. A randomized ICU alert-tailoring study reported a favorable drug-combination administration endpoint, but a separate near-hard-stop trial ended early following treatment delays.[^hc-e549][^hc-e547] Compare the incremental AI layer against optimized conventional rules; require receiving capacity, independent outcome ascertainment and restoration. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
+A proposed procurement gate should evaluate all assigned work, including unflagged episodes and unrelated necessary tasks, rather than alert acceptance alone. A randomized ICU alert-tailoring study reported a favorable drug-combination administration endpoint, but a separate near-hard-stop trial ended early following treatment delays.[^hc-e551][^hc-e549] Compare the incremental AI layer against optimized conventional rules; require receiving capacity, independent outcome ascertainment and restoration. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
 
 ## References
 
@@ -1072,6 +1072,6 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e542]: Effectiveness of different de-implementation strategies in primary care: systematic review and meta-analysis. BMJ Med. 2025;4:e001343. https://doi.org/10.1136/bmjmed-2025-001343 [Source record E542](../../evidence/SOURCES.md#e542).
 
-[^hc-e549]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E549](../../evidence/SOURCES.md#e549).
+[^hc-e551]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E551](../../evidence/SOURCES.md#e551).
 
-[^hc-e547]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E547](../../evidence/SOURCES.md#e547).
+[^hc-e549]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E549](../../evidence/SOURCES.md#e549).

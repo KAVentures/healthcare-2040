@@ -450,7 +450,7 @@ A future service should help patients avoid unnecessary steps while keeping bene
 
 ## Important messages should lead to care
 
-The proposed service design should ensure that alerts lead to appropriate action rather than simply generating more messages. A study of tailored ICU warnings found fewer targeted high-risk drug combinations, while a different warning-system trial was stopped after treatment delays.[^hc-e549][^hc-e547] Neither establishes a general AI effect. Patients should have a human escalation route and a clear way to ask what happened. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
+The proposed service design should ensure that alerts lead to appropriate action rather than simply generating more messages. A study of tailored ICU warnings found fewer targeted high-risk drug combinations, while a different warning-system trial was stopped after treatment delays.[^hc-e551][^hc-e549] Neither establishes a general AI effect. Patients should have a human escalation route and a clear way to ask what happened. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
 
 ## References
 
@@ -608,6 +608,6 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e541]: Kullgren JT, Kim HM, Slowey M et al. Using Behavioral Economics to Reduce Low-Value Care Among Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2024;184:281–290. https://doi.org/10.1001/jamainternmed.2023.7703 [Source record E541](../../evidence/SOURCES.md#e541).
 
-[^hc-e549]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E549](../../evidence/SOURCES.md#e549).
+[^hc-e551]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E551](../../evidence/SOURCES.md#e551).
 
-[^hc-e547]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E547](../../evidence/SOURCES.md#e547).
+[^hc-e549]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E549](../../evidence/SOURCES.md#e549).

@@ -7,7 +7,7 @@
       "type": "observation",
       "text": "Among 112 primary-care clinicians, median within-clinician repeat proportions were 26.2% (IQR 16.5–35.1) for best-practice advisories and 31.8% (25.6–38.2) for drug interaction/allergy alerts.",
       "sources": [
-        "E546"
+        "E548"
       ],
       "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary main-text Results and Discussion",
       "setting": "Ambulatory primary care EHR data, 2010–2013",
@@ -23,7 +23,7 @@
       "type": "observation",
       "text": "Acceptance of best-practice reminders was associated with lower acceptance as reminders per encounter and repeat proportion increased; the reported relative decreases were about 30% per additional reminder and 10% per five percentage point increase in repeat proportion.",
       "sources": [
-        "E546"
+        "E548"
       ],
       "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary main-text Results and Discussion",
       "setting": "112 ambulatory clinicians",
@@ -39,7 +39,7 @@
       "type": "observation",
       "text": "The desired order-response endpoint occurred after 111/194 intervention alerts and 20/148 control alerts. The trial ended early after four treatment-delay events in the intervention arm.",
       "sources": [
-        "E547"
+        "E549"
       ],
       "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results/Findings",
       "setting": "Two US academic medical centers",
@@ -55,7 +55,7 @@
       "type": "observation",
       "text": "In the systematic review of 32 studies, 16 reported process outcomes alone and 11 described adverse events or unintended consequences.",
       "sources": [
-        "E548"
+        "E550"
       ],
       "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results and PMC excerpts",
       "setting": "Heterogeneous EHR settings",
@@ -71,7 +71,7 @@
       "type": "observation",
       "text": "In nine Dutch ICUs, a tailored decision-support intervention reduced the adjusted high-risk drug-combination administration endpoint by 12% (95% CI 5–18%); unadjusted per-patient means per 1,000 administrations were 26.2 (SD 53.4; n=5,534) versus 35.6 (65.0; n=4,353).",
       "sources": [
-        "E549"
+        "E551"
       ],
       "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results/Findings",
       "setting": "9 ICUs; 9,887 adults included, 2018–2019",

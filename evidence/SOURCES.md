@@ -2793,21 +2793,31 @@ US FDA. Non-Inferiority Clinical Trials to Establish Effectiveness: Guidance for
 Official guidance landing page checked 2026-12-03. Drug effectiveness guidance, not AI authorization.
 
 ## E546
+Clopper CJ, Pearson ES. The Use of Confidence or Fiducial Limits Illustrated in the Case of the Binomial. Biometrika. 1934;26:404–413. https://doi.org/10.1093/biomet/26.4.404
+
+Indexed primary Oxford Academic bibliographic metadata checked 2026-12-03. Classical binomial confidence methodology; full article appraisal pending, no clinical effect evidence.
+
+## E547
+Campbell MK, Piaggio G, Elbourne DR, Altman DG; CONSORT Group. CONSORT 2010 statement: extension to cluster randomised trials. BMJ. 2012;345:e5661. https://doi.org/10.1136/bmj.e5661
+
+Primary PubMed metadata and indexed BMJ methods passages checked 2026-12-03. Cluster trial reporting methodology, not an AI efficacy study.
+
+## E548
 Ancker JS, Edwards A, Nosal S, Hauser D, Mauer E, Kaushal R. Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system. BMC Med Inform Decis Mak. 2017;17:36. https://doi.org/10.1186/s12911-017-0430-8 ; https://pubmed.ncbi.nlm.nih.gov/28395667/
 
 Publisher and PMC indexed main-text Results and Discussion inspected 2026-12-03. Retrospective data; causal effects and direct informativeness not established. Abstract and main text reverse the rough repeat proportions; use explicit main-text medians.
 
-## E547
+## E549
 Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/
 
 Indexed publisher and primary abstract checked 2026-12-03; direct PubMed challenge. Early termination for treatment delays. Alert-level outcome is not clinical outcome.
 
-## E548
+## E550
 Powers EM et al. Efficacy and unintended consequences of hard-stop alerts in electronic health record systems: a systematic review. J Am Med Inform Assoc. 2018;25:1556–1566. https://doi.org/10.1093/jamia/ocy112 ; https://pubmed.ncbi.nlm.nih.gov/30239810/
 
-Indexed primary abstract, publisher and PMC excerpts checked 2026-12-03; overlap with E547 must be mapped. Counts of studies reporting harms are not patient incidence.
+Indexed primary abstract, publisher and PMC excerpts checked 2026-12-03; overlap with E549 must be mapped. Counts of studies reporting harms are not patient incidence.
 
-## E549
+## E551
 Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/
 
 Indexed primary abstract and publisher Summary checked 2026-12-03. Nine Dutch ICUs, different baseline alert deployment. Process endpoint, not patient harm or general AI effect.

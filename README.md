@@ -446,3 +446,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## De-implementation safety uncertainty and restoration readiness
 
 [Methods, prospective protocol and synthetic model](research/evidence-pilots/deimplementation/safety-frontier/README.md). 120 fictional zero-event settings and 2,304 restoration queue configurations. No clinical deployment or empirical effect.
+
+## Comparative safety and common-mode uncertainty
+
+[Research package](research/evidence-pilots/deimplementation/comparative-safety/README.md) · [Prospective protocol](research/evidence-pilots/deimplementation/comparative-safety/PROTOCOL.md) · [Sensitivity results](research/evidence-pilots/deimplementation/comparative-safety/RESULTS.md). 18,000 fictional independent-binomial comparison settings and 2,880 conditional common-mode zero-event settings. Separate statistical and clinical gates; no clinical deployment or empirical AI effect.
