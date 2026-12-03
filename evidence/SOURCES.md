@@ -1194,9 +1194,9 @@ Artificial Intelligence-Enabled Detection and Management of Physiological Instab
 Indexed abstract and publisher text; clinical endpoints exploratory, exact estimates and appraisal outstanding. Do not equate predictive ability with patient benefit.
 
 ## E242
-Ivers et al. Audit and feedback: effects on professional practice (Cochrane, 2025). https://doi.org/10.1002/14651858.CD000259.pub4
+Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2025;3:CD000259. https://doi.org/10.1002/14651858.CD000259.pub4 ; https://pubmed.ncbi.nlm.nih.gov/40130784/
 
-Indexed full article excerpts; review reports moderate certainty for desired-practice endpoint. Not an AI-specific review or patient-outcome effect.
+Historical review version, rechecked 2026-12-03 via indexed primary publisher and PubMed excerpts. 292 studies, 678 arms; 177 studies in the main synthesis of 558 dichotomous practice outcomes. Reported mean absolute improvement 6.2 percentage points (4.1–8.2); median 2.7 points (IQR 0–8.6). Review-rated moderate certainty for main mean estimate, not independently appraised. The indexed prescribing summary row gives an internally inconsistent point estimate and interval (6.1, 2.2–4.5); not used. Later review version E525 is related, not independent evidence. No patient-outcome or AI-specific estimate.
 
 ## E243
 Matching patients to clinical trials with large language models (2024). https://doi.org/10.1038/s41467-024-53081-z
@@ -2686,3 +2686,8 @@ Indexed primary abstract and PMC main-text excerpts checked 2026-12-03; direct P
 Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 ; https://pubmed.ncbi.nlm.nih.gov/38110580/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10803249/
 
 Primary indexed abstract and figure-caption excerpts checked 2026-12-03. Published online 18 December 2023; 40 Tanzanian facilities, 44,306 included consultations; algorithm plus point-of-care tests and mentorship. Prespecified day-7 clinical failure noninferiority, distinct PP and ITT denominators. No isolated algorithm effect or resistance endpoint established; full appraisal pending.
+
+## E525
+Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 ; https://pubmed.ncbi.nlm.nih.gov/42325158/ ; https://www.cochrane.org/evidence/CD000259_audit-and-feedback-effects-professional-practice
+
+Later version published 22 June 2026. Official Cochrane summary and indexed primary record checked 2026-12-03; primary full-text revision comparison unavailable. Same headline 292 studies, 678 arms, 177-study main synthesis, median 2.7 percentage points and mean 6.2 (4.1–8.2). Same review family as E242; do not sum studies. Review-rated moderate certainty, not project appraisal. Not an AI-specific or patient-outcome effect.
