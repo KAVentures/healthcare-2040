@@ -515,6 +515,10 @@ Patient interviews and chart reviews identified different adverse events in a co
 
 A longitudinal AKI prediction study reported deteriorating calibration despite maintained discrimination.[^hc-e570] A retrospective imaging audit found substantially different pneumothorax performance in subgroups with and without chest drains.[^hc-e575] These are task-specific results, not estimates of current AI systems. The proposed practice design preserves prediction-time source context, exact model and workflow versions, independently verified outcomes, and accessible fallback. Report possible material errors through approved clinical pathways even when aggregate metrics remain favorable. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
 
+## Medication continuity requires clinical authority and follow-up
+
+RightRx reduced discrepancies but did not demonstrate improved adverse-event outcomes; a pharmacist discharge crossover trial reported improved drug-related problem outcomes without significant unplanned-admission reduction.[^hc-e584][^hc-e585] Proposed practice design distinguishes actual use, source assertions, indication, authorized decisions, patient preference, receiving responsibility and verified follow-up. AI suggestions remain proposals rather than prescriptions. [Research programme](../../research/evidence-pilots/medication-continuity/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -736,3 +740,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e570]: Davis SE, Lasko TA, Chen G, Siew ED, Matheny ME. Calibration drift in regression and machine learning models for acute kidney injury. J Am Med Inform Assoc. 2017;24:1052–1061. https://doi.org/10.1093/jamia/ocx030 ; https://pubmed.ncbi.nlm.nih.gov/28379439/ [Source record E570](../../evidence/SOURCES.md#e570).
 
 [^hc-e575]: Oakden-Rayner L, Dunnmon J, Carneiro G, Ré C. Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging. Proc ACM Conf Health Inference Learn. 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7665161/ ; https://pubmed.ncbi.nlm.nih.gov/33196064/ [Source record E575](../../evidence/SOURCES.md#e575).
+
+[^hc-e584]: Tamblyn R et al. Effect of an Electronic Medication Reconciliation Intervention on Adverse Drug Events: A Cluster Randomized Trial. JAMA Netw Open. 2019;2:e1910756. https://doi.org/10.1001/jamanetworkopen.2019.10756 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6755531/ [Source record E584](../../evidence/SOURCES.md#e584).
+
+[^hc-e585]: Effectiveness of a multicomponent pharmacist intervention at hospital discharge for drug-related problems: A cluster randomised cross-over trial. Br J Clin Pharmacol. 2020;86:2441–2454. https://doi.org/10.1111/bcp.14349 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7688527/ [Source record E585](../../evidence/SOURCES.md#e585).
