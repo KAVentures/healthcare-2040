@@ -46,6 +46,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Safe de-implementation research](research/evidence-pilots/deimplementation/README.md) · [Prospective protocol](research/evidence-pilots/deimplementation/PROTOCOL.md)
 
+[Shared clinical attention and alert capacity](research/evidence-pilots/attention-budget/README.md) · [Prospective protocol](research/evidence-pilots/attention-budget/PROTOCOL.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

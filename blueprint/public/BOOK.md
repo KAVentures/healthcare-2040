@@ -448,6 +448,10 @@ A new AI-supported service might start in clinics at different times. That can b
 
 A future service should help patients avoid unnecessary steps while keeping beneficial care accessible. A non-AI study found less targeted low-value care across several conditions together, but did not show a clear effect for each separately.[^hc-e541] Another reported a possible downside in a diabetes measure; a published correction still needs review.[^hc-e539][^hc-e540] Proposed safeguards include explanations, human review and a way to restore care if a decision was wrong. [Research programme](../../research/evidence-pilots/deimplementation/README.md).
 
+## Important messages should lead to care
+
+The proposed service design should ensure that alerts lead to appropriate action rather than simply generating more messages. A study of tailored ICU warnings found fewer targeted high-risk drug combinations, while a different warning-system trial was stopped after treatment delays.[^hc-e551][^hc-e549] Neither establishes a general AI effect. Patients should have a human escalation route and a clear way to ask what happened. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -603,3 +607,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e540]: Correction: Reducing Care Overuse in Older Patients Using Professional Norms and Accountability. Ann Intern Med. 2024;177:692. https://doi.org/10.7326/L24-0117 [Source record E540](../../evidence/SOURCES.md#e540).
 
 [^hc-e541]: Kullgren JT, Kim HM, Slowey M et al. Using Behavioral Economics to Reduce Low-Value Care Among Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2024;184:281–290. https://doi.org/10.1001/jamainternmed.2023.7703 [Source record E541](../../evidence/SOURCES.md#e541).
+
+[^hc-e551]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E551](../../evidence/SOURCES.md#e551).
+
+[^hc-e549]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E549](../../evidence/SOURCES.md#e549).

@@ -499,6 +499,10 @@ Proposed practice: document the exact service version and ordinary-care route, p
 
 Independently review indication rules and preserve clinical exceptions. A patient-month composite improved in one non-AI trial without clear component effects.[^hc-e541] Another trial reported a glycemic balancing signal; correction reconciliation remains pending.[^hc-e539][^hc-e540] Never interpret missing indication as proof that care is unnecessary. Record deferred and restored necessary care, including late completions. [Research programme](../../research/evidence-pilots/deimplementation/README.md).
 
+## Make clinically necessary work visible and resolvable
+
+Repeated reminders were associated with lower acceptance in one observational study; it did not establish that repeats were clinically unnecessary.[^hc-e548] Hard-stop studies report unintended consequences including delays.[^hc-e550] Use a locally approved priority and duplicate rubric, preserve protected channels and separate acknowledgment, action and independently verified closure. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -704,3 +708,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e540]: Correction: Reducing Care Overuse in Older Patients Using Professional Norms and Accountability. Ann Intern Med. 2024;177:692. https://doi.org/10.7326/L24-0117 [Source record E540](../../evidence/SOURCES.md#e540).
 
 [^hc-e541]: Kullgren JT, Kim HM, Slowey M et al. Using Behavioral Economics to Reduce Low-Value Care Among Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2024;184:281–290. https://doi.org/10.1001/jamainternmed.2023.7703 [Source record E541](../../evidence/SOURCES.md#e541).
+
+[^hc-e548]: Ancker JS, Edwards A, Nosal S, Hauser D, Mauer E, Kaushal R. Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system. BMC Med Inform Decis Mak. 2017;17:36. https://doi.org/10.1186/s12911-017-0430-8 ; https://pubmed.ncbi.nlm.nih.gov/28395667/ [Source record E548](../../evidence/SOURCES.md#e548).
+
+[^hc-e550]: Powers EM et al. Efficacy and unintended consequences of hard-stop alerts in electronic health record systems: a systematic review. J Am Med Inform Assoc. 2018;25:1556–1566. https://doi.org/10.1093/jamia/ocy112 ; https://pubmed.ncbi.nlm.nih.gov/30239810/ [Source record E550](../../evidence/SOURCES.md#e550).

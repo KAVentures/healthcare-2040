@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-03",
+  "method": "targeted indexed primary source extraction; independent review pending",
+  "claims": [
+    {
+      "id": "C245",
+      "type": "observation",
+      "text": "Among 112 primary-care clinicians, median within-clinician repeat proportions were 26.2% (IQR 16.5–35.1) for best-practice advisories and 31.8% (25.6–38.2) for drug interaction/allergy alerts.",
+      "sources": [
+        "E548"
+      ],
+      "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary main-text Results and Discussion",
+      "setting": "Ambulatory primary care EHR data, 2010–2013",
+      "comparator": "Descriptive",
+      "outcome": "Within-clinician proportion of alerts repeated for same patient within year",
+      "design": "retrospective cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Main-text Results and Table 1 context; abstract reverses the approximate alert categories. Repeats may be relevant; not measured false positives."
+    },
+    {
+      "id": "C246",
+      "type": "observation",
+      "text": "Acceptance of best-practice reminders was associated with lower acceptance as reminders per encounter and repeat proportion increased; the reported relative decreases were about 30% per additional reminder and 10% per five percentage point increase in repeat proportion.",
+      "sources": [
+        "E548"
+      ],
+      "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary main-text Results and Discussion",
+      "setting": "112 ambulatory clinicians",
+      "comparator": "Variation in reminder load and repetition",
+      "outcome": "Reminder acceptance",
+      "design": "retrospective cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Discussion and Results; association not causation or effect of generalized workload. Drug-alert floor effects; no demonstrated desensitization pattern."
+    },
+    {
+      "id": "C247",
+      "type": "observation",
+      "text": "The desired order-response endpoint occurred after 111/194 intervention alerts and 20/148 control alerts. The trial ended early after four treatment-delay events in the intervention arm.",
+      "sources": [
+        "E549"
+      ],
+      "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "Two US academic medical centers",
+      "comparator": "Nearly hard-stop versus control",
+      "outcome": "No reordering within ten minutes; treatment delays",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary abstract Results; alerts rather than unique patients, no comparative harm rate inferred. Adjusted odds ratio coding not resolved here."
+    },
+    {
+      "id": "C248",
+      "type": "observation",
+      "text": "In the systematic review of 32 studies, 16 reported process outcomes alone and 11 described adverse events or unintended consequences.",
+      "sources": [
+        "E550"
+      ],
+      "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results and PMC excerpts",
+      "setting": "Heterogeneous EHR settings",
+      "comparator": "Hard-stop alert implementations, varied comparators",
+      "outcome": "Reporting of process outcomes and unintended effects",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Counts of studies, not patient risk; overlaps primary reports and reporting bias possible."
+    },
+    {
+      "id": "C249",
+      "type": "observation",
+      "text": "In nine Dutch ICUs, a tailored decision-support intervention reduced the adjusted high-risk drug-combination administration endpoint by 12% (95% CI 5–18%); unadjusted per-patient means per 1,000 administrations were 26.2 (SD 53.4; n=5,534) versus 35.6 (65.0; n=4,353).",
+      "sources": [
+        "E551"
+      ],
+      "locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "9 ICUs; 9,887 adults included, 2018–2019",
+      "comparator": "ICU-tailored high-risk alerts versus baseline",
+      "outcome": "Administered high-risk combinations per 1,000 drug administrations per patient",
+      "design": "cluster randomized stepped-wedge trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary indexed abstract Findings; adjusted relative decrease distinct from crude means. No patient harm or AI effect established."
+    }
+  ]
+}

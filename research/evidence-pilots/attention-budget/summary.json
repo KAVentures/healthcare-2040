@@ -1,0 +1,55 @@
+{
+  "contexts": 312500,
+  "evaluations": 1250000,
+  "checks": 11250000,
+  "stats": {
+    "unreformed": {
+      "rows": 312500,
+      "betterTotal": 0,
+      "worseTotal": 0,
+      "paretoBetter": 0,
+      "urgentWorse": 0,
+      "routineWorse": 0,
+      "backgroundWorse": 0,
+      "maxUrgentMiss": 355,
+      "maxRoutineMiss": 475,
+      "maxBackgroundMiss": 600.0000000000001
+    },
+    "rule-reform": {
+      "rows": 312500,
+      "betterTotal": 195885,
+      "worseTotal": 65565,
+      "paretoBetter": 167231,
+      "urgentWorse": 0,
+      "routineWorse": 94219,
+      "backgroundWorse": 0,
+      "maxUrgentMiss": 355,
+      "maxRoutineMiss": 475,
+      "maxBackgroundMiss": 600.0000000000001
+    },
+    "context-reform": {
+      "rows": 312500,
+      "betterTotal": 194717,
+      "worseTotal": 66730,
+      "paretoBetter": 165062,
+      "urgentWorse": 0,
+      "routineWorse": 96388,
+      "backgroundWorse": 0,
+      "maxUrgentMiss": 355,
+      "maxRoutineMiss": 475,
+      "maxBackgroundMiss": 600.0000000000001
+    },
+    "aggressive": {
+      "rows": 312500,
+      "betterTotal": 190910,
+      "worseTotal": 70536,
+      "paretoBetter": 157267,
+      "urgentWorse": 0,
+      "routineWorse": 104181,
+      "backgroundWorse": 0,
+      "maxUrgentMiss": 355,
+      "maxRoutineMiss": 475,
+      "maxBackgroundMiss": 600
+    }
+  }
+}
