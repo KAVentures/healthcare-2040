@@ -1174,9 +1174,9 @@ Koehler et al. Efficacy of telemedical interventional management in patients wit
 Opened primary abstract, randomized 1571, full analysis set 1538. Structured service, not a generative AI intervention.
 
 ## E238
-Mortality and morbidity 1 year after stopping a remote patient management intervention: extended follow-up results from TIM-HF2 (2020). https://pubmed.ncbi.nlm.nih.gov/33328035/
+Mortality and morbidity 1 year after stopping a remote patient management intervention: extended follow-up results from TIM-HF2 (2020). https://pubmed.ncbi.nlm.nih.gov/33328035/ ; https://doi.org/10.1016/S2589-7500(19)30195-5
 
-Indexed follow-up abstract; same original trial, not independent evidence. No significant difference in follow-up primary measure.
+Indexed primary abstract rechecked 2026-12-03; direct PubMed opening challenged. Same TIM-HF2 trial as E237; 671/765 and 673/773 entered extension. Weighted days-lost percentages 5.95 versus 6.64; no significant difference and extension underpowered. Reported ratio preserved separately from arithmetic; no independent study or equivalence inference.
 
 ## E239
 Mathioudakis N et al. An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial. JAMA. 2025;334(23):2079–2089. https://doi.org/10.1001/jama.2025.19563 ; https://pubmed.ncbi.nlm.nih.gov/41144242/
@@ -1189,9 +1189,9 @@ Lalani B, Eaton C, Zade D et al. Patient engagement, acceptability, and preferen
 Rechecked PubMed abstract and figure captions 2026-12-03; publisher early accepted version also identified, direct PMC blocked. Same NCT05056376 cohort as E239, 272 preference/acceptability survey respondents (142 AI, 130 human). Engagement differs from clinical benefit; post-intervention preference is not a randomized choice strategy.
 
 ## E241
-Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422
+Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422 ; https://pubmed.ncbi.nlm.nih.gov/42853165/ ; https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422
 
-Indexed abstract and publisher text; clinical endpoints exploratory, exact estimates and appraisal outstanding. Do not equate predictive ability with patient benefit.
+Indexed publisher Methods/Results rechecked 2026-12-03; direct PubMed unavailable. 176 randomized, 171 analyzed, 108 of 206 intervention notifications communicated; clinical outcomes exploratory and no significant differences established. Alert-day post hoc contrast differs from competing-risk sensitivity. Not an established clinical benefit.
 
 ## E242
 Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2025;3:CD000259. https://doi.org/10.1002/14651858.CD000259.pub4 ; https://pubmed.ncbi.nlm.nih.gov/40130784/
@@ -1204,9 +1204,9 @@ Matching patients to clinical trials with large language models (2024). https://
 Indexed primary article; TrialGPT user study screening time, not trial enrollment or clinical outcomes.
 
 ## E244
-Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials: a randomized evaluation trial using retrospective electronic health records (2026). https://doi.org/10.1038/s41467-026-68873-8
+Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials: a randomized evaluation trial using retrospective electronic health records (2026). https://doi.org/10.1038/s41467-026-68873-8 ; https://pubmed.ncbi.nlm.nih.gov/41634037/ ; https://www.nature.com/articles/s41467-026-68873-8
 
-Indexed primary article; retrospective charts from 355 patients. Prescreening evaluation not prospective enrollment; numerical extraction pending.
+Publisher HTML Methods/Results and abstract inspected 2026-12-03. Parikh et al., Nat Commun. 2026;17:2306. 355 paired retrospective charts. Abstract and Results report different accuracy pairs; both retained. No demonstrated review-time superiority; registration after completion, no prospective enrollment outcome.
 
 ## E245
 Towards AI-Assisted Clinical Trial Matching: Practical Considerations, Multicenter Evaluation, and Real-World Deployment (2026). https://pubmed.ncbi.nlm.nih.gov/43067846/
@@ -1216,12 +1216,12 @@ Indexed primary abstract; retrospective 288 cases, retrieval and time endpoints.
 ## E246
 NIH/NLM TrialGPT FAQ. https://www.ncbi.nlm.nih.gov/research/trialgpt/faq/
 
-Indexed official description; experimental research tool, final eligibility determined by study team.
+Official indexed FAQ rechecked 2026-12-03. Experimental trial-matching research tool, de-identified input, no direct EHR connection, final eligibility by study team. No actual clinical deployment validation inferred.
 
 ## E247
-Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/
+Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/ ; https://doi.org/10.1016/j.cgh.2026.08.006
 
-Indexed abstract; uptake endpoint, not cancer mortality or evidence that generative AI is required.
+Indexed primary abstract rechecked 2026-12-03; direct PubMed unavailable. Lam et al., online 19 August 2026; 500 randomized participants with WhatsApp access. Uptake at three and six months; no exact endpoint denominators inspected, no mortality or isolated generative-AI effect.
 
 ## Clinical agents and execution reliability — 2026-11-30
 
@@ -1390,14 +1390,14 @@ National Academies of Sciences, Engineering, and Medicine. The Future of Nursing
 Indexed consensus report overview; US context, not a forecast of generative AI workforce effects.
 
 ## E280
-AI alone will not transform healthcare: Learning Health Systems as the framework for responsible AI implementation (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13746506/
+AI alone will not transform healthcare: Learning Health Systems as the framework for responsible AI implementation (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13746506/ ; https://doi.org/10.1186/s12961-026-01553-7 ; https://pubmed.ncbi.nlm.nih.gov/43004359/
 
-Indexed article excerpts. Conceptual implementation argument; full methods and publication type appraisal pending.
+Indexed primary commentary rechecked 2026-12-03. Enticott J, Pope N, Teede H. Health Res Policy Syst. 2026;24:97, 9 November 2026. Conceptual implementation argument; no measured comparative intervention effect.
 
 ## E281
 Accountability for large language models in health care (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13626524/
 
-Indexed article excerpts; responsibility allocation and governance discussion, not a binding legal rule or outcome estimate.
+Indexed primary text rechecked 2026-12-03. Proposes earned delegation and predeployment accountability charter via conceptual synthesis; authors state it has not been prospectively tested. Not a binding legal rule or outcome estimate.
 
 ## Comparative safety, reliability and adaptive assurance — 2026-11-30
 
