@@ -31,16 +31,19 @@ Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). htt
 Candidate; extract intervention-specific effects and safety.
 
 ## E008
-Addressing benchmarking gaps in large language models for health and medicine with dynamic red-teaming. Nature Health (2026). https://doi.org/10.1038/s44360-026-00152-8  
-Candidate; extract perturbation methods, model versions and failure metrics.
+Pan J, Jian B, Hager P et al. Addressing benchmarking gaps in large language models for health and medicine with dynamic red-teaming. Nat Health. 2026;1:1254–1270. https://doi.org/10.1038/s44360-026-00152-8 ; https://pubmed.ncbi.nlm.nih.gov/42978863/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13727685/
+
+Rechecked 2026-12-03 using indexed primary publisher and PubMed excerpts. Adaptive stress tests on selected initially correct benchmark items, not representative clinical exposures. Figure caption and discussion describe the reported 94% summary with different aggregation terms; unresolved. No independent appraisal or clinical incidence estimate.
 
 ## E009
-Challenges for human oversight in detecting system malfunctions in AI-assisted medical diagnostics. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03410-x  
-Candidate; review reliability, oversight design and applicability.
+Schlicker N et al. Challenges for human oversight in detecting system malfunctions in AI-assisted medical diagnostics. npj Digit Med. 2026;9:889. https://doi.org/10.1038/s41746-026-03410-x ; https://pubmed.ncbi.nlm.nih.gov/43026209/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13768336/
+
+Rechecked 2026-12-03 using indexed primary publisher and PMC excerpts; direct openings inaccessible. Randomized laboratory presentation-order experiment with 48 participants including 18 final-year students; programmed reliability declined in fixed blocks and the final block also changed cue alignment. Not clinical outcome or universal oversight-effect evidence.
 
 ## E010
-A multicenter assessment of human oversight of generative AI outputs in simulated clinical decision making. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03294-x  
-Candidate; simulation rather than clinical deployment.
+Zhang Y, Zhou J, Zhang Z et al. A multicenter assessment of human oversight of generative AI outputs in simulated clinical decision making. npj Digit Med. Accepted article published 24 September 2026. https://doi.org/10.1038/s41746-026-03294-x
+
+Rechecked 2026-12-03 via indexed primary HTML abstract and model-use disclosure. Accepted version in press; direct opening inaccessible. Junior clinicians' detection of selected GPT-4o-generated errors; actual correction, false-positive rates and patient outcomes not established. Full-text and version-of-record appraisal pending.
 
 ## E011
 WHO. Ethics and governance of artificial intelligence for health: guidance on large multi-modal models. https://www.who.int/publications/i/item/9789240084759
