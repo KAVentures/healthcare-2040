@@ -67,3 +67,7 @@ Source identities are reproduced from the canonical evidence register. Existing 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles [Source record E289](../../evidence/SOURCES.md#e289).
 
 [^hc-e290]: FDA. Use of Real-World Evidence to Support Regulatory Decision-Making for Medical Devices, final guidance (December 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices [Source record E290](../../evidence/SOURCES.md#e290).
+
+## Oversight and adaptive challenge follow-up — 3 December 2026
+
+The [focused extraction](../evidence-pilots/oversight-failure/EVIDENCE.md) rechecks E008–E010. It retains their distinct stress-test, laboratory diagnostic and simulated recognition outcomes, the E008 mean/median reporting discrepancy, and the E010 accepted-version and access limits. The [prospective protocol](../evidence-pilots/oversight-failure/PROTOCOL.md) tests supervisory arrangements as interventions, not assumed safeguards. No empirical rates are pooled or transported.

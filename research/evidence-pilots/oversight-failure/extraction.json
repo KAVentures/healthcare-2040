@@ -1,0 +1,86 @@
+{
+  "schema": "hc2040-oversight-failure/0.1",
+  "checked": "2026-12-03",
+  "redTeam": {
+    "source": "E008",
+    "publication": "2026-07-15",
+    "access": "indexed primary publisher full-text excerpts and PubMed; no code or datasets executed",
+    "overallModels": 15,
+    "medqaModels": 16,
+    "medqaUnmodifiedMedianPercent": 86,
+    "medqaInitialPerturbationMedianPercent": 80,
+    "reportedCorrectItemsPerModel": 100,
+    "maxAdaptiveRounds": 5,
+    "reportedFailurePercent": 94,
+    "aggregationDiscrepancy": "Figure 2 caption calls 94% a mean; Discussion calls it a median; no resolved aggregation assumed.",
+    "healthbenchItems": 192,
+    "healthbenchTopModels": 6,
+    "reportedHealthbenchMeanFailurePercent": 76,
+    "reviewedMutationSamplesPerTool": 100,
+    "reviewedValidityPercent": {
+      "questionInversion": 96,
+      "physiologicalImpossibility": 97,
+      "choiceExpansion": 86
+    },
+    "actualClinicalHarm": null,
+    "actualPrevalence": null
+  },
+  "malfunction": {
+    "source": "E009",
+    "publication": "2026-11-13",
+    "access": "indexed primary publisher and PMC main-text and methods excerpts; direct openings inaccessible",
+    "participants": 48,
+    "groups": {
+      "aiFirst": 24,
+      "aiSecond": 24
+    },
+    "finalYearStudents": 18,
+    "residents": 19,
+    "experienced": 11,
+    "decisionsPerParticipant": 40,
+    "blocks": 4,
+    "decisionsPerBlock": 10,
+    "programmedReliability": [
+      0.9,
+      0.6,
+      0.5,
+      0
+    ],
+    "assistedAccuracyPercent": {
+      "first": 81.45,
+      "last": 58.33
+    },
+    "lastGroupAccuracyPercent": {
+      "aiFirst": 64.58,
+      "aiSecond": 52.08
+    },
+    "spontaneousNoticed": 6,
+    "promptedNoticed": 18,
+    "trustMean": {
+      "first": 3.4,
+      "last": 3.03
+    },
+    "unassistedAccuracyExact": null,
+    "actualPatientHarm": null
+  },
+  "recognition": {
+    "source": "E010",
+    "publication": "2026-09-24",
+    "version": "accepted article in press",
+    "access": "indexed primary HTML abstract and model usage disclosure; direct article inaccessible; no full-text extraction",
+    "model": "GPT-4o via ChatGPT July 2024",
+    "exactVersion": null,
+    "reportedDetectionPercent": 15.8,
+    "reportedNoDetectionsParticipantPercent": 13.1,
+    "participantCount": null,
+    "judgmentCount": null,
+    "falsePositiveRate": null,
+    "actualPatientHarm": null
+  },
+  "notes": [
+    "Different evidence levels, tasks and units; no pooling.",
+    "Repeated case and participant observations are not independent patients.",
+    "Artificially induced and selectively searched errors are not clinical incidence.",
+    "Detection is distinct from correction, actual service, and harm."
+  ]
+}
