@@ -1,0 +1,25 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "paths": [
+    "research/evidence-reviews/2026-abundant-intelligence-economics.md",
+    "research/evidence-reviews/2026-access-and-equity.md",
+    "research/evidence-reviews/2026-acute-care-monitoring.md",
+    "research/evidence-reviews/2026-administrative-redesign.md",
+    "research/evidence-reviews/2026-ai-native-discovery.md",
+    "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+    "research/evidence-reviews/2026-capability-and-safety.md",
+    "research/evidence-reviews/2026-clinical-agents.md",
+    "research/evidence-reviews/2026-clinical-authority.md",
+    "research/evidence-reviews/2026-clinical-pathways.md",
+    "research/evidence-reviews/2026-cross-setting-transitions.md",
+    "research/evidence-reviews/2026-economic-projection-foundations.md"
+  ],
+  "definitions": 179,
+  "definitionsWithIdentifiers": 132,
+  "identifierOccurrences": 137,
+  "counts": {
+    "assigned-identity": 137
+  },
+  "candidates": [],
+  "scientificSupportAssessed": false
+}
