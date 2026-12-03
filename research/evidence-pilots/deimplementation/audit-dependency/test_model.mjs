@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {hyperTail,upper,lower,auditInterval,allocate,stratumBounds,riskDifference,components,dependencyBound,verificationGrid,dependencyGrid,numericAudit} from './model.mjs';
+test('hypergeometric known support and probability',()=>{assert.equal(hyperTail(5,5,3,2),0);assert.equal(hyperTail(5,0,3,0),1);assert.ok(Math.abs(hyperTail(4,2,2,0)-1/6)<1e-12);});
+test('no sample and census',()=>{assert.equal(upper(100,0,0),100);assert.equal(lower(100,0,0),0);assert.equal(upper(100,100,12),12);assert.equal(lower(100,100,12),12);});
+test('unresolved verification widens upper',()=>{assert.ok(auditInterval(100,20,2,3).upper>=auditInterval(100,20,2,0).upper);assert.equal(auditInterval(20,20,3,2).upper,5);});
+test('invalid inputs',()=>{assert.throws(()=>auditInterval(10,11,0,0));assert.throws(()=>auditInterval(10,5,4,2));assert.throws(()=>upper(10,3,4));assert.throws(()=>allocate([1,2,3],7,'equal'));});
+test('strata preserve roster',()=>{const a=[{N:10,n:10,yes:2,unresolved:1},{N:80,n:80,yes:4,unresolved:2},{N:10,n:10,yes:1,unresolved:0}];const v=stratumBounds(a);assert.equal(v.N,100);assert.equal(v.lower,.07);assert.equal(v.upper,.10);assert.ok(Math.abs(riskDifference(a,a).upper-.03)<1e-12);});
+test('connected components and mixed-arm range',()=>{const nodes=[{id:'a',arm:'A',N:10,lo:0,hi:.1},{id:'b',arm:'B',N:20,lo:0,hi:.1}];assert.equal(components(nodes,[['a','b']]).length,1);assert.equal(dependencyBound(nodes,[['a','b']],'participant').square,4);assert.ok(dependencyBound(nodes,[],'participant').radius<dependencyBound(nodes,[['a','b']],'participant').radius);});
+test('small finite coverage and complete deterministic summary',()=>{const v=verificationGrid(),d=dependencyGrid(),audit=numericAudit();const saved=JSON.parse(fs.readFileSync(new URL('./summary.json',import.meta.url),'utf8'));assert.deepEqual({verification:v.stats,distinctTailInputs:v.distinctTailInputs,dependency:d.stats,audit},saved);});

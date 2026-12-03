@@ -1,0 +1,87 @@
+{
+  "verification": {
+    "rows": 497664,
+    "upperNarrower": 490014,
+    "informative": 497664,
+    "upperBelowFictional05": 5861,
+    "logicalOnly": 0,
+    "unresolvedSelections": 249624,
+    "byMode": {
+      "proportional": {
+        "rows": 165888,
+        "narrower": 165591,
+        "informative": 165888,
+        "meanUpper": 0.40238351478105105
+      },
+      "equal": {
+        "rows": 165888,
+        "narrower": 159300,
+        "informative": 165888,
+        "meanUpper": 0.44042440381461734
+      },
+      "negative-priority": {
+        "rows": 165888,
+        "narrower": 165123,
+        "informative": 165888,
+        "meanUpper": 0.40638278838736114
+      }
+    },
+    "byUnresolved": {
+      "0": {
+        "rows": 165888,
+        "meanUpper": 0.35454866235051957
+      },
+      "0.05": {
+        "rows": 165888,
+        "meanUpper": 0.38296409022955585
+      },
+      "0.2": {
+        "rows": 165888,
+        "meanUpper": 0.5116779544029595
+      }
+    }
+  },
+  "distinctTailInputs": 42814,
+  "dependency": {
+    "rows": 69984,
+    "naivePass": 468,
+    "dependencyPass": 78,
+    "naiveOnly": 390,
+    "byTopology": {
+      "none": {
+        "rows": 11664,
+        "pass": 78,
+        "naiveOnly": 0
+      },
+      "paired": {
+        "rows": 11664,
+        "pass": 0,
+        "naiveOnly": 78
+      },
+      "regional": {
+        "rows": 11664,
+        "pass": 0,
+        "naiveOnly": 78
+      },
+      "regional-cross": {
+        "rows": 11664,
+        "pass": 0,
+        "naiveOnly": 78
+      },
+      "vendor": {
+        "rows": 11664,
+        "pass": 0,
+        "naiveOnly": 78
+      },
+      "global": {
+        "rows": 11664,
+        "pass": 0,
+        "naiveOnly": 78
+      }
+    }
+  },
+  "audit": {
+    "checks": 244487,
+    "maxFailure": 0.09919028340081029
+  }
+}
