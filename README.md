@@ -54,6 +54,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Clinical AI lifecycle assurance](research/evidence-pilots/lifecycle-assurance/README.md) · [Prospective protocol](research/evidence-pilots/lifecycle-assurance/PROTOCOL.md)
 
+[Medication continuity and safe optimization](research/evidence-pilots/medication-continuity/README.md) · [Prospective protocol](research/evidence-pilots/medication-continuity/PROTOCOL.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

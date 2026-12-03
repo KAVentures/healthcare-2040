@@ -464,6 +464,10 @@ Patients should have accessible ways to raise concerns and ask for human review,
 
 A proposed healthcare service should check changes before and after releasing new technology and retain an accessible human alternative. One study found that differences in the data pipeline contributed to a gap between earlier and prospective model performance; another found stable monitored performance over a year.[^hc-e572][^hc-e573] These are not guarantees about individual care. Patients should be able to raise concerns and obtain appropriate follow-up when technology changes. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
 
+## Medication review should support your health and choices
+
+A proposed future service should make it easier to understand why medicines are being reviewed and who will follow up. A randomized electronic deprescribing study found more potentially inappropriate medicines were discontinued but did not demonstrate fewer adverse drug events.[^hc-e580] A pharmacist-led discharge bundle also did not establish fewer clinically important medication errors in a separate trial.[^hc-e586] The aim is appropriate treatment, not simply fewer medicines; patients need accessible clinician contact and clear, reviewed information. [Research programme](../../research/evidence-pilots/medication-continuity/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -635,3 +639,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e572]: Otles E, Oh J, Li B et al. Mind the Performance Gap: Examining Dataset Shift During Prospective Validation. Proceedings of Machine Learning Research. 2021;149:506–534. https://proceedings.mlr.press/v149/otles21a.html [Source record E572](../../evidence/SOURCES.md#e572).
 
 [^hc-e573]: Schinkel M, Boerman AW, Paranjape K, Wiersinga WJ, Nanayakkara PWB. Detecting changes in the performance of a clinical machine learning tool over time. EBioMedicine. 2023;97:104823. https://doi.org/10.1016/j.ebiom.2023.104823 ; https://pubmed.ncbi.nlm.nih.gov/37793210/ [Source record E573](../../evidence/SOURCES.md#e573).
+
+[^hc-e580]: McDonald EG et al. The MedSafer Study—Electronic Decision Support for Deprescribing in Hospitalized Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2022;182:265–273. https://doi.org/10.1001/jamainternmed.2021.7429 ; https://pubmed.ncbi.nlm.nih.gov/35040926/ [Source record E580](../../evidence/SOURCES.md#e580).
+
+[^hc-e586]: Kripalani S et al. Effect of a pharmacist intervention on clinically important medication errors after hospital discharge: a randomized trial. Ann Intern Med. 2012;157:1–10. https://doi.org/10.7326/0003-4819-157-1-201207030-00003 ; https://pubmed.ncbi.nlm.nih.gov/22751755/ [Source record E586](../../evidence/SOURCES.md#e586).
