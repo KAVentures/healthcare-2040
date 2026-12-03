@@ -28,6 +28,29 @@
         "E484"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E475",
+          "line": 63,
+          "heading": "Local verification queue"
+        },
+        {
+          "id": "E477",
+          "line": 63,
+          "heading": "Local verification queue"
+        },
+        {
+          "id": "E479",
+          "line": 63,
+          "heading": "Local verification queue"
+        },
+        {
+          "id": "E484",
+          "line": 63,
+          "heading": "Local verification queue"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -243,6 +266,19 @@
         "E494"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E485",
+          "line": 15,
+          "heading": "Official-source recheck — England and United States"
+        },
+        {
+          "id": "E494",
+          "line": 15,
+          "heading": "Official-source recheck — England and United States"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -528,6 +564,19 @@
         "E507"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E495",
+          "line": 3,
+          "heading": "Dated official-source and primary-study recheck"
+        },
+        {
+          "id": "E507",
+          "line": 3,
+          "heading": "Dated official-source and primary-study recheck"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -952,6 +1001,19 @@
         "E474"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E469",
+          "line": 40,
+          "heading": "References"
+        },
+        {
+          "id": "E474",
+          "line": 40,
+          "heading": "References"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -1154,6 +1216,19 @@
         "E006"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E006",
+          "line": 1,
+          "heading": "E006 focused full-text extraction: Kenyan pragmatic cluster trial"
+        },
+        {
+          "id": "E006",
+          "line": 3,
+          "heading": "E006 focused full-text extraction: Kenyan pragmatic cluster trial"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -1208,6 +1283,49 @@
         "E464"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E456",
+          "line": 5,
+          "heading": "E456 — outreach versus passive reminders"
+        },
+        {
+          "id": "E463",
+          "line": 11,
+          "heading": "E463 — trigger, chart review and clinician communication"
+        },
+        {
+          "id": "E457",
+          "line": 17,
+          "heading": "E457 — organizational intervention with no overall detectable effect"
+        },
+        {
+          "id": "E464",
+          "line": 23,
+          "heading": "E464 — active comparator and adjusted effect"
+        },
+        {
+          "id": "E456",
+          "line": 33,
+          "heading": "Evidence-to-design trace"
+        },
+        {
+          "id": "E463",
+          "line": 34,
+          "heading": "Evidence-to-design trace"
+        },
+        {
+          "id": "E457",
+          "line": 35,
+          "heading": "Evidence-to-design trace"
+        },
+        {
+          "id": "E464",
+          "line": 36,
+          "heading": "Evidence-to-design trace"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
