@@ -75,3 +75,7 @@ The [passage impact inventory](../living/impact/passage-index/README.md) was exe
 ## Exact-locator reconciliation — 1 December 2026
 
 The 12 unresolved locator occurrences in the preceding selected audit refer to nine distinct URLs. Publicly indexed PubMed bibliographic records and official WHO/CMS pages were checked for identity. Nine alternate locators were added to existing source identity lines, preserving their primary locators and IDs. The eight affected documents were rescanned; all 12 occurrences resolved and the selected inventory now has 2,172 anchors and zero unresolved exact-locator occurrences. The other selected rows are unchanged. This does not establish claim support, independent appraisal or complete reference coverage.
+
+## Expanded selected reference scan — 3 December 2026
+
+The [follow-up publication audit](review-freeze/FOLLOWUP_AUDIT_20261203.md) rescanned all 43 homepage-linked evidence reviews at an exact newer revision, with 502 linked footnote definitions and 734 recognized uses. No recognized missing, duplicate or unused definitions were detected. Supported bibliographic identifier tokens match assigned source identity lines, including a declared alias group. This structural consistency is not external verification, source appraisal or exhaustive factual citation coverage.
