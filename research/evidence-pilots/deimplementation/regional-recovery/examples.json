@@ -1,0 +1,530 @@
+[
+  {
+    "p": {
+      "days": 6,
+      "tail": 3,
+      "capacity": [
+        [
+          8,
+          7,
+          4
+        ],
+        [
+          12,
+          10,
+          6
+        ]
+      ],
+      "ordinary": 4,
+      "recovery": 2,
+      "audit": 2,
+      "burst": 4,
+      "outage": 2,
+      "loss": 5,
+      "transport": 3,
+      "travel": 2,
+      "access": 1,
+      "reserve": 2,
+      "shock": 1,
+      "phase": 1,
+      "window": 3
+    },
+    "results": [
+      {
+        "policy": "local",
+        "counts": [
+          [
+            {
+              "created": 32,
+              "done": 32,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 16,
+              "done": 10,
+              "late": 8,
+              "open": 6,
+              "overdue": 6,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 0,
+              "late": 0,
+              "open": 12,
+              "overdue": 8,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 0,
+              "late": 0,
+              "open": 12,
+              "overdue": 10,
+              "transferred": 0
+            }
+          ],
+          [
+            {
+              "created": 24,
+              "done": 24,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 6,
+              "done": 4,
+              "late": 0,
+              "open": 2,
+              "overdue": 2,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 12,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 1,
+              "late": 0,
+              "open": 11,
+              "overdue": 9,
+              "transferred": 0
+            }
+          ]
+        ],
+        "accessStats": [
+          {
+            "created": 68,
+            "done": 56,
+            "late": 5,
+            "open": 12
+          },
+          {
+            "created": 34,
+            "done": 26,
+            "late": 3,
+            "open": 8
+          }
+        ],
+        "accepted": 0,
+        "arrived": 0,
+        "inTransit": 0,
+        "lateTransfer": 0,
+        "blockedTransfer": 0,
+        "unused": 163,
+        "created": 126,
+        "done": 83,
+        "open": 43,
+        "clinicalClear": false,
+        "auditClear": false,
+        "daily": []
+      },
+      {
+        "policy": "accept-first",
+        "counts": [
+          [
+            {
+              "created": 32,
+              "done": 29,
+              "late": 2,
+              "open": 3,
+              "overdue": 3,
+              "transferred": 0
+            },
+            {
+              "created": 16,
+              "done": 14,
+              "late": 6,
+              "open": 2,
+              "overdue": 2,
+              "transferred": 8
+            },
+            {
+              "created": 12,
+              "done": 10,
+              "late": 0,
+              "open": 2,
+              "overdue": 0,
+              "transferred": 10
+            },
+            {
+              "created": 12,
+              "done": 9,
+              "late": 0,
+              "open": 3,
+              "overdue": 1,
+              "transferred": 0
+            }
+          ],
+          [
+            {
+              "created": 24,
+              "done": 22,
+              "late": 1,
+              "open": 2,
+              "overdue": 2,
+              "transferred": 0
+            },
+            {
+              "created": 6,
+              "done": 3,
+              "late": 1,
+              "open": 3,
+              "overdue": 3,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 9,
+              "late": 0,
+              "open": 3,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 8,
+              "late": 0,
+              "open": 4,
+              "overdue": 2,
+              "transferred": 0
+            }
+          ]
+        ],
+        "accessStats": [
+          {
+            "created": 68,
+            "done": 62,
+            "late": 3,
+            "open": 6
+          },
+          {
+            "created": 34,
+            "done": 25,
+            "late": 7,
+            "open": 9
+          }
+        ],
+        "accepted": 20,
+        "arrived": 20,
+        "inTransit": 0,
+        "lateTransfer": 2,
+        "blockedTransfer": 35,
+        "unused": 72,
+        "created": 126,
+        "done": 104,
+        "open": 22,
+        "clinicalClear": false,
+        "auditClear": false,
+        "daily": []
+      },
+      {
+        "policy": "reserved",
+        "counts": [
+          [
+            {
+              "created": 32,
+              "done": 32,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 16,
+              "done": 16,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 7
+            },
+            {
+              "created": 12,
+              "done": 12,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 12
+            },
+            {
+              "created": 12,
+              "done": 4,
+              "late": 4,
+              "open": 8,
+              "overdue": 6,
+              "transferred": 0
+            }
+          ],
+          [
+            {
+              "created": 24,
+              "done": 24,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 6,
+              "done": 4,
+              "late": 0,
+              "open": 2,
+              "overdue": 2,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 10,
+              "late": 0,
+              "open": 2,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 1,
+              "late": 0,
+              "open": 11,
+              "overdue": 9,
+              "transferred": 0
+            }
+          ]
+        ],
+        "accessStats": [
+          {
+            "created": 68,
+            "done": 67,
+            "late": 0,
+            "open": 1
+          },
+          {
+            "created": 34,
+            "done": 31,
+            "late": 0,
+            "open": 3
+          }
+        ],
+        "accepted": 19,
+        "arrived": 19,
+        "inTransit": 0,
+        "lateTransfer": 0,
+        "blockedTransfer": 19,
+        "unused": 87,
+        "created": 126,
+        "done": 103,
+        "open": 23,
+        "clinicalClear": false,
+        "auditClear": false,
+        "daily": []
+      },
+      {
+        "policy": "deadline-reserved",
+        "counts": [
+          [
+            {
+              "created": 32,
+              "done": 32,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 16,
+              "done": 16,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 7
+            },
+            {
+              "created": 12,
+              "done": 12,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 12
+            },
+            {
+              "created": 12,
+              "done": 4,
+              "late": 4,
+              "open": 8,
+              "overdue": 6,
+              "transferred": 0
+            }
+          ],
+          [
+            {
+              "created": 24,
+              "done": 24,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 6,
+              "done": 4,
+              "late": 0,
+              "open": 2,
+              "overdue": 2,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 10,
+              "late": 0,
+              "open": 2,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 1,
+              "late": 0,
+              "open": 11,
+              "overdue": 9,
+              "transferred": 0
+            }
+          ]
+        ],
+        "accessStats": [
+          {
+            "created": 68,
+            "done": 67,
+            "late": 0,
+            "open": 1
+          },
+          {
+            "created": 34,
+            "done": 31,
+            "late": 0,
+            "open": 3
+          }
+        ],
+        "accepted": 19,
+        "arrived": 19,
+        "inTransit": 0,
+        "lateTransfer": 0,
+        "blockedTransfer": 19,
+        "unused": 87,
+        "created": 126,
+        "done": 103,
+        "open": 23,
+        "clinicalClear": false,
+        "auditClear": false,
+        "daily": []
+      },
+      {
+        "policy": "protected-local",
+        "counts": [
+          [
+            {
+              "created": 32,
+              "done": 28,
+              "late": 3,
+              "open": 4,
+              "overdue": 4,
+              "transferred": 0
+            },
+            {
+              "created": 16,
+              "done": 13,
+              "late": 5,
+              "open": 3,
+              "overdue": 3,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 5,
+              "late": 4,
+              "open": 7,
+              "overdue": 3,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 0,
+              "late": 0,
+              "open": 12,
+              "overdue": 10,
+              "transferred": 0
+            }
+          ],
+          [
+            {
+              "created": 24,
+              "done": 24,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 6,
+              "done": 4,
+              "late": 0,
+              "open": 2,
+              "overdue": 2,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 12,
+              "late": 0,
+              "open": 0,
+              "overdue": 0,
+              "transferred": 0
+            },
+            {
+              "created": 12,
+              "done": 1,
+              "late": 0,
+              "open": 11,
+              "overdue": 9,
+              "transferred": 0
+            }
+          ]
+        ],
+        "accessStats": [
+          {
+            "created": 68,
+            "done": 62,
+            "late": 6,
+            "open": 6
+          },
+          {
+            "created": 34,
+            "done": 24,
+            "late": 6,
+            "open": 10
+          }
+        ],
+        "accepted": 0,
+        "arrived": 0,
+        "inTransit": 0,
+        "lateTransfer": 0,
+        "blockedTransfer": 0,
+        "unused": 146,
+        "created": 126,
+        "done": 87,
+        "open": 39,
+        "clinicalClear": false,
+        "auditClear": false,
+        "daily": []
+      }
+    ]
+  }
+]

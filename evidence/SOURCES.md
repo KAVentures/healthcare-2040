@@ -2961,3 +2961,13 @@ INFORMS indexed primary bibliographic record and abstract checked 2026-12-04. Ro
 Hu X, Barnes S, Golden B. Applying queueing theory to the study of emergency department operations: a survey and a discussion of comparable simulation studies. International Transactions in Operational Research. 2018;25(1):7–49. https://doi.org/10.1111/itor.12400
 
 Indexed primary Wiley publisher abstract and bibliographic identity checked 2026-12-04. Survey of queueing models and comparable simulation studies; no AI clinical outcome effect. Full appraisal pending.
+
+## E580
+Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/
+
+Primary PubMed bibliographic record and abstract opened 2026-12-04. Rapid review, twelve practitioner interviews, fifteen citizen-panel participants; non-critical transfers and communication, not AI clinical effect. Full appraisal pending.
+
+## E581
+Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192
+
+Indexed primary Elsevier metadata and abstract inspected 2026-12-04; direct publisher retrieval unavailable. Pandemic-specific hybrid transport and destination simulation, not prospective clinical outcomes.
