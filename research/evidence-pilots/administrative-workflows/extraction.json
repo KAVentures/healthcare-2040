@@ -1,0 +1,279 @@
+{
+  "schema": "hc2040-admin-extraction/0.1",
+  "checked": "2026-12-03",
+  "coding": {
+    "source": "E342",
+    "doi": "10.2196/71904",
+    "access": "PMC HTML abstract, methods, results Tables 1–3, limitations",
+    "participantsEnrolled": 17,
+    "participantsAnalyzed": 15,
+    "sequences": [
+      9,
+      6
+    ],
+    "notes": 300,
+    "scope": "ICD-10 chapter XI; web-based crossover; longer notes in period 1 and shorter in period 2",
+    "periods": [
+      {
+        "id": "long",
+        "meanWords": 307,
+        "control": {
+          "n": 90,
+          "correct": 56,
+          "medianSeconds": 270,
+          "iqr": [
+            174,
+            381
+          ]
+        },
+        "intervention": {
+          "n": 60,
+          "correct": 40,
+          "medianSeconds": 121.5,
+          "iqr": [
+            76.5,
+            201
+          ]
+        },
+        "reportedTimeContrastControlMinusIntervention": 123,
+        "ci": [
+          81,
+          164
+        ],
+        "p": "<.001",
+        "reportedAccuracyContrastControlMinusIntervention": -0.044,
+        "accuracyCI": [
+          -0.195,
+          0.114
+        ],
+        "accuracyP": ".50"
+      },
+      {
+        "id": "short",
+        "meanWords": 166,
+        "control": {
+          "n": 60,
+          "correct": 36,
+          "medianSeconds": 101.5,
+          "iqr": [
+            65,
+            189.5
+          ]
+        },
+        "intervention": {
+          "n": 90,
+          "correct": 63,
+          "medianSeconds": 119,
+          "iqr": [
+            76,
+            169
+          ]
+        },
+        "reportedTimeContrastControlMinusIntervention": -11,
+        "ci": [
+          -34,
+          8
+        ],
+        "p": ".25",
+        "reportedAccuracyContrastControlMinusIntervention": -0.1,
+        "accuracyCI": [
+          -0.255,
+          0.054
+        ],
+        "accuracyP": ".17"
+      }
+    ],
+    "satisfaction": {
+      "rated": 55,
+      "eligible": 150
+    },
+    "actualPatientOutcome": null,
+    "actualCashSaved": null
+  },
+  "authorization": {
+    "source": "E344",
+    "access": "JAMA Network Open HTML abstract, methods, results Table 2",
+    "design": "nonrandomized quality improvement comparison, historical control cases",
+    "control": {
+      "n": 4148,
+      "denied": 314,
+      "medianBusinessDays": 4.2,
+      "reportedIqr": [
+        1.7,
+        2.4
+      ]
+    },
+    "intervention": {
+      "n": 2403,
+      "denied": 63,
+      "medianBusinessDays": 2.8,
+      "reportedIqr": [
+        2.4,
+        3
+      ],
+      "aligned": 2340
+    },
+    "reportedRelativeReductionPercent": 65.4,
+    "reportedTimeReductionPercent": 33.9,
+    "abstractP90": [
+      17.7,
+      10.5
+    ],
+    "bodyP90ReductionBusinessDays": 3.9,
+    "bodyP90ReductionPercent": 24.4,
+    "payers": [
+      {
+        "id": "A",
+        "control": {
+          "n": 571,
+          "denied": 56
+        },
+        "intervention": {
+          "n": 178,
+          "denied": 8
+        }
+      },
+      {
+        "id": "B",
+        "control": {
+          "n": 238,
+          "denied": 43
+        },
+        "intervention": {
+          "n": 95,
+          "denied": 6
+        }
+      },
+      {
+        "id": "C",
+        "control": {
+          "n": 386,
+          "denied": 33
+        },
+        "intervention": {
+          "n": 194,
+          "denied": 9
+        }
+      },
+      {
+        "id": "D",
+        "control": {
+          "n": 209,
+          "denied": 43
+        },
+        "intervention": {
+          "n": 112,
+          "denied": 4
+        }
+      },
+      {
+        "id": "E",
+        "control": {
+          "n": 90,
+          "denied": 12
+        },
+        "intervention": {
+          "n": 66,
+          "denied": 1
+        }
+      },
+      {
+        "id": "F",
+        "control": {
+          "n": 132,
+          "denied": 28
+        },
+        "intervention": {
+          "n": 27,
+          "denied": 1
+        }
+      },
+      {
+        "id": "G",
+        "control": {
+          "n": 441,
+          "denied": 17
+        },
+        "intervention": {
+          "n": 377,
+          "denied": 6
+        }
+      }
+    ],
+    "locations": [
+      {
+        "id": "academic",
+        "control": {
+          "n": 1454,
+          "denied": 121
+        },
+        "intervention": {
+          "n": 1444,
+          "denied": 20
+        }
+      },
+      {
+        "id": "satellite",
+        "control": {
+          "n": 2694,
+          "denied": 193
+        },
+        "intervention": {
+          "n": 959,
+          "denied": 43
+        }
+      }
+    ],
+    "staffSurvey": {
+      "n": 15,
+      "physicians": 7,
+      "billing": 8
+    },
+    "actualTreatmentCompletion": null,
+    "actualPatientOutcome": null,
+    "actualCashSaved": null
+  },
+  "inpatient": {
+    "source": "E343",
+    "access": "indexed primary abstract; direct browser challenge",
+    "design": "pre/post quality improvement",
+    "dailyNoteMinutes": [
+      41.9,
+      41.6
+    ],
+    "sd": [
+      25.59,
+      27.3
+    ],
+    "p": 0.77,
+    "actualPatientOutcome": null
+  },
+  "simulation": {
+    "source": "E345",
+    "access": "indexed primary abstract; direct PMC browser challenge",
+    "transcriptAverageErrors": 13.9,
+    "transcriptAverageErrorsCI": [
+      6,
+      17.5
+    ],
+    "transcriptErrorTransmissionPercent": 19.5,
+    "transmissionCI": [
+      6.6,
+      28.8
+    ],
+    "meanNotePercentError": 26.3,
+    "noteErrorCI": [
+      17,
+      31
+    ],
+    "actualPatientHarm": null
+  },
+  "unknowns": [
+    "patient-level paired coding outcomes",
+    "clinical and financial effect of coding errors",
+    "actual authorization-to-treatment completion",
+    "full eligible denominator including nonsubmission",
+    "actual staff and patient time",
+    "clinical safety and real cash impact"
+  ]
+}
