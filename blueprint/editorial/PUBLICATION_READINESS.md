@@ -70,3 +70,7 @@ All 12 previously unresolved exact-locator occurrences across the 46-document se
 ## Version-pinned candidate for independent review — 3 December 2026
 
 The [review-freeze package](../../evidence/audit/review-freeze/README.md) pins the candidate after PR #67, preserving all 201 registered claim records and 23 selected documents with actual Git blob identities. The [review plan](../../evidence/audit/review-freeze/REVIEW_PLAN.md) allocates proposed review questions, including unresolved empirical discrepancies. It provides reproducible lexical, change-detection and packet tools, but no actual reviewer appointments, scientific sign-off, full checkout audit or permission to publish.
+
+## Endpoint-transfer and current reference-routing update — 3 December 2026
+
+The current canonical graph contains 531 sources and 234 claims. The [reference-resolution supplement](../../evidence/audit/reference-resolution/README.md) distinguishes recovered historical citations from newly authored scope notes and records unresolved scientific verification. All seven newly registered observations remain unappraised. The earlier frozen candidate is historical; a new release candidate requires full citation-support review, independent appraisal, reader testing and editorial approval.
