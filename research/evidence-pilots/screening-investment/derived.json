@@ -530,74 +530,74 @@
   ],
   "grid": {
     "synthetic": true,
-    "contexts": 512,
-    "plannedEvaluations": 4096,
-    "feasibleRuns": 2176,
-    "modeledPeriods": 26112,
+    "contexts": 768,
+    "plannedEvaluations": 6144,
+    "feasibleRuns": 3712,
+    "modeledPeriods": 44544,
     "counts": {
       "baseline": {
-        "feasible": 512,
+        "feasible": 768,
         "infeasible": 0,
         "moreVerifiedThanBaseline": 0,
-        "equalVerified": 512,
+        "equalVerified": 768,
         "fewerVerified": 0,
-        "pareto": 512
+        "pareto": 768
       },
       "ordinary-first": {
-        "feasible": 512,
+        "feasible": 768,
         "infeasible": 0,
-        "moreVerifiedThanBaseline": 128,
-        "equalVerified": 384,
+        "moreVerifiedThanBaseline": 192,
+        "equalVerified": 576,
         "fewerVerified": 0,
-        "pareto": 128
+        "pareto": 192
       },
       "receiving-first": {
-        "feasible": 512,
+        "feasible": 768,
         "infeasible": 0,
-        "moreVerifiedThanBaseline": 64,
-        "equalVerified": 448,
+        "moreVerifiedThanBaseline": 96,
+        "equalVerified": 672,
         "fewerVerified": 0,
-        "pareto": 160
+        "pareto": 240
       },
       "candidate-first": {
-        "feasible": 128,
-        "infeasible": 384,
-        "moreVerifiedThanBaseline": 16,
-        "equalVerified": 80,
-        "fewerVerified": 32,
-        "pareto": 72
+        "feasible": 256,
+        "infeasible": 512,
+        "moreVerifiedThanBaseline": 32,
+        "equalVerified": 160,
+        "fewerVerified": 64,
+        "pareto": 144
       },
       "ordinary-then-receiving": {
-        "feasible": 256,
+        "feasible": 512,
         "infeasible": 256,
-        "moreVerifiedThanBaseline": 80,
-        "equalVerified": 176,
+        "moreVerifiedThanBaseline": 160,
+        "equalVerified": 352,
         "fewerVerified": 0,
-        "pareto": 32
+        "pareto": 64
       },
       "receiving-then-candidate": {
-        "feasible": 128,
-        "infeasible": 384,
-        "moreVerifiedThanBaseline": 25,
-        "equalVerified": 76,
-        "fewerVerified": 27,
-        "pareto": 95
+        "feasible": 256,
+        "infeasible": 512,
+        "moreVerifiedThanBaseline": 50,
+        "equalVerified": 152,
+        "fewerVerified": 54,
+        "pareto": 190
       },
       "candidate-then-receiving": {
-        "feasible": 128,
-        "infeasible": 384,
-        "moreVerifiedThanBaseline": 24,
-        "equalVerified": 76,
-        "fewerVerified": 28,
-        "pareto": 30
+        "feasible": 256,
+        "infeasible": 512,
+        "moreVerifiedThanBaseline": 48,
+        "equalVerified": 152,
+        "fewerVerified": 56,
+        "pareto": 60
       },
       "combined-staged": {
-        "feasible": 0,
-        "infeasible": 512,
-        "moreVerifiedThanBaseline": 0,
-        "equalVerified": 0,
-        "fewerVerified": 0,
-        "pareto": 0
+        "feasible": 128,
+        "infeasible": 640,
+        "moreVerifiedThanBaseline": 37,
+        "equalVerified": 83,
+        "fewerVerified": 8,
+        "pareto": 78
       }
     },
     "clinicalAuthorization": false
