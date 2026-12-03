@@ -393,6 +393,10 @@ The [transition finance toolkit](../../implementation/financing/transition-finan
 
 ## From a shared evidence dossier to a functioning local service
 
+Evidence summaries are only one stage of improvement. Conventional audit and feedback can improve desired professional practice, although effects vary considerably; the 2026 Cochrane review's main estimate is not an estimate of AI's contribution or of better patient health. [^hc-e525] A synthesis of learning-system guidance also emphasizes the institutional capabilities required to act, measure and reconsider. [^hc-e128]
+
+In a local learning project, retain the exact source version, applicable population, independent appraisal, reasons for adoption or no change, and the accountable decision. Track actual implementation and patient outcomes separately. If a material source correction changes the basis of an existing decision, identify affected work and document its actual correction. Do not equate rapid publication alerts with authorization to change care.
+
 Useful national infrastructure and independent research can reduce unnecessary duplication. Local clinicians still need evidence relevant to their patients, accurate information, actual competence, receiving services and applicable authority. A funded foundation, completed training session or shared review does not itself establish readiness.
 
 The [rollout companion](../../implementation/national-programme/rollout/README.md) distinguishes annual new investment from the cost of operating and supporting existing services. Report actual care and patient outcomes rather than installation counts. A blocked candidate should remain outside the affected scope until the appropriate independent decision is made; use ordinary alternatives where needed.
@@ -646,3 +650,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e523]: Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [Source record E523](../../evidence/SOURCES.md#e523).
 
 [^hc-e524]: Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 [Source record E524](../../evidence/SOURCES.md#e524).
+
+[^hc-e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [Source record E525](../../evidence/SOURCES.md#e525).
+
+[^hc-e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).

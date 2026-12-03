@@ -35,3 +35,7 @@ Compare usual evidence translation, improved conventional audit/feedback, and AI
 Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
 
 [^hc-e242]: Ivers et al. Audit and feedback: effects on professional practice (Cochrane, 2025). https://doi.org/10.1002/14651858.CD000259.pub4 [Source record E242](../../evidence/SOURCES.md#e242).
+
+## Version-aware evidence translation companion — 3 December 2026
+
+The [new evidence translation pilot](../../research/evidence-pilots/evidence-translation/README.md) rechecks the 2025 and 2026 Cochrane review versions (E242 and E525), which belong to one review family, alongside the implementation-focused learning-system review. The [comparative protocol](../../research/evidence-pilots/evidence-translation/PROTOCOL.md) separates decision correctness, actual adoption, independently assessed outcomes and correction. The fictional ledger binds local decisions to source revisions and site boundaries; the capacity model does not estimate clinical or economic effects. The 2025 reference above remains historical.

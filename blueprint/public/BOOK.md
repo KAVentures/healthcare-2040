@@ -410,6 +410,12 @@ The proposed approach is to test improvements using meaningful outcomes for all 
 
 ## Learn more
 
+### Learning from new evidence, safely
+
+Healthcare can improve when teams examine how care is delivered and act on reliable feedback. A large review of this approach found improvements in professional practice, with considerable variation between studies. That does not show that an AI assistant produces the same benefit or that patients always recover faster. [^hc-e525]
+
+New research can help professionals improve care, but it can also reveal that an earlier decision needs reconsideration. A trustworthy service should evaluate new findings carefully, explain significant changes and check whether improvements actually reach patients. An alert about a new paper is not itself a treatment decision.
+
 The [professional guide](../healthcare-professionals/BOOK.md) explains how clinical work may change. The [policymaker blueprint](../policymakers/BOOK.md) explains how institutions can implement improvements. The [evidence policy](../../EVIDENCE_POLICY.md) and [claim map](../editorial/CLAIM_MAP.md) show how the project tracks research and uncertainty. All three are working drafts and welcome independent criticism.
 
 ## Why a reminder is only the first step
@@ -551,3 +557,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e353]: Kulinkina AV et al. Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. PLoS Med. 2026;23:e1004692. https://doi.org/10.1371/journal.pmed.1004692 [Source record E353](../../evidence/SOURCES.md#e353).
 
 [^hc-e524]: Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 [Source record E524](../../evidence/SOURCES.md#e524).
+
+[^hc-e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [Source record E525](../../evidence/SOURCES.md#e525).
