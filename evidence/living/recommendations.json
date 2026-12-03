@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-03",
   "notice": "Proposed project design statements, not clinical or regulatory guidance.",
   "recommendations": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "id": "R002",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "implementation_design",
       "statement": "Measure the full care pathway and allocate verified released time explicitly rather than infer payroll savings from task-level time reductions.",
@@ -38,9 +38,10 @@
         "E126"
       ],
       "claims": [
-        "C037"
+        "C037",
+        "C202"
       ],
-      "uncertainty": "Local task mix, uptake and downstream capacity determine effects.",
+      "uncertainty": "Local task mix, uptake and downstream capacity determine effects. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Service, finance and workforce leadership with patient/staff participation",
       "affected_editions": [
         "policymakers",
@@ -74,7 +75,7 @@
     },
     {
       "id": "R004",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "editorial_design",
       "statement": "Maintain versioned evidence questions and recommendations, with predeclared update triggers and visible corrections across all editions.",
@@ -86,8 +87,10 @@
         "E134",
         "E136"
       ],
-      "claims": [],
-      "uncertainty": "Established methodological precedent; project-specific process not yet evaluated.",
+      "claims": [
+        "C221"
+      ],
+      "uncertainty": "Established methodological precedent; project-specific process not yet evaluated. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Project editorial and independent methods reviewers",
       "affected_editions": [
         "policymakers",
@@ -98,7 +101,7 @@
     },
     {
       "id": "R005",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Preserve accessible alternatives, financial protection and human escalation when redesigning access and coordination.",
@@ -109,9 +112,12 @@
         "E125"
       ],
       "claims": [
-        "C038"
+        "C038",
+        "C223",
+        "C224",
+        "C226"
       ],
-      "uncertainty": "Local access effects and implementation requirements require evaluation.",
+      "uncertainty": "Local access effects and implementation requirements require evaluation. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Local service and patient governance",
       "affected_editions": [
         "policymakers",
@@ -122,7 +128,7 @@
     },
     {
       "id": "R006",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Evaluate full cross-organizational resource and budget effects before scaling a pathway; investigate lawful joint financing when benefits and implementation costs accrue to different organizations.",
@@ -137,9 +143,12 @@
         "C070",
         "C071",
         "C072",
-        "C045"
+        "C045",
+        "C202",
+        "C207",
+        "C208"
       ],
-      "uncertainty": "Official context and accounting identities only; actor-level costs, patient outcomes and comparative effectiveness require measurement.",
+      "uncertainty": "Official context and accounting identities only; actor-level costs, patient outcomes and comparative effectiveness require measurement. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Participating service and financing owners with independent evaluation, patient involvement and legal review",
       "affected_editions": [
         "policymakers",
@@ -178,7 +187,7 @@
     },
     {
       "id": "R008",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Fund a small portfolio of complete care pathways, chosen using documented access, quality or workload deficits, rather than a product count or a generic automation target.",
@@ -195,9 +204,11 @@
         "C029",
         "C081",
         "C083",
-        "C084"
+        "C084",
+        "C205",
+        "C220"
       ],
-      "uncertainty": "Pathway mechanisms and effect sizes differ; comparative study of ordinary improvement remains necessary.",
+      "uncertainty": "Pathway mechanisms and effect sizes differ; comparative study of ordinary improvement remains necessary. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Clinical service, operations and financing owners",
       "affected_editions": [
         "policymakers",
@@ -241,7 +252,7 @@
     },
     {
       "id": "R010",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Reassess routine review and delegation when the comparative evidence changes, including errors corrected and induced, clinical outcomes, all-case access and exception capacity.",
@@ -257,9 +268,13 @@
         "C090",
         "C108",
         "C109",
-        "C113"
+        "C113",
+        "C209",
+        "C210",
+        "C218",
+        "C219"
       ],
-      "uncertainty": "Benchmarks and collaboration studies are heterogeneous; the value of each actual reviewer remains empirical.",
+      "uncertainty": "Benchmarks and collaboration studies are heterogeneous; the value of each actual reviewer remains empirical. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Authorized clinical and regulatory decision owners with independent evaluation",
       "affected_editions": [
         "policymakers",
@@ -271,7 +286,7 @@
     },
     {
       "id": "R011",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Fund workforce readiness and measured redeployment of released time alongside the technology and receiving service capacity.",
@@ -286,9 +301,12 @@
         "C037",
         "C077",
         "C106",
-        "C115"
+        "C115",
+        "C214",
+        "C215",
+        "C217"
       ],
-      "uncertainty": "Historical work patterns and readiness measures do not establish automatable time or future workforce needs.",
+      "uncertainty": "Historical work patterns and readiness measures do not establish automatable time or future workforce needs. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
       "decision_owner": "Education, workforce, clinical and operations leadership",
       "affected_editions": [
         "policymakers",

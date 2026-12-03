@@ -1,0 +1,568 @@
+{
+  "schema": "hc2040-claim-integration/0.1",
+  "base": "4d556422fb1bc9cb32f0a45d618940a87a59f9b9",
+  "notice": "Editorial extraction from already registered dated research notes. No independent appraisal or certainty promotion.",
+  "rows": [
+    {
+      "id": "C202",
+      "sources": [
+        "E478"
+      ],
+      "text": "A published Swedish screening model for hypothetical cohorts of 1,000 reported incremental lifetime savings of EUR 59,320 and 10.8 additional QALYs with AI-supported screening.",
+      "design": "model-based economic evaluation",
+      "setting": "Swedish modeled breast screening",
+      "comparator": "Modeled screening with versus without AI",
+      "outcome": "Lifetime modeled cost and QALYs",
+      "limitations": "Published model, not trial budget or observed health benefit; rounded totals imply EUR 59,321. Conditional assumptions, local costs and independent model appraisal outstanding.",
+      "note": "research/evidence-pilots/screening-investment/ECONOMICS.md",
+      "package": "C",
+      "themeIds": [
+        "T04",
+        "T18"
+      ],
+      "recommendations": [
+        "R002",
+        "R006"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C203",
+      "sources": [
+        "E507",
+        "E508"
+      ],
+      "text": "The Indian eSanjeevani national adoption report recorded over 163 million consultations through September 2023; a subsequent official release reported 500 million cumulative consultations as of 6 October 2026.",
+      "design": "descriptive administrative reporting",
+      "setting": "India national telemedicine programme",
+      "comparator": "Different reporting dates; not a controlled comparison",
+      "outcome": "Cumulative reported contacts",
+      "limitations": "No unique users, unmet need, completed referral or clinical outcomes; reporting definitions may change.",
+      "note": "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "package": "D",
+      "themeIds": [
+        "T14",
+        "T17"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C204",
+      "sources": [
+        "E508"
+      ],
+      "text": "The 2022 facility table in the national eSanjeevani adoption report lists 139,389 registered and 108,840 operational AB-HWC sites.",
+      "design": "descriptive administrative analysis",
+      "setting": "India, facility adoption",
+      "comparator": "Registered versus operational facilities",
+      "outcome": "Facility counts",
+      "limitations": "Site status is not actual staffed availability or population access; no inferred regional rate for zero denominators.",
+      "note": "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "package": "D",
+      "themeIds": [
+        "T14",
+        "T17"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C205",
+      "sources": [
+        "E509"
+      ],
+      "text": "A nonrandomized two-catchment rural Indian service study recorded 4,401 intervention consultations and 1,528 formal visits among 3,973 comparison records.",
+      "design": "nonrandomized service study",
+      "setting": "Ten villages across two primary-health-centre catchments",
+      "comparator": "Outreach, diagnostics, remote physicians and AI support versus comparison catchment",
+      "outcome": "Recorded consultation or formal visit",
+      "limitations": "Different ascertainment and repeated visits, baseline differences, no isolated AI effect or actual referral outcome; no causal comparison.",
+      "note": "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "package": "B",
+      "themeIds": [
+        "T03",
+        "T14"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C206",
+      "sources": [
+        "E510"
+      ],
+      "text": "A 2024 viewpoint about frontline referral and feedback in India describes specialist-service observations relevant to evaluating referral context and re-referral work.",
+      "design": "viewpoint",
+      "setting": "Indian specialist referral context",
+      "comparator": "Not applicable",
+      "outcome": "Service observations and suggested measurement questions",
+      "limitations": "Not representative national frequency, no comparative effect.",
+      "note": "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "package": "D",
+      "themeIds": [
+        "T12",
+        "T14"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C207",
+      "sources": [
+        "E513"
+      ],
+      "text": "A historical study of two emergency departments adjacent to hospitals disrupted in 2021 reported mean daily volume of 218.4 before versus 251.4 during the disruption, with median waiting-room duration rising from 21 to 31 minutes.",
+      "design": "observational before/during comparison",
+      "setting": "Two neighboring US emergency departments",
+      "comparator": "Before versus during nearby disruption",
+      "outcome": "Volume and waiting-room duration",
+      "limitations": "Distinct denominators, historical association, indexed access; no AI-specific failure rate or causal effect.",
+      "note": "research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "package": "C",
+      "themeIds": [
+        "T05",
+        "T12"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C208",
+      "sources": [
+        "E514"
+      ],
+      "text": "A California hospital event study estimated second-week changes at affected hospitals of −16.21% (95% CI −26.58 to −5.84) for ED visits and −16.62% (−31.28 to −2.00) for inpatient admissions.",
+      "design": "observational event study",
+      "setting": "California hospitals, 2014–2020",
+      "comparator": "Modeled event-time comparison",
+      "outcome": "ED visits and inpatient admissions",
+      "limitations": "Model-based estimates, indexed access; no inference that displaced visits were received elsewhere or that AI outages have these effects.",
+      "note": "research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "package": "C",
+      "themeIds": [
+        "T05",
+        "T12"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C209",
+      "sources": [
+        "E515"
+      ],
+      "text": "A mixed-methods EHR-downtime study reported an average 20-minute increase in testing turnaround and could not measure actual result-reporting time because paper timestamps were incomplete.",
+      "design": "mixed-methods observational study",
+      "setting": "Historical laboratory processes during EHR downtime",
+      "comparator": "Normal operation versus downtime",
+      "outcome": "Testing turnaround and unavailable reporting time",
+      "limitations": "Published 62% summary not reproduced by simple averaging of test-type contrasts; no actual clinician receipt or patient harm estimate.",
+      "note": "research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T11"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C210",
+      "sources": [
+        "E516"
+      ],
+      "text": "A downtime incident-report analysis identified 76 relevant narratives among 80,381 safety reports, including 37 laboratory and 11 medication-process reports.",
+      "design": "descriptive incident-report analysis",
+      "setting": "Selected patient safety report database",
+      "comparator": "Not applicable",
+      "outcome": "Reported downtime-related narratives",
+      "limitations": "Report denominator is not all patients or downtime exposures; no clinical incidence rate. Full-text appraisal pending.",
+      "note": "research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T11"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C211",
+      "sources": [
+        "E517"
+      ],
+      "text": "The ASTP/ONC 2025 SAFER guide landing page identifies contingency planning as part of EHR resilience.",
+      "design": "official guidance overview",
+      "setting": "US health IT guidance",
+      "comparator": "Not applicable",
+      "outcome": "Guidance scope",
+      "limitations": "Indexed landing page only; detailed guide and local legal applicability not appraised; no compliance or readiness assertion.",
+      "note": "research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "package": "D",
+      "themeIds": [
+        "T05",
+        "T07"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C212",
+      "sources": [
+        "E239",
+        "E240",
+        "E518",
+        "E519"
+      ],
+      "text": "The primary, preference, engagement and protocol publications of the diabetes-prevention trial refer to NCT05056376; their analyses do not constitute four independent randomized comparisons.",
+      "design": "trial family identification",
+      "setting": "Randomized referral trial and related reports",
+      "comparator": "Protocol, primary report and secondary analyses",
+      "outcome": "Evidence identity and analysis populations",
+      "limitations": "Registry amendment history and full protocol not independently reviewed; separate estimands must be retained.",
+      "note": "research/evidence-pilots/prevention-participation/EVIDENCE.md",
+      "package": "E",
+      "themeIds": [
+        "T10",
+        "T18"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C213",
+      "sources": [
+        "E518"
+      ],
+      "text": "In a post hoc complete-case analysis of 151 AI-assigned diabetes-prevention participants, high versus low engagement was associated with composite achievement (OR 2.59, 95% CI 1.11–6.01).",
+      "design": "post hoc observational analysis within trial arm",
+      "setting": "AI-assigned participants with outcome data",
+      "comparator": "High versus low engagement",
+      "outcome": "Odds of composite achievement",
+      "limitations": "Conditioning on engagement and complete outcomes; residual confounding and reverse causation possible. No causal engagement intervention effect.",
+      "note": "research/evidence-pilots/prevention-participation/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T03",
+        "T18"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C214",
+      "sources": [
+        "E390",
+        "E520"
+      ],
+      "text": "A retrospective colonoscopy comparison reported unaided adenoma detection in 226/795 examinations before and 145/648 after AI introduction; a linked correction concerns supplementary adjustment.",
+      "design": "observational before/after comparison",
+      "setting": "Four Polish centers in ACCEPT",
+      "comparator": "Unaided examinations before versus after introduction",
+      "outcome": "Adenoma detection rate",
+      "limitations": "Accumulated exposure not randomized; correction of omitted indication covariate, corrected supplement unavailable. No isolated skill-decay effect.",
+      "note": "research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C215",
+      "sources": [
+        "E521"
+      ],
+      "text": "A 2026 sequential prospective colonoscopy study reported an adjusted post-removal OR of 1.03 (95% CI 0.79–1.34) for detection of polyps at least 5 mm among inexperienced endoscopists, relative to the pre-assistance phase.",
+      "design": "sequential prospective study",
+      "setting": "Inexperienced endoscopists, 13-operator overall study",
+      "comparator": "After AI removal versus pre-assistance",
+      "outcome": "PDR-5",
+      "limitations": "Different endpoint from ADR; not randomized accumulated exposure, not equivalence, indexed access only.",
+      "note": "research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C216",
+      "sources": [
+        "E522"
+      ],
+      "text": "A randomized fellow colonoscopy study reported an overall ADR difference of 5.5 percentage points (95% CI −4.3 to 15.3) and right-sided difference of 7.6 points (1.7–13.5).",
+      "design": "randomized contemporaneous comparison",
+      "setting": "Gastroenterology fellows",
+      "comparator": "AI-assisted versus ordinary rooms",
+      "outcome": "Overall and right-sided adenoma detection",
+      "limitations": "Different outcomes; no later unaided assessment; indexed access and clustering require appraisal.",
+      "note": "research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C217",
+      "sources": [
+        "E523"
+      ],
+      "text": "A review of five randomized colonoscopy trials involving 3,158 patients reported ADR RR 1.17 (95% CI 1.07–1.29; prediction interval 0.95–1.46); included trials did not assess later unaided retention.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Trainee and less-experienced endoscopists",
+      "comparator": "Current AI assistance versus ordinary care",
+      "outcome": "Contemporaneous adenoma detection",
+      "limitations": "Prediction interval crosses null; related trials may overlap with registered primary studies. Indexed access, no independent certainty rating or retention effect.",
+      "note": "research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C218",
+      "sources": [
+        "E353"
+      ],
+      "text": "The Rwandan geographically allocated ePOCT+ study reported concurrent per-protocol clinical-failure RR 1.07 (95% CI 0.97–1.18) and concurrent ITT sensitivity RR 1.14 (1.02–1.26), with a reported relative noninferiority margin of 1.3.",
+      "design": "cluster nonrandomized comparison",
+      "setting": "32 Rwandan primary-care centers",
+      "comparator": "Geographically allocated intervention versus comparison",
+      "outcome": "Day-seven clinical failure",
+      "limitations": "Different analysis populations; upper interval below margin can coexist with elevated estimated risk. Confounding, selected records and margin require appraisal.",
+      "note": "research/evidence-pilots/stewardship/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T02",
+        "T03"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C219",
+      "sources": [
+        "E353"
+      ],
+      "text": "In the concurrent per-protocol comparison of the Rwandan study, severe outcomes had an adjusted RR of 1.88 (95% CI 1.11–3.15); referral and hospitalization estimates also increased.",
+      "design": "cluster nonrandomized comparison",
+      "setting": "Rwandan primary-care centers",
+      "comparator": "Concurrent intervention versus comparison sites",
+      "outcome": "Severe outcome and secondary service outcomes",
+      "limitations": "Before/after PP results differed; possible confounding and baseline severity, not established explanation. Serious outcomes require separate appraisal.",
+      "note": "research/evidence-pilots/stewardship/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T03"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C220",
+      "sources": [
+        "E524"
+      ],
+      "text": "A Tanzanian cluster randomized package evaluation across 40 facilities reported prescribing rates of 23.2% versus 70.1%, adjusted difference −46.4 percentage points (95% CI −57.6 to −35.2), and day-seven failure RR 0.97 (0.85–1.10).",
+      "design": "cluster randomized trial",
+      "setting": "Pediatric outpatient care in Tanzania",
+      "comparator": "Decision support, tests and mentorship versus ordinary care",
+      "outcome": "Antibiotic prescribing and day-seven clinical failure",
+      "limitations": "Different prescription analysis denominators; package not isolated algorithm, no resistance or long-term outcome. Full appraisal pending.",
+      "note": "research/evidence-pilots/stewardship/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T02",
+        "T03"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C221",
+      "sources": [
+        "E242",
+        "E525"
+      ],
+      "text": "The June 2026 Cochrane audit-and-feedback review version reports the same headline 292 studies, 678 arms and mean desired-practice improvement of 6.2 percentage points (95% CI 4.1–8.2) as the 2025 version.",
+      "design": "review-version comparison",
+      "setting": "Professional-practice audit and feedback",
+      "comparator": "2025 and 2026 versions of one review",
+      "outcome": "Review headline counts and practice effect",
+      "limitations": "Do not sum versions; full version diff unavailable. Not an AI-specific or patient-health effect; review-rated certainty not independently assessed.",
+      "note": "research/evidence-pilots/evidence-translation/EVIDENCE.md",
+      "package": "E",
+      "themeIds": [
+        "T10"
+      ],
+      "recommendations": [
+        "R004"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C222",
+      "sources": [
+        "E526"
+      ],
+      "text": "An earlier discharge translation study of 647 sentences reported 53 Spanish and 125 Chinese inaccurate sentences, of which 15 and 50 were rated potentially clinically consequential.",
+      "design": "comparative translation evaluation",
+      "setting": "100 selected emergency-department instruction sets",
+      "comparator": "Language-specific machine translations",
+      "outcome": "Sentence errors and potential consequences",
+      "limitations": "Historical tool; error and sentence denominators differ; no patient injury incidence.",
+      "note": "research/evidence-pilots/language-access/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T08"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C223",
+      "sources": [
+        "E527"
+      ],
+      "text": "A 50-instruction-set translation evaluation reported GPT-4 Spanish sentence accuracy of 97% but errors in 16% of sets; Russian sentence accuracy was 89% with errors in 56% of sets.",
+      "design": "comparative translation evaluation",
+      "setting": "316 sentences from 50 selected discharge sets",
+      "comparator": "Machine translation across languages",
+      "outcome": "Sentence accuracy and document-level error",
+      "limitations": "Different units; selected 2023 configuration, no actual clinical harm estimate or generalized language ranking.",
+      "note": "research/evidence-pilots/language-access/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C224",
+      "sources": [
+        "E528"
+      ],
+      "text": "A pediatric discharge translation comparison evaluated 148 sections from 34 instructions in four languages using a 0.2-point noninferiority margin; all displayed lower bounds for professional-minus-machine score differences in Chinese, Somali and Vietnamese exceeded 0.2.",
+      "design": "paired section evaluation",
+      "setting": "Previously issued pediatric instructions",
+      "comparator": "Professional versus neural machine translation",
+      "outcome": "Rubric scores across four domains",
+      "limitations": "Nested sections, specific model and margin, not actual clinical harm or comprehension. Spanish displayed boundary requires unrounded data.",
+      "note": "research/evidence-pilots/language-access/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C225",
+      "sources": [
+        "E529"
+      ],
+      "text": "A later discharge translation evaluation reported noninferiority in most tested domains using a 0.5-point margin across 53 source instructions and 477 translations.",
+      "design": "comparative noninferiority evaluation",
+      "setting": "Spanish, Brazilian Portuguese and Simplified Chinese",
+      "comparator": "Machine versus professional translation",
+      "outcome": "Rubric-based translation scores",
+      "limitations": "Indexed abstract, numerical intervals unavailable; different models, margin and sample from E528; no clinical equivalence.",
+      "note": "research/evidence-pilots/language-access/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C226",
+      "sources": [
+        "E530"
+      ],
+      "text": "A randomized human interpretation modality comparison observed correct diagnosis recall in 52/87 telephone and 85/114 video participants with known diagnosis-comprehension outcomes.",
+      "design": "randomized modality comparison",
+      "setting": "Pediatric emergency department families",
+      "comparator": "Telephone versus video human interpretation",
+      "outcome": "Observed diagnosis recall",
+      "limitations": "107 and 142 assigned; missing outcomes and selected endpoint; not all discharge comprehension or patient health.",
+      "note": "research/evidence-pilots/language-access/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "priority": "first-pass"
+    },
+    {
+      "id": "C227",
+      "sources": [
+        "E531"
+      ],
+      "text": "An observational interpretation study identified 1,884 errors in 57 encounters; 18% of recorded errors had potential clinical consequences.",
+      "design": "observational error analysis",
+      "setting": "Medical interpretation encounters",
+      "comparator": "Professional, ad hoc or no interpreters",
+      "outcome": "Errors with potential consequences",
+      "limitations": "Error-level fraction is not patient incidence; indexed abstract, no independent appraisal.",
+      "note": "research/evidence-pilots/language-access/EVIDENCE.md",
+      "package": "B",
+      "themeIds": [
+        "T05",
+        "T08"
+      ],
+      "recommendations": [],
+      "priority": "first-pass"
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "notice": "Additional selected scope only; candidate source links are not scientific or legal support. Historical source queue preserved.",
+  "base": "4d556422fb1bc9cb32f0a45d618940a87a59f9b9",
+  "documents": [
+    {
+      "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+      "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+      "definitions": 10,
+      "linked": 10,
+      "issues": []
+    },
+    {
+      "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+      "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+      "definitions": 13,
+      "linked": 13,
+      "issues": []
+    },
+    {
+      "path": "systems/field-pilots/SOURCE_CHECK.md",
+      "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+      "definitions": 21,
+      "linked": 21,
+      "issues": []
+    },
+    {
+      "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+      "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+      "definitions": 10,
+      "linked": 10,
+      "issues": []
+    },
+    {
+      "path": "research/evidence-pilots/follow-up/README.md",
+      "blob": "2bb9550ed80887b1f745c219a9472a1f59e58411",
+      "definitions": 6,
+      "linked": 6,
+      "issues": []
+    }
+  ],
+  "unavailable": [
+    "research/evidence-pilots/follow-up/PROTOCOL.md"
+  ],
+  "previouslyUnlocated": 63,
+  "newlyLocated": 38,
+  "stillWithoutSelectedFootnote": [
+    "E080",
+    "E081",
+    "E082",
+    "E083",
+    "E085",
+    "E086",
+    "E233",
+    "E238",
+    "E241",
+    "E244",
+    "E246",
+    "E247",
+    "E280",
+    "E281",
+    "E447",
+    "E448",
+    "E449",
+    "E450",
+    "E451",
+    "E452",
+    "E458",
+    "E459",
+    "E460",
+    "E461",
+    "E462"
+  ],
+  "rows": [
+    {
+      "id": "E080",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E081",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E082",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E083",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E085",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E086",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E233",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E238",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E241",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E244",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E246",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E247",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E280",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E281",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E298",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 27,
+          "heading": "Japan",
+          "key": "field-jp2"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E447",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E448",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E449",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E450",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E451",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E452",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E458",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E459",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E460",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E461",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E462",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E469",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+          "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+          "line": 23,
+          "heading": "Source-to-design crosswalk",
+          "key": "r4-http"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E470",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+          "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+          "line": 24,
+          "heading": "Source-to-design crosswalk",
+          "key": "r4-bundle"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E471",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+          "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+          "line": 25,
+          "heading": "Source-to-design crosswalk",
+          "key": "r4-refs"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E472",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+          "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+          "line": 28,
+          "heading": "Source-to-design crosswalk",
+          "key": "r4-obs"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E473",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+          "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+          "line": 29,
+          "heading": "Source-to-design crosswalk",
+          "key": "r4-consent"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E474",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+          "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+          "line": 30,
+          "heading": "Source-to-design crosswalk",
+          "key": "r4-label"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E475",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 23,
+          "heading": "S1 — Hälso- och sjukvårdslag (2017:30)",
+          "key": "se-hsl"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E476",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 29,
+          "heading": "S2 — Lag (2017:612) om samverkan vid utskrivning",
+          "key": "se-discharge"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E477",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 35,
+          "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation",
+          "key": "se-sharing"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E479",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 25,
+          "heading": "S1 — Hälso- och sjukvårdslag (2017:30)",
+          "key": "se-committee"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E480",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 35,
+          "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation",
+          "key": "se-social-care"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E481",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 35,
+          "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation",
+          "key": "se-social-health"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E482",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 35,
+          "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation",
+          "key": "se-social-legal"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E483",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 41,
+          "heading": "S4 — Nationell patientöversikt (NPÖ)",
+          "key": "se-npo"
+        },
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 41,
+          "heading": "S4 — Nationell patientöversikt (NPÖ)",
+          "key": "se-npo-detail"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E484",
+      "locations": [
+        {
+          "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+          "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+          "line": 47,
+          "heading": "S5 — National digital infrastructure",
+          "key": "se-ndi"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E485",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 21,
+          "heading": "England",
+          "key": "en-delivery"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E486",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 21,
+          "heading": "England",
+          "key": "en-centres"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E487",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 21,
+          "heading": "England",
+          "key": "en-bill"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E488",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 23,
+          "heading": "England",
+          "key": "en-ag"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E489",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 23,
+          "heading": "England",
+          "key": "en-ag-management"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E490",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 23,
+          "heading": "England",
+          "key": "en-joint"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E491",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 23,
+          "heading": "England",
+          "key": "en-access"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E492",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 25,
+          "heading": "England",
+          "key": "en-rtt"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E493",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 31,
+          "heading": "United States",
+          "key": "us-process"
+        },
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 31,
+          "heading": "United States",
+          "key": "us-process"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E494",
+      "locations": [
+        {
+          "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+          "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+          "line": 31,
+          "heading": "United States",
+          "key": "us-api"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E495",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 13,
+          "heading": "Germany",
+          "key": "field-de2"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E496",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 13,
+          "heading": "Germany",
+          "key": "field-de3"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E497",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 13,
+          "heading": "Germany",
+          "key": "field-de4"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E498",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 19,
+          "heading": "Singapore",
+          "key": "field-sg1"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E499",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 19,
+          "heading": "Singapore",
+          "key": "field-sg2"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E500",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 21,
+          "heading": "Singapore",
+          "key": "field-sg3"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E501",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 21,
+          "heading": "Singapore",
+          "key": "field-sg4"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E502",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 23,
+          "heading": "Singapore",
+          "key": "field-sg6"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E503",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 27,
+          "heading": "Japan",
+          "key": "field-jp3"
+        },
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 27,
+          "heading": "Japan",
+          "key": "field-jp3"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E504",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 29,
+          "heading": "Japan",
+          "key": "field-jp4"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E505",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 33,
+          "heading": "India",
+          "key": "field-in1"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E506",
+      "locations": [
+        {
+          "path": "systems/field-pilots/SOURCE_CHECK.md",
+          "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+          "line": 33,
+          "heading": "India",
+          "key": "field-in2"
+        }
+      ],
+      "review": "pending"
+    }
+  ]
+}

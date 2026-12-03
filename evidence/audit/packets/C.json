@@ -632,8 +632,8 @@
       "setting": "Swedish waiting-list snapshot",
       "comparator": "May 2025",
       "outcome": "Waiting-list status",
-      "existing_locator": "Official source, opened or indexed as documented; 2026-11-30",
-      "existing_limitations": "Stock of waiting patients, not completed-episode wait probability; definition and reporting completeness require review.",
+      "existing_locator": "Official indexed SKR press announcement, rechecked 2026-12-03; see evidence/audit/claim-integration/PASSAGES.md",
+      "existing_limitations": "Stock of waiting patients, not completed-episode wait probability; SKR press summary confirmed indexed; exact boundary definition and reporting completeness require review; direct opening unavailable.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -1145,6 +1145,91 @@
         "T13"
       ],
       "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C202",
+      "priority": "first-pass",
+      "proposition": "A published Swedish screening model for hypothetical cohorts of 1,000 reported incremental lifetime savings of EUR 59,320 and 10.8 additional QALYs with AI-supported screening.",
+      "design": "model-based economic evaluation",
+      "setting": "Swedish modeled breast screening",
+      "comparator": "Modeled screening with versus without AI",
+      "outcome": "Lifetime modeled cost and QALYs",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/screening-investment/ECONOMICS.md",
+      "existing_limitations": "Published model, not trial budget or observed health benefit; rounded totals imply EUR 59,321. Conditional assumptions, local costs and independent model appraisal outstanding.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E478",
+          "locator": "https://doi.org/10.1007/s00330-025-11821-9",
+          "preferred_source_id": "E478"
+        }
+      ],
+      "themes": [
+        "T04",
+        "T18"
+      ],
+      "recommendations": [
+        "R002",
+        "R006"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C207",
+      "priority": "first-pass",
+      "proposition": "A historical study of two emergency departments adjacent to hospitals disrupted in 2021 reported mean daily volume of 218.4 before versus 251.4 during the disruption, with median waiting-room duration rising from 21 to 31 minutes.",
+      "design": "observational before/during comparison",
+      "setting": "Two neighboring US emergency departments",
+      "comparator": "Before versus during nearby disruption",
+      "outcome": "Volume and waiting-room duration",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "existing_limitations": "Distinct denominators, historical association, indexed access; no AI-specific failure rate or causal effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E513",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2023.12270",
+          "preferred_source_id": "E513"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T12"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C208",
+      "priority": "first-pass",
+      "proposition": "A California hospital event study estimated second-week changes at affected hospitals of −16.21% (95% CI −26.58 to −5.84) for ED visits and −16.62% (−31.28 to −2.00) for inpatient admissions.",
+      "design": "observational event study",
+      "setting": "California hospitals, 2014–2020",
+      "comparator": "Modeled event-time comparison",
+      "outcome": "ED visits and inpatient admissions",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "existing_limitations": "Model-based estimates, indexed access; no inference that displaced visits were received elsewhere or that AI outages have these effects.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E514",
+          "locator": "https://doi.org/10.1001/jama.2024.7752",
+          "preferred_source_id": "E514"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T12"
+      ],
+      "recommendations": [
+        "R006"
+      ],
       "review_status": "pending"
     }
   ]

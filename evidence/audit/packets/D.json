@@ -550,8 +550,8 @@
       "setting": "US nursing and health policy",
       "comparator": "Not applicable",
       "outcome": "Consensus recommendations",
-      "existing_locator": "Official indexed source overview; 2026-11-30",
-      "existing_limitations": "Not an estimate of AI substitution or global staffing requirements.",
+      "existing_locator": "Indexed National Academies report overview and Chapter 7 education excerpt, rechecked 2026-12-03; see evidence/audit/claim-integration/PASSAGES.md",
+      "existing_limitations": "US consensus report; education and technology excerpt indexed, direct opening unavailable. Not an estimate of AI substitution or global staffing requirements. Whole report requires appraisal.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -988,6 +988,115 @@
       ],
       "themes": [
         "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C203",
+      "priority": "first-pass",
+      "proposition": "The Indian eSanjeevani national adoption report recorded over 163 million consultations through September 2023; a subsequent official release reported 500 million cumulative consultations as of 6 October 2026.",
+      "design": "descriptive administrative reporting",
+      "setting": "India national telemedicine programme",
+      "comparator": "Different reporting dates; not a controlled comparison",
+      "outcome": "Cumulative reported contacts",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "existing_limitations": "No unique users, unmet need, completed referral or clinical outcomes; reporting definitions may change.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E507",
+          "locator": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2319427&lang=2&reg=48",
+          "preferred_source_id": "E507"
+        },
+        {
+          "id": "E508",
+          "locator": "https://doi.org/10.1093/oodh/oqaf025",
+          "preferred_source_id": "E508"
+        }
+      ],
+      "themes": [
+        "T14",
+        "T17"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C204",
+      "priority": "first-pass",
+      "proposition": "The 2022 facility table in the national eSanjeevani adoption report lists 139,389 registered and 108,840 operational AB-HWC sites.",
+      "design": "descriptive administrative analysis",
+      "setting": "India, facility adoption",
+      "comparator": "Registered versus operational facilities",
+      "outcome": "Facility counts",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "existing_limitations": "Site status is not actual staffed availability or population access; no inferred regional rate for zero denominators.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E508",
+          "locator": "https://doi.org/10.1093/oodh/oqaf025",
+          "preferred_source_id": "E508"
+        }
+      ],
+      "themes": [
+        "T14",
+        "T17"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C206",
+      "priority": "first-pass",
+      "proposition": "A 2024 viewpoint about frontline referral and feedback in India describes specialist-service observations relevant to evaluating referral context and re-referral work.",
+      "design": "viewpoint",
+      "setting": "Indian specialist referral context",
+      "comparator": "Not applicable",
+      "outcome": "Service observations and suggested measurement questions",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "existing_limitations": "Not representative national frequency, no comparative effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E510",
+          "locator": "https://doi.org/10.1016/j.lansea.2024.100480",
+          "preferred_source_id": "E510"
+        }
+      ],
+      "themes": [
+        "T12",
+        "T14"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C211",
+      "priority": "first-pass",
+      "proposition": "The ASTP/ONC 2025 SAFER guide landing page identifies contingency planning as part of EHR resilience.",
+      "design": "official guidance overview",
+      "setting": "US health IT guidance",
+      "comparator": "Not applicable",
+      "outcome": "Guidance scope",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "existing_limitations": "Indexed landing page only; detailed guide and local legal applicability not appraised; no compliance or readiness assertion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E517",
+          "locator": "https://healthit.gov/resources/2025-safer-guide-contingency-planning/",
+          "preferred_source_id": "E517"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T07"
       ],
       "recommendations": [],
       "review_status": "pending"

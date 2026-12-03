@@ -428,3 +428,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Current independent-review workbench
 
 [Post-PR76 pinned reviewer workbench](evidence/audit/reviewer-workbench/README.md) · [Reviewer instructions](evidence/audit/reviewer-workbench/REVIEWER_GUIDE.md) · [Scope and limitations](evidence/audit/reviewer-workbench/VERIFICATION.md). All 201 registered claims have proposed review packets; 57 selected documents have exact line-level candidate inventories. No independent review, final publication or clinical authorization is asserted.
+
+## Bounded claim integration and updated review queue
+
+[Integration supplement](evidence/audit/claim-integration/README.md) · [30 claim passages](evidence/audit/claim-integration/PASSAGES.md) · [Related report families](evidence/audit/claim-integration/REPORT_FAMILIES.md) · [Verification](evidence/audit/claim-integration/VERIFICATION.md). The canonical graph now covers 227 claims, including 26 bounded previously extracted pilot observations. Four formerly unmatched claims have explicit review pointers; 38 of 63 previously unlocated sources have additional selected footnote locations. All new claims remain unappraised; no clinical authority.
