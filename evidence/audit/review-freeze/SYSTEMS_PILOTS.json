@@ -1,0 +1,1400 @@
+{
+  "schema": "hc2040-review-freeze/0.1",
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "scope": "international source notes, Kenya trial and closed-loop evidence",
+  "documents": [
+    {
+      "blob": "b810e336ee85c8247b8a6b574f117d0fe200d27c",
+      "path": "systems/sweden/transition-pilot/SOURCE_CHECK.md",
+      "lineCount": 77,
+      "definitions": 10,
+      "anchors": 10,
+      "linkedDefinitions": 10,
+      "citedSources": [
+        "E475",
+        "E476",
+        "E477",
+        "E479",
+        "E480",
+        "E481",
+        "E482",
+        "E483",
+        "E484"
+      ],
+      "explicitSources": [
+        "E475",
+        "E477",
+        "E479",
+        "E484"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "se-hsl",
+          "line": 67,
+          "ids": [
+            "E475"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "S1 — Hälso- och sjukvårdslag (2017:30)"
+            }
+          ]
+        },
+        {
+          "key": "se-committee",
+          "line": 68,
+          "ids": [
+            "E479"
+          ],
+          "uses": [
+            {
+              "line": 25,
+              "heading": "S1 — Hälso- och sjukvårdslag (2017:30)"
+            }
+          ]
+        },
+        {
+          "key": "se-discharge",
+          "line": 69,
+          "ids": [
+            "E476"
+          ],
+          "uses": [
+            {
+              "line": 29,
+              "heading": "S2 — Lag (2017:612) om samverkan vid utskrivning"
+            }
+          ]
+        },
+        {
+          "key": "se-sharing",
+          "line": 70,
+          "ids": [
+            "E477"
+          ],
+          "uses": [
+            {
+              "line": 35,
+              "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation"
+            }
+          ]
+        },
+        {
+          "key": "se-social-care",
+          "line": 71,
+          "ids": [
+            "E480"
+          ],
+          "uses": [
+            {
+              "line": 35,
+              "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation"
+            }
+          ]
+        },
+        {
+          "key": "se-social-health",
+          "line": 72,
+          "ids": [
+            "E481"
+          ],
+          "uses": [
+            {
+              "line": 35,
+              "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation"
+            }
+          ]
+        },
+        {
+          "key": "se-social-legal",
+          "line": 73,
+          "ids": [
+            "E482"
+          ],
+          "uses": [
+            {
+              "line": 35,
+              "heading": "S3 — Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation"
+            }
+          ]
+        },
+        {
+          "key": "se-npo",
+          "line": 74,
+          "ids": [
+            "E483"
+          ],
+          "uses": [
+            {
+              "line": 41,
+              "heading": "S4 — Nationell patientöversikt (NPÖ)"
+            }
+          ]
+        },
+        {
+          "key": "se-npo-detail",
+          "line": 75,
+          "ids": [
+            "E483"
+          ],
+          "uses": [
+            {
+              "line": 41,
+              "heading": "S4 — Nationell patientöversikt (NPÖ)"
+            }
+          ]
+        },
+        {
+          "key": "se-ndi",
+          "line": 76,
+          "ids": [
+            "E484"
+          ],
+          "uses": [
+            {
+              "line": 47,
+              "heading": "S5 — National digital infrastructure"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 67,
+          "target": "../../../evidence/SOURCES.md#e475",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 68,
+          "target": "../../../evidence/SOURCES.md#e479",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 69,
+          "target": "../../../evidence/SOURCES.md#e476",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 70,
+          "target": "../../../evidence/SOURCES.md#e477",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 71,
+          "target": "../../../evidence/SOURCES.md#e480",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 72,
+          "target": "../../../evidence/SOURCES.md#e481",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 73,
+          "target": "../../../evidence/SOURCES.md#e482",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 74,
+          "target": "../../../evidence/SOURCES.md#e483",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 75,
+          "target": "../../../evidence/SOURCES.md#e483",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 76,
+          "target": "../../../evidence/SOURCES.md#e484",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "eb9221660124e80bba35b40290bf8d7023f00dee",
+      "path": "systems/england-us-pilots/SOURCE_CHECK.md",
+      "lineCount": 79,
+      "definitions": 13,
+      "anchors": 15,
+      "linkedDefinitions": 13,
+      "citedSources": [
+        "E054",
+        "E223",
+        "E224",
+        "E485",
+        "E486",
+        "E487",
+        "E488",
+        "E489",
+        "E490",
+        "E491",
+        "E492",
+        "E493",
+        "E494"
+      ],
+      "explicitSources": [
+        "E485",
+        "E494"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "hc-e223",
+          "line": 52,
+          "ids": [
+            "E223"
+          ],
+          "uses": [
+            {
+              "line": 19,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "hc-e054",
+          "line": 54,
+          "ids": [
+            "E054"
+          ],
+          "uses": [
+            {
+              "line": 29,
+              "heading": "United States"
+            },
+            {
+              "line": 31,
+              "heading": "United States"
+            }
+          ]
+        },
+        {
+          "key": "hc-e224",
+          "line": 56,
+          "ids": [
+            "E224"
+          ],
+          "uses": [
+            {
+              "line": 33,
+              "heading": "United States"
+            }
+          ]
+        },
+        {
+          "key": "en-delivery",
+          "line": 58,
+          "ids": [
+            "E485"
+          ],
+          "uses": [
+            {
+              "line": 21,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-centres",
+          "line": 60,
+          "ids": [
+            "E486"
+          ],
+          "uses": [
+            {
+              "line": 21,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-bill",
+          "line": 62,
+          "ids": [
+            "E487"
+          ],
+          "uses": [
+            {
+              "line": 21,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-ag",
+          "line": 64,
+          "ids": [
+            "E488"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-ag-management",
+          "line": 66,
+          "ids": [
+            "E489"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-joint",
+          "line": 68,
+          "ids": [
+            "E490"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-access",
+          "line": 70,
+          "ids": [
+            "E491"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "en-rtt",
+          "line": 72,
+          "ids": [
+            "E492"
+          ],
+          "uses": [
+            {
+              "line": 25,
+              "heading": "England"
+            }
+          ]
+        },
+        {
+          "key": "us-process",
+          "line": 74,
+          "ids": [
+            "E493"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "United States"
+            },
+            {
+              "line": 31,
+              "heading": "United States"
+            }
+          ]
+        },
+        {
+          "key": "us-api",
+          "line": 76,
+          "ids": [
+            "E494"
+          ],
+          "uses": [
+            {
+              "line": 31,
+              "heading": "United States"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 52,
+          "target": "../../evidence/SOURCES.md#e223",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 54,
+          "target": "../../evidence/SOURCES.md#e054",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 56,
+          "target": "../../evidence/SOURCES.md#e224",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 58,
+          "target": "../../evidence/SOURCES.md#e485",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 60,
+          "target": "../../evidence/SOURCES.md#e486",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 62,
+          "target": "../../evidence/SOURCES.md#e487",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 64,
+          "target": "../../evidence/SOURCES.md#e488",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 66,
+          "target": "../../evidence/SOURCES.md#e489",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 68,
+          "target": "../../evidence/SOURCES.md#e490",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 70,
+          "target": "../../evidence/SOURCES.md#e491",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 72,
+          "target": "../../evidence/SOURCES.md#e492",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 74,
+          "target": "../../evidence/SOURCES.md#e493",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 76,
+          "target": "../../evidence/SOURCES.md#e494",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "74ab1b4fff7c292ba2cb758c3f1149b2e3dba8d7",
+      "path": "systems/field-pilots/SOURCE_CHECK.md",
+      "lineCount": 101,
+      "definitions": 21,
+      "anchors": 22,
+      "linkedDefinitions": 21,
+      "citedSources": [
+        "E006",
+        "E056",
+        "E057",
+        "E059",
+        "E062",
+        "E064",
+        "E298",
+        "E300",
+        "E495",
+        "E496",
+        "E497",
+        "E498",
+        "E499",
+        "E500",
+        "E501",
+        "E502",
+        "E503",
+        "E504",
+        "E505",
+        "E506",
+        "E507"
+      ],
+      "explicitSources": [
+        "E495",
+        "E507"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "field-de1",
+          "line": 60,
+          "ids": [
+            "E056"
+          ],
+          "uses": [
+            {
+              "line": 15,
+              "heading": "Germany"
+            }
+          ]
+        },
+        {
+          "key": "field-de2",
+          "line": 62,
+          "ids": [
+            "E495"
+          ],
+          "uses": [
+            {
+              "line": 13,
+              "heading": "Germany"
+            }
+          ]
+        },
+        {
+          "key": "field-de3",
+          "line": 64,
+          "ids": [
+            "E496"
+          ],
+          "uses": [
+            {
+              "line": 13,
+              "heading": "Germany"
+            }
+          ]
+        },
+        {
+          "key": "field-de4",
+          "line": 66,
+          "ids": [
+            "E497"
+          ],
+          "uses": [
+            {
+              "line": 13,
+              "heading": "Germany"
+            }
+          ]
+        },
+        {
+          "key": "field-sg1",
+          "line": 68,
+          "ids": [
+            "E498"
+          ],
+          "uses": [
+            {
+              "line": 19,
+              "heading": "Singapore"
+            }
+          ]
+        },
+        {
+          "key": "field-sg2",
+          "line": 70,
+          "ids": [
+            "E499"
+          ],
+          "uses": [
+            {
+              "line": 19,
+              "heading": "Singapore"
+            }
+          ]
+        },
+        {
+          "key": "field-sg3",
+          "line": 72,
+          "ids": [
+            "E500"
+          ],
+          "uses": [
+            {
+              "line": 21,
+              "heading": "Singapore"
+            }
+          ]
+        },
+        {
+          "key": "field-sg4",
+          "line": 74,
+          "ids": [
+            "E501"
+          ],
+          "uses": [
+            {
+              "line": 21,
+              "heading": "Singapore"
+            }
+          ]
+        },
+        {
+          "key": "field-sg5",
+          "line": 76,
+          "ids": [
+            "E057"
+          ],
+          "uses": [
+            {
+              "line": 21,
+              "heading": "Singapore"
+            }
+          ]
+        },
+        {
+          "key": "field-sg6",
+          "line": 78,
+          "ids": [
+            "E502"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "Singapore"
+            }
+          ]
+        },
+        {
+          "key": "field-jp1",
+          "line": 80,
+          "ids": [
+            "E059"
+          ],
+          "uses": [
+            {
+              "line": 27,
+              "heading": "Japan"
+            }
+          ]
+        },
+        {
+          "key": "field-jp2",
+          "line": 82,
+          "ids": [
+            "E298"
+          ],
+          "uses": [
+            {
+              "line": 27,
+              "heading": "Japan"
+            }
+          ]
+        },
+        {
+          "key": "field-jp3",
+          "line": 84,
+          "ids": [
+            "E503"
+          ],
+          "uses": [
+            {
+              "line": 27,
+              "heading": "Japan"
+            },
+            {
+              "line": 27,
+              "heading": "Japan"
+            }
+          ]
+        },
+        {
+          "key": "field-jp4",
+          "line": 86,
+          "ids": [
+            "E504"
+          ],
+          "uses": [
+            {
+              "line": 29,
+              "heading": "Japan"
+            }
+          ]
+        },
+        {
+          "key": "field-in1",
+          "line": 88,
+          "ids": [
+            "E505"
+          ],
+          "uses": [
+            {
+              "line": 33,
+              "heading": "India"
+            }
+          ]
+        },
+        {
+          "key": "field-in2",
+          "line": 90,
+          "ids": [
+            "E506"
+          ],
+          "uses": [
+            {
+              "line": 33,
+              "heading": "India"
+            }
+          ]
+        },
+        {
+          "key": "field-in3",
+          "line": 92,
+          "ids": [
+            "E507"
+          ],
+          "uses": [
+            {
+              "line": 33,
+              "heading": "India"
+            }
+          ]
+        },
+        {
+          "key": "field-who1",
+          "line": 94,
+          "ids": [
+            "E062"
+          ],
+          "uses": [
+            {
+              "line": 39,
+              "heading": "Resource-constrained settings"
+            }
+          ]
+        },
+        {
+          "key": "field-who2",
+          "line": 96,
+          "ids": [
+            "E300"
+          ],
+          "uses": [
+            {
+              "line": 39,
+              "heading": "Resource-constrained settings"
+            }
+          ]
+        },
+        {
+          "key": "field-who3",
+          "line": 98,
+          "ids": [
+            "E064"
+          ],
+          "uses": [
+            {
+              "line": 39,
+              "heading": "Resource-constrained settings"
+            }
+          ]
+        },
+        {
+          "key": "field-ke1",
+          "line": 100,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            {
+              "line": 41,
+              "heading": "Resource-constrained settings"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 9,
+          "target": "KENYA_EXTRACTION.md",
+          "resolved": "systems/field-pilots/KENYA_EXTRACTION.md"
+        },
+        {
+          "line": 41,
+          "target": "KENYA_EXTRACTION.md",
+          "resolved": "systems/field-pilots/KENYA_EXTRACTION.md"
+        },
+        {
+          "line": 60,
+          "target": "../../evidence/SOURCES.md#e056",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 62,
+          "target": "../../evidence/SOURCES.md#e495",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 64,
+          "target": "../../evidence/SOURCES.md#e496",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 66,
+          "target": "../../evidence/SOURCES.md#e497",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 68,
+          "target": "../../evidence/SOURCES.md#e498",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 70,
+          "target": "../../evidence/SOURCES.md#e499",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 72,
+          "target": "../../evidence/SOURCES.md#e500",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 74,
+          "target": "../../evidence/SOURCES.md#e501",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 76,
+          "target": "../../evidence/SOURCES.md#e057",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 78,
+          "target": "../../evidence/SOURCES.md#e502",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 80,
+          "target": "../../evidence/SOURCES.md#e059",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 82,
+          "target": "../../evidence/SOURCES.md#e298",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 84,
+          "target": "../../evidence/SOURCES.md#e503",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 86,
+          "target": "../../evidence/SOURCES.md#e504",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 88,
+          "target": "../../evidence/SOURCES.md#e505",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 90,
+          "target": "../../evidence/SOURCES.md#e506",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 92,
+          "target": "../../evidence/SOURCES.md#e507",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 94,
+          "target": "../../evidence/SOURCES.md#e062",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 96,
+          "target": "../../evidence/SOURCES.md#e300",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 98,
+          "target": "../../evidence/SOURCES.md#e064",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 100,
+          "target": "../../evidence/SOURCES.md#e006",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "5568c4251fbe6393a8ed6a02b27bc3d0cf1b66bb",
+      "path": "implementation/infrastructure/context-exchange/SOURCE_CHECK.md",
+      "lineCount": 52,
+      "definitions": 10,
+      "anchors": 10,
+      "linkedDefinitions": 10,
+      "citedSources": [
+        "E067",
+        "E377",
+        "E382",
+        "E383",
+        "E469",
+        "E470",
+        "E471",
+        "E472",
+        "E473",
+        "E474"
+      ],
+      "explicitSources": [
+        "E469",
+        "E474"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "r4-cap",
+          "line": 42,
+          "ids": [
+            "E377"
+          ],
+          "uses": [
+            {
+              "line": 22,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-http",
+          "line": 43,
+          "ids": [
+            "E469"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-bundle",
+          "line": 44,
+          "ids": [
+            "E470"
+          ],
+          "uses": [
+            {
+              "line": 24,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-refs",
+          "line": 45,
+          "ids": [
+            "E471"
+          ],
+          "uses": [
+            {
+              "line": 25,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-prov",
+          "line": 46,
+          "ids": [
+            "E067"
+          ],
+          "uses": [
+            {
+              "line": 26,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-map",
+          "line": 47,
+          "ids": [
+            "E382"
+          ],
+          "uses": [
+            {
+              "line": 27,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-equivalence",
+          "line": 48,
+          "ids": [
+            "E383"
+          ],
+          "uses": [
+            {
+              "line": 27,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-obs",
+          "line": 49,
+          "ids": [
+            "E472"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-consent",
+          "line": 50,
+          "ids": [
+            "E473"
+          ],
+          "uses": [
+            {
+              "line": 29,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        },
+        {
+          "key": "r4-label",
+          "line": 51,
+          "ids": [
+            "E474"
+          ],
+          "uses": [
+            {
+              "line": 30,
+              "heading": "Source-to-design crosswalk"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 42,
+          "target": "../../../evidence/SOURCES.md#e377",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 43,
+          "target": "../../../evidence/SOURCES.md#e469",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 44,
+          "target": "../../../evidence/SOURCES.md#e470",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 45,
+          "target": "../../../evidence/SOURCES.md#e471",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 46,
+          "target": "../../../evidence/SOURCES.md#e067",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 47,
+          "target": "../../../evidence/SOURCES.md#e382",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 48,
+          "target": "../../../evidence/SOURCES.md#e383",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 49,
+          "target": "../../../evidence/SOURCES.md#e472",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 50,
+          "target": "../../../evidence/SOURCES.md#e473",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 51,
+          "target": "../../../evidence/SOURCES.md#e474",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "b0990f258dd1d0b65eb88be22b683885c67307b8",
+      "path": "systems/field-pilots/KENYA_EXTRACTION.md",
+      "lineCount": 66,
+      "definitions": 1,
+      "anchors": 3,
+      "linkedDefinitions": 1,
+      "citedSources": [
+        "E006"
+      ],
+      "explicitSources": [
+        "E006"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e006",
+          "line": 65,
+          "ids": [
+            "E006"
+          ],
+          "uses": [
+            {
+              "line": 3,
+              "heading": "E006 focused full-text extraction: Kenyan pragmatic cluster trial"
+            },
+            {
+              "line": 26,
+              "heading": "Reported estimates and population"
+            },
+            {
+              "line": 39,
+              "heading": "Denominator reconciliation and reviewer questions"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 65,
+          "target": "../../evidence/SOURCES.md#e006",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "7a0348325de2890bcdbec5694649ffaa3408eec6",
+      "path": "implementation/deployment/closed-loop-contracts/EVIDENCE.md",
+      "lineCount": 49,
+      "definitions": 4,
+      "anchors": 8,
+      "linkedDefinitions": 4,
+      "citedSources": [
+        "E456",
+        "E457",
+        "E463",
+        "E464"
+      ],
+      "explicitSources": [
+        "E456",
+        "E457",
+        "E463",
+        "E464"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "hc-e456",
+          "line": 42,
+          "ids": [
+            "E456"
+          ],
+          "uses": [
+            {
+              "line": 7,
+              "heading": "E456 — outreach versus passive reminders"
+            },
+            {
+              "line": 33,
+              "heading": "Evidence-to-design trace"
+            }
+          ]
+        },
+        {
+          "key": "hc-e463",
+          "line": 44,
+          "ids": [
+            "E463"
+          ],
+          "uses": [
+            {
+              "line": 13,
+              "heading": "E463 — trigger, chart review and clinician communication"
+            },
+            {
+              "line": 34,
+              "heading": "Evidence-to-design trace"
+            }
+          ]
+        },
+        {
+          "key": "hc-e457",
+          "line": 46,
+          "ids": [
+            "E457"
+          ],
+          "uses": [
+            {
+              "line": 19,
+              "heading": "E457 — organizational intervention with no overall detectable effect"
+            },
+            {
+              "line": 35,
+              "heading": "Evidence-to-design trace"
+            }
+          ]
+        },
+        {
+          "key": "hc-e464",
+          "line": 48,
+          "ids": [
+            "E464"
+          ],
+          "uses": [
+            {
+              "line": 25,
+              "heading": "E464 — active comparator and adjusted effect"
+            },
+            {
+              "line": 36,
+              "heading": "Evidence-to-design trace"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 3,
+          "target": "../../../research/evidence-pilots/follow-up/EXTRACTION.md",
+          "resolved": "research/evidence-pilots/follow-up/EXTRACTION.md"
+        },
+        {
+          "line": 42,
+          "target": "../../../evidence/SOURCES.md#e456",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 44,
+          "target": "../../../evidence/SOURCES.md#e463",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 46,
+          "target": "../../../evidence/SOURCES.md#e457",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 48,
+          "target": "../../../evidence/SOURCES.md#e464",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    }
+  ],
+  "summary": {
+    "documents": 6,
+    "lines": 424,
+    "definitions": 59,
+    "linkedDefinitions": 59,
+    "anchors": 68,
+    "citedSources": [
+      "E006",
+      "E054",
+      "E056",
+      "E057",
+      "E059",
+      "E062",
+      "E064",
+      "E067",
+      "E223",
+      "E224",
+      "E298",
+      "E300",
+      "E377",
+      "E382",
+      "E383",
+      "E456",
+      "E457",
+      "E463",
+      "E464",
+      "E469",
+      "E470",
+      "E471",
+      "E472",
+      "E473",
+      "E474",
+      "E475",
+      "E476",
+      "E477",
+      "E479",
+      "E480",
+      "E481",
+      "E482",
+      "E483",
+      "E484",
+      "E485",
+      "E486",
+      "E487",
+      "E488",
+      "E489",
+      "E490",
+      "E491",
+      "E492",
+      "E493",
+      "E494",
+      "E495",
+      "E496",
+      "E497",
+      "E498",
+      "E499",
+      "E500",
+      "E501",
+      "E502",
+      "E503",
+      "E504",
+      "E505",
+      "E506",
+      "E507"
+    ],
+    "explicitSources": [
+      "E006",
+      "E456",
+      "E457",
+      "E463",
+      "E464",
+      "E469",
+      "E474",
+      "E475",
+      "E477",
+      "E479",
+      "E484",
+      "E485",
+      "E494",
+      "E495",
+      "E507"
+    ],
+    "explicitClaims": [],
+    "issues": [],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  }
+}
