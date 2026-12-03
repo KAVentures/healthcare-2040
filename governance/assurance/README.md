@@ -48,3 +48,7 @@ The [oversight-failure research pilot](../../research/evidence-pilots/oversight-
 ## Continuity and recovery — 3 December 2026
 
 The [service continuity pilot](../../research/evidence-pilots/service-continuity/README.md) adds historical downtime evidence, fictional version-bound reconciliation and a two-service capacity exercise. It distinguishes technical restoration from reconciled obligations and actual authorized clinical reopening. The [field worksheet](../../research/evidence-pilots/service-continuity/FIELD_RECORD.md) requires local independent evidence of ordinary and receiving capacity. No model output grants clinical authority.
+
+## Prescribing and clinical outcome safeguards
+
+The [stewardship protocol](../../research/evidence-pilots/stewardship/PROTOCOL.md) requires separately measured treatment access, independently assessed appropriateness, severe outcomes, and actual receiving-service capacity. It preserves the distinction between meeting a study-specific noninferiority margin and absence of adverse effects; no clinical authority follows.
