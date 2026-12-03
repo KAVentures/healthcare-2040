@@ -1,12 +1,12 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 227 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 234 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 41 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 70 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 47 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 44 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 73 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 48 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 41 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 28 |
 
@@ -239,5 +239,12 @@ Generated from the current canonical registers. Editorial triage only. 227 claim
 | C225 | B | first-pass | E529 | T05, T08, T17 | — |
 | C226 | B | first-pass | E530 | T08, T17 | R005 |
 | C227 | B | first-pass | E531 | T05, T08 | — |
+| C228 | A | first-pass | E244 | T02, T18 | R007 |
+| C229 | C | first-pass | E244 | T04, T18 | R002 |
+| C230 | A | first-pass | E241 | T02, T18 | R008 |
+| C231 | B | first-pass | E241 | T03, T05, T20 | R010 |
+| C232 | A | first-pass | E241 | T02, T18 | — |
+| C233 | B | first-pass | E237, E238 | T02, T18 | R008 |
+| C234 | B | first-pass | E247 | T03, T08, T18 | R005 |
 
 [Review packets](packets/README.md). Assignment is not completed review.
