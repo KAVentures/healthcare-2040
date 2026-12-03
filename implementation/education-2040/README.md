@@ -28,3 +28,7 @@ No real students or patients studied. All education, credentialing and clinical 
 ## Role-specific assessment design
 
 The [role matrices](role-matrices/MATRIX.md) and [assessment-accounting prototype](role-matrices/README.md) propose distinct objectives for assisted performance, delayed independent transfer, practical demonstration and recovery. The fictional comparison preserves missingness and coder disagreement without individual certification. Professional and educational experts must independently adapt and validate the actual assessments.
+
+## Longitudinal exposure and protected practice — 3 December 2026
+
+The [retained-competence research pilot](../../research/evidence-pilots/retained-competence/README.md) rechecks the E390 observational deskilling hypothesis and its correction, adds prospective counterevidence and contemporaneous trainee-assistance evidence, and provides a fictional versioned assessment ledger. The [comparative protocol](../../research/evidence-pilots/retained-competence/PROTOCOL.md) measures delayed independent transfer separately from assisted work and actual service. No credential or clinical approval.
