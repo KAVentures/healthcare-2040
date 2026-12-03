@@ -404,3 +404,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Service continuity and recovery assurance
 
 [Research package](research/evidence-pilots/service-continuity/README.md) · [Historical evidence](research/evidence-pilots/service-continuity/EVIDENCE.md) · [Recovery contract](research/evidence-pilots/service-continuity/CONTRACT.md) · [Continuity protocol](research/evidence-pilots/service-continuity/PROTOCOL.md) · [Model results](research/evidence-pilots/service-continuity/MODEL.md). Separates technical restoration, independently verified current-version obligations, actual receiving capability and regional spillover. No live clinical approval.
+
+## Prevention participation, patient choice and durable benefit
+
+[Research package](research/evidence-pilots/prevention-participation/README.md) · [Trial-family evidence](research/evidence-pilots/prevention-participation/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/prevention-participation/PROTOCOL.md) · [Local worksheet](research/evidence-pilots/prevention-participation/FIELD_RECORD.md) · [Reproducible model](research/evidence-pilots/prevention-participation/MODEL.md). Separates randomized referral effects, programme participation, patient preference, independently measured outcomes and resource constraints. No clinical authorization.
