@@ -394,3 +394,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Version-pinned independent-review preparation
 
 [Review candidate](evidence/audit/review-freeze/README.md) · [Reviewer plan](evidence/audit/review-freeze/REVIEW_PLAN.md) · [Selected inventory](evidence/audit/review-freeze/STATUS.json) · [Limitations](evidence/audit/review-freeze/LIMITATIONS.md). All 201 registered claims and 23 selected documents are pinned to the revision following PR #67. The selected lexical inventory includes 429 definitions and 489 anchors. No independent reviewer has been appointed, and the snapshot is not publication approval.
+
+[Follow-up publication audit](evidence/audit/review-freeze/FOLLOWUP_AUDIT_20261203.md): all 130 recognized frozen internal destinations and 442 canonical source-link fragments verified; all 43 homepage evidence reviews structurally rescanned. No external verification or independent appraisal implied.
