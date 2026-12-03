@@ -153,6 +153,12 @@ Better healthcare means meaningful health and access, not just more messages, ap
 
 ## 7. What should patients be able to expect?
 
+### Information in a form you can understand
+
+Studies of computer-translated discharge instructions show that quality varies across languages and tools. Even when most sentences are translated correctly, a complete set of instructions can still contain mistakes. [^hc-e527][^hc-e528][^hc-e529]
+
+Healthcare should make information accessible, give people the opportunity to ask questions and provide qualified communication support when needed. A message being sent is not the same as a person understanding it. Services should check whether information actually reaches people in a form they can use, and should correct important errors. Patients should not have to judge the technical quality of a translation system themselves.
+
 The project proposes that people should be able to understand the important ways technology is involved in their care, know who is responsible for important next steps, and obtain appropriate assistance when something goes wrong. Specific legal rights and requirements vary between countries.
 
 Personal information should be protected and used only appropriately. A person should not have to accept an unnecessary digital barrier to receive appropriate care. Services should be accessible to people with different languages, disabilities, levels of digital experience and preferences.
@@ -559,3 +565,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e524]: Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 [Source record E524](../../evidence/SOURCES.md#e524).
 
 [^hc-e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [Source record E525](../../evidence/SOURCES.md#e525).
+
+[^hc-e527]: Kong M et al. Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis. BMJ Qual Saf. 2026;35:150–158. https://doi.org/10.1136/bmjqs-2024-018384 [Source record E527](../../evidence/SOURCES.md#e527).
+
+[^hc-e528]: Martos M et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8:e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312 [Source record E528](../../evidence/SOURCES.md#e528).
+
+[^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
