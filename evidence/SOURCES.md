@@ -2392,7 +2392,7 @@ Indexed primary abstract and institutional bibliographic record checked 2026-12-
 ## E468
 Hernström et al. Screening performance and characteristics of breast cancer detected in the Mammography Screening with Artificial Intelligence trial (MASAI). Lancet Digital Health (2025). https://doi.org/10.1016/S2589-7500(24)00267-X ; https://pubmed.ncbi.nlm.nih.gov/39904652/
 
-Indexed primary abstract and publisher table excerpts checked 2026-12-03. Same trial family as E026 and E467; screening detection and reading counts distinct from interval-cancer primary endpoint. Indexed correction DOI https://doi.org/10.1016/j.landig.2025.02.005 requires separate verification; no correction content inferred.
+Indexed primary abstract and publisher table excerpts checked 2026-12-03. Same trial family as E026 and E467; screening detection and reading counts distinct from interval-cancer primary endpoint. Correction-status recheck on 2026-12-03: DOI 10.1016/j.landig.2025.02.005 belongs to an unrelated article, not the MASAI screening report (PMID 40015760); withdrawn from this record as a correction locator. Any actual correction status remains to be verified.
 
 ## E469
 HL7. FHIR R4 (4.0.1): RESTful API, version-aware update. https://hl7.org/fhir/R4/http.html
@@ -2438,3 +2438,10 @@ Official indexed statutory identity confirmed 2026-12-03. Existing transition-pi
 Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/ ; https://data.riksdagen.se/dokument/sfs-2022-913.html
 
 Official indexed statutory identity confirmed 2026-12-03. Existing transition-pilot source; actual lawful access, scope and applicable rules require independent legal review.
+
+## Screening economics source reconciliation — 2026-12-03
+
+## E478
+Lyth J et al. Results from a Swedish model-based analysis of the cost-effectiveness of AI-assisted digital mammography. Eur Radiol. 2026;36:754–764. Published online 19 July 2025. https://doi.org/10.1007/s00330-025-11821-9 ; https://pubmed.ncbi.nlm.nih.gov/40684064/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12712019/
+
+Publisher HTML inspected 2026-12-03 (methods, results and discussion); PMC opening blocked. Decision-analytic lifetime model, not measured economic effects. Model assumes full repeat screening participation and same total cancer incidence; 2023 costs. Reported overall lifetime savings and incremental QALYs are modeled outcomes, not realized trial outcomes. Screening-related base-case cost increment was positive. Exact code and separate table reproduction, independent appraisal and local applicability remain pending.
