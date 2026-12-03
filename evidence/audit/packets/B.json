@@ -1841,6 +1841,97 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C231",
+      "priority": "first-pass",
+      "proposition": "LINK-HF2 reported 108 communicated and 98 protocol-suppressed notifications among 206 intervention notifications; 16 of those communicated had no documented successful patient contact.",
+      "design": "descriptive process measures within randomized trial",
+      "setting": "LINK-HF2 intervention arm",
+      "comparator": "Generated versus communicated notifications and actual contact",
+      "outcome": "Notification-level process measures",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Repeated notifications per patient; suppression is not failed contact; no appropriateness or outcome inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E241",
+          "locator": "https://doi.org/10.1016/j.jchf.2026.103422",
+          "preferred_source_id": "E241"
+        }
+      ],
+      "themes": [
+        "T03",
+        "T05",
+        "T20"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C233",
+      "priority": "first-pass",
+      "proposition": "In the same TIM-HF2 trial family, 671 of 765 and 673 of 773 original full-analysis participants entered the one-year extension after remote management ended; reported weighted days-lost percentages in the extension were 5.95% versus 6.64%, without a significant difference.",
+      "design": "extended follow-up of randomized trial",
+      "setting": "Selected heart-failure patients in Germany",
+      "comparator": "Previously assigned structured remote management versus usual care",
+      "outcome": "Percentage of days lost to cardiovascular admission or all-cause death during extension",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Extension underpowered; do not treat nonentrants as missing binary outcomes, infer equivalence, or count as independent trial.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E237",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/30153985/",
+          "preferred_source_id": "E237"
+        },
+        {
+          "id": "E238",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/33328035/",
+          "preferred_source_id": "E238"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C234",
+      "priority": "first-pass",
+      "proposition": "A 500-participant randomized outreach trial reported colorectal screening uptake of 36% versus 27.6% at three months and 45.6% versus 36.4% at six months for a theory-based WhatsApp outreach bundle versus a text reminder.",
+      "design": "open-label randomized trial",
+      "setting": "WhatsApp-accessible community participants aged 50–75",
+      "comparator": "Education, tailored assessment and practical access information versus standard text reminder",
+      "outcome": "Reported screening uptake",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Indexed abstract; exact endpoint denominators and follow-up unavailable; bundled intervention not isolated generative AI, no mortality effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E247",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42617827/",
+          "preferred_source_id": "E247"
+        }
+      ],
+      "themes": [
+        "T03",
+        "T08",
+        "T18"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "review_status": "pending"
     }
   ]
 }
