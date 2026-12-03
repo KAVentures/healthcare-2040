@@ -42,6 +42,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Robust investment and uncertainty laboratory](research/simulations/robust-investment/README.md) · [WP017](research/working-papers/017-robust-investment-portfolio.md)
 
+[Phased rollout causal evaluation and sensitivity laboratory](research/evidence-pilots/phased-rollout/README.md) · [Prospective protocol](research/evidence-pilots/phased-rollout/PROTOCOL.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

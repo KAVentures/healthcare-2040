@@ -3779,6 +3779,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed abstract; exact endpoint denominators and follow-up unavailable; bundled intervention not isolated generative AI, no mortality effect."
+    },
+    {
+      "id": "C235",
+      "type": "observation",
+      "text": "Randomized phased implementation requires consideration of calendar trends and clustering.",
+      "sources": [
+        "E532"
+      ],
+      "locator": "Design and analysis; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "setting": "Service delivery studies",
+      "comparator": "Alternative rollout designs",
+      "outcome": "Calendar-time and cluster-aware comparison",
+      "design": "methodological article",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not evidence of clinical AI efficacy."
+    },
+    {
+      "id": "C236",
+      "type": "observation",
+      "text": "The 2018 CONSORT extension supplies reporting guidance specific to stepped-wedge trials.",
+      "sources": [
+        "E533"
+      ],
+      "locator": "Reporting checklist and explanation; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "setting": "Cluster randomized implementation research",
+      "comparator": "General reporting",
+      "outcome": "Reporting completeness",
+      "design": "methodological guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Reporting completeness alone does not establish low risk of bias."
+    },
+    {
+      "id": "C237",
+      "type": "observation",
+      "text": "Under the framework of Kenny et al., a constant immediate-effect estimator can assign negative weights to exposure-specific effects and reverse the sign of a targeted time-averaged or long-term effect.",
+      "sources": [
+        "E534"
+      ],
+      "locator": "Primary abstract; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "setting": "Stepped-wedge methodology",
+      "comparator": "Immediate versus exposure-time model",
+      "outcome": "Estimator expectation",
+      "design": "mathematical and simulation methodology",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Conditional on model and design assumptions."
+    },
+    {
+      "id": "C238",
+      "type": "observation",
+      "text": "In the common designs examined by Kenny et al., retaining 90% power for an exposure-time indicator model targeting the study-wide average often required 1.5–3 times the sample size or more than an immediate-effect model.",
+      "sources": [
+        "E535"
+      ],
+      "locator": "Publisher abstract, Results; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "setting": "Specified methodological power scenarios",
+      "comparator": "Immediate versus exposure-time indicator model",
+      "outcome": "Design-specific sample size",
+      "design": "power calculations and simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a universal trial multiplier."
+    },
+    {
+      "id": "C239",
+      "type": "observation",
+      "text": "In the EPOCH non-AI quality-improvement trial, 90-day deaths occurred in 1210 of 7374 analyzed intervention and 1393 of 8482 usual-care patients; reported HR 1.11 (95% CI 0.96–1.28).",
+      "sources": [
+        "E536"
+      ],
+      "locator": "Primary PubMed abstract, Findings; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "setting": "93 UK NHS hospitals; 15 geographical clusters",
+      "comparator": "QI programme versus usual care",
+      "outcome": "90-day mortality",
+      "design": "stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No survival benefit demonstrated; crude proportions differ from adjusted hazard ratio; full appraisal pending."
     }
   ]
 }

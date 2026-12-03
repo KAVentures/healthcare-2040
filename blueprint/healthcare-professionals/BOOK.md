@@ -491,6 +491,10 @@ The patient-navigation review found few follow-up-specific trials and rated that
 
 Practical proposal: evaluate the complete local workflow, including noncontact, refusal, receiving-service capacity, appropriate action, unresolved cases and missing outcomes. Compare strong ordinary outreach and redesign before attributing a benefit to AI. Independent clinical review and local authority remain necessary.
 
+### When phased implementation becomes an evaluation
+
+Proposed practice: document the exact service version and ordinary-care route, preserve all eligible episodes and report incomplete handoffs. A randomized phased cluster trial must account for changing calendar conditions (C235) and has its own reporting guidance (C236).[^hc-e532][^hc-e533] A delayed effect may make a constant immediate-effect estimate misleading (C237).[^hc-e534] A large non-AI emergency-surgery improvement trial did not demonstrate a survival benefit (C239).[^hc-e536] Use qualified independent outcome adjudication and locally approved escalation and fallback. [Protocol](../../research/evidence-pilots/phased-rollout/PROTOCOL.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -682,3 +686,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e241]: Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422 ; https://pubmed.ncbi.nlm.nih.gov/42853165/ ; https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Source record E241](../../evidence/SOURCES.md#e241).
 
 [^hc-e238]: Mortality and morbidity 1 year after stopping a remote patient management intervention: extended follow-up results from TIM-HF2 (2020). https://pubmed.ncbi.nlm.nih.gov/33328035/ ; https://doi.org/10.1016/S2589-7500(19)30195-5 [Source record E238](../../evidence/SOURCES.md#e238).
+
+[^hc-e532]: Hemming K, Haines TP, Chilton PJ, Girling AJ, Lilford RJ. The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting. BMJ. 2015;350:h391. https://doi.org/10.1136/bmj.h391 [Source record E532](../../evidence/SOURCES.md#e532).
+
+[^hc-e533]: Hemming K, Taljaard M, McKenzie JE et al. Reporting of stepped wedge cluster randomised trials: extension of the CONSORT 2010 statement with explanation and elaboration. BMJ. 2018;363:k1614. https://doi.org/10.1136/bmj.k1614 [Source record E533](../../evidence/SOURCES.md#e533).
+
+[^hc-e534]: Kenny A, Voldal EC, Xia F, Heagerty PJ, Hughes JP. Analysis of stepped wedge cluster randomized trials in the presence of a time-varying treatment effect. Stat Med. 2022;41(22):4311–4339. https://doi.org/10.1002/sim.9511 [Source record E534](../../evidence/SOURCES.md#e534).
+
+[^hc-e536]: Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2 [Source record E536](../../evidence/SOURCES.md#e536).

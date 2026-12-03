@@ -440,6 +440,10 @@ Not every effort worked. Two other trials of different ways to organize follow-u
 
 The goal is to make sure people actually receive appropriate care, not just another notification. Healthcare should compare promising new tools with a well-organized ordinary service, including accessible ways to contact the team, appropriate follow-up and respect for people's choices. These studies do not establish that an AI system independently improves health or that everyone should receive the same intervention.
 
+### How we can tell whether a new service really helps
+
+A new AI-supported service might start in clinics at different times. That can be a useful comparison when the order is randomized and changes in care over time are considered (C235).[^hc-e532] Benefits may take time to emerge, so one immediate average can be misleading (C237).[^hc-e534] In a large non-AI emergency-surgery improvement trial, researchers did not show a survival benefit from the programme (C239).[^hc-e536] Our proposal is to count everyone eligible, including people who cannot use digital services, ask whether care actually happened and keep a staffed ordinary-care option. [How the research would work](../../research/evidence-pilots/phased-rollout/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -583,3 +587,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e241]: Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422 ; https://pubmed.ncbi.nlm.nih.gov/42853165/ ; https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Source record E241](../../evidence/SOURCES.md#e241).
 
 [^hc-e247]: Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/ ; https://doi.org/10.1016/j.cgh.2026.08.006 [Source record E247](../../evidence/SOURCES.md#e247).
+
+[^hc-e532]: Hemming K, Haines TP, Chilton PJ, Girling AJ, Lilford RJ. The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting. BMJ. 2015;350:h391. https://doi.org/10.1136/bmj.h391 [Source record E532](../../evidence/SOURCES.md#e532).
+
+[^hc-e534]: Kenny A, Voldal EC, Xia F, Heagerty PJ, Hughes JP. Analysis of stepped wedge cluster randomized trials in the presence of a time-varying treatment effect. Stat Med. 2022;41(22):4311–4339. https://doi.org/10.1002/sim.9511 [Source record E534](../../evidence/SOURCES.md#e534).
+
+[^hc-e536]: Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2 [Source record E536](../../evidence/SOURCES.md#e536).
