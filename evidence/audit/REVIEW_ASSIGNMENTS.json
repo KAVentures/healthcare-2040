@@ -2941,6 +2941,437 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check original protocol and supplement, exact outcome, denominator and effect, clustering, exclusions, missingness, counterevidence and applicability. Independent appraisal pending."
+    },
+    {
+      "claim": "C202",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E478"
+      ],
+      "theme_ids": [
+        "T04",
+        "T18"
+      ],
+      "recommendations": [
+        "R002",
+        "R006"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C203",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E507",
+        "E508"
+      ],
+      "theme_ids": [
+        "T14",
+        "T17"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C204",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E508"
+      ],
+      "theme_ids": [
+        "T14",
+        "T17"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C205",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E509"
+      ],
+      "theme_ids": [
+        "T03",
+        "T14"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C206",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E510"
+      ],
+      "theme_ids": [
+        "T12",
+        "T14"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C207",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E513"
+      ],
+      "theme_ids": [
+        "T05",
+        "T12"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C208",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E514"
+      ],
+      "theme_ids": [
+        "T05",
+        "T12"
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C209",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E515"
+      ],
+      "theme_ids": [
+        "T05",
+        "T11"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C210",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E516"
+      ],
+      "theme_ids": [
+        "T05",
+        "T11"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C211",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E517"
+      ],
+      "theme_ids": [
+        "T05",
+        "T07"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C212",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E239",
+        "E240",
+        "E518",
+        "E519"
+      ],
+      "theme_ids": [
+        "T10",
+        "T18"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C213",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E518"
+      ],
+      "theme_ids": [
+        "T03",
+        "T18"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C214",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E390",
+        "E520"
+      ],
+      "theme_ids": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C215",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E521"
+      ],
+      "theme_ids": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C216",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E522"
+      ],
+      "theme_ids": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C217",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E523"
+      ],
+      "theme_ids": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C218",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E353"
+      ],
+      "theme_ids": [
+        "T02",
+        "T03"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C219",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E353"
+      ],
+      "theme_ids": [
+        "T05",
+        "T03"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C220",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E524"
+      ],
+      "theme_ids": [
+        "T02",
+        "T03"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C221",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E242",
+        "E525"
+      ],
+      "theme_ids": [
+        "T10"
+      ],
+      "recommendations": [
+        "R004"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C222",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E526"
+      ],
+      "theme_ids": [
+        "T05",
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C223",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E527"
+      ],
+      "theme_ids": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C224",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E528"
+      ],
+      "theme_ids": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C225",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E529"
+      ],
+      "theme_ids": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C226",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E530"
+      ],
+      "theme_ids": [
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
+    },
+    {
+      "claim": "C227",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E531"
+      ],
+      "theme_ids": [
+        "T05",
+        "T08"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cited extraction against exact primary source, endpoint and denominator; review stated limitations and actual downstream passages. Link is candidate relevance, not proof of recommendation effectiveness."
     }
   ]
 }
