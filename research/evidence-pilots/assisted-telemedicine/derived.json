@@ -1,0 +1,1160 @@
+{
+  "national": {
+    "source": "E508",
+    "unit": "registered AB-HWC facilities",
+    "period": "as of 2022",
+    "rows": [
+      {
+        "region": "Andaman and Nicobar Islands",
+        "registered": 125,
+        "operational": 33,
+        "reportedPercent": 26.4,
+        "calculatedPercent": 26.4,
+        "notOperational": 92
+      },
+      {
+        "region": "Andhra Pradesh",
+        "registered": 10306,
+        "operational": 9990,
+        "reportedPercent": 96.9,
+        "calculatedPercent": 96.93382495633611,
+        "notOperational": 316
+      },
+      {
+        "region": "Arunachal Pradesh",
+        "registered": 309,
+        "operational": 48,
+        "reportedPercent": 15.5,
+        "calculatedPercent": 15.533980582524272,
+        "notOperational": 261
+      },
+      {
+        "region": "Assam",
+        "registered": 3592,
+        "operational": 2994,
+        "reportedPercent": 83.4,
+        "calculatedPercent": 83.35189309576838,
+        "notOperational": 598
+      },
+      {
+        "region": "Bihar",
+        "registered": 11433,
+        "operational": 9530,
+        "reportedPercent": 83.4,
+        "calculatedPercent": 83.35519986005423,
+        "notOperational": 1903
+      },
+      {
+        "region": "Chandigarh",
+        "registered": 59,
+        "operational": 47,
+        "reportedPercent": 79.7,
+        "calculatedPercent": 79.66101694915254,
+        "notOperational": 12
+      },
+      {
+        "region": "Chhattisgarh",
+        "registered": 4853,
+        "operational": 3905,
+        "reportedPercent": 80.5,
+        "calculatedPercent": 80.46569132495364,
+        "notOperational": 948
+      },
+      {
+        "region": "Delhi",
+        "registered": 0,
+        "operational": 0,
+        "reportedPercent": null,
+        "calculatedPercent": null,
+        "notOperational": 0
+      },
+      {
+        "region": "Goa",
+        "registered": 28,
+        "operational": 6,
+        "reportedPercent": 21.4,
+        "calculatedPercent": 21.428571428571427,
+        "notOperational": 22
+      },
+      {
+        "region": "Gujarat",
+        "registered": 8642,
+        "operational": 7437,
+        "reportedPercent": 86.1,
+        "calculatedPercent": 86.05646841009026,
+        "notOperational": 1205
+      },
+      {
+        "region": "Haryana",
+        "registered": 1586,
+        "operational": 1125,
+        "reportedPercent": 70.9,
+        "calculatedPercent": 70.93316519546028,
+        "notOperational": 461
+      },
+      {
+        "region": "Himachal Pradesh",
+        "registered": 1578,
+        "operational": 1075,
+        "reportedPercent": 68.1,
+        "calculatedPercent": 68.12420785804817,
+        "notOperational": 503
+      },
+      {
+        "region": "Jammu and Kashmir",
+        "registered": 2472,
+        "operational": 1632,
+        "reportedPercent": 66,
+        "calculatedPercent": 66.01941747572816,
+        "notOperational": 840
+      },
+      {
+        "region": "Jharkhand",
+        "registered": 2691,
+        "operational": 1555,
+        "reportedPercent": 57.8,
+        "calculatedPercent": 57.785209959123,
+        "notOperational": 1136
+      },
+      {
+        "region": "Karnataka",
+        "registered": 9310,
+        "operational": 8065,
+        "reportedPercent": 86.6,
+        "calculatedPercent": 86.62728249194414,
+        "notOperational": 1245
+      },
+      {
+        "region": "Kerala",
+        "registered": 1248,
+        "operational": 868,
+        "reportedPercent": 69.6,
+        "calculatedPercent": 69.55128205128206,
+        "notOperational": 380
+      },
+      {
+        "region": "Ladakh",
+        "registered": 268,
+        "operational": 150,
+        "reportedPercent": 56,
+        "calculatedPercent": 55.97014925373134,
+        "notOperational": 118
+      },
+      {
+        "region": "Lakshadweep",
+        "registered": 10,
+        "operational": 8,
+        "reportedPercent": 80,
+        "calculatedPercent": 80,
+        "notOperational": 2
+      },
+      {
+        "region": "Madhya Pradesh",
+        "registered": 10421,
+        "operational": 8938,
+        "reportedPercent": 85.8,
+        "calculatedPercent": 85.76912004606083,
+        "notOperational": 1483
+      },
+      {
+        "region": "Maharashtra",
+        "registered": 11089,
+        "operational": 8447,
+        "reportedPercent": 76.2,
+        "calculatedPercent": 76.17458742898367,
+        "notOperational": 2642
+      },
+      {
+        "region": "Manipur",
+        "registered": 262,
+        "operational": 224,
+        "reportedPercent": 85.5,
+        "calculatedPercent": 85.49618320610686,
+        "notOperational": 38
+      },
+      {
+        "region": "Meghalaya",
+        "registered": 563,
+        "operational": 462,
+        "reportedPercent": 82.1,
+        "calculatedPercent": 82.06039076376554,
+        "notOperational": 101
+      },
+      {
+        "region": "Mizoram",
+        "registered": 356,
+        "operational": 166,
+        "reportedPercent": 46.6,
+        "calculatedPercent": 46.62921348314607,
+        "notOperational": 190
+      },
+      {
+        "region": "Nagaland",
+        "registered": 406,
+        "operational": 28,
+        "reportedPercent": 6.9,
+        "calculatedPercent": 6.896551724137931,
+        "notOperational": 378
+      },
+      {
+        "region": "Odisha",
+        "registered": 5891,
+        "operational": 4863,
+        "reportedPercent": 82.5,
+        "calculatedPercent": 82.54965201154303,
+        "notOperational": 1028
+      },
+      {
+        "region": "Puducherry",
+        "registered": 111,
+        "operational": 63,
+        "reportedPercent": 56.8,
+        "calculatedPercent": 56.75675675675676,
+        "notOperational": 48
+      },
+      {
+        "region": "Punjab",
+        "registered": 2686,
+        "operational": 1586,
+        "reportedPercent": 59,
+        "calculatedPercent": 59.04690990320179,
+        "notOperational": 1100
+      },
+      {
+        "region": "Rajasthan",
+        "registered": 9171,
+        "operational": 5594,
+        "reportedPercent": 61,
+        "calculatedPercent": 60.996619779740485,
+        "notOperational": 3577
+      },
+      {
+        "region": "Sikkim",
+        "registered": 174,
+        "operational": 155,
+        "reportedPercent": 89.1,
+        "calculatedPercent": 89.08045977011494,
+        "notOperational": 19
+      },
+      {
+        "region": "Tamil Nadu",
+        "registered": 8054,
+        "operational": 6432,
+        "reportedPercent": 79.9,
+        "calculatedPercent": 79.86093866401788,
+        "notOperational": 1622
+      },
+      {
+        "region": "Telangana",
+        "registered": 5973,
+        "operational": 5895,
+        "reportedPercent": 98.7,
+        "calculatedPercent": 98.69412355600201,
+        "notOperational": 78
+      },
+      {
+        "region": "The DNH and DD",
+        "registered": 97,
+        "operational": 94,
+        "reportedPercent": 96.9,
+        "calculatedPercent": 96.90721649484536,
+        "notOperational": 3
+      },
+      {
+        "region": "Tripura",
+        "registered": 710,
+        "operational": 466,
+        "reportedPercent": 65.6,
+        "calculatedPercent": 65.63380281690141,
+        "notOperational": 244
+      },
+      {
+        "region": "Uttar Pradesh",
+        "registered": 16037,
+        "operational": 10117,
+        "reportedPercent": 63.1,
+        "calculatedPercent": 63.085365093221924,
+        "notOperational": 5920
+      },
+      {
+        "region": "Uttarakhand",
+        "registered": 1380,
+        "operational": 896,
+        "reportedPercent": 64.9,
+        "calculatedPercent": 64.92753623188406,
+        "notOperational": 484
+      },
+      {
+        "region": "West Bengal",
+        "registered": 7498,
+        "operational": 5946,
+        "reportedPercent": 79.3,
+        "calculatedPercent": 79.30114697252601,
+        "notOperational": 1552
+      }
+    ],
+    "registered": 139389,
+    "operational": 108840,
+    "notOperational": 30549,
+    "weightedPercent": 78.08363644190001,
+    "unweightedRegionalPercent": 68.80182673130642,
+    "zeroDenominatorRegions": [
+      "Delhi"
+    ],
+    "nationalCountsMatch": true,
+    "regionalRoundingDiscrepancies": [],
+    "table3": {
+      "period": "2020-01 to 2023-09",
+      "topTotalCount": 114922227,
+      "tableOnly": [
+        "West Bengal"
+      ],
+      "proseOnly": [
+        "Madhya Pradesh"
+      ],
+      "exactNationalDenominator": null,
+      "exactConcentrationShare": null,
+      "reportedProseSharePercent": 70.6
+    },
+    "actualCoverageOfNeed": null,
+    "actualStaffedCapacity": null,
+    "actualClinicalOutcome": null
+  },
+  "rural": {
+    "source": "E509",
+    "design": "nonrandomized two-PHC catchment comparison",
+    "interventionRecords": 4401,
+    "comparisonRecords": 3973,
+    "totalRecords": 8374,
+    "interventionConsultationFraction": 1,
+    "comparisonFormalVisitFraction": 0.38459602315630503,
+    "descriptiveRecordFractionDifference": 0.615403976843695,
+    "comparisonNoFormalVisitRecords": 2445,
+    "firstVisitFraction": 0.6416723471938196,
+    "repeatVisitFraction": 0.3583276528061804,
+    "noReferralCountPossibleRange": [
+      4338,
+      4341
+    ],
+    "referralOrCombinedCountPossibleRange": [
+      60,
+      63
+    ],
+    "selectedEcgAbnormalFraction": 0.21621621621621623,
+    "sameAscertainment": false,
+    "uniqueEligiblePersons": null,
+    "clinicalSafety": null,
+    "appropriateReferralRate": null,
+    "actualReferralCompletion": null,
+    "isolatedAIEffect": null,
+    "causalInference": false
+  },
+  "sensitivity": [
+    {
+      "assumedInterventionUnobserved": 0,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        1,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        0.615403976843695,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 0,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        1,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        0.5789722945773147,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 0,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        1,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        0.5466130114017438,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 0,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        1,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        0.4916549366579529,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 0,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        1,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        0.4093420391762933,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 0,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        1,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        0.30665997742380535,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 250,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        0.9186727391021471,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        0.534076715945842,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 250,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        0.9186727391021471,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        0.4976450336794618,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 250,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        0.9186727391021471,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        0.46528575050389087,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 250,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        0.9186727391021471,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        0.4103276757601,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 250,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        0.9186727391021471,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        0.3280147782784404,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 250,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        0.9186727391021471,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        0.22533271652595244,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 500,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        0.8495788206979543,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        0.4649827975416493,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 500,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        0.8495788206979543,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        0.428551115275269,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 500,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        0.8495788206979543,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        0.3961918320996981,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 500,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        0.8495788206979543,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        0.3412337573559072,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 500,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        0.8495788206979543,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        0.2589208598742476,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 500,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        0.8495788206979543,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        0.15623879812175967,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 1000,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        0.7384937238493724,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        0.35389770069306736,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 1000,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        0.7384937238493724,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        0.3174660184266871,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 1000,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        0.7384937238493724,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        0.2851067352511162,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 1000,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        0.7384937238493724,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        0.2301486605073253,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 1000,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        0.7384937238493724,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        0.1478357630256657,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 1000,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        0.7384937238493724,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        0.04515370127317775,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 2000,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        0.5854063018242123,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        0.20081027866790724,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 2000,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        0.5854063018242123,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        0.16437859640152697,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 2000,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        0.5854063018242123,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        0.13201931322595606,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 2000,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        0.5854063018242123,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        0.07706123848216517,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 2000,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        0.5854063018242123,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        -0.005251658999494424,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 2000,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        0.5854063018242123,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        -0.10793372075198238,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 4000,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        0.4138335287221571,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        0.029237505565852084,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": true,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 4000,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        0.4138335287221571,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        -0.007194176700528188,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 4000,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        0.4138335287221571,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        -0.039553459876099095,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 4000,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        0.4138335287221571,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        -0.09451153461988998,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 4000,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        0.4138335287221571,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        -0.17682443210154958,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 4000,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        0.4138335287221571,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        -0.27950649385403753,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 8000,
+      "assumedComparisonUnobserved": 0,
+      "intervention": [
+        0.2609016999260902,
+        1
+      ],
+      "comparison": [
+        0.38459602315630503,
+        0.38459602315630503
+      ],
+      "difference": [
+        -0.12369432323021484,
+        0.615403976843695
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 8000,
+      "assumedComparisonUnobserved": 250,
+      "intervention": [
+        0.2609016999260902,
+        1
+      ],
+      "comparison": [
+        0.3618280843002605,
+        0.4210277054226853
+      ],
+      "difference": [
+        -0.16012600549659511,
+        0.6381719156997395
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 8000,
+      "assumedComparisonUnobserved": 500,
+      "intervention": [
+        0.2609016999260902,
+        1
+      ],
+      "comparison": [
+        0.3416051866756092,
+        0.4533869885982562
+      ],
+      "difference": [
+        -0.19248528867216602,
+        0.6583948133243909
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 8000,
+      "assumedComparisonUnobserved": 1000,
+      "intervention": [
+        0.2609016999260902,
+        1
+      ],
+      "comparison": [
+        0.3072591996782626,
+        0.5083450633420471
+      ],
+      "difference": [
+        -0.2474433634159569,
+        0.6927408003217375
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 8000,
+      "assumedComparisonUnobserved": 2000,
+      "intervention": [
+        0.2609016999260902,
+        1
+      ],
+      "comparison": [
+        0.255817846978068,
+        0.5906579608237067
+      ],
+      "difference": [
+        -0.3297562608976165,
+        0.744182153021932
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    },
+    {
+      "assumedInterventionUnobserved": 8000,
+      "assumedComparisonUnobserved": 4000,
+      "intervention": [
+        0.2609016999260902,
+        1
+      ],
+      "comparison": [
+        0.1916468079769221,
+        0.6933400225761946
+      ],
+      "difference": [
+        -0.43243832265010446,
+        0.8083531920230779
+      ],
+      "signIdentifiedUnderAssumptions": false,
+      "assumptionsNotEstimated": true,
+      "causalInference": false
+    }
+  ],
+  "administrative": {
+    "date": "2026-10-06",
+    "unit": "consultations",
+    "cumulativeConsultationMilestone": 500000000,
+    "uniqueUsers": null,
+    "completedReferral": null
+  },
+  "clinicalAuthorization": false
+}
