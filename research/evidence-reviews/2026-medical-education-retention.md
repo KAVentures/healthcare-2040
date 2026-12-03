@@ -49,3 +49,7 @@ Registered source identities and supplemental locators are reproduced from the e
 [^hc-e392]: Bastani H et al. Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proc Natl Acad Sci USA. 2025;122(26):e2422633122. https://doi.org/10.1073/pnas.2422633122 [Source record E392](../../evidence/SOURCES.md#e392).
 
 [^hc-e393]: Association of American Medical Colleges. Principles for the Responsible Use of Artificial Intelligence in and for Medical Education. https://www.aamc.org/about-us/mission-areas/medical-education/principles-ai-use [Source record E393](../../evidence/SOURCES.md#e393).
+
+## Dated follow-up — 3 December 2026
+
+The [focused retained-competence extraction](../evidence-pilots/retained-competence/EVIDENCE.md) rechecks the E390 primary abstract and linked correction E520, adds the 2026 sequential prospective study E521 and randomized contemporaneous assistance evidence E522/E523. The prospective study's endpoint differs from the original ADR analysis; absence of a significant post-removal change is not equivalence. The new review synthesizes current assisted performance rather than subsequent independent training transfer. No effect sizes are pooled across those questions. Indexed-source and corrected-supplement access limitations remain.

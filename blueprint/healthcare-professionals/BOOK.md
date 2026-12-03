@@ -217,6 +217,14 @@ Education teams should observe which cases trainees actually see after a workflo
 
 The aim is not to make every professional a permanent reviewer of machine outputs, or remove people from care without evidence. It is to create roles in which the combination of skills and technology demonstrably benefits patients. Ask for actual evidence when a new review requirement is imposed, and when it is proposed to remove one.
 
+### A worked example: assistance is not the same as learning
+
+A retrospective colonoscopy study reported lower unaided adenoma detection after AI was introduced. A later prospective study reported improved detection during AI use among less-experienced clinicians, but no statistically significant adjusted change in its different outcome after AI was removed. The earlier study has a published supplementary-analysis correction. These studies do not establish that all clinical AI either causes or prevents deskilling. [^hc-e390][^hc-e520][^hc-e521]
+
+A randomized-trial review of trainee and less-experienced operators supports the possibility of better immediate assisted detection; the trials did not test later unaided competence. [^hc-e523] In a local education project, specify what your role actually needs, preserve appropriately supervised practice, and assess transfer with independently referenced new cases. Record whether assessment conditions were really unaided and whether prior access to the test material undermined the result. A missing or invalid assessment is not evidence that a clinician lacks ability.
+
+Protected learning requires actual cover and faculty time. Keep that resource requirement visible rather than treating practice time and clinical work as simultaneous savings. Work with educators, patients and service leadership to define appropriate independent and assisted assessments and a safe ordinary alternative. See the [proposed measurement worksheet](../../research/evidence-pilots/retained-competence/MEASUREMENT.md).
+
 ## 9. Participate in redesign
 
 Healthcare workers should not be passive recipients of technology. You know where unnecessary work, incomplete information, inconvenient processes and patient access barriers appear. A useful implementation programme should involve all affected roles, including those who receive work from your team.
@@ -622,3 +630,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e464]: Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/ [Source record E464](../../evidence/SOURCES.md#e464).
 
 [^hc-e465]: Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079 [Source record E465](../../evidence/SOURCES.md#e465).
+
+[^hc-e390]: Budzyń K et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. Lancet Gastroenterol Hepatol. 2025;10:896–903. https://doi.org/10.1016/S2468-1253(25)00133-5 [Source record E390](../../evidence/SOURCES.md#e390).
+
+[^hc-e520]: Correction to Lancet Gastroenterol Hepatol 2025;10:896–903. Lancet Gastroenterol Hepatol. 2025;10:e12. https://doi.org/10.1016/S2468-1253(25)00294-8 [Source record E520](../../evidence/SOURCES.md#e520).
+
+[^hc-e521]: Pedersen TA et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy. 2026;58:1003–1014. https://doi.org/10.1055/a-2858-7084 [Source record E521](../../evidence/SOURCES.md#e521).
+
+[^hc-e523]: Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [Source record E523](../../evidence/SOURCES.md#e523).

@@ -1983,7 +1983,7 @@ Primary PubMed abstract opened; four included studies, 408 students; heterogeneo
 ## E390
 Budzyń K et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. Lancet Gastroenterol Hepatol. 2025;10(10):896–903. https://doi.org/10.1016/S2468-1253(25)00133-5 ; https://pubmed.ncbi.nlm.nih.gov/40816301/
 
-Indexed primary PubMed bibliographic record checked; direct abstract retrieval failed. Observational design; correction PMID 40946709, https://doi.org/10.1016/S2468-1253(25)00294-8, requires examination. No numerical effect extracted.
+Indexed primary abstract and publisher excerpts rechecked 2026-12-03. Four Polish centers, unaided colonoscopy before versus after introduction, observational contrast nested in ACCEPT. Adenoma detection 226/795 versus 145/648; no randomized accumulated exposure or isolated causal skill-decay effect. Associated correction in supplementary table 6, registered separately as E520; full corrected supplement not retrieved.
 
 ## E391
 Makar J, Abdelmalak J, Con D, Hafeez B, Garg M. Use of artificial intelligence improves colonoscopy performance in adenoma detection: a systematic review and meta-analysis. Gastrointest Endosc. 2025;101(1):68–81.e8. https://doi.org/10.1016/j.gie.2024.08.033 ; https://pubmed.ncbi.nlm.nih.gov/39216648/
@@ -2660,3 +2660,24 @@ Primary PMC HTML Methods and Results inspected 2026-12-03. Post hoc complete-cas
 Effectiveness of artificial intelligence vs. human coaching in diabetes prevention: a study protocol for a randomized controlled trial. Trials (2024). https://doi.org/10.1186/s13063-024-08177-8 ; https://pubmed.ncbi.nlm.nih.gov/38755706/
 
 PubMed abstract checked 2026-12-03. Protocol for NCT05056376, same study family as E239, E240 and E518; planned eligibility and endpoints, not independent outcome evidence. Full protocol, registry history and amendments not independently appraised.
+
+
+## E520
+Correction to Lancet Gastroenterol Hepatol 2025;10:896–903. Lancet Gastroenterol Hepatol. 2025;10(11):e12. https://doi.org/10.1016/S2468-1253(25)00294-8 ; https://pubmed.ncbi.nlm.nih.gov/40946709/
+
+Indexed publisher correction text inspected 2026-12-03. An omitted indication covariate in supplementary table 6 was restored; two variables were affected, and authors state interpretation unchanged. Correction of E390, not independent evidence. Corrected appendix not retrieved.
+
+## E521
+Pedersen TA et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy. 2026;58(9):1003–1014. https://doi.org/10.1055/a-2858-7084 ; https://pubmed.ncbi.nlm.nih.gov/42235541/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13552228/
+
+Indexed primary abstract checked 2026-12-03; direct PMC unavailable. Sequential three-phase prospective registry trial, 13 clinicians, 5013 examinations. Inexperienced endoscopist PDR-5 improved during assistance; adjusted post-removal contrast was not statistically significant. Different endpoint/design from E390, no equivalence claim.
+
+## E522
+Chang PW et al. Impact of artificial intelligence-assisted colonoscopy on gastroenterology fellow performance: a pragmatic randomized controlled trial. Gastrointest Endosc. 2026;103(5):1043–1051.e3. https://doi.org/10.1016/j.gie.2025.09.045 ; https://pubmed.ncbi.nlm.nih.gov/41022225/
+
+Indexed publisher and primary abstract checked 2026-12-03; direct PubMed browser challenge. Daily randomized room assignment, contemporaneous assisted detection outcomes; no subsequent unaided retention inference.
+
+## E523
+Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 ; https://pubmed.ncbi.nlm.nih.gov/43042411/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13773652/
+
+Indexed primary abstract and PMC main-text excerpts checked 2026-12-03; direct PMC unavailable. Five randomized trials, 3158 patients, current assisted performance; prediction intervals cross null and no included trial evaluated subsequent unaided retention. Contains related primary evidence, not an additional independent trial. Publisher date metadata inconsistent; year retained only.

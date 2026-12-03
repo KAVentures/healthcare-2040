@@ -42,3 +42,7 @@ Measure actual work across professional groups and shifts. Compare current workf
 ## Role-specific competency and recovery matrices
 
 See the [24 proposed competencies](../education-2040/role-matrices/MATRIX.md) across physicians, nurses, allied-health professionals and administrators, with separate assessment dimensions and critical concerns. The [comparative protocol](../../research/protocols/role-competence-comparison.md) separates training interventions from assessment configurations. No change to professional scope or staffing requirements follows from these examples.
+
+## Retention and service continuity measurement
+
+The [retained-competence pilot](../../research/evidence-pilots/retained-competence/README.md) separates immediate assisted task performance, delayed independent ability and recovery. The matched fictional resource exercise accounts for practice and ordinary work slots, while the protocol requires actual independent educational and service outcomes. It does not determine staffing, credentialing or replacement of professionals.

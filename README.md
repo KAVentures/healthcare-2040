@@ -408,3 +408,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Prevention participation, patient choice and durable benefit
 
 [Research package](research/evidence-pilots/prevention-participation/README.md) · [Trial-family evidence](research/evidence-pilots/prevention-participation/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/prevention-participation/PROTOCOL.md) · [Local worksheet](research/evidence-pilots/prevention-participation/FIELD_RECORD.md) · [Reproducible model](research/evidence-pilots/prevention-participation/MODEL.md). Separates randomized referral effects, programme participation, patient preference, independently measured outcomes and resource constraints. No clinical authorization.
+
+## Retained professional competence and service resilience
+
+[Research package](research/evidence-pilots/retained-competence/README.md) · [Comparative evidence](research/evidence-pilots/retained-competence/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/retained-competence/PROTOCOL.md) · [Measurement worksheet](research/evidence-pilots/retained-competence/MEASUREMENT.md) · [Reproducible model](research/evidence-pilots/retained-competence/MODEL.md). Separates contemporaneous assistance from delayed independent ability, with versioned assessment accounting and protected-practice resource sensitivity. No actual competency or clinical authority.
