@@ -54,12 +54,14 @@ Compare actual ordinary workflow, strongest feasible deterministic simplificatio
 
 No actual clinical or coverage action is authorized by this dossier.
 
+The separately linked CMS API FAQ provides technical orientation, not evidence that the local payer interface is operational. [^us-api]
+
 ## References
 
 [^hc-e054]: CMS. CMS-0057-F fact sheet, 17 January 2024. https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f [Source record E054](../../evidence/SOURCES.md#e054).
 
 [^hc-e224]: CMS. CMS-0062-P proposed rule fact sheet. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule [Source record E224](../../evidence/SOURCES.md#e224).
 
-[^us-api]: CMS. Prior Authorization API FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/prior-authorization-api
+[^us-api]: CMS. Prior Authorization API FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/prior-authorization-api [Source record E494](../../evidence/SOURCES.md#e494).
 
 See [official-source recheck](SOURCE_CHECK.md), [comparative protocol](PROTOCOL.md), and [US roadmap](../united-states/IMPLEMENTATION_2040.md).
