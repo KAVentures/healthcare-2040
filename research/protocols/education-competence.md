@@ -11,3 +11,7 @@ Choose a defined role and curriculum objective, with independent clinical educat
 Measure learning time, instructor time, compute and access, feedback accuracy, student preference, attrition and differential outcomes. Independently assess wrong suggestions, correct suggestions, omitted information and uncertainty. Investigate both improvement and deterioration. A failure to establish superiority is not equivalence; any noninferiority design needs justified margins and appropriate methods.
 
 Report all arms and prespecified outcomes, including negative or inconclusive results. No promotion, license, professional scope or clinical authority follows from this research proposal.
+
+## Longitudinal assessment and resource companion
+
+The [focused prospective protocol](../evidence-pilots/retained-competence/PROTOCOL.md) adds prespecified independent form and reference requirements, whole-roster missingness, late-recorded exposure and protected practice accounting. The [measurement worksheet](../evidence-pilots/retained-competence/MEASUREMENT.md) specifies actual local evidence needed. These are research proposals, not professional standards.
