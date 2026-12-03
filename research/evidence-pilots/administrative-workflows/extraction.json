@@ -275,5 +275,70 @@
     "full eligible denominator including nonsubmission",
     "actual staff and patient time",
     "clinical safety and real cash impact"
-  ]
+  ],
+  "draftQuality": {
+    "source": "E511",
+    "access": "publisher HTML Methods, Results Tables 2–3, Discussion",
+    "pilotPeriod": "2024-07 to 2024-08",
+    "published": "2026-04-17",
+    "volunteerPhysicians": 31,
+    "totalDrafts": 7545,
+    "ratedDrafts": 356,
+    "noConcerns": 242,
+    "severeDrafts": 19,
+    "categoryCountsBySeverity": {
+      "inclusion": [
+        323,
+        12,
+        7,
+        9,
+        4,
+        1
+      ],
+      "omission": [
+        292,
+        28,
+        17,
+        12,
+        4,
+        3
+      ],
+      "hallucination": [
+        315,
+        8,
+        10,
+        14,
+        6,
+        3
+      ],
+      "bias": [
+        352,
+        1,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    "vendorEditMetrics": {
+      "n": 960,
+      "unedited": 143,
+      "medianPercentChanged": 9,
+      "iqr": [
+        2.5,
+        21.9
+      ]
+    },
+    "reviewer": "treating clinician rating own draft",
+    "actualPatientHarm": null,
+    "verifiedPostReviewErrors": null,
+    "randomSample": false
+  },
+  "review": {
+    "source": "E512",
+    "access": "indexed primary abstract; full text not inspected",
+    "searchThrough": "2026-02-10",
+    "type": "scoping review",
+    "independentEffectEstimate": null
+  }
 }
