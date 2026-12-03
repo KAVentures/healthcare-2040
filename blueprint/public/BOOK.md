@@ -281,6 +281,10 @@ Intelligent tutors could help future doctors, nurses and other healthcare worker
 
 As technology changes the work, some old learning requirements may become less important and new skills may matter more. Training institutions should study what works and preserve the practical and personal care patients need. A good test score alone is not permission to provide medical care.
 
+Using an AI assistant well is not necessarily the same as learning to do a task without it. Studies of colonoscopy have reported both a possible decline in unaided performance and, in a different study, no clear change after AI was removed. Other studies show that trainees can detect more while assistance is available, without telling us what they have learned for later independent work. [^hc-e390][^hc-e521][^hc-e523]
+
+This is a reason to test and improve training, not a reason to assume that AI makes professionals worse. Healthcare teams should have the skills their actual work requires, supervised opportunities to learn, and a workable plan when technology is unavailable. Patients should not have to determine for themselves whether a professional has the appropriate training or whether a backup plan will work.
+
 ## Care in remote communities
 
 A person should not need a fast internet connection or a smartphone to receive appropriate healthcare. Better tools might help local workers consult relevant knowledge and communicate with specialists, but people still need access to trained professionals, necessary medicines, transport and follow-up. Some community-based care programmes have shown encouraging results for particular conditions; other digital tools have been used very little despite being made available. Neither result applies automatically to every place or person.
@@ -529,3 +533,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e464]: Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/ [Source record E464](../../evidence/SOURCES.md#e464).
 
 [^hc-e465]: Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079 [Source record E465](../../evidence/SOURCES.md#e465).
+
+[^hc-e390]: Budzyń K et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. Lancet Gastroenterol Hepatol. 2025;10:896–903. https://doi.org/10.1016/S2468-1253(25)00133-5 [Source record E390](../../evidence/SOURCES.md#e390).
+
+[^hc-e521]: Pedersen TA et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy. 2026;58:1003–1014. https://doi.org/10.1055/a-2858-7084 [Source record E521](../../evidence/SOURCES.md#e521).
+
+[^hc-e523]: Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [Source record E523](../../evidence/SOURCES.md#e523).
