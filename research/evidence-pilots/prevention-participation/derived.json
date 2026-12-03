@@ -1,0 +1,715 @@
+{
+  "evidence": {
+    "trial": "NCT05056376",
+    "randomized": 368,
+    "retention": 0.8505434782608695,
+    "initiationDifference": 0.10739920248116974,
+    "compositeDifference": -0.001979028208536404,
+    "reportedNoninferiority": {
+      "marginPP": -15,
+      "lower95PP": -8.2,
+      "meetsReportedRule": true,
+      "independentMarginAppraisal": false
+    },
+    "arms": [
+      {
+        "id": "ai",
+        "n": 183,
+        "initiation": 0.9344262295081968,
+        "reportedComposite": 0.31693989071038253,
+        "reconstruction": {
+          "id": "ai",
+          "solutions": [
+            {
+              "stageN": [
+                12,
+                54,
+                117
+              ],
+              "stageAchieved": [
+                3,
+                12,
+                43
+              ]
+            }
+          ],
+          "unique": true,
+          "roundingAssumption": "nearest displayed decimal, inclusive ties",
+          "publishedExactCells": false
+        }
+      },
+      {
+        "id": "human",
+        "n": 185,
+        "initiation": 0.827027027027027,
+        "reportedComposite": 0.31891891891891894,
+        "reconstruction": {
+          "id": "human",
+          "solutions": [
+            {
+              "stageN": [
+                32,
+                60,
+                93
+              ],
+              "stageAchieved": [
+                9,
+                17,
+                33
+              ]
+            }
+          ],
+          "unique": true,
+          "roundingAssumption": "nearest displayed decimal, inclusive ties",
+          "publishedExactCells": false
+        }
+      }
+    ],
+    "missingAllocation": {
+      "allocations": [
+        {
+          "missingA": 0,
+          "missingB": 55,
+          "differenceRange": [
+            -0.2992763255058337,
+            -0.001979028208536404
+          ]
+        },
+        {
+          "missingA": 1,
+          "missingB": 54,
+          "differenceRange": [
+            -0.29387092010042826,
+            0.003485452665780542
+          ]
+        },
+        {
+          "missingA": 2,
+          "missingB": 53,
+          "differenceRange": [
+            -0.2884655146950229,
+            0.008949933540097432
+          ]
+        },
+        {
+          "missingA": 3,
+          "missingB": 52,
+          "differenceRange": [
+            -0.28306010928961745,
+            0.014414414414414378
+          ]
+        },
+        {
+          "missingA": 4,
+          "missingB": 51,
+          "differenceRange": [
+            -0.2776547038842121,
+            0.019878895288731324
+          ]
+        },
+        {
+          "missingA": 5,
+          "missingB": 50,
+          "differenceRange": [
+            -0.27224929847880663,
+            0.02534337616304827
+          ]
+        },
+        {
+          "missingA": 6,
+          "missingB": 49,
+          "differenceRange": [
+            -0.2668438930734013,
+            0.030807857037365216
+          ]
+        },
+        {
+          "missingA": 7,
+          "missingB": 48,
+          "differenceRange": [
+            -0.2614384876679958,
+            0.03627233791168216
+          ]
+        },
+        {
+          "missingA": 8,
+          "missingB": 47,
+          "differenceRange": [
+            -0.2560330822625905,
+            0.04173681878599911
+          ]
+        },
+        {
+          "missingA": 9,
+          "missingB": 46,
+          "differenceRange": [
+            -0.250627676857185,
+            0.047201299660316054
+          ]
+        },
+        {
+          "missingA": 10,
+          "missingB": 45,
+          "differenceRange": [
+            -0.24522227145177966,
+            0.052665780534633
+          ]
+        },
+        {
+          "missingA": 11,
+          "missingB": 44,
+          "differenceRange": [
+            -0.2398168660463742,
+            0.05813026140894989
+          ]
+        },
+        {
+          "missingA": 12,
+          "missingB": 43,
+          "differenceRange": [
+            -0.23441146064096885,
+            0.06359474228326684
+          ]
+        },
+        {
+          "missingA": 13,
+          "missingB": 42,
+          "differenceRange": [
+            -0.2290060552355634,
+            0.06905922315758378
+          ]
+        },
+        {
+          "missingA": 14,
+          "missingB": 41,
+          "differenceRange": [
+            -0.22360064983015804,
+            0.07452370403190073
+          ]
+        },
+        {
+          "missingA": 15,
+          "missingB": 40,
+          "differenceRange": [
+            -0.21819524442475258,
+            0.07998818490621767
+          ]
+        },
+        {
+          "missingA": 16,
+          "missingB": 39,
+          "differenceRange": [
+            -0.21278983901934723,
+            0.08545266578053462
+          ]
+        },
+        {
+          "missingA": 17,
+          "missingB": 38,
+          "differenceRange": [
+            -0.20738443361394177,
+            0.09091714665485157
+          ]
+        },
+        {
+          "missingA": 18,
+          "missingB": 37,
+          "differenceRange": [
+            -0.20197902820853642,
+            0.09638162752916851
+          ]
+        },
+        {
+          "missingA": 19,
+          "missingB": 36,
+          "differenceRange": [
+            -0.19657362280313095,
+            0.10184610840348546
+          ]
+        },
+        {
+          "missingA": 20,
+          "missingB": 35,
+          "differenceRange": [
+            -0.1911682173977256,
+            0.10731058927780235
+          ]
+        },
+        {
+          "missingA": 21,
+          "missingB": 34,
+          "differenceRange": [
+            -0.18576281199232014,
+            0.1127750701521193
+          ]
+        },
+        {
+          "missingA": 22,
+          "missingB": 33,
+          "differenceRange": [
+            -0.1803574065869148,
+            0.11823955102643624
+          ]
+        },
+        {
+          "missingA": 23,
+          "missingB": 32,
+          "differenceRange": [
+            -0.1749520011815094,
+            0.12370403190075319
+          ]
+        },
+        {
+          "missingA": 24,
+          "missingB": 31,
+          "differenceRange": [
+            -0.16954659577610398,
+            0.12916851277507013
+          ]
+        },
+        {
+          "missingA": 25,
+          "missingB": 30,
+          "differenceRange": [
+            -0.16414119037069858,
+            0.13463299364938708
+          ]
+        },
+        {
+          "missingA": 26,
+          "missingB": 29,
+          "differenceRange": [
+            -0.15873578496529317,
+            0.14009747452370402
+          ]
+        },
+        {
+          "missingA": 27,
+          "missingB": 28,
+          "differenceRange": [
+            -0.15333037955988776,
+            0.14556195539802097
+          ]
+        },
+        {
+          "missingA": 28,
+          "missingB": 27,
+          "differenceRange": [
+            -0.14792497415448236,
+            0.15102643627233792
+          ]
+        },
+        {
+          "missingA": 29,
+          "missingB": 26,
+          "differenceRange": [
+            -0.14251956874907695,
+            0.1564909171466548
+          ]
+        },
+        {
+          "missingA": 30,
+          "missingB": 25,
+          "differenceRange": [
+            -0.13711416334367155,
+            0.16195539802097175
+          ]
+        },
+        {
+          "missingA": 31,
+          "missingB": 24,
+          "differenceRange": [
+            -0.13170875793826614,
+            0.1674198788952887
+          ]
+        },
+        {
+          "missingA": 32,
+          "missingB": 23,
+          "differenceRange": [
+            -0.12630335253286074,
+            0.17288435976960564
+          ]
+        },
+        {
+          "missingA": 33,
+          "missingB": 22,
+          "differenceRange": [
+            -0.12089794712745533,
+            0.1783488406439226
+          ]
+        },
+        {
+          "missingA": 34,
+          "missingB": 21,
+          "differenceRange": [
+            -0.11549254172204992,
+            0.18381332151823954
+          ]
+        },
+        {
+          "missingA": 35,
+          "missingB": 20,
+          "differenceRange": [
+            -0.11008713631664452,
+            0.18927780239255648
+          ]
+        },
+        {
+          "missingA": 36,
+          "missingB": 19,
+          "differenceRange": [
+            -0.10468173091123911,
+            0.19474228326687343
+          ]
+        },
+        {
+          "missingA": 37,
+          "missingB": 18,
+          "differenceRange": [
+            -0.0992763255058337,
+            0.20020676414119037
+          ]
+        },
+        {
+          "missingA": 38,
+          "missingB": 17,
+          "differenceRange": [
+            -0.0938709201004283,
+            0.20567124501550732
+          ]
+        },
+        {
+          "missingA": 39,
+          "missingB": 16,
+          "differenceRange": [
+            -0.0884655146950229,
+            0.21113572588982427
+          ]
+        },
+        {
+          "missingA": 40,
+          "missingB": 15,
+          "differenceRange": [
+            -0.08306010928961749,
+            0.2166002067641412
+          ]
+        },
+        {
+          "missingA": 41,
+          "missingB": 14,
+          "differenceRange": [
+            -0.07765470388421208,
+            0.22206468763845816
+          ]
+        },
+        {
+          "missingA": 42,
+          "missingB": 13,
+          "differenceRange": [
+            -0.07224929847880668,
+            0.2275291685127751
+          ]
+        },
+        {
+          "missingA": 43,
+          "missingB": 12,
+          "differenceRange": [
+            -0.06684389307340127,
+            0.23299364938709194
+          ]
+        },
+        {
+          "missingA": 44,
+          "missingB": 11,
+          "differenceRange": [
+            -0.06143848766799587,
+            0.23845813026140888
+          ]
+        },
+        {
+          "missingA": 45,
+          "missingB": 10,
+          "differenceRange": [
+            -0.05603308226259046,
+            0.24392261113572583
+          ]
+        },
+        {
+          "missingA": 46,
+          "missingB": 9,
+          "differenceRange": [
+            -0.050627676857185056,
+            0.24938709201004278
+          ]
+        },
+        {
+          "missingA": 47,
+          "missingB": 8,
+          "differenceRange": [
+            -0.04522227145177965,
+            0.2548515728843597
+          ]
+        },
+        {
+          "missingA": 48,
+          "missingB": 7,
+          "differenceRange": [
+            -0.039816866046374244,
+            0.26031605375867667
+          ]
+        },
+        {
+          "missingA": 49,
+          "missingB": 6,
+          "differenceRange": [
+            -0.03441146064096884,
+            0.2657805346329936
+          ]
+        },
+        {
+          "missingA": 50,
+          "missingB": 5,
+          "differenceRange": [
+            -0.029006055235563433,
+            0.27124501550731056
+          ]
+        },
+        {
+          "missingA": 51,
+          "missingB": 4,
+          "differenceRange": [
+            -0.023600649830158027,
+            0.2767094963816275
+          ]
+        },
+        {
+          "missingA": 52,
+          "missingB": 3,
+          "differenceRange": [
+            -0.01819524442475262,
+            0.28217397725594445
+          ]
+        },
+        {
+          "missingA": 53,
+          "missingB": 2,
+          "differenceRange": [
+            -0.012789839019347216,
+            0.2876384581302614
+          ]
+        },
+        {
+          "missingA": 54,
+          "missingB": 1,
+          "differenceRange": [
+            -0.00738443361394181,
+            0.29310293900457834
+          ]
+        },
+        {
+          "missingA": 55,
+          "missingB": 0,
+          "differenceRange": [
+            -0.001979028208536404,
+            0.2985674198788953
+          ]
+        }
+      ],
+      "range": [
+        -0.2992763255058337,
+        0.2985674198788953
+      ],
+      "confidenceInterval": false
+    },
+    "preference": [
+      {
+        "id": "ai",
+        "respondents": 142,
+        "assigned": 183,
+        "responseFraction": 0.7759562841530054,
+        "possibleOtherPreferredCounts": [
+          66
+        ],
+        "allAssignedOtherPreferenceRange": [
+          0.36065573770491804,
+          0.5846994535519126
+        ],
+        "reportedExactCount": false,
+        "baselinePreference": null,
+        "choiceEffect": null
+      },
+      {
+        "id": "human",
+        "respondents": 130,
+        "assigned": 185,
+        "responseFraction": 0.7027027027027027,
+        "possibleOtherPreferredCounts": [
+          41
+        ],
+        "allAssignedOtherPreferenceRange": [
+          0.22162162162162163,
+          0.518918918918919
+        ],
+        "reportedExactCount": false,
+        "baselinePreference": null,
+        "choiceEffect": null
+      }
+    ],
+    "engagement": {
+      "analyticFraction": 0.825136612021858,
+      "surveyFractionOfAnalytic": 0.847682119205298,
+      "surveyFractionOfAssigned": 0.6994535519125683,
+      "displayedHistogramTotal": 151,
+      "causalEffect": null
+    },
+    "actualDiabetesIncidenceEffect": null,
+    "actualCashSaved": null,
+    "clinicalAuthorization": false
+  },
+  "example": {
+    "synthetic": true,
+    "context": "4-6-8-2-6-2-0-0",
+    "policy": "parallel",
+    "cutoff": 11,
+    "horizon": 4,
+    "groups": [
+      {
+        "group": "all",
+        "eligible": 24,
+        "mature": 24,
+        "pending": 0,
+        "offered": 21,
+        "started": 15,
+        "finished": 15,
+        "timelyStarted": 15,
+        "timelyFinished": 15,
+        "knownPositive": 6,
+        "knownNegative": 14,
+        "unknown": 4,
+        "independentEndpointRange": [
+          0.25,
+          0.4166666666666667
+        ],
+        "preferredRouteStarted": 9,
+        "routeStarts": {
+          "human": 11,
+          "digital": 4
+        },
+        "navigated": 0
+      },
+      {
+        "group": "a",
+        "eligible": 12,
+        "mature": 12,
+        "pending": 0,
+        "offered": 10,
+        "started": 9,
+        "finished": 9,
+        "timelyStarted": 9,
+        "timelyFinished": 9,
+        "knownPositive": 3,
+        "knownNegative": 7,
+        "unknown": 2,
+        "independentEndpointRange": [
+          0.25,
+          0.4166666666666667
+        ],
+        "preferredRouteStarted": 3,
+        "routeStarts": {
+          "human": 7,
+          "digital": 2
+        },
+        "navigated": 0
+      },
+      {
+        "group": "b",
+        "eligible": 12,
+        "mature": 12,
+        "pending": 0,
+        "offered": 11,
+        "started": 6,
+        "finished": 6,
+        "timelyStarted": 6,
+        "timelyFinished": 6,
+        "knownPositive": 3,
+        "knownNegative": 7,
+        "unknown": 2,
+        "independentEndpointRange": [
+          0.25,
+          0.4166666666666667
+        ],
+        "preferredRouteStarted": 6,
+        "routeStarts": {
+          "human": 4,
+          "digital": 2
+        },
+        "navigated": 0
+      }
+    ],
+    "resource": {
+      "human": {
+        "used": 19,
+        "unmetOrdinary": 0
+      },
+      "digital": {
+        "used": 8,
+        "unmetOrdinary": 0
+      },
+      "navigation": {
+        "used": 0,
+        "unmetOrdinary": 0
+      },
+      "reference": {
+        "used": 20,
+        "unmetOrdinary": 0
+      }
+    },
+    "actualClinicalBenefit": null,
+    "clinicalAuthorization": false
+  },
+  "grid": {
+    "synthetic": true,
+    "contexts": 256,
+    "runs": 1024,
+    "periods": 12288,
+    "counts": {
+      "human-only": {
+        "runs": 256,
+        "timelyFinished": 1920,
+        "started": 2432,
+        "unknownEndpoints": 3136,
+        "unmetOrdinary": 0
+      },
+      "digital-only": {
+        "runs": 256,
+        "timelyFinished": 2048,
+        "started": 2512,
+        "unknownEndpoints": 3136,
+        "unmetOrdinary": 0
+      },
+      "parallel": {
+        "runs": 256,
+        "timelyFinished": 3152,
+        "started": 3824,
+        "unknownEndpoints": 3136,
+        "unmetOrdinary": 0
+      },
+      "parallel-with-navigation": {
+        "runs": 256,
+        "timelyFinished": 3360,
+        "started": 4136,
+        "unknownEndpoints": 3136,
+        "unmetOrdinary": 0
+      }
+    },
+    "navigationComparedWithParallel": {
+      "better": 64,
+      "equal": 176,
+      "worse": 16
+    },
+    "contextsWithIdenticalIndependentEndpointCounts": 256,
+    "causalClinicalEffect": null,
+    "clinicalAuthorization": false
+  }
+}

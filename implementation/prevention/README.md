@@ -33,3 +33,7 @@ See [comparative protocol](../../research/protocols/prevention-and-translation.m
 ## Longitudinal transformation companion
 
 [Longitudinal service](LONGITUDINAL_SERVICE.md) · [Signal-to-response](RESPONSE_AND_ALERTS.md) · [Durable benefit](DURABLE_BENEFIT.md) · [Policy programme](POLICY_PROGRAMME.md) · [Evidence update](../../research/evidence-reviews/2026-longitudinal-prevention-outcomes.md) · [Cohort laboratory](../../research/simulations/longitudinal-prevention/README.md). These are working research proposals, not clinical guidance. All actual outcome claims remain task-specific and independently unreviewed.
+
+## Participation and patient choice
+
+The [prevention participation pilot](../../research/evidence-pilots/prevention-participation/README.md) rechecks the diabetes prevention trial NCT05056376, including its protocol and two secondary reports, without counting related publications as independent trials. The prospective protocol separates whole-cohort benefit, actual accessible alternatives, consent, initiation, completion, patient experience and independent outcomes. The fictional capacity model does not estimate clinical benefit or authorize care.

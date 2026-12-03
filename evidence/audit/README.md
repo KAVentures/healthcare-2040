@@ -85,3 +85,7 @@ The [follow-up audit](review-freeze/FOLLOWUP_AUDIT_20261203.md) closes the froze
 ## Service continuity evidence — 3 December 2026
 
 E513–E517 register four historical observational reports and one official guidance resource. The [extraction](../../research/evidence-pilots/service-continuity/EVIDENCE.md) preserves missing reporting timestamps, differing endpoint denominators and access limits. The release model passed 1,096 structural assertions with no errors or warnings: 517 source records, 510 distinct primary locators, 201 claims, 12 recommendations and 20 themes. Three generated structural snapshots were regenerated; independent scientific appraisal remains outstanding.
+
+## Prevention participation evidence — 3 December 2026
+
+E518 and E519 register a secondary report and a protocol from the same NCT05056376 trial family as E239 and E240; the latter records have updated identity and access notes. See [the dated extraction](../../research/evidence-pilots/prevention-participation/EVIDENCE.md). The structural release model passed 1,100 assertions with no errors or warnings: 519 sources, 512 distinct primary locators, 201 claims, 12 recommendations and 20 themes. Three generated structural snapshots were regenerated; clinical and methods appraisal remains outstanding.
