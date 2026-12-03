@@ -1,0 +1,75 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "governance/assurance/README.md",
+      "blob": "d2050c54448e6ea8a59b12ecc3b44eabac9cb571",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/ROADMAP.md",
+      "blob": "cd52c7dfa1a2fd2949383a190faab5a49a254467",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/abundant-intelligence/PROFESSIONAL_TRANSITION.md",
+      "blob": "e8c4b526b677b2c60298b7145a78cec62f404629",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/abundant-intelligence/README.md",
+      "blob": "18a4864283d1550a3ef2877cbb92072c62ad144b",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/acute-care-2040/README.md",
+      "blob": "1c0da0fcfd243e528512bfd6c02947b4ea73ee5d",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/administration-2040/INTERVENTIONS.md",
+      "blob": "44e908ef313f3ed9ddac5d6a7bda93d1d3f097da",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/administration-2040/README.md",
+      "blob": "04436842c65874c011952f26042f0aa643f41854",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/autonomy-transition/README.md",
+      "blob": "c8391c5833f16f703da15fdfd74b57661cc716e8",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/clinical-agents/README.md",
+      "blob": "0d3421b5df5a66d782eeeb7d17a9f41019a786c5",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/cross-setting-2040/README.md",
+      "blob": "7f922a4561f1d16c52d99b575a8d6cc16c604912",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/education-2040/README.md",
+      "blob": "c09ead0076e1602bdedbce9483a1fa42ae25b51e",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/end-state/README.md",
+      "blob": "8125294b8149d8fa6cf9d8c66ddfe48c459127a0",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/equity/README.md",
+      "blob": "b5ed6ccd4226cfd90e71ace543fc394d47c7f1fd",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/financing/README.md",
+      "blob": "99095e114494571e2d2f8a41aaedce2e5cca27a8",
+      "state": "retrieved"
+    }
+  ]
+}
