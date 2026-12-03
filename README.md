@@ -462,3 +462,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Nonzero verification errors and cross-service dependency
 
 [Research package](research/evidence-pilots/deimplementation/audit-dependency/README.md) · [Finite-population methods](research/evidence-pilots/deimplementation/audit-dependency/FINITE_POPULATION.md) · [Dependency model](research/evidence-pilots/deimplementation/audit-dependency/DEPENDENCY.md) · [Results](research/evidence-pilots/deimplementation/audit-dependency/RESULTS.md). 497,664 fictional verification configurations and 69,984 dependency settings; no actual clinical outcome or authorization.
+
+## Robust independent audit resource design
+
+[Research package](research/evidence-pilots/deimplementation/audit-resource-design/README.md) · [Methods](research/evidence-pilots/deimplementation/audit-resource-design/METHODS.md) · [Prospective protocol](research/evidence-pilots/deimplementation/audit-resource-design/PROTOCOL.md) · [Results](research/evidence-pilots/deimplementation/audit-resource-design/RESULTS.md). 864 fictional design contexts, 540,000 matched stress settings and 2,700,000 policy evaluations. No actual clinical outcomes or authorization.

@@ -1,0 +1,92 @@
+{
+  "summary": {
+    "contexts": 864,
+    "heldoutScenarios": 540000,
+    "policyEvaluations": 2700000,
+    "byPolicy": {
+      "equal": {
+        "evaluations": 540000,
+        "bestTies": 211920,
+        "totalVariance": 3718.7792497161377,
+        "totalRegret": 576.0064514824662,
+        "maxRegret": 0.02933333333333333,
+        "totalSpent": 53454,
+        "plans": 864,
+        "meanVariance": 0.00688662824021507,
+        "meanRegret": 0.001066678613856419,
+        "meanSpent": 61.86805555555556
+      },
+      "proportional": {
+        "evaluations": 540000,
+        "bestTies": 223454,
+        "totalVariance": 3363.8195913114855,
+        "totalRegret": 221.04679307873354,
+        "maxRegret": 0.011733333333333337,
+        "totalSpent": 53448,
+        "plans": 864,
+        "meanVariance": 0.0062292955394657136,
+        "meanRegret": 0.0004093459131087658,
+        "meanSpent": 61.861111111111114
+      },
+      "negative-priority": {
+        "evaluations": 540000,
+        "bestTies": 183630,
+        "totalVariance": 3671.712282422188,
+        "totalRegret": 528.9394841891897,
+        "maxRegret": 0.03422222222222224,
+        "totalSpent": 53392,
+        "plans": 864,
+        "meanVariance": 0.006799467189670718,
+        "meanRegret": 0.0009795175633133142,
+        "meanSpent": 61.7962962962963
+      },
+      "prior": {
+        "evaluations": 540000,
+        "bestTies": 223998,
+        "totalVariance": 3331.3684245019226,
+        "totalRegret": 188.59562626887103,
+        "maxRegret": 0.014666666666666663,
+        "totalSpent": 53574,
+        "plans": 864,
+        "meanVariance": 0.006169200786114671,
+        "meanRegret": 0.00034925115975716856,
+        "meanSpent": 62.00694444444444
+      },
+      "robust": {
+        "evaluations": 540000,
+        "bestTies": 207979,
+        "totalVariance": 3270.3119831710555,
+        "totalRegret": 127.53918493802868,
+        "maxRegret": 0.007857142857142856,
+        "totalSpent": 53581,
+        "plans": 864,
+        "meanVariance": 0.006056133302168622,
+        "meanRegret": 0.00023618367581116422,
+        "meanSpent": 62.0150462962963
+      }
+    },
+    "byFloor": {
+      "0": {
+        "contexts": 288,
+        "minPriorityFraction": 0.027777777777777776
+      },
+      "1": {
+        "contexts": 288,
+        "minPriorityFraction": 0.05555555555555555
+      },
+      "2": {
+        "contexts": 288,
+        "minPriorityFraction": 0.35
+      }
+    },
+    "stressRows": 12960,
+    "unresolvedAccountingChecks": 12960,
+    "priorRobustOrderingChecks": 1728,
+    "zeroVarianceScenarios": 42178
+  },
+  "audit": {
+    "optimizerComparisons": 648,
+    "enumeratedFeasiblePlans": 11754,
+    "finitePopulationVarianceChecks": 330
+  }
+}

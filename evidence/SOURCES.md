@@ -2906,3 +2906,8 @@ Primary PubMed article metadata and indexed abstract checked 2026-12-04. 100 stu
 Trujillo D, Wang D, Bahr N, Yi-Jin Hsieh T, Cho B, Meckler G et al. A medically grounded LLM agent–based tool to detect patient safety events in medical records. PLOS Digit Health. 2026;5:e0001174. https://doi.org/10.1371/journal.pdig.0001174 ; https://pubmed.ncbi.nlm.nih.gov/42752617/
 
 Primary publisher HTML abstract, methods and discussion opened 2026-12-04. Published 17 September 2026. 300 pediatric out-of-hospital cardiac arrest EMS charts; 18,402 lines. Retrospective specialized event detection against expert labels, not clinical outcomes. Preprint PMID 41445638 is related, not an independent trial.
+
+## E569
+Wesołowski J, Wieczorkowski R, Wójciak W. Recursive Neyman algorithm for optimum sample allocation under box constraints on sample sizes in strata. Survey Methodology. 2024;50(2):487–511. Statistics Canada. https://www150.statcan.gc.ca/n1/pub/12-001-x/2024002/article/00003-eng.htm
+
+Statistics Canada official HTML primary abstract and recommended citation inspected 2026-12-04. Box-constrained optimum stratified allocation methodology. Full article and independent appraisal pending; the project cost-constrained integer dynamic program is independently derived and is not RNABOX.

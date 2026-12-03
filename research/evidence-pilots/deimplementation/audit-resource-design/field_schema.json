@@ -1,0 +1,40 @@
+{
+  "status": "research-only",
+  "strata": {
+    "partition": "access-priority first, then recorded positive, negative, unknown",
+    "required": [
+      "id",
+      "group",
+      "N",
+      "cost",
+      "min",
+      "max",
+      "p",
+      "lo",
+      "hi"
+    ],
+    "constraints": [
+      "1<=min<=max<=N",
+      "cost positive integer",
+      "0<=lo<=p<=hi<=1",
+      "unique ids"
+    ]
+  },
+  "budget": "integer normalized fictional resource units",
+  "objectives": [
+    "prior design variance",
+    "rectangular worst-case design variance"
+  ],
+  "selection": "fixed uniform random without replacement within each stratum",
+  "reference": [
+    "event",
+    "no event",
+    "unresolved"
+  ],
+  "limitations": [
+    "complete accurate reference for variance",
+    "no causal effect inference",
+    "clinical approval required"
+  ],
+  "privacy": "no identifiable patient records"
+}
