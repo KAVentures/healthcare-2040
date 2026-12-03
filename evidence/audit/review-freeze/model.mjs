@@ -71,7 +71,7 @@ function resolveRelative(path,target){
 }
 export function scanDocument(path,body,registry){
  need(pathOk(path)&&path.endsWith(".md")&&typeof body==="string"&&registry instanceof Map,"invalid document");
- const lines=linesOf(body),defs=new Map(),uses=new Map(),linkRows=[],explicitSources=[],explicitClaims=[],issues=[];
+ const lines=linesOf(body),defs=new Map(),uses=new Map(),linkRows=[],explicitSources=[],explicitClaims=[],claimAnchors=[],sourceAnchors=[],issues=[];
  let heading=null;
  for(let j=0;j<lines.length;j++){
   const line=lines[j],lineNo=j+1;
@@ -101,8 +101,8 @@ export function scanDocument(path,body,registry){
    const key=m[1];if(!uses.has(key))uses.set(key,[]);
    uses.get(key).push({line:lineNo,heading});
   }
-  for(const m of line.matchAll(/\bE\d{3,}\b/g))explicitSources.push(m[0]);
-  for(const m of line.matchAll(/\bC\d{3,}\b/g))explicitClaims.push(m[0]);
+  for(const id of unique([...line.matchAll(/\bE\d{3,}\b/g)].map(m=>m[0]))){explicitSources.push(id);sourceAnchors.push({id,line:lineNo,heading})}
+  for(const id of unique([...line.matchAll(/\bC\d{3,}\b/g)].map(m=>m[0]))){explicitClaims.push(id);claimAnchors.push({id,line:lineNo,heading})}
   for(const m of line.matchAll(/\]\(([^\s()]+)\)/g)){
    const target=m[1];
    if(/^https?:\/\//i.test(target)||target.startsWith("#")||/^[a-z][a-z0-9+.-]*:/i.test(target))continue;
@@ -117,7 +117,7 @@ export function scanDocument(path,body,registry){
  const sourceMentions=unique(explicitSources),claimMentions=unique(explicitClaims);
  return {path,lineCount:lines.length,definitions:defs.size,anchors:[...uses.values()].reduce((a,b)=>a+b.length,0),
   linkedDefinitions:[...defs.values()].filter(d=>d.ids.length&&d.ids.every(id=>registry.has(id))).length,
-  citedSources:cited,explicitSources:sourceMentions,explicitClaims:claimMentions,
+  citedSources:cited,explicitSources:sourceMentions,explicitClaims:claimMentions,claimAnchors,sourceAnchors,
   unknownExplicitSources:sourceMentions.filter(id=>!registry.has(id)),
   footnotes:[...defs.values()].map(d=>({...d,uses:uses.get(d.key)??[]})),
   relativeLinks:linkRows,issues,
