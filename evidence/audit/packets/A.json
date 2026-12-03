@@ -1056,6 +1056,88 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C228",
+      "priority": "first-pass",
+      "proposition": "In the 355-chart oncology prescreening evaluation, the primary paper's Results report assisted versus staff-alone chart accuracy of 76.1% versus 71.5%, whereas its abstract reports 76.5% versus 71.1%.",
+      "design": "randomized paired retrospective chart evaluation",
+      "setting": "Community oncology records; lung and colorectal cancer",
+      "comparator": "Assisted versus unassisted research staff",
+      "outcome": "Chart-element abstraction accuracy",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Unresolved abstract/Results discrepancy; no patient-level enrollment effect; registration after completion; specific closed model and selected staff.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E244",
+          "locator": "https://doi.org/10.1038/s41467-026-68873-8",
+          "preferred_source_id": "E244"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R007"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C230",
+      "priority": "first-pass",
+      "proposition": "LINK-HF2 analyzed 171 of 176 randomized participants and reported 13/80 versus 17/91 participants with heart-failure rehospitalization (HR 0.90, 95% CI 0.43–1.84), with composite endpoint HR 1.03 (0.63–1.70).",
+      "design": "randomized feasibility trial with exploratory clinical endpoints",
+      "setting": "Five US Veterans Affairs centers; postdischarge heart failure",
+      "comparator": "Clinician notification versus suppressed notification; sensor in both arms",
+      "outcome": "Heart-failure rehospitalization and composite clinical endpoint",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Five intervention withdrawals before discharge, exploratory clinical estimates, censoring and selected population; no established superiority or equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E241",
+          "locator": "https://doi.org/10.1016/j.jchf.2026.103422",
+          "preferred_source_id": "E241"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C232",
+      "priority": "first-pass",
+      "proposition": "LINK-HF2 reported post hoc recurrent alert-day HR 0.76 (95% CI 0.60–0.97), with competing-risk sensitivity rate ratio 0.71 (0.44–1.15).",
+      "design": "post hoc recurrent event analysis within randomized trial",
+      "setting": "US postdischarge heart-failure monitoring",
+      "comparator": "Notifications shared versus not shared",
+      "outcome": "Algorithm-detected alert-days",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Different estimands, exploratory analysis; reduction in notifications is not established improvement in clinical outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E241",
+          "locator": "https://doi.org/10.1016/j.jchf.2026.103422",
+          "preferred_source_id": "E241"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
