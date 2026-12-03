@@ -1,0 +1,203 @@
+{
+  "evidence": {
+    "cambodia": {
+      "enrolled": 4752,
+      "crudeDifferencePP": -4.399999999999999,
+      "adjusted": {
+        "scale": "OR",
+        "value": 0.64,
+        "ci": [
+          0.2,
+          1.99
+        ]
+      },
+      "armRecovery": null
+    },
+    "rwanda": {
+      "enrollmentFraction": 0.7031990799417922,
+      "ppDay0Fraction": 0.7021036343105683,
+      "excludedFromPPDay0": 14246,
+      "comparisons": [
+        {
+          "id": "between-sites-PP",
+          "difference": -46,
+          "failure": {
+            "upperBelowMargin": true,
+            "intervalExcludesOneOnHigherSide": false,
+            "margin": 1.3,
+            "clinicalSafetyEstablished": false
+          }
+        },
+        {
+          "id": "before-after-PP",
+          "difference": -43,
+          "failure": {
+            "upperBelowMargin": true,
+            "intervalExcludesOneOnHigherSide": false,
+            "margin": 1.3,
+            "clinicalSafetyEstablished": false
+          }
+        },
+        {
+          "id": "between-sites-ITT-sensitivity",
+          "difference": -36.7,
+          "failure": {
+            "upperBelowMargin": true,
+            "intervalExcludesOneOnHigherSide": true,
+            "margin": 1.3,
+            "clinicalSafetyEstablished": false
+          }
+        },
+        {
+          "id": "before-after-ITT-sensitivity",
+          "difference": -26.7,
+          "failure": {
+            "upperBelowMargin": true,
+            "intervalExcludesOneOnHigherSide": true,
+            "margin": 1.3,
+            "clinicalSafetyEstablished": false
+          }
+        }
+      ],
+      "severeOutcome": {
+        "id": "severe-outcome",
+        "value": 1.88,
+        "ci": [
+          1.11,
+          3.15
+        ]
+      },
+      "lowerBoundDiscrepancy": [
+        -52.5,
+        -52.2
+      ]
+    },
+    "tanzania": {
+      "included": 44306,
+      "ppPrescribing": 33586,
+      "ittPrescribing": 40469,
+      "crudeDifferencePP": -46.89999999999999,
+      "adjustedDifference": -46.4,
+      "failure": {
+        "upperBelowMargin": true,
+        "intervalExcludesOneOnHigherSide": false,
+        "margin": 1.3,
+        "clinicalSafetyEstablished": false
+      }
+    },
+    "resistanceOutcome": null,
+    "isolatedAlgorithmEffect": null,
+    "pooledEffect": null,
+    "clinicalAuthorization": false
+  },
+  "fictionalEpisodes": {
+    "n": 8,
+    "appropriate": {
+      "n": 8,
+      "positive": 4,
+      "negative": 2,
+      "unknown": 2,
+      "range": [
+        0.5,
+        0.75
+      ]
+    },
+    "prescribed": {
+      "n": 8,
+      "positive": 4,
+      "negative": 3,
+      "unknown": 1,
+      "range": [
+        0.5,
+        0.625
+      ]
+    },
+    "dispensed": {
+      "n": 8,
+      "positive": 3,
+      "negative": 4,
+      "unknown": 1,
+      "range": [
+        0.375,
+        0.5
+      ]
+    },
+    "recovered": {
+      "n": 8,
+      "positive": 3,
+      "negative": 2,
+      "unknown": 3,
+      "range": [
+        0.375,
+        0.75
+      ]
+    },
+    "severe": {
+      "n": 8,
+      "positive": 1,
+      "negative": 4,
+      "unknown": 3,
+      "range": [
+        0.125,
+        0.5
+      ]
+    },
+    "referrals": {
+      "n": 8,
+      "positive": 4,
+      "negative": 3,
+      "unknown": 1,
+      "range": [
+        0.5,
+        0.625
+      ]
+    },
+    "completedAmongKnownReferrals": {
+      "n": 4,
+      "positive": 2,
+      "negative": 1,
+      "unknown": 1,
+      "range": [
+        0.5,
+        0.75
+      ]
+    },
+    "jointAppropriateAndRecovered": {
+      "n": 8,
+      "positive": 2,
+      "negative": 3,
+      "unknown": 3,
+      "range": [
+        0.25,
+        0.625
+      ]
+    },
+    "marginalJointCountBounds": [
+      0,
+      6
+    ],
+    "clinicalAuthorization": false,
+    "resistanceEffect": null
+  },
+  "grid": {
+    "contexts": 512,
+    "runs": 2048,
+    "assessmentVersusOrdinary": {
+      "higher": 38,
+      "equal": 474,
+      "lower": 0
+    },
+    "diagnosticsVersusAssessment": {
+      "higher": 122,
+      "equal": 360,
+      "lower": 30
+    },
+    "fullVersusDiagnostics": {
+      "higher": 456,
+      "equal": 56,
+      "lower": 0
+    },
+    "actualClinicalOutcome": null,
+    "clinicalAuthorization": false
+  }
+}
