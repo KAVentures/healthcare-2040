@@ -1,0 +1,78 @@
+{
+  "comparative": {
+    "rows": 18000,
+    "logicalPass": 7350,
+    "confidencePass": 1988,
+    "logicalOnly": 5362,
+    "bySize": [
+      {
+        "n": 100,
+        "rows": 3600,
+        "logicalPass": 1767,
+        "confidencePass": 0
+      },
+      {
+        "n": 300,
+        "rows": 3600,
+        "logicalPass": 1454,
+        "confidencePass": 0
+      },
+      {
+        "n": 1000,
+        "rows": 3600,
+        "logicalPass": 1396,
+        "confidencePass": 321
+      },
+      {
+        "n": 3000,
+        "rows": 3600,
+        "logicalPass": 1377,
+        "confidencePass": 706
+      },
+      {
+        "n": 10000,
+        "rows": 3600,
+        "logicalPass": 1356,
+        "confidencePass": 961
+      }
+    ]
+  },
+  "cluster": {
+    "rows": 2880,
+    "pass": 675,
+    "naivePass": 930,
+    "naiveOnly": 255,
+    "byShare": [
+      {
+        "share": 0,
+        "rows": 576,
+        "pass": 186,
+        "naiveOnly": 0
+      },
+      {
+        "share": 0.1,
+        "rows": 576,
+        "pass": 184,
+        "naiveOnly": 2
+      },
+      {
+        "share": 0.25,
+        "rows": 576,
+        "pass": 169,
+        "naiveOnly": 17
+      },
+      {
+        "share": 0.5,
+        "rows": 576,
+        "pass": 136,
+        "naiveOnly": 50
+      },
+      {
+        "share": 1,
+        "rows": 576,
+        "pass": 0,
+        "naiveOnly": 186
+      }
+    ]
+  }
+}

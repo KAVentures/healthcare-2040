@@ -1,0 +1,100 @@
+{
+  "status": "proposed research schema, not approved for clinical data collection",
+  "fields": [
+    {
+      "name": "episode_key",
+      "type": "local pseudonym",
+      "definition": "unique frozen assigned opportunity"
+    },
+    {
+      "name": "person_key",
+      "type": "local pseudonym",
+      "definition": "repeated-person linkage"
+    },
+    {
+      "name": "cluster_key",
+      "type": "local pseudonym",
+      "definition": "prespecified randomization/analysis unit"
+    },
+    {
+      "name": "assignment",
+      "type": "A|B|C",
+      "definition": "immutable assigned package"
+    },
+    {
+      "name": "version",
+      "type": "string",
+      "definition": "actual package and configuration"
+    },
+    {
+      "name": "eligibility",
+      "type": "eligible|excluded|unknown",
+      "definition": "with documented reason and rule version"
+    },
+    {
+      "name": "indication",
+      "type": "necessary|unnecessary|uncertain",
+      "definition": "independent current rubric"
+    },
+    {
+      "name": "outcome_status",
+      "type": "confirmed_event|confirmed_no_event|insufficient|contradictory|not_mature|withdrawn",
+      "definition": "unknown categories not negative events"
+    },
+    {
+      "name": "endpoint_version",
+      "type": "string",
+      "definition": "prespecified endpoint definition"
+    },
+    {
+      "name": "followup_end",
+      "type": "date-time",
+      "definition": "approved horizon"
+    },
+    {
+      "name": "ascertainment_method",
+      "type": "active|passive|linked|unknown",
+      "definition": "evidence source and method"
+    },
+    {
+      "name": "adjudicator_status",
+      "type": "string",
+      "definition": "independent review and disagreements"
+    },
+    {
+      "name": "sampling_stratum",
+      "type": "string",
+      "definition": "independent verification design"
+    },
+    {
+      "name": "inclusion_probability",
+      "type": "number|null",
+      "definition": "not an integer count substitute"
+    },
+    {
+      "name": "choice",
+      "type": "accepted|declined|unknown",
+      "definition": "patient preferences preserved"
+    },
+    {
+      "name": "receiving_status",
+      "type": "pending|accepted|delivered|resolved|unknown",
+      "definition": "not equivalent to outcome status"
+    },
+    {
+      "name": "recovery_owner",
+      "type": "local role",
+      "definition": "responsibility until accepted and resolved"
+    },
+    {
+      "name": "ordinary_work_displaced",
+      "type": "number|null",
+      "definition": "record units and role"
+    },
+    {
+      "name": "correction_version",
+      "type": "string",
+      "definition": "append-only changes with analysis cutoff"
+    }
+  ]
+}
