@@ -342,8 +342,8 @@
       "setting": "Asymptomatic health-check participants",
       "comparator": "Conventional interpretation",
       "outcome": "Nodule detection and follow-up recommendations",
-      "existing_locator": "Indexed primary record or opened abstract; review 17",
-      "existing_limitations": "Indexed abstract; not evidence of mortality benefit or estimate of overdiagnosis.",
+      "existing_locator": "Indexed PubMed primary abstract, rechecked 2026-12-03; see evidence/audit/claim-integration/PASSAGES.md",
+      "existing_limitations": "Final analysis 911 participants (447 versus 464); primary reading time not significantly different; no diagnosed lung cancer during reported follow-up. Direct abstract opening challenged; not mortality benefit or estimate of overdiagnosis.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -394,8 +394,8 @@
       "setting": "Selected heart-failure patients in Germany",
       "comparator": "Usual care",
       "outcome": "Days lost to cardiovascular admission or death",
-      "existing_locator": "Indexed primary record or opened abstract; review 17",
-      "existing_limitations": "Full analysis set, composite endpoint; not AI-specific or general remote-monitoring effect.",
+      "existing_locator": "Indexed PubMed primary abstract, rechecked 2026-12-03; see evidence/audit/claim-integration/PASSAGES.md",
+      "existing_limitations": "Full analysis set 765 versus 773 of 1,571 randomized; composite of unplanned cardiovascular admission or all-cause death. Direct opening challenged. Not AI-specific or general remote-monitoring effect.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -1364,6 +1364,480 @@
       ],
       "themes": [
         "T16"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C205",
+      "priority": "first-pass",
+      "proposition": "A nonrandomized two-catchment rural Indian service study recorded 4,401 intervention consultations and 1,528 formal visits among 3,973 comparison records.",
+      "design": "nonrandomized service study",
+      "setting": "Ten villages across two primary-health-centre catchments",
+      "comparator": "Outreach, diagnostics, remote physicians and AI support versus comparison catchment",
+      "outcome": "Recorded consultation or formal visit",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/assisted-telemedicine/EXTRACTION.md",
+      "existing_limitations": "Different ascertainment and repeated visits, baseline differences, no isolated AI effect or actual referral outcome; no causal comparison.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E509",
+          "locator": "https://doi.org/10.1016/j.pmedr.2026.103645",
+          "preferred_source_id": "E509"
+        }
+      ],
+      "themes": [
+        "T03",
+        "T14"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C209",
+      "priority": "first-pass",
+      "proposition": "A mixed-methods EHR-downtime study reported an average 20-minute increase in testing turnaround and could not measure actual result-reporting time because paper timestamps were incomplete.",
+      "design": "mixed-methods observational study",
+      "setting": "Historical laboratory processes during EHR downtime",
+      "comparator": "Normal operation versus downtime",
+      "outcome": "Testing turnaround and unavailable reporting time",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "existing_limitations": "Published 62% summary not reproduced by simple averaging of test-type contrasts; no actual clinician receipt or patient harm estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E515",
+          "locator": "https://doi.org/10.1055/s-0039-1692678",
+          "preferred_source_id": "E515"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T11"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C210",
+      "priority": "first-pass",
+      "proposition": "A downtime incident-report analysis identified 76 relevant narratives among 80,381 safety reports, including 37 laboratory and 11 medication-process reports.",
+      "design": "descriptive incident-report analysis",
+      "setting": "Selected patient safety report database",
+      "comparator": "Not applicable",
+      "outcome": "Reported downtime-related narratives",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/service-continuity/EVIDENCE.md",
+      "existing_limitations": "Report denominator is not all patients or downtime exposures; no clinical incidence rate. Full-text appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E516",
+          "locator": "https://doi.org/10.1093/jamia/ocx057",
+          "preferred_source_id": "E516"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T11"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C213",
+      "priority": "first-pass",
+      "proposition": "In a post hoc complete-case analysis of 151 AI-assigned diabetes-prevention participants, high versus low engagement was associated with composite achievement (OR 2.59, 95% CI 1.11–6.01).",
+      "design": "post hoc observational analysis within trial arm",
+      "setting": "AI-assigned participants with outcome data",
+      "comparator": "High versus low engagement",
+      "outcome": "Odds of composite achievement",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/prevention-participation/EVIDENCE.md",
+      "existing_limitations": "Conditioning on engagement and complete outcomes; residual confounding and reverse causation possible. No causal engagement intervention effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E518",
+          "locator": "https://doi.org/10.2196/92981",
+          "preferred_source_id": "E518"
+        }
+      ],
+      "themes": [
+        "T03",
+        "T18"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C214",
+      "priority": "first-pass",
+      "proposition": "A retrospective colonoscopy comparison reported unaided adenoma detection in 226/795 examinations before and 145/648 after AI introduction; a linked correction concerns supplementary adjustment.",
+      "design": "observational before/after comparison",
+      "setting": "Four Polish centers in ACCEPT",
+      "comparator": "Unaided examinations before versus after introduction",
+      "outcome": "Adenoma detection rate",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "existing_limitations": "Accumulated exposure not randomized; correction of omitted indication covariate, corrected supplement unavailable. No isolated skill-decay effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E390",
+          "locator": "https://doi.org/10.1016/S2468-1253(25)00133-5",
+          "preferred_source_id": "E390"
+        },
+        {
+          "id": "E520",
+          "locator": "https://doi.org/10.1016/S2468-1253(25)00294-8",
+          "preferred_source_id": "E520"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C215",
+      "priority": "first-pass",
+      "proposition": "A 2026 sequential prospective colonoscopy study reported an adjusted post-removal OR of 1.03 (95% CI 0.79–1.34) for detection of polyps at least 5 mm among inexperienced endoscopists, relative to the pre-assistance phase.",
+      "design": "sequential prospective study",
+      "setting": "Inexperienced endoscopists, 13-operator overall study",
+      "comparator": "After AI removal versus pre-assistance",
+      "outcome": "PDR-5",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "existing_limitations": "Different endpoint from ADR; not randomized accumulated exposure, not equivalence, indexed access only.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E521",
+          "locator": "https://doi.org/10.1055/a-2858-7084",
+          "preferred_source_id": "E521"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C216",
+      "priority": "first-pass",
+      "proposition": "A randomized fellow colonoscopy study reported an overall ADR difference of 5.5 percentage points (95% CI −4.3 to 15.3) and right-sided difference of 7.6 points (1.7–13.5).",
+      "design": "randomized contemporaneous comparison",
+      "setting": "Gastroenterology fellows",
+      "comparator": "AI-assisted versus ordinary rooms",
+      "outcome": "Overall and right-sided adenoma detection",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "existing_limitations": "Different outcomes; no later unaided assessment; indexed access and clustering require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E522",
+          "locator": "https://doi.org/10.1016/j.gie.2025.09.045",
+          "preferred_source_id": "E522"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C217",
+      "priority": "first-pass",
+      "proposition": "A review of five randomized colonoscopy trials involving 3,158 patients reported ADR RR 1.17 (95% CI 1.07–1.29; prediction interval 0.95–1.46); included trials did not assess later unaided retention.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Trainee and less-experienced endoscopists",
+      "comparator": "Current AI assistance versus ordinary care",
+      "outcome": "Contemporaneous adenoma detection",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/retained-competence/EVIDENCE.md",
+      "existing_limitations": "Prediction interval crosses null; related trials may overlap with registered primary studies. Indexed access, no independent certainty rating or retention effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E523",
+          "locator": "https://doi.org/10.14740/gr2183",
+          "preferred_source_id": "E523"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T06"
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C218",
+      "priority": "first-pass",
+      "proposition": "The Rwandan geographically allocated ePOCT+ study reported concurrent per-protocol clinical-failure RR 1.07 (95% CI 0.97–1.18) and concurrent ITT sensitivity RR 1.14 (1.02–1.26), with a reported relative noninferiority margin of 1.3.",
+      "design": "cluster nonrandomized comparison",
+      "setting": "32 Rwandan primary-care centers",
+      "comparator": "Geographically allocated intervention versus comparison",
+      "outcome": "Day-seven clinical failure",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/stewardship/EVIDENCE.md",
+      "existing_limitations": "Different analysis populations; upper interval below margin can coexist with elevated estimated risk. Confounding, selected records and margin require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E353",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41746877/",
+          "preferred_source_id": "E353"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T03"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C219",
+      "priority": "first-pass",
+      "proposition": "In the concurrent per-protocol comparison of the Rwandan study, severe outcomes had an adjusted RR of 1.88 (95% CI 1.11–3.15); referral and hospitalization estimates also increased.",
+      "design": "cluster nonrandomized comparison",
+      "setting": "Rwandan primary-care centers",
+      "comparator": "Concurrent intervention versus comparison sites",
+      "outcome": "Severe outcome and secondary service outcomes",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/stewardship/EVIDENCE.md",
+      "existing_limitations": "Before/after PP results differed; possible confounding and baseline severity, not established explanation. Serious outcomes require separate appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E353",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41746877/",
+          "preferred_source_id": "E353"
+        }
+      ],
+      "themes": [
+        "T03",
+        "T05"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C220",
+      "priority": "first-pass",
+      "proposition": "A Tanzanian cluster randomized package evaluation across 40 facilities reported prescribing rates of 23.2% versus 70.1%, adjusted difference −46.4 percentage points (95% CI −57.6 to −35.2), and day-seven failure RR 0.97 (0.85–1.10).",
+      "design": "cluster randomized trial",
+      "setting": "Pediatric outpatient care in Tanzania",
+      "comparator": "Decision support, tests and mentorship versus ordinary care",
+      "outcome": "Antibiotic prescribing and day-seven clinical failure",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/stewardship/EVIDENCE.md",
+      "existing_limitations": "Different prescription analysis denominators; package not isolated algorithm, no resistance or long-term outcome. Full appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E524",
+          "locator": "https://doi.org/10.1038/s41591-023-02633-9",
+          "preferred_source_id": "E524"
+        }
+      ],
+      "themes": [
+        "T02",
+        "T03"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C222",
+      "priority": "first-pass",
+      "proposition": "An earlier discharge translation study of 647 sentences reported 53 Spanish and 125 Chinese inaccurate sentences, of which 15 and 50 were rated potentially clinically consequential.",
+      "design": "comparative translation evaluation",
+      "setting": "100 selected emergency-department instruction sets",
+      "comparator": "Language-specific machine translations",
+      "outcome": "Sentence errors and potential consequences",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/language-access/EVIDENCE.md",
+      "existing_limitations": "Historical tool; error and sentence denominators differ; no patient injury incidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E526",
+          "locator": "https://doi.org/10.1001/jamainternmed.2018.7653",
+          "preferred_source_id": "E526"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T08"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C223",
+      "priority": "first-pass",
+      "proposition": "A 50-instruction-set translation evaluation reported GPT-4 Spanish sentence accuracy of 97% but errors in 16% of sets; Russian sentence accuracy was 89% with errors in 56% of sets.",
+      "design": "comparative translation evaluation",
+      "setting": "316 sentences from 50 selected discharge sets",
+      "comparator": "Machine translation across languages",
+      "outcome": "Sentence accuracy and document-level error",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/language-access/EVIDENCE.md",
+      "existing_limitations": "Different units; selected 2023 configuration, no actual clinical harm estimate or generalized language ranking.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E527",
+          "locator": "https://doi.org/10.1136/bmjqs-2024-018384",
+          "preferred_source_id": "E527"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C224",
+      "priority": "first-pass",
+      "proposition": "A pediatric discharge translation comparison evaluated 148 sections from 34 instructions in four languages using a 0.2-point noninferiority margin; all displayed lower bounds for professional-minus-machine score differences in Chinese, Somali and Vietnamese exceeded 0.2.",
+      "design": "paired section evaluation",
+      "setting": "Previously issued pediatric instructions",
+      "comparator": "Professional versus neural machine translation",
+      "outcome": "Rubric scores across four domains",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/language-access/EVIDENCE.md",
+      "existing_limitations": "Nested sections, specific model and margin, not actual clinical harm or comprehension. Spanish displayed boundary requires unrounded data.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E528",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.32312",
+          "preferred_source_id": "E528"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C225",
+      "priority": "first-pass",
+      "proposition": "A later discharge translation evaluation reported noninferiority in most tested domains using a 0.5-point margin across 53 source instructions and 477 translations.",
+      "design": "comparative noninferiority evaluation",
+      "setting": "Spanish, Brazilian Portuguese and Simplified Chinese",
+      "comparator": "Machine versus professional translation",
+      "outcome": "Rubric-based translation scores",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/language-access/EVIDENCE.md",
+      "existing_limitations": "Indexed abstract, numerical intervals unavailable; different models, margin and sample from E528; no clinical equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E529",
+          "locator": "https://doi.org/10.1111/acem.70289",
+          "preferred_source_id": "E529"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T08",
+        "T17"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C226",
+      "priority": "first-pass",
+      "proposition": "A randomized human interpretation modality comparison observed correct diagnosis recall in 52/87 telephone and 85/114 video participants with known diagnosis-comprehension outcomes.",
+      "design": "randomized modality comparison",
+      "setting": "Pediatric emergency department families",
+      "comparator": "Telephone versus video human interpretation",
+      "outcome": "Observed diagnosis recall",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/language-access/EVIDENCE.md",
+      "existing_limitations": "107 and 142 assigned; missing outcomes and selected endpoint; not all discharge comprehension or patient health.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E530",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/26501862/",
+          "preferred_source_id": "E530"
+        }
+      ],
+      "themes": [
+        "T08",
+        "T17"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C227",
+      "priority": "first-pass",
+      "proposition": "An observational interpretation study identified 1,884 errors in 57 encounters; 18% of recorded errors had potential clinical consequences.",
+      "design": "observational error analysis",
+      "setting": "Medical interpretation encounters",
+      "comparator": "Professional, ad hoc or no interpreters",
+      "outcome": "Errors with potential consequences",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/language-access/EVIDENCE.md",
+      "existing_limitations": "Error-level fraction is not patient incidence; indexed abstract, no independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E531",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/22424655/",
+          "preferred_source_id": "E531"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T08"
       ],
       "recommendations": [],
       "review_status": "pending"
