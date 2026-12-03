@@ -31,3 +31,7 @@ Track review coverage separately from certainty and editorial adoption. A single
 Maintain Markdown canonical manuscripts and a versioned public correction log. After review, prepare accessible HTML and print/PDF versions with stable links and citations, authorship, AI-use disclosures, conflicts, reviewer acknowledgments with permission, and accessible feedback channels. Distinguish public research from clinical guidance. Avoid unnecessary tracking or disclosure of patient information. Do not announce a publisher, DOI, ISBN or publication date without confirmation.
 
 [Claim review packets](../../evidence/audit/packets/README.md) · [Correction protocol](PUBLIC_CORRECTIONS.md) · [Release checklist](RELEASE_CHECKLIST.md).
+
+## Current candidate workbench
+
+The [post-PR76 workbench](../../evidence/audit/reviewer-workbench/README.md) provides five proposed claim packets, exact selected passage candidates, source-record drift and reviewer navigation. Its [reviewer guide](../../evidence/audit/reviewer-workbench/REVIEWER_GUIDE.md) and blank record support actual independent assessment, not automated approval. No reviewers have been appointed; scope and full primary-source appraisal remain incomplete.
