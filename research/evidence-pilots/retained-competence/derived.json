@@ -1,0 +1,6621 @@
+{
+  "evidence": {
+    "observational": {
+      "endpoint": "ADR",
+      "n": 1443,
+      "raw": {
+        "baseline": 0.2842767295597484,
+        "comparison": 0.22376543209876543,
+        "difference": -0.06051129746098299,
+        "ratio": 0.7871394624713208,
+        "oddsRatio": 0.7257780749133518
+      },
+      "reportedDifferencePP": -6,
+      "reportedCI": [
+        -10.5,
+        -1.6
+      ],
+      "adjustedOR": 0.69,
+      "adjustedCI": [
+        0.53,
+        0.89
+      ],
+      "correction": "E520",
+      "causalSkillEffect": null
+    },
+    "prospective": {
+      "endpoint": "PDR-5",
+      "operators": 13,
+      "inexperiencedProcedures": 1805,
+      "otherProcedures": 3208,
+      "during": {
+        "baseline": 0.3185840707964602,
+        "comparison": 0.39477726574500765,
+        "difference": 0.07619319494854748,
+        "ratio": 1.2391619730329406,
+        "oddsRatio": 1.3951635645798082
+      },
+      "after": {
+        "baseline": 0.3185840707964602,
+        "comparison": 0.3634453781512605,
+        "difference": 0.04486130735480032,
+        "ratio": 1.140814659197012,
+        "oddsRatio": 1.2212137880454712
+      },
+      "adjustedDuring": {
+        "or": 1.43,
+        "ci": [
+          1.11,
+          1.84
+        ]
+      },
+      "adjustedAfter": {
+        "or": 1.03,
+        "ci": [
+          0.79,
+          1.34
+        ]
+      },
+      "experiencedPhaseCells": null,
+      "causalSkillEffect": null
+    },
+    "fellowTrial": {
+      "source": "E522",
+      "endpoint": "ADR",
+      "overall": {
+        "ai": 40.5,
+        "ordinary": 35,
+        "difference": 5.5,
+        "ci": [
+          -4.3,
+          15.3
+        ]
+      },
+      "right": {
+        "ai": 24.1,
+        "ordinary": 16.5,
+        "difference": 7.6,
+        "ci": [
+          1.7,
+          13.5
+        ]
+      },
+      "screeningSubset": 130,
+      "postUnaided": null,
+      "independentTransfer": null
+    },
+    "review": {
+      "source": "E523",
+      "trials": 5,
+      "patients": 3158,
+      "measures": [
+        {
+          "endpoint": "ADR",
+          "rr": 1.17,
+          "ci": [
+            1.07,
+            1.29
+          ],
+          "pi": [
+            0.95,
+            1.46
+          ],
+          "reportedCertainty": "moderate"
+        },
+        {
+          "endpoint": "RADR",
+          "rr": 1.31,
+          "ci": [
+            1.14,
+            1.5
+          ],
+          "pi": [
+            0.86,
+            1.97
+          ],
+          "reportedCertainty": "low"
+        },
+        {
+          "endpoint": "PDR",
+          "rr": 1.16,
+          "ci": [
+            1.08,
+            1.25
+          ],
+          "pi": [
+            0.97,
+            1.39
+          ],
+          "reportedCertainty": "low"
+        },
+        {
+          "endpoint": "AADR",
+          "rr": 0.97,
+          "ci": [
+            0.73,
+            1.29
+          ],
+          "pi": [
+            0.52,
+            1.81
+          ],
+          "reportedCertainty": "very low"
+        }
+      ],
+      "laterUnaidedTrials": 0,
+      "clinicalLongTermOutcome": null,
+      "allPredictionIntervalsIncludeNull": true
+    },
+    "pooledEffect": null,
+    "clinicalAuthorization": false
+  },
+  "missingness": [
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6,
+        0.6
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.52,
+        0.6799999999999999
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.44,
+        0.76
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6799999999999999,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.6,
+        0.6
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.52,
+        0.68
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.76,
+        0.44
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.68,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.6000000000000001,
+        0.6000000000000001
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.52,
+        0.48
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.4,
+        0.6
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.28,
+        0.72
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.48,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.36,
+        0.64
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.68,
+        0.32
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.56,
+        0.44
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.44000000000000006,
+        0.56
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.44,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.28,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.12,
+        0.6799999999999999
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.52,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.36,
+        0.44000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.19999999999999996,
+        0.6
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6000000000000001,
+        0.2
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.44000000000000006,
+        0.36000000000000004
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.28,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.36,
+        0.24000000000000002
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.43999999999999995
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.040000000000000036,
+        0.64
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.43999999999999995,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.24,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.039999999999999925,
+        0.56
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.52,
+        0.08000000000000002
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.32000000000000006,
+        0.27999999999999997
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 40,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.12,
+        0.48000000000000004
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.48,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.4,
+        0.6
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.32,
+        0.68
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.52,
+        0.48
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.44,
+        0.56
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.72,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.64,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.56,
+        0.44000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.4,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.28,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.64
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.52,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.4,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.28,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.64,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.52,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.4,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.32,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.44000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0,
+        0.6
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.44,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.28,
+        0.32000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.12,
+        0.48
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.56,
+        0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.4,
+        0.20000000000000007
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.24,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.24,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.040000000000000036,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.16000000000000003,
+        0.56
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.36,
+        0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.24
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.040000000000000036,
+        0.44000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.48,
+        -0.07999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.28,
+        0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 60,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.07999999999999996,
+        0.32000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.36,
+        0.44
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.28,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.2,
+        0.6000000000000001
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.52,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.44000000000000006,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.36000000000000004,
+        0.44000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6799999999999999,
+        0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.6,
+        0.19999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.52,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.28,
+        0.32
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.44
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.040000000000000036,
+        0.56
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.44000000000000006,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.32000000000000006,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.20000000000000007,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.6,
+        0
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.48,
+        0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.36,
+        0.24
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.2,
+        0.2
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.040000000000000036,
+        0.36000000000000004
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.12,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.36000000000000004,
+        0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.20000000000000007,
+        0.20000000000000007
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.040000000000000036,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.52,
+        -0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.36,
+        0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.19999999999999996,
+        0.19999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.12,
+        0.08000000000000002
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        0.07999999999999996,
+        0.27999999999999997
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.28,
+        0.48000000000000004
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.28,
+        -0.07999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.08000000000000007,
+        0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.12,
+        0.32000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.43999999999999995,
+        -0.24
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.24,
+        -0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 80,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.039999999999999925,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.24000000000000002,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.43999999999999995
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.08000000000000002,
+        0.52
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.43999999999999995,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.36,
+        0.24
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.27999999999999997,
+        0.32000000000000006
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.64,
+        -0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.56,
+        0.039999999999999925
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 40,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.48000000000000004,
+        0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.24
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.040000000000000036,
+        0.36
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.07999999999999996,
+        0.48
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.36,
+        0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.24,
+        0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.12,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.56,
+        -0.16000000000000003
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.44000000000000006,
+        -0.040000000000000036
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 60,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.32000000000000006,
+        0.07999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.08000000000000002,
+        0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        0.07999999999999996,
+        0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.24,
+        0.43999999999999995
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.27999999999999997,
+        -0.07999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.12,
+        0.08000000000000007
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.040000000000000036,
+        0.24
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.48000000000000004,
+        -0.28
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.32000000000000006,
+        -0.12
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 80,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        -0.16000000000000003,
+        0.039999999999999925
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        0,
+        0
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        0.19999999999999996,
+        0.19999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.4,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.4,
+        0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.19999999999999996,
+        -0.19999999999999996
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        0,
+        0
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.6,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0.20000000000000007,
+        0.20000000000000007
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.4,
+      "conditionalDifference": [
+        -0.4,
+        -0.4
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.6,
+      "conditionalDifference": [
+        -0.20000000000000007,
+        -0.20000000000000007
+      ],
+      "assumptionsNotMeasured": true
+    },
+    {
+      "aObserved": 100,
+      "bObserved": 100,
+      "aObservedFraction": 0.8,
+      "bObservedFraction": 0.8,
+      "conditionalDifference": [
+        0,
+        0
+      ],
+      "assumptionsNotMeasured": true
+    }
+  ],
+  "assessment": [
+    {
+      "synthetic": true,
+      "cutoff": 5,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 0,
+        "counts": {
+          "pass-pass": 0,
+          "pass-fail": 0,
+          "pass-unknown": 0,
+          "fail-pass": 0,
+          "fail-fail": 0,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 0,
+        "knownLoss": 0,
+        "completePairs": 0,
+        "followupMinusBaselineCountRange": [
+          0,
+          0
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 15,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l0-assisted",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l1-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l2-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l3-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l4-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l5-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l6-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l7-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 0,
+        "counts": {
+          "pass-pass": 0,
+          "pass-fail": 0,
+          "pass-unknown": 0,
+          "fail-pass": 0,
+          "fail-fail": 0,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 0,
+        "knownLoss": 0,
+        "completePairs": 0,
+        "followupMinusBaselineCountRange": [
+          0,
+          0
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 25,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l0-assisted",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l0-delayed",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l1-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l1-delayed",
+          "outcome": "unknown",
+          "criticalError": true,
+          "reasons": [
+            "reference-incomplete"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l2-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l2-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "mode-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l3-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l3-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "configuration-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l4-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l4-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l5-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l5-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l6-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l7-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 0,
+            "negative": 1,
+            "unknown": 3,
+            "range": [
+              0,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 1,
+            "negative": 1,
+            "unknown": 2,
+            "range": [
+              0.25,
+              0.75
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 2,
+            "negative": 0,
+            "unknown": 2,
+            "range": [
+              0.5,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 2,
+            "unknown": 2,
+            "range": [
+              0,
+              0.5
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 8,
+        "counts": {
+          "pass-pass": 2,
+          "pass-fail": 0,
+          "pass-unknown": 5,
+          "fail-pass": 0,
+          "fail-fail": 1,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 0,
+        "knownLoss": 0,
+        "completePairs": 3,
+        "followupMinusBaselineCountRange": [
+          -5,
+          0
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 27,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l0-assisted",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l0-delayed",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l1-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l1-delayed",
+          "outcome": "unknown",
+          "criticalError": true,
+          "reasons": [
+            "reference-incomplete"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l2-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l2-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "mode-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l3-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l3-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "configuration-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l4-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l4-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l5-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l5-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "prior-item-exposure"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l6-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l7-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 0,
+            "negative": 1,
+            "unknown": 3,
+            "range": [
+              0,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 1,
+            "negative": 1,
+            "unknown": 2,
+            "range": [
+              0.25,
+              0.75
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 1,
+            "negative": 0,
+            "unknown": 3,
+            "range": [
+              0.25,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 1,
+            "unknown": 3,
+            "range": [
+              0,
+              0.75
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 8,
+        "counts": {
+          "pass-pass": 1,
+          "pass-fail": 0,
+          "pass-unknown": 6,
+          "fail-pass": 0,
+          "fail-fail": 1,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 0,
+        "knownLoss": 0,
+        "completePairs": 2,
+        "followupMinusBaselineCountRange": [
+          -6,
+          0
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 28,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l0-assisted",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l0-delayed",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l1-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l1-delayed",
+          "outcome": "unknown",
+          "criticalError": true,
+          "reasons": [
+            "reference-incomplete"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l2-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l2-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "mode-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l3-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l3-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "configuration-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l4-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l4-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l5-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l5-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "prior-item-exposure"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l6-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l6-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l7-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 0,
+            "negative": 1,
+            "unknown": 3,
+            "range": [
+              0,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 1,
+            "negative": 1,
+            "unknown": 2,
+            "range": [
+              0.25,
+              0.75
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 2,
+            "negative": 0,
+            "unknown": 2,
+            "range": [
+              0.5,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 2,
+            "unknown": 2,
+            "range": [
+              0,
+              0.5
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 8,
+        "counts": {
+          "pass-pass": 2,
+          "pass-fail": 0,
+          "pass-unknown": 5,
+          "fail-pass": 0,
+          "fail-fail": 1,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 0,
+        "knownLoss": 0,
+        "completePairs": 3,
+        "followupMinusBaselineCountRange": [
+          -5,
+          0
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 29,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l0-assisted",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "revision-l0-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l1-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l1-delayed",
+          "outcome": "unknown",
+          "criticalError": true,
+          "reasons": [
+            "reference-incomplete"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l2-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l2-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "mode-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l3-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l3-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "configuration-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l4-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l4-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l5-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l5-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "prior-item-exposure"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l6-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l6-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l7-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": false,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 1,
+            "negative": 0,
+            "unknown": 3,
+            "range": [
+              0.25,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 1,
+            "negative": 1,
+            "unknown": 2,
+            "range": [
+              0.25,
+              0.75
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 2,
+            "negative": 0,
+            "unknown": 2,
+            "range": [
+              0.5,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 2,
+            "unknown": 2,
+            "range": [
+              0,
+              0.5
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 0,
+          "pending": 4,
+          "competence": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          },
+          "criticalErrors": {
+            "n": 0,
+            "positive": 0,
+            "negative": 0,
+            "unknown": 0,
+            "range": null
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 8,
+        "counts": {
+          "pass-pass": 2,
+          "pass-fail": 0,
+          "pass-unknown": 5,
+          "fail-pass": 1,
+          "fail-fail": 0,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 1,
+        "knownLoss": 0,
+        "completePairs": 3,
+        "followupMinusBaselineCountRange": [
+          -4,
+          1
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 35,
+      "rows": [
+        {
+          "appointment": "l0-baseline",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l0-baseline",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-assisted",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l0-assisted",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-delayed",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "revision-l0-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l0-recovery",
+          "learner": "l0",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l0-recovery",
+          "outcome": "fail",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-baseline",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l1-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-assisted",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l1-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-delayed",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l1-delayed",
+          "outcome": "unknown",
+          "criticalError": true,
+          "reasons": [
+            "reference-incomplete"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l1-recovery",
+          "learner": "l1",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l1-recovery",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-baseline",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l2-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-assisted",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l2-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-delayed",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l2-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "mode-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l2-recovery",
+          "learner": "l2",
+          "assignment": "ordinary",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l2-recovery",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-baseline",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l3-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-assisted",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l3-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-delayed",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l3-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "configuration-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l3-recovery",
+          "learner": "l3",
+          "assignment": "ordinary",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l3-recovery",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-baseline",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l4-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-assisted",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l4-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-delayed",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l4-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l4-recovery",
+          "learner": "l4",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l4-recovery",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "reference-or-rubric-mismatch"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-baseline",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l5-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-assisted",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l5-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-delayed",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l5-delayed",
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "prior-item-exposure"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l5-recovery",
+          "learner": "l5",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l5-recovery",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-baseline",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l6-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-assisted",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l6-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-delayed",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "delayed",
+          "mature": true,
+          "record": "obs-l6-delayed",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l6-recovery",
+          "learner": "l6",
+          "assignment": "structured",
+          "experience": "prior",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l6-recovery",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-baseline",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "baseline",
+          "mature": true,
+          "record": "obs-l7-baseline",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-assisted",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "assisted",
+          "mature": true,
+          "record": "obs-l7-assisted",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-delayed",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "delayed",
+          "mature": true,
+          "record": null,
+          "outcome": "unknown",
+          "criticalError": null,
+          "reasons": [
+            "no-record"
+          ],
+          "credentialGranted": false
+        },
+        {
+          "appointment": "l7-recovery",
+          "learner": "l7",
+          "assignment": "structured",
+          "experience": "new",
+          "phase": "recovery",
+          "mature": true,
+          "record": "obs-l7-recovery",
+          "outcome": "pass",
+          "criticalError": false,
+          "reasons": [],
+          "credentialGranted": false
+        }
+      ],
+      "groups": [
+        {
+          "assignment": "ordinary",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 1,
+            "negative": 0,
+            "unknown": 3,
+            "range": [
+              0.25,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 1,
+            "negative": 1,
+            "unknown": 2,
+            "range": [
+              0.25,
+              0.75
+            ]
+          }
+        },
+        {
+          "assignment": "ordinary",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 1,
+            "unknown": 0,
+            "range": [
+              0.75,
+              0.75
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "baseline",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "assisted",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 4,
+            "negative": 0,
+            "unknown": 0,
+            "range": [
+              1,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4,
+            "unknown": 0,
+            "range": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "delayed",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 2,
+            "negative": 0,
+            "unknown": 2,
+            "range": [
+              0.5,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 2,
+            "unknown": 2,
+            "range": [
+              0,
+              0.5
+            ]
+          }
+        },
+        {
+          "assignment": "structured",
+          "phase": "recovery",
+          "eligible": 4,
+          "mature": 4,
+          "pending": 0,
+          "competence": {
+            "n": 4,
+            "positive": 3,
+            "negative": 0,
+            "unknown": 1,
+            "range": [
+              0.75,
+              1
+            ]
+          },
+          "criticalErrors": {
+            "n": 4,
+            "positive": 0,
+            "negative": 3,
+            "unknown": 1,
+            "range": [
+              0,
+              0.25
+            ]
+          }
+        }
+      ],
+      "pairedTransfer": {
+        "n": 8,
+        "counts": {
+          "pass-pass": 2,
+          "pass-fail": 0,
+          "pass-unknown": 5,
+          "fail-pass": 1,
+          "fail-fail": 0,
+          "fail-unknown": 0,
+          "unknown-pass": 0,
+          "unknown-fail": 0,
+          "unknown-unknown": 0
+        },
+        "knownGain": 1,
+        "knownLoss": 0,
+        "completePairs": 3,
+        "followupMinusBaselineCountRange": [
+          -4,
+          1
+        ],
+        "clinicalAuthorization": false
+      },
+      "credentialGranted": false,
+      "clinicalAuthorization": false
+    }
+  ],
+  "capacity": [
+    {
+      "policy": "ordinary",
+      "context": "fictional-base",
+      "cutoff": 15,
+      "eligible": 208,
+      "mature": 169,
+      "pendingOutcome": 39,
+      "completed": 80,
+      "timely": 29,
+      "timelyFraction": 0.17159763313609466,
+      "queue": 128,
+      "queueArea": 1088,
+      "protectedDemandUnmet": 0,
+      "practiceSlots": 0,
+      "facultySlotsAvailable": 32,
+      "baseSlots": 256,
+      "assistantExtraUsed": 0,
+      "qualifiedAtEnd": 3,
+      "meanSkill": 4.5,
+      "outageCompletion": 15,
+      "outagePeriods": 3,
+      "actualCompetence": null,
+      "actualPatientOutcome": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "policy": "routine-assistance",
+      "context": "fictional-base",
+      "cutoff": 15,
+      "eligible": 208,
+      "mature": 169,
+      "pendingOutcome": 39,
+      "completed": 197,
+      "timely": 169,
+      "timelyFraction": 1,
+      "queue": 11,
+      "queueArea": 164,
+      "protectedDemandUnmet": 0,
+      "practiceSlots": 0,
+      "facultySlotsAvailable": 32,
+      "baseSlots": 256,
+      "assistantExtraUsed": 64,
+      "qualifiedAtEnd": 0,
+      "meanSkill": 0,
+      "outageCompletion": 0,
+      "outagePeriods": 3,
+      "actualCompetence": null,
+      "actualPatientOutcome": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "policy": "protected-practice",
+      "context": "fictional-base",
+      "cutoff": 15,
+      "eligible": 208,
+      "mature": 169,
+      "pendingOutcome": 39,
+      "completed": 198,
+      "timely": 169,
+      "timelyFraction": 1,
+      "queue": 10,
+      "queueArea": 126,
+      "protectedDemandUnmet": 0,
+      "practiceSlots": 32,
+      "facultySlotsAvailable": 32,
+      "baseSlots": 256,
+      "assistantExtraUsed": 67,
+      "qualifiedAtEnd": 3,
+      "meanSkill": 5.375,
+      "outageCompletion": 10,
+      "outagePeriods": 3,
+      "actualCompetence": null,
+      "actualPatientOutcome": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "policy": "faculty-investment",
+      "context": "fictional-base",
+      "cutoff": 15,
+      "eligible": 208,
+      "mature": 169,
+      "pendingOutcome": 39,
+      "completed": 84,
+      "timely": 18,
+      "timelyFraction": 0.10650887573964497,
+      "queue": 124,
+      "queueArea": 1125,
+      "protectedDemandUnmet": 0,
+      "practiceSlots": 32,
+      "facultySlotsAvailable": 64,
+      "baseSlots": 256,
+      "assistantExtraUsed": 0,
+      "qualifiedAtEnd": 4,
+      "meanSkill": 7.375,
+      "outageCompletion": 15,
+      "outagePeriods": 3,
+      "actualCompetence": null,
+      "actualPatientOutcome": null,
+      "clinicalAuthorization": false
+    }
+  ],
+  "grid": {
+    "contexts": 256,
+    "runs": 1024,
+    "protectedVersusRoutine": {
+      "timely": {
+        "better": 38,
+        "equal": 176,
+        "worse": 42
+      },
+      "qualified": {
+        "better": 146,
+        "equal": 110,
+        "worse": 0
+      },
+      "outageCompletion": {
+        "better": 128,
+        "equal": 26,
+        "worse": 102
+      },
+      "timelyLossWithQualifiedGain": 18
+    },
+    "facultyVersusProtected": {
+      "timely": {
+        "better": 4,
+        "equal": 46,
+        "worse": 206
+      },
+      "qualified": {
+        "better": 74,
+        "equal": 153,
+        "worse": 29
+      },
+      "outageCompletion": {
+        "better": 106,
+        "equal": 78,
+        "worse": 72
+      }
+    },
+    "actualPatientOutcome": null,
+    "clinicalAuthorization": false
+  }
+}
