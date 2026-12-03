@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-12-04",
+  "method": "targeted source inspection; independent appraisal pending",
+  "claims": [
+    {
+      "id": "C268",
+      "type": "observation",
+      "text": "Seven AKI prediction models developed using 2003 VA hospital admissions were evaluated across nine subsequent years. Discrimination was maintained, while calibration declined with increasing risk overprediction.",
+      "sources": [
+        "E570"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "setting": "US Veterans Affairs hospital admissions",
+      "comparator": "Seven regression and ML methods across time",
+      "outcome": "Discrimination and calibration",
+      "design": "retrospective longitudinal validation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract; predictive performance not clinical effect."
+    },
+    {
+      "id": "C269",
+      "type": "observation",
+      "text": "The authors evaluated an adaptive sliding-window calibration-drift detection method in simulated data and clinical case studies; the method identified drift and returned data windows intended to inform updating.",
+      "sources": [
+        "E571"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "setting": "Simulation and clinical case studies",
+      "comparator": "Adaptive monitoring method",
+      "outcome": "Detection and returned update data window",
+      "design": "methodological evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No numerical effect extracted; no prospective patient outcome or automatic update authorization."
+    },
+    {
+      "id": "C270",
+      "type": "observation",
+      "text": "Among 26,864 prospectively evaluated encounters, AUROC was 0.767 (95% CI 0.737–0.801) and Brier score 0.189 (0.186–0.191), versus retrospective AUROC 0.778 (0.744–0.815) and Brier 0.163 (0.161–0.165). The authors attributed the gap primarily to infrastructure rather than temporal shift.",
+      "sources": [
+        "E572"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; PMLR HTML abstract",
+      "setting": "Healthcare-associated infection risk prediction, retrospective 2019–2020 and prospective July 2020–June 2021",
+      "comparator": "Retrospective versus prospective pipeline/period",
+      "outcome": "AUROC and Brier score",
+      "design": "prospective validation with retrospective comparisons",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not randomized; decomposition relies on study design and assumptions; no clinical outcome."
+    },
+    {
+      "id": "C271",
+      "type": "observation",
+      "text": "In 3,035 unique adult ED visits with blood cultures, mean monthly AUROC, AUPRC and Brier scores were 0.78, 0.41 and 0.10. No metric points outside the reported statistical control ranges were detected over the year.",
+      "sources": [
+        "E573"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; PubMed Findings and figure captions",
+      "setting": "Amsterdam UMC; October 2021–September 2022",
+      "comparator": "Monthly monitored model performance",
+      "outcome": "Discrimination, precision-recall and Brier score",
+      "design": "real-time longitudinal observational evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No detected signal does not rule out clinically important drift, subgroup harm or future deterioration."
+    },
+    {
+      "id": "C272",
+      "type": "observation",
+      "text": "A systematic review included 15 of 4,457 identified publications; calibration deterioration was reported in 11 and discrimination deterioration in three. The authors found mitigation more consistently preserved calibration than discrimination.",
+      "sources": [
+        "E574"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "setting": "Clinical ML temporal-shift studies",
+      "comparator": "Various mitigation methods",
+      "outcome": "Reported calibration and discrimination change",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Counts of studies, not patient risks or pooled intervention effects; overlap with primary studies unresolved."
+    },
+    {
+      "id": "C273",
+      "type": "observation",
+      "text": "In a retrospective CXR-14 model audit, pneumothorax AUROC was 0.87 overall, 0.94 for the chest-drain subgroup and 0.77 without drains; 80% of test pneumothoraces had a drain.",
+      "sources": [
+        "E575"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; PMC Results section 4.2",
+      "setting": "CXR-14 test dataset; one pretrained model",
+      "comparator": "Image subgroups with versus without chest drains",
+      "outcome": "AUROC by clinically meaningful subgroup",
+      "design": "retrospective error audit",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Dataset/model specific; not clinical deployment or incidence; no subgroup CI extracted."
+    },
+    {
+      "id": "C274",
+      "type": "observation",
+      "text": "A prognostic study used records from general internal medicine wards of seven Toronto hospitals between January 2010 and August 2020 to evaluate label-agnostic shift detection and transfer or continual learning for mortality prediction.",
+      "sources": [
+        "E576"
+      ],
+      "locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "setting": "Seven Toronto hospitals, historical EHR records",
+      "comparator": "Monitoring and adaptation strategies",
+      "outcome": "Predictive performance and shift detection",
+      "design": "retrospective prognostic study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary indexed record only; no numerical performance claim extracted; not prospective outcome evidence."
+    }
+  ]
+}

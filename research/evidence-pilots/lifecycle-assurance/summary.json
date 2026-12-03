@@ -1,0 +1,55 @@
+{
+  "contexts": 5000000,
+  "evaluations": 20000000,
+  "checks": 120000000,
+  "stats": {
+    "retain": {
+      "rows": 5000000,
+      "lowerLoss": 0,
+      "higherLoss": 0,
+      "tied": 5000000,
+      "groupWorse": 0,
+      "overallBetterGroupWorse": 0,
+      "meanLoss": 0.18976000000062657,
+      "meanExposure": 0,
+      "meanForegone": 0.035772784000108034,
+      "meanGroupExcess": 0
+    },
+    "immediate": {
+      "rows": 5000000,
+      "lowerLoss": 2873600,
+      "higherLoss": 1799680,
+      "tied": 326720,
+      "groupWorse": 2608000,
+      "overallBetterGroupWorse": 761600,
+      "meanLoss": 0.16757729280019062,
+      "meanExposure": 1,
+      "meanForegone": 0,
+      "meanGroupExcess": 0.09066320000129621
+    },
+    "aggregate-gate": {
+      "rows": 5000000,
+      "lowerLoss": 2873600,
+      "higherLoss": 1799680,
+      "tied": 326720,
+      "groupWorse": 2608000,
+      "overallBetterGroupWorse": 761600,
+      "meanLoss": 0.17115939601656735,
+      "meanExposure": 0.5839414416095334,
+      "meanForegone": 0.012415839006795583,
+      "meanGroupExcess": 0.042610516564046
+    },
+    "subgroup-gate": {
+      "rows": 5000000,
+      "lowerLoss": 2719852,
+      "higherLoss": 1419628,
+      "tied": 860520,
+      "groupWorse": 2065020,
+      "overallBetterGroupWorse": 607852,
+      "meanLoss": 0.17431803568504575,
+      "meanExposure": 0.3982704519904471,
+      "meanForegone": 0.017165983338542534,
+      "meanGroupExcess": 0.02112972446996084
+    }
+  }
+}

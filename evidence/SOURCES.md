@@ -2913,11 +2913,46 @@ Wesołowski J, Wieczorkowski R, Wójciak W. Recursive Neyman algorithm for optim
 Statistics Canada official HTML primary abstract and recommended citation inspected 2026-12-04. Box-constrained optimum stratified allocation methodology. Full article and independent appraisal pending; the project cost-constrained integer dynamic program is independently derived and is not RNABOX.
 
 ## E570
+Davis SE, Lasko TA, Chen G, Siew ED, Matheny ME. Calibration drift in regression and machine learning models for acute kidney injury. J Am Med Inform Assoc. 2017;24:1052–1061. https://doi.org/10.1093/jamia/ocx030 ; https://pubmed.ncbi.nlm.nih.gov/28379439/
+
+Primary indexed abstract and DOI landing-page metadata checked 2026-12-04; direct PubMed browser challenge. Retrospective longitudinal prediction, not clinical outcomes.
+
+## E571
+Davis SE, Greevy RA Jr, Lasko TA, Walsh CG, Matheny ME. Detection of calibration drift in clinical prediction models to inform model updating. J Biomed Inform. 2020;112:103611. https://doi.org/10.1016/j.jbi.2020.103611 ; https://pubmed.ncbi.nlm.nih.gov/33157313/
+
+Primary PubMed record and publisher abstract checked 2026-12-04. Simulation and case studies of drift detection; not a patient-outcome comparison.
+
+## E572
+Otles E, Oh J, Li B et al. Mind the Performance Gap: Examining Dataset Shift During Prospective Validation. Proceedings of Machine Learning Research. 2021;149:506–534. https://proceedings.mlr.press/v149/otles21a.html
+
+Primary proceedings HTML abstract opened 2026-12-04. Retrospective and prospective periods, different pipelines; model performance, not clinical benefit.
+
+## E573
+Schinkel M, Boerman AW, Paranjape K, Wiersinga WJ, Nanayakkara PWB. Detecting changes in the performance of a clinical machine learning tool over time. EBioMedicine. 2023;97:104823. https://doi.org/10.1016/j.ebiom.2023.104823 ; https://pubmed.ncbi.nlm.nih.gov/37793210/
+
+Primary PubMed abstract and figure captions opened 2026-12-04. One-year real-time observational evaluation; no detected out-of-control metric points, not proof of no shift or clinical safety.
+
+## E574
+Guo LL, Pfohl SR, Fries J et al. Systematic Review of Approaches to Preserve Machine Learning Performance in the Presence of Temporal Dataset Shift in Clinical Medicine. Appl Clin Inform. 2021;12:808–815. https://doi.org/10.1055/s-0041-1735184 ; https://pubmed.ncbi.nlm.nih.gov/34470057/
+
+Primary PubMed abstract opened 2026-12-04. Fifteen included papers, heterogeneous prediction models, no pooled clinical outcome effect. Related-study overlap requires checking.
+
+## E575
+Oakden-Rayner L, Dunnmon J, Carneiro G, Ré C. Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging. Proc ACM Conf Health Inference Learn. 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7665161/ ; https://pubmed.ncbi.nlm.nih.gov/33196064/
+
+Primary PMC Results section 4.2 opened 2026-12-04. Retrospective subgroup audit of image classifiers; no clinical deployment outcome.
+
+## E576
+Subasri V et al. Detecting and Remediating Harmful Data Shifts for the Responsible Deployment of Clinical AI Models. JAMA Netw Open. 2025;8:e2513685. https://doi.org/10.1001/jamanetworkopen.2025.13685 ; https://pubmed.ncbi.nlm.nih.gov/40465297/
+
+Indexed primary publisher and PubMed abstract/metadata checked 2026-12-04; direct publisher and PubMed retrieval unavailable. Seven hospitals, historical records; no prospective patient-outcome claim.
+
+## E577
 World Health Organization. Workload indicators of staffing need: user's manual, second edition. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240070066
 
 WHO official publication landing and WISN tool description checked 2026-12-04; workload-based staffing methodology. Full manual not appraised.
 
-## E571
+## E578
 Bertsimas D, Sim M. The Price of Robustness. Operations Research. 2004;52(1):35–53. https://doi.org/10.1287/opre.1030.0065
 
 INFORMS indexed primary bibliographic record and abstract checked 2026-12-04. Robust optimization methodology, no clinical AI effect evidence. Project model is separate finite enumeration.
