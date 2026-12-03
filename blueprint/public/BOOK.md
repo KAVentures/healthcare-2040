@@ -460,6 +460,10 @@ A proposed future service should make it clear which healthcare team is responsi
 
 Patients should have accessible ways to raise concerns and ask for human review, regardless of whether a computer identifies a problem. In one study, patient interviews identified additional serious preventable events not documented in hospital records.[^hc-e562] A different randomized patient-feedback programme did not establish an overall safety improvement.[^hc-e565] The proposed system therefore measures whether concerns are independently assessed and appropriate care and improvements actually follow, not just how many reports are collected. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
 
+## Healthcare technology should improve without losing reliability
+
+A proposed healthcare service should check changes before and after releasing new technology and retain an accessible human alternative. One study found that differences in the data pipeline contributed to a gap between earlier and prospective model performance; another found stable monitored performance over a year.[^hc-e572][^hc-e573] These are not guarantees about individual care. Patients should be able to raise concerns and obtain appropriate follow-up when technology changes. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -627,3 +631,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e562]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E562](../../evidence/SOURCES.md#e562).
 
 [^hc-e565]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E565](../../evidence/SOURCES.md#e565).
+
+[^hc-e572]: Otles E, Oh J, Li B et al. Mind the Performance Gap: Examining Dataset Shift During Prospective Validation. Proceedings of Machine Learning Research. 2021;149:506–534. https://proceedings.mlr.press/v149/otles21a.html [Source record E572](../../evidence/SOURCES.md#e572).
+
+[^hc-e573]: Schinkel M, Boerman AW, Paranjape K, Wiersinga WJ, Nanayakkara PWB. Detecting changes in the performance of a clinical machine learning tool over time. EBioMedicine. 2023;97:104823. https://doi.org/10.1016/j.ebiom.2023.104823 ; https://pubmed.ncbi.nlm.nih.gov/37793210/ [Source record E573](../../evidence/SOURCES.md#e573).

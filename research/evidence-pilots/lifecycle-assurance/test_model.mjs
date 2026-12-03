@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluateValidated as evaluate,levels,policies,summarize} from './model.mjs';
+const x={weight:.1,baseError:.05,drift:.1,extra:.1,repair:.9,regression:.3,screen:.75,delay:.25,detect:.75,restore:.75};
+test('retain incurs no candidate exposure',()=>{const v=evaluate(x,policies[0]);assert.equal(v.exposure,0);assert.ok(Math.abs(v.loss-v.oldLoss)<1e-10);});
+test('immediate fully exposes',()=>assert.equal(evaluate(x,policies[1]).exposure,1));
+test('perfect group gate blocks known group regression',()=>assert.equal(evaluate({...x,screen:1},policies[3]).exposure,0));
+test('mixture identity',()=>{for(const p of policies){const v=evaluate(x,p);assert.ok(Math.abs(v.loss-v.oldLoss-v.exposure*v.overall)<1e-10);}});
+test('reject invalid probabilities',()=>assert.throws(()=>evaluate({...x,weight:1.1},policies[1])));
+test('small grid',()=>{const l=Object.fromEntries(Object.entries(levels).map(([k,v])=>[k,[v[0]]]));const s=summarize({...l,delay:[0,1],restore:[0,1]},policies);assert.equal(s.contexts,4);assert.equal(s.evaluations,16);assert.equal(s.checks,96);});
+test('saved grid dimensions',async()=>{const fs=await import('node:fs/promises');const s=JSON.parse(await fs.readFile(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(s.contexts,5000000);assert.equal(s.evaluations,20000000);assert.equal(s.checks,120000000);});

@@ -648,6 +648,10 @@ A proposed system-level gate evaluates information, accepted task ownership and 
 
 A proposed safety infrastructure should combine accessible patient and staff reporting, authorized record review, independent reference sampling and verified response. A comparative review found limited overlap between trigger-tool detections and voluntary incident reporting; its directional overlap is not absolute sensitivity.[^hc-e564] A randomized patient-feedback programme did not establish improved measured safety outcomes.[^hc-e565] Budget separately for independent verification, immediate response and evaluated prevention. A more sophisticated detection model is not sufficient without an observable all-opportunity denominator and a causal comparison of patient outcomes. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
 
+## Treat clinical AI as a versioned service, not a one-time procurement
+
+A proposed lifecycle gate verifies actual data pipelines, clinically material errors, subgroup outcomes, receiving capacity and compatible restoration. One prospective infection-risk validation attributed its observed performance gap primarily to infrastructure shift.[^hc-e572] Another real-time evaluation found no monitored out-of-control performance points over a year.[^hc-e573] Retaining a version, repairing a pipeline, recalibrating, or changing the model should be distinct options. Compare independent outcomes and burden rather than rewarding release frequency. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1093,3 +1097,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e564]: Hibbert PD, Molloy CJ, Schultz TJ, Carson-Stevens A, Braithwaite J. Comparing rates of adverse events detected in incident reporting and the Global Trigger Tool: a systematic review. Int J Qual Health Care. 2023;35:mzad056. https://doi.org/10.1093/intqhc/mzad056 ; https://pubmed.ncbi.nlm.nih.gov/37440353/ [Source record E564](../../evidence/SOURCES.md#e564).
 
 [^hc-e565]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E565](../../evidence/SOURCES.md#e565).
+
+[^hc-e572]: Otles E, Oh J, Li B et al. Mind the Performance Gap: Examining Dataset Shift During Prospective Validation. Proceedings of Machine Learning Research. 2021;149:506–534. https://proceedings.mlr.press/v149/otles21a.html [Source record E572](../../evidence/SOURCES.md#e572).
+
+[^hc-e573]: Schinkel M, Boerman AW, Paranjape K, Wiersinga WJ, Nanayakkara PWB. Detecting changes in the performance of a clinical machine learning tool over time. EBioMedicine. 2023;97:104823. https://doi.org/10.1016/j.ebiom.2023.104823 ; https://pubmed.ncbi.nlm.nih.gov/37793210/ [Source record E573](../../evidence/SOURCES.md#e573).

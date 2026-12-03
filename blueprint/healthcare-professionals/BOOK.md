@@ -511,6 +511,10 @@ An LLM note study reported higher automated scores but lower clinician-rated use
 
 Patient interviews and chart reviews identified different adverse events in a comparative study.[^hc-e562] A narrow 2026 LLM-plus-rule EMS chart evaluation reported high task-specific accuracy, but it does not establish prospective clinical benefit or general safety.[^hc-e568] Treat model output as a source-linked candidate, preserve uncertainty, protected reporting and clinical escalation, and distinguish verified event, actual harm, response and prevention. Do not close concerns because a model classifies them negatively. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
 
+## Recognize version and subgroup changes
+
+A longitudinal AKI prediction study reported deteriorating calibration despite maintained discrimination.[^hc-e570] A retrospective imaging audit found substantially different pneumothorax performance in subgroups with and without chest drains.[^hc-e575] These are task-specific results, not estimates of current AI systems. The proposed practice design preserves prediction-time source context, exact model and workflow versions, independently verified outcomes, and accessible fallback. Report possible material errors through approved clinical pathways even when aggregate metrics remain favorable. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -728,3 +732,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e562]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E562](../../evidence/SOURCES.md#e562).
 
 [^hc-e568]: Trujillo D, Wang D, Bahr N, Yi-Jin Hsieh T, Cho B, Meckler G et al. A medically grounded LLM agent–based tool to detect patient safety events in medical records. PLOS Digit Health. 2026;5:e0001174. https://doi.org/10.1371/journal.pdig.0001174 ; https://pubmed.ncbi.nlm.nih.gov/42752617/ [Source record E568](../../evidence/SOURCES.md#e568).
+
+[^hc-e570]: Davis SE, Lasko TA, Chen G, Siew ED, Matheny ME. Calibration drift in regression and machine learning models for acute kidney injury. J Am Med Inform Assoc. 2017;24:1052–1061. https://doi.org/10.1093/jamia/ocx030 ; https://pubmed.ncbi.nlm.nih.gov/28379439/ [Source record E570](../../evidence/SOURCES.md#e570).
+
+[^hc-e575]: Oakden-Rayner L, Dunnmon J, Carneiro G, Ré C. Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging. Proc ACM Conf Health Inference Learn. 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7665161/ ; https://pubmed.ncbi.nlm.nih.gov/33196064/ [Source record E575](../../evidence/SOURCES.md#e575).
