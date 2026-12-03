@@ -30,6 +30,10 @@ The synthetic panel audit separates frozen and fresh panels, answer coverage, kn
 
 The analyzed 2025 arms reconcile to 105,915 from 105,934 randomized. The raw reading-count reduction is 44.16%; the participant-normalized reduction is 44.34%. These are distinct calculations; neither gives actual time or cash saved. The detection rate difference is about 1.417 per 1,000 screened; the recall difference is about 1.502 per 1,000. The later published interval-cancer rate ratio and interval are reported separately, not recalculated as if the rounded rates were raw counts.
 
+## Verification
+
+The exact committed model and adapted regression bodies were executed in isolated JavaScript with module imports removed, committed JSON values injected, and an equivalent small assertion adapter. 76,082 assertions passed over 4,050 score configurations, 3,276 binary-cohort configurations, 3,310 paired-marginal configurations, and 18 signature fields, including negative inputs and equality with the derived record. Native filesystem CLI, study replication and CI were not executed here. The counts measure structural arithmetic checks, not independent empirical observations.
+
 ## References
 
 [Source extraction E001](E001.md), [MASAI](MASAI.md), [dictionary](DICTIONARY.md), [protocol](PROTOCOL.md). The mathematical identities are derived; no new empirical model-performance claim.
