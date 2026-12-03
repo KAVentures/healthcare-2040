@@ -90,8 +90,9 @@ export function replay(plan,events,cutoff){
  const rows=[...state.values()].filter(x=>x.opened<=cutoff).map(x=>{
   const current=x.deliveries.filter(z=>z.revision===x.current),outstanding=x.deliveries.filter(z=>z.requiresCorrection&&!z.corrected).length;
   const understood=current.some(z=>z.comprehension?.result==="yes"&&z.comprehension.at<=x.due&&z.requests.every(q=>q.clarified&&q.clarified.at<=x.due));
-  const negative=current.length>0&&current.every(z=>z.comprehension?.result==="no");
-  return {id:x.id,language:x.language,format:x.format,revision:x.current,mature:x.due<=cutoff,received:current.length>0,understood:understood&&!outstanding?"yes":negative&&!outstanding?"no":"unknown",outstanding,deliveries:x.deliveries,clinicalAuthorization:false};
+  const negative=current.length>0&&current.every(z=>z.comprehension?.result==="no"&&z.comprehension.at<=x.due);
+  const lateCorrection=x.deliveries.some(z=>z.requiresCorrection&&z.corrected&&z.corrected.at>x.due);
+  return {id:x.id,language:x.language,format:x.format,revision:x.current,mature:x.due<=cutoff,received:current.length>0,understood:understood&&!outstanding&&!lateCorrection&&!negative?"yes":negative&&!outstanding&&!lateCorrection?"no":"unknown",outstanding,lateCorrection,deliveries:x.deliveries,clinicalAuthorization:false};
  });
  const groups=[...new Set(rows.map(x=>x.language))].sort().map(language=>{
   const all=rows.filter(x=>x.language===language),m=all.filter(x=>x.mature);
