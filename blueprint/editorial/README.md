@@ -47,3 +47,7 @@ The [audience review toolkit](audience-review/README.md) adds an original matche
 ## Issue-linked planning
 
 The [roadmap issue deliverable register](issue-tracker/ISSUE_DELIVERABLES.md) traces the current 25 substantive workstreams to draft artifacts, next actions and independent review dependencies. It is an editorial snapshot, not an automatic issue closure mechanism.
+
+## Candidate snapshot and reviewer handoff
+
+The [version-pinned reviewer preparation](../../evidence/audit/review-freeze/README.md) freezes the three manuscripts, selected evidence extracts and claim assignments at a historical Git revision. The [review plan](../../evidence/audit/review-freeze/REVIEW_PLAN.md) provides proposed scopes and questions, and the drift tools identify later changes requiring human review. No invitations have been sent or reviews completed.
