@@ -29,7 +29,7 @@ Additional queries targeted the same trial denominators and earlier reports. Exa
 | E467 | MASAI 2023 early safety report | Indexed primary PubMed |
 | E468 | MASAI 2025 screening performance report | Indexed primary PubMed/publisher |
 
-The E001 earlier preprint and news/editorial are not treated as replications. The E002 earlier preprint is not used for final estimates. The three MASAI reports share a trial population; the early report is a subset, later reports analyze the same randomized cohort. An article correction associated with the 2025 report (indexed PMID 39904652 links a correction DOI 10.1016/j.landig.2025.02.005) requires separate verification of the corrected publication before publication-grade appraisal; no correction content inferred.
+The E001 earlier preprint and news/editorial are not treated as replications. The E002 earlier preprint is not used for final estimates. The three MASAI reports share a trial population; the early report is a subset, later reports analyze the same randomized cohort. Correction to this search record, 3 December 2026: the previously associated DOI 10.1016/j.landig.2025.02.005 identifies an unrelated article (PMID 40015760), not a verified correction of the 2025 MASAI report. The incorrect association has been withdrawn; actual correction status remains unresolved. [^unrelated-doi]
 
 ## Reviewer queue
 
@@ -44,5 +44,7 @@ Acquire complete final publications, supplements, study protocols, data access c
 [^e026]: Gommers et al. Lancet (2026). https://doi.org/10.1016/S0140-6736(25)02464-X [E026](../../../evidence/SOURCES.md#e026).
 [^e467]: MASAI early safety analysis. https://doi.org/10.1016/S1470-2045(23)00298-X [E467](../../../evidence/SOURCES.md#e467).
 [^e468]: MASAI screening performance analysis. https://doi.org/10.1016/S2589-7500(24)00267-X [E468](../../../evidence/SOURCES.md#e468).
+
+[^unrelated-doi]: PubMed. Accelerating action for gender equality in health. https://pubmed.ncbi.nlm.nih.gov/40015760/ ; DOI 10.1016/j.landig.2025.02.005. Identity check only; not MASAI evidence.
 
 Source decisions above refer to these records respectively. [^e001][^e214][^e215][^e002][^e026][^e467][^e468]
