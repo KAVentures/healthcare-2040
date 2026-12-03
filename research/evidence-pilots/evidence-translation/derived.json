@@ -1,0 +1,1784 @@
+{
+  "ledger": [
+    {
+      "synthetic": true,
+      "cutoff": 5,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e1",
+            "at": 0,
+            "recorded": 0
+          },
+          "appraisal": {
+            "id": "e2",
+            "judgment": "supports",
+            "reference": "ref-a-v1",
+            "at": 1,
+            "recorded": 1
+          },
+          "decision": {
+            "id": "e3",
+            "disposition": "adopt",
+            "at": 2,
+            "recorded": 2
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 1,
+          "currentOutcomes": 1,
+          "currentFavorable": 1,
+          "outstandingCorrections": 0,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": false,
+              "containment": null,
+              "correction": null
+            }
+          ],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": false,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": false,
+          "nomination": null,
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 1,
+      "timelyDispositions": 1,
+      "dispositionNotEstablished": 0,
+      "adoptions": 1,
+      "implementedSites": 1,
+      "outstandingCorrections": 0,
+      "rejected": 2,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 6,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v2",
+          "mature": true,
+          "nomination": null,
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 1,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": true,
+              "containment": null,
+              "correction": null
+            }
+          ],
+          "revisionHistory": [
+            {
+              "from": "v1",
+              "to": "v2",
+              "classification": "material",
+              "at": 6,
+              "recorded": 6
+            }
+          ],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": false,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": false,
+          "nomination": null,
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 1,
+      "timelyDispositions": 0,
+      "dispositionNotEstablished": 1,
+      "adoptions": 0,
+      "implementedSites": 0,
+      "outstandingCorrections": 1,
+      "rejected": 3,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e11",
+          "type": "revise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e12",
+          "type": "implement",
+          "accepted": false,
+          "reason": "stale-revision"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 9,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v2",
+          "mature": true,
+          "nomination": {
+            "id": "e13",
+            "at": 7,
+            "recorded": 7
+          },
+          "appraisal": {
+            "id": "e14",
+            "judgment": "supports",
+            "reference": "ref-a-v2",
+            "at": 8,
+            "recorded": 8
+          },
+          "decision": {
+            "id": "e15",
+            "disposition": "adopt",
+            "at": 9,
+            "recorded": 9
+          },
+          "decisionByDue": false,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 1,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": true,
+              "containment": null,
+              "correction": null
+            }
+          ],
+          "revisionHistory": [
+            {
+              "from": "v1",
+              "to": "v2",
+              "classification": "material",
+              "at": 6,
+              "recorded": 6
+            }
+          ],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": false,
+          "nomination": null,
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 2,
+      "timelyDispositions": 1,
+      "dispositionNotEstablished": 0,
+      "adoptions": 1,
+      "implementedSites": 0,
+      "outstandingCorrections": 1,
+      "rejected": 4,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e11",
+          "type": "revise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e12",
+          "type": "implement",
+          "accepted": false,
+          "reason": "stale-revision"
+        },
+        {
+          "id": "e13",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e14",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e15",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e16",
+          "type": "implement",
+          "accepted": false,
+          "reason": "outstanding-correction"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 11,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v2",
+          "mature": true,
+          "nomination": {
+            "id": "e13",
+            "at": 7,
+            "recorded": 7
+          },
+          "appraisal": {
+            "id": "e14",
+            "judgment": "supports",
+            "reference": "ref-a-v2",
+            "at": 8,
+            "recorded": 8
+          },
+          "decision": {
+            "id": "e15",
+            "disposition": "adopt",
+            "at": 9,
+            "recorded": 9
+          },
+          "decisionByDue": false,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": true,
+              "containment": {
+                "id": "e17",
+                "evidence": "containment",
+                "at": 10,
+                "recorded": 10
+              },
+              "correction": {
+                "id": "e18",
+                "evidence": "correction",
+                "at": 11,
+                "recorded": 11
+              }
+            }
+          ],
+          "revisionHistory": [
+            {
+              "from": "v1",
+              "to": "v2",
+              "classification": "material",
+              "at": 6,
+              "recorded": 6
+            }
+          ],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": false,
+          "nomination": null,
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 2,
+      "timelyDispositions": 1,
+      "dispositionNotEstablished": 0,
+      "adoptions": 1,
+      "implementedSites": 0,
+      "outstandingCorrections": 0,
+      "rejected": 4,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e11",
+          "type": "revise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e12",
+          "type": "implement",
+          "accepted": false,
+          "reason": "stale-revision"
+        },
+        {
+          "id": "e13",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e14",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e15",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e16",
+          "type": "implement",
+          "accepted": false,
+          "reason": "outstanding-correction"
+        },
+        {
+          "id": "e17",
+          "type": "contain",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e18",
+          "type": "correct",
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 12,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v2",
+          "mature": true,
+          "nomination": {
+            "id": "e13",
+            "at": 7,
+            "recorded": 7
+          },
+          "appraisal": {
+            "id": "e14",
+            "judgment": "supports",
+            "reference": "ref-a-v2",
+            "at": 8,
+            "recorded": 8
+          },
+          "decision": {
+            "id": "e15",
+            "disposition": "adopt",
+            "at": 9,
+            "recorded": 9
+          },
+          "decisionByDue": false,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 1,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": true,
+              "containment": {
+                "id": "e17",
+                "evidence": "containment",
+                "at": 10,
+                "recorded": 10
+              },
+              "correction": {
+                "id": "e18",
+                "evidence": "correction",
+                "at": 11,
+                "recorded": 11
+              }
+            },
+            {
+              "id": "e19",
+              "site": "site-1",
+              "revision": "v2",
+              "at": 12,
+              "recorded": 12,
+              "outcome": null,
+              "requiresCorrection": false,
+              "containment": null,
+              "correction": null
+            }
+          ],
+          "revisionHistory": [
+            {
+              "from": "v1",
+              "to": "v2",
+              "classification": "material",
+              "at": 6,
+              "recorded": 6
+            }
+          ],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e20",
+            "at": 12,
+            "recorded": 12
+          },
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 3,
+      "timelyDispositions": 1,
+      "dispositionNotEstablished": 1,
+      "adoptions": 1,
+      "implementedSites": 1,
+      "outstandingCorrections": 0,
+      "rejected": 4,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e11",
+          "type": "revise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e12",
+          "type": "implement",
+          "accepted": false,
+          "reason": "stale-revision"
+        },
+        {
+          "id": "e13",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e14",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e15",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e16",
+          "type": "implement",
+          "accepted": false,
+          "reason": "outstanding-correction"
+        },
+        {
+          "id": "e17",
+          "type": "contain",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e18",
+          "type": "correct",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e19",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e20",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 15,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v2",
+          "mature": true,
+          "nomination": {
+            "id": "e13",
+            "at": 7,
+            "recorded": 7
+          },
+          "appraisal": {
+            "id": "e14",
+            "judgment": "supports",
+            "reference": "ref-a-v2",
+            "at": 8,
+            "recorded": 8
+          },
+          "decision": {
+            "id": "e15",
+            "disposition": "adopt",
+            "at": 9,
+            "recorded": 9
+          },
+          "decisionByDue": false,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 1,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": true,
+              "containment": {
+                "id": "e17",
+                "evidence": "containment",
+                "at": 10,
+                "recorded": 10
+              },
+              "correction": {
+                "id": "e18",
+                "evidence": "correction",
+                "at": 11,
+                "recorded": 11
+              }
+            },
+            {
+              "id": "e19",
+              "site": "site-1",
+              "revision": "v2",
+              "at": 12,
+              "recorded": 12,
+              "outcome": null,
+              "requiresCorrection": false,
+              "containment": null,
+              "correction": null
+            }
+          ],
+          "revisionHistory": [
+            {
+              "from": "v1",
+              "to": "v2",
+              "classification": "material",
+              "at": 6,
+              "recorded": 6
+            }
+          ],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e20",
+            "at": 12,
+            "recorded": 12
+          },
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 3,
+      "timelyDispositions": 1,
+      "dispositionNotEstablished": 1,
+      "adoptions": 1,
+      "implementedSites": 1,
+      "outstandingCorrections": 0,
+      "rejected": 4,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e11",
+          "type": "revise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e12",
+          "type": "implement",
+          "accepted": false,
+          "reason": "stale-revision"
+        },
+        {
+          "id": "e13",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e14",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e15",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e16",
+          "type": "implement",
+          "accepted": false,
+          "reason": "outstanding-correction"
+        },
+        {
+          "id": "e17",
+          "type": "contain",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e18",
+          "type": "correct",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e19",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e20",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    },
+    {
+      "synthetic": true,
+      "cutoff": 16,
+      "rows": [
+        {
+          "id": "a",
+          "family": "family-a",
+          "revision": "v2",
+          "mature": true,
+          "nomination": {
+            "id": "e13",
+            "at": 7,
+            "recorded": 7
+          },
+          "appraisal": {
+            "id": "e14",
+            "judgment": "supports",
+            "reference": "ref-a-v2",
+            "at": 8,
+            "recorded": 8
+          },
+          "decision": {
+            "id": "e15",
+            "disposition": "adopt",
+            "at": 9,
+            "recorded": 9
+          },
+          "decisionByDue": false,
+          "sites": [
+            "site-1",
+            "site-2"
+          ],
+          "currentImplementations": 1,
+          "currentOutcomes": 1,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [
+            {
+              "id": "e4",
+              "site": "site-1",
+              "revision": "v1",
+              "at": 3,
+              "recorded": 3,
+              "outcome": {
+                "id": "e10",
+                "reference": "ref-out",
+                "result": "favorable",
+                "at": 5,
+                "recorded": 5
+              },
+              "requiresCorrection": true,
+              "containment": {
+                "id": "e17",
+                "evidence": "containment",
+                "at": 10,
+                "recorded": 10
+              },
+              "correction": {
+                "id": "e18",
+                "evidence": "correction",
+                "at": 11,
+                "recorded": 11
+              }
+            },
+            {
+              "id": "e19",
+              "site": "site-1",
+              "revision": "v2",
+              "at": 12,
+              "recorded": 12,
+              "outcome": {
+                "id": "e21",
+                "reference": "ref-new",
+                "result": "unknown",
+                "at": 13,
+                "recorded": 16
+              },
+              "requiresCorrection": false,
+              "containment": null,
+              "correction": null
+            }
+          ],
+          "revisionHistory": [
+            {
+              "from": "v1",
+              "to": "v2",
+              "classification": "material",
+              "at": 6,
+              "recorded": 6
+            }
+          ],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "b",
+          "family": "family-b",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e6",
+            "at": 3,
+            "recorded": 3
+          },
+          "appraisal": {
+            "id": "e7",
+            "judgment": "opposes",
+            "reference": "ref-b-v1",
+            "at": 4,
+            "recorded": 4
+          },
+          "decision": {
+            "id": "e9",
+            "disposition": "no-change",
+            "at": 4,
+            "recorded": 4
+          },
+          "decisionByDue": true,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        },
+        {
+          "id": "c",
+          "family": "family-c",
+          "revision": "v1",
+          "mature": true,
+          "nomination": {
+            "id": "e20",
+            "at": 12,
+            "recorded": 12
+          },
+          "appraisal": null,
+          "decision": null,
+          "decisionByDue": false,
+          "sites": [
+            "site-1"
+          ],
+          "currentImplementations": 0,
+          "currentOutcomes": 0,
+          "currentFavorable": 0,
+          "outstandingCorrections": 0,
+          "implementations": [],
+          "revisionHistory": [],
+          "clinicalAuthorization": false
+        }
+      ],
+      "eligible": 3,
+      "mature": 3,
+      "timelyDispositions": 1,
+      "dispositionNotEstablished": 1,
+      "adoptions": 1,
+      "implementedSites": 1,
+      "outstandingCorrections": 0,
+      "rejected": 4,
+      "decisions": [
+        {
+          "id": "e1",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e2",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e3",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e4",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e5",
+          "type": "implement",
+          "accepted": false,
+          "reason": "site-out-of-scope"
+        },
+        {
+          "id": "e6",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e7",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e8",
+          "type": "decide",
+          "accepted": false,
+          "reason": "unsupported-adoption"
+        },
+        {
+          "id": "e9",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e10",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e11",
+          "type": "revise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e12",
+          "type": "implement",
+          "accepted": false,
+          "reason": "stale-revision"
+        },
+        {
+          "id": "e13",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e14",
+          "type": "appraise",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e15",
+          "type": "decide",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e16",
+          "type": "implement",
+          "accepted": false,
+          "reason": "outstanding-correction"
+        },
+        {
+          "id": "e17",
+          "type": "contain",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e18",
+          "type": "correct",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e19",
+          "type": "implement",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e20",
+          "type": "nominate",
+          "accepted": true,
+          "reason": "accepted"
+        },
+        {
+          "id": "e21",
+          "type": "outcome",
+          "accepted": true,
+          "reason": "accepted"
+        }
+      ],
+      "actualPatientEffect": null,
+      "clinicalAuthorization": false
+    }
+  ],
+  "grid": {
+    "contexts": 512,
+    "runs": 2048,
+    "comparison": [
+      {
+        "from": "ordinary",
+        "to": "faster-surveillance",
+        "timely": {
+          "higher": 0,
+          "equal": 512,
+          "lower": 0
+        },
+        "dispositions": {
+          "higher": 0,
+          "equal": 512,
+          "lower": 0
+        },
+        "correctionBacklog": {
+          "higher": 0,
+          "equal": 512,
+          "lower": 0
+        }
+      },
+      {
+        "from": "faster-surveillance",
+        "to": "extra-review",
+        "timely": {
+          "higher": 128,
+          "equal": 384,
+          "lower": 0
+        },
+        "dispositions": {
+          "higher": 128,
+          "equal": 384,
+          "lower": 0
+        },
+        "correctionBacklog": {
+          "higher": 0,
+          "equal": 512,
+          "lower": 0
+        }
+      },
+      {
+        "from": "extra-review",
+        "to": "full-pathway",
+        "timely": {
+          "higher": 96,
+          "equal": 416,
+          "lower": 0
+        },
+        "dispositions": {
+          "higher": 0,
+          "equal": 512,
+          "lower": 0
+        },
+        "correctionBacklog": {
+          "higher": 0,
+          "equal": 512,
+          "lower": 0
+        }
+      }
+    ],
+    "actualPatientOutcome": null,
+    "clinicalAuthorization": false
+  }
+}
