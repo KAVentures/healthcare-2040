@@ -2791,3 +2791,13 @@ Indexed publisher reporting guidance checked 2026-12-03. Not AI effect evidence.
 US FDA. Non-Inferiority Clinical Trials to Establish Effectiveness: Guidance for Industry. November 2016. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials
 
 Official guidance landing page checked 2026-12-03. Drug effectiveness guidance, not AI authorization.
+
+## E546
+Clopper CJ, Pearson ES. The Use of Confidence or Fiducial Limits Illustrated in the Case of the Binomial. Biometrika. 1934;26:404–413. https://doi.org/10.1093/biomet/26.4.404
+
+Indexed primary Oxford Academic bibliographic metadata checked 2026-12-03. Classical binomial confidence methodology; full article appraisal pending, no clinical effect evidence.
+
+## E547
+Campbell MK, Piaggio G, Elbourne DR, Altman DG; CONSORT Group. CONSORT 2010 statement: extension to cluster randomised trials. BMJ. 2012;345:e5661. https://doi.org/10.1136/bmj.e5661
+
+Primary PubMed metadata and indexed BMJ methods passages checked 2026-12-03. Cluster trial reporting methodology, not an AI efficacy study.
