@@ -2,7 +2,7 @@
 
 This is a proposed design for participatory safety surveillance. Patient and staff partners must approve the actual processes.
 
-A patient report, staff report and record-based trigger are different observations. The patient interview study found additional serious preventable events not documented in records; this supports investigating complementary sources, not treating every reported concern as confirmed harm.[^hc-e560] A patient feedback programme randomized across wards did not establish improved measured safety; collecting feedback alone is insufficient.[^hc-e563]
+A patient report, staff report and record-based trigger are different observations. The patient interview study found additional serious preventable events not documented in records; this supports investigating complementary sources, not treating every reported concern as confirmed harm.[^hc-e562] A patient feedback programme randomized across wards did not establish improved measured safety; collecting feedback alone is insufficient.[^hc-e565]
 
 ## Patient-facing route
 
@@ -24,6 +24,6 @@ Can a person report a concern without using AI? Can they obtain help if a record
 
 ## References
 
-[^hc-e560]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E560](../../../evidence/SOURCES.md#e560).
+[^hc-e562]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E562](../../../evidence/SOURCES.md#e562).
 
-[^hc-e563]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E563](../../../evidence/SOURCES.md#e563).
+[^hc-e565]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E565](../../../evidence/SOURCES.md#e565).

@@ -1,0 +1,38 @@
+{
+  "status": "proposed research schema",
+  "strata": [
+    "recorded-positive",
+    "recorded-negative",
+    "unknown"
+  ],
+  "stratum": {
+    "required": [
+      "N",
+      "n",
+      "yes",
+      "unresolved"
+    ],
+    "constraints": [
+      "0<=n<=N",
+      "0<=yes+unresolved<=n"
+    ],
+    "sampling": "uniform without replacement, fixed stratum, accurate determinate reference"
+  },
+  "component": {
+    "node": [
+      "id",
+      "arm",
+      "N",
+      "lo",
+      "hi"
+    ],
+    "edge": "suspected shared dependency",
+    "assumption": "mutually independent connected components; arbitrary dependence within component",
+    "weights": [
+      "participant",
+      "site"
+    ]
+  },
+  "coverage": "separate one-sided families; allocate across strata, endpoints, looks, and inference",
+  "privacy": "no real identifiable records"
+}

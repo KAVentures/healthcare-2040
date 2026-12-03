@@ -2,7 +2,7 @@
 
 A local planning worksheet, not a representation of current national regulation or authorization. Verify applicable Swedish legal, organizational, patient-insurance, data-access and reporting requirements with appropriate local expertise before implementation. This document deliberately makes no new legal claims.
 
-A historical 2009–2012 record sample at one Swedish university hospital found limited overlap between events identified by the Global Trigger Tool and voluntary reporting.[^hc-e561] This is a useful methodological motivation for a local multi-source comparison, not a current estimate of Swedish patient-safety incidence.
+A historical 2009–2012 record sample at one Swedish university hospital found limited overlap between events identified by the Global Trigger Tool and voluntary reporting.[^hc-e563] This is a useful methodological motivation for a local multi-source comparison, not a current estimate of Swedish patient-safety incidence.
 
 ## Pilot boundaries
 
@@ -33,4 +33,4 @@ Document actual approval, evidence, uncertainty, resource budget, scope, model v
 
 ## References
 
-[^hc-e561]: Rutberg H, Borgstedt Risberg M, Sjödahl R, Nordqvist P, Valter L, Nilsson L. Characterisations of adverse events detected in a university hospital: a 4-year study using the Global Trigger Tool method. BMJ Open. 2014;4:e004879. https://doi.org/10.1136/bmjopen-2014-004879 ; https://pubmed.ncbi.nlm.nih.gov/24871538/ [Source record E561](../../../evidence/SOURCES.md#e561).
+[^hc-e563]: Rutberg H, Borgstedt Risberg M, Sjödahl R, Nordqvist P, Valter L, Nilsson L. Characterisations of adverse events detected in a university hospital: a 4-year study using the Global Trigger Tool method. BMJ Open. 2014;4:e004879. https://doi.org/10.1136/bmjopen-2014-004879 ; https://pubmed.ncbi.nlm.nih.gov/24871538/ [Source record E563](../../../evidence/SOURCES.md#e563).

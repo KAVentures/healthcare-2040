@@ -458,3 +458,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Cluster-weighted safety and independent outcome verification
 
 [Research package](research/evidence-pilots/deimplementation/clustered-verification/README.md) · [Methods](research/evidence-pilots/deimplementation/clustered-verification/METHODS.md) · [Verification design](research/evidence-pilots/deimplementation/clustered-verification/VERIFICATION_DESIGN.md) · [Results](research/evidence-pilots/deimplementation/clustered-verification/RESULTS.md). 124,416 fictional cluster settings and 288 finite-population audit settings, not empirical effects or clinical authorization.
+
+## Nonzero verification errors and cross-service dependency
+
+[Research package](research/evidence-pilots/deimplementation/audit-dependency/README.md) · [Finite-population methods](research/evidence-pilots/deimplementation/audit-dependency/FINITE_POPULATION.md) · [Dependency model](research/evidence-pilots/deimplementation/audit-dependency/DEPENDENCY.md) · [Results](research/evidence-pilots/deimplementation/audit-dependency/RESULTS.md). 497,664 fictional verification configurations and 69,984 dependency settings; no actual clinical outcome or authorization.

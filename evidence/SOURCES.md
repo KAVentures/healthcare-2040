@@ -2863,36 +2863,46 @@ The effect of a checklist on the quality of patient handover from the operating 
 Indexed primary PubMed abstract and publisher methods snippet inspected 2026-12-04; direct PubMed challenge. 121 handovers. Indexed abstract labels one percentile interval inconsistently; retain medians and p-value only. Author list and full table to recheck.
 
 ## E560
+Wang W. Exact Optimal Confidence Intervals for Hypergeometric Parameters. J Am Stat Assoc. 2015;110:1491–1499. https://doi.org/10.1080/01621459.2014.966191
+
+Indexed primary publisher abstract and author institutional repository record checked 2026-12-04. Exact hypergeometric interval methodology; full appraisal pending. Project routine is simple tail inversion, not a reproduction of optimal interval algorithms.
+
+## E561
+Cohen JF, Korevaar DA, Altman DG et al. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. BMJ Open. 2016;6:e012799. https://doi.org/10.1136/bmjopen-2016-012799
+
+Primary publisher indexed sections on indeterminate and missing index/reference results and PubMed metadata checked 2026-12-04. Diagnostic-accuracy reporting guidance; no clinical AI effect evidence.
+
+## E562
 Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/
 
 Indexed primary PubMed abstract and bibliographic record checked 2026-12-04. 998 interviewed patients; physician classification of both sources; selective ability to be interviewed and delayed recall.
 
-## E561
+## E563
 Rutberg H, Borgstedt Risberg M, Sjödahl R, Nordqvist P, Valter L, Nilsson L. Characterisations of adverse events detected in a university hospital: a 4-year study using the Global Trigger Tool method. BMJ Open. 2014;4:e004879. https://doi.org/10.1136/bmjopen-2014-004879 ; https://pubmed.ncbi.nlm.nih.gov/24871538/
 
 Primary PubMed abstract and figure captions opened 2026-12-04. Single Swedish university hospital, random monthly record sample, event-level overlap. Not current national incidence.
 
-## E562
+## E564
 Hibbert PD, Molloy CJ, Schultz TJ, Carson-Stevens A, Braithwaite J. Comparing rates of adverse events detected in incident reporting and the Global Trigger Tool: a systematic review. Int J Qual Health Care. 2023;35:mzad056. https://doi.org/10.1093/intqhc/mzad056 ; https://pubmed.ncbi.nlm.nih.gov/37440353/
 
 Primary PubMed article metadata and indexed abstract checked 2026-12-04; direct PMC access blocked. Review overlap with individual studies unresolved; directional overlap is not absolute sensitivity.
 
-## E563
+## E565
 Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/
 
 Indexed primary publisher abstract and results checked 2026-12-04; direct PubMed challenge. 33 UK wards. No significant effect on primary outcomes; intervention fidelity limited. No AI.
 
-## E564
+## E566
 Musy SN, Ausserhofer D, Schwendimann R, Rothen HU, Jeitziner MM, Rutjes AWS, Simon M. Trigger Tool–Based Automated Adverse Event Detection in Electronic Health Records: Systematic Review. J Med Internet Res. 2018;20:e198. https://doi.org/10.2196/jmir.9901 ; https://pubmed.ncbi.nlm.nih.gov/29848467/
 
 Indexed primary PubMed and publisher abstracts checked 2026-12-04. 11 observational studies; heterogeneous triggers and substantial reporting limitations; not LLM-specific.
 
-## E565
+## E567
 Gutiérrez-Mendoza LM, Manias E, Nicholson P. Predictive values of trigger tools for identifying adverse events in hospitalized patients using a medical record review: a systematic review. Int J Qual Health Care. 2025;37:mzaf119. https://doi.org/10.1093/intqhc/mzaf119 ; https://pubmed.ncbi.nlm.nih.gov/41206520/
 
 Primary PubMed article metadata and indexed abstract checked 2026-12-04. 100 studies; 34 with predictive values; arithmetic study means are not pooled diagnostic accuracy. Overlap with other reviews unresolved.
 
-## E566
+## E568
 Trujillo D, Wang D, Bahr N, Yi-Jin Hsieh T, Cho B, Meckler G et al. A medically grounded LLM agent–based tool to detect patient safety events in medical records. PLOS Digit Health. 2026;5:e0001174. https://doi.org/10.1371/journal.pdig.0001174 ; https://pubmed.ncbi.nlm.nih.gov/42752617/
 
 Primary publisher HTML abstract, methods and discussion opened 2026-12-04. Published 17 September 2026. 300 pediatric out-of-hospital cardiac arrest EMS charts; 18,402 lines. Retrospective specialized event detection against expert labels, not clinical outcomes. Preprint PMID 41445638 is related, not an independent trial.

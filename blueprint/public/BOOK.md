@@ -458,7 +458,7 @@ A proposed future service should make it clear which healthcare team is responsi
 
 ## A healthcare system should learn from concerns and act on them
 
-Patients should have accessible ways to raise concerns and ask for human review, regardless of whether a computer identifies a problem. In one study, patient interviews identified additional serious preventable events not documented in hospital records.[^hc-e560] A different randomized patient-feedback programme did not establish an overall safety improvement.[^hc-e563] The proposed system therefore measures whether concerns are independently assessed and appropriate care and improvements actually follow, not just how many reports are collected. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
+Patients should have accessible ways to raise concerns and ask for human review, regardless of whether a computer identifies a problem. In one study, patient interviews identified additional serious preventable events not documented in hospital records.[^hc-e562] A different randomized patient-feedback programme did not establish an overall safety improvement.[^hc-e565] The proposed system therefore measures whether concerns are independently assessed and appropriate care and improvements actually follow, not just how many reports are collected. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
 
 ## References
 
@@ -624,6 +624,6 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e555]: Tam P, Nijjar AP, Fok M et al. Structured patient handoff on an internal medicine ward: A cluster randomized control trial. PLoS One. 2018;13:e0195216. https://doi.org/10.1371/journal.pone.0195216 [Source record E555](../../evidence/SOURCES.md#e555).
 
-[^hc-e560]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E560](../../evidence/SOURCES.md#e560).
+[^hc-e562]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E562](../../evidence/SOURCES.md#e562).
 
-[^hc-e563]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E563](../../evidence/SOURCES.md#e563).
+[^hc-e565]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E565](../../evidence/SOURCES.md#e565).

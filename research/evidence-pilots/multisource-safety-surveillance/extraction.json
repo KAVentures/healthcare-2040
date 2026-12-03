@@ -17,7 +17,7 @@
       "type": "observation",
       "text": "Among 998 hospitalized adults who could be interviewed, physician-reviewed interviews identified at least one adverse event in 23% of patients, compared with 11% by medical record review; agreement for any event was κ=0.20 (95% CI 0.03–0.27).",
       "sources": [
-        "E560"
+        "E562"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
       "setting": "Massachusetts hospitals, 2003",
@@ -33,7 +33,7 @@
       "type": "observation",
       "text": "Record review identified 11 serious preventable events, and interviews identified 21 additional serious preventable events not in the medical record (12 before discharge and nine after discharge).",
       "sources": [
-        "E560"
+        "E562"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
       "setting": "Same 998-patient cohort as C259",
@@ -49,7 +49,7 @@
       "type": "observation",
       "text": "Among 960 sampled records, 271 adverse events were found by the Global Trigger Tool (33.2 per 1,000 patient-days); 20.5% of patients had an event, and 6.3% of the detected events appeared in voluntary reporting.",
       "sources": [
-        "E561"
+        "E563"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
       "setting": "650-bed Swedish university hospital, 2009–2012",
@@ -65,7 +65,7 @@
       "type": "observation",
       "text": "Across 14 comparative studies and 22,589 reviewed records, 7,166 events were found using the Global Trigger Tool. The mean study-level proportion also captured by incident reporting was 7.0% (range 0–37.4%; median 3.9%); 12 of 14 studies had overlap below 10%.",
       "sources": [
-        "E562"
+        "E564"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
       "setting": "107 hospital institutions in six countries; reports 2006–2022",
@@ -74,14 +74,14 @@
       "design": "systematic review",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Study-average not patient-weighted pooled sensitivity; overlap with E561 unresolved; reference method incomplete."
+      "limitations": "Study-average not patient-weighted pooled sensitivity; overlap with E563 unresolved; reference method incomplete."
     },
     {
       "id": "C263",
       "type": "observation",
       "text": "In the PRASE trial, 33 wards across five hospitals were randomized; the adjusted ward-level harm-free-care difference at 12 months was −0.03 percentage points (95% CI −3.59 to 3.53; P=0.99).",
       "sources": [
-        "E563"
+        "E565"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; publisher Results and abstract",
       "setting": "UK hospital wards",
@@ -97,7 +97,7 @@
       "type": "observation",
       "text": "Patient participation in PRASE was 86%, and ward uptake and retention were 100%; no significant intervention effect on measured outcomes was reported at six or 12 months.",
       "sources": [
-        "E563"
+        "E565"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; publisher Results and abstract",
       "setting": "Same PRASE cohort as C263",
@@ -113,7 +113,7 @@
       "type": "observation",
       "text": "A review of 11 automated trigger-tool studies found median reported trigger positive predictive value of 40%, with range 0–100%; only two studies evaluated diagnostic test accuracy.",
       "sources": [
-        "E564"
+        "E566"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
       "setting": "Acute-care observational studies",
@@ -129,7 +129,7 @@
       "type": "observation",
       "text": "A 2025 review included 100 studies in 37 countries, 34 reporting predictive values; for the Global Trigger Tool the reported arithmetic averages included sensitivity 86.6% and specificity 68.2%.",
       "sources": [
-        "E565"
+        "E567"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
       "setting": "Hospital trigger-tool literature through October 2024",
@@ -145,7 +145,7 @@
       "type": "observation",
       "text": "In the 300-chart pediatric EMS evaluation, the SAFE-AI framework achieved reported accuracy of 97.9% for epinephrine overdose detection and 91.6% for administration-delay detection against expert labels.",
       "sources": [
-        "E566"
+        "E568"
       ],
       "locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; publisher Abstract, Methods and Discussion",
       "setting": "Pediatric out-of-hospital cardiac arrest EMS records; 2014–2019 source charts",
