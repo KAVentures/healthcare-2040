@@ -177,7 +177,7 @@ export function scenarioGrid(){
  for(const receivingEvery of [2,4])
  for(const outageEvery of [0,4])
  for(const candidateDelay of [0,2])
- for(const budget of [7,10])
+ for(const budget of [7,10,12])
  for(const candidateGate of [false,true]){
   const c=baseContext();
   Object.assign(c,{arrivals,receivingEvery,outageEvery,candidateDelay,candidateGate,budget:Array(c.periods).fill(budget)});
