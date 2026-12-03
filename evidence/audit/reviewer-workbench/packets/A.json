@@ -1,0 +1,1144 @@
+{
+  "base": "160d13e5b8c25da2e129684f53441bcabacce1bd",
+  "package": {
+    "id": "A",
+    "title": "Clinical capability, diagnosis and verification",
+    "owners": "Independent clinical specialists, diagnostic methods and clinical trial statisticians",
+    "deliverable": "Verify actual endpoints and comparators, assess risk of bias, benchmark contamination, clinical severity, source access, population applicability, confidence intervals, and distinguish retrospective/simulated evaluations from prospective care."
+  },
+  "claims": [
+    {
+      "id": "C001",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A comparative 2026 study reported general-purpose frontier LLM advantages over two specialized clinical AI tools on selected medical benchmarks and clinician-rated queries.",
+      "design": "benchmark",
+      "setting": "Medical benchmark and de-identified clinician queries",
+      "comparator": "Two specialized tools",
+      "outcome": "Benchmark and clinician-rated performance",
+      "locator": "Abstract and study design",
+      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter. Published methodological correspondence E214 and reply E215 raise benchmark contamination and evaluator-affinity concerns; rechecked indexed records only. The authors maintain their conclusion for the real-query evaluation under their study conditions. No procurement-wide superiority or clinical outcome inference.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E001",
+          "record": "Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5  \nDesign: comparative benchmark and clinician-rated queries, not a clinical outcomes trial. Relevant to capability and the danger of extrapolating to autonomy."
+        }
+      ],
+      "recommendations": [
+        "R007"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C002",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized study involving 70 clinicians evaluated alternative clinician–AI diagnostic reasoning workflows.",
+      "design": "randomized task study",
+      "setting": "Diagnostic reasoning tasks",
+      "comparator": "Alternative collaborative workflows and conventional resources",
+      "outcome": "Task diagnostic performance",
+      "locator": "Abstract",
+      "limitations": "Task-level performance cannot establish safety or effectiveness of autonomous clinical care.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E002",
+          "record": "Everett et al. From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02545-1  \nDesign: randomized clinician diagnostic workflow study, 70 clinicians; task-level not patient-outcome evidence. Relevant to human–AI design."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C008",
+      "package": "A",
+      "priority": "standard",
+      "wording": "MedVAL reported mean F1 increasing from 66% to 83% across ten language models after evaluator distillation on its medical-text validation benchmark.",
+      "design": "benchmark",
+      "setting": "840 physician-annotated outputs across six clinical text use cases",
+      "comparator": "Baseline evaluators",
+      "outcome": "Risk-aware text validation F1",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "limitations": "Early-access manuscript; independent replication, clinical integration, rare-error detection, and transfer to new tasks are not established.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E028",
+          "record": "Aali et al. Toward expert-level medical text validation with language models. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03084-5\nAbstract checked; publisher page marks manuscript as unedited early access. MedVAL evaluation of medical-text factual consistency; promising assurance research, not a prospective safety trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T05"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C009",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A 2026 frontier-model multimodal robustness study reported sensitivity to input perturbations and shortcut behavior on medical benchmarks.",
+      "design": "benchmark stress test",
+      "setting": "Medical multimodal benchmark tasks",
+      "comparator": "Perturbed versus baseline inputs",
+      "outcome": "Robustness and reasoning",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "limitations": "Full text restricted; no prospective outcomes and no assumption findings generalize to every model or task.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E027",
+          "record": "Evaluating the robustness and readiness of large frontier models in health AI applications. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04501-8\nAbstract checked; full text restricted at time of review. Stress tests of multimodal benchmarks, not patient-outcome evidence. Reproducibility archive: https://doi.org/10.5281/zenodo.20047288"
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T05"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C013",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A randomized clinical reasoning case study of 50 physicians found no statistically significant improvement from providing LLM access compared with conventional resources, while the LLM alone performed better than the physician groups.",
+      "design": "randomized task trial",
+      "setting": "Controlled clinical reasoning cases",
+      "comparator": "Conventional resources vs LLM assistance",
+      "outcome": "Diagnostic reasoning rubric",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "limitations": "Not real-world diagnosis or clinical outcome evidence; specific model, cases and workflow.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E038",
+          "record": "Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 ; https://pubmed.ncbi.nlm.nih.gov/39466245/\nPublisher abstract checked; randomized controlled diagnostic case study, 50 physicians; not patient outcomes."
+        }
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C014",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized vignette study of 44 AI-literacy-trained physicians reported an adjusted 14.0-percentage-point reduction in composite diagnostic reasoning accuracy (95% CI 9.1–18.9 points lower) after exposure to deliberately erroneous LLM suggestions versus correct suggestions.",
+      "design": "randomized task trial",
+      "setting": "Physicians in Pakistan, controlled vignettes",
+      "comparator": "Correct versus partly deliberately erroneous AI suggestions",
+      "outcome": "Composite diagnostic reasoning accuracy",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "limitations": "Deliberately introduced errors are not an estimate of natural AI error rates; limited sample and setting.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E039",
+          "record": "Qazi et al. Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. NEJM AI (2026). https://doi.org/10.1056/AIoa2501001 ; https://pubmed.ncbi.nlm.nih.gov/42932681/  \nPrimary abstract checked; randomized vignettes with deliberately erroneous suggestions; not real-world error prevalence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T05"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C024",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A prospective pivotal diabetic-retinopathy detection study enrolled 900 subjects and reported sensitivity 87.2% (95% CI 81.8–91.2), specificity 90.7% (95% CI 88.3–92.7), imageability 96.1% (95% CI 94.6–97.3).",
+      "design": "prospective diagnostic accuracy study",
+      "setting": "Primary-care offices, defined diabetic retinal screening",
+      "comparator": "Reference center grading",
+      "outcome": "Task diagnostic accuracy",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "limitations": "Manufacturer-linked authors; no generalized autonomy or patient outcome claim.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E087",
+          "record": "Abràmoff et al. Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices (2018). https://doi.org/10.1038/s41746-018-0040-6\n\nPrimary abstract and disclosed conflicts checked. 900 enrolled; task-specific diagnostic accuracy, not generalized autonomy or patient outcomes."
+        }
+      ],
+      "recommendations": [
+        "R003"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C025",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized clinical reasoning study in a lower-middle-income setting reported 58 completing physicians, adjusted score difference 27.5 percentage points (95% CI 22.8–32.2) with GPT-4o access versus conventional resources.",
+      "design": "randomized task trial",
+      "setting": "Controlled physician reasoning tasks",
+      "comparator": "Conventional resources",
+      "outcome": "Diagnostic reasoning score",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "limitations": "Indexed abstract only; not routine patient outcomes or transportable effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E089",
+          "record": "Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial (2026). https://doi.org/10.1038/s44360-025-00007-8\n\nIndexed primary abstract: 58 completers, vignette reasoning; full-text access blocked in this pass."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C026",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A randomized simulated management-reasoning trial of 92 physicians reported a 6.5-point mean improvement (95% CI 2.7–10.2) with GPT-4 assistance.",
+      "design": "randomized task trial",
+      "setting": "Clinical vignettes",
+      "comparator": "Conventional resources",
+      "outcome": "Management reasoning score",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "limitations": "Indexed abstract only; workflow and model specific; not clinical outcomes.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E090",
+          "record": "GPT4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/\n\nIndexed primary abstract: 92 physicians, simulated management tasks; direct article access blocked. Check full methods."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C027",
+      "package": "A",
+      "priority": "standard",
+      "wording": "BRIDGE describes 87 multilingual clinical-text tasks from 59 data sources across nine languages.",
+      "design": "benchmark",
+      "setting": "Clinical text benchmark",
+      "comparator": "Not applicable",
+      "outcome": "Benchmark scope",
+      "locator": "Primary abstract or indexed official guidance; review 05",
+      "limitations": "Does not establish representative prospective performance or outcomes.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E092",
+          "record": "BRIDGE: benchmarking large language models for understanding real-world clinical practice texts (2026). https://doi.org/10.1038/s41551-026-01719-2\n\nIndexed article abstract, multilingual tasks derived from clinical data. Benchmark, not clinical outcomes."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T17"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C030",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A meta-analysis of 38 randomized trials reported adenoma detection rate ratio 1.19 (95% CI 1.14–1.25) for AI-assisted versus conventional colonoscopy.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Colonoscopy trial populations",
+      "comparator": "Conventional colonoscopy",
+      "outcome": "Adenoma detection",
+      "locator": "Indexed primary abstract; review 06",
+      "limitations": "Intermediate endpoint; full bias and heterogeneity assessment pending; no mortality benefit inferred. Newer synthesis E292/C116–C117 distinguishes advanced and non-neoplastic outcomes; do not infer advanced-lesion or mortality benefit from overall detection.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E110",
+          "record": "Improving Colorectal Cancer Detection with AI-Assisted Colonoscopy: A Systematic Review and Meta-Analysis of 38 RCTs with GRADE Assessment (2025). https://pubmed.ncbi.nlm.nih.gov/41417282/\n\nIndexed abstract, adenoma and polyp detection endpoints; mortality and long-term benefit not established."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C031",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A controlled patient-portal message evaluation reported participants missed an average 2.67 of four deliberately erroneous AI drafts.",
+      "design": "simulation",
+      "setting": "Controlled clinical message evaluation",
+      "comparator": "Draft review",
+      "outcome": "Detection of seeded errors",
+      "locator": "Indexed primary abstract; review 06",
+      "limitations": "Not an estimate of naturally occurring error prevalence or prospective patient outcomes.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E114",
+          "record": "Opportunities and risks of artificial intelligence in patient portal messaging in primary care (2025). https://doi.org/10.1038/s41746-025-01586-2\n\nIndexed article reports missed deliberately erroneous drafts; simulation, not natural-error prevalence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T05"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C032",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The PRACTICE randomized noninferiority trial reported an adenoma detection difference of -1.8 percentage points (95% CI -8.9 to 4.9) for its defined AI-assisted optical-diagnosis strategy versus resect-all, with a prespecified 10-point margin.",
+      "design": "randomized noninferiority trial",
+      "setting": "Specified colonoscopy workflow in four Italian centers",
+      "comparator": "Resect-all strategy",
+      "outcome": "Adenoma detection",
+      "locator": "Indexed primary abstract; review 06",
+      "limitations": "Not long-term oncological safety, universal indication or evidence of other devices.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E112",
+          "record": "Safety of AI-assisted optical diagnosis for leaving colorectal polyps in situ during colonoscopy (PRACTICE): noninferiority randomized trial (2025). https://pubmed.ncbi.nlm.nih.gov/40914178/\n\nIndexed primary abstract; prespecified adenoma detection endpoint and margin; does not establish long-term oncological safety or generalize across products."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T18"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C057",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A 2026 paired breast screening study reported 63.6% lower reading workload and a relative cancer detection increase of 15.2% (95% CI 6.6–24.4%); recall increased 14.8% (95% CI 9.0–20.6%) and did not meet noninferiority.",
+      "design": "paired noninferiority study",
+      "setting": "Specific mammography and tomosynthesis workflow",
+      "comparator": "Standard reading",
+      "outcome": "Workload, detection and recall",
+      "locator": "Indexed primary record; review 12",
+      "limitations": "Indexed publisher record; not patient survival, universal reader substitution or total cost.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E186",
+          "record": "AI-based triage and decision support in mammography and digital tomosynthesis for breast cancer screening: a paired, noninferiority trial (2026). https://doi.org/10.1038/s41591-026-04277-x\n\nIndexed publisher record; direct full text blocked. Paired study, workload, detection and recall outcomes; not universal reader replacement."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T18"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C058",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A pragmatic randomized AI-ECG alert trial involved 39 physicians and 15,965 patients.",
+      "design": "pragmatic randomized trial",
+      "setting": "Hospital ECG alert workflow",
+      "comparator": "Usual care",
+      "outcome": "Clinical outcomes",
+      "locator": "Indexed primary record; review 12",
+      "limitations": "Exact endpoint effects and full appraisal pending; not autonomous treatment.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E187",
+          "record": "AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial (2024). https://pubmed.ncbi.nlm.nih.gov/38684860/\n\nIndexed primary abstract, 39 physicians and 15,965 patients; alert plus clinical response, not an autonomous treatment trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T18"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C059",
+      "package": "A",
+      "priority": "standard",
+      "wording": "In the 2024 gestational-age diagnostic study, 399 paired primary-window results showed mean absolute error 3.19 versus 3.03 days, difference 0.16 (95% CI −0.14 to 0.45), meeting the study equivalence margin.",
+      "design": "prospective diagnostic accuracy study",
+      "setting": "Selected pregnancies at sites in Zambia and North Carolina, primary window 14–27 weeks",
+      "comparator": "Expert biometry",
+      "outcome": "Gestational-age estimation error",
+      "locator": "Opened JAMA Table 2",
+      "limitations": "Specific task and device; no full ultrasound equivalence or maternal/neonatal outcomes.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E191",
+          "record": "Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770\n\nOpened JAMA article, Table 2 and abstract. Prospective accuracy study, selected population; not maternal or neonatal outcome evidence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C061",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The Articulate Pro staged pathology second-read evaluation reported changes to diagnosis or grade group in 21 of 386 cases, with five changes potentially relevant to management.",
+      "design": "prospective nonrandomized study",
+      "setting": "NHS prostate biopsy reporting",
+      "comparator": "Initial unassisted intended report",
+      "outcome": "Changed decisions",
+      "locator": "Indexed primary record; review 12",
+      "limitations": "Changes are not independently established clinical benefits; indexed source only.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E193",
+          "record": "An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8 ; https://pubmed.ncbi.nlm.nih.gov/42174106/\n\nIndexed primary abstract and publisher text; direct full-text retrieval blocked. Prospective nonrandomized three-centre evaluation, staged second read."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T18"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C062",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A 2026 review of adult intensive-care AI and computerized decision support randomized studies reported mostly inconsistent clinical outcome effects, with mortality reduction reported in two trials.",
+      "design": "systematic review of RCTs",
+      "setting": "Adult intensive care",
+      "comparator": "Varied controls",
+      "outcome": "Clinical outcomes",
+      "locator": "Indexed primary record; review 12",
+      "limitations": "Heterogeneous AI and non-AI tools, indexed abstract only.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E199",
+          "record": "Artificial intelligence and computerized decision support in adult intensive care: A systematic review of randomized controlled trials (2026). https://pubmed.ncbi.nlm.nih.gov/42048766/\n\nIndexed primary abstract; most studies showed no consistent clinical outcome effect, two reported mortality reductions. Heterogeneous AI and non-AI CDSS."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T18"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C063",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A dermatology diagnostic meta-analysis reported reduced AI performance for darker skin tones and nonspecialist settings.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Skin-lesion diagnostic studies",
+      "comparator": "Reference diagnosis",
+      "outcome": "Diagnostic performance",
+      "locator": "Indexed primary record; review 12",
+      "limitations": "Indexed abstract; full subgroup and bias extraction pending. Indexed abstract PMID 41470188 rechecked; direct full-study subgroup and bias assessment pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E196",
+          "record": "Equity and Generalizability of Artificial Intelligence for Skin-Lesion Diagnosis Using Clinical, Dermoscopic, and Smartphone Images: A Systematic Review and Meta-Analysis (2025). https://pubmed.ncbi.nlm.nih.gov/41470188/\n\nIndexed primary abstract reports reduced performance in darker skin tones and nonspecialist settings."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C069",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A published methodological correspondence questioned the breadth of conclusions from the 2026 general-purpose versus clinical AI comparison; the authors' reply acknowledged potential contamination and evaluator-affinity concerns in supplementary benchmarks while maintaining their conclusion for the real clinical query evaluation under their study conditions.",
+      "design": "published correspondence and author reply",
+      "setting": "Published debate concerning a comparative clinical AI evaluation",
+      "comparator": "Original study and methodological critique",
+      "outcome": "Interpretation and generalizability",
+      "locator": "Indexed publisher records, direct full-text retrieval blocked; rechecked 2026-11-30",
+      "limitations": "Neither letter is a new empirical validation; full texts and independent appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E214",
+          "record": "Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04638-6\n\nPublished correspondence concerning E001. Indexed publisher record checked; direct article retrieval blocked on this pass. Read alongside E215. This is methodological criticism, not a new independent clinical trial."
+        },
+        {
+          "id": "E215",
+          "record": "Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7\n\nIndexed author reply checked; direct article retrieval blocked on this pass. Authors recognize potential contamination and evaluator-affinity limitations in benchmark results while maintaining their conclusion within the real-query comparison and deployment conditions. Not an independent replication."
+        },
+        {
+          "id": "E001",
+          "record": "Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5  \nDesign: comparative benchmark and clinician-rated queries, not a clinical outcomes trial. Relevant to capability and the danger of extrapolating to autonomy."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C090",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "The published sequential-diagnosis benchmark reports AI accuracy of 83.2% on NEJM case conference cases and 80.3% on MIMIC-IV-ED cases, versus participating generalist physicians' 36.1% and 46.8%, respectively.",
+      "design": "developer-led comparative benchmark",
+      "setting": "Interactive controlled diagnostic benchmarks",
+      "comparator": "Participating generalist physicians",
+      "outcome": "Diagnostic accuracy",
+      "locator": "Published PubMed abstract PMID 42912144, opened 2026-11-30",
+      "limitations": "Published abstract checked; full methods, reference access, selection, cost assumptions, judge validity and generalization require appraisal. No clinical outcome or autonomous-care comparison. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E248",
+          "record": "Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930\n\nOpened published PubMed abstract PMID 42912144. Use final publication rather than conflate with 2025 preprint estimates; all authors listed at Microsoft. Controlled benchmark, not prospective care."
+        }
+      ],
+      "recommendations": [
+        "R007",
+        "R010"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C091",
+      "package": "A",
+      "priority": "standard",
+      "wording": "MIRA achieved reported diagnostic accuracy of 87.8% versus 78.1% for board-certified physicians and 71.1% for a mixed physician cohort in its selected sandboxed diagnostic evaluation.",
+      "design": "comparative simulation",
+      "setting": "Simulated encounters with retrospective cases",
+      "comparator": "Physician comparator groups",
+      "outcome": "Diagnostic accuracy",
+      "locator": "Indexed primary or institutional records, review 18",
+      "limitations": "Indexed primary excerpts; case sampling and comparator details pending. Not patient care.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E250",
+          "record": "Towards autonomous medical artificial intelligence agents. Nature (2026). https://doi.org/10.1038/s41586-026-10675-5\n\nIndexed primary article and PMC excerpts; direct publisher retrieval blocked. MIRA sandbox, retrospective cases and simulated patient interactions."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C092",
+      "package": "A",
+      "priority": "standard",
+      "wording": "AMIE disease-management research evaluated three virtual visits with 100 simulated patients and randomized encounter order.",
+      "design": "randomized-order simulation",
+      "setting": "Simulated longitudinal consultations",
+      "comparator": "Primary care physicians",
+      "outcome": "Multivisit management evaluation",
+      "locator": "Indexed primary or institutional records, review 18",
+      "limitations": "Not clinical trial of real patient outcomes; full extraction pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E252",
+          "record": "Towards conversational artificial intelligence for disease management. Nature (2026). https://doi.org/10.1038/s41586-026-10764-5\n\nIndexed primary article. Three virtual simulated visits, randomized encounter order, 100 simulated patients; not patient outcomes."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C093",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A multimodal AMIE study evaluated 105 simulated telehealth encounters in a randomized blinded exploratory comparison.",
+      "design": "comparative simulation",
+      "setting": "Simulated consultations",
+      "comparator": "Primary care physicians",
+      "outcome": "Exploratory dialogue evaluation",
+      "locator": "Indexed primary or institutional records, review 18",
+      "limitations": "Not randomized patient trial.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E253",
+          "record": "Advancing conversational diagnostic AI with multimodal reasoning. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04371-0\n\nIndexed primary article and abstract PMID 42135531; exploratory 105 simulated consultations, not randomized clinical trial."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C094",
+      "package": "A",
+      "priority": "standard",
+      "wording": "A 2026 benchmark study of OpenManus and Manus found limited gains in several medical reasoning tasks alongside increased computational demands.",
+      "design": "comparative benchmark",
+      "setting": "AgentClinic, MedAgentsBench and HLE benchmark configurations",
+      "comparator": "Backbone models and alternative configurations",
+      "outcome": "Accuracy and resources",
+      "locator": "Indexed primary or institutional records, review 18",
+      "limitations": "Older configurations, heterogeneous tasks, no general estimate of agent improvement.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E254",
+          "record": "Benchmarking large language model-based agent systems for clinical decision tasks. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02443-6\n\nIndexed primary article and PMC excerpts; publisher retrieval blocked. Older model configurations, mixed accuracy gains and substantial resource use."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C097",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The AgentClinic benchmark evaluates simulated interactive tool-using clinical agents across nine specialties and seven languages.",
+      "design": "benchmark methods",
+      "setting": "Simulated clinical environments",
+      "comparator": "Alternative agent models",
+      "outcome": "Benchmark scope",
+      "locator": "Indexed primary or institutional records, review 18",
+      "limitations": "Simulated patient and judge behavior may influence results; no population-level clinical inference.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E255",
+          "record": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-02674-7\n\nIndexed primary record; simulated encounters in nine specialties and seven languages. Patient and evaluator agent effects require appraisal."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C107",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In RadSaFE-200, clean clinician-written evidence increased mean accuracy from 73.5% to 94.1%, decreased high-risk errors from 12.0% to 2.6% and decreased dangerous overconfidence from 8.0% to 1.6% across the tested conditions and models.",
+      "design": "comparative benchmark",
+      "setting": "200-question radiology text benchmark",
+      "comparator": "Baseline and idealized clean evidence",
+      "outcome": "Accuracy, option-level risk and overconfidence",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "limitations": "Indexed publisher abstract only; not routine retrieval, observed clinical harms or a longitudinal safety trend. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E282",
+          "record": "Safety and accuracy diverge across deployment conditions in clinical large language models. npj Digital Medicine, 27 November 2026. https://doi.org/10.1038/s41746-026-03455-y\n\nIndexed publisher abstract; direct HTML retrieval blocked. RadSaFE-200, a text-based multiple-choice radiology benchmark; clinician-written evidence is an idealized condition."
+        }
+      ],
+      "recommendations": [
+        "R007"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C108",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "Wang et al.'s 2026 systematic review found no statistically significant pooled diagnostic/interpretation accuracy advantage for human–LLM collaboration versus human-only (two studies, random-effects RR 1.59, 95% CI 0.08–32.74).",
+      "design": "systematic review and meta-analysis",
+      "setting": "Studies searched through June 2025",
+      "comparator": "Human-only",
+      "outcome": "Diagnostic or interpretation accuracy",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "limitations": "Small k, extremely imprecise and heterogeneous; not equivalence or current frontier estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E283",
+          "record": "Wang et al. Human–large language model collaboration in clinical medicine: a systematic review and meta-analysis. npj Digital Medicine 2026;9:195. https://doi.org/10.1038/s41746-026-02382-2\n\nOpened HTML abstract and results. Ten peer-reviewed studies, three additional preprints in sensitivity analyses; searched through June 2025."
+        }
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C109",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "The same review reported a composite diagnostic/management score improvement of 4.88 percentage points (95% CI 0.65–9.12) in two studies, with a prediction interval spanning negative and positive effects.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Two included trials",
+      "comparator": "Human-only",
+      "outcome": "Composite scores",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "limitations": "Same review as C108; endpoints not interchangeable with patient outcomes.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E283",
+          "record": "Wang et al. Human–large language model collaboration in clinical medicine: a systematic review and meta-analysis. npj Digital Medicine 2026;9:195. https://doi.org/10.1038/s41746-026-02382-2\n\nOpened HTML abstract and results. Ten peer-reviewed studies, three additional preprints in sensitivity analyses; searched through June 2025."
+        }
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C110",
+      "package": "A",
+      "priority": "standard",
+      "wording": "Newman-Toker et al. estimated 795,000 annual serious misdiagnosis-related harms in the US, with a plausible range of 598,000–1,023,000.",
+      "design": "epidemiological modeling",
+      "setting": "US, model-based national extrapolation",
+      "comparator": "Not applicable",
+      "outcome": "Permanent morbidity or mortality associated with diagnostic error",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "limitations": "Not a direct count, not contemporary local incidence, not the fraction preventable by AI.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E284",
+          "record": "Newman-Toker et al. Burden of serious harms from diagnostic error in the USA. BMJ Quality & Safety 2024;33:109–120. https://pubmed.ncbi.nlm.nih.gov/37460118/\n\nIndexed primary abstract; direct retrieval returned minimal content. Model-based extrapolation from incidence and harm estimates, not direct enumeration of incidents."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C111",
+      "package": "A",
+      "priority": "standard",
+      "wording": "AHRQ's 2022 emergency-department diagnostic error review estimated 5.7% of visits involved at least one diagnostic error (95% CI 4.4–7.1).",
+      "design": "systematic review",
+      "setting": "ED evidence synthesis and extrapolation",
+      "comparator": "Not applicable",
+      "outcome": "Diagnostic errors per visit",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "limitations": "Sparse disease-agnostic evidence and heterogeneous methods; not comparable with benchmark question error rates.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E285",
+          "record": "AHRQ. Diagnostic Errors in the Emergency Department: A Systematic Review (2022). https://pubmed.ncbi.nlm.nih.gov/36574484/\n\nIndexed report summary; limited disease-agnostic studies, extrapolation and heterogeneous definitions. Not a matched comparator for an AI benchmark."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C113",
+      "package": "A",
+      "priority": "standard",
+      "wording": "Vaccaro et al. synthesized 106 experiments with 370 effect sizes and reported that combined human–AI performance was on average worse than the better standalone alternative.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Cross-domain human–AI experiments from 2020–2023",
+      "comparator": "Best standalone participant",
+      "outcome": "Task performance",
+      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "limitations": "Not a medical-only finding or estimate of future clinical effects.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E286",
+          "record": "Vaccaro, Almaatouq and Malone. When combinations of humans and AI are useful: A systematic review and meta-analysis. Nature Human Behaviour (2024). https://doi.org/10.1038/s41562-024-02024-1\n\nIndexed primary article; broad cross-domain experiments from 2020–2023. Not a medical-only or current frontier evaluation."
+        }
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C116",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "An October 2026 meta-analysis reported higher overall adenoma detection with computer-aided detection (63 trials; RR 1.16, 95% CI 1.12–1.20; I² 61.2%) but no clear increase in advanced adenoma detection (25 trials; RR 1.03, 95% CI 0.97–1.10).",
+      "design": "systematic review and meta-analysis",
+      "setting": "Randomized comparisons of real-time computer-aided detection in colonoscopy",
+      "comparator": "Colonoscopy without computer-aided detection",
+      "outcome": "Overall and advanced adenoma detection",
+      "locator": "Published PubMed abstract PMID 42842165, opened 2026-11-30",
+      "limitations": "Different trial subsets, likely overlap with C030; abstract rechecked, independent full-text appraisal pending. No cancer incidence or mortality effect established.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E292",
+          "record": "Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/\n\nPrimary abstract opened. Search through 27 August 2026; 90 eligible trial families, 64 contributing to at least one primary synthesis. Different outcome-specific trial subsets. Likely overlap with E110 and other colonoscopy reviews; not independent replication across all underlying trials. Full-text study-level appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C117",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "The same meta-analysis reported no clear difference in advanced colorectal neoplasia detection (5 trials; RR 1.02, 95% CI 0.95–1.09) and higher non-neoplastic lesion detection (9 trials; RR 1.16, 95% CI 1.03–1.31).",
+      "design": "systematic review and meta-analysis",
+      "setting": "Randomized comparisons of real-time computer-aided detection in colonoscopy",
+      "comparator": "Colonoscopy without computer-aided detection",
+      "outcome": "Advanced colorectal neoplasia and non-neoplastic lesion detection",
+      "locator": "Published PubMed abstract PMID 42842165, opened 2026-11-30",
+      "limitations": "Different outcome-specific trial sets; not proof of equivalence or measured downstream harms. Same review as C116.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E292",
+          "record": "Anthony AE et al. Real-Time Computer-Aided Detection During Colonoscopy—Effects on Advanced, Diminutive, and Non-Neoplastic Lesion Detection: A Systematic Review and Meta-Analysis of Randomized Trials. Digestive Diseases and Sciences, online 7 October 2026. https://doi.org/10.1007/s10620-026-10269-1 ; https://pubmed.ncbi.nlm.nih.gov/42842165/\n\nPrimary abstract opened. Search through 27 August 2026; 90 eligible trial families, 64 contributing to at least one primary synthesis. Different outcome-specific trial subsets. Likely overlap with E110 and other colonoscopy reviews; not independent replication across all underlying trials. Full-text study-level appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C133",
+      "package": "A",
+      "priority": "standard",
+      "wording": "The 2026 cardiovascular AI randomized-trial review included 25 trials; 17 were classified as favorable (superiority or noninferiority), and 84% were judged high risk of bias or some concerns.",
+      "design": "Systematic review",
+      "setting": "Cardiovascular AI trials searched through 10 April 2026",
+      "comparator": "Study-specific usual care",
+      "outcome": "Review classifications",
+      "locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
+      "limitations": "Not pooled treatment effect, probability of future success, or exclusively patient-outcome trials. Overlap with other reviews possible.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E306",
+          "record": "Kunz et al. Artificial intelligence in cardiovascular medicine: systematic review of randomized controlled trials. Eur Heart J Digit Health. 2026;7:ztag164. https://pubmed.ncbi.nlm.nih.gov/42985432/\n\nOpened primary abstract; search through 10 April 2026, 25 trials. Count of favorable trials is not a pooled efficacy estimate; check overlap with earlier registered reviews."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T02"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C173",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "An evaluation of ambient digital scribes using simulated ambulatory encounters reported differences in note errors across platforms.",
+      "design": "simulation evaluation",
+      "setting": "Simulated ambulatory encounters",
+      "comparator": "Alternative platforms",
+      "outcome": "Note errors",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "limitations": "Indexed abstract; no patient-level clinical harm rate or actual deployment effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E345",
+          "record": "Evaluating the Quality and Safety of Ambient Digital Scribe Platforms Using Simulated Ambulatory Encounters. https://pubmed.ncbi.nlm.nih.gov/41234546/\n\nIndexed primary abstract; simulated encounters and platform-dependent note errors. No clinical outcome or patient-level error rate inferred. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T13"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C197",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In a four-arm cluster randomized trial across 44 US primary care practices, 11,980 eligible patients overdue for abnormal cancer screening follow-up had adjusted 120-day follow-up rates of 22.9% with usual care, 22.7% with reminders, 31.0% with reminders plus outreach and 31.4% with reminders plus outreach and navigation; navigation-package versus usual-care adjusted difference 8.5 percentage points (95% CI 4.8–12.0).",
+      "design": "pragmatic cluster randomized trial",
+      "setting": "US integrated primary-care networks, overdue defined screening-result cohort",
+      "comparator": "Usual care; reminders alone; outreach package; navigation package",
+      "outcome": "Recommended follow-up within 120 days",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "limitations": "Unblinded, pandemic context, integrated networks, eligibility and cancer-type mix; process endpoint, no generative AI, mortality or net cost effect; supplements not appraised.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E456",
+          "record": "Atlas SJ et al. A Multilevel Primary Care Intervention to Improve Follow-Up of Overdue Abnormal Cancer Screening Test Results: A Cluster Randomized Clinical Trial. JAMA. 2023;330(14):1348–1358. https://doi.org/10.1001/jama.2023.18755 ; https://pubmed.ncbi.nlm.nih.gov/37815566/\n\nPrimary PubMed abstract retrieved 2026-12-01; 44 US practices, 11,980 patients, four arms, unblinded. Adjusted 120-day follow-up 22.9% usual care, 22.7% reminders, 31.0% reminders plus outreach, 31.4% reminders plus outreach and navigation; latter vs usual care difference 8.5 percentage points (95% CI 4.8–12.0). Process outcome in defined overdue screening cohort; not AI efficacy or mortality evidence. Full independent appraisal pending.\n\nRecheck 2026-12-01: primary full article HTML at https://pmc.ncbi.nlm.nih.gov/articles/PMC10565610/ accessed (Abstract, Methods, Results, Discussion). Supplements not examined. Trial registration NCT03979495. See the bounded follow-up extraction pilot; independent appraisal remains pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T20"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C198",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In a stepped-wedge cluster randomized quality-improvement collaborative across 12 US VA centers (11 teams completed), reported preintervention-to-action follow-up differences were −0.78 points (95% CI −6.88 to 5.31) for colorectal and 0.36 points (−5.19 to 5.90) for lung electronic triggers; overall improvement was not demonstrated.",
+      "design": "stepped-wedge cluster randomized trial",
+      "setting": "US VA medical centers; electronic trigger-defined results",
+      "comparator": "Preintervention versus action phase",
+      "outcome": "Change in follow-up of abnormal test results",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "limitations": "Per-protocol analysis, heterogeneous site interventions and phase durations, electronic ascertainment, clustering and secular trends require independent review; null superiority result is not equivalence.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E457",
+          "record": "Zubkoff L et al. A Virtual Breakthrough Series Collaborative for Missed Test Results: A Stepped-Wedge Cluster-Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440269. https://doi.org/10.1001/jamanetworkopen.2024.40269 ; https://pubmed.ncbi.nlm.nih.gov/39476237/\n\nPublisher-indexed results retrieved 2026-12-01; direct PubMed opening did not expose article text. Preintervention vs action estimated difference −0.78 points (95% CI −6.88 to 5.31) for colorectal trigger and 0.36 (−5.19 to 5.90) for lung trigger. No demonstrated improvement in the evaluated collaborative; not proof of equivalence or no effect for all follow-up designs. Independent appraisal pending.\n\nRecheck 2026-12-01: primary full article HTML at https://pmc.ncbi.nlm.nih.gov/articles/PMC11525607/ accessed (Abstract, Methods, Results). Supplements not examined. Trial registration NCT04166240. Independent appraisal remains pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T20"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C199",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In a cluster randomized trial of 72 primary-care providers in two US systems, 271/369 intervention and 190/364 control patients in the analyzed delayed-evaluation cohort had documented follow-up action by seven-month review (reported RR 1.41, 95% CI 1.25–1.58).",
+      "design": "cluster randomized trial",
+      "setting": "Two US integrated healthcare systems; selected trigger-confirmed delayed diagnostic evaluation",
+      "comparator": "Electronic trigger plus manual review and provider communication versus control",
+      "outcome": "Documented diagnostic follow-up action at final review",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "limitations": "Analyzed trigger-selected cohort not all abnormal findings; post-randomization selection, clustering and manual review burden require appraisal; lung comparison small; no definitive cancer outcome or AI effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E463",
+          "record": "Murphy DR et al. Electronic Trigger-Based Intervention to Reduce Delays in Diagnostic Evaluation for Cancer: A Cluster Randomized Controlled Trial. J Clin Oncol. 2015;33(31):3560–3567. https://doi.org/10.1200/JCO.2015.61.1301 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4622097/\n\nPrimary HTML accessed 2026-12-01, abstract, methods and results. Physician-level cluster randomization; trigger-positive cases manually reviewed. At final seven-month chart review 271/369 versus 190/364 received documented follow-up action (reported RR 1.41, 95% CI 1.25–1.58). Selected trigger-confirmed cohort, not all patients with abnormal findings. No generalized AI effect or definitive cancer outcome; independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T20"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C200",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "In the Australian Future Health Today practice-cluster trial, recorded recommended follow-up at 12 months occurred in 2820/3709 intervention versus 2693/3846 active-control patients (76.0% vs 70.0%); reported adjusted difference 2.6 percentage points (95% CI −2.8 to 7.9), adjusted OR 1.15 (0.87–1.53). Primary superiority was not demonstrated.",
+      "design": "pragmatic cluster randomized trial",
+      "setting": "40 general practices in Victoria and Tasmania; patients with qualifying abnormal blood-test results",
+      "comparator": "Cancer module with education and support versus active CKD module",
+      "outcome": "Recorded guideline-based follow-up at 12 months",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "limitations": "Raw percentages are not the adjusted estimate; EMR outcome definition, open/closed cohorts, active comparator and selection of participating practices constrain interpretation; no established cancer-outcome benefit.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E464",
+          "record": "Chima S et al. Future Health Today and patients at risk of undiagnosed cancer: a pragmatic cluster randomised trial of quality-improvement activities in general practice. Br J Gen Pract. 2025;75(754):e306–e315. https://doi.org/10.3399/BJGP.2024.0491 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12010534/\n\nPrimary HTML accessed 2026-12-01, abstract, methods and results. Practice-cluster trial with active CKD-module comparator. At 12 months, recommended follow-up recorded for 2820/3709 vs 2693/3846; adjusted absolute difference 2.6 points (95% CI −2.8 to 7.9), OR 1.15 (0.87–1.53). Null primary superiority result; outcome ascertainment depended on EMR fields. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T20"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C201",
+      "package": "A",
+      "priority": "first-pass",
+      "wording": "A 2025 review of patient navigation reported follow-up-specific RR 1.23 (95% CI 1.15–1.41; 3 trials, 1008 participants) for abnormal breast screening and RR 1.63 (0.86–2.65; 2 trials, 401 participants) for abnormal cervical screening. Authors rated follow-up evidence low and reported no included study described harms.",
+      "design": "systematic review and meta-analysis",
+      "setting": "Breast and cervical screening/navigation trials",
+      "comparator": "Patient navigation versus control",
+      "outcome": "Follow-up after abnormal screening",
+      "locator": "Primary HTML, Abstract/Results; see research/evidence-pilots/follow-up/extraction.json",
+      "limitations": "Follow-up subsets distinct from larger screening literature; review-authored certainty, not an independent rating by this project; overlap and trial quality need appraisal; absence of described harms is not absence of harm.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E465",
+          "record": "Nelson HD, Cantor AG, Pappas M, Blackie K, Yu Y, Fu R. Patient Navigation Services for Breast and Cervical Cancer Screening and Follow-Up: A Meta-Analysis. JAMA Intern Med. 2025;185(8):976–985. https://doi.org/10.1001/jamainternmed.2025.1590 ; https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2835079\n\nPrimary review HTML accessed 2026-12-01, abstract, table and discussion. Follow-up subset: breast RR 1.23 (1.15–1.41), 3 trials, 1008 participants; cervical RR 1.63 (0.86–2.65), 2 trials, 401 participants. Authors judged strength of follow-up evidence low and reported no included study described harms. Do not equate screening and follow-up or count the review as an additional independent trial. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T20"
+      ],
+      "independentReview": "pending"
+    }
+  ],
+  "notice": "Unreviewed source records and proposed assignments; no proof of support or appointment."
+}
