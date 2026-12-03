@@ -2861,3 +2861,13 @@ Indexed primary PubMed and publisher abstracts inspected 2026-12-04; direct open
 The effect of a checklist on the quality of patient handover from the operating room to the intensive care unit: A randomized controlled trial. J Crit Care. 2016;32:170–174. https://doi.org/10.1016/j.jcrc.2015.12.016 ; https://pubmed.ncbi.nlm.nih.gov/26818630/
 
 Indexed primary PubMed abstract and publisher methods snippet inspected 2026-12-04; direct PubMed challenge. 121 handovers. Indexed abstract labels one percentile interval inconsistently; retain medians and p-value only. Author list and full table to recheck.
+
+## E560
+Wang W. Exact Optimal Confidence Intervals for Hypergeometric Parameters. J Am Stat Assoc. 2015;110:1491–1499. https://doi.org/10.1080/01621459.2014.966191
+
+Indexed primary publisher abstract and author institutional repository record checked 2026-12-04. Exact hypergeometric interval methodology; full appraisal pending. Project routine is simple tail inversion, not a reproduction of optimal interval algorithms.
+
+## E561
+Cohen JF, Korevaar DA, Altman DG et al. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. BMJ Open. 2016;6:e012799. https://doi.org/10.1136/bmjopen-2016-012799
+
+Primary publisher indexed sections on indeterminate and missing index/reference results and PubMed metadata checked 2026-12-04. Diagnostic-accuracy reporting guidance; no clinical AI effect evidence.
