@@ -46,3 +46,7 @@ The previous 115-claim count is historical. The regenerated assignment index now
 ## Public-health evidence packet — pending external assignment
 
 E360–E372 and C186–C193: independently verify forecast-hub targets, seasonal comparators, common evaluation sets, coverage, preprint publication status, methods and official source context. Distinguish shared forecast submissions and descriptive frameworks from independent intervention evidence. Existing historical review-assignment counts are not current; regenerate the complete assignment index before external review. No reviewer appointed.
+
+## Version-pinned candidate — 3 December 2026
+
+The [frozen claim manifest](review-freeze/CLAIMS.json) contains 201 claims across five proposed packages; 42 are first-pass. It preserves exact wording and source IDs, comparator, endpoint, design and limitations, with actual registry blob identities. The [review plan](review-freeze/REVIEW_PLAN.md) adds targeted questions for the recent pilots and a proposed invitation text (not sent). Actual independent appointments and appraisals remain outstanding. Use the existing intake format and record exact versions and disagreements.
