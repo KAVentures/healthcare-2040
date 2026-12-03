@@ -59,3 +59,9 @@ The seven same-primary-locator groups are explicitly declared in [SOURCE_ALIASES
 ## 3 December 2026: selected source reconciliation
 
 E467–E468 register earlier companion reports of MASAI (E026); E469–E474 register six official FHIR R4 specification pages and E475–E477 three Swedish statutory identities. The latter nine resolve nine of the 39 local footnote identity candidates recorded in the [previous source-check audit](../../implementation/infrastructure/context-exchange/REFERENCE_INVENTORY.md). No new claim certainty or independent appraisal is asserted. The canonical source register has changed: generated release snapshots and review packets must be regenerated from a checkout before release.
+
+## Updated structural release inventory — 3 December 2026
+
+The exact release model was executed against the current canonical source, claim, recommendation, theme, assignment and alias registries. It passed 1,030 structural assertions, with zero compile errors or warnings. Inventory: 484 source records, 477 distinct primary locator strings, 201 claims, 12 recommendations, 20 themes, 7 declared alias groups, and zero claims without registered downstream links. The three changed generated snapshots were refreshed; the assignment index and five reviewer packets already matched. There are 266 sources without registered graph dependents; some support prose or related documents rather than registered claims. This is not a measure of citation completeness or clinical validity. Native filesystem CLI and independent appraisal remain outstanding.
+
+E478 records a published Swedish modeled economic analysis; E479–E484 reconcile seven Swedish source-check footnotes into six source identities. An erroneous unrelated correction locator for E468 was withdrawn. The original 39-key local reference queue now has 23 keys pending. No new claim grade or clinical authority is asserted.

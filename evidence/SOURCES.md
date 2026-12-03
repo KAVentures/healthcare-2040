@@ -2392,7 +2392,7 @@ Indexed primary abstract and institutional bibliographic record checked 2026-12-
 ## E468
 Hernström et al. Screening performance and characteristics of breast cancer detected in the Mammography Screening with Artificial Intelligence trial (MASAI). Lancet Digital Health (2025). https://doi.org/10.1016/S2589-7500(24)00267-X ; https://pubmed.ncbi.nlm.nih.gov/39904652/
 
-Indexed primary abstract and publisher table excerpts checked 2026-12-03. Same trial family as E026 and E467; screening detection and reading counts distinct from interval-cancer primary endpoint. Indexed correction DOI https://doi.org/10.1016/j.landig.2025.02.005 requires separate verification; no correction content inferred.
+Indexed primary abstract and publisher table excerpts checked 2026-12-03. Same trial family as E026 and E467; screening detection and reading counts distinct from interval-cancer primary endpoint. Correction-status recheck on 2026-12-03: DOI 10.1016/j.landig.2025.02.005 belongs to an unrelated article, not the MASAI screening report (PMID 40015760); withdrawn from this record as a correction locator. Any actual correction status remains to be verified.
 
 ## E469
 HL7. FHIR R4 (4.0.1): RESTful API, version-aware update. https://hl7.org/fhir/R4/http.html
@@ -2438,3 +2438,42 @@ Official indexed statutory identity confirmed 2026-12-03. Existing transition-pi
 Sveriges riksdag. Lag (2022:913) om sammanhållen vård- och omsorgsdokumentation. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022913-om-sammanhallen-vard-och_sfs-2022-913/ ; https://data.riksdagen.se/dokument/sfs-2022-913.html
 
 Official indexed statutory identity confirmed 2026-12-03. Existing transition-pilot source; actual lawful access, scope and applicable rules require independent legal review.
+
+## Screening economics source reconciliation — 2026-12-03
+
+## E478
+Lyth J et al. Results from a Swedish model-based analysis of the cost-effectiveness of AI-assisted digital mammography. Eur Radiol. 2026;36:754–764. Published online 19 July 2025. https://doi.org/10.1007/s00330-025-11821-9 ; https://pubmed.ncbi.nlm.nih.gov/40684064/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12712019/
+
+Publisher HTML inspected 2026-12-03 (methods, results and discussion); PMC opening blocked. Decision-analytic lifetime model, not measured economic effects. Model assumes full repeat screening participation and same total cancer incidence; 2023 costs. Reported overall lifetime savings and incremental QALYs are modeled outcomes, not realized trial outcomes. Screening-related base-case cost increment was positive. Exact code and separate table reproduction, independent appraisal and local applicability remain pending.
+
+## Swedish service and legislative-context reconciliation — 2026-12-03
+
+## E479
+Sveriges riksdag. Stärkt medicinsk kompetens i kommunal hälso- och sjukvård. Betänkande 2025/26:SoU32. https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/starkt-medicinsk-kompetens-i-kommunal-halso-och_hd01sou32/html/
+
+Official HTML inspected 2026-12-03. Committee proposal and legislative history; proposed commencement 1 August 2026. Not substitute for promulgated amendment or legal opinion.
+
+## E480
+Socialstyrelsen. Sammanhållen vård- och omsorgsdokumentation – samlat stöd för omsorgsgivare. https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/sammanhallen-vard--och-omsorgsdokumentation--samlat-stod/samlat-stod-for-omsorgsgivare/
+
+Official indexed guidance inspected 2026-12-03; local access and applicable conditions not independently appraised.
+
+## E481
+Socialstyrelsen. Sammanhållen vård- och omsorgsdokumentation – samlat stöd för vårdgivare. https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/sammanhallen-vard--och-omsorgsdokumentation--samlat-stod/samlat-stod-for-vardgivare/
+
+Official indexed guidance inspected 2026-12-03. No universal authorization or independent legal review.
+
+## E482
+Socialstyrelsen. Sammanhållen vård- och omsorgsdokumentation. För hälso- och sjukvården och socialtjänsten. https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/juridiskt-stod-for-dokumentation/sammanhallen-vard-och-omsorgsdokumentation/
+
+Official HTML inspected 2026-12-03; distinguishes conditional reading access from permission to write into another provider's records. Companion guidance, not independent outcome evidence.
+
+## E483
+Inera. Nationell patientöversikt – NPÖ. https://www.inera.se/npo ; https://www.inera.se/tjanster/alla-tjanster-a-o/npo---nationell-patientoversikt/
+
+Both locators opened 2026-12-03 and yielded the same service description. Provider-selected visibility, identity, permission and service dependencies; upcoming subscription control 1 February 2027 announced on page. No actual local connection, completeness or AI processing authority established.
+
+## E484
+E-hälsomyndigheten. Etablera den nationella digitala infrastrukturen för data inom hälsa, vård och omsorg. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etablera-den-nationella-digitala-infrastrukturen-for-data-inom-halsa-vard-och-omsorg/
+
+Indexed official assignment page inspected 2026-12-03. Development programme based on plan of 12 December 2025, not verified availability at a particular site.

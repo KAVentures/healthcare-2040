@@ -28,3 +28,7 @@ The values are synthetic. The example is a warning against standalone project ra
 ## Outcome and evidence
 
 Record the selected portfolio and alternatives, assumptions, sources, risk and uncertainty, implementation ownership, downstream resources and public decision rationale. Test incremental whole-pathway value against the comparator. If the intervention relieves burden but not throughput, evaluate whether this was an intended benefit rather than retroactively redefining a failed primary endpoint.
+
+## Evidence-grounded screening case
+
+The [screening investment case](../../research/evidence-pilots/screening-investment/README.md) reconstructs published aggregate screening work and distinguishes the Swedish economic model's lifetime estimates from screening expenses and actual cash. Its separate fictional sequencing laboratory compares eight plans under prerequisites, delayed activation, review and receiving resources, and recurring funding. The results are not local cost estimates, clinical benefits or actual investment recommendations.

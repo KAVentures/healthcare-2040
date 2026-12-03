@@ -378,3 +378,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Version-level capability evidence and clinical endpoint translation
 
 [Research pilot](research/evidence-pilots/versioned-capability/README.md) · [E001 benchmark extraction](research/evidence-pilots/versioned-capability/E001.md) · [Diagnostic collaboration](research/evidence-pilots/versioned-capability/E002.md) · [MASAI trial family](research/evidence-pilots/versioned-capability/MASAI.md) · [Longitudinal protocol](research/evidence-pilots/versioned-capability/PROTOCOL.md) · [Reproducible arithmetic](research/evidence-pilots/versioned-capability/MODEL.md). Exact reported configurations and missingness preserved; no current leaderboard or clinical authority.
+
+## Evidence-grounded screening investment and capacity sequencing
+
+[Research package](research/evidence-pilots/screening-investment/README.md) · [Published evidence extraction](research/evidence-pilots/screening-investment/SOURCE_CHECK.md) · [Economic decomposition](research/evidence-pilots/screening-investment/ECONOMICS.md) · [Operational measurement](research/evidence-pilots/screening-investment/OPERATIONS.md) · [Prospective protocol](research/evidence-pilots/screening-investment/PROTOCOL.md) · [Reproducible model](research/evidence-pilots/screening-investment/MODEL.md). Distinguishes observed screening workloads, published lifetime model outputs, and fictional investment sequencing. No clinical or procurement authorization.
