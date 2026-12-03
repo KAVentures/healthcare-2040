@@ -293,6 +293,12 @@ When evaluating new workflows, ask whether the receiving team has real capacity,
 
 The [proposed cross-setting service architecture](../../implementation/cross-setting-2040/README.md) is a research companion, not local clinical instructions. Its goal is to support professional accountability, not delegate it by default.
 
+### Better stewardship means appropriate treatment, not fewer prescriptions alone
+
+A randomized study in Cambodia did not establish a prescribing reduction, despite a decision-support package. A Tanzanian randomized package reported substantially lower prescribing and met its clinical-failure noninferiority criterion. A geographically allocated Rwandan study also reported reductions, but its concurrent comparison had higher estimates for several serious secondary outcomes. [^hc-e323][^hc-e524][^hc-e353]
+
+These different settings and designs do not tell us what an individual patient should receive. During evaluation, document whether a decision was independently judged appropriate, whether treatment was available and received, whether a referral reached the receiving service and what happened to the patient. An override may be justified or unjustified; agreement is not a substitute for clinical assessment. Use the [local measurement worksheet](../../research/evidence-pilots/stewardship/FIELD_RECORD.md) as a research aid, not prescribing guidance.
+
 ## Regional coordination
 
 An intelligent regional service could help clinicians find appropriate available expertise, prepare information and reconcile referrals. It should not equate directory availability with acceptance, or suggest remote care merely because physical capacity is limited. Patient preferences, continuity, actual staffed resources and clinical suitability matter. Preserve an ordinary route and verify who is responsible for the next step.
@@ -505,7 +511,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e321]: Effects of a Standardized Community Health Worker Intervention on Health Care Utilization Within an Integrated Delivery System. 2025. https://pubmed.ncbi.nlm.nih.gov/40216669/ [Source record E321](../../evidence/SOURCES.md#e321).
 
-[^hc-e323]: Wynberg et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/ [Source record E323](../../evidence/SOURCES.md#e323).
+[^hc-e323]: Wynberg E et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis. 2026;164:108382. https://doi.org/10.1016/j.ijid.2026.108382 [Source record E323](../../evidence/SOURCES.md#e323).
 
 [^hc-e328]: Transitional Care Interventions From Hospital to Community to Reduce Health Care Use and Improve Patient Outcomes: A Systematic Review and Network Meta-Analysis. https://pubmed.ncbi.nlm.nih.gov/38032642/ [Source record E328](../../evidence/SOURCES.md#e328).
 
@@ -547,7 +553,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e352]: A cluster randomized trial assessing the effect of a digital health algorithm on quality of care in Tanzania (DYNAMIC study). https://pubmed.ncbi.nlm.nih.gov/39715234/ [Source record E352](../../evidence/SOURCES.md#e352).
 
-[^hc-e353]: Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. https://pubmed.ncbi.nlm.nih.gov/41746877/ [Source record E353](../../evidence/SOURCES.md#e353).
+[^hc-e353]: Kulinkina AV et al. Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. PLoS Med. 2026;23:e1004692. https://doi.org/10.1371/journal.pmed.1004692 [Source record E353](../../evidence/SOURCES.md#e353).
 
 [^hc-e354]: Archer et al. Collaborative care for depression and anxiety problems. Cochrane review (2012). https://pubmed.ncbi.nlm.nih.gov/23076925/ [Source record E354](../../evidence/SOURCES.md#e354).
 
@@ -638,3 +644,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e521]: Pedersen TA et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy. 2026;58:1003–1014. https://doi.org/10.1055/a-2858-7084 [Source record E521](../../evidence/SOURCES.md#e521).
 
 [^hc-e523]: Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [Source record E523](../../evidence/SOURCES.md#e523).
+
+[^hc-e524]: Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 [Source record E524](../../evidence/SOURCES.md#e524).
