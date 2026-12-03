@@ -51,8 +51,8 @@ All blocked. See [field protocol](PROTOCOL.md) and [readiness workbook](READINES
 
 ## References
 
-[^de-law]: SGB V §39(1a), Krankenhausbehandlung. https://www.gesetze-im-internet.de/sgb_5/__39.html
+[^de-law]: SGB V §39(1a), Krankenhausbehandlung. https://www.gesetze-im-internet.de/sgb_5/__39.html [Source record E495](../../evidence/SOURCES.md#e495).
 [^de-epa]: Federal Ministry of Health. Die ePA für alle. https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle [E056](../../evidence/SOURCES.md#e056).
-[^de-kbv]: KBV. Entlassmanagement. https://www.kbv.de/praxis/verordnungen/entlassmanagement
+[^de-kbv]: KBV. Entlassmanagement. https://www.kbv.de/praxis/verordnungen/entlassmanagement [Source record E497](../../evidence/SOURCES.md#e497).
 
 [Source access and limitations](SOURCE_CHECK.md). Proposed study design, not externally validated.

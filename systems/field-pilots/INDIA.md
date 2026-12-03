@@ -40,10 +40,14 @@ Define independently adjudicated appropriate completed care in the eligible sour
 
 Local clinical, legal, data, ethics, language, patient/community and operational review required. No district or payer value verified. Do not transfer a model's result from a different country or state without actual context and independent evaluation.
 
+## Empirical companion
+
+The [assisted telemedicine evidence and implementation dossier](../../research/evidence-pilots/assisted-telemedicine/README.md) distinguishes utilization, consultation access, actual completed care, and an isolated AI effect. It provides prospective evaluation fields rather than a local clinical or deployment recommendation.
+
 ## References
 
-[^in-cdac]: Centre for Development of Advanced Computing. eSanjeevani national telemedicine service. https://www.cdac.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService
-[^in-moh]: Ministry of Health and Family Welfare. eSanjeevani service description. https://www.mohfw-dohfw.gov.in/offerings/competition-and-awards/details/esanjeevani-MzM2MTNtQWa
-[^in-pib]: Press Information Bureau. eSanjeevani milestone. https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2319427&lang=2&reg=48
+[^in-cdac]: Centre for Development of Advanced Computing. eSanjeevani national telemedicine service. https://www.cdac.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService [Source record E505](../../evidence/SOURCES.md#e505).
+[^in-moh]: Ministry of Health and Family Welfare. eSanjeevani service description. https://www.mohfw-dohfw.gov.in/offerings/competition-and-awards/details/esanjeevani-MzM2MTNtQWa [Source record E506](../../evidence/SOURCES.md#e506).
+[^in-pib]: Press Information Bureau. eSanjeevani milestone. https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2319427&lang=2&reg=48 [Source record E507](../../evidence/SOURCES.md#e507).
 
 [Source access limits](SOURCE_CHECK.md), [India implementation programme](../india/IMPLEMENTATION_2040.md), [rural archetypes](RURAL.md), [field protocol](PROTOCOL.md).

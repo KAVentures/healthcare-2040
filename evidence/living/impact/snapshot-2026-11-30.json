@@ -1,16 +1,16 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 717,
+    "nodes": 743,
     "edges": 516,
-    "sources": 484,
-    "distinct_registered_primary_locators": 477,
+    "sources": 510,
+    "distinct_registered_primary_locators": 503,
     "declared_source_alias_groups": 7,
     "declared_alias_source_records": 7,
     "claims": 201,
     "recommendations": 12,
     "themes": 20,
-    "sources_without_registered_dependents": 266,
+    "sources_without_registered_dependents": 292,
     "claims_without_registered_downstream": 0
   },
   "source_impact": [
@@ -4108,6 +4108,188 @@
     },
     {
       "source": "E484",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E485",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E486",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E487",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E488",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E489",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E490",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E491",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E492",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E493",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E494",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E495",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E496",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E497",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E498",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E499",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E500",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E501",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E502",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E503",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E504",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E505",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E506",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E507",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E508",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E509",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E510",
       "claims": 0,
       "recommendations": 0,
       "themes": 0,

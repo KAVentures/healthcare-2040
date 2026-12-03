@@ -382,3 +382,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Evidence-grounded screening investment and capacity sequencing
 
 [Research package](research/evidence-pilots/screening-investment/README.md) · [Published evidence extraction](research/evidence-pilots/screening-investment/SOURCE_CHECK.md) · [Economic decomposition](research/evidence-pilots/screening-investment/ECONOMICS.md) · [Operational measurement](research/evidence-pilots/screening-investment/OPERATIONS.md) · [Prospective protocol](research/evidence-pilots/screening-investment/PROTOCOL.md) · [Reproducible model](research/evidence-pilots/screening-investment/MODEL.md). Distinguishes observed screening workloads, published lifetime model outputs, and fictional investment sequencing. No clinical or procurement authorization.
+
+## Assisted telemedicine and completed-care evidence
+
+[Research package](research/evidence-pilots/assisted-telemedicine/README.md) · [Primary evidence extraction](research/evidence-pilots/assisted-telemedicine/EXTRACTION.md) · [Prospective protocol](research/evidence-pilots/assisted-telemedicine/PROTOCOL.md) · [Local field record](research/evidence-pilots/assisted-telemedicine/FIELD_RECORD.md) · [Reproducible denominator analysis](research/evidence-pilots/assisted-telemedicine/MODEL.md). National activity, rural service contacts, independently verified completed care and isolated AI effects remain distinct. All 39 historical provisional source-check keys have now been reconciled; independent appraisal remains outstanding.

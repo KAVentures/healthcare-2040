@@ -2477,3 +2477,135 @@ Both locators opened 2026-12-03 and yielded the same service description. Provid
 E-hälsomyndigheten. Etablera den nationella digitala infrastrukturen för data inom hälsa, vård och omsorg. https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/om-oss/regeringsuppdrag/etablera-den-nationella-digitala-infrastrukturen-for-data-inom-halsa-vard-och-omsorg/
 
 Indexed official assignment page inspected 2026-12-03. Development programme based on plan of 12 December 2025, not verified availability at a particular site.
+
+## International source identity reconciliation and assisted telemedicine evidence — 2026-12-03
+
+## E485
+NHS England. Next steps on neighbourhood health and new delivery models. https://www.england.nhs.uk/long-read/next-steps-on-neighbourhood-health-and-new-delivery-models/
+
+Official indexed identity recheck 2026-12-03. NHS England delivery-model planning guidance; indexed official page confirms national determination and local commissioning of existing primary-care contracts. Direct HTML returned browser challenge.
+
+## E486
+NHS England. Neighbourhood health centre guidance for regions and integrated care boards. https://www.england.nhs.uk/long-read/neighbourhood-health-centre-guidance-for-regions-and-integrated-care-boards/
+
+Official indexed identity recheck 2026-12-03. NHS England centre/estate planning guidance; indexed official page confirms planning scope. Direct HTML returned browser challenge.
+
+## E487
+DHSC. Health Bill: supporting joined-up local health and care services, fact sheet. https://www.gov.uk/government/publications/health-bill-supporting-joined-up-local-health-and-care-services-fact-sheet/health-bill-supporting-joined-up-local-health-and-care-services-fact-sheet
+
+Official html identity recheck 2026-12-03. DHSC policy fact sheet published 16 November 2026. Bill description, not proof of enacted or commenced duties.
+
+## E488
+NHS England Digital. Advice and guidance overview for the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-overview
+
+Official html identity recheck 2026-12-03. Clinician-to-clinician advice is distinct from booking. Local service and responsibilities remain to be established.
+
+## E489
+NHS England Digital. Advice and guidance request management. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-request-management
+
+Official html identity recheck 2026-12-03. Describes referrer and provider request management; services may support advice only or both advice and appointments.
+
+## E490
+NHS England Digital. Joint guidance on the use of the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/joint-guidance-on-the-use-of-the-nhs-e-referral-service
+
+Official html identity recheck 2026-12-03. Joint professional/service guidance on referral outcomes, advice, workload and clinical responsibility; verify current local use.
+
+## E491
+NHS England Digital. How to use e-RS for referrers. https://digital.nhs.uk/services/e-referral-service/optimising-e-rs/referrers
+
+Official html identity recheck 2026-12-03. Referrer guidance includes local timescales and practical support; not evidence of actual access or capacity.
+
+## E492
+NHS England. Consultant-led Referral to Treatment Waiting Times Rules and Guidance. https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-guidance/
+
+Official indexed identity recheck 2026-12-03. Official waiting-time rules and reporting guidance index; direct HTML returned browser challenge. No reporting rule inferred beyond distinction from proposed research endpoint.
+
+## E493
+CMS. Improving Prior Authorization Processes FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/improving-prior-authorization-processes
+
+Official html identity recheck 2026-12-03. CMS FAQ on non-drug medical items/services; specified impacted payers excluding FFE QHP issuers have maximum response periods subject to clinical urgency and programme-specific extensions. Reporting levels vary.
+
+## E494
+CMS. Prior Authorization API FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/prior-authorization-api
+
+Official html identity recheck 2026-12-03. CMS prior-authorization API FAQ; technical and policy orientation, not proof of local API availability or actual treatment.
+
+## E495
+Gesetze im Internet. SGB V §39, subsection 1a. https://www.gesetze-im-internet.de/sgb_5/__39.html
+
+Official html identity recheck 2026-12-03. SGB V §39(1a), discharge management; full local legal and contract review still required.
+
+## E496
+German Federal Ministry of Health. Entlassmanagement. https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/e/entlassmanagement
+
+Official html identity recheck 2026-12-03. Federal ministry explanation of discharge management; guidance does not establish local resources.
+
+## E497
+Kassenärztliche Bundesvereinigung. Entlassmanagement. https://www.kbv.de/praxis/verordnungen/entlassmanagement
+
+Official html identity recheck 2026-12-03. KBV discharge management guidance; applicable agreements and local scope require verification.
+
+## E498
+Singapore Ministry of Health. Healthier SG Screening. https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/healthier-sg-screening/
+
+Official html identity recheck 2026-12-03. MOH Healthier SG Screening scheme description; no individual eligibility or actual care established.
+
+## E499
+Singapore Ministry of Health. Community health post expansion and heartland public health screening programme plans, 3 February 2026. https://www.moh.gov.sg/newsroom/community-health-post-expansion-and-heartland-public-health-screening-programme-pla/
+
+Official html identity recheck 2026-12-03. Official parliamentary answer on community health posts and screening plans. Programme context, not observed outcomes.
+
+## E500
+Singapore Health Information Act 2026, published 12 February 2026. https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212
+
+Official indexed identity recheck 2026-12-03. Official Acts Supplement No. 1 of 2026, indexed statutory record. Direct version-specific URL inaccessible in this pass; alternate official index https://sso.agc.gov.sg/Acts-Supp/1-2026/ confirms identity. Commencement and applicability require independent review.
+
+## E501
+Singapore Health Information Act implementation support, service-type timetable and funding conditions. https://www.healthinfo.gov.sg/implementation-support/
+
+Official html identity recheck 2026-12-03. Official HIA implementation-support table: phases September 2027, September 2028 and March 2030, with service-specific contribution/security obligations and distinct grant eligibility. No actual onboarding or award verified.
+
+## E502
+Singapore Health Information Act. NEHR for healthcare providers, updated 24 November 2026. https://www.healthinfo.gov.sg/nehr/
+
+Official html identity recheck 2026-12-03. NEHR provider information; describes access arrangements, not actual permission for the proposed research workflow.
+
+## E503
+Japan Digital Agency. Data definition: E-Prescription Adoption Dashboard. https://www.digital.go.jp/en/resources/govdashboard/electronic-prescription/description
+
+Official html identity recheck 2026-12-03. Official dashboard data definitions updated 7 August 2026. Adoption is facility-based; latest estimated dispensing-registration ratio can exceed 100% and is capped in display. English page is machine-translated; original and local meaning require review.
+
+## E504
+Japan Ministry of Health, Labour and Welfare. 地域包括ケアシステム (community-based integrated care system). https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/index.html
+
+Official html identity recheck 2026-12-03. MHLW Japanese-language community-based integrated care programme page; not a local service agreement or payment rule.
+
+## E505
+Centre for Development of Advanced Computing. eSanjeevani national telemedicine service. https://www.cdac.in/index.aspx?id=product_details&productId=eSanjeevaniNationalTelemedicineService
+
+Official html identity recheck 2026-12-03. C-DAC service description including assisted and direct modes, and advertised clinical decision support. Vendor/developer service claims do not validate clinical benefit.
+
+## E506
+India Ministry of Health and Family Welfare. eSanjeevani service description. https://www.mohfw-dohfw.gov.in/offerings/competition-and-awards/details/esanjeevani-MzM2MTNtQWa
+
+Official indexed identity recheck 2026-12-03. Official ministry service-description identity retrieved from index; direct HTML contained no substantive text. No detailed claim relies on this locator alone.
+
+## E507
+India Press Information Bureau. eSanjeevani milestone, 500 million teleconsultations. https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2319427&lang=2&reg=48
+
+Official html identity recheck 2026-12-03. PIB release 6 October 2026, release ID 2319427; reports 500 million cumulative consultations and platform expansion. Administrative volume, not unique patients, clinical effect or referral completion.
+
+## E508
+Sood S et al. Adoption and utilization of India's eSanjeevani national telemedicine service. Oxford Open Digital Health (2025). https://doi.org/10.1093/oodh/oqaf025 ; https://pubmed.ncbi.nlm.nih.gov/41158553/
+
+Publisher HTML inspected 2026-12-03. Descriptive aggregate programme analysis November 2019–September 2023; over 163 million consultations, over 93% assisted. No patient-level linkage, downstream outcomes or causal comparison. PMC direct opening blocked.
+
+## E509
+Chowhan RS et al. An assisted telemedicine model with digital diagnostics and artificial intelligence-supported clinical decision in hard-to-reach rural communities: a community-based mixed-methods study from Rajasthan, India. Preventive Medicine Reports. 2026;71:103645. https://doi.org/10.1016/j.pmedr.2026.103645 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13659328/
+
+Primary PMC HTML inspected 2026-12-03. Nonrandomized two-PHC comparison, ten villages, records not unique persons, differing ascertainment by arm; intervention bundle includes outreach, diagnostics, physician consultations and AI support. Observed formal consultation contrast does not identify AI-specific effect or completed care.
+
+## E510
+Ghosh Dastidar B et al. Reimagining India's National Telemedicine Service to improve access to care. Lancet Regional Health – Southeast Asia. 2024;30:100480. https://doi.org/10.1016/j.lansea.2024.100480 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11422547/
+
+Primary PMC HTML inspected 2026-12-03. Viewpoint drawing on programme literature and one specialist's experience, not a representative national study or randomized comparison; highlights referral quality, training and feedback gaps.

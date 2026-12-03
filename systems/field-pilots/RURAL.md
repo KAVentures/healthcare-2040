@@ -52,3 +52,7 @@ The earlier [rural service continuity model](../../research/simulations/rural-se
 [^r-kenya]: Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine 32, 3032–3039 (2026). https://doi.org/10.1038/s41591-026-04503-6 [E006](../../evidence/SOURCES.md#e006).
 
 [Source access limitations](SOURCE_CHECK.md), [rural programme](../../implementation/resource-constrained-2040/README.md), [field protocol](PROTOCOL.md).
+
+## Empirical companion: assisted telemedicine
+
+The [assisted-care evidence extraction](../../research/evidence-pilots/assisted-telemedicine/EXTRACTION.md) identifies relevant service-contact evidence, differences in ascertainment, repeat visits, unresolved safety outcomes and the lack of independently confirmed completed referrals. The [prospective protocol](../../research/evidence-pilots/assisted-telemedicine/PROTOCOL.md) separates conventional outreach, assisted telemedicine, reviewed information support and receiving-resource improvements. No numerical transfer or deployment approval follows.

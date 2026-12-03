@@ -58,8 +58,8 @@ The policy framework is not a gate approval. No study dates or deployment permis
 
 [^hc-e223]: DHSC and NHS England. Neighbourhood health framework, 17 March 2026. https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework [Source record E223](../../evidence/SOURCES.md#e223).
 
-[^en-ag]: NHS England Digital. Advice and guidance overview. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-overview
+[^en-ag]: NHS England Digital. Advice and guidance overview. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-overview [Source record E488](../../evidence/SOURCES.md#e488).
 
-[^en-joint]: NHS England Digital. Joint guidance on the use of the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/joint-guidance-on-the-use-of-the-nhs-e-referral-service
+[^en-joint]: NHS England Digital. Joint guidance on the use of the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/joint-guidance-on-the-use-of-the-nhs-e-referral-service [Source record E490](../../evidence/SOURCES.md#e490).
 
 See [official-source recheck](SOURCE_CHECK.md), [comparative protocol](PROTOCOL.md), and [England roadmap](../england/IMPLEMENTATION_2040.md).
