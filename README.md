@@ -416,3 +416,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Treatment access and stewardship: completed care rather than prescribing counts
 
 [Research package](research/evidence-pilots/stewardship/README.md) · [Study comparison](research/evidence-pilots/stewardship/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/stewardship/PROTOCOL.md) · [Field worksheet](research/evidence-pilots/stewardship/FIELD_RECORD.md) · [Model interpretation](research/evidence-pilots/stewardship/MODEL.md). Three distinct cluster studies including null and concerning results; separates actual prescribing, dispensing, referral, independent recovery and service capacity. No prescribing guidance or authorization.
+
+## Version-aware evidence translation and accountable local learning
+
+[Research package](research/evidence-pilots/evidence-translation/README.md) · [Evidence recheck](research/evidence-pilots/evidence-translation/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/evidence-translation/PROTOCOL.md) · [Model interpretation](research/evidence-pilots/evidence-translation/MODEL.md). Reconciles the 2025 and 2026 audit-and-feedback review versions, separates evidence decisions from implementation and evaluation, and accounts for correction and capacity constraints. No clinical authorization.
