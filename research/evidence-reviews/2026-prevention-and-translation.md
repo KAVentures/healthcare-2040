@@ -60,3 +60,7 @@ These are untested project hypotheses. Use comparative designs, prespecified pat
 ## Retrieval and limitations
 
 Targeted web discovery on 30 November 2026 covered screening, randomized early-detection and monitoring trials, diabetes prevention, audit and feedback and trial matching. E237 PubMed abstract was opened; most other numerical extracts were taken from indexed primary article or abstract records; several direct PubMed/PMC opens were blocked. No PDF examined, no comprehensive search, no independent certainty assessment, no pooled effect, no empirical patient data or clinical deployment. Check all numerical extractions, duplicate cohorts, trial registrations, conflicts and complete methods before final publication.
+
+## Diabetes prevention trial-family follow-up — 3 December 2026
+
+The [focused trial-family extraction](../evidence-pilots/prevention-participation/EVIDENCE.md) rechecks E239 and E240 and registers E518 and E519 as a post hoc secondary report and a protocol from the same NCT05056376 study. It separates programme initiation, the reported noninferiority composite, post-intervention preferences and selected engagement associations. The reconstructed stage counts and logical missingness ranges are conditional arithmetic, not reproduced statistical analyses or estimates of a choice-strategy effect. Independent appraisal remains outstanding.
