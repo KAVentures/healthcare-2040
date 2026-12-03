@@ -1,0 +1,605 @@
+{
+  "trial": {
+    "family": "MASAI",
+    "source": "E468",
+    "intervention": {
+      "randomized": 53052,
+      "analyzed": 53043,
+      "reads": 61248,
+      "recalls": 1110,
+      "screenDetected": 338,
+      "invasive": 270,
+      "excluded": 9,
+      "readsPer1000": 1154.6858209377297,
+      "recallsPer1000": 20.92641818901646,
+      "screenDetectedPer1000": 6.372188601700507,
+      "invasivePer1000": 5.09020982976076,
+      "recallWithoutScreenDetection": 772,
+      "recallWithoutScreenDetectionPer1000": 14.554229587315952
+    },
+    "control": {
+      "randomized": 52882,
+      "analyzed": 52872,
+      "reads": 109692,
+      "recalls": 1027,
+      "screenDetected": 262,
+      "invasive": 217,
+      "excluded": 10,
+      "readsPer1000": 2074.670903313663,
+      "recallsPer1000": 19.424269934937207,
+      "screenDetectedPer1000": 4.9553638977152366,
+      "invasivePer1000": 4.10425177787865,
+      "recallWithoutScreenDetection": 765,
+      "recallWithoutScreenDetectionPer1000": 14.46890603722197
+    },
+    "randomized": 105934,
+    "analyzed": 105915,
+    "rawReadCountDifference": -48444,
+    "rawRecallCountDifference": 83,
+    "rawReadingReduction": 0.4416365824308063,
+    "normalizedReadingReduction": 0.443436634170043,
+    "readsAvoidedPer1000": 919.9850823759334,
+    "extraRecallsPer1000": 1.502148254079252,
+    "extraScreenDetectedPer1000": 1.4168247039852702,
+    "extraInvasivePer1000": 0.9859580518821103,
+    "extraRecallsWithoutScreenDetectionPer1000": 0.08532355009398174,
+    "rawConsensusCountDifference": 65,
+    "normalizedConsensusDifference": null,
+    "actualHoursFreed": null,
+    "actualCashSaved": null,
+    "mortalityEffect": null,
+    "clinicalAuthorization": false
+  },
+  "economic": {
+    "source": "E478",
+    "perspective": "healthcare",
+    "priceYear": 2023,
+    "currency": "EUR",
+    "horizon": "lifetime",
+    "cohortPerArm": 1000,
+    "roundedTotalIncrement": -59321,
+    "reportedTotalIncrement": -59320,
+    "roundingDifference": -1,
+    "readingAndLicenseIncrement": 137,
+    "otherScreeningResidual": 415,
+    "screeningIncrement": 552,
+    "modeledDownstreamIncrement": -59872,
+    "reportedQalyGain": 10.8,
+    "actualCostEffect": null,
+    "actualQalyEffect": null,
+    "clinicalAuthorization": false
+  },
+  "sensitivity": 864,
+  "bridge": 648,
+  "basePlans": [
+    {
+      "id": "baseline",
+      "feasible": true,
+      "schedule": [],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 148,
+        "receivingBacklogArea": 24,
+        "financialCost": 0,
+        "capitalCost": 0,
+        "recurrentCost": 0,
+        "candidateReads": 0,
+        "ordinaryReads": 48,
+        "resourceTotals": {
+          "reader": {
+            "used": 144,
+            "unmetOrdinary": 0,
+            "remaining": 24
+          },
+          "reviewer": {
+            "used": 0,
+            "unmetOrdinary": 0,
+            "remaining": 60
+          },
+          "receiver": {
+            "used": 44,
+            "unmetOrdinary": 0,
+            "remaining": 4
+          },
+          "adjudicator": {
+            "used": 42,
+            "unmetOrdinary": 0,
+            "remaining": 42
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "ordinary-first",
+      "feasible": true,
+      "schedule": [
+        {
+          "project": "ordinary",
+          "period": 0
+        }
+      ],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 113,
+        "receivingBacklogArea": 60,
+        "financialCost": 16,
+        "capitalCost": 4,
+        "recurrentCost": 12,
+        "candidateReads": 0,
+        "ordinaryReads": 60,
+        "resourceTotals": {
+          "reader": {
+            "used": 124,
+            "unmetOrdinary": 0,
+            "remaining": 44
+          },
+          "reviewer": {
+            "used": 0,
+            "unmetOrdinary": 0,
+            "remaining": 60
+          },
+          "receiver": {
+            "used": 44,
+            "unmetOrdinary": 0,
+            "remaining": 4
+          },
+          "adjudicator": {
+            "used": 48,
+            "unmetOrdinary": 0,
+            "remaining": 36
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "receiving-first",
+      "feasible": true,
+      "schedule": [
+        {
+          "project": "receiving",
+          "period": 0
+        }
+      ],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 148,
+        "receivingBacklogArea": 24,
+        "financialCost": 29,
+        "capitalCost": 5,
+        "recurrentCost": 24,
+        "candidateReads": 0,
+        "ordinaryReads": 48,
+        "resourceTotals": {
+          "reader": {
+            "used": 144,
+            "unmetOrdinary": 0,
+            "remaining": 24
+          },
+          "reviewer": {
+            "used": 0,
+            "unmetOrdinary": 0,
+            "remaining": 60
+          },
+          "receiver": {
+            "used": 44,
+            "unmetOrdinary": 0,
+            "remaining": 48
+          },
+          "adjudicator": {
+            "used": 42,
+            "unmetOrdinary": 0,
+            "remaining": 42
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "candidate-first",
+      "feasible": true,
+      "schedule": [
+        {
+          "project": "integration",
+          "period": 0
+        },
+        {
+          "project": "candidate",
+          "period": 1
+        }
+      ],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 162,
+        "receivingBacklogArea": 42,
+        "financialCost": 42,
+        "capitalCost": 8,
+        "recurrentCost": 34,
+        "candidateReads": 52,
+        "ordinaryReads": 8,
+        "resourceTotals": {
+          "reader": {
+            "used": 128,
+            "unmetOrdinary": 0,
+            "remaining": 40
+          },
+          "reviewer": {
+            "used": 45,
+            "unmetOrdinary": 0,
+            "remaining": 15
+          },
+          "receiver": {
+            "used": 40,
+            "unmetOrdinary": 0,
+            "remaining": 8
+          },
+          "adjudicator": {
+            "used": 42,
+            "unmetOrdinary": 0,
+            "remaining": 42
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "ordinary-then-receiving",
+      "feasible": true,
+      "schedule": [
+        {
+          "project": "ordinary",
+          "period": 0
+        },
+        {
+          "project": "receiving",
+          "period": 2
+        }
+      ],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 89,
+        "receivingBacklogArea": 31,
+        "financialCost": 41,
+        "capitalCost": 9,
+        "recurrentCost": 32,
+        "candidateReads": 0,
+        "ordinaryReads": 60,
+        "resourceTotals": {
+          "reader": {
+            "used": 124,
+            "unmetOrdinary": 0,
+            "remaining": 44
+          },
+          "reviewer": {
+            "used": 0,
+            "unmetOrdinary": 0,
+            "remaining": 60
+          },
+          "receiver": {
+            "used": 54,
+            "unmetOrdinary": 0,
+            "remaining": 30
+          },
+          "adjudicator": {
+            "used": 53,
+            "unmetOrdinary": 0,
+            "remaining": 31
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "receiving-then-candidate",
+      "feasible": true,
+      "schedule": [
+        {
+          "project": "receiving",
+          "period": 0
+        },
+        {
+          "project": "integration",
+          "period": 1
+        },
+        {
+          "project": "candidate",
+          "period": 2
+        }
+      ],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 153,
+        "receivingBacklogArea": 26,
+        "financialCost": 68,
+        "capitalCost": 13,
+        "recurrentCost": 55,
+        "candidateReads": 48,
+        "ordinaryReads": 12,
+        "resourceTotals": {
+          "reader": {
+            "used": 132,
+            "unmetOrdinary": 0,
+            "remaining": 36
+          },
+          "reviewer": {
+            "used": 40,
+            "unmetOrdinary": 0,
+            "remaining": 20
+          },
+          "receiver": {
+            "used": 46,
+            "unmetOrdinary": 0,
+            "remaining": 46
+          },
+          "adjudicator": {
+            "used": 45,
+            "unmetOrdinary": 0,
+            "remaining": 39
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "candidate-then-receiving",
+      "feasible": true,
+      "schedule": [
+        {
+          "project": "integration",
+          "period": 0
+        },
+        {
+          "project": "candidate",
+          "period": 1
+        },
+        {
+          "project": "receiving",
+          "period": 2
+        }
+      ],
+      "report": {
+        "synthetic": true,
+        "context": "fictional-base",
+        "cutoff": 11,
+        "horizon": 5,
+        "eligible": 60,
+        "mature": 35,
+        "pending": 25,
+        "read": 35,
+        "receivingRequired": 17,
+        "receivingDone": 17,
+        "verified": 35,
+        "recordedVerified": 35,
+        "late": 0,
+        "knownUnfinished": 0,
+        "observedFraction": 1,
+        "verifiedFraction": 1,
+        "backlogArea": 150,
+        "receivingBacklogArea": 26,
+        "financialCost": 67,
+        "capitalCost": 13,
+        "recurrentCost": 54,
+        "candidateReads": 52,
+        "ordinaryReads": 8,
+        "resourceTotals": {
+          "reader": {
+            "used": 128,
+            "unmetOrdinary": 0,
+            "remaining": 40
+          },
+          "reviewer": {
+            "used": 45,
+            "unmetOrdinary": 0,
+            "remaining": 15
+          },
+          "receiver": {
+            "used": 48,
+            "unmetOrdinary": 0,
+            "remaining": 36
+          },
+          "adjudicator": {
+            "used": 45,
+            "unmetOrdinary": 0,
+            "remaining": 39
+          }
+        },
+        "clinicalAuthorization": false
+      }
+    },
+    {
+      "id": "combined-staged",
+      "feasible": false,
+      "schedule": [
+        {
+          "project": "ordinary",
+          "period": 0
+        },
+        {
+          "project": "integration",
+          "period": 1
+        },
+        {
+          "project": "receiving",
+          "period": 2
+        },
+        {
+          "project": "candidate",
+          "period": 3
+        }
+      ],
+      "errors": [
+        {
+          "period": 3,
+          "reason": "period-budget-exceeded",
+          "total": 11,
+          "budget": 10
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "synthetic": true,
+    "contexts": 512,
+    "plannedEvaluations": 4096,
+    "feasibleRuns": 2176,
+    "modeledPeriods": 26112,
+    "counts": {
+      "baseline": {
+        "feasible": 512,
+        "infeasible": 0,
+        "moreVerifiedThanBaseline": 0,
+        "equalVerified": 512,
+        "fewerVerified": 0,
+        "pareto": 512
+      },
+      "ordinary-first": {
+        "feasible": 512,
+        "infeasible": 0,
+        "moreVerifiedThanBaseline": 128,
+        "equalVerified": 384,
+        "fewerVerified": 0,
+        "pareto": 128
+      },
+      "receiving-first": {
+        "feasible": 512,
+        "infeasible": 0,
+        "moreVerifiedThanBaseline": 64,
+        "equalVerified": 448,
+        "fewerVerified": 0,
+        "pareto": 160
+      },
+      "candidate-first": {
+        "feasible": 128,
+        "infeasible": 384,
+        "moreVerifiedThanBaseline": 16,
+        "equalVerified": 80,
+        "fewerVerified": 32,
+        "pareto": 72
+      },
+      "ordinary-then-receiving": {
+        "feasible": 256,
+        "infeasible": 256,
+        "moreVerifiedThanBaseline": 80,
+        "equalVerified": 176,
+        "fewerVerified": 0,
+        "pareto": 32
+      },
+      "receiving-then-candidate": {
+        "feasible": 128,
+        "infeasible": 384,
+        "moreVerifiedThanBaseline": 25,
+        "equalVerified": 76,
+        "fewerVerified": 27,
+        "pareto": 95
+      },
+      "candidate-then-receiving": {
+        "feasible": 128,
+        "infeasible": 384,
+        "moreVerifiedThanBaseline": 24,
+        "equalVerified": 76,
+        "fewerVerified": 28,
+        "pareto": 30
+      },
+      "combined-staged": {
+        "feasible": 0,
+        "infeasible": 512,
+        "moreVerifiedThanBaseline": 0,
+        "equalVerified": 0,
+        "fewerVerified": 0,
+        "pareto": 0
+      }
+    },
+    "clinicalAuthorization": false
+  }
+}
