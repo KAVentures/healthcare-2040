@@ -15,6 +15,8 @@ The preceding [MASAI trial-family extraction](../versioned-capability/MASAI.md) 
 | [SCENARIOS](SCENARIOS.md) | Synthetic assumptions and stress tests |
 | [REFERENCE_RECHECK](REFERENCE_RECHECK.md) | Bounded retrospective bibliographic verification |
 
+Verification: 1,276,086 adapted assertions passed on exact committed pure module and regression bodies; 768 synthetic service contexts, 6,144 plan evaluations, 3,712 feasible runs, and 44,544 modeled periods. Native Node/CI was not awaited. See [model](MODEL.md) for reproduction and limits.
+
 Two layers remain distinct. The empirical layer uses only reported aggregate trial data and explicitly model-based published estimates. The synthetic layer uses invented demand, costs, capacity, investment options and adverse conditions to illustrate mechanisms; it is not fitted to MASAI, estimates no clinical effect and produces no clinical recommendations. The same candidate can relieve a bottleneck in one setting and fail to improve complete service in another.
 
 ## References
