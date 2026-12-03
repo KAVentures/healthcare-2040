@@ -1,0 +1,153 @@
+{
+  "schema": "hc2040-screening-investment/0.1",
+  "checked": "2026-12-03",
+  "trial": {
+    "family": "MASAI",
+    "source": "E468",
+    "related": [
+      "E467",
+      "E026"
+    ],
+    "access": "indexed primary publisher table and primary abstract; cross-checked institutional record; full correction text not verified",
+    "denominator": "analyzed randomized participants, one screening episode per participant in the screening-performance report",
+    "intervention": {
+      "randomized": 53052,
+      "analyzed": 53043,
+      "reads": 61248,
+      "recalls": 1110,
+      "screenDetected": 338,
+      "invasive": 270
+    },
+    "control": {
+      "randomized": 52882,
+      "analyzed": 52872,
+      "reads": 109692,
+      "recalls": 1027,
+      "screenDetected": 262,
+      "invasive": 217
+    },
+    "differenceConsensusMeetings": 65,
+    "reportedRelativeReadingReductionPercent": 44.2,
+    "reportedRecallRatio": {
+      "value": 1.08,
+      "ci": [
+        0.99,
+        1.17
+      ]
+    },
+    "reportedFalsePositiveRatio": {
+      "value": 1.01,
+      "ci": [
+        0.91,
+        1.11
+      ]
+    },
+    "laterEndpoint": {
+      "source": "E026",
+      "intervalCancerRatePer1000": {
+        "intervention": 1.55,
+        "control": 1.76
+      },
+      "ratio": 0.88,
+      "ci": [
+        0.65,
+        1.18
+      ],
+      "noninferiorityMargin": 1.2
+    }
+  },
+  "economic": {
+    "source": "E478",
+    "doi": "10.1007/s00330-025-11821-9",
+    "access": "publisher HTML abstract, methods, results and discussion; linked tables not extracted separately; PMC direct opening blocked",
+    "publishedOnline": "2025-07-19",
+    "issueYear": 2026,
+    "priceYear": 2023,
+    "currency": "EUR",
+    "perspective": "healthcare",
+    "cycles": "annual",
+    "horizon": "lifetime",
+    "cohortPerArm": 1000,
+    "screeningAgeRange": [
+      40,
+      74
+    ],
+    "screeningIntervalYears": 2,
+    "discountRate": 0.03,
+    "adherenceAssumed": 1,
+    "reportedSystem": "Transpara 1.7.0",
+    "assumedDoubleReadingShare": 0.3,
+    "assumedNoAdditionalCancerIncidence": true,
+    "reportedRadiologistHourlyCost": 79,
+    "reportedReadingsPerHour": 29,
+    "reportedUnitReadingCost": 2.7,
+    "base": {
+      "interventionTotal": 3468967,
+      "controlTotal": 3528288,
+      "reportedTotalSaving": 59320,
+      "reportedQalyGain": 10.8,
+      "reportedScreeningIncrement": 552,
+      "reportedReadingCountReduction": 11810,
+      "reportedReadingCostReduction": 20703,
+      "reportedLicenseCost": 20840,
+      "reportedBreakEvenAge": 42
+    },
+    "scenarios": [
+      {
+        "id": "s1",
+        "reportedScreeningIncrement": -5394,
+        "reportedQalyGain": null,
+        "reportedTotalIncrement": null
+      },
+      {
+        "id": "s2",
+        "reportedScreeningIncrement": -8439,
+        "reportedQalyGain": 8.8,
+        "reportedTotalIncrement": null
+      },
+      {
+        "id": "s3",
+        "reportedScreeningIncrement": -29376,
+        "reportedQalyGain": 5.2,
+        "reportedTotalIncrement": null
+      },
+      {
+        "id": "s4",
+        "reportedScreeningIncrement": 31752,
+        "reportedQalyGain": null,
+        "reportedTotalIncrement": -28120
+      }
+    ],
+    "probabilistic": {
+      "simulations": 1000,
+      "dominantShare": 0.952,
+      "lowerQalyShare": 0.033,
+      "higherCostHigherQalyShare": 0.015,
+      "reportedCostEffectiveShare": 0.967,
+      "reportedWtpEuroPerQaly": 50000
+    },
+    "limitations": [
+      "Modeled results, not measured realized costs or lifetime QALYs",
+      "Published model assumed no additional total cancers detected and 100% screening adherence",
+      "Some stage-specific costs, utilities and later transitions imputed or transferred",
+      "2023 unit costs; no current local procurement price established",
+      "Not a reproduction of the Markov model, not an update using 2026 interval-cancer outcomes",
+      "Read-count reduction, discounted read-cost reduction and nominal unit price cannot be multiplied indiscriminately",
+      "No real local downstream diagnostic or treatment capacity data"
+    ]
+  },
+  "unknownLocal": [
+    "eligible demand",
+    "actual reader time distribution",
+    "review and consensus work",
+    "diagnostic work per recall",
+    "treatment and surveillance resources",
+    "patient burden",
+    "current local license and integration costs",
+    "staffing and cash conversion",
+    "ordinary alternatives",
+    "recurring funding",
+    "current clinical validation",
+    "independent authority"
+  ]
+}
