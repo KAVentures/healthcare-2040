@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "contexts": 576,
+    "policyEvaluations": 7560000,
+    "matchedStressSettings": 2520000,
+    "byMode": {
+      "pooled": {
+        "plans": 576,
+        "infeasible": 0,
+        "evaluations": 2520000,
+        "resourceViolations": 2504625,
+        "baselineShortfalls": 24000,
+        "meanVariance": 0.006105107884208193,
+        "conditionalMeanVariance": 0.012769908876122426,
+        "feasibleEvaluations": 15375,
+        "shortfallUnits": 53259125
+      },
+      "nominal": {
+        "plans": 576,
+        "infeasible": 16,
+        "evaluations": 2450000,
+        "resourceViolations": 1441250,
+        "baselineShortfalls": 24000,
+        "meanVariance": 0.013628468069956321,
+        "conditionalMeanVariance": 0.014608811677980896,
+        "feasibleEvaluations": 1008750,
+        "shortfallUnits": 22330125
+      },
+      "robust": {
+        "plans": 576,
+        "infeasible": 208,
+        "evaluations": 1610000,
+        "resourceViolations": 464375,
+        "baselineShortfalls": 16000,
+        "meanVariance": 0.023878164859117305,
+        "conditionalMeanVariance": 0.023730794713913844,
+        "feasibleEvaluations": 1145625,
+        "shortfallUnits": 2583000
+      }
+    },
+    "robustTrainingViolations": 0,
+    "pooledNominalViolations": 563
+  },
+  "checks": 289
+}

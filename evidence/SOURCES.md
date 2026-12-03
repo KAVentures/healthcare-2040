@@ -2911,3 +2911,13 @@ Primary publisher HTML abstract, methods and discussion opened 2026-12-04. Publi
 Wesołowski J, Wieczorkowski R, Wójciak W. Recursive Neyman algorithm for optimum sample allocation under box constraints on sample sizes in strata. Survey Methodology. 2024;50(2):487–511. Statistics Canada. https://www150.statcan.gc.ca/n1/pub/12-001-x/2024002/article/00003-eng.htm
 
 Statistics Canada official HTML primary abstract and recommended citation inspected 2026-12-04. Box-constrained optimum stratified allocation methodology. Full article and independent appraisal pending; the project cost-constrained integer dynamic program is independently derived and is not RNABOX.
+
+## E570
+World Health Organization. Workload indicators of staffing need: user's manual, second edition. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240070066
+
+WHO official publication landing and WISN tool description checked 2026-12-04; workload-based staffing methodology. Full manual not appraised.
+
+## E571
+Bertsimas D, Sim M. The Price of Robustness. Operations Research. 2004;52(1):35–53. https://doi.org/10.1287/opre.1030.0065
+
+INFORMS indexed primary bibliographic record and abstract checked 2026-12-04. Robust optimization methodology, no clinical AI effect evidence. Project model is separate finite enumeration.
