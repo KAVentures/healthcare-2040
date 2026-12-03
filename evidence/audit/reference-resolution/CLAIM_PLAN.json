@@ -1,0 +1,153 @@
+{
+  "notice": "Editorial extraction; no independent appraisal",
+  "rows": [
+    {
+      "id": "C228",
+      "sources": [
+        "E244"
+      ],
+      "text": "In the 355-chart oncology prescreening evaluation, the primary paper's Results report assisted versus staff-alone chart accuracy of 76.1% versus 71.5%, whereas its abstract reports 76.5% versus 71.1%.",
+      "design": "randomized paired retrospective chart evaluation",
+      "setting": "Community oncology records; lung and colorectal cancer",
+      "comparator": "Assisted versus unassisted research staff",
+      "outcome": "Chart-element abstraction accuracy",
+      "limitations": "Unresolved abstract/Results discrepancy; no patient-level enrollment effect; registration after completion; specific closed model and selected staff.",
+      "themeIds": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R007"
+      ],
+      "package": "A",
+      "priority": "first-pass"
+    },
+    {
+      "id": "C229",
+      "sources": [
+        "E244"
+      ],
+      "text": "The same prescreening evaluation reported mean review time of 37.4 versus 37.8 minutes (p=0.513) for assisted versus unassisted staff.",
+      "design": "randomized paired retrospective chart evaluation",
+      "setting": "355 selected oncology charts",
+      "comparator": "Assisted versus unassisted staff",
+      "outcome": "Chart review time",
+      "limitations": "Secondary endpoint not powered for efficiency; no demonstrated time superiority, equivalence, actual enrollment or cash saving.",
+      "themeIds": [
+        "T04",
+        "T18"
+      ],
+      "recommendations": [
+        "R002"
+      ],
+      "package": "C",
+      "priority": "first-pass"
+    },
+    {
+      "id": "C230",
+      "sources": [
+        "E241"
+      ],
+      "text": "LINK-HF2 analyzed 171 of 176 randomized participants and reported 13/80 versus 17/91 participants with heart-failure rehospitalization (HR 0.90, 95% CI 0.43–1.84), with composite endpoint HR 1.03 (0.63–1.70).",
+      "design": "randomized feasibility trial with exploratory clinical endpoints",
+      "setting": "Five US Veterans Affairs centers; postdischarge heart failure",
+      "comparator": "Clinician notification versus suppressed notification; sensor in both arms",
+      "outcome": "Heart-failure rehospitalization and composite clinical endpoint",
+      "limitations": "Five intervention withdrawals before discharge, exploratory clinical estimates, censoring and selected population; no established superiority or equivalence.",
+      "themeIds": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "package": "A",
+      "priority": "first-pass"
+    },
+    {
+      "id": "C231",
+      "sources": [
+        "E241"
+      ],
+      "text": "LINK-HF2 reported 108 communicated and 98 protocol-suppressed notifications among 206 intervention notifications; 16 of those communicated had no documented successful patient contact.",
+      "design": "descriptive process measures within randomized trial",
+      "setting": "LINK-HF2 intervention arm",
+      "comparator": "Generated versus communicated notifications and actual contact",
+      "outcome": "Notification-level process measures",
+      "limitations": "Repeated notifications per patient; suppression is not failed contact; no appropriateness or outcome inference.",
+      "themeIds": [
+        "T03",
+        "T05",
+        "T20"
+      ],
+      "recommendations": [
+        "R010"
+      ],
+      "package": "B",
+      "priority": "first-pass"
+    },
+    {
+      "id": "C232",
+      "sources": [
+        "E241"
+      ],
+      "text": "LINK-HF2 reported post hoc recurrent alert-day HR 0.76 (95% CI 0.60–0.97), with competing-risk sensitivity rate ratio 0.71 (0.44–1.15).",
+      "design": "post hoc recurrent event analysis within randomized trial",
+      "setting": "US postdischarge heart-failure monitoring",
+      "comparator": "Notifications shared versus not shared",
+      "outcome": "Algorithm-detected alert-days",
+      "limitations": "Different estimands, exploratory analysis; reduction in notifications is not established improvement in clinical outcomes.",
+      "themeIds": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [],
+      "package": "A",
+      "priority": "first-pass"
+    },
+    {
+      "id": "C233",
+      "sources": [
+        "E237",
+        "E238"
+      ],
+      "text": "In the same TIM-HF2 trial family, 671 of 765 and 673 of 773 original full-analysis participants entered the one-year extension after remote management ended; reported weighted days-lost percentages in the extension were 5.95% versus 6.64%, without a significant difference.",
+      "design": "extended follow-up of randomized trial",
+      "setting": "Selected heart-failure patients in Germany",
+      "comparator": "Previously assigned structured remote management versus usual care",
+      "outcome": "Percentage of days lost to cardiovascular admission or all-cause death during extension",
+      "limitations": "Extension underpowered; do not treat nonentrants as missing binary outcomes, infer equivalence, or count as independent trial.",
+      "themeIds": [
+        "T02",
+        "T18"
+      ],
+      "recommendations": [
+        "R008"
+      ],
+      "package": "B",
+      "priority": "first-pass"
+    },
+    {
+      "id": "C234",
+      "sources": [
+        "E247"
+      ],
+      "text": "A 500-participant randomized outreach trial reported colorectal screening uptake of 36% versus 27.6% at three months and 45.6% versus 36.4% at six months for a theory-based WhatsApp outreach bundle versus a text reminder.",
+      "design": "open-label randomized trial",
+      "setting": "WhatsApp-accessible community participants aged 50–75",
+      "comparator": "Education, tailored assessment and practical access information versus standard text reminder",
+      "outcome": "Reported screening uptake",
+      "limitations": "Indexed abstract; exact endpoint denominators and follow-up unavailable; bundled intervention not isolated generative AI, no mortality effect.",
+      "themeIds": [
+        "T03",
+        "T08",
+        "T18"
+      ],
+      "recommendations": [
+        "R005"
+      ],
+      "package": "B",
+      "priority": "first-pass"
+    }
+  ]
+}
