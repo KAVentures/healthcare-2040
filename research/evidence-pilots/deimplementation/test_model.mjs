@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluate,levels,policies,summarize} from './model.mjs';
+const x={n:1000,low:.2,sensitivity:.8,specificity:.9,override:.5,rescue:.5,observed:.9,demand:100,minutes:10};
+test('unchanged service has zero modeled removals or omissions',()=>{const a=evaluate(x,policies[0]);assert.equal(a.removed,0);assert.equal(a.omitted,0);assert.equal(a.netReleased,0);});
+test('perfect specificity prevents false removals',()=>assert.equal(evaluate({...x,specificity:1},policies[3]).omitted,0));
+test('rescue redistributes missed care to late care, not to timely care',()=>{const a=evaluate({...x,rescue:1},policies[3]);assert.equal(a.omitted,0);assert.ok(a.late>0);});
+test('missing outcomes weaken upper bounds',()=>{const a=evaluate({...x,observed:.5},policies[3]);const b=evaluate({...x,observed:1},policies[3]);assert.ok(a.missingUpper>=b.missingUpper);assert.ok(Math.abs(b.missingUpper-b.omissionRate)<1e-12);});
+test('invalid inputs rejected',()=>assert.throws(()=>evaluate({...x,specificity:1.1},policies[1])));
+test('grid count and invariants',()=>{const s=summarize(levels,policies);assert.equal(s.contexts,65536);assert.equal(s.comparisons,262144);assert.equal(s.checks,1835008);});

@@ -632,6 +632,10 @@ Policy proposal: fund the best feasible ordinary follow-up, active outreach and 
 
 Policy proposal: randomly allocate rollout order where appropriate and retain a credible ordinary-care comparator. A stepped-wedge trial requires calendar-time and cluster-aware analysis, with specific reporting guidance (C235–C236).[^hc-e532][^hc-e533] When a service takes time to mature, an immediate-effect estimate can misrepresent the exposure-horizon average (C237).[^hc-e534] Methodological power results depend on the target and design (C238); budget qualified local power calculations rather than importing a generic multiplier.[^hc-e535] EPOCH, a non-AI emergency-surgery quality improvement programme, did not demonstrate a 90-day survival benefit (C239).[^hc-e536] Require independent patient outcomes and report resource displacement, version changes, missing outcomes and adverse events before expansion. [Research dossier](../../research/evidence-pilots/phased-rollout/README.md).
 
+## Remove unnecessary work without rationing necessary care
+
+Compare simplification, a non-AI active comparator, and incremental AI support. Selected behavioral interventions changed inappropriate prescribing, but persistence differed after withdrawal.[^hc-e537][^hc-e538] Another trial reported a balancing glycemic signal; correction reconciliation remains pending.[^hc-e539][^hc-e540] A pooled review found heterogeneity.[^hc-e542] Budget for independent adjudication, patient appeals, staffed restoration and net redeployment, not just lower volumes. [Research programme](../../research/evidence-pilots/deimplementation/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1053,3 +1057,13 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e535]: Kenny A, Voldal EC, Xia F, Chan KCG, Heagerty PJ, Hughes JP. Factors affecting power in stepped wedge trials when the treatment effect varies with time. Trials. 2026;27:241. https://doi.org/10.1186/s13063-026-09558-x [Source record E535](../../evidence/SOURCES.md#e535).
 
 [^hc-e536]: Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2 [Source record E536](../../evidence/SOURCES.md#e536).
+
+[^hc-e537]: Meeker D, Linder JA, Fox CR et al. Effect of Behavioral Interventions on Inappropriate Antibiotic Prescribing Among Primary Care Practices: A Randomized Clinical Trial. JAMA. 2016;315:562–570. https://doi.org/10.1001/jama.2016.0275 [Source record E537](../../evidence/SOURCES.md#e537).
+
+[^hc-e538]: Linder JA, Meeker D, Fox CR et al. Effects of Behavioral Interventions on Inappropriate Antibiotic Prescribing in Primary Care 12 Months After Stopping Interventions. JAMA. 2017;318:1391–1392. https://doi.org/10.1001/jama.2017.11152 [Source record E538](../../evidence/SOURCES.md#e538).
+
+[^hc-e539]: Persell SD, Petito LC, Lee JY et al. Reducing Care Overuse in Older Patients Using Professional Norms and Accountability: A Cluster Randomized Controlled Trial. Ann Intern Med. 2024;177:324–334. https://doi.org/10.7326/M23-2183 [Source record E539](../../evidence/SOURCES.md#e539).
+
+[^hc-e540]: Correction: Reducing Care Overuse in Older Patients Using Professional Norms and Accountability. Ann Intern Med. 2024;177:692. https://doi.org/10.7326/L24-0117 [Source record E540](../../evidence/SOURCES.md#e540).
+
+[^hc-e542]: Effectiveness of different de-implementation strategies in primary care: systematic review and meta-analysis. BMJ Med. 2025;4:e001343. https://doi.org/10.1136/bmjmed-2025-001343 [Source record E542](../../evidence/SOURCES.md#e542).

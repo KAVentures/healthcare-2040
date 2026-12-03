@@ -2746,3 +2746,33 @@ Publisher HTML abstract and methods overview inspected 2026-12-03. Design-specif
 Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2
 
 Primary PubMed abstract inspected 2026-12-03. Non-AI bundle, 93 hospitals and 15 geographical clusters. Full trial appraisal pending.
+
+## E537
+Meeker D, Linder JA, Fox CR et al. Effect of Behavioral Interventions on Inappropriate Antibiotic Prescribing Among Primary Care Practices: A Randomized Clinical Trial. JAMA. 2016;315:562–570. https://doi.org/10.1001/jama.2016.0275
+
+Indexed primary abstract checked 2026-12-03. 47 practices, 248 clinicians; factorial interventions, education in all arms. Process endpoint; no general AI effect.
+
+## E538
+Linder JA, Meeker D, Fox CR et al. Effects of Behavioral Interventions on Inappropriate Antibiotic Prescribing in Primary Care 12 Months After Stopping Interventions. JAMA. 2017;318:1391–1392. https://doi.org/10.1001/jama.2017.11152
+
+Primary PMC Methods and Results opened 2026-12-03. Follow-up of E537, not a separate trial. Five clinicians excluded after departure.
+
+## E539
+Persell SD, Petito LC, Lee JY et al. Reducing Care Overuse in Older Patients Using Professional Norms and Accountability: A Cluster Randomized Controlled Trial. Ann Intern Med. 2024;177:324–334. https://doi.org/10.7326/M23-2183
+
+Primary PubMed abstract opened 2026-12-03. Linked correction E540 not inspected in full; extraction provisional. Single system and adverse glycemic signal.
+
+## E540
+Correction: Reducing Care Overuse in Older Patients Using Professional Norms and Accountability. Ann Intern Med. 2024;177:692. https://doi.org/10.7326/L24-0117
+
+Bibliographic identity confirmed 2026-12-03 via PubMed 38621249; corrected passage unavailable. Same report family as E539.
+
+## E541
+Kullgren JT, Kim HM, Slowey M et al. Using Behavioral Economics to Reduce Low-Value Care Among Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2024;184:281–290. https://doi.org/10.1001/jamainternmed.2023.7703
+
+Primary PubMed abstract and figure captions opened 2026-12-03. Patient-month denominator; eight clinics; combined endpoint, individual components not significant.
+
+## E542
+Effectiveness of different de-implementation strategies in primary care: systematic review and meta-analysis. BMJ Med. 2025;4:e001343. https://doi.org/10.1136/bmjmed-2025-001343
+
+Indexed publisher and primary abstract checked 2026-12-03. Search through July 2024; 140 eligible trials. Overlap with individual reports must be mapped; not AI-specific.

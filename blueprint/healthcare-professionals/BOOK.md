@@ -495,6 +495,10 @@ Practical proposal: evaluate the complete local workflow, including noncontact, 
 
 Proposed practice: document the exact service version and ordinary-care route, preserve all eligible episodes and report incomplete handoffs. A randomized phased cluster trial must account for changing calendar conditions (C235) and has its own reporting guidance (C236).[^hc-e532][^hc-e533] A delayed effect may make a constant immediate-effect estimate misleading (C237).[^hc-e534] A large non-AI emergency-surgery improvement trial did not demonstrate a survival benefit (C239).[^hc-e536] Use qualified independent outcome adjudication and locally approved escalation and fallback. [Protocol](../../research/evidence-pilots/phased-rollout/PROTOCOL.md).
 
+## Safe de-implementation in everyday practice
+
+Independently review indication rules and preserve clinical exceptions. A patient-month composite improved in one non-AI trial without clear component effects.[^hc-e541] Another trial reported a glycemic balancing signal; correction reconciliation remains pending.[^hc-e539][^hc-e540] Never interpret missing indication as proof that care is unnecessary. Record deferred and restored necessary care, including late completions. [Research programme](../../research/evidence-pilots/deimplementation/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -694,3 +698,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e534]: Kenny A, Voldal EC, Xia F, Heagerty PJ, Hughes JP. Analysis of stepped wedge cluster randomized trials in the presence of a time-varying treatment effect. Stat Med. 2022;41(22):4311–4339. https://doi.org/10.1002/sim.9511 [Source record E534](../../evidence/SOURCES.md#e534).
 
 [^hc-e536]: Peden CJ et al. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet. 2019;393(10187):2213–2221. https://doi.org/10.1016/S0140-6736(18)32521-2 [Source record E536](../../evidence/SOURCES.md#e536).
+
+[^hc-e539]: Persell SD, Petito LC, Lee JY et al. Reducing Care Overuse in Older Patients Using Professional Norms and Accountability: A Cluster Randomized Controlled Trial. Ann Intern Med. 2024;177:324–334. https://doi.org/10.7326/M23-2183 [Source record E539](../../evidence/SOURCES.md#e539).
+
+[^hc-e540]: Correction: Reducing Care Overuse in Older Patients Using Professional Norms and Accountability. Ann Intern Med. 2024;177:692. https://doi.org/10.7326/L24-0117 [Source record E540](../../evidence/SOURCES.md#e540).
+
+[^hc-e541]: Kullgren JT, Kim HM, Slowey M et al. Using Behavioral Economics to Reduce Low-Value Care Among Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2024;184:281–290. https://doi.org/10.1001/jamainternmed.2023.7703 [Source record E541](../../evidence/SOURCES.md#e541).
