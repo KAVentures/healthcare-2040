@@ -2791,3 +2791,23 @@ Indexed publisher reporting guidance checked 2026-12-03. Not AI effect evidence.
 US FDA. Non-Inferiority Clinical Trials to Establish Effectiveness: Guidance for Industry. November 2016. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials
 
 Official guidance landing page checked 2026-12-03. Drug effectiveness guidance, not AI authorization.
+
+## E546
+Ancker JS, Edwards A, Nosal S, Hauser D, Mauer E, Kaushal R. Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system. BMC Med Inform Decis Mak. 2017;17:36. https://doi.org/10.1186/s12911-017-0430-8 ; https://pubmed.ncbi.nlm.nih.gov/28395667/
+
+Publisher and PMC indexed main-text Results and Discussion inspected 2026-12-03. Retrospective data; causal effects and direct informativeness not established. Abstract and main text reverse the rough repeat proportions; use explicit main-text medians.
+
+## E547
+Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/
+
+Indexed publisher and primary abstract checked 2026-12-03; direct PubMed challenge. Early termination for treatment delays. Alert-level outcome is not clinical outcome.
+
+## E548
+Powers EM et al. Efficacy and unintended consequences of hard-stop alerts in electronic health record systems: a systematic review. J Am Med Inform Assoc. 2018;25:1556–1566. https://doi.org/10.1093/jamia/ocy112 ; https://pubmed.ncbi.nlm.nih.gov/30239810/
+
+Indexed primary abstract, publisher and PMC excerpts checked 2026-12-03; overlap with E547 must be mapped. Counts of studies reporting harms are not patient incidence.
+
+## E549
+Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/
+
+Indexed primary abstract and publisher Summary checked 2026-12-03. Nine Dutch ICUs, different baseline alert deployment. Process endpoint, not patient harm or general AI effect.

@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluate,grid,levels,policies,summarize} from './model.mjs';
+const x={n:1000,prevalence:.2,sensitivity:.8,specificity:.9,repeat:.3,capacity:150,urgentShare:.2,background:80,reserve:.2};
+test('zero capacity does not resolve episodes',()=>{const a=evaluate({...x,capacity:0},policies[0]);assert.equal(a.alertWork,0);assert.equal(a.backgroundDone,0);assert.equal(a.totalMiss,280);});
+test('unlimited capacity leaves detection and suppression misses',()=>{const a=evaluate({...x,capacity:100000},policies[3]);assert.ok(Math.abs(a.urgentMiss-8)<1e-9);assert.ok(Math.abs(a.routineMiss-(160-160*.8*.85))<1e-9);});
+test('protected urgent admission is not reduced by suppression',()=>{const a=evaluate(x,policies[0]);const b=evaluate(x,policies[3]);assert.equal(a.urgentDone,b.urgentDone);});
+test('zero repeated load removes duplicates',()=>assert.equal(evaluate({...x,repeat:0},policies[0]).duplicate,0));
+test('invalid proportion rejected',()=>assert.throws(()=>evaluate({...x,prevalence:1.1},policies[0])));
+test('small matched grid',()=>{const s=summarize({prevalence:[.1],sensitivity:[.8],specificity:[.9],repeat:[.3],capacity:[50,100],urgentShare:[.2],background:[100],reserve:[0,.5]},policies);assert.equal(s.contexts,4);assert.equal(s.evaluations,16);assert.equal(s.checks,144);});
+test('saved full summary dimensions',async()=>{const fs=await import('node:fs/promises');const s=JSON.parse(await fs.readFile(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(s.contexts,312500);assert.equal(s.evaluations,1250000);assert.equal(s.checks,11250000);});
