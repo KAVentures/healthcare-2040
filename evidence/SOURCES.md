@@ -1179,14 +1179,14 @@ Mortality and morbidity 1 year after stopping a remote patient management interv
 Indexed follow-up abstract; same original trial, not independent evidence. No significant difference in follow-up primary measure.
 
 ## E239
-An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563
+Mathioudakis N et al. An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial. JAMA. 2025;334(23):2079–2089. https://doi.org/10.1001/jama.2025.19563 ; https://pubmed.ncbi.nlm.nih.gov/41144242/
 
-Indexed primary publisher abstract and results; prespecified noninferiority margin 15 percentage points for composite endpoint. Direct PubMed retrieval restricted.
+Rechecked 2026-12-03, publisher HTML Methods and Results. NCT05056376; 368 randomized, composite surrogate endpoint, missing 12-month visits classified as nonachievement in primary analysis; 15 percentage-point noninferiority margin. E240 and E518 report the same trial family. No independent appraisal, diabetes incidence effect or realized cost savings established.
 
 ## E240
-Patient engagement, acceptability, and preference of artificial intelligence versus human coaching for diabetes prevention (2026). https://pubmed.ncbi.nlm.nih.gov/42982853/
+Lalani B, Eaton C, Zade D et al. Patient engagement, acceptability, and preference of artificial intelligence versus human coaching for diabetes prevention. npj Digit Med. 2026;9:849. https://doi.org/10.1038/s41746-026-03063-w ; https://pubmed.ncbi.nlm.nih.gov/42982853/
 
-Indexed secondary report from the same N=368 trial as E239; do not treat as independent replication.
+Rechecked PubMed abstract and figure captions 2026-12-03; publisher early accepted version also identified, direct PMC blocked. Same NCT05056376 cohort as E239, 272 preference/acceptability survey respondents (142 AI, 130 human). Engagement differs from clinical benefit; post-intervention preference is not a randomized choice strategy.
 
 ## E241
 Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422
@@ -2655,3 +2655,8 @@ Official indexed HTML landing/overview checked 2026-12-03. Resource page updated
 Lalani B, Siew G, Valdez Y et al. User Engagement and Feature Preferences in an AI-Powered mHealth Intervention for Diabetes Prevention: Secondary Analysis of a Randomized Controlled Trial. JMIR Mhealth Uhealth. 2026;14:e92981. https://doi.org/10.2196/92981 ; https://pubmed.ncbi.nlm.nih.gov/42685343/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13583526/
 
 Primary PMC HTML Methods and Results inspected 2026-12-03. Post hoc complete-case analysis of 151 AI-assigned participants from E239 (NCT05056376); same trial family, not an independent trial. Observational engagement associations and feature survey (128 respondents); residual confounding, selection and reverse causation possible. No engagement intervention effect established.
+
+## E519
+Effectiveness of artificial intelligence vs. human coaching in diabetes prevention: a study protocol for a randomized controlled trial. Trials (2024). https://doi.org/10.1186/s13063-024-08177-8 ; https://pubmed.ncbi.nlm.nih.gov/38755706/
+
+PubMed abstract checked 2026-12-03. Protocol for NCT05056376, same study family as E239, E240 and E518; planned eligibility and endpoints, not independent outcome evidence. Full protocol, registry history and amendments not independently appraised.
