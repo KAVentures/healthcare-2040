@@ -683,6 +683,79 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C212",
+      "priority": "first-pass",
+      "proposition": "The primary, preference, engagement and protocol publications of the diabetes-prevention trial refer to NCT05056376; their analyses do not constitute four independent randomized comparisons.",
+      "design": "trial family identification",
+      "setting": "Randomized referral trial and related reports",
+      "comparator": "Protocol, primary report and secondary analyses",
+      "outcome": "Evidence identity and analysis populations",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/prevention-participation/EVIDENCE.md",
+      "existing_limitations": "Registry amendment history and full protocol not independently reviewed; separate estimands must be retained.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E239",
+          "locator": "https://doi.org/10.1001/jama.2025.19563",
+          "preferred_source_id": "E239"
+        },
+        {
+          "id": "E240",
+          "locator": "https://doi.org/10.1038/s41746-026-03063-w",
+          "preferred_source_id": "E240"
+        },
+        {
+          "id": "E518",
+          "locator": "https://doi.org/10.2196/92981",
+          "preferred_source_id": "E518"
+        },
+        {
+          "id": "E519",
+          "locator": "https://doi.org/10.1186/s13063-024-08177-8",
+          "preferred_source_id": "E519"
+        }
+      ],
+      "themes": [
+        "T10",
+        "T18"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C221",
+      "priority": "first-pass",
+      "proposition": "The June 2026 Cochrane audit-and-feedback review version reports the same headline 292 studies, 678 arms and mean desired-practice improvement of 6.2 percentage points (95% CI 4.1–8.2) as the 2025 version.",
+      "design": "review-version comparison",
+      "setting": "Professional-practice audit and feedback",
+      "comparator": "2025 and 2026 versions of one review",
+      "outcome": "Review headline counts and practice effect",
+      "existing_locator": "Dated registered extraction; research/evidence-pilots/evidence-translation/EVIDENCE.md",
+      "existing_limitations": "Do not sum versions; full version diff unavailable. Not an AI-specific or patient-health effect; review-rated certainty not independently assessed.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E242",
+          "locator": "https://doi.org/10.1002/14651858.CD000259.pub4",
+          "preferred_source_id": "E242"
+        },
+        {
+          "id": "E525",
+          "locator": "https://doi.org/10.1002/14651858.CD000259.pub5",
+          "preferred_source_id": "E525"
+        }
+      ],
+      "themes": [
+        "T10"
+      ],
+      "recommendations": [
+        "R004"
+      ],
+      "review_status": "pending"
     }
   ]
 }
