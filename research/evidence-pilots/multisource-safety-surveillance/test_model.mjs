@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {overlap,pattern,evaluate,estimateStrata,levels,policies,summarize} from './model.mjs';
+const eps=1e-9;
+test('Fréchet bounds and pattern conservation',()=>{for(const t of [0,.5,1]){const p=pattern(.6,.5,t);assert.ok(Math.abs(p.reduce((a,b)=>a+b,0)-1)<eps);assert.ok(Math.abs(p[1]+p[3]-.6)<eps);assert.ok(Math.abs(p[2]+p[3]-.5)<eps);}assert.ok(Math.abs(overlap(.6,.5,0)-.1)<eps);assert.equal(overlap(.6,.5,1),.5);});
+const x={prevalence:.05,sensitivityA:.4,sensitivityB:.7,falseA:.05,falseB:.1,dependTrue:.5,dependFalse:.5,budget:40,referenceFraction:.2};
+test('zero queue budget',()=>{const a=evaluate({...x,budget:0},policies[2]);assert.equal(a.reviewed,0);assert.equal(a.verifiedTrue,0);});
+test('single-channel true positive count',()=>{const a=evaluate(x,policies[0]);assert.ok(Math.abs(a.trueFlag-20)<eps);});
+test('census bounds exact',()=>{const a=estimateStrata([{population:100,sample:100,positive:7,unknown:0}]);assert.equal(a.estimateLower,.07);assert.equal(a.logicalPopulationUpper,.07);assert.equal(a.variance,0);});
+test('unknowns and sampling uncertainty distinct',()=>{const a=estimateStrata([{population:100,sample:20,positive:2,unknown:3}]);assert.equal(a.estimateLower,.1);assert.equal(a.estimateUpper,.25);assert.equal(a.logicalPopulationLower,.02);assert.equal(a.logicalPopulationUpper,.85);assert.equal(a.variance,null);});
+test('reject unsampled nonempty stratum',()=>assert.throws(()=>estimateStrata([{population:10,sample:0,positive:0,unknown:0}])));
+test('reject invalid counts and probabilities',()=>{assert.throws(()=>estimateStrata([{population:5,sample:4,positive:3,unknown:2}]));assert.throws(()=>pattern(1.1,.3,.5));});
+test('small matched grid',()=>{const z=Object.fromEntries(Object.entries(levels).map(([k,v])=>[k,[v[0]]]));const a=summarize({...z,budget:[0,80],referenceFraction:[.1,.5]},policies);assert.equal(a.contexts,4);assert.equal(a.evaluations,16);assert.equal(a.checks,144);});
+test('saved full summary dimensions',async()=>{const fs=await import('node:fs/promises');const s=JSON.parse(await fs.readFile(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(s.contexts,1250000);assert.equal(s.evaluations,5000000);assert.equal(s.checks,45000000);});

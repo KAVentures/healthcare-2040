@@ -1,0 +1,136 @@
+{
+  "contexts": 1250000,
+  "evaluations": 5000000,
+  "checks": 45000000,
+  "stats": {
+    "single-channel": {
+      "rows": 1250000,
+      "moreVerified": 0,
+      "fewerVerified": 0,
+      "tiedVerified": 1250000,
+      "moreBacklog": 0,
+      "pareto": 0,
+      "meanVerified": 23.303703807074307,
+      "meanMissed": 43.05,
+      "meanBacklog": 99.6817182692125,
+      "moreVerifiedThanRule": 800603,
+      "fewerVerifiedThanRule": 415801
+    },
+    "two-channel-rule": {
+      "rows": 1250000,
+      "moreVerified": 415801,
+      "fewerVerified": 800603,
+      "tiedVerified": 33596,
+      "moreBacklog": 1035530,
+      "pareto": 180889,
+      "meanVerified": 21.30182154423813,
+      "meanMissed": 27.657000000000167,
+      "meanBacklog": 142.94819350062016,
+      "moreVerifiedThanRule": 0,
+      "fewerVerifiedThanRule": 0
+    },
+    "two-channel-broad": {
+      "rows": 1250000,
+      "moreVerified": 351399,
+      "fewerVerified": 881342,
+      "tiedVerified": 17259,
+      "moreBacklog": 1118005,
+      "pareto": 114884,
+      "meanVerified": 18.482797183198972,
+      "meanMissed": 17.745,
+      "meanBacklog": 200.09719377606808,
+      "moreVerifiedThanRule": 239563,
+      "fewerVerifiedThanRule": 959252
+    },
+    "two-channel-filtered": {
+      "rows": 1250000,
+      "moreVerified": 1044919,
+      "fewerVerified": 169385,
+      "tiedVerified": 35696,
+      "moreBacklog": 744221,
+      "pareto": 470083,
+      "meanVerified": 29.925577379563922,
+      "meanMissed": 21.462000000001083,
+      "meanBacklog": 126.25897883519173,
+      "moreVerifiedThanRule": 1171182,
+      "fewerVerifiedThanRule": 0
+    }
+  },
+  "examples": [
+    {
+      "label": "complete census",
+      "rows": [
+        {
+          "population": 50,
+          "sample": 50,
+          "positive": 5,
+          "unknown": 0
+        },
+        {
+          "population": 950,
+          "sample": 950,
+          "positive": 20,
+          "unknown": 0
+        }
+      ],
+      "result": {
+        "population": 1000,
+        "estimateLower": 0.025,
+        "estimateUpper": 0.025,
+        "logicalPopulationLower": 0.025,
+        "logicalPopulationUpper": 0.025,
+        "variance": 0
+      }
+    },
+    {
+      "label": "oversampled positives",
+      "rows": [
+        {
+          "population": 100,
+          "sample": 50,
+          "positive": 10,
+          "unknown": 0
+        },
+        {
+          "population": 900,
+          "sample": 30,
+          "positive": 1,
+          "unknown": 0
+        }
+      ],
+      "result": {
+        "population": 1000,
+        "estimateLower": 0.05,
+        "estimateUpper": 0.05,
+        "logicalPopulationLower": 0.011,
+        "logicalPopulationUpper": 0.931,
+        "variance": 0.0008863265306122449
+      }
+    },
+    {
+      "label": "incomplete reference",
+      "rows": [
+        {
+          "population": 100,
+          "sample": 50,
+          "positive": 10,
+          "unknown": 5
+        },
+        {
+          "population": 900,
+          "sample": 30,
+          "positive": 1,
+          "unknown": 3
+        }
+      ],
+      "result": {
+        "population": 1000,
+        "estimateLower": 0.05,
+        "estimateUpper": 0.15,
+        "logicalPopulationLower": 0.011,
+        "logicalPopulationUpper": 0.939,
+        "variance": null
+      }
+    }
+  ]
+}
