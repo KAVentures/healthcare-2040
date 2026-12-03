@@ -1,0 +1,726 @@
+{
+  "schema": "hc2040-review-freeze/0.1",
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "scope": "capability, screening, time-conversion and follow-up evidence",
+  "documents": [
+    {
+      "blob": "6c3ac5f549ec67f297404b65d6c4eb54edaf8056",
+      "path": "research/evidence-pilots/versioned-capability/SEARCH.md",
+      "lineCount": 51,
+      "definitions": 8,
+      "anchors": 8,
+      "linkedDefinitions": 7,
+      "citedSources": [
+        "E001",
+        "E002",
+        "E026",
+        "E214",
+        "E215",
+        "E467",
+        "E468"
+      ],
+      "explicitSources": [
+        "E001",
+        "E002",
+        "E026",
+        "E214",
+        "E215",
+        "E467",
+        "E468"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e001",
+          "line": 40,
+          "ids": [
+            "E001"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e214",
+          "line": 41,
+          "ids": [
+            "E214"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e215",
+          "line": 42,
+          "ids": [
+            "E215"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e002",
+          "line": 43,
+          "ids": [
+            "E002"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e026",
+          "line": 44,
+          "ids": [
+            "E026"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e467",
+          "line": 45,
+          "ids": [
+            "E467"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "e468",
+          "line": 46,
+          "ids": [
+            "E468"
+          ],
+          "uses": [
+            {
+              "line": 50,
+              "heading": "References"
+            }
+          ]
+        },
+        {
+          "key": "unrelated-doi",
+          "line": 48,
+          "ids": [],
+          "uses": [
+            {
+              "line": 32,
+              "heading": "Source decisions"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 40,
+          "target": "../../../evidence/SOURCES.md#e001",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 41,
+          "target": "../../../evidence/SOURCES.md#e214",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 42,
+          "target": "../../../evidence/SOURCES.md#e215",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 43,
+          "target": "../../../evidence/SOURCES.md#e002",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 44,
+          "target": "../../../evidence/SOURCES.md#e026",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 45,
+          "target": "../../../evidence/SOURCES.md#e467",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 46,
+          "target": "../../../evidence/SOURCES.md#e468",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "unlinked-footnote",
+          "key": "unrelated-doi",
+          "line": 48
+        }
+      ],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "b53668947d46bbb8b9eb9239653a4dedee0f74d4",
+      "path": "research/evidence-pilots/versioned-capability/E001.md",
+      "lineCount": 39,
+      "definitions": 3,
+      "anchors": 4,
+      "linkedDefinitions": 3,
+      "citedSources": [
+        "E001",
+        "E214",
+        "E215"
+      ],
+      "explicitSources": [
+        "E001"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e001",
+          "line": 36,
+          "ids": [
+            "E001"
+          ],
+          "uses": [
+            {
+              "line": 7,
+              "heading": "Key distinctions"
+            },
+            {
+              "line": 9,
+              "heading": "Key distinctions"
+            }
+          ]
+        },
+        {
+          "key": "e214",
+          "line": 37,
+          "ids": [
+            "E214"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "Published debate"
+            }
+          ]
+        },
+        {
+          "key": "e215",
+          "line": 38,
+          "ids": [
+            "E215"
+          ],
+          "uses": [
+            {
+              "line": 28,
+              "heading": "Published debate"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 3,
+          "target": "E001.json",
+          "resolved": "research/evidence-pilots/versioned-capability/E001.json"
+        },
+        {
+          "line": 3,
+          "target": "derived.json",
+          "resolved": "research/evidence-pilots/versioned-capability/derived.json"
+        },
+        {
+          "line": 36,
+          "target": "../../../evidence/SOURCES.md#e001",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 37,
+          "target": "../../../evidence/SOURCES.md#e214",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 38,
+          "target": "../../../evidence/SOURCES.md#e215",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "e2468085161949582cd481d7ca05c67401641ddf",
+      "path": "research/evidence-pilots/versioned-capability/E002.md",
+      "lineCount": 35,
+      "definitions": 1,
+      "anchors": 1,
+      "linkedDefinitions": 1,
+      "citedSources": [
+        "E002"
+      ],
+      "explicitSources": [
+        "E002"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e002",
+          "line": 34,
+          "ids": [
+            "E002"
+          ],
+          "uses": [
+            {
+              "line": 24,
+              "heading": "Extracted study record"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 34,
+          "target": "../../../evidence/SOURCES.md#e002",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "bb1be06dd7631dd8f77e256543262f14b27fe9a1",
+      "path": "research/evidence-pilots/versioned-capability/MASAI.md",
+      "lineCount": 44,
+      "definitions": 3,
+      "anchors": 14,
+      "linkedDefinitions": 3,
+      "citedSources": [
+        "E026",
+        "E467",
+        "E468"
+      ],
+      "explicitSources": [],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "e467",
+          "line": 39,
+          "ids": [
+            "E467"
+          ],
+          "uses": [
+            {
+              "line": 7,
+              "heading": "Trial-family reconciliation"
+            }
+          ]
+        },
+        {
+          "key": "e468",
+          "line": 40,
+          "ids": [
+            "E468"
+          ],
+          "uses": [
+            {
+              "line": 7,
+              "heading": "Trial-family reconciliation"
+            },
+            {
+              "line": 15,
+              "heading": "Trial-family reconciliation"
+            },
+            {
+              "line": 21,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 22,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 23,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 24,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 29,
+              "heading": "Separate outcome extraction"
+            }
+          ]
+        },
+        {
+          "key": "e026",
+          "line": 41,
+          "ids": [
+            "E026"
+          ],
+          "uses": [
+            {
+              "line": 7,
+              "heading": "Trial-family reconciliation"
+            },
+            {
+              "line": 15,
+              "heading": "Trial-family reconciliation"
+            },
+            {
+              "line": 25,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 26,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 27,
+              "heading": "Separate outcome extraction"
+            },
+            {
+              "line": 29,
+              "heading": "Separate outcome extraction"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 35,
+          "target": "PROTOCOL.md",
+          "resolved": "research/evidence-pilots/versioned-capability/PROTOCOL.md"
+        },
+        {
+          "line": 39,
+          "target": "../../../evidence/SOURCES.md#e467",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 40,
+          "target": "../../../evidence/SOURCES.md#e468",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 41,
+          "target": "../../../evidence/SOURCES.md#e026",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "908487a971653cefeec71c9720315cc247884459",
+      "path": "research/evidence-pilots/time-conversion/README.md",
+      "lineCount": 71,
+      "definitions": 4,
+      "anchors": 18,
+      "linkedDefinitions": 4,
+      "citedSources": [
+        "E003",
+        "E007",
+        "E037",
+        "E341"
+      ],
+      "explicitSources": [
+        "E003",
+        "E007",
+        "E037",
+        "E341"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [
+        {
+          "key": "hc-e003",
+          "line": 62,
+          "ids": [
+            "E003"
+          ],
+          "uses": [
+            {
+              "line": 19,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 20,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 21,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 22,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 36,
+              "heading": "E003 — rotenstein-multisite"
+            }
+          ]
+        },
+        {
+          "key": "hc-e007",
+          "line": 64,
+          "ids": [
+            "E007"
+          ],
+          "uses": [
+            {
+              "line": 23,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 24,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 40,
+              "heading": "E007 — ucla-three-arm"
+            }
+          ]
+        },
+        {
+          "key": "hc-e037",
+          "line": 66,
+          "ids": [
+            "E037"
+          ],
+          "uses": [
+            {
+              "line": 25,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 26,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 27,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 28,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 44,
+              "heading": "E037 — wisconsin-stepped-wedge"
+            }
+          ]
+        },
+        {
+          "key": "hc-e341",
+          "line": 68,
+          "ids": [
+            "E341"
+          ],
+          "uses": [
+            {
+              "line": 29,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 30,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 31,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 32,
+              "heading": "Reported estimates, not pooled"
+            },
+            {
+              "line": 48,
+              "heading": "E341 — singapore-time-motion"
+            }
+          ]
+        }
+      ],
+      "relativeLinks": [
+        {
+          "line": 13,
+          "target": "extraction.json",
+          "resolved": "research/evidence-pilots/time-conversion/extraction.json"
+        },
+        {
+          "line": 62,
+          "target": "../../../evidence/SOURCES.md#e003",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 64,
+          "target": "../../../evidence/SOURCES.md#e007",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 66,
+          "target": "../../../evidence/SOURCES.md#e037",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 68,
+          "target": "../../../evidence/SOURCES.md#e341",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    },
+    {
+      "blob": "d8d66b06924c89b0f3db26610727cb6656dd284b",
+      "path": "research/evidence-pilots/follow-up/EXTRACTION.md",
+      "lineCount": 125,
+      "definitions": 0,
+      "anchors": 0,
+      "linkedDefinitions": 0,
+      "citedSources": [],
+      "explicitSources": [
+        "E456",
+        "E457",
+        "E463",
+        "E464",
+        "E465",
+        "E466"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "footnotes": [],
+      "relativeLinks": [
+        {
+          "line": 13,
+          "target": "../../../evidence/SOURCES.md#e456",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 14,
+          "target": "../../../evidence/SOURCES.md#e457",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 15,
+          "target": "../../../evidence/SOURCES.md#e463",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 16,
+          "target": "../../../evidence/SOURCES.md#e464",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 119,
+          "target": "../../../evidence/SOURCES.md#e456",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 120,
+          "target": "../../../evidence/SOURCES.md#e457",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 121,
+          "target": "../../../evidence/SOURCES.md#e463",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 122,
+          "target": "../../../evidence/SOURCES.md#e464",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 123,
+          "target": "../../../evidence/SOURCES.md#e465",
+          "resolved": "evidence/SOURCES.md"
+        },
+        {
+          "line": 124,
+          "target": "../../../evidence/SOURCES.md#e466",
+          "resolved": "evidence/SOURCES.md"
+        }
+      ],
+      "issues": [],
+      "scientificSupportAssessed": false
+    }
+  ],
+  "summary": {
+    "documents": 6,
+    "lines": 365,
+    "definitions": 19,
+    "linkedDefinitions": 18,
+    "anchors": 45,
+    "citedSources": [
+      "E001",
+      "E002",
+      "E003",
+      "E007",
+      "E026",
+      "E037",
+      "E214",
+      "E215",
+      "E341",
+      "E467",
+      "E468"
+    ],
+    "explicitSources": [
+      "E001",
+      "E002",
+      "E003",
+      "E007",
+      "E026",
+      "E037",
+      "E214",
+      "E215",
+      "E341",
+      "E456",
+      "E457",
+      "E463",
+      "E464",
+      "E465",
+      "E466",
+      "E467",
+      "E468"
+    ],
+    "explicitClaims": [],
+    "issues": [
+      {
+        "path": "research/evidence-pilots/versioned-capability/SEARCH.md",
+        "kind": "unlinked-footnote",
+        "key": "unrelated-doi",
+        "line": 48
+      }
+    ],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  }
+}
