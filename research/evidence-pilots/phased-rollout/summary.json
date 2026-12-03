@@ -1,0 +1,137 @@
+{
+  "count": 25920,
+  "byDesign": {
+    "2-constant": {
+      "count": 1620,
+      "observedReversals": 630
+    },
+    "2-ramp": {
+      "count": 1620,
+      "observedReversals": 1080
+    },
+    "2-delayed": {
+      "count": 1620,
+      "observedReversals": 1620
+    },
+    "2-fade": {
+      "count": 1620,
+      "observedReversals": 348
+    },
+    "3-constant": {
+      "count": 1620,
+      "observedReversals": 630
+    },
+    "3-ramp": {
+      "count": 1620,
+      "observedReversals": 1170
+    },
+    "3-delayed": {
+      "count": 1620,
+      "observedReversals": 1620
+    },
+    "3-fade": {
+      "count": 1620,
+      "observedReversals": 405
+    },
+    "4-constant": {
+      "count": 1620,
+      "observedReversals": 630
+    },
+    "4-ramp": {
+      "count": 1620,
+      "observedReversals": 1232
+    },
+    "4-delayed": {
+      "count": 1620,
+      "observedReversals": 1615
+    },
+    "4-fade": {
+      "count": 1620,
+      "observedReversals": 450
+    },
+    "5-constant": {
+      "count": 1620,
+      "observedReversals": 630
+    },
+    "5-ramp": {
+      "count": 1620,
+      "observedReversals": 1286
+    },
+    "5-delayed": {
+      "count": 1620,
+      "observedReversals": 1111
+    },
+    "5-fade": {
+      "count": 1620,
+      "observedReversals": 486
+    }
+  },
+  "min": {
+    "target": 0.011666666666666667,
+    "oracleFE": -0.03499999999999965,
+    "actualFE": -0.06499999999999968,
+    "observedFE": -0.14284541508852264,
+    "crudeObserved": -0.12868618583923586,
+    "concurrentObserved": -0.17011228012554397,
+    "lower": -0.22201170437405743,
+    "upper": -0.051233785822021205,
+    "support": 0.3333333333333333,
+    "weightSum": 0.9999999999999999,
+    "minWeight": -0.49999999999999967,
+    "timingBias": -0.05833333333333299,
+    "spilloverShift": -0.030000000000000096,
+    "missingShift": -0.07864620973414438
+  },
+  "max": {
+    "target": 0.06666666666666667,
+    "oracleFE": 0.10000000000000056,
+    "actualFE": 0.10000000000000056,
+    "observedFE": 0.10000000000000056,
+    "crudeObserved": 0.08285067873303176,
+    "concurrentObserved": 0.036666666666666625,
+    "lower": 0.08285067873303165,
+    "upper": 0.17456561085972844,
+    "support": 0.6666666666666666,
+    "weightSum": 1.0000000000000004,
+    "minWeight": -0.1428571428571429,
+    "timingBias": 0.03422222222222241,
+    "spilloverShift": 0,
+    "missingShift": 2.914335439641036e-16
+  },
+  "reversals": {
+    "oracle": 4860,
+    "actual": 10197,
+    "observed": 14943
+  },
+  "checks": {
+    "finite": 25920,
+    "boundsOrdered": 25920,
+    "weightsSumOne": 25920,
+    "decomposition": 25920,
+    "completeCrudeInsideBounds": 8640
+  },
+  "schema": [
+    "sequences",
+    "shape",
+    "secular",
+    "spill",
+    "missing",
+    "uptake",
+    "trend",
+    "volume",
+    "target",
+    "oracleFE",
+    "actualFE",
+    "observedFE",
+    "crudeObserved",
+    "concurrentObserved",
+    "lower",
+    "upper",
+    "support",
+    "weightSum",
+    "minWeight",
+    "timingBias",
+    "spilloverShift",
+    "missingShift"
+  ]
+}
