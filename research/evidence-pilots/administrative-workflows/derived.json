@@ -1510,5 +1510,311 @@
       }
     ],
     "clinicalAuthorization": false
+  },
+  "time": {
+    "synthetic": true,
+    "cutoff": 60,
+    "rows": [
+      {
+        "id": "s1",
+        "role": "clinician",
+        "configuration": "fictional-v1",
+        "elapsed": 60,
+        "scheduled": 60,
+        "active": 40,
+        "byCategory": {
+          "ordinary-care": 15,
+          "drafting": 15,
+          "review": 10,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        },
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 10,
+        "observedOverlap": 10,
+        "explicitUnobservedConflict": 0,
+        "segments": [
+          {
+            "start": 0,
+            "end": 10,
+            "minutes": 10,
+            "kind": "active",
+            "category": "drafting"
+          },
+          {
+            "start": 10,
+            "end": 15,
+            "minutes": 5,
+            "kind": "active",
+            "category": "drafting"
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "minutes": 5,
+            "kind": "ambiguous",
+            "category": null
+          },
+          {
+            "start": 20,
+            "end": 30,
+            "minutes": 10,
+            "kind": "active",
+            "category": "review"
+          },
+          {
+            "start": 30,
+            "end": 40,
+            "minutes": 10,
+            "kind": "active",
+            "category": "ordinary-care"
+          },
+          {
+            "start": 40,
+            "end": 45,
+            "minutes": 5,
+            "kind": "active",
+            "category": "ordinary-care"
+          },
+          {
+            "start": 45,
+            "end": 50,
+            "minutes": 5,
+            "kind": "unobserved",
+            "category": null
+          },
+          {
+            "start": 50,
+            "end": 60,
+            "minutes": 10,
+            "kind": "unknown",
+            "category": null
+          }
+        ],
+        "activeRange": [
+          40,
+          60
+        ],
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "s2",
+        "role": "coder",
+        "configuration": "fictional-v1",
+        "elapsed": 60,
+        "scheduled": 60,
+        "active": 35,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 15,
+          "correction": 0,
+          "coding": 20,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        },
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 15,
+        "observedOverlap": 0,
+        "explicitUnobservedConflict": 5,
+        "segments": [
+          {
+            "start": 0,
+            "end": 20,
+            "minutes": 20,
+            "kind": "active",
+            "category": "coding"
+          },
+          {
+            "start": 20,
+            "end": 35,
+            "minutes": 15,
+            "kind": "active",
+            "category": "review"
+          },
+          {
+            "start": 35,
+            "end": 40,
+            "minutes": 5,
+            "kind": "ambiguous",
+            "category": null
+          },
+          {
+            "start": 40,
+            "end": 45,
+            "minutes": 5,
+            "kind": "unobserved",
+            "category": null
+          },
+          {
+            "start": 45,
+            "end": 60,
+            "minutes": 15,
+            "kind": "unknown",
+            "category": null
+          }
+        ],
+        "activeRange": [
+          35,
+          60
+        ],
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "s3",
+        "role": "patient",
+        "configuration": "fictional-v1",
+        "elapsed": 60,
+        "scheduled": 60,
+        "active": 30,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 0,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 30,
+          "support": 0
+        },
+        "ambiguous": 0,
+        "passiveOnly": 30,
+        "unobserved": 0,
+        "unknown": 0,
+        "observedOverlap": 0,
+        "explicitUnobservedConflict": 0,
+        "segments": [
+          {
+            "start": 0,
+            "end": 30,
+            "minutes": 30,
+            "kind": "active",
+            "category": "patient-burden"
+          },
+          {
+            "start": 30,
+            "end": 60,
+            "minutes": 30,
+            "kind": "passive-only",
+            "category": null
+          }
+        ],
+        "activeRange": [
+          30,
+          60
+        ],
+        "clinicalAuthorization": false
+      }
+    ],
+    "groups": [
+      {
+        "configuration": "fictional-v1",
+        "role": "clinician",
+        "shifts": 1,
+        "elapsed": 60,
+        "active": 40,
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 10,
+        "byCategory": {
+          "ordinary-care": 15,
+          "drafting": 15,
+          "review": 10,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        }
+      },
+      {
+        "configuration": "fictional-v1",
+        "role": "coder",
+        "shifts": 1,
+        "elapsed": 60,
+        "active": 35,
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 15,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 15,
+          "correction": 0,
+          "coding": 20,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        }
+      },
+      {
+        "configuration": "fictional-v1",
+        "role": "patient",
+        "shifts": 1,
+        "elapsed": 60,
+        "active": 30,
+        "ambiguous": 0,
+        "passiveOnly": 30,
+        "unobserved": 0,
+        "unknown": 0,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 0,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 30,
+          "support": 0
+        }
+      }
+    ],
+    "clinicalAuthorization": false
+  },
+  "cash": {
+    "synthetic": true,
+    "cutoff": 60,
+    "ledger": {
+      "provider": {
+        "inflow": 110,
+        "outflow": 55,
+        "net": 55
+      },
+      "payer": {
+        "inflow": 30,
+        "outflow": 100,
+        "net": -70
+      }
+    },
+    "internalTransfers": 130,
+    "externalInflow": 10,
+    "externalOutflow": 25,
+    "net": -15,
+    "ignored": 0,
+    "actualEconomicValue": null,
+    "actualCashSaving": null,
+    "clinicalAuthorization": false
   }
 }
