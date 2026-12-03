@@ -112,6 +112,7 @@ export function compareFrozenClaim(freeze,claim,current,sourceChanges=[]){
  if(current.status!==old.status)reasons.push("status");
  if(current.certainty!==old.certainty)reasons.push("certainty");
  if(current.limitations!==old.limitations)reasons.push("limitations");
+ for(const field of ["type","design","setting","comparator","outcome","locator"])if(current[field]!==old[field])reasons.push(field);
  if(old.sources.some(s=>sourceChanges.includes(s)))reasons.push("source-record-changed");
  return {claim,changed:reasons.length>0,reasons,publicationAuthorized:false};
 }
