@@ -1,0 +1,153 @@
+{
+  "schema": "hc2040-retained-competence/0.1",
+  "checked": "2026-12-03",
+  "observational": {
+    "source": "E390",
+    "correction": "E520",
+    "centers": 4,
+    "operators": 19,
+    "pre": {
+      "n": 795,
+      "events": 226
+    },
+    "post": {
+      "n": 648,
+      "events": 145
+    },
+    "reportedDifferencePP": -6,
+    "reportedCI": [
+      -10.5,
+      -1.6
+    ],
+    "adjustedOR": 0.69,
+    "adjustedCI": [
+      0.53,
+      0.89
+    ],
+    "endpoint": "ADR",
+    "adjustedSupplementVerified": false,
+    "clinicalLongTermOutcome": null
+  },
+  "prospective": {
+    "source": "E521",
+    "operators": 13,
+    "inexperienced": 7,
+    "experienced": 6,
+    "totalProcedures": 5013,
+    "endpoint": "PDR-5",
+    "phases": [
+      {
+        "id": "pre",
+        "n": 678,
+        "events": 216
+      },
+      {
+        "id": "assisted",
+        "n": 651,
+        "events": 257
+      },
+      {
+        "id": "post",
+        "n": 476,
+        "events": 173
+      }
+    ],
+    "assistedAdjustedOR": 1.43,
+    "assistedCI": [
+      1.11,
+      1.84
+    ],
+    "postAdjustedOR": 1.03,
+    "postCI": [
+      0.79,
+      1.34
+    ],
+    "experiencedPhaseCells": null,
+    "clinicalLongTermOutcome": null
+  },
+  "fellowTrial": {
+    "source": "E522",
+    "endpoint": "ADR",
+    "overall": {
+      "ai": 40.5,
+      "ordinary": 35,
+      "difference": 5.5,
+      "ci": [
+        -4.3,
+        15.3
+      ]
+    },
+    "right": {
+      "ai": 24.1,
+      "ordinary": 16.5,
+      "difference": 7.6,
+      "ci": [
+        1.7,
+        13.5
+      ]
+    },
+    "screeningSubset": 130,
+    "postUnaided": null
+  },
+  "review": {
+    "source": "E523",
+    "trials": 5,
+    "patients": 3158,
+    "measures": [
+      {
+        "endpoint": "ADR",
+        "rr": 1.17,
+        "ci": [
+          1.07,
+          1.29
+        ],
+        "pi": [
+          0.95,
+          1.46
+        ],
+        "reportedCertainty": "moderate"
+      },
+      {
+        "endpoint": "RADR",
+        "rr": 1.31,
+        "ci": [
+          1.14,
+          1.5
+        ],
+        "pi": [
+          0.86,
+          1.97
+        ],
+        "reportedCertainty": "low"
+      },
+      {
+        "endpoint": "PDR",
+        "rr": 1.16,
+        "ci": [
+          1.08,
+          1.25
+        ],
+        "pi": [
+          0.97,
+          1.39
+        ],
+        "reportedCertainty": "low"
+      },
+      {
+        "endpoint": "AADR",
+        "rr": 0.97,
+        "ci": [
+          0.73,
+          1.29
+        ],
+        "pi": [
+          0.52,
+          1.81
+        ],
+        "reportedCertainty": "very low"
+      }
+    ],
+    "laterUnaidedTrials": 0,
+    "clinicalLongTermOutcome": null
+  }
+}
