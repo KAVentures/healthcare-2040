@@ -43,3 +43,7 @@ A patient should not be denied appropriate care because they cannot operate a di
 - [Mathematical denominator note](../../research/working-papers/004-access-and-denominators.md)
 
 The project does not define a universal fairness metric or numerical acceptable disparity. Local decision makers, patients, clinicians and methods experts must establish clinically meaningful criteria with independent review.
+
+## Language access and verified understanding — 3 December 2026
+
+The [language-access pilot](../../research/evidence-pilots/language-access/README.md) compares written translation studies and human interpretation evidence, preserving language-specific uncertainty and endpoint differences. The [local evaluation protocol](../../research/evidence-pilots/language-access/PROTOCOL.md) requires actual accessible alternatives, independent assessment, comprehension and qualified clarification. The fictional resource and delivery models are not clinical translation software or authorization to replace qualified support.

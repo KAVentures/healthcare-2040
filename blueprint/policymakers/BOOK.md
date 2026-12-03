@@ -271,6 +271,12 @@ The [national programme](../../implementation/national-programme/README.md) spec
 
 ## 8. International adaptation and equity
 
+### Language access must be measured as a service
+
+Written machine translation research reports important variation across languages and assessment conditions. A study of GPT-4 and Google Translate found that high sentence-level accuracy could coexist with substantially greater proportions of instruction sets containing errors. A pediatric comparison with professional translation found worse scores in several languages, while a later ED comparison reported noninferiority in most tested domains under a different margin, tool configuration and sample. These findings do not establish clinical equivalence or justify withdrawing qualified language support. [^hc-e527][^hc-e528][^hc-e529]
+
+A randomized comparison of telephone and video human interpretation also found differences in observed diagnosis recall. [^hc-e530] Commissioning should therefore compare the candidate against a strengthened, accessible human service rather than an absent or inadequate comparator. Measure current-version delivery, independently assessed comprehension, clarification, actual follow-up, qualified workforce capacity and patient-important outcomes. Require separate evaluation by relevant language, modality and context; do not hide poor access behind a weighted aggregate. See the [language-access evaluation protocol](../../research/evidence-pilots/language-access/PROTOCOL.md).
+
 Healthcare systems differ in financing, institutional boundaries, workforce distribution, infrastructure, legal authority and service expectations. A useful blueprint has a universal core and locally adapted pathways. The core is patient benefit, evidence, accountable actions, reliable information, feasible resources, accessibility and learning. The actual intervention should reflect the local constraint.
 
 For Sweden, investigate region–municipality transitions, regional availability of expertise, access and waiting; do not assume one national purchasing decision applies uniformly across regions. In England, study pathway coordination, waiting lists and implementation across local services. In the United States, investigate administrative complexity, payer–provider incentives, financial protection and fragmented information. For Germany, Singapore, Japan, India and resource-constrained settings, the existing profiles give starting hypotheses about their different contexts. They are not rankings of national performance or finalized legal assessments.
@@ -1005,3 +1011,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [Source record E525](../../evidence/SOURCES.md#e525).
 
 [^hc-e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).
+
+[^hc-e527]: Kong M et al. Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis. BMJ Qual Saf. 2026;35:150–158. https://doi.org/10.1136/bmjqs-2024-018384 [Source record E527](../../evidence/SOURCES.md#e527).
+
+[^hc-e528]: Martos M et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8:e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312 [Source record E528](../../evidence/SOURCES.md#e528).
+
+[^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
+
+[^hc-e530]: Lion KC et al. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169:1117–1125. https://pubmed.ncbi.nlm.nih.gov/26501862/ [Source record E530](../../evidence/SOURCES.md#e530).

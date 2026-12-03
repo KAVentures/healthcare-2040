@@ -2691,3 +2691,33 @@ Primary indexed abstract and figure-caption excerpts checked 2026-12-03. Publish
 Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 ; https://pubmed.ncbi.nlm.nih.gov/42325158/ ; https://www.cochrane.org/evidence/CD000259_audit-and-feedback-effects-professional-practice
 
 Later version published 22 June 2026. Official Cochrane summary and indexed primary record checked 2026-12-03; primary full-text revision comparison unavailable. Same headline 292 studies, 678 arms, 177-study main synthesis, median 2.7 percentage points and mean 6.2 (4.1–8.2). Same review family as E242; do not sum studies. Review-rated moderate certainty, not project appraisal. Not an AI-specific or patient-outcome effect.
+
+## E526
+Khoong EC et al. Assessing the Use of Google Translate for Spanish and Chinese Translations of Emergency Department Discharge Instructions. JAMA Intern Med. 2019;179:580–582. https://doi.org/10.1001/jamainternmed.2018.7653
+
+Primary indexed publisher Methods and Table 1 checked 2026-12-03. 100 selected instruction sets, 647 sentences; 2017-era translation system. Potential harm ratings, not patient outcomes.
+
+## E527
+Kong M et al. Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis. BMJ Qual Saf. 2026;35:150–158. https://doi.org/10.1136/bmjqs-2024-018384 ; https://pubmed.ncbi.nlm.nih.gov/40633961/
+
+Indexed primary abstract, methods and results checked 2026-12-03; direct publisher opening unavailable. 50 sets, 316 sentences, three languages, 2023 translations. Sentence and set accuracy and potential harm; not observed clinical harms.
+
+## E528
+Martos M et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8:e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312
+
+Primary publisher HTML Methods and Table 3 opened 2026-12-03. 34 pediatric discharge instructions, 148 sections, four languages, neural translation model enriched only for Vietnamese. Paired section scores and 0.2-point noninferiority margin; no patient outcome.
+
+## E529
+Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 ; https://pubmed.ncbi.nlm.nih.gov/41989065/
+
+Indexed primary publisher and PubMed abstract checked 2026-12-03; direct PubMed challenge. 53 source instructions, 477 translations, 0.5-point margin; different models, languages and assessment design from E528. No clinical safety equivalence inferred.
+
+## E530
+Lion KC et al. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169:1117–1125. https://pubmed.ncbi.nlm.nih.gov/26501862/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5524209/
+
+Indexed primary abstract and main text checked 2026-12-03; direct PMC challenge. 249 enrolled, 208 follow-up surveys, outcome-specific denominators. Human interpretation modality comparison, not machine translation or patient health effect.
+
+## E531
+Flores G et al. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012. https://pubmed.ncbi.nlm.nih.gov/22424655/
+
+Indexed primary abstract checked 2026-12-03. 57 encounters, 1884 recorded interpretation errors; potential consequences among errors, not an incidence rate per patient. No independent appraisal.

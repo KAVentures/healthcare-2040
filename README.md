@@ -420,3 +420,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Version-aware evidence translation and accountable local learning
 
 [Research package](research/evidence-pilots/evidence-translation/README.md) · [Evidence recheck](research/evidence-pilots/evidence-translation/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/evidence-translation/PROTOCOL.md) · [Model interpretation](research/evidence-pilots/evidence-translation/MODEL.md). Reconciles the 2025 and 2026 audit-and-feedback review versions, separates evidence decisions from implementation and evaluation, and accounts for correction and capacity constraints. No clinical authorization.
+
+## Language access and completed communication
+
+[Research package](research/evidence-pilots/language-access/README.md) · [Comparative evidence](research/evidence-pilots/language-access/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/language-access/PROTOCOL.md) · [Local worksheet](research/evidence-pilots/language-access/FIELD_RECORD.md) · [Model](research/evidence-pilots/language-access/MODEL.md). Separates translation accuracy, actual delivery, comprehension and qualified clarification; six registered sources and fictional version-aware capacity exercises. No replacement authorization for professional language support.
