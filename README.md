@@ -386,3 +386,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Assisted telemedicine and completed-care evidence
 
 [Research package](research/evidence-pilots/assisted-telemedicine/README.md) · [Primary evidence extraction](research/evidence-pilots/assisted-telemedicine/EXTRACTION.md) · [Prospective protocol](research/evidence-pilots/assisted-telemedicine/PROTOCOL.md) · [Local field record](research/evidence-pilots/assisted-telemedicine/FIELD_RECORD.md) · [Reproducible denominator analysis](research/evidence-pilots/assisted-telemedicine/MODEL.md). National activity, rural service contacts, independently verified completed care and isolated AI effects remain distinct. All 39 historical provisional source-check keys have now been reconciled; independent appraisal remains outstanding.
+
+## Administrative workflow evidence and paired record verification
+
+[Research package](research/evidence-pilots/administrative-workflows/README.md) · [Study extraction](research/evidence-pilots/administrative-workflows/EXTRACTION.md) · [Comparative protocol](research/evidence-pilots/administrative-workflows/PROTOCOL.md) · [Local measurement worksheet](research/evidence-pilots/administrative-workflows/FIELD_RECORD.md) · [Reproducible audit models](research/evidence-pilots/administrative-workflows/MODEL.md). Separates observed administrative task performance, draft and final record accuracy, actual completed care, and cross-role time and payment flows. No clinical or financial authority.

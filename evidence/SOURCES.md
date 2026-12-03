@@ -2609,3 +2609,15 @@ Primary PMC HTML inspected 2026-12-03. Nonrandomized two-PHC comparison, ten vil
 Ghosh Dastidar B et al. Reimagining India's National Telemedicine Service to improve access to care. Lancet Regional Health – Southeast Asia. 2024;30:100480. https://doi.org/10.1016/j.lansea.2024.100480 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11422547/
 
 Primary PMC HTML inspected 2026-12-03. Viewpoint drawing on programme literature and one specialist's experience, not a representative national study or randomized comparison; highlights referral quality, training and feedback gaps.
+
+## Administrative workflow evidence — 2026-12-03
+
+## E511
+Taylor SL et al. Quality of Clinical Notes Created by Ambient Listening Generative AI: Pragmatic Prospective Pilot Study. JMIR Med Inform. 2026;14:e86474. https://doi.org/10.2196/86474 ; https://pubmed.ncbi.nlm.nih.gov/41996389/
+
+Publisher HTML, Methods, Results Tables 2–3, Discussion inspected 2026-12-03. 31 volunteer physicians, 7,545 generated drafts; 356 clinician-rated drafts (4.7%), 19 with potential serious/imminent risk if uncorrected; 960 notes with vendor edit metrics. Selected self-review, no independent safety rate, actual harm, or causal effect established.
+
+## E512
+Ambient digital scribes in health care: a scoping review and evaluation checklist. Lancet Digital Health (2026). https://doi.org/10.1016/j.landig.2026.101109 ; https://pubmed.ncbi.nlm.nih.gov/43103916/
+
+Indexed primary abstract checked 2026-12-03; direct PubMed browser challenge. Search through 10 February 2026, identifies reporting gaps including acoustic capture conditions. Full checklist and included study extraction not inspected; not a new independent intervention trial.

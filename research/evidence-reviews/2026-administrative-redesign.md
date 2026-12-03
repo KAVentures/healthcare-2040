@@ -71,3 +71,7 @@ Registered source identities and supplemental locators are reproduced from the e
 [^hc-e345]: Evaluating the Quality and Safety of Ambient Digital Scribe Platforms Using Simulated Ambulatory Encounters. https://pubmed.ncbi.nlm.nih.gov/41234546/ [Source record E345](../../evidence/SOURCES.md#e345).
 
 [^hc-e346]: Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout. https://pubmed.ncbi.nlm.nih.gov/41729180/ [Source record E346](../../evidence/SOURCES.md#e346).
+
+## Primary-source follow-up — 3 December 2026
+
+The [focused administrative evidence extraction](../evidence-pilots/administrative-workflows/EXTRACTION.md) rechecks E342 and E344 primary tables and distinguishes reported location estimates from raw differences of medians, plus crude denial rates from separate descriptive payer/location standardizations. The timing discrepancies in E344 remain unresolved. E511 adds a selected draft-note quality assessment; E512 is an indexed scoping review rather than new independent intervention evidence. See [source check](../evidence-pilots/administrative-workflows/SOURCE_CHECK.md) for precise references and access limitations. No clinical safety or causal treatment effect is established.

@@ -7,3 +7,7 @@ Choose a defined workflow and eligible cohort with service owners, clinicians, a
 Measure actual work across roles, full period and unsuccessful transactions. Include clinical quality, documentation/coding accuracy, appropriate access, patient experience, confidentiality, adverse outcomes and workload. Use independent adjudication, monitor changes in service mix, include nonusers, and distinguish implementation failure from intrinsic model limitations. Record cost perspectives and payment flows separately. A study of administrative time is not a clinical safety trial unless designed and powered accordingly.
 
 Analyze prespecified contrasts and uncertainty, not arbitrary post-hoc subgroup findings. Report where effects differ by workflow, language, setting and access. Disconfirm if ordinary improvement performs as well, accuracy declines, necessary care is delayed, burden shifts inequitably or total value worsens. Publish negative findings. No site, approval, enrollment or patient records.
+
+## Detailed measurement companion
+
+The [prospective whole-workflow protocol](../evidence-pilots/administrative-workflows/PROTOCOL.md) operationalizes independent draft/final issue pairing, recording cutoffs, whole-eligible authorization follow-up, nonoverlapping role-time accounting and transaction reconciliation. The proposed [measurement sheet](../evidence-pilots/administrative-workflows/FIELD_RECORD.md) is not an approved clinical instrument or a real local data record.

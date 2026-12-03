@@ -1,0 +1,1820 @@
+{
+  "evidence": {
+    "coding": {
+      "source": "E342",
+      "participants": 15,
+      "notes": 300,
+      "periods": [
+        {
+          "id": "long",
+          "accuracy": {
+            "control": 0.6222222222222222,
+            "intervention": 0.6666666666666666,
+            "difference": 0.0444444444444444,
+            "ratio": 1.0714285714285714
+          },
+          "rawDifferenceOfMedians": 148.5,
+          "rawRelativeDifferenceOfMedians": 0.55,
+          "reportedTimeContrast": 123,
+          "reportedTimeCI": [
+            81,
+            164
+          ],
+          "reportedAccuracyContrast": -0.044,
+          "reportedAccuracyCI": [
+            -0.195,
+            0.114
+          ],
+          "populationInteraction": null,
+          "meanTimeSaving": null
+        },
+        {
+          "id": "short",
+          "accuracy": {
+            "control": 0.6,
+            "intervention": 0.7,
+            "difference": 0.09999999999999998,
+            "ratio": 1.1666666666666667
+          },
+          "rawDifferenceOfMedians": -17.5,
+          "rawRelativeDifferenceOfMedians": -0.17241379310344818,
+          "reportedTimeContrast": -11,
+          "reportedTimeCI": [
+            -34,
+            8
+          ],
+          "reportedAccuracyContrast": -0.1,
+          "reportedAccuracyCI": [
+            -0.255,
+            0.054
+          ],
+          "populationInteraction": null,
+          "meanTimeSaving": null
+        }
+      ],
+      "satisfactionResponseFraction": 0.36666666666666664,
+      "actualPatientOutcome": null,
+      "actualCashSaved": null,
+      "causalInferenceFromPooledNotes": false
+    },
+    "authorization": {
+      "source": "E344",
+      "cases": 6551,
+      "raw": {
+        "control": 0.07569913211186113,
+        "intervention": 0.026217228464419477,
+        "difference": -0.04948190364744166,
+        "ratio": 0.34633459767647135
+      },
+      "relativeReduction": 0.6536654023235287,
+      "differenceOfMedians": -1.4000000000000004,
+      "rawRelativeMedianReduction": 0.33333333333333337,
+      "baselineMedianOutsideReportedIqr": true,
+      "abstractP90Difference": 7.199999999999999,
+      "bodyP90Reduction": 3.9,
+      "timingDiscrepancyUnresolved": true,
+      "alignmentFraction": 0.9737827715355806,
+      "payerStrata": {
+        "rows": [
+          {
+            "id": "A",
+            "control": {
+              "n": 571,
+              "denied": 56
+            },
+            "intervention": {
+              "n": 178,
+              "denied": 8
+            },
+            "contrast": {
+              "control": 0.09807355516637478,
+              "intervention": 0.0449438202247191,
+              "difference": -0.05312973494165568,
+              "ratio": 0.4582664526484751
+            }
+          },
+          {
+            "id": "B",
+            "control": {
+              "n": 238,
+              "denied": 43
+            },
+            "intervention": {
+              "n": 95,
+              "denied": 6
+            },
+            "contrast": {
+              "control": 0.18067226890756302,
+              "intervention": 0.06315789473684211,
+              "difference": -0.11751437417072091,
+              "ratio": 0.3495716034271726
+            }
+          },
+          {
+            "id": "C",
+            "control": {
+              "n": 386,
+              "denied": 33
+            },
+            "intervention": {
+              "n": 194,
+              "denied": 9
+            },
+            "contrast": {
+              "control": 0.08549222797927461,
+              "intervention": 0.04639175257731959,
+              "difference": -0.03910047540195502,
+              "ratio": 0.542642924086223
+            }
+          },
+          {
+            "id": "D",
+            "control": {
+              "n": 209,
+              "denied": 43
+            },
+            "intervention": {
+              "n": 112,
+              "denied": 4
+            },
+            "contrast": {
+              "control": 0.20574162679425836,
+              "intervention": 0.03571428571428571,
+              "difference": -0.17002734107997264,
+              "ratio": 0.17358803986710963
+            }
+          },
+          {
+            "id": "E",
+            "control": {
+              "n": 90,
+              "denied": 12
+            },
+            "intervention": {
+              "n": 66,
+              "denied": 1
+            },
+            "contrast": {
+              "control": 0.13333333333333333,
+              "intervention": 0.015151515151515152,
+              "difference": -0.11818181818181818,
+              "ratio": 0.11363636363636365
+            }
+          },
+          {
+            "id": "F",
+            "control": {
+              "n": 132,
+              "denied": 28
+            },
+            "intervention": {
+              "n": 27,
+              "denied": 1
+            },
+            "contrast": {
+              "control": 0.21212121212121213,
+              "intervention": 0.037037037037037035,
+              "difference": -0.1750841750841751,
+              "ratio": 0.1746031746031746
+            }
+          },
+          {
+            "id": "G",
+            "control": {
+              "n": 441,
+              "denied": 17
+            },
+            "intervention": {
+              "n": 377,
+              "denied": 6
+            },
+            "contrast": {
+              "control": 0.03854875283446712,
+              "intervention": 0.015915119363395226,
+              "difference": -0.022633633471071894,
+              "ratio": 0.41285691995631146
+            }
+          },
+          {
+            "id": "not-listed",
+            "control": {
+              "n": 2081,
+              "denied": 82
+            },
+            "intervention": {
+              "n": 1354,
+              "denied": 28
+            },
+            "contrast": {
+              "control": 0.03940413262854397,
+              "intervention": 0.0206794682422452,
+              "difference": -0.01872466438629877,
+              "ratio": 0.5248045538062471
+            }
+          }
+        ],
+        "controlWeightContrast": -0.046197910123262076,
+        "interventionWeightContrast": -0.03897747021210353,
+        "causalAdjustment": false
+      },
+      "locationStrata": {
+        "rows": [
+          {
+            "id": "academic",
+            "control": {
+              "n": 1454,
+              "denied": 121
+            },
+            "intervention": {
+              "n": 1444,
+              "denied": 20
+            },
+            "contrast": {
+              "control": 0.08321870701513068,
+              "intervention": 0.013850415512465374,
+              "difference": -0.0693682915026653,
+              "ratio": 0.16643391863739382
+            }
+          },
+          {
+            "id": "satellite",
+            "control": {
+              "n": 2694,
+              "denied": 193
+            },
+            "intervention": {
+              "n": 959,
+              "denied": 43
+            },
+            "contrast": {
+              "control": 0.0716406829992576,
+              "intervention": 0.04483837330552659,
+              "difference": -0.026802309693731013,
+              "ratio": 0.6258786408553816
+            }
+          }
+        ],
+        "controlWeightContrast": -0.041722979305638064,
+        "interventionWeightContrast": -0.052380868883119734,
+        "causalAdjustment": false
+      },
+      "actualTreatmentCompletion": null,
+      "actualPatientOutcome": null,
+      "actualCashSaved": null,
+      "causalInference": false
+    },
+    "denialSensitivity": [
+      {
+        "extraControl": 0,
+        "extraIntervention": 0,
+        "control": [
+          0.07569913211186113,
+          0.07569913211186113
+        ],
+        "intervention": [
+          0.026217228464419477,
+          0.026217228464419477
+        ],
+        "difference": [
+          -0.04948190364744166,
+          -0.04948190364744166
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 0,
+        "extraIntervention": 100,
+        "control": [
+          0.07569913211186113,
+          0.07569913211186113
+        ],
+        "intervention": [
+          0.025169796244506593,
+          0.06512185377546943
+        ],
+        "difference": [
+          -0.050529335867354544,
+          -0.010577278336391702
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 0,
+        "extraIntervention": 250,
+        "control": [
+          0.07569913211186113,
+          0.07569913211186113
+        ],
+        "intervention": [
+          0.023746701846965697,
+          0.11797964568413118
+        ],
+        "difference": [
+          -0.05195243026489543,
+          0.04228051357227004
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 0,
+        "extraIntervention": 500,
+        "control": [
+          0.07569913211186113,
+          0.07569913211186113
+        ],
+        "intervention": [
+          0.021701687909059592,
+          0.19393730623492939
+        ],
+        "difference": [
+          -0.053997444202801545,
+          0.11823817412306825
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 0,
+        "extraIntervention": 1000,
+        "control": [
+          0.07569913211186113,
+          0.07569913211186113
+        ],
+        "intervention": [
+          0.01851307669703203,
+          0.31237143696738173
+        ],
+        "difference": [
+          -0.0571860554148291,
+          0.2366723048555206
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 0,
+        "extraIntervention": 2000,
+        "control": [
+          0.07569913211186113,
+          0.07569913211186113
+        ],
+        "intervention": [
+          0.014308426073131956,
+          0.46854417442652735
+        ],
+        "difference": [
+          -0.061390706038729176,
+          0.3928450423146662
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 100,
+        "extraIntervention": 0,
+        "control": [
+          0.0739171374764595,
+          0.09745762711864407
+        ],
+        "intervention": [
+          0.026217228464419477,
+          0.026217228464419477
+        ],
+        "difference": [
+          -0.0712403986542246,
+          -0.04769990901204003
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 100,
+        "extraIntervention": 100,
+        "control": [
+          0.0739171374764595,
+          0.09745762711864407
+        ],
+        "intervention": [
+          0.025169796244506593,
+          0.06512185377546943
+        ],
+        "difference": [
+          -0.07228783087413748,
+          -0.008795283700990073
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 100,
+        "extraIntervention": 250,
+        "control": [
+          0.0739171374764595,
+          0.09745762711864407
+        ],
+        "intervention": [
+          0.023746701846965697,
+          0.11797964568413118
+        ],
+        "difference": [
+          -0.07371092527167837,
+          0.04406250820767167
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 100,
+        "extraIntervention": 500,
+        "control": [
+          0.0739171374764595,
+          0.09745762711864407
+        ],
+        "intervention": [
+          0.021701687909059592,
+          0.19393730623492939
+        ],
+        "difference": [
+          -0.07575593920958448,
+          0.12002016875846988
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 100,
+        "extraIntervention": 1000,
+        "control": [
+          0.0739171374764595,
+          0.09745762711864407
+        ],
+        "intervention": [
+          0.01851307669703203,
+          0.31237143696738173
+        ],
+        "difference": [
+          -0.07894455042161204,
+          0.23845429949092223
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 100,
+        "extraIntervention": 2000,
+        "control": [
+          0.0739171374764595,
+          0.09745762711864407
+        ],
+        "intervention": [
+          0.014308426073131956,
+          0.46854417442652735
+        ],
+        "difference": [
+          -0.08314920104551211,
+          0.39462703695006784
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 250,
+        "extraIntervention": 0,
+        "control": [
+          0.07139608913142337,
+          0.12824010914051842
+        ],
+        "intervention": [
+          0.026217228464419477,
+          0.026217228464419477
+        ],
+        "difference": [
+          -0.10202288067609894,
+          -0.04517886066700389
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 250,
+        "extraIntervention": 100,
+        "control": [
+          0.07139608913142337,
+          0.12824010914051842
+        ],
+        "intervention": [
+          0.025169796244506593,
+          0.06512185377546943
+        ],
+        "difference": [
+          -0.10307031289601183,
+          -0.006274235355953936
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 250,
+        "extraIntervention": 250,
+        "control": [
+          0.07139608913142337,
+          0.12824010914051842
+        ],
+        "intervention": [
+          0.023746701846965697,
+          0.11797964568413118
+        ],
+        "difference": [
+          -0.10449340729355272,
+          0.04658355655270781
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 250,
+        "extraIntervention": 500,
+        "control": [
+          0.07139608913142337,
+          0.12824010914051842
+        ],
+        "intervention": [
+          0.021701687909059592,
+          0.19393730623492939
+        ],
+        "difference": [
+          -0.10653842123145883,
+          0.12254121710350602
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 250,
+        "extraIntervention": 1000,
+        "control": [
+          0.07139608913142337,
+          0.12824010914051842
+        ],
+        "intervention": [
+          0.01851307669703203,
+          0.31237143696738173
+        ],
+        "difference": [
+          -0.10972703244348639,
+          0.24097534783595836
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 250,
+        "extraIntervention": 2000,
+        "control": [
+          0.07139608913142337,
+          0.12824010914051842
+        ],
+        "intervention": [
+          0.014308426073131956,
+          0.46854417442652735
+        ],
+        "difference": [
+          -0.11393168306738646,
+          0.397148085295104
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 500,
+        "extraIntervention": 0,
+        "control": [
+          0.06755593803786575,
+          0.1751290877796902
+        ],
+        "intervention": [
+          0.026217228464419477,
+          0.026217228464419477
+        ],
+        "difference": [
+          -0.1489118593152707,
+          -0.04133870957344627
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 500,
+        "extraIntervention": 100,
+        "control": [
+          0.06755593803786575,
+          0.1751290877796902
+        ],
+        "intervention": [
+          0.025169796244506593,
+          0.06512185377546943
+        ],
+        "difference": [
+          -0.1499592915351836,
+          -0.002434084262396316
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 500,
+        "extraIntervention": 250,
+        "control": [
+          0.06755593803786575,
+          0.1751290877796902
+        ],
+        "intervention": [
+          0.023746701846965697,
+          0.11797964568413118
+        ],
+        "difference": [
+          -0.1513823859327245,
+          0.05042370764626543
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 500,
+        "extraIntervention": 500,
+        "control": [
+          0.06755593803786575,
+          0.1751290877796902
+        ],
+        "intervention": [
+          0.021701687909059592,
+          0.19393730623492939
+        ],
+        "difference": [
+          -0.1534273998706306,
+          0.12638136819706364
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 500,
+        "extraIntervention": 1000,
+        "control": [
+          0.06755593803786575,
+          0.1751290877796902
+        ],
+        "intervention": [
+          0.01851307669703203,
+          0.31237143696738173
+        ],
+        "difference": [
+          -0.15661601108265816,
+          0.24481549892951598
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 500,
+        "extraIntervention": 2000,
+        "control": [
+          0.06755593803786575,
+          0.1751290877796902
+        ],
+        "intervention": [
+          0.014308426073131956,
+          0.46854417442652735
+        ],
+        "difference": [
+          -0.16082066170655823,
+          0.4009882363886616
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 1000,
+        "extraIntervention": 0,
+        "control": [
+          0.06099456099456099,
+          0.25524475524475526
+        ],
+        "intervention": [
+          0.026217228464419477,
+          0.026217228464419477
+        ],
+        "difference": [
+          -0.22902752678033578,
+          -0.034777332530141515
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 1000,
+        "extraIntervention": 100,
+        "control": [
+          0.06099456099456099,
+          0.25524475524475526
+        ],
+        "intervention": [
+          0.025169796244506593,
+          0.06512185377546943
+        ],
+        "difference": [
+          -0.23007495900024866,
+          0.00412729278090844
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 1000,
+        "extraIntervention": 250,
+        "control": [
+          0.06099456099456099,
+          0.25524475524475526
+        ],
+        "intervention": [
+          0.023746701846965697,
+          0.11797964568413118
+        ],
+        "difference": [
+          -0.23149805339778956,
+          0.056985084689570184
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 1000,
+        "extraIntervention": 500,
+        "control": [
+          0.06099456099456099,
+          0.25524475524475526
+        ],
+        "intervention": [
+          0.021701687909059592,
+          0.19393730623492939
+        ],
+        "difference": [
+          -0.23354306733569566,
+          0.1329427452403684
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 1000,
+        "extraIntervention": 1000,
+        "control": [
+          0.06099456099456099,
+          0.25524475524475526
+        ],
+        "intervention": [
+          0.01851307669703203,
+          0.31237143696738173
+        ],
+        "difference": [
+          -0.23673167854772323,
+          0.25137687597282077
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 1000,
+        "extraIntervention": 2000,
+        "control": [
+          0.06099456099456099,
+          0.25524475524475526
+        ],
+        "intervention": [
+          0.014308426073131956,
+          0.46854417442652735
+        ],
+        "difference": [
+          -0.2409363291716233,
+          0.4075496134319664
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 2000,
+        "extraIntervention": 0,
+        "control": [
+          0.05107351984385166,
+          0.3763825634352635
+        ],
+        "intervention": [
+          0.026217228464419477,
+          0.026217228464419477
+        ],
+        "difference": [
+          -0.350165334970844,
+          -0.024856291379432183
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 2000,
+        "extraIntervention": 100,
+        "control": [
+          0.05107351984385166,
+          0.3763825634352635
+        ],
+        "intervention": [
+          0.025169796244506593,
+          0.06512185377546943
+        ],
+        "difference": [
+          -0.3512127671907569,
+          0.014048333931617772
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 2000,
+        "extraIntervention": 250,
+        "control": [
+          0.05107351984385166,
+          0.3763825634352635
+        ],
+        "intervention": [
+          0.023746701846965697,
+          0.11797964568413118
+        ],
+        "difference": [
+          -0.3526358615882978,
+          0.06690612584027952
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 2000,
+        "extraIntervention": 500,
+        "control": [
+          0.05107351984385166,
+          0.3763825634352635
+        ],
+        "intervention": [
+          0.021701687909059592,
+          0.19393730623492939
+        ],
+        "difference": [
+          -0.3546808755262039,
+          0.14286378639107772
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 2000,
+        "extraIntervention": 1000,
+        "control": [
+          0.05107351984385166,
+          0.3763825634352635
+        ],
+        "intervention": [
+          0.01851307669703203,
+          0.31237143696738173
+        ],
+        "difference": [
+          -0.3578694867382315,
+          0.26129791712353007
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      },
+      {
+        "extraControl": 2000,
+        "extraIntervention": 2000,
+        "control": [
+          0.05107351984385166,
+          0.3763825634352635
+        ],
+        "intervention": [
+          0.014308426073131956,
+          0.46854417442652735
+        ],
+        "difference": [
+          -0.36207413736213157,
+          0.4174706545826757
+        ],
+        "assumptionsNotMeasured": true,
+        "causalInference": false
+      }
+    ],
+    "inpatient": {
+      "source": "E343",
+      "rawDifference": -0.29999999999999716,
+      "reportedP": 0.77,
+      "causalInference": false
+    },
+    "simulation": {
+      "source": "E345",
+      "noteErrorPercent": 26.3,
+      "actualPatientHarm": null
+    },
+    "draftQuality": {
+      "source": "E511",
+      "totalDrafts": 7545,
+      "ratedDrafts": 356,
+      "ratingCoverage": 0.04718356527501657,
+      "anyConcern": 114,
+      "severeDrafts": 19,
+      "observedAnyConcernFraction": 0.3202247191011236,
+      "observedSevereFraction": 0.05337078651685393,
+      "categoryConcerns": 142,
+      "categorySevere": 23,
+      "categories": [
+        {
+          "id": "inclusion",
+          "counts": [
+            323,
+            12,
+            7,
+            9,
+            4,
+            1
+          ],
+          "anyConcern": 33,
+          "severe": 5
+        },
+        {
+          "id": "omission",
+          "counts": [
+            292,
+            28,
+            17,
+            12,
+            4,
+            3
+          ],
+          "anyConcern": 64,
+          "severe": 7
+        },
+        {
+          "id": "hallucination",
+          "counts": [
+            315,
+            8,
+            10,
+            14,
+            6,
+            3
+          ],
+          "anyConcern": 41,
+          "severe": 9
+        },
+        {
+          "id": "bias",
+          "counts": [
+            352,
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "anyConcern": 4,
+          "severe": 2
+        }
+      ],
+      "conditionalWholePilotAnyConcern": [
+        0.015109343936381709,
+        0.9679257786613651
+      ],
+      "conditionalWholePilotSevere": [
+        0.0025182239893969515,
+        0.9553346587143804
+      ],
+      "editCoverage": 0.1272365805168986,
+      "observedUneditedFraction": 0.14895833333333333,
+      "conditionalWholePilotUnedited": [
+        0.01895294897282969,
+        0.891716368455931
+      ],
+      "ratingEditSampleOverlap": null,
+      "editMetricPredictiveValidity": null,
+      "actualPatientHarm": null,
+      "verifiedPostReviewErrors": null,
+      "randomSample": false
+    },
+    "clinicalAuthorization": false
+  },
+  "fixture": {
+    "synthetic": true,
+    "cutoff": 10,
+    "groups": [
+      {
+        "configuration": "fictional-v1",
+        "group": "fictional-service",
+        "eligible": 20,
+        "mature": 19,
+        "pending": 1,
+        "finalKnown": 16,
+        "reviewComplete": 12,
+        "pairedComplete": 6,
+        "corrected": 2,
+        "persisting": 2,
+        "introduced": 3,
+        "changedSeverity": 1,
+        "finalConcern": {
+          "positive": 6,
+          "negative": 3,
+          "unknown": 10
+        },
+        "finalSerious": {
+          "positive": 3,
+          "negative": 4,
+          "unknown": 12
+        },
+        "exposures": {
+          "candidate": 15,
+          "ordinary": 1,
+          "declined": 1,
+          "failed": 2,
+          "not-run": 1
+        },
+        "concernRange": [
+          0.3157894736842105,
+          0.8421052631578947
+        ],
+        "seriousRange": [
+          0.15789473684210525,
+          0.7894736842105263
+        ],
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      }
+    ],
+    "rows": [
+      {
+        "id": "corrected",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": false,
+        "finalSerious": false,
+        "pairState": "complete",
+        "pair": {
+          "corrected": [
+            {
+              "id": "a",
+              "severity": "serious",
+              "category": "omission"
+            }
+          ],
+          "persisting": [],
+          "introduced": [],
+          "changedSeverity": []
+        },
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "persisting",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": true,
+        "finalSerious": true,
+        "pairState": "complete",
+        "pair": {
+          "corrected": [],
+          "persisting": [
+            {
+              "id": "a",
+              "draft": {
+                "id": "a",
+                "severity": "serious",
+                "category": "omission"
+              },
+              "final": {
+                "id": "a",
+                "severity": "serious",
+                "category": "omission"
+              }
+            }
+          ],
+          "introduced": [],
+          "changedSeverity": []
+        },
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "new",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": true,
+        "finalSerious": true,
+        "pairState": "complete",
+        "pair": {
+          "corrected": [],
+          "persisting": [],
+          "introduced": [
+            {
+              "id": "b",
+              "severity": "serious",
+              "category": "inclusion"
+            }
+          ],
+          "changedSeverity": []
+        },
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "both",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": true,
+        "finalSerious": true,
+        "pairState": "complete",
+        "pair": {
+          "corrected": [
+            {
+              "id": "a",
+              "severity": "material",
+              "category": "omission"
+            }
+          ],
+          "persisting": [
+            {
+              "id": "b",
+              "draft": {
+                "id": "b",
+                "severity": "material",
+                "category": "omission"
+              },
+              "final": {
+                "id": "b",
+                "severity": "serious",
+                "category": "omission"
+              }
+            }
+          ],
+          "introduced": [
+            {
+              "id": "c",
+              "severity": "material",
+              "category": "omission"
+            }
+          ],
+          "changedSeverity": [
+            "b"
+          ]
+        },
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "partial",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "partial",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "incomplete-reference",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "partial-positive",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "partial",
+        "finalConcern": true,
+        "finalSerious": null,
+        "pairState": "incomplete-reference",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "unavailable",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unavailable",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "incomplete-reference",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "not-independent",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "stale-reference",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "stale-final",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "late-reference",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "no-reference",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "no-review",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": false,
+        "finalSerious": false,
+        "pairState": "complete",
+        "pair": {
+          "corrected": [],
+          "persisting": [],
+          "introduced": [],
+          "changedSeverity": []
+        },
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "unknown-severity",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": true,
+        "finalSerious": null,
+        "pairState": "complete",
+        "pair": {
+          "corrected": [],
+          "persisting": [],
+          "introduced": [
+            {
+              "id": "a",
+              "severity": "unknown",
+              "category": "omission"
+            }
+          ],
+          "changedSeverity": []
+        },
+        "reviewComplete": true,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "pending",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 8,
+        "due": 20,
+        "mature": false,
+        "exposure": "candidate",
+        "finalKnown": true,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "ordinary",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "ordinary",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": true,
+        "finalSerious": false,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "declined",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "declined",
+        "finalKnown": false,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "failed",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "failed",
+        "finalKnown": false,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "not-run",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "not-run",
+        "finalKnown": false,
+        "finalReference": "unknown",
+        "finalConcern": null,
+        "finalSerious": null,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "fallback",
+        "group": "fictional-service",
+        "configuration": "fictional-v1",
+        "opened": 0,
+        "due": 5,
+        "mature": true,
+        "exposure": "failed",
+        "finalKnown": true,
+        "finalReference": "complete",
+        "finalConcern": false,
+        "finalSerious": false,
+        "pairState": "unavailable",
+        "pair": null,
+        "reviewComplete": false,
+        "actualHarm": null,
+        "clinicalAuthorization": false
+      }
+    ],
+    "clinicalAuthorization": false
+  },
+  "time": {
+    "synthetic": true,
+    "cutoff": 60,
+    "rows": [
+      {
+        "id": "s1",
+        "role": "clinician",
+        "configuration": "fictional-v1",
+        "elapsed": 60,
+        "scheduled": 60,
+        "active": 40,
+        "byCategory": {
+          "ordinary-care": 15,
+          "drafting": 15,
+          "review": 10,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        },
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 10,
+        "observedOverlap": 10,
+        "explicitUnobservedConflict": 0,
+        "segments": [
+          {
+            "start": 0,
+            "end": 10,
+            "minutes": 10,
+            "kind": "active",
+            "category": "drafting"
+          },
+          {
+            "start": 10,
+            "end": 15,
+            "minutes": 5,
+            "kind": "active",
+            "category": "drafting"
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "minutes": 5,
+            "kind": "ambiguous",
+            "category": null
+          },
+          {
+            "start": 20,
+            "end": 30,
+            "minutes": 10,
+            "kind": "active",
+            "category": "review"
+          },
+          {
+            "start": 30,
+            "end": 40,
+            "minutes": 10,
+            "kind": "active",
+            "category": "ordinary-care"
+          },
+          {
+            "start": 40,
+            "end": 45,
+            "minutes": 5,
+            "kind": "active",
+            "category": "ordinary-care"
+          },
+          {
+            "start": 45,
+            "end": 50,
+            "minutes": 5,
+            "kind": "unobserved",
+            "category": null
+          },
+          {
+            "start": 50,
+            "end": 60,
+            "minutes": 10,
+            "kind": "unknown",
+            "category": null
+          }
+        ],
+        "activeRange": [
+          40,
+          60
+        ],
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "s2",
+        "role": "coder",
+        "configuration": "fictional-v1",
+        "elapsed": 60,
+        "scheduled": 60,
+        "active": 35,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 15,
+          "correction": 0,
+          "coding": 20,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        },
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 15,
+        "observedOverlap": 0,
+        "explicitUnobservedConflict": 5,
+        "segments": [
+          {
+            "start": 0,
+            "end": 20,
+            "minutes": 20,
+            "kind": "active",
+            "category": "coding"
+          },
+          {
+            "start": 20,
+            "end": 35,
+            "minutes": 15,
+            "kind": "active",
+            "category": "review"
+          },
+          {
+            "start": 35,
+            "end": 40,
+            "minutes": 5,
+            "kind": "ambiguous",
+            "category": null
+          },
+          {
+            "start": 40,
+            "end": 45,
+            "minutes": 5,
+            "kind": "unobserved",
+            "category": null
+          },
+          {
+            "start": 45,
+            "end": 60,
+            "minutes": 15,
+            "kind": "unknown",
+            "category": null
+          }
+        ],
+        "activeRange": [
+          35,
+          60
+        ],
+        "clinicalAuthorization": false
+      },
+      {
+        "id": "s3",
+        "role": "patient",
+        "configuration": "fictional-v1",
+        "elapsed": 60,
+        "scheduled": 60,
+        "active": 30,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 0,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 30,
+          "support": 0
+        },
+        "ambiguous": 0,
+        "passiveOnly": 30,
+        "unobserved": 0,
+        "unknown": 0,
+        "observedOverlap": 0,
+        "explicitUnobservedConflict": 0,
+        "segments": [
+          {
+            "start": 0,
+            "end": 30,
+            "minutes": 30,
+            "kind": "active",
+            "category": "patient-burden"
+          },
+          {
+            "start": 30,
+            "end": 60,
+            "minutes": 30,
+            "kind": "passive-only",
+            "category": null
+          }
+        ],
+        "activeRange": [
+          30,
+          60
+        ],
+        "clinicalAuthorization": false
+      }
+    ],
+    "groups": [
+      {
+        "configuration": "fictional-v1",
+        "role": "clinician",
+        "shifts": 1,
+        "elapsed": 60,
+        "active": 40,
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 10,
+        "byCategory": {
+          "ordinary-care": 15,
+          "drafting": 15,
+          "review": 10,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        }
+      },
+      {
+        "configuration": "fictional-v1",
+        "role": "coder",
+        "shifts": 1,
+        "elapsed": 60,
+        "active": 35,
+        "ambiguous": 5,
+        "passiveOnly": 0,
+        "unobserved": 5,
+        "unknown": 15,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 15,
+          "correction": 0,
+          "coding": 20,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 0,
+          "support": 0
+        }
+      },
+      {
+        "configuration": "fictional-v1",
+        "role": "patient",
+        "shifts": 1,
+        "elapsed": 60,
+        "active": 30,
+        "ambiguous": 0,
+        "passiveOnly": 30,
+        "unobserved": 0,
+        "unknown": 0,
+        "byCategory": {
+          "ordinary-care": 0,
+          "drafting": 0,
+          "review": 0,
+          "correction": 0,
+          "coding": 0,
+          "authorization": 0,
+          "appeal": 0,
+          "receiving": 0,
+          "patient-burden": 30,
+          "support": 0
+        }
+      }
+    ],
+    "clinicalAuthorization": false
+  },
+  "cash": {
+    "synthetic": true,
+    "cutoff": 60,
+    "ledger": {
+      "provider": {
+        "inflow": 110,
+        "outflow": 55,
+        "net": 55
+      },
+      "payer": {
+        "inflow": 30,
+        "outflow": 100,
+        "net": -70
+      }
+    },
+    "internalTransfers": 130,
+    "externalInflow": 10,
+    "externalOutflow": 25,
+    "net": -15,
+    "ignored": 0,
+    "actualEconomicValue": null,
+    "actualCashSaving": null,
+    "clinicalAuthorization": false
+  }
+}
