@@ -138,7 +138,7 @@ export function freezeClaims(claims,assignments,registry){
   need(a&&JSON.stringify(unique(c.sources))===JSON.stringify(unique(a.sources)),"assignment mismatch "+c.id);
   need(c.sources.every(id=>sourceId(id)&&registry.has(id)),"unknown claim source");
   return {claim:c.id,package:a.package,priority:a.priority,wording:c.text,sources:c.sources.slice().sort(),sourceIdentities:c.sources.slice().sort().map(id=>registry.get(id)),
-   status:c.status,certainty:c.certainty,limitations:c.limitations,review:"pending",scientificSupportAssessed:false};
+   status:c.status,certainty:c.certainty,limitations:c.limitations,type:c.type,design:c.design,setting:c.setting,comparator:c.comparator,outcome:c.outcome,locator:c.locator,review:"pending",scientificSupportAssessed:false};
  });
  need(rows.length===byClaim.size,"orphan claim assignment");
  return rows.sort((a,b)=>a.claim.localeCompare(b.claim));
@@ -159,4 +159,19 @@ export function changedDocuments(frozen,current){
  return {changed:[...a].filter(([p,v])=>b.has(p)&&b.get(p)!==v).map(([p])=>p).sort(),
   missing:[...a.keys()].filter(p=>!b.has(p)).sort(),added:[...b.keys()].filter(p=>!a.has(p)).sort(),
   unchanged:[...a].filter(([p,v])=>b.get(p)===v).map(([p])=>p).sort(),scientificSupportAssessed:false};
+}
+
+export function sourceRecordChanges(previous,current){
+ function records(body){
+  need(typeof body==="string","source register required");
+  const map=new Map(),parts=body.split(/^## (E\d{3,})[ \t]*\r?$/m);
+  for(let i=1;i<parts.length;i+=2){
+   const id=parts[i],record=parts[i+1].split(/^## /m)[0].trim();
+   need(!map.has(id)&&record.length>0,"invalid source record "+id);map.set(id,record);
+  }
+  need(map.size>0,"empty source register");
+  return map;
+ }
+ const a=records(previous),b=records(current);
+ return {changed:[...a].filter(([id,body])=>b.has(id)&&b.get(id)!==body).map(([id])=>id).sort(),removed:[...a.keys()].filter(id=>!b.has(id)).sort(),added:[...b.keys()].filter(id=>!a.has(id)).sort(),scientificSupportAssessed:false};
 }
