@@ -32,6 +32,12 @@ export function validate(x){
   for(const p of list){validateArm(p.control,"denied");validateArm(p.intervention,"denied")}
  }
  need(a.actualTreatmentCompletion===null&&a.actualPatientOutcome===null&&a.actualCashSaved===null,"unknown outcome must remain null");
+ need(x.draftQuality?.source==="E511"&&x.review?.source==="E512","wrong note quality identities");
+ const q=x.draftQuality;
+ need(nat(q.totalDrafts)&&nat(q.ratedDrafts)&&q.ratedDrafts>0&&q.ratedDrafts<=q.totalDrafts&&nat(q.noConcerns)&&q.noConcerns<=q.ratedDrafts&&nat(q.severeDrafts)&&q.severeDrafts<=q.ratedDrafts-q.noConcerns,"invalid draft counts");
+ need(Object.keys(q.categoryCountsBySeverity).length===4,"expected four category marginals");
+ for(const c of Object.values(q.categoryCountsBySeverity))need(c.length===6&&c.every(nat)&&sum(c)===q.ratedDrafts,"invalid severity marginal");
+ need(nat(q.vendorEditMetrics.n)&&q.vendorEditMetrics.n<=q.totalDrafts&&nat(q.vendorEditMetrics.unedited)&&q.vendorEditMetrics.unedited<=q.vendorEditMetrics.n,"invalid edit denominator");
  return x;
 }
 export function codingArithmetic(x){
@@ -111,9 +117,33 @@ export function resourceBridge(p){
   netIncrementalCash:p.incrementalFixedCost+additionalSourceCash+additionalReceivingCash-releasedCash,
   empiricalEstimate:false,clinicalAuthorization:false};
 }
+export function draftQualityArithmetic(x){
+ validate(x);
+ const q=x.draftQuality;
+ const categories=Object.entries(q.categoryCountsBySeverity).map(([id,counts])=>({id,counts,anyConcern:sum(counts.slice(1)),severe:counts[4]+counts[5]}));
+ const anyConcern=q.ratedDrafts-q.noConcerns;
+ const categoryConcerns=sum(categories.map(c=>c.anyConcern)),categorySevere=sum(categories.map(c=>c.severe));
+ need(anyConcern>=Math.max(...categories.map(c=>c.anyConcern))&&anyConcern<=Math.min(q.ratedDrafts,categoryConcerns),"union inconsistent with category marginals");
+ need(q.severeDrafts>=Math.max(...categories.map(c=>c.severe))&&q.severeDrafts<=Math.min(anyConcern,categorySevere),"severe union inconsistent");
+ const b=(positive,n)=>binaryBounds({eligible:q.totalDrafts,positive,negative:n-positive});
+ // Logical whole-pilot bounds require the explicit counterfactual
+ // assumption that ratings are correct for observed drafts. No sampling
+ // inference, independently adjudicated post-review error, or harm rate.
+ return {source:q.source,totalDrafts:q.totalDrafts,ratedDrafts:q.ratedDrafts,
+ ratingCoverage:q.ratedDrafts/q.totalDrafts,anyConcern,severeDrafts:q.severeDrafts,
+ observedAnyConcernFraction:anyConcern/q.ratedDrafts,observedSevereFraction:q.severeDrafts/q.ratedDrafts,
+ categoryConcerns,categorySevere,categories,
+ conditionalWholePilotAnyConcern:b(anyConcern,q.ratedDrafts).range,
+ conditionalWholePilotSevere:b(q.severeDrafts,q.ratedDrafts).range,
+ editCoverage:q.vendorEditMetrics.n/q.totalDrafts,
+ observedUneditedFraction:q.vendorEditMetrics.unedited/q.vendorEditMetrics.n,
+ conditionalWholePilotUnedited:b(q.vendorEditMetrics.unedited,q.vendorEditMetrics.n).range,
+ ratingEditSampleOverlap:null,editMetricPredictiveValidity:null,
+ actualPatientHarm:null,verifiedPostReviewErrors:null,randomSample:false};
+}
 export function summarize(x){
  return {coding:codingArithmetic(x),authorization:authorizationArithmetic(x),denialSensitivity:denialSensitivity(x),
  inpatient:{source:x.inpatient.source,rawDifference:x.inpatient.dailyNoteMinutes[1]-x.inpatient.dailyNoteMinutes[0],reportedP:x.inpatient.p,causalInference:false},
- simulation:{source:x.simulation.source,noteErrorPercent:x.simulation.meanNotePercentError,actualPatientHarm:null},
+ simulation:{source:x.simulation.source,noteErrorPercent:x.simulation.meanNotePercentError,actualPatientHarm:null},draftQuality:draftQualityArithmetic(x),
  clinicalAuthorization:false};
 }
