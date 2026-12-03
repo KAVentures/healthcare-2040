@@ -29,6 +29,114 @@
         "E512"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E342",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E343",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E345",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E346",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E512",
+          "line": 5,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E342",
+          "line": 9,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 10,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E343",
+          "line": 11,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E345",
+          "line": 12,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E346",
+          "line": 13,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 14,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E512",
+          "line": 15,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E342",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E512",
+          "line": 17,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E342",
+          "line": 19,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E344",
+          "line": 19,
+          "heading": "Dated primary-source administrative evidence recheck"
+        },
+        {
+          "id": "E511",
+          "line": 19,
+          "heading": "Dated primary-source administrative evidence recheck"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -185,6 +293,34 @@
         "E511"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E342",
+          "line": 3,
+          "heading": "Coding crossover (E342)"
+        },
+        {
+          "id": "E344",
+          "line": 14,
+          "heading": "Radiation oncology authorization (E344)"
+        },
+        {
+          "id": "E343",
+          "line": 28,
+          "heading": "Documentation evidence and counterevidence"
+        },
+        {
+          "id": "E345",
+          "line": 28,
+          "heading": "Documentation evidence and counterevidence"
+        },
+        {
+          "id": "E511",
+          "line": 30,
+          "heading": "Documentation evidence and counterevidence"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -315,6 +451,69 @@
         "E510"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E508",
+          "line": 5,
+          "heading": "Dated primary and official-source retrieval"
+        },
+        {
+          "id": "E510",
+          "line": 5,
+          "heading": "Dated primary and official-source retrieval"
+        },
+        {
+          "id": "E508",
+          "line": 11,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E509",
+          "line": 12,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E510",
+          "line": 13,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E507",
+          "line": 14,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E505",
+          "line": 15,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E006",
+          "line": 16,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E006",
+          "line": 18,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E509",
+          "line": 18,
+          "heading": "Inclusion decisions"
+        },
+        {
+          "id": "E508",
+          "line": 22,
+          "heading": "Verification limits"
+        },
+        {
+          "id": "E509",
+          "line": 22,
+          "heading": "Verification limits"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -449,6 +648,19 @@
         "E509"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E508",
+          "line": 5,
+          "heading": "National adoption (E508)"
+        },
+        {
+          "id": "E509",
+          "line": 24,
+          "heading": "Rural service bundle (E509)"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -562,6 +774,54 @@
         "E478"
       ],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [
+        {
+          "id": "E468",
+          "line": 19,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E026",
+          "line": 20,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E467",
+          "line": 21,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E478",
+          "line": 22,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E468",
+          "line": 23,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E456",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E457",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E463",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        },
+        {
+          "id": "E464",
+          "line": 24,
+          "heading": "Search log and inclusion"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -654,6 +914,8 @@
       ],
       "explicitSources": [],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [],
       "unknownExplicitSources": [],
       "footnotes": [
         {
