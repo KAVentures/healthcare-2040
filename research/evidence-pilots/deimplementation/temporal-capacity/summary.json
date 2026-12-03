@@ -1,0 +1,71 @@
+{
+  "stats": {
+    "contexts": 69984,
+    "evaluations": 279936,
+    "byPolicy": {
+      "audit-first": {
+        "rows": 69984,
+        "clinicalClear": 35120,
+        "auditClear": 68172,
+        "jointClear": 35120,
+        "ordinaryLate": 522930,
+        "recoveryLate": 128805,
+        "auditLate": 11112,
+        "ordinaryOpen": 360504,
+        "recoveryOpen": 266460,
+        "auditOpen": 1800,
+        "stoppedDays": 0,
+        "blockedDays": 345438
+      },
+      "ordinary-first": {
+        "rows": 69984,
+        "clinicalClear": 36525,
+        "auditClear": 48654,
+        "jointClear": 35067,
+        "ordinaryLate": 81612,
+        "recoveryLate": 127370,
+        "auditLate": 178098,
+        "ordinaryOpen": 19980,
+        "recoveryOpen": 267990,
+        "auditOpen": 180108,
+        "stoppedDays": 0,
+        "blockedDays": 317232
+      },
+      "protected": {
+        "rows": 69984,
+        "clinicalClear": 51756,
+        "auditClear": 35476,
+        "jointClear": 35476,
+        "ordinaryLate": 81612,
+        "recoveryLate": 98217,
+        "auditLate": 229569,
+        "ordinaryOpen": 19980,
+        "recoveryOpen": 78219,
+        "auditOpen": 344454,
+        "stoppedDays": 148590,
+        "blockedDays": 148590
+      },
+      "adaptive": {
+        "rows": 69984,
+        "clinicalClear": 51756,
+        "auditClear": 4149,
+        "jointClear": 4149,
+        "ordinaryLate": 81612,
+        "recoveryLate": 98217,
+        "auditLate": 267535,
+        "ordinaryOpen": 19980,
+        "recoveryOpen": 78219,
+        "auditOpen": 943779,
+        "stoppedDays": 546399,
+        "blockedDays": 148590
+      }
+    },
+    "matched": {
+      "protectedBetterClinical": 16636,
+      "adaptiveBetterClinical": 16636,
+      "protectedAuditTradeoff": 15534
+    },
+    "conservationChecks": 839808
+  },
+  "checks": 3241
+}

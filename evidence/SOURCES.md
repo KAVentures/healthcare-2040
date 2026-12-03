@@ -2956,3 +2956,8 @@ WHO official publication landing and WISN tool description checked 2026-12-04; w
 Bertsimas D, Sim M. The Price of Robustness. Operations Research. 2004;52(1):35–53. https://doi.org/10.1287/opre.1030.0065
 
 INFORMS indexed primary bibliographic record and abstract checked 2026-12-04. Robust optimization methodology, no clinical AI effect evidence. Project model is separate finite enumeration.
+
+## E579
+Hu X, Barnes S, Golden B. Applying queueing theory to the study of emergency department operations: a survey and a discussion of comparable simulation studies. International Transactions in Operational Research. 2018;25(1):7–49. https://doi.org/10.1111/itor.12400
+
+Indexed primary Wiley publisher abstract and bibliographic identity checked 2026-12-04. Survey of queueing models and comparable simulation studies; no AI clinical outcome effect. Full appraisal pending.

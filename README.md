@@ -472,3 +472,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Multi-resource audit capacity and ordinary-care protection
 
 [Research package](research/evidence-pilots/deimplementation/multi-resource-audit/README.md) · [Methods](research/evidence-pilots/deimplementation/multi-resource-audit/METHODS.md) · [Results](research/evidence-pilots/deimplementation/multi-resource-audit/RESULTS.md). 576 fictional design contexts, 2,520,000 matched stress-risk settings, 7,560,000 policy evaluations. No actual clinical outcomes or authorization.
+
+## Time-dependent verification and recovery capacity
+
+[Research package](research/evidence-pilots/deimplementation/temporal-capacity/README.md) · [Methods](research/evidence-pilots/deimplementation/temporal-capacity/METHODS.md) · [Results](research/evidence-pilots/deimplementation/temporal-capacity/RESULTS.md). 69,984 matched fictional temporal contexts and 279,936 policy simulations. No clinical deployment or empirical effect.

@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {simulate,grid,audit} from './model.mjs';
+const p={days:3,capacity:[3,3,2],ordinary:2,recovery:1,audit:1,burst:0,outage:0,deadline:1,tail:0,phase:0,pattern:0};
+test('all obligations conserved',()=>{for(const policy of ['audit-first','ordinary-first','protected','adaptive']){const x=simulate(p,policy,true);for(let i=0;i<3;i++)assert.equal(x.arrivals[i],x.done[i]+x.open[i]);assert.ok(x.daily.every(d=>d.remaining.every(z=>z>=0)));}});
+test('protected does not use audit when clinical backlog remains',()=>{const x=simulate({...p,capacity:[2,2,1]},'protected');assert.equal(x.done[2],0);assert.ok(x.stoppedDays>0);});
+test('large capacity clears',()=>{const x=simulate({...p,capacity:[100,100,100]},'protected');assert.ok(x.clinicalClear&&x.auditClear);});
+test('invalid policy rejected',()=>assert.throws(()=>simulate(p,'unknown')));
+test('reproducible grid and checks',()=>{const s=JSON.parse(fs.readFileSync(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(audit(),s.checks);assert.deepEqual(grid().stats,s.stats);});
