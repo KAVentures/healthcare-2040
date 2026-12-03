@@ -1,0 +1,198 @@
+{
+  "schema": "hc2040-prevention-participation/0.1",
+  "checked": "2026-12-03",
+  "family": {
+    "trial": "NCT05056376",
+    "primary": "E239",
+    "secondary": [
+      "E240",
+      "E518"
+    ],
+    "protocol": "E519"
+  },
+  "primary": {
+    "access": "JAMA publisher HTML Methods and Results; PMC direct opening blocked",
+    "screened": 427,
+    "randomized": 368,
+    "complete12Month": 313,
+    "restrictedAnalysis": 300,
+    "prohibitedMedicationAmongComplete": 13,
+    "analysisMissingAsNonachievement": true,
+    "marginPP": -15,
+    "reportedDifferencePP": -0.2,
+    "oneSidedLower95PP": -8.2,
+    "arms": [
+      {
+        "id": "ai",
+        "n": 183,
+        "initiated": 171,
+        "achieved": 58,
+        "completionPercent": 63.9,
+        "stageAchievementPercent": [
+          25,
+          22,
+          37
+        ],
+        "achieverStagePercent": [
+          5,
+          21,
+          74
+        ],
+        "baselineHbA1cSubset": 130
+      },
+      {
+        "id": "human",
+        "n": 185,
+        "initiated": 153,
+        "achieved": 59,
+        "completionPercent": 50.3,
+        "stageAchievementPercent": [
+          28,
+          28,
+          35
+        ],
+        "achieverStagePercent": [
+          15,
+          29,
+          56
+        ],
+        "baselineHbA1cSubset": 130
+      }
+    ],
+    "armMissingCounts": null,
+    "actualDiabetesIncidenceEffect": null,
+    "actualCashSaved": null
+  },
+  "preference": {
+    "source": "E240",
+    "access": "PubMed abstract and figure captions; publisher accepted-version HTML; direct PMC blocked",
+    "arms": [
+      {
+        "id": "ai",
+        "assigned": 183,
+        "survey": 142,
+        "otherPreferredPercent": 46.5,
+        "initiationMedianDays": 11
+      },
+      {
+        "id": "human",
+        "assigned": 185,
+        "survey": 130,
+        "otherPreferredPercent": 31.5,
+        "initiationMedianDays": 26
+      }
+    ],
+    "baselinePreference": null,
+    "choiceStrategyEffect": null
+  },
+  "engagement": {
+    "source": "E518",
+    "access": "PMC full HTML Methods and Results Tables 1–2 and text",
+    "analyticN": 151,
+    "parentAI": 183,
+    "surveyN": 128,
+    "medianDays": 98,
+    "iqr": [
+      34,
+      232
+    ],
+    "tertiles": {
+      "lowMax": 49,
+      "moderateMin": 50,
+      "moderateMax": 175
+    },
+    "distribution": [
+      [
+        0,
+        22
+      ],
+      [
+        30,
+        23
+      ],
+      [
+        60,
+        20
+      ],
+      [
+        90,
+        13
+      ],
+      [
+        120,
+        11
+      ],
+      [
+        150,
+        10
+      ],
+      [
+        180,
+        4
+      ],
+      [
+        210,
+        8
+      ],
+      [
+        240,
+        9
+      ],
+      [
+        270,
+        8
+      ],
+      [
+        300,
+        9
+      ],
+      [
+        330,
+        14
+      ]
+    ],
+    "contrasts": [
+      {
+        "id": "composite",
+        "or": 2.59,
+        "ci": [
+          1.11,
+          6.01
+        ]
+      },
+      {
+        "id": "weight",
+        "or": 3.31,
+        "ci": [
+          1.16,
+          9.42
+        ]
+      },
+      {
+        "id": "hba1c",
+        "or": 3.57,
+        "ci": [
+          1.19,
+          10.75
+        ]
+      }
+    ],
+    "causalEffect": null
+  },
+  "protocol": {
+    "source": "E519",
+    "access": "PubMed abstract",
+    "registration": "2021-09-24",
+    "plannedN": 368,
+    "sites": 2,
+    "requiresEnglish": true,
+    "requiresSmartphone": true,
+    "fullProtocolAppraised": false
+  },
+  "limitations": [
+    "Same trial family, not four independent studies.",
+    "Missing-outcome classifications differ from independent assessment.",
+    "Post-allocation engagement and preference are not randomized interventions.",
+    "No clinical eligibility or treatment rules."
+  ]
+}
