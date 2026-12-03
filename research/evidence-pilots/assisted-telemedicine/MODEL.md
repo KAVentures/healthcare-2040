@@ -24,6 +24,10 @@ For two positive-set marginals on the same roster, with known positive counts a,
 
 No identification of unique people, clinical eligibility, actual hidden cohort, actual follow-up, causal treatment effect, sample inference, clinical quality, safety, current service readiness, real budget or authority. Real data require lawful independent reference and linked records. No population effect is inferred from the source arithmetic.
 
+## Verification and derived results
+
+The exact committed model and adapted regression bodies were executed in an isolated JavaScript runtime with JSON inputs injected and a small assertion adapter in place of Node imports. 103,963 assertions passed over 40,040 rounding configurations, 4,851 coverage configurations, 812 joint-marginal configurations and the 42 explicitly hypothetical sensitivity rows. The committed derived record matched exactly. The weighted 2022 facility fraction is 78.0836%; the unweighted mean of 35 nonzero regional fractions is 68.8018%. Neither is patient coverage. Under the declared rounding convention, 98.6% of 4,401 corresponds to 4,338–4,341 records; the complementary count of 60–63 is not a reported referral-completion count. Native filesystem CLI and CI were not executed here. The numerical tests verify arithmetic identities, not the empirical design or clinical effectiveness.
+
 ## References
 
 [Extraction](EXTRACTION.md), [data](extraction.json), [protocol](PROTOCOL.md).
