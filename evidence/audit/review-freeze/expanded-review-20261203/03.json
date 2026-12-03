@@ -1,0 +1,1367 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "summary": {
+    "documents": 10,
+    "lines": 524,
+    "definitions": 81,
+    "linkedDefinitions": 81,
+    "anchors": 123,
+    "citedSources": [
+      "E003",
+      "E007",
+      "E016",
+      "E017",
+      "E033",
+      "E034",
+      "E035",
+      "E036",
+      "E037",
+      "E054",
+      "E062",
+      "E084",
+      "E127",
+      "E128",
+      "E129",
+      "E131",
+      "E132",
+      "E133",
+      "E134",
+      "E135",
+      "E136",
+      "E137",
+      "E138",
+      "E139",
+      "E140",
+      "E181",
+      "E183",
+      "E189",
+      "E206",
+      "E207",
+      "E208",
+      "E209",
+      "E210",
+      "E211",
+      "E212",
+      "E213",
+      "E218",
+      "E222",
+      "E224",
+      "E239",
+      "E242",
+      "E302",
+      "E303",
+      "E304",
+      "E305",
+      "E306",
+      "E307",
+      "E308",
+      "E309",
+      "E341",
+      "E354",
+      "E355",
+      "E356",
+      "E357",
+      "E358",
+      "E359",
+      "E377",
+      "E378",
+      "E379",
+      "E380",
+      "E381",
+      "E387",
+      "E388",
+      "E389",
+      "E390",
+      "E391",
+      "E392",
+      "E393",
+      "E416",
+      "E417",
+      "E418",
+      "E419",
+      "E420",
+      "E421",
+      "E422",
+      "E423",
+      "E424",
+      "E425",
+      "E426",
+      "E427",
+      "E432"
+    ],
+    "explicitSources": [
+      "E003",
+      "E007",
+      "E016",
+      "E017",
+      "E033",
+      "E034",
+      "E035",
+      "E036",
+      "E037",
+      "E054",
+      "E062",
+      "E127",
+      "E128",
+      "E129",
+      "E131",
+      "E132",
+      "E133",
+      "E134",
+      "E135",
+      "E136",
+      "E137",
+      "E138",
+      "E139",
+      "E140",
+      "E181",
+      "E183",
+      "E189",
+      "E206",
+      "E207",
+      "E208",
+      "E209",
+      "E210",
+      "E211",
+      "E212",
+      "E213",
+      "E218",
+      "E222",
+      "E224",
+      "E242",
+      "E302",
+      "E303",
+      "E304",
+      "E305",
+      "E306",
+      "E307",
+      "E308",
+      "E309",
+      "E341",
+      "E354",
+      "E355",
+      "E356",
+      "E357",
+      "E358",
+      "E359"
+    ],
+    "explicitClaims": [
+      "C023",
+      "C055",
+      "C060",
+      "C072",
+      "C085",
+      "C128",
+      "C129",
+      "C130",
+      "C131",
+      "C132",
+      "C133",
+      "C181",
+      "C182",
+      "C183",
+      "C184",
+      "C185"
+    ],
+    "issues": [],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  },
+  "documents": [
+    {
+      "blob": "df8569e48f82df272cc294d3af088f863244b2f5",
+      "path": "research/evidence-reviews/2026-learning-cycle-acceleration.md",
+      "lineCount": 46,
+      "definitions": 4,
+      "anchors": 8,
+      "linkedDefinitions": 4,
+      "citedSources": [
+        "E242",
+        "E307",
+        "E308",
+        "E309"
+      ],
+      "explicitSources": [
+        "E242",
+        "E307",
+        "E308",
+        "E309"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e242",
+          "line": 39,
+          "ids": [
+            "E242"
+          ],
+          "uses": [
+            21,
+            33
+          ]
+        },
+        {
+          "key": "hc-e307",
+          "line": 41,
+          "ids": [
+            "E307"
+          ],
+          "uses": [
+            13,
+            33
+          ]
+        },
+        {
+          "key": "hc-e308",
+          "line": 43,
+          "ids": [
+            "E308"
+          ],
+          "uses": [
+            9,
+            33
+          ]
+        },
+        {
+          "key": "hc-e309",
+          "line": 45,
+          "ids": [
+            "E309"
+          ],
+          "uses": [
+            9,
+            33
+          ]
+        }
+      ],
+      "relativeLinkCount": 5
+    },
+    {
+      "blob": "3c0fccad808575fc4bb1b958c443f6b888545b7a",
+      "path": "research/evidence-reviews/2026-learning-healthcare.md",
+      "lineCount": 79,
+      "definitions": 13,
+      "anchors": 18,
+      "linkedDefinitions": 13,
+      "citedSources": [
+        "E127",
+        "E128",
+        "E129",
+        "E131",
+        "E132",
+        "E133",
+        "E134",
+        "E135",
+        "E136",
+        "E137",
+        "E138",
+        "E139",
+        "E140"
+      ],
+      "explicitSources": [
+        "E127",
+        "E128",
+        "E129",
+        "E131",
+        "E132",
+        "E133",
+        "E134",
+        "E135",
+        "E136",
+        "E137",
+        "E138",
+        "E139",
+        "E140"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e127",
+          "line": 54,
+          "ids": [
+            "E127"
+          ],
+          "uses": [
+            15
+          ]
+        },
+        {
+          "key": "hc-e128",
+          "line": 56,
+          "ids": [
+            "E128"
+          ],
+          "uses": [
+            11,
+            48
+          ]
+        },
+        {
+          "key": "hc-e129",
+          "line": 58,
+          "ids": [
+            "E129"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e131",
+          "line": 60,
+          "ids": [
+            "E131"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e132",
+          "line": 62,
+          "ids": [
+            "E132"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e133",
+          "line": 64,
+          "ids": [
+            "E133"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e134",
+          "line": 66,
+          "ids": [
+            "E134"
+          ],
+          "uses": [
+            15,
+            48
+          ]
+        },
+        {
+          "key": "hc-e135",
+          "line": 68,
+          "ids": [
+            "E135"
+          ],
+          "uses": [
+            19,
+            48
+          ]
+        },
+        {
+          "key": "hc-e136",
+          "line": 70,
+          "ids": [
+            "E136"
+          ],
+          "uses": [
+            15
+          ]
+        },
+        {
+          "key": "hc-e137",
+          "line": 72,
+          "ids": [
+            "E137"
+          ],
+          "uses": [
+            21,
+            48
+          ]
+        },
+        {
+          "key": "hc-e138",
+          "line": 74,
+          "ids": [
+            "E138"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e139",
+          "line": 76,
+          "ids": [
+            "E139"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e140",
+          "line": 78,
+          "ids": [
+            "E140"
+          ],
+          "uses": [
+            11,
+            48
+          ]
+        }
+      ],
+      "relativeLinkCount": 13
+    },
+    {
+      "blob": "7bb4dee494ed87335d2ee34c45d1bbb890cd600c",
+      "path": "research/evidence-reviews/2026-longitudinal-prevention-outcomes.md",
+      "lineCount": 52,
+      "definitions": 6,
+      "anchors": 11,
+      "linkedDefinitions": 6,
+      "citedSources": [
+        "E239",
+        "E302",
+        "E303",
+        "E304",
+        "E305",
+        "E306"
+      ],
+      "explicitSources": [
+        "E302",
+        "E303",
+        "E304",
+        "E305",
+        "E306"
+      ],
+      "explicitClaims": [
+        "C085",
+        "C128",
+        "C129",
+        "C130",
+        "C131",
+        "C132",
+        "C133"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e239",
+          "line": 41,
+          "ids": [
+            "E239"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e302",
+          "line": 43,
+          "ids": [
+            "E302"
+          ],
+          "uses": [
+            7,
+            35
+          ]
+        },
+        {
+          "key": "hc-e303",
+          "line": 45,
+          "ids": [
+            "E303"
+          ],
+          "uses": [
+            13,
+            35
+          ]
+        },
+        {
+          "key": "hc-e304",
+          "line": 47,
+          "ids": [
+            "E304"
+          ],
+          "uses": [
+            17,
+            35
+          ]
+        },
+        {
+          "key": "hc-e305",
+          "line": 49,
+          "ids": [
+            "E305"
+          ],
+          "uses": [
+            19,
+            35
+          ]
+        },
+        {
+          "key": "hc-e306",
+          "line": 51,
+          "ids": [
+            "E306"
+          ],
+          "uses": [
+            25,
+            35
+          ]
+        }
+      ],
+      "relativeLinkCount": 6
+    },
+    {
+      "blob": "e8478cd68b54beffe910f7a53ba88048a5f246c8",
+      "path": "research/evidence-reviews/2026-medical-education-retention.md",
+      "lineCount": 52,
+      "definitions": 9,
+      "anchors": 9,
+      "linkedDefinitions": 9,
+      "citedSources": [
+        "E181",
+        "E183",
+        "E387",
+        "E388",
+        "E389",
+        "E390",
+        "E391",
+        "E392",
+        "E393"
+      ],
+      "explicitSources": [
+        "E181",
+        "E183"
+      ],
+      "explicitClaims": [
+        "C055"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e181",
+          "line": 35,
+          "ids": [
+            "E181"
+          ],
+          "uses": [
+            25
+          ]
+        },
+        {
+          "key": "hc-e183",
+          "line": 37,
+          "ids": [
+            "E183"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e387",
+          "line": 39,
+          "ids": [
+            "E387"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e388",
+          "line": 41,
+          "ids": [
+            "E388"
+          ],
+          "uses": [
+            11
+          ]
+        },
+        {
+          "key": "hc-e389",
+          "line": 43,
+          "ids": [
+            "E389"
+          ],
+          "uses": [
+            11
+          ]
+        },
+        {
+          "key": "hc-e390",
+          "line": 45,
+          "ids": [
+            "E390"
+          ],
+          "uses": [
+            15
+          ]
+        },
+        {
+          "key": "hc-e391",
+          "line": 47,
+          "ids": [
+            "E391"
+          ],
+          "uses": [
+            17
+          ]
+        },
+        {
+          "key": "hc-e392",
+          "line": 49,
+          "ids": [
+            "E392"
+          ],
+          "uses": [
+            21
+          ]
+        },
+        {
+          "key": "hc-e393",
+          "line": 51,
+          "ids": [
+            "E393"
+          ],
+          "uses": [
+            25
+          ]
+        }
+      ],
+      "relativeLinkCount": 9
+    },
+    {
+      "blob": "b52383451be897acbbcde47394668239f1dc95ff",
+      "path": "research/evidence-reviews/2026-mental-health-continuity.md",
+      "lineCount": 36,
+      "definitions": 7,
+      "anchors": 14,
+      "linkedDefinitions": 7,
+      "citedSources": [
+        "E189",
+        "E354",
+        "E355",
+        "E356",
+        "E357",
+        "E358",
+        "E359"
+      ],
+      "explicitSources": [
+        "E189",
+        "E354",
+        "E355",
+        "E356",
+        "E357",
+        "E358",
+        "E359"
+      ],
+      "explicitClaims": [
+        "C060",
+        "C181",
+        "C182",
+        "C183",
+        "C184",
+        "C185"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e189",
+          "line": 23,
+          "ids": [
+            "E189"
+          ],
+          "uses": [
+            8,
+            17
+          ]
+        },
+        {
+          "key": "hc-e354",
+          "line": 25,
+          "ids": [
+            "E354"
+          ],
+          "uses": [
+            5,
+            17
+          ]
+        },
+        {
+          "key": "hc-e355",
+          "line": 27,
+          "ids": [
+            "E355"
+          ],
+          "uses": [
+            6,
+            17
+          ]
+        },
+        {
+          "key": "hc-e356",
+          "line": 29,
+          "ids": [
+            "E356"
+          ],
+          "uses": [
+            7,
+            17
+          ]
+        },
+        {
+          "key": "hc-e357",
+          "line": 31,
+          "ids": [
+            "E357"
+          ],
+          "uses": [
+            9,
+            17
+          ]
+        },
+        {
+          "key": "hc-e358",
+          "line": 33,
+          "ids": [
+            "E358"
+          ],
+          "uses": [
+            10,
+            17
+          ]
+        },
+        {
+          "key": "hc-e359",
+          "line": 35,
+          "ids": [
+            "E359"
+          ],
+          "uses": [
+            11,
+            17
+          ]
+        }
+      ],
+      "relativeLinkCount": 7
+    },
+    {
+      "blob": "97feb35deda1f6a45592b929450aa99d83e08e62",
+      "path": "research/evidence-reviews/2026-national-implementation-gap.md",
+      "lineCount": 62,
+      "definitions": 8,
+      "anchors": 17,
+      "linkedDefinitions": 8,
+      "citedSources": [
+        "E206",
+        "E207",
+        "E208",
+        "E209",
+        "E210",
+        "E211",
+        "E212",
+        "E213"
+      ],
+      "explicitSources": [
+        "E206",
+        "E207",
+        "E208",
+        "E209",
+        "E210",
+        "E211",
+        "E212",
+        "E213"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e206",
+          "line": 47,
+          "ids": [
+            "E206"
+          ],
+          "uses": [
+            9,
+            15,
+            41
+          ]
+        },
+        {
+          "key": "hc-e207",
+          "line": 49,
+          "ids": [
+            "E207"
+          ],
+          "uses": [
+            7,
+            41
+          ]
+        },
+        {
+          "key": "hc-e208",
+          "line": 51,
+          "ids": [
+            "E208"
+          ],
+          "uses": [
+            7,
+            41
+          ]
+        },
+        {
+          "key": "hc-e209",
+          "line": 53,
+          "ids": [
+            "E209"
+          ],
+          "uses": [
+            11,
+            41
+          ]
+        },
+        {
+          "key": "hc-e210",
+          "line": 55,
+          "ids": [
+            "E210"
+          ],
+          "uses": [
+            23,
+            41
+          ]
+        },
+        {
+          "key": "hc-e211",
+          "line": 57,
+          "ids": [
+            "E211"
+          ],
+          "uses": [
+            25,
+            41
+          ]
+        },
+        {
+          "key": "hc-e212",
+          "line": 59,
+          "ids": [
+            "E212"
+          ],
+          "uses": [
+            25,
+            41
+          ]
+        },
+        {
+          "key": "hc-e213",
+          "line": 61,
+          "ids": [
+            "E213"
+          ],
+          "uses": [
+            17,
+            41
+          ]
+        }
+      ],
+      "relativeLinkCount": 8
+    },
+    {
+      "blob": "20d5ef44634f7b7a5864c338e4e5cec6139316e1",
+      "path": "research/evidence-reviews/2026-national-rollout.md",
+      "lineCount": 28,
+      "definitions": 6,
+      "anchors": 6,
+      "linkedDefinitions": 6,
+      "citedSources": [
+        "E054",
+        "E062",
+        "E218",
+        "E222",
+        "E224",
+        "E432"
+      ],
+      "explicitSources": [
+        "E054",
+        "E062",
+        "E218",
+        "E222",
+        "E224"
+      ],
+      "explicitClaims": [
+        "C023",
+        "C072"
+      ],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e054",
+          "line": 17,
+          "ids": [
+            "E054"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e062",
+          "line": 19,
+          "ids": [
+            "E062"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e218",
+          "line": 21,
+          "ids": [
+            "E218"
+          ],
+          "uses": [
+            5
+          ]
+        },
+        {
+          "key": "hc-e222",
+          "line": 23,
+          "ids": [
+            "E222"
+          ],
+          "uses": [
+            6
+          ]
+        },
+        {
+          "key": "hc-e224",
+          "line": 25,
+          "ids": [
+            "E224"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e432",
+          "line": 27,
+          "ids": [
+            "E432"
+          ],
+          "uses": [
+            8
+          ]
+        }
+      ],
+      "relativeLinkCount": 6
+    },
+    {
+      "blob": "0c7de7344ec4c21cccad655df28e51903cf09c52",
+      "path": "research/evidence-reviews/2026-pathway-productivity.md",
+      "lineCount": 82,
+      "definitions": 10,
+      "anchors": 22,
+      "linkedDefinitions": 10,
+      "citedSources": [
+        "E003",
+        "E007",
+        "E016",
+        "E017",
+        "E033",
+        "E034",
+        "E035",
+        "E036",
+        "E037",
+        "E341"
+      ],
+      "explicitSources": [
+        "E003",
+        "E007",
+        "E016",
+        "E017",
+        "E033",
+        "E034",
+        "E035",
+        "E036",
+        "E037",
+        "E341"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e003",
+          "line": 63,
+          "ids": [
+            "E003"
+          ],
+          "uses": [
+            21,
+            29,
+            57
+          ]
+        },
+        {
+          "key": "hc-e007",
+          "line": 65,
+          "ids": [
+            "E007"
+          ],
+          "uses": [
+            23,
+            29,
+            57
+          ]
+        },
+        {
+          "key": "hc-e016",
+          "line": 67,
+          "ids": [
+            "E016"
+          ],
+          "uses": [
+            11,
+            57
+          ]
+        },
+        {
+          "key": "hc-e017",
+          "line": 69,
+          "ids": [
+            "E017"
+          ],
+          "uses": [
+            13,
+            57
+          ]
+        },
+        {
+          "key": "hc-e033",
+          "line": 71,
+          "ids": [
+            "E033"
+          ],
+          "uses": [
+            13,
+            57
+          ]
+        },
+        {
+          "key": "hc-e034",
+          "line": 73,
+          "ids": [
+            "E034"
+          ],
+          "uses": [
+            15,
+            57
+          ]
+        },
+        {
+          "key": "hc-e035",
+          "line": 75,
+          "ids": [
+            "E035"
+          ],
+          "uses": [
+            17,
+            57
+          ]
+        },
+        {
+          "key": "hc-e036",
+          "line": 77,
+          "ids": [
+            "E036"
+          ],
+          "uses": [
+            17,
+            57
+          ]
+        },
+        {
+          "key": "hc-e037",
+          "line": 79,
+          "ids": [
+            "E037"
+          ],
+          "uses": [
+            25,
+            29,
+            57
+          ]
+        },
+        {
+          "key": "hc-e341",
+          "line": 81,
+          "ids": [
+            "E341"
+          ],
+          "uses": [
+            29
+          ]
+        }
+      ],
+      "relativeLinkCount": 13
+    },
+    {
+      "blob": "a91def9470651b9d0028807c7e521b3065fb9d04",
+      "path": "research/evidence-reviews/2026-physical-care-robotics.md",
+      "lineCount": 58,
+      "definitions": 12,
+      "anchors": 12,
+      "linkedDefinitions": 12,
+      "citedSources": [
+        "E416",
+        "E417",
+        "E418",
+        "E419",
+        "E420",
+        "E421",
+        "E422",
+        "E423",
+        "E424",
+        "E425",
+        "E426",
+        "E427"
+      ],
+      "explicitSources": [],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e416",
+          "line": 35,
+          "ids": [
+            "E416"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e417",
+          "line": 37,
+          "ids": [
+            "E417"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e418",
+          "line": 39,
+          "ids": [
+            "E418"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e419",
+          "line": 41,
+          "ids": [
+            "E419"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e420",
+          "line": 43,
+          "ids": [
+            "E420"
+          ],
+          "uses": [
+            11
+          ]
+        },
+        {
+          "key": "hc-e421",
+          "line": 45,
+          "ids": [
+            "E421"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e422",
+          "line": 47,
+          "ids": [
+            "E422"
+          ],
+          "uses": [
+            17
+          ]
+        },
+        {
+          "key": "hc-e423",
+          "line": 49,
+          "ids": [
+            "E423"
+          ],
+          "uses": [
+            19
+          ]
+        },
+        {
+          "key": "hc-e424",
+          "line": 51,
+          "ids": [
+            "E424"
+          ],
+          "uses": [
+            23
+          ]
+        },
+        {
+          "key": "hc-e425",
+          "line": 53,
+          "ids": [
+            "E425"
+          ],
+          "uses": [
+            25
+          ]
+        },
+        {
+          "key": "hc-e426",
+          "line": 55,
+          "ids": [
+            "E426"
+          ],
+          "uses": [
+            25
+          ]
+        },
+        {
+          "key": "hc-e427",
+          "line": 57,
+          "ids": [
+            "E427"
+          ],
+          "uses": [
+            25
+          ]
+        }
+      ],
+      "relativeLinkCount": 12
+    },
+    {
+      "blob": "dd5de64e46871fe484a93b442c49df68c458e940",
+      "path": "research/evidence-reviews/2026-portability-standards.md",
+      "lineCount": 29,
+      "definitions": 6,
+      "anchors": 6,
+      "linkedDefinitions": 6,
+      "citedSources": [
+        "E084",
+        "E377",
+        "E378",
+        "E379",
+        "E380",
+        "E381"
+      ],
+      "explicitSources": [],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e084",
+          "line": 18,
+          "ids": [
+            "E084"
+          ],
+          "uses": [
+            10
+          ]
+        },
+        {
+          "key": "hc-e377",
+          "line": 20,
+          "ids": [
+            "E377"
+          ],
+          "uses": [
+            5
+          ]
+        },
+        {
+          "key": "hc-e378",
+          "line": 22,
+          "ids": [
+            "E378"
+          ],
+          "uses": [
+            6
+          ]
+        },
+        {
+          "key": "hc-e379",
+          "line": 24,
+          "ids": [
+            "E379"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e380",
+          "line": 26,
+          "ids": [
+            "E380"
+          ],
+          "uses": [
+            8
+          ]
+        },
+        {
+          "key": "hc-e381",
+          "line": 28,
+          "ids": [
+            "E381"
+          ],
+          "uses": [
+            9
+          ]
+        }
+      ],
+      "relativeLinkCount": 6
+    }
+  ]
+}
