@@ -48,6 +48,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Shared clinical attention and alert capacity](research/evidence-pilots/attention-budget/README.md) · [Prospective protocol](research/evidence-pilots/attention-budget/PROTOCOL.md)
 
+[Closed-loop handoffs and continuity research](research/evidence-pilots/closed-loop-handoffs/README.md) · [Prospective protocol](research/evidence-pilots/closed-loop-handoffs/PROTOCOL.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

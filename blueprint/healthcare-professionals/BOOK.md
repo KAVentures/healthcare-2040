@@ -503,6 +503,10 @@ Independently review indication rules and preserve clinical exceptions. A patien
 
 Repeated reminders were associated with lower acceptance in one observational study; it did not establish that repeats were clinically unnecessary.[^hc-e548] Hard-stop studies report unintended consequences including delays.[^hc-e550] Use a locally approved priority and duplicate rubric, preserve protected channels and separate acknowledgment, action and independently verified closure. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
 
+## Handoff is more than a summary
+
+An LLM note study reported higher automated scores but lower clinician-rated usefulness and potential safety than clinician-written notes.[^hc-e557] A checklist study improved required-item transmission, which is not the same as receiver understanding or completed action.[^hc-e559] Proposed practice design preserves source time and uncertainty, unresolved tasks, explicit receiving acceptance, clinically approved deadlines, human clarification and independently verified closure. Never assume that sending a summary has transferred responsibility. [Research programme](../../research/evidence-pilots/closed-loop-handoffs/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -712,3 +716,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e548]: Ancker JS, Edwards A, Nosal S, Hauser D, Mauer E, Kaushal R. Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system. BMC Med Inform Decis Mak. 2017;17:36. https://doi.org/10.1186/s12911-017-0430-8 ; https://pubmed.ncbi.nlm.nih.gov/28395667/ [Source record E548](../../evidence/SOURCES.md#e548).
 
 [^hc-e550]: Powers EM et al. Efficacy and unintended consequences of hard-stop alerts in electronic health record systems: a systematic review. J Am Med Inform Assoc. 2018;25:1556–1566. https://doi.org/10.1093/jamia/ocy112 ; https://pubmed.ncbi.nlm.nih.gov/30239810/ [Source record E550](../../evidence/SOURCES.md#e550).
+
+[^hc-e557]: Hartman V, Zhang X, Poddar R et al. Developing and Evaluating Large Language Model–Generated Emergency Medicine Handoff Notes. JAMA Netw Open. 2024;7:e2448723. https://doi.org/10.1001/jamanetworkopen.2024.48723 ; https://pubmed.ncbi.nlm.nih.gov/39625719/ [Source record E557](../../evidence/SOURCES.md#e557).
+
+[^hc-e559]: The effect of a checklist on the quality of patient handover from the operating room to the intensive care unit: A randomized controlled trial. J Crit Care. 2016;32:170–174. https://doi.org/10.1016/j.jcrc.2015.12.016 ; https://pubmed.ncbi.nlm.nih.gov/26818630/ [Source record E559](../../evidence/SOURCES.md#e559).

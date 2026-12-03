@@ -640,6 +640,10 @@ Compare simplification, a non-AI active comparator, and incremental AI support. 
 
 A proposed procurement gate should evaluate all assigned work, including unflagged episodes and unrelated necessary tasks, rather than alert acceptance alone. A randomized ICU alert-tailoring study reported a favorable drug-combination administration endpoint, but a separate near-hard-stop trial ended early following treatment delays.[^hc-e551][^hc-e549] Compare the incremental AI layer against optimized conventional rules; require receiving capacity, independent outcome ascertainment and restoration. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
 
+## Reliable continuity across services
+
+A proposed system-level gate evaluates information, accepted task ownership and independently verified necessary care across the entire transition. A multicentre before-after bundle was associated with fewer errors, but a separate ward cluster trial improved handoff frequency without significant clinical outcome improvement.[^hc-e554][^hc-e555] The anesthesia handover trial addressed a different question and did not demonstrate a difference in its clinical composite.[^hc-e556] The procurement and evaluation design should compare optimized conventional reform with incremental AI support, protect receiving capacity and include failed or rejected transfers in denominators. [Research programme](../../research/evidence-pilots/closed-loop-handoffs/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1075,3 +1079,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e551]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E551](../../evidence/SOURCES.md#e551).
 
 [^hc-e549]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E549](../../evidence/SOURCES.md#e549).
+
+[^hc-e554]: Starmer AJ et al. Changes in Medical Errors after Implementation of a Handoff Program. N Engl J Med. 2014;371:1803–1812. https://doi.org/10.1056/NEJMsa1405556 ; https://pubmed.ncbi.nlm.nih.gov/25372088/ [Source record E554](../../evidence/SOURCES.md#e554).
+
+[^hc-e555]: Tam P, Nijjar AP, Fok M et al. Structured patient handoff on an internal medicine ward: A cluster randomized control trial. PLoS One. 2018;13:e0195216. https://doi.org/10.1371/journal.pone.0195216 [Source record E555](../../evidence/SOURCES.md#e555).
+
+[^hc-e556]: Meersch M, Weiss R, Küllmar M et al. Effect of Intraoperative Handovers of Anesthesia Care on Mortality, Readmission, or Postoperative Complications Among Adults: The HandiCAP Randomized Clinical Trial. JAMA. 2022;327:2403–2412. https://doi.org/10.1001/jama.2022.9451 ; https://pubmed.ncbi.nlm.nih.gov/35665794/ [Source record E556](../../evidence/SOURCES.md#e556).

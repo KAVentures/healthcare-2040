@@ -452,6 +452,10 @@ A future service should help patients avoid unnecessary steps while keeping bene
 
 The proposed service design should ensure that alerts lead to appropriate action rather than simply generating more messages. A study of tailored ICU warnings found fewer targeted high-risk drug combinations, while a different warning-system trial was stopped after treatment delays.[^hc-e551][^hc-e549] Neither establishes a general AI effect. Patients should have a human escalation route and a clear way to ask what happened. [Research programme](../../research/evidence-pilots/attention-budget/README.md).
 
+## Know who is responsible when your care moves
+
+A proposed future service should make it clear which healthcare team is responsible for a pending question, test or follow-up, and give you an accessible human contact route. A small randomized trial of physician-reviewed AI discharge summaries found improved patient activation at discharge; this is not proof of improved health or follow-up.[^hc-e558] A different hospital handoff trial did not demonstrate better clinical outcomes despite more handoffs.[^hc-e555] Clear information should lead to understanding and care, not just more messages. [Research programme](../../research/evidence-pilots/closed-loop-handoffs/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -611,3 +615,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e551]: Bakker T, Klopotowska JE, Dongelmans DA et al. The effect of computerised decision support alerts tailored to intensive care on the administration of high-risk drug combinations, and their monitoring: a cluster randomised stepped-wedge trial. Lancet. 2024;403:439–449. https://doi.org/10.1016/S0140-6736(23)02465-0 ; https://pubmed.ncbi.nlm.nih.gov/38262430/ [Source record E551](../../evidence/SOURCES.md#e551).
 
 [^hc-e549]: Strom BL, Schinnar R, Aberra F, Bilker W, Hennessy S, Leonard CE, Pifer E. Unintended effects of a computerized physician order entry nearly hard-stop alert to prevent a drug interaction: a randomized controlled trial. Arch Intern Med. 2010;170:1578–1583. https://doi.org/10.1001/archinternmed.2010.324 ; https://pubmed.ncbi.nlm.nih.gov/20876410/ [Source record E549](../../evidence/SOURCES.md#e549).
+
+[^hc-e558]: Rust P, Frings J, Meister S, Schulte FC, Prinz C, Fehring L. Effects of large language model-generated, patient-oriented discharge summaries on patient activation: a single-centre, single-blind, randomised controlled trial in Germany. Lancet Digit Health. 2026;8:100991. https://doi.org/10.1016/j.landig.2026.100991 ; https://pubmed.ncbi.nlm.nih.gov/42150962/ [Source record E558](../../evidence/SOURCES.md#e558).
+
+[^hc-e555]: Tam P, Nijjar AP, Fok M et al. Structured patient handoff on an internal medicine ward: A cluster randomized control trial. PLoS One. 2018;13:e0195216. https://doi.org/10.1371/journal.pone.0195216 [Source record E555](../../evidence/SOURCES.md#e555).

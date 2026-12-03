@@ -1,0 +1,164 @@
+{
+  "as_of": "2026-12-04",
+  "method": "targeted web-indexed and directly opened primary records; independent appraisal pending",
+  "study_families": [
+    [
+      "C250",
+      "C251"
+    ],
+    [
+      "C252",
+      "C253"
+    ],
+    [
+      "C255",
+      "C256"
+    ]
+  ],
+  "claims": [
+    {
+      "id": "C250",
+      "type": "observation",
+      "text": "Across 10,740 pediatric inpatient admissions in nine hospitals, medical-error rates were 24.5 before and 18.8 after the handoff bundle per 100 admissions; preventable adverse-event rates were 4.7 and 3.3 per 100 admissions, respectively (both P<0.001).",
+      "sources": [
+        "E554"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "Nine pediatric hospitals",
+      "comparator": "Before versus after I-PASS bundle",
+      "outcome": "Medical errors and preventable adverse events per admission",
+      "design": "prospective before-after intervention",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Nonrandomized, bundled intervention; secular change and multiple events per admission; no causal model-specific effect."
+    },
+    {
+      "id": "C251",
+      "type": "observation",
+      "text": "The same study reported no significant difference in oral handoff duration (2.4 vs 2.5 minutes per patient, P=0.55), and significant medical-error reductions at six of nine sites.",
+      "sources": [
+        "E554"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "Same cohort as C250",
+      "comparator": "Before versus after bundle",
+      "outcome": "Handoff time; site-level error changes",
+      "design": "prospective before-after intervention",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same study family as C250, no independent replication; nonsignificance is not equivalence."
+    },
+    {
+      "id": "C252",
+      "type": "observation",
+      "text": "In an 18-team cluster randomized trial, handoffs increased from 46.86 to 62.90 per 1,000 person-nights (P=0.002), and resource utilization increased from 17.57 to 26.35 per 1,000 person-days (P=0.01).",
+      "sources": [
+        "E555"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Methods and Results",
+      "setting": "Canadian academic internal medicine wards; 1,168 patients",
+      "comparator": "Multifaceted structured handoff versus usual practice",
+      "outcome": "Handoff frequency and resource utilization",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary outcome powered for handoff frequency, not rare clinical outcomes; resource utilization does not distinguish necessary and unnecessary."
+    },
+    {
+      "id": "C253",
+      "type": "observation",
+      "text": "Medical-error proportions were 4.8% and 4.1%, without a significant difference; charts were available for 446 of 473 handed-off patients. No significant differences were detected in escalation or in-hospital mortality.",
+      "sources": [
+        "E555"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Methods and Results",
+      "setting": "Same 18-team trial",
+      "comparator": "Structured versus usual handoff",
+      "outcome": "Medical errors; escalation; mortality",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Medical-error review conditioned on being handed off, a postallocation event; low event count, incomplete chart availability, possible contamination and late registration."
+    },
+    {
+      "id": "C254",
+      "type": "observation",
+      "text": "The 30-day composite of death, readmission or serious postoperative complication occurred in 268/891 handover patients and 284/881 no-handover patients, with reported absolute risk difference −2.5 percentage points (95% CI −6.8 to 1.9).",
+      "sources": [
+        "E556"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "12 German centres; 1,817 randomized ASA 3/4 adults undergoing extended surgery",
+      "comparator": "Complete anesthesia handover versus no handover",
+      "outcome": "30-day composite",
+      "design": "parallel randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "1,772 completed; most ASA 3; no structured protocol at sites; trial tests presence of handover, not AI or handoff quality. No equivalence conclusion."
+    },
+    {
+      "id": "C255",
+      "type": "observation",
+      "text": "A 1,600-record ED-to-inpatient note study reported higher automated ROUGE-2 (0.322 vs 0.088), BERT precision (0.859 vs 0.796), and SCALE (0.691 vs 0.456) for generated versus physician-written notes.",
+      "sources": [
+        "E557"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Results, Tables 2–4 and disclosures",
+      "setting": "One US hospital; 2023 records",
+      "comparator": "Customized LLM pipeline versus physician notes",
+      "outcome": "Automated text similarity and source consistency metrics",
+      "design": "retrospective record cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Metrics are not clinical safety, receiver comprehension or patient outcome; source data may omit clinician knowledge."
+    },
+    {
+      "id": "C256",
+      "type": "observation",
+      "text": "For 50 matched note pairs scored by three physicians, mean usefulness was 4.04 versus 4.36 and mean potential safety was 4.06 versus 4.50 on five-point scales for generated versus clinician notes. The study reported no identified critical risk among generated summaries.",
+      "sources": [
+        "E557"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Results, Tables 2–4 and disclosures",
+      "setting": "Manual assessment subset of same 1,600-record study",
+      "comparator": "LLM versus physician notes",
+      "outcome": "Reviewer-rated usefulness and potential safety",
+      "design": "retrospective clinical annotation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Three ratings per note, not 150 independent patients; potential rather than realized harm; industry equity/patent disclosure; no equivalence or prospective benefit."
+    },
+    {
+      "id": "C257",
+      "type": "observation",
+      "text": "In a 128-person randomized study, physician-reviewed GPT-4o discharge summaries improved discharge-time PAM-13 score versus standard summaries: Hodges–Lehmann median difference 9.6 points (95% CI 4.3–15.1; P=0.0009).",
+      "sources": [
+        "E558"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "Single German internal medicine centre; 64 assigned per arm",
+      "comparator": "Patient-oriented LLM summary with physician review versus standard summary",
+      "outcome": "Patient activation at discharge",
+      "design": "single-centre single-blind randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed primary abstracts only; activation not comprehension, adherence, readmission or health outcome; no isolated unreviewed AI effect."
+    },
+    {
+      "id": "C258",
+      "type": "observation",
+      "text": "In 121 randomized OR-to-ICU handovers, median proportion of required information items transmitted was 87.1% with checklist and 75.0% with nonstandardized handover (P<0.01).",
+      "sources": [
+        "E559"
+      ],
+      "locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "setting": "Single university hospital, OR-to-ICU handovers",
+      "comparator": "Checklist versus nonstandardized process",
+      "outcome": "Required information transmitted",
+      "design": "randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Information transmission, not receiver understanding, action or patient outcome; interval label in indexed abstract unclear."
+    }
+  ]
+}

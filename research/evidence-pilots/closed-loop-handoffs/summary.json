@@ -1,0 +1,67 @@
+{
+  "contexts": 1250000,
+  "evaluations": 5000000,
+  "checks": 35000000,
+  "stats": {
+    "usual": {
+      "rows": 1250000,
+      "better": 0,
+      "worse": 0,
+      "tied": 1250000,
+      "betterThanStructured": 112295,
+      "worseThanStructured": 1137705,
+      "tiedToStructured": 0,
+      "meanJoint": 0.17526869412640217,
+      "meanStale": 0.3725699834751017,
+      "meanUnaccepted": 0.31625923243506127,
+      "meanUnexecuted": 0.13590208996338035,
+      "maxJoint": 0.9,
+      "minJoint": 5.59876770125629e-7
+    },
+    "structured": {
+      "rows": 1250000,
+      "better": 1137705,
+      "worse": 112295,
+      "tied": 0,
+      "betterThanStructured": 0,
+      "worseThanStructured": 0,
+      "tiedToStructured": 1250000,
+      "meanJoint": 0.2425794252893039,
+      "meanStale": 0.29485364782046636,
+      "meanUnaccepted": 0.22209149135627285,
+      "meanUnexecuted": 0.2404754355338112,
+      "maxJoint": 1,
+      "minJoint": 0.00000764773218085721
+    },
+    "source-linked": {
+      "rows": 1250000,
+      "better": 991625,
+      "worse": 258375,
+      "tied": 0,
+      "betterThanStructured": 730625,
+      "worseThanStructured": 512625,
+      "tiedToStructured": 6750,
+      "meanJoint": 0.2510992307594894,
+      "meanStale": 0.228656873305071,
+      "meanUnaccepted": 0.20228402853198996,
+      "meanUnexecuted": 0.31795986740324783,
+      "maxJoint": 1,
+      "minJoint": 0.0000276586006342871
+    },
+    "fast-draft": {
+      "rows": 1250000,
+      "better": 1250000,
+      "worse": 0,
+      "tied": 0,
+      "betterThanStructured": 435070,
+      "worseThanStructured": 814930,
+      "tiedToStructured": 0,
+      "meanJoint": 0.2250419326105941,
+      "meanStale": 0.297022161817733,
+      "meanUnaccepted": 0.31035345580922535,
+      "meanUnexecuted": 0.16758244976227674,
+      "maxJoint": 0.9524999999999999,
+      "minJoint": 0.0000026005133794650887
+    }
+  }
+}
