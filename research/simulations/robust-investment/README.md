@@ -10,3 +10,7 @@ The three scenarios have no assigned probabilities. Each operational option is a
 See [inputs](inputs.json), [results](RESULTS.md) and [machine-readable results](results.json). Results were calculated in JavaScript during preparation, not by executing the Python. Tests remain unexecuted.
 
 A real decision would require independently established clinical eligibility, verified costs, actual common outcomes or a defensible multidimensional method, uncertainty, resource availability and patient participation. The model is deliberately small; it omits annual funding sequences, shared failures, opportunity costs outside the portfolio and actual clinical effects. An unvalidated clinical candidate may be evaluated through appropriate research, but it is never selected for operational use by this exercise.
+
+## Multi-period sequencing extension
+
+The [screening-investment pilot](../../evidence-pilots/screening-investment/README.md) adds an explicitly separate published-evidence arithmetic layer and invented multi-period funding and service replay. The 768-context fixed-plan comparison is not a robust optimal policy or a clinical allocation method. No actual intervention effect or budget forecast follows.
