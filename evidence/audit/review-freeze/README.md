@@ -38,3 +38,7 @@ This snapshot covers 23 documents, 3,253 Markdown lines, 429 one-line footnote d
 ## References
 
 [Existing review queue](../REVIEW_QUEUE.md), [external review protocol](../../../blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md), [publication readiness](../../../blueprint/editorial/PUBLICATION_READINESS.md), [public corrections](../../../blueprint/editorial/PUBLIC_CORRECTIONS.md), [passage impact index](../../living/impact/passage-index/README.md).
+
+## Subsequent verification
+
+The historical 110-target queue was completed in the [follow-up audit](FOLLOWUP_AUDIT_20261203.md); all 130 recognized destinations and 442 canonical source-link fragments resolve at the frozen revision. The original status remains historical. The follow-up additionally rescans all 43 homepage evidence reviews and checks supported bibliographic tokens against canonical identity lines.
