@@ -12,7 +12,7 @@
 - site:cms.gov CMS-0057-F payer to payer enforcement discretion 2027 2026 FAQ
 - site:federalregister.gov CMS-0062-P final rule prior authorization drugs 2026
 
-CMS final-rule fact sheet HTML was opened and relevant provisions inspected. NHS England delivery-model HTML was blocked by a browser challenge, so only indexed excerpts are used for that source. Other selected sources were inspected through indexed official excerpts. No PDF text, comprehensive Federal Register docket, contract, local policy or full legal opinion was examined. Verify complete current legal instruments and applicable commencement, amendments, payer and local scope independently before real use. No new canonical source identity is registered automatically.
+CMS final-rule fact sheet HTML was opened and relevant provisions inspected. NHS England delivery-model HTML was blocked by a browser challenge, so only indexed excerpts are used for that source. Other selected sources were inspected through indexed official excerpts. No PDF text, comprehensive Federal Register docket, contract, local policy or full legal opinion was examined. Verify complete current legal instruments and applicable commencement, amendments, payer and local scope independently before real use. The original round retained provisional identities; the 3 December recheck registered E485–E494.
 
 ## England
 
@@ -28,7 +28,7 @@ The NHS e-Referral Service advice-and-guidance documentation describes communica
 
 The CMS-0057-F official fact sheet identifies Medicare Advantage organizations, state Medicaid and CHIP fee-for-service programmes, Medicaid managed care plans, CHIP managed care entities and qualified health plan issuers on federally facilitated exchanges as impacted payers. Operational provisions generally start in 2026 and API requirements generally in 2027, with dates depending on payer and provision. [^hc-e054]
 
-The fact sheet distinguishes non-drug items and services from drugs. It specifies reasons for denial beginning in 2026, public reporting of certain aggregate metrics and response timeframes of 72 hours for expedited requests and seven calendar days for standard requests for impacted payers other than FFE QHP issuers. It describes prior authorization APIs supporting approval with expiry information, denial with reasons, and requests for additional information. The FAQ separately discusses processes and metrics. These are descriptions of specified provisions, not universal timeframes for all US plans or actual treatment deadlines. [^hc-e054][^us-process][^us-api]
+The fact sheet distinguishes non-drug items and services from drugs. It specifies reasons for denial beginning in 2026, public reporting of certain aggregate metrics and response timeframes of 72 hours for expedited requests and seven calendar days for standard requests for impacted payers other than FFE QHP issuers. It describes prior authorization APIs supporting approval with expiry information, denial with reasons, and requests for additional information. The FAQ separately discusses processes and metrics. These are descriptions of specified provisions, not universal timeframes for all US plans or actual treatment deadlines. The CMS process FAQ also specifies that decisions must be as expeditious as the medical condition requires, and identifies programme-specific conditional extensions; consult the applicable regulation. [^us-process] [^hc-e054][^us-process][^us-api]
 
 CMS's official pages accessed here continue to label CMS-0062-P as a proposed rule that would extend many provisions to drugs. No final drug rule was established by this bounded search. The proposal's current docket and status must be rechecked before a drug-related study; the pilot is deliberately non-drug. [^hc-e224]
 
@@ -55,24 +55,24 @@ CMS's official pages accessed here continue to label CMS-0062-P as a proposed ru
 
 [^hc-e224]: CMS. CMS-0062-P proposed rule fact sheet. https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule [Source record E224](../../evidence/SOURCES.md#e224).
 
-[^en-delivery]: NHS England. Next steps on neighbourhood health and new delivery models. https://www.england.nhs.uk/long-read/next-steps-on-neighbourhood-health-and-new-delivery-models/
+[^en-delivery]: NHS England. Next steps on neighbourhood health and new delivery models. https://www.england.nhs.uk/long-read/next-steps-on-neighbourhood-health-and-new-delivery-models/ [Source record E485](../../evidence/SOURCES.md#e485).
 
-[^en-centres]: NHS England. Neighbourhood health centre guidance for regions and integrated care boards. https://www.england.nhs.uk/long-read/neighbourhood-health-centre-guidance-for-regions-and-integrated-care-boards/
+[^en-centres]: NHS England. Neighbourhood health centre guidance for regions and integrated care boards. https://www.england.nhs.uk/long-read/neighbourhood-health-centre-guidance-for-regions-and-integrated-care-boards/ [Source record E486](../../evidence/SOURCES.md#e486).
 
-[^en-bill]: DHSC. Health Bill: supporting joined-up local health and care services, fact sheet. https://www.gov.uk/government/publications/health-bill-supporting-joined-up-local-health-and-care-services-fact-sheet/health-bill-supporting-joined-up-local-health-and-care-services-fact-sheet
+[^en-bill]: DHSC. Health Bill: supporting joined-up local health and care services, fact sheet. https://www.gov.uk/government/publications/health-bill-supporting-joined-up-local-health-and-care-services-fact-sheet/health-bill-supporting-joined-up-local-health-and-care-services-fact-sheet [Source record E487](../../evidence/SOURCES.md#e487).
 
-[^en-ag]: NHS England Digital. Advice and guidance overview for the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-overview
+[^en-ag]: NHS England Digital. Advice and guidance overview for the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-overview [Source record E488](../../evidence/SOURCES.md#e488).
 
-[^en-ag-management]: NHS England Digital. Advice and guidance request management. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-request-management
+[^en-ag-management]: NHS England Digital. Advice and guidance request management. https://digital.nhs.uk/services/e-referral-service/document-library/advice-and-guidance-request-management [Source record E489](../../evidence/SOURCES.md#e489).
 
-[^en-joint]: NHS England Digital. Joint guidance on the use of the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/joint-guidance-on-the-use-of-the-nhs-e-referral-service
+[^en-joint]: NHS England Digital. Joint guidance on the use of the NHS e-Referral Service. https://digital.nhs.uk/services/e-referral-service/joint-guidance-on-the-use-of-the-nhs-e-referral-service [Source record E490](../../evidence/SOURCES.md#e490).
 
-[^en-access]: NHS England Digital. How to use e-RS for referrers. https://digital.nhs.uk/services/e-referral-service/optimising-e-rs/referrers
+[^en-access]: NHS England Digital. How to use e-RS for referrers. https://digital.nhs.uk/services/e-referral-service/optimising-e-rs/referrers [Source record E491](../../evidence/SOURCES.md#e491).
 
-[^en-rtt]: NHS England. Consultant-led Referral to Treatment Waiting Times Rules and Guidance. https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-guidance/
+[^en-rtt]: NHS England. Consultant-led Referral to Treatment Waiting Times Rules and Guidance. https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-guidance/ [Source record E492](../../evidence/SOURCES.md#e492).
 
-[^us-process]: CMS. Improving Prior Authorization Processes FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/improving-prior-authorization-processes
+[^us-process]: CMS. Improving Prior Authorization Processes FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/improving-prior-authorization-processes [Source record E493](../../evidence/SOURCES.md#e493).
 
-[^us-api]: CMS. Prior Authorization API FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/prior-authorization-api
+[^us-api]: CMS. Prior Authorization API FAQ. https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/prior-authorization-api [Source record E494](../../evidence/SOURCES.md#e494).
 
-Local footnotes are provisional source identities, not new independent evidence records. Reconcile them against the canonical ledger before a release. Access records and exact applicability require independent review.
+The 3 December recheck linked all ten provisional footnotes to canonical identities. Delivery models, centre guidance and RTT guidance remained indexed-only (direct HTML browser challenge). The other seven pages opened in HTML. These source records are policy/technical context, not independent outcome studies. Access records and exact applicability require independent review.
