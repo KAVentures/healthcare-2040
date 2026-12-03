@@ -507,6 +507,10 @@ Repeated reminders were associated with lower acceptance in one observational st
 
 An LLM note study reported higher automated scores but lower clinician-rated usefulness and potential safety than clinician-written notes.[^hc-e557] A checklist study improved required-item transmission, which is not the same as receiver understanding or completed action.[^hc-e559] Proposed practice design preserves source time and uncertainty, unresolved tasks, explicit receiving acceptance, clinically approved deadlines, human clarification and independently verified closure. Never assume that sending a summary has transferred responsibility. [Research programme](../../research/evidence-pilots/closed-loop-handoffs/README.md).
 
+## Safety surveillance requires independent verification and response
+
+Patient interviews and chart reviews identified different adverse events in a comparative study.[^hc-e560] A narrow 2026 LLM-plus-rule EMS chart evaluation reported high task-specific accuracy, but it does not establish prospective clinical benefit or general safety.[^hc-e566] Treat model output as a source-linked candidate, preserve uncertainty, protected reporting and clinical escalation, and distinguish verified event, actual harm, response and prevention. Do not close concerns because a model classifies them negatively. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -720,3 +724,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e557]: Hartman V, Zhang X, Poddar R et al. Developing and Evaluating Large Language Model–Generated Emergency Medicine Handoff Notes. JAMA Netw Open. 2024;7:e2448723. https://doi.org/10.1001/jamanetworkopen.2024.48723 ; https://pubmed.ncbi.nlm.nih.gov/39625719/ [Source record E557](../../evidence/SOURCES.md#e557).
 
 [^hc-e559]: The effect of a checklist on the quality of patient handover from the operating room to the intensive care unit: A randomized controlled trial. J Crit Care. 2016;32:170–174. https://doi.org/10.1016/j.jcrc.2015.12.016 ; https://pubmed.ncbi.nlm.nih.gov/26818630/ [Source record E559](../../evidence/SOURCES.md#e559).
+
+[^hc-e560]: Weissman JS, Schneider EC, Weingart SN et al. Comparing patient-reported hospital adverse events with medical record review: do patients know something that hospitals do not? Ann Intern Med. 2008;149:100–108. https://doi.org/10.7326/0003-4819-149-2-200807150-00006 ; https://pubmed.ncbi.nlm.nih.gov/18626049/ [Source record E560](../../evidence/SOURCES.md#e560).
+
+[^hc-e566]: Trujillo D, Wang D, Bahr N, Yi-Jin Hsieh T, Cho B, Meckler G et al. A medically grounded LLM agent–based tool to detect patient safety events in medical records. PLOS Digit Health. 2026;5:e0001174. https://doi.org/10.1371/journal.pdig.0001174 ; https://pubmed.ncbi.nlm.nih.gov/42752617/ [Source record E566](../../evidence/SOURCES.md#e566).

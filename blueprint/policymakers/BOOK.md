@@ -644,6 +644,10 @@ A proposed procurement gate should evaluate all assigned work, including unflagg
 
 A proposed system-level gate evaluates information, accepted task ownership and independently verified necessary care across the entire transition. A multicentre before-after bundle was associated with fewer errors, but a separate ward cluster trial improved handoff frequency without significant clinical outcome improvement.[^hc-e554][^hc-e555] The anesthesia handover trial addressed a different question and did not demonstrate a difference in its clinical composite.[^hc-e556] The procurement and evaluation design should compare optimized conventional reform with incremental AI support, protect receiving capacity and include failed or rejected transfers in denominators. [Research programme](../../research/evidence-pilots/closed-loop-handoffs/README.md).
 
+## Measure actual safety rather than incident-report volume
+
+A proposed safety infrastructure should combine accessible patient and staff reporting, authorized record review, independent reference sampling and verified response. A comparative review found limited overlap between trigger-tool detections and voluntary incident reporting; its directional overlap is not absolute sensitivity.[^hc-e562] A randomized patient-feedback programme did not establish improved measured safety outcomes.[^hc-e563] Budget separately for independent verification, immediate response and evaluated prevention. A more sophisticated detection model is not sufficient without an observable all-opportunity denominator and a causal comparison of patient outcomes. [Research programme](../../research/evidence-pilots/multisource-safety-surveillance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1085,3 +1089,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e555]: Tam P, Nijjar AP, Fok M et al. Structured patient handoff on an internal medicine ward: A cluster randomized control trial. PLoS One. 2018;13:e0195216. https://doi.org/10.1371/journal.pone.0195216 [Source record E555](../../evidence/SOURCES.md#e555).
 
 [^hc-e556]: Meersch M, Weiss R, Küllmar M et al. Effect of Intraoperative Handovers of Anesthesia Care on Mortality, Readmission, or Postoperative Complications Among Adults: The HandiCAP Randomized Clinical Trial. JAMA. 2022;327:2403–2412. https://doi.org/10.1001/jama.2022.9451 ; https://pubmed.ncbi.nlm.nih.gov/35665794/ [Source record E556](../../evidence/SOURCES.md#e556).
+
+[^hc-e562]: Hibbert PD, Molloy CJ, Schultz TJ, Carson-Stevens A, Braithwaite J. Comparing rates of adverse events detected in incident reporting and the Global Trigger Tool: a systematic review. Int J Qual Health Care. 2023;35:mzad056. https://doi.org/10.1093/intqhc/mzad056 ; https://pubmed.ncbi.nlm.nih.gov/37440353/ [Source record E562](../../evidence/SOURCES.md#e562).
+
+[^hc-e563]: Lawton R, O'Hara JK, Sheard L et al. Can patient involvement improve patient safety? A cluster randomised control trial of the Patient Reporting and Action for a Safe Environment (PRASE) intervention. BMJ Qual Saf. 2017;26:622–631. https://doi.org/10.1136/bmjqs-2016-005570 ; https://pubmed.ncbi.nlm.nih.gov/28159854/ [Source record E563](../../evidence/SOURCES.md#e563).
