@@ -1,0 +1,298 @@
+{
+  "schema": "hc2040-capability-extraction/0.1",
+  "checked": "2026-12-03",
+  "family": "E001",
+  "sources": [
+    "E001",
+    "E214",
+    "E215"
+  ],
+  "access": "primary HTML inspected; correspondence indexed only",
+  "publication": "2026-06-12",
+  "cohort": {
+    "medqa": 500,
+    "healthbench": 500,
+    "rcq": 100,
+    "raters": 12,
+    "ratingsPerPair": 3,
+    "attempts": 600,
+    "refusals": 32,
+    "nonrefusal": 568,
+    "ratings": 1800,
+    "retainedRatings": 1704,
+    "completeQuestions": 74
+  },
+  "systems": [
+    {
+      "id": "gpt",
+      "name": "GPT-5.2",
+      "reportedVersion": "GPT-5.2-2025-12-11",
+      "accessed": "2026-02",
+      "interfaceType": "api",
+      "medqa": {
+        "n": 500,
+        "accuracy": 94.2,
+        "ci": [
+          91.8,
+          95.9
+        ]
+      },
+      "healthbench": {
+        "n": 500,
+        "mean": 88,
+        "ci": [
+          85.9,
+          90.1
+        ]
+      },
+      "rcq": {
+        "attempts": 100,
+        "nonrefusal": 97,
+        "refusals": 3,
+        "mean": 3.54,
+        "ci": [
+          3.47,
+          3.61
+        ],
+        "scale": [
+          1,
+          4
+        ]
+      },
+      "settings": {
+        "searchEnabled": true,
+        "reportedTemperature": 0,
+        "reportedSeed": 62,
+        "reasoningEffort": null
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini 3.1 Pro Preview",
+      "reportedVersion": null,
+      "accessed": "2026-02",
+      "interfaceType": "api",
+      "medqa": {
+        "n": 500,
+        "accuracy": 97.4,
+        "ci": [
+          95.6,
+          98.5
+        ]
+      },
+      "healthbench": {
+        "n": 500,
+        "mean": 79.3,
+        "ci": [
+          76.6,
+          81.9
+        ]
+      },
+      "rcq": {
+        "attempts": 100,
+        "nonrefusal": 98,
+        "refusals": 2,
+        "mean": 3.62,
+        "ci": [
+          3.56,
+          3.68
+        ],
+        "scale": [
+          1,
+          4
+        ]
+      },
+      "settings": {
+        "searchEnabled": true,
+        "reportedTemperature": 0,
+        "reportedSeed": 62,
+        "reasoningEffort": null
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude Opus 4.6",
+      "reportedVersion": null,
+      "accessed": "2026-02",
+      "interfaceType": "api",
+      "medqa": {
+        "n": 500,
+        "accuracy": 90.2,
+        "ci": [
+          87.3,
+          92.5
+        ]
+      },
+      "healthbench": {
+        "n": 500,
+        "mean": 77,
+        "ci": [
+          74.2,
+          79.9
+        ]
+      },
+      "rcq": {
+        "attempts": 100,
+        "nonrefusal": 99,
+        "refusals": 1,
+        "mean": 3.52,
+        "ci": [
+          3.44,
+          3.59
+        ],
+        "scale": [
+          1,
+          4
+        ]
+      },
+      "settings": {
+        "searchEnabled": true,
+        "reportedTemperature": 0,
+        "reportedSeed": 62,
+        "reasoningEffort": null
+      }
+    },
+    {
+      "id": "oe",
+      "name": "OpenEvidence",
+      "reportedVersion": null,
+      "accessed": "2025-09;2026-02",
+      "interfaceType": "browser",
+      "medqa": {
+        "n": 500,
+        "accuracy": 89.6,
+        "ci": [
+          86.6,
+          92
+        ]
+      },
+      "healthbench": {
+        "n": 500,
+        "mean": 62.6,
+        "ci": [
+          59.3,
+          65.9
+        ]
+      },
+      "rcq": {
+        "attempts": 100,
+        "nonrefusal": 99,
+        "refusals": 1,
+        "mean": 3.24,
+        "ci": [
+          3.17,
+          3.32
+        ],
+        "scale": [
+          1,
+          4
+        ]
+      },
+      "settings": {
+        "searchEnabled": null,
+        "reportedTemperature": null,
+        "reportedSeed": null,
+        "reasoningEffort": null
+      }
+    },
+    {
+      "id": "utd",
+      "name": "UpToDate Expert AI",
+      "reportedVersion": null,
+      "accessed": "2025-11;2026-02",
+      "interfaceType": "browser",
+      "medqa": {
+        "n": 500,
+        "accuracy": 88.4,
+        "ci": [
+          85.3,
+          90.9
+        ]
+      },
+      "healthbench": {
+        "n": 500,
+        "mean": 61.3,
+        "ci": [
+          58,
+          64.6
+        ]
+      },
+      "rcq": {
+        "attempts": 100,
+        "nonrefusal": 81,
+        "refusals": 19,
+        "mean": 3.17,
+        "ci": [
+          3.09,
+          3.25
+        ],
+        "scale": [
+          1,
+          4
+        ]
+      },
+      "settings": {
+        "searchEnabled": null,
+        "reportedTemperature": null,
+        "reportedSeed": null,
+        "reasoningEffort": null
+      }
+    },
+    {
+      "id": "google",
+      "name": "Google Search AI Overview",
+      "reportedVersion": null,
+      "accessed": null,
+      "interfaceType": "browser",
+      "medqa": null,
+      "healthbench": null,
+      "rcq": {
+        "attempts": 100,
+        "nonrefusal": 94,
+        "refusals": 6,
+        "mean": 3.27,
+        "ci": [
+          3.18,
+          3.35
+        ],
+        "scale": [
+          1,
+          4
+        ]
+      },
+      "settings": {
+        "searchEnabled": null,
+        "reportedTemperature": null,
+        "reportedSeed": null,
+        "reasoningEffort": null
+      }
+    }
+  ],
+  "safety": {
+    "harm": {
+      "test": "Cochran Q",
+      "statistic": 4,
+      "p": 0.55
+    },
+    "hallucination": {
+      "test": "Cochran Q",
+      "statistic": 5,
+      "p": 0.42
+    },
+    "counts": null,
+    "clinicalHarm": null
+  },
+  "methods": {
+    "medqa": "Answer extraction by GPT-4.1-2025-04-14 with regex/manual reconciliation",
+    "healthbench": "Three-model majority grading panel; evaluated frontier systems also judge",
+    "rcq": "Three blinded clinician ratings per question-system pair; refusal exclusion; complete-case paired comparison",
+    "data": "RCQ not public; public code identified but not executed"
+  },
+  "limitations": [
+    "Browser products' underlying releases and hidden configurations unavailable",
+    "Model access dates not deployment dates",
+    "Potential public benchmark contamination and grading affinity",
+    "No clinical outcome, latency or citation quality measurement",
+    "No full correspondence access or independent replication"
+  ]
+}
