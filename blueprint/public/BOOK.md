@@ -388,6 +388,12 @@ A reasonable goal is connected care with appropriate permissions, accessible alt
 
 ## What early specialty studies can and cannot tell us
 
+### Better information still needs to lead to better care
+
+A study found that AI assistance could help research staff extract information from cancer records more accurately, but did not establish that staff worked faster or that more patients entered clinical trials. A heart-failure monitoring trial did not establish better clinical outcomes simply because the system detected changes and clinicians received notifications. [^hc-e244][^hc-e241]
+
+Other research found higher screening participation after a package of outreach, education and practical support. It did not establish whether cancer deaths were reduced or whether generative AI was necessary. [^hc-e247] The aim is to make useful care easier to reach, while checking whether people actually receive it and whether it improves their lives.
+
 Studies of colonoscopy and breast screening illustrate why different measures matter. A particular colonoscopy strategy was tested on adenoma detection, not long-term cancer outcomes. A breast screening study reported less reading work and more cancers detected, but more recalls; the specified recall comparison did not meet its noninferiority criterion. An improvement in one measure can leave another question unresolved. (C032, C057). [^hc-e112][^hc-e186]
 
 A randomized study tested AI-supported ECG alerts, and a pathology study reported changes to diagnoses or grades after a second-read process. Such studies are useful, but a change to a report or alert is not automatically proof of better care. The exact medical consequences need careful independent evaluation. (C058, C061). [^hc-e187][^hc-e193]
@@ -571,3 +577,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e528]: Martos M et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8:e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312 [Source record E528](../../evidence/SOURCES.md#e528).
 
 [^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
+
+[^hc-e244]: Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials: a randomized evaluation trial using retrospective electronic health records (2026). https://doi.org/10.1038/s41467-026-68873-8 ; https://pubmed.ncbi.nlm.nih.gov/41634037/ ; https://www.nature.com/articles/s41467-026-68873-8 [Source record E244](../../evidence/SOURCES.md#e244).
+
+[^hc-e241]: Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422 ; https://pubmed.ncbi.nlm.nih.gov/42853165/ ; https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Source record E241](../../evidence/SOURCES.md#e241).
+
+[^hc-e247]: Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/ ; https://doi.org/10.1016/j.cgh.2026.08.006 [Source record E247](../../evidence/SOURCES.md#e247).

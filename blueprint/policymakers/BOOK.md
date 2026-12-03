@@ -560,6 +560,14 @@ Implementation decision: require a national evidence dossier to separate existin
 
 ## Specialty evidence: endpoint discipline and receiving-service accountability
 
+### Technical improvement is not enough
+
+Three recent comparisons illustrate why a portfolio should fund completed pathways rather than isolated technical milestones. The oncology prescreening evaluation reported improved chart abstraction without a demonstrated reduction in review time; the reported accuracy differs between the abstract and main Results. LINK-HF2 reported no significant difference in exploratory clinical outcomes despite a favorable post hoc alert-day estimate. The colorectal screening outreach trial reported higher uptake at three and six months for a bundle of education, tailored assessment and access information; it does not isolate a generative-AI effect. [^hc-e244][^hc-e241][^hc-e247]
+
+The TIM-HF2 extension did not demonstrate a significant difference in its weighted days-lost endpoint in the year after structured remote management stopped; the authors caution that the extension lacked power. Durability and recurring service resources deserve explicit evaluation, rather than extrapolation from an earlier positive trial. [^hc-e238] The [endpoint-transfer research note](../../research/evidence-pilots/endpoint-transfer/EVIDENCE.md) preserves numerical and design boundaries.
+
+A learning-health-system commentary and an accountability framework propose complementary institutional arrangements for sustained implementation and responsible delegation. Both are conceptual work, not validated clinical interventions. A commissioning decision should separately require local evaluation, named accountability, actual resources for oversight, and patient-relevant outcomes. [^hc-e280][^hc-e281]
+
 In the PRACTICE randomized noninferiority trial, the AI-assisted optical-diagnosis strategy was compared with resect-all. The reported difference in adenoma detection was −1.8 percentage points (95% CI −8.9 to 4.9), with a prespecified ten-point noninferiority margin. This is a strategy-specific endpoint and margin, not proof of long-term cancer safety or interchangeable devices. (C032). [^hc-e112]
 
 A 2026 paired breast screening study reported 63.6% lower reading workload and a relative cancer-detection increase of 15.2% (95% CI 6.6–24.4%). Recall increased 14.8% (95% CI 9.0–20.6%), and recall noninferiority was not met. Procurement must retain recall, false-positive work, follow-up, downstream capacity, clinically meaningful detection and long-term outcomes as distinct measures; the reported reading-workload result does not establish total cost or survival benefit. (C057). [^hc-e186]
@@ -1019,3 +1027,15 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
 
 [^hc-e530]: Lion KC et al. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169:1117–1125. https://pubmed.ncbi.nlm.nih.gov/26501862/ [Source record E530](../../evidence/SOURCES.md#e530).
+
+[^hc-e244]: Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials: a randomized evaluation trial using retrospective electronic health records (2026). https://doi.org/10.1038/s41467-026-68873-8 ; https://pubmed.ncbi.nlm.nih.gov/41634037/ ; https://www.nature.com/articles/s41467-026-68873-8 [Source record E244](../../evidence/SOURCES.md#e244).
+
+[^hc-e241]: Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422 ; https://pubmed.ncbi.nlm.nih.gov/42853165/ ; https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Source record E241](../../evidence/SOURCES.md#e241).
+
+[^hc-e247]: Effectiveness of Theory-Based WhatsApp Chatbot Outreach in Colorectal Cancer Screening Uptake: A Randomized Controlled Trial (2026). https://pubmed.ncbi.nlm.nih.gov/42617827/ ; https://doi.org/10.1016/j.cgh.2026.08.006 [Source record E247](../../evidence/SOURCES.md#e247).
+
+[^hc-e238]: Mortality and morbidity 1 year after stopping a remote patient management intervention: extended follow-up results from TIM-HF2 (2020). https://pubmed.ncbi.nlm.nih.gov/33328035/ ; https://doi.org/10.1016/S2589-7500(19)30195-5 [Source record E238](../../evidence/SOURCES.md#e238).
+
+[^hc-e280]: AI alone will not transform healthcare: Learning Health Systems as the framework for responsible AI implementation (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13746506/ ; https://doi.org/10.1186/s12961-026-01553-7 ; https://pubmed.ncbi.nlm.nih.gov/43004359/ [Source record E280](../../evidence/SOURCES.md#e280).
+
+[^hc-e281]: Accountability for large language models in health care (2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC13626524/ [Source record E281](../../evidence/SOURCES.md#e281).

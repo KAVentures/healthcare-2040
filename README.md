@@ -432,3 +432,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Bounded claim integration and updated review queue
 
 [Integration supplement](evidence/audit/claim-integration/README.md) · [30 claim passages](evidence/audit/claim-integration/PASSAGES.md) · [Related report families](evidence/audit/claim-integration/REPORT_FAMILIES.md) · [Verification](evidence/audit/claim-integration/VERIFICATION.md). The canonical graph now covers 227 claims, including 26 bounded previously extracted pilot observations. Four formerly unmatched claims have explicit review pointers; 38 of 63 previously unlocated sources have additional selected footnote locations. All new claims remain unappraised; no clinical authority.
+
+## Endpoint transfer and reference-resolution supplement
+
+[Research package](research/evidence-pilots/endpoint-transfer/README.md) · [Evidence recheck](research/evidence-pilots/endpoint-transfer/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/endpoint-transfer/PROTOCOL.md) · [Reference-resolution supplement](evidence/audit/reference-resolution/README.md). Seven new bounded observations distinguish chart abstraction, alert-supported monitoring, persistence after remote care ends and screening participation. The earlier 63-record source queue now has 50 recovered existing reference locations and 13 new explicit locations. No scientific appraisal or clinical authorization.

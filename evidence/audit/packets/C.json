@@ -1231,6 +1231,34 @@
         "R006"
       ],
       "review_status": "pending"
+    },
+    {
+      "claim": "C229",
+      "priority": "first-pass",
+      "proposition": "The same prescreening evaluation reported mean review time of 37.4 versus 37.8 minutes (p=0.513) for assisted versus unassisted staff.",
+      "design": "randomized paired retrospective chart evaluation",
+      "setting": "355 selected oncology charts",
+      "comparator": "Assisted versus unassisted staff",
+      "outcome": "Chart review time",
+      "existing_locator": "Dated primary source recheck; research/evidence-pilots/endpoint-transfer/EVIDENCE.md",
+      "existing_limitations": "Secondary endpoint not powered for efficiency; no demonstrated time superiority, equivalence, actual enrollment or cash saving.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E244",
+          "locator": "https://doi.org/10.1038/s41467-026-68873-8",
+          "preferred_source_id": "E244"
+        }
+      ],
+      "themes": [
+        "T04",
+        "T18"
+      ],
+      "recommendations": [
+        "R002"
+      ],
+      "review_status": "pending"
     }
   ]
 }

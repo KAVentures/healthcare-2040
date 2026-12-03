@@ -28,7 +28,7 @@
     },
     {
       "id": "R002",
-      "version": 2,
+      "version": 3,
       "status": "candidate",
       "type": "implementation_design",
       "statement": "Measure the full care pathway and allocate verified released time explicitly rather than infer payroll savings from task-level time reductions.",
@@ -39,9 +39,10 @@
       ],
       "claims": [
         "C037",
-        "C202"
+        "C202",
+        "C229"
       ],
-      "uncertainty": "Local task mix, uptake and downstream capacity determine effects. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
+      "uncertainty": "Local task mix, uptake and downstream capacity determine effects. Added pilot observations are contextual evidence, not independent causal validation of this recommendation. Endpoint-transfer observations are contextual, not causal validation of the proposed recommendation.",
       "decision_owner": "Service, finance and workforce leadership with patient/staff participation",
       "affected_editions": [
         "policymakers",
@@ -101,7 +102,7 @@
     },
     {
       "id": "R005",
-      "version": 2,
+      "version": 3,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Preserve accessible alternatives, financial protection and human escalation when redesigning access and coordination.",
@@ -115,9 +116,10 @@
         "C038",
         "C223",
         "C224",
-        "C226"
+        "C226",
+        "C234"
       ],
-      "uncertainty": "Local access effects and implementation requirements require evaluation. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
+      "uncertainty": "Local access effects and implementation requirements require evaluation. Added pilot observations are contextual evidence, not independent causal validation of this recommendation. Endpoint-transfer observations are contextual, not causal validation of the proposed recommendation.",
       "decision_owner": "Local service and patient governance",
       "affected_editions": [
         "policymakers",
@@ -158,7 +160,7 @@
     },
     {
       "id": "R007",
-      "version": 1,
+      "version": 2,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Establish an independent, reusable comparative evaluation service that accepts strong new model configurations and reports clinically meaningful outcomes, applicability and negative results.",
@@ -173,9 +175,10 @@
         "C001",
         "C090",
         "C107",
-        "C114"
+        "C114",
+        "C228"
       ],
-      "uncertainty": "Benchmark progress and national readiness are not proof that this institutional design accelerates benefit.",
+      "uncertainty": "Benchmark progress and national readiness are not proof that this institutional design accelerates benefit. Endpoint-transfer observations are contextual, not causal validation of the proposed recommendation.",
       "decision_owner": "Health-system leadership with independent clinical and methods reviewers",
       "affected_editions": [
         "policymakers",
@@ -187,7 +190,7 @@
     },
     {
       "id": "R008",
-      "version": 2,
+      "version": 3,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Fund a small portfolio of complete care pathways, chosen using documented access, quality or workload deficits, rather than a product count or a generic automation target.",
@@ -206,9 +209,11 @@
         "C083",
         "C084",
         "C205",
-        "C220"
+        "C220",
+        "C230",
+        "C233"
       ],
-      "uncertainty": "Pathway mechanisms and effect sizes differ; comparative study of ordinary improvement remains necessary. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
+      "uncertainty": "Pathway mechanisms and effect sizes differ; comparative study of ordinary improvement remains necessary. Added pilot observations are contextual evidence, not independent causal validation of this recommendation. Endpoint-transfer observations are contextual, not causal validation of the proposed recommendation.",
       "decision_owner": "Clinical service, operations and financing owners",
       "affected_editions": [
         "policymakers",
@@ -252,7 +257,7 @@
     },
     {
       "id": "R010",
-      "version": 2,
+      "version": 3,
       "status": "candidate",
       "type": "policy_design",
       "statement": "Reassess routine review and delegation when the comparative evidence changes, including errors corrected and induced, clinical outcomes, all-case access and exception capacity.",
@@ -272,9 +277,10 @@
         "C209",
         "C210",
         "C218",
-        "C219"
+        "C219",
+        "C231"
       ],
-      "uncertainty": "Benchmarks and collaboration studies are heterogeneous; the value of each actual reviewer remains empirical. Added pilot observations are contextual evidence, not independent causal validation of this recommendation.",
+      "uncertainty": "Benchmarks and collaboration studies are heterogeneous; the value of each actual reviewer remains empirical. Added pilot observations are contextual evidence, not independent causal validation of this recommendation. Endpoint-transfer observations are contextual, not causal validation of the proposed recommendation.",
       "decision_owner": "Authorized clinical and regulatory decision owners with independent evaluation",
       "affected_editions": [
         "policymakers",

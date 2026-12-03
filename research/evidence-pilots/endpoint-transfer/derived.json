@@ -1,0 +1,3481 @@
+{
+  "evidence": {
+    "prescreen": {
+      "chartCount": 355,
+      "abstractDifferencePP": 5.400000000000006,
+      "resultsDifferencePP": 4.599999999999994,
+      "abstractResultsDisagree": true,
+      "reportedTimeDifferenceMinutes": -0.3999999999999986,
+      "actualEnrollment": null
+    },
+    "linkHF": {
+      "randomized": 176,
+      "analyzed": 171,
+      "rawHospitalizationDifference": -0.02431318681318681,
+      "conditionalAssignedHospitalizationDifference": [
+        -0.03387201034259857,
+        0.024951519069166123
+      ],
+      "assignedBounds": {
+        "intervention": {
+          "n": 85,
+          "yes": 13,
+          "no": 67,
+          "unknown": 5,
+          "range": [
+            0.15294117647058825,
+            0.21176470588235294
+          ]
+        },
+        "control": {
+          "n": 91,
+          "yes": 17,
+          "no": 74,
+          "unknown": 0,
+          "range": [
+            0.18681318681318682,
+            0.18681318681318682
+          ]
+        }
+      },
+      "communicatedFraction": 0.5242718446601942,
+      "contactedFractionOfCommunicated": 0.8518518518518519,
+      "contactedFractionOfGenerated": 0.44660194174757284,
+      "withinOneDayFractionOfCommunicated": 0.6481481481481481,
+      "actualAppropriateAction": null,
+      "alertDayPostHoc": true,
+      "clinicalSuperiorityEstablished": false
+    },
+    "timHF": {
+      "extensionEntrants": 1344,
+      "extensionNotEntered": 194,
+      "extensionDifferencePP": -0.6899999999999995,
+      "combinedDifferencePP": -2.5,
+      "reportedExtensionRatio": 0.79,
+      "reportedExtensionCI": [
+        0.78,
+        1.21
+      ]
+    },
+    "outreach": {
+      "month3DifferencePP": 8.399999999999999,
+      "month6DifferencePP": 9.200000000000003,
+      "exactOutcomeDenominators": null,
+      "cancerMortalityEffect": null
+    },
+    "pooledEffect": null,
+    "clinicalAuthorization": false
+  },
+  "sensitivity": {
+    "contexts": 243,
+    "signCounts": {
+      "positive": 71,
+      "negative": 71,
+      "unresolved": 101
+    },
+    "rows": [
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.0222222222222222,
+        "range": [
+          -0.09999999999999998,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.012500000000000011,
+        "range": [
+          -0.14999999999999997,
+          0.05000000000000002
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.0222222222222222,
+        "range": [
+          0,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.09999999999999998,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.03472222222222221,
+        "range": [
+          -0.14999999999999997,
+          0.15
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.012500000000000011,
+        "range": [
+          -0.05000000000000002,
+          0.14999999999999997
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.03472222222222221,
+        "range": [
+          -0.15,
+          0.14999999999999997
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.19999999999999998,
+          0.19999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.2,
+        "range": [
+          -0.2,
+          -0.2
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.18888888888888888,
+        "range": [
+          -0.25,
+          -0.14999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.175,
+        "range": [
+          -0.3,
+          -0.09999999999999998
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.1777777777777778,
+        "range": [
+          -0.2,
+          -0.10000000000000003
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.16666666666666669,
+        "range": [
+          -0.25,
+          -0.04999999999999999
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.1527777777777778,
+        "range": [
+          -0.3,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.21250000000000002,
+        "range": [
+          -0.25,
+          -0.050000000000000044
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.2013888888888889,
+        "range": [
+          -0.30000000000000004,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.1875,
+        "range": [
+          -0.35,
+          0.04999999999999999
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.39999999999999997,
+        "range": [
+          -0.39999999999999997,
+          -0.39999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.41111111111111115,
+        "range": [
+          -0.45,
+          -0.35000000000000003
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.425,
+        "range": [
+          -0.49999999999999994,
+          -0.3
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.37777777777777777,
+        "range": [
+          -0.39999999999999997,
+          -0.3
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.38888888888888895,
+        "range": [
+          -0.45,
+          -0.25000000000000006
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.4027777777777778,
+        "range": [
+          -0.49999999999999994,
+          -0.2
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.4125,
+        "range": [
+          -0.44999999999999996,
+          -0.25
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.42361111111111116,
+        "range": [
+          -0.5,
+          -0.20000000000000007
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.4375,
+        "range": [
+          -0.5499999999999999,
+          -0.15000000000000002
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.2,
+        "range": [
+          0.2,
+          0.2
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.1777777777777778,
+        "range": [
+          0.10000000000000003,
+          0.2
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.21250000000000002,
+        "range": [
+          0.050000000000000044,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.18888888888888888,
+        "range": [
+          0.14999999999999997,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.16666666666666669,
+        "range": [
+          0.04999999999999999,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.2013888888888889,
+        "range": [
+          0,
+          0.30000000000000004
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.175,
+        "range": [
+          0.09999999999999998,
+          0.3
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.1527777777777778,
+        "range": [
+          0,
+          0.3
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.1875,
+        "range": [
+          -0.04999999999999999,
+          0.35
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.011111111111111127,
+        "range": [
+          -0.04999999999999999,
+          0.050000000000000044
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.025000000000000022,
+        "range": [
+          -0.09999999999999998,
+          0.10000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.011111111111111127,
+        "range": [
+          -0.050000000000000044,
+          0.04999999999999999
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.10000000000000003,
+          0.10000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.013888888888888895,
+        "range": [
+          -0.15000000000000002,
+          0.15000000000000002
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.025000000000000022,
+        "range": [
+          -0.10000000000000003,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.013888888888888895,
+        "range": [
+          -0.15000000000000002,
+          0.15000000000000002
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.2,
+          0.2
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.19999999999999996,
+        "range": [
+          -0.19999999999999996,
+          -0.19999999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.21111111111111114,
+        "range": [
+          -0.25,
+          -0.15000000000000002
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.22499999999999998,
+        "range": [
+          -0.29999999999999993,
+          -0.09999999999999998
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.21111111111111108,
+        "range": [
+          -0.25,
+          -0.14999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.22222222222222227,
+        "range": [
+          -0.30000000000000004,
+          -0.10000000000000003
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.2361111111111111,
+        "range": [
+          -0.35,
+          -0.04999999999999999
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.22499999999999998,
+        "range": [
+          -0.3,
+          -0.09999999999999998
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.23611111111111116,
+        "range": [
+          -0.35000000000000003,
+          -0.050000000000000044
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.25,
+        "range": [
+          -0.39999999999999997,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.39999999999999997,
+        "range": [
+          0.39999999999999997,
+          0.39999999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.37777777777777777,
+        "range": [
+          0.3,
+          0.39999999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.4125,
+        "range": [
+          0.25,
+          0.44999999999999996
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.41111111111111115,
+        "range": [
+          0.35000000000000003,
+          0.45
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.38888888888888895,
+        "range": [
+          0.25000000000000006,
+          0.45
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.42361111111111116,
+        "range": [
+          0.20000000000000007,
+          0.5
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.425,
+        "range": [
+          0.3,
+          0.49999999999999994
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.4027777777777778,
+        "range": [
+          0.2,
+          0.49999999999999994
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.4375,
+        "range": [
+          0.15000000000000002,
+          0.5499999999999999
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.19999999999999996,
+        "range": [
+          0.19999999999999996,
+          0.19999999999999996
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.21111111111111108,
+        "range": [
+          0.14999999999999997,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.22499999999999998,
+        "range": [
+          0.09999999999999998,
+          0.3
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.21111111111111114,
+        "range": [
+          0.15000000000000002,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.22222222222222227,
+        "range": [
+          0.10000000000000003,
+          0.30000000000000004
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.23611111111111116,
+        "range": [
+          0.050000000000000044,
+          0.35000000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.22499999999999998,
+        "range": [
+          0.09999999999999998,
+          0.29999999999999993
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.2361111111111111,
+        "range": [
+          0.04999999999999999,
+          0.35
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.25,
+        "range": [
+          0,
+          0.39999999999999997
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.011111111111111183,
+        "range": [
+          -0.050000000000000044,
+          0.04999999999999993
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.025000000000000022,
+        "range": [
+          -0.09999999999999998,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.011111111111111183,
+        "range": [
+          -0.04999999999999993,
+          0.050000000000000044
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.09999999999999998,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.01388888888888884,
+        "range": [
+          -0.1499999999999999,
+          0.15000000000000002
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.025000000000000022,
+        "range": [
+          -0.09999999999999998,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.01388888888888884,
+        "range": [
+          -0.15000000000000002,
+          0.1499999999999999
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 20,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.19999999999999996,
+          0.19999999999999996
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.005555555555555564,
+        "range": [
+          -0.07500000000000001,
+          0.025000000000000022
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.012500000000000011,
+        "range": [
+          -0.14999999999999997,
+          0.05000000000000002
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.005555555555555564,
+        "range": [
+          -0.025000000000000022,
+          0.07500000000000001
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.10000000000000003,
+          0.10000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.0069444444444444475,
+        "range": [
+          -0.175,
+          0.12500000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.012500000000000011,
+        "range": [
+          -0.05000000000000002,
+          0.14999999999999997
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.0069444444444444475,
+        "range": [
+          -0.12500000000000003,
+          0.175
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.19999999999999998,
+          0.19999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.2,
+        "range": [
+          -0.2,
+          -0.2
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.18888888888888888,
+        "range": [
+          -0.25,
+          -0.14999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.20625,
+        "range": [
+          -0.325,
+          -0.125
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.20555555555555557,
+        "range": [
+          -0.22500000000000003,
+          -0.125
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.19444444444444445,
+        "range": [
+          -0.275,
+          -0.07499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.21180555555555555,
+        "range": [
+          -0.35000000000000003,
+          -0.04999999999999999
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.21250000000000002,
+        "range": [
+          -0.25,
+          -0.050000000000000044
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.2013888888888889,
+        "range": [
+          -0.30000000000000004,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.21875,
+        "range": [
+          -0.375,
+          0.024999999999999967
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.39999999999999997,
+        "range": [
+          -0.39999999999999997,
+          -0.39999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.41111111111111115,
+        "range": [
+          -0.45,
+          -0.35000000000000003
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.39375,
+        "range": [
+          -0.47500000000000003,
+          -0.27499999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.40555555555555556,
+        "range": [
+          -0.425,
+          -0.32499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.41666666666666674,
+        "range": [
+          -0.47500000000000003,
+          -0.275
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.3993055555555556,
+        "range": [
+          -0.5,
+          -0.19999999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.4125,
+        "range": [
+          -0.44999999999999996,
+          -0.25
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.42361111111111116,
+        "range": [
+          -0.5,
+          -0.20000000000000007
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.40625,
+        "range": [
+          -0.525,
+          -0.125
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.2,
+        "range": [
+          0.2,
+          0.2
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.20555555555555557,
+        "range": [
+          0.125,
+          0.22500000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.21250000000000002,
+        "range": [
+          0.050000000000000044,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.18888888888888888,
+        "range": [
+          0.14999999999999997,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.19444444444444445,
+        "range": [
+          0.07499999999999996,
+          0.275
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.2013888888888889,
+        "range": [
+          0,
+          0.30000000000000004
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.20625,
+        "range": [
+          0.125,
+          0.325
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.21180555555555555,
+        "range": [
+          0.04999999999999999,
+          0.35000000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.21875,
+        "range": [
+          -0.024999999999999967,
+          0.375
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.011111111111111127,
+        "range": [
+          -0.04999999999999999,
+          0.050000000000000044
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.006249999999999978,
+        "range": [
+          -0.125,
+          0.07500000000000001
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.011111111111111127,
+        "range": [
+          -0.050000000000000044,
+          0.04999999999999999
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.10000000000000003,
+          0.10000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.017361111111111105,
+        "range": [
+          -0.17500000000000004,
+          0.125
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.006249999999999978,
+        "range": [
+          -0.07500000000000001,
+          0.125
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.017361111111111105,
+        "range": [
+          -0.125,
+          0.17500000000000004
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.2,
+          0.2
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.19999999999999996,
+        "range": [
+          -0.19999999999999996,
+          -0.19999999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.21111111111111114,
+        "range": [
+          -0.25,
+          -0.15000000000000002
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.19374999999999998,
+        "range": [
+          -0.275,
+          -0.07499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.21111111111111108,
+        "range": [
+          -0.25,
+          -0.14999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.22222222222222227,
+        "range": [
+          -0.30000000000000004,
+          -0.10000000000000003
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.2048611111111111,
+        "range": [
+          -0.32500000000000007,
+          -0.024999999999999967
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.19374999999999998,
+        "range": [
+          -0.27499999999999997,
+          -0.07499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.20486111111111116,
+        "range": [
+          -0.325,
+          -0.025000000000000022
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.1875,
+        "range": [
+          -0.35000000000000003,
+          0.050000000000000044
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.39999999999999997,
+        "range": [
+          0.39999999999999997,
+          0.39999999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.40555555555555556,
+        "range": [
+          0.32499999999999996,
+          0.425
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.4125,
+        "range": [
+          0.25,
+          0.44999999999999996
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.41111111111111115,
+        "range": [
+          0.35000000000000003,
+          0.45
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.41666666666666674,
+        "range": [
+          0.275,
+          0.47500000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.42361111111111116,
+        "range": [
+          0.20000000000000007,
+          0.5
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.39375,
+        "range": [
+          0.27499999999999997,
+          0.47500000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.3993055555555556,
+        "range": [
+          0.19999999999999996,
+          0.5
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.40625,
+        "range": [
+          0.125,
+          0.525
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.19999999999999996,
+        "range": [
+          0.19999999999999996,
+          0.19999999999999996
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.21111111111111108,
+        "range": [
+          0.14999999999999997,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.19374999999999998,
+        "range": [
+          0.07499999999999996,
+          0.27499999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.21111111111111114,
+        "range": [
+          0.15000000000000002,
+          0.25
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.22222222222222227,
+        "range": [
+          0.10000000000000003,
+          0.30000000000000004
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.20486111111111116,
+        "range": [
+          0.025000000000000022,
+          0.325
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.19374999999999998,
+        "range": [
+          0.07499999999999996,
+          0.275
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.2048611111111111,
+        "range": [
+          0.024999999999999967,
+          0.32500000000000007
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.1875,
+        "range": [
+          -0.050000000000000044,
+          0.35000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.011111111111111183,
+        "range": [
+          -0.050000000000000044,
+          0.04999999999999993
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.006249999999999978,
+        "range": [
+          -0.07500000000000007,
+          0.125
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.011111111111111183,
+        "range": [
+          -0.04999999999999993,
+          0.050000000000000044
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.09999999999999998,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.01736111111111116,
+        "range": [
+          -0.125,
+          0.17500000000000004
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.006249999999999978,
+        "range": [
+          -0.125,
+          0.07500000000000007
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.01736111111111116,
+        "range": [
+          -0.17500000000000004,
+          0.125
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 40,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.20000000000000007,
+          0.20000000000000007
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.005555555555555564,
+        "range": [
+          -0.07500000000000001,
+          0.025000000000000022
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.003124999999999989,
+        "range": [
+          -0.16249999999999998,
+          0.037500000000000006
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.005555555555555564,
+        "range": [
+          -0.025000000000000022,
+          0.07500000000000001
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.10000000000000003,
+          0.10000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.008680555555555552,
+        "range": [
+          -0.1875,
+          0.11250000000000002
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.003124999999999989,
+        "range": [
+          -0.037500000000000006,
+          0.16249999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.008680555555555552,
+        "range": [
+          -0.11250000000000002,
+          0.1875
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.19999999999999998,
+          0.19999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.2,
+        "range": [
+          -0.2,
+          -0.2
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.20277777777777778,
+        "range": [
+          -0.2625,
+          -0.16249999999999998
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.20625,
+        "range": [
+          -0.325,
+          -0.125
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.20555555555555557,
+        "range": [
+          -0.22500000000000003,
+          -0.125
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.20833333333333334,
+        "range": [
+          -0.28750000000000003,
+          -0.08749999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.21180555555555555,
+        "range": [
+          -0.35000000000000003,
+          -0.04999999999999999
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.19687500000000002,
+        "range": [
+          -0.23750000000000002,
+          -0.03750000000000003
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.1996527777777778,
+        "range": [
+          -0.30000000000000004,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.203125,
+        "range": [
+          -0.36250000000000004,
+          0.03749999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.39999999999999997,
+        "range": [
+          -0.39999999999999997,
+          -0.39999999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.3972222222222222,
+        "range": [
+          -0.43749999999999994,
+          -0.33749999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.39375,
+        "range": [
+          -0.47500000000000003,
+          -0.27499999999999997
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.40555555555555556,
+        "range": [
+          -0.425,
+          -0.32499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.4027777777777778,
+        "range": [
+          -0.46249999999999997,
+          -0.26249999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.3993055555555556,
+        "range": [
+          -0.5,
+          -0.19999999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.396875,
+        "range": [
+          -0.4375,
+          -0.2375
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.3940972222222222,
+        "range": [
+          -0.475,
+          -0.175
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.2,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.390625,
+        "range": [
+          -0.5125000000000001,
+          -0.11249999999999999
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.2,
+        "range": [
+          0.2,
+          0.2
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.20555555555555557,
+        "range": [
+          0.125,
+          0.22500000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.19687500000000002,
+        "range": [
+          0.03750000000000003,
+          0.23750000000000002
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.20277777777777778,
+        "range": [
+          0.16249999999999998,
+          0.2625
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.20833333333333334,
+        "range": [
+          0.08749999999999997,
+          0.28750000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.1996527777777778,
+        "range": [
+          0,
+          0.30000000000000004
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.20625,
+        "range": [
+          0.125,
+          0.325
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.21180555555555555,
+        "range": [
+          0.04999999999999999,
+          0.35000000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.203125,
+        "range": [
+          -0.03749999999999998,
+          0.36250000000000004
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.002777777777777768,
+        "range": [
+          -0.0625,
+          0.03750000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.006249999999999978,
+        "range": [
+          -0.125,
+          0.07500000000000001
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.002777777777777768,
+        "range": [
+          -0.03750000000000003,
+          0.0625
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.10000000000000003,
+          0.10000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.00347222222222221,
+        "range": [
+          -0.16250000000000003,
+          0.1375
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.006249999999999978,
+        "range": [
+          -0.07500000000000001,
+          0.125
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.00347222222222221,
+        "range": [
+          -0.1375,
+          0.16250000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.2,
+          0.2
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": -0.19999999999999996,
+        "range": [
+          -0.19999999999999996,
+          -0.19999999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": -0.1972222222222222,
+        "range": [
+          -0.23749999999999993,
+          -0.13749999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": -0.19374999999999998,
+        "range": [
+          -0.275,
+          -0.07499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.1972222222222222,
+        "range": [
+          -0.2375,
+          -0.13749999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": -0.19444444444444442,
+        "range": [
+          -0.27499999999999997,
+          -0.07499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": -0.1909722222222222,
+        "range": [
+          -0.31250000000000006,
+          -0.012499999999999956
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.19374999999999998,
+        "range": [
+          -0.27499999999999997,
+          -0.07499999999999996
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.1909722222222222,
+        "range": [
+          -0.31249999999999994,
+          -0.012499999999999956
+        ],
+        "sign": "negative"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.4,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": -0.1875,
+        "range": [
+          -0.35000000000000003,
+          0.050000000000000044
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.39999999999999997,
+        "range": [
+          0.39999999999999997,
+          0.39999999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.40555555555555556,
+        "range": [
+          0.32499999999999996,
+          0.425
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.396875,
+        "range": [
+          0.2375,
+          0.4375
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.3972222222222222,
+        "range": [
+          0.33749999999999997,
+          0.43749999999999994
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.4027777777777778,
+        "range": [
+          0.26249999999999996,
+          0.46249999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.3940972222222222,
+        "range": [
+          0.175,
+          0.475
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.39375,
+        "range": [
+          0.27499999999999997,
+          0.47500000000000003
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.3993055555555556,
+        "range": [
+          0.19999999999999996,
+          0.5
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.2,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.390625,
+        "range": [
+          0.11249999999999999,
+          0.5125000000000001
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0.19999999999999996,
+        "range": [
+          0.19999999999999996,
+          0.19999999999999996
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.1972222222222222,
+        "range": [
+          0.13749999999999996,
+          0.2375
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.19374999999999998,
+        "range": [
+          0.07499999999999996,
+          0.27499999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": 0.1972222222222222,
+        "range": [
+          0.13749999999999996,
+          0.23749999999999993
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0.19444444444444442,
+        "range": [
+          0.07499999999999996,
+          0.27499999999999997
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.1909722222222222,
+        "range": [
+          0.012499999999999956,
+          0.31249999999999994
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": 0.19374999999999998,
+        "range": [
+          0.07499999999999996,
+          0.275
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": 0.1909722222222222,
+        "range": [
+          0.012499999999999956,
+          0.31250000000000006
+        ],
+        "sign": "positive"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.4,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0.1875,
+        "range": [
+          -0.050000000000000044,
+          0.35000000000000003
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0,
+        "observedDifference": 0,
+        "range": [
+          0,
+          0
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.1,
+        "observedDifference": 0.002777777777777768,
+        "range": [
+          -0.03749999999999998,
+          0.0625
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0,
+        "missingB": 0.2,
+        "observedDifference": 0.006249999999999978,
+        "range": [
+          -0.07500000000000007,
+          0.125
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0,
+        "observedDifference": -0.002777777777777768,
+        "range": [
+          -0.0625,
+          0.03749999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.1,
+        "observedDifference": 0,
+        "range": [
+          -0.09999999999999998,
+          0.09999999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.1,
+        "missingB": 0.2,
+        "observedDifference": 0.00347222222222221,
+        "range": [
+          -0.13750000000000007,
+          0.16249999999999998
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0,
+        "observedDifference": -0.006249999999999978,
+        "range": [
+          -0.125,
+          0.07500000000000007
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.1,
+        "observedDifference": -0.00347222222222221,
+        "range": [
+          -0.16249999999999998,
+          0.13750000000000007
+        ],
+        "sign": "unresolved"
+      },
+      {
+        "synthetic": true,
+        "n": 80,
+        "a": 0.6,
+        "b": 0.6,
+        "missingA": 0.2,
+        "missingB": 0.2,
+        "observedDifference": 0,
+        "range": [
+          -0.20000000000000007,
+          0.20000000000000007
+        ],
+        "sign": "unresolved"
+      }
+    ]
+  }
+}
