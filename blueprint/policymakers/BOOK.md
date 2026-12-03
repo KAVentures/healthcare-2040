@@ -357,6 +357,10 @@ The [robust investment example](../../research/simulations/robust-investment/RES
 
 ## 10. The learning healthcare system
 
+A faster evidence pipeline needs a serious comparator. The June 2026 version of the Cochrane audit-and-feedback review reports a 6.2-percentage-point mean improvement in desired professional practice (95% CI 4.1–8.2); the median across reported outcomes is 2.7 points. It is the same review family as the 2025 version, not additional independent evidence. These are professional-practice outcomes, not patient benefit or an AI-specific effect. [^hc-e525]
+
+A separate implementation-focused learning-health-system review synthesized guidance from 96 documents, rather than estimating a clinical intervention effect. [^hc-e128] Funding should therefore cover independent appraisal, local adaptation, protected implementation capacity, evaluation and correction as well as surveillance. Compare AI-assisted surveillance against strengthened conventional audit and feedback, counting correct no-change decisions and material reversals as well as appropriate adoption. See the [proposed evaluation](../../research/evidence-pilots/evidence-translation/PROTOCOL.md).
+
 A system that can use better intelligence but cannot learn from its own outcomes will repeatedly make the same mistakes. Establish a cycle from important decision questions to reproducible evidence, independent appraisal, local implementation, outcome measurement and correction. AI may substantially reduce the cost of evidence discovery and synthesis. It must not turn a newly published article into an unreviewed clinical action.
 
 The learning network should share task definitions, study protocols, appropriately authorized aggregates, synthetic fixtures, independently reviewed evidence, failure lessons and material changes. It need not share identifiable records. Review questions according to their importance and evidence velocity; maintain historical claims, negative findings and visible corrections.
@@ -997,3 +1001,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e523]: Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [Source record E523](../../evidence/SOURCES.md#e523).
 
 [^hc-e524]: Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 [Source record E524](../../evidence/SOURCES.md#e524).
+
+[^hc-e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [Source record E525](../../evidence/SOURCES.md#e525).
+
+[^hc-e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).
