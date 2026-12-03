@@ -1,0 +1,55 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "paths": [
+    "research/evidence-reviews/2026-evidence-recheck.md",
+    "research/evidence-reviews/2026-federated-context.md",
+    "research/evidence-reviews/2026-healthy-lifespan.md",
+    "research/evidence-reviews/2026-hospital-operating-model.md",
+    "research/evidence-reviews/2026-human-ai-work-allocation.md",
+    "research/evidence-reviews/2026-institutional-redesign.md",
+    "research/evidence-reviews/2026-international-infrastructure.md",
+    "research/evidence-reviews/2026-investment-complementarity.md",
+    "research/evidence-reviews/2026-learning-cycle-acceleration.md",
+    "research/evidence-reviews/2026-learning-healthcare.md",
+    "research/evidence-reviews/2026-longitudinal-prevention-outcomes.md",
+    "research/evidence-reviews/2026-medical-education-retention.md"
+  ],
+  "definitions": 144,
+  "definitionsWithIdentifiers": 74,
+  "identifierOccurrences": 80,
+  "counts": {
+    "assigned-identity": 78,
+    "assigned-and-shared": 2
+  },
+  "candidates": [
+    {
+      "path": "research/evidence-reviews/2026-learning-cycle-acceleration.md",
+      "line": 43,
+      "key": "doi:10.1186/s13012-025-01482-z",
+      "assigned": [
+        "E308"
+      ],
+      "identities": [
+        "E128",
+        "E308"
+      ],
+      "noteMentions": [],
+      "state": "assigned-and-shared"
+    },
+    {
+      "path": "research/evidence-reviews/2026-learning-healthcare.md",
+      "line": 56,
+      "key": "doi:10.1186/s13012-025-01482-z",
+      "assigned": [
+        "E128"
+      ],
+      "identities": [
+        "E128",
+        "E308"
+      ],
+      "noteMentions": [],
+      "state": "assigned-and-shared"
+    }
+  ],
+  "scientificSupportAssessed": false
+}
