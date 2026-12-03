@@ -24,3 +24,7 @@ Use qualified methods for uncertainty estimation, including appropriate clusteri
 ## Interpretation
 
 An increase in reported disease may reflect improved detection, changed underlying incidence or both. A reduction in recorded events may reflect better health, reduced access to observation or a combination. Report these alternatives. A favorable forecast score does not answer the counterfactual outcome question. A precise descriptive estimate is not necessarily a causal effect. No empirical AI intervention effect is asserted.
+
+## Whole-cohort prevention companion
+
+The [prevention participation evidence pilot](../../research/evidence-pilots/prevention-participation/README.md) distinguishes offer strategies from self-selected uptake, and missing-outcome conventions from verified outcomes. Its proposed protocol retains nonparticipants and inaccessible routes, measures choice and independent clinical outcomes, and compares actual resource availability. No causal effect of engagement or population-level benefit is inferred.
