@@ -42,3 +42,7 @@ The above table is a historical snapshot. A subsequent official HTML recheck est
 ## Swedish queue completion — 3 December 2026
 
 The seven remaining Swedish local footnotes were reconciled into six official source identities E479–E484; the two NPÖ locators lead to the same service description. The original 39-key queue has now had 16 keys resolved; 23 remain (ten England/US, thirteen international field-pilot). Source identity is not independent legal review or actual local service readiness. The current source-check document records the links. The original table remains a historical snapshot.
+
+## Selected identity queue completed — 3 December 2026
+
+The remaining 23 international local footnote keys were reconciled to E485–E507, following official HTML or official indexed identity checks. Five pages were indexed-only on this pass (three NHS England pages, the Singapore statute version, and the Indian ministry service listing); no complete text review is claimed for them. The original 39-key provisional queue is now fully linked: nine earlier keys, seven Swedish keys, and 23 international keys. In a new lexical recheck of all four selected source-check documents, all 54 footnote definitions link to existing canonical identifiers, with no missing, unused or duplicate definitions. This is source-identity reconciliation, not repository-wide citation completeness, independent claim appraisal, a legal review or publication readiness. The original inventory above remains a historical snapshot.
