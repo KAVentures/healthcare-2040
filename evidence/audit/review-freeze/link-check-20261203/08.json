@@ -1,0 +1,75 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "research/working-papers/032-therapeutic-translation.md",
+      "blob": "ade0f7be2baf4d95d4522f23c8af577c6345eec7",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/034-healthy-lifespan.md",
+      "blob": "d75bd8a6f421027766c145cc90782c903e160758",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/035-diagnostic-information.md",
+      "blob": "072c61b0a1e43d83ed928a7822cf883c23810c47",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/036-physical-care-capacity.md",
+      "blob": "f1ff207daf9c5c31a2aa7e02fbf9134acdddc841",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/037-temporal-alert-response.md",
+      "blob": "b5c009c84513c9f5419763dfbefed3820e825cd2",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/038-public-health-observation-planning.md",
+      "blob": "3ebb77bcf0f564444573ebfbe51fd5e27d5a6459",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/039-public-health-representativeness.md",
+      "blob": "2bba83a6a3dfc44a4086d26d28cef12af3bea400",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/040-transition-financing.md",
+      "blob": "4dc44cb8f9a13ad9563818ecc8e970f925bb34a8",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/041-national-rollout-sequencing.md",
+      "blob": "d5a824985812e699daef5078f1e2b998a8bb0158",
+      "state": "retrieved"
+    },
+    {
+      "path": "systems/COMPARATIVE_IMPLEMENTATION_2040.md",
+      "blob": "9ddc94560d0ccd6ec74977b1d432b3f486bb6067",
+      "state": "retrieved"
+    },
+    {
+      "path": "systems/COMPARATIVE_PILOT_MATRIX.md",
+      "blob": "ce6d12ba3aecbf4e3d022941416506993116f6c9",
+      "state": "retrieved"
+    },
+    {
+      "path": "systems/NATIONAL_DECISION_CARDS.md",
+      "blob": "67ddd406fab9fb87b24290b534944216ef3a8fd9",
+      "state": "retrieved"
+    },
+    {
+      "path": "systems/README.md",
+      "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+      "state": "retrieved"
+    },
+    {
+      "path": "systems/sweden/IMPLEMENTATION_2040.md",
+      "blob": "613d51e3ecf1792b96029394e44adc04c45e3cff",
+      "state": "retrieved"
+    }
+  ]
+}
