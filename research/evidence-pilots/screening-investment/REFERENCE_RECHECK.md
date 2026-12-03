@@ -21,3 +21,9 @@ Inspected: [closed-loop evidence](../../../implementation/deployment/closed-loop
 [^e464]: Chima S et al. https://doi.org/10.3399/BJGP.2024.0491 ; https://pubmed.ncbi.nlm.nih.gov/39567181/ [E464](../../../evidence/SOURCES.md#e464).
 
 The four registered primary sources are the references underlying the identity check above. [^e456][^e457][^e463][^e464] Remaining provisional reference queue and independent appraisal are separate work.
+
+## Swedish source and MASAI correction follow-up
+
+All seven remaining Swedish source-check footnotes were matched to six official source identities E479–E484 (the two NPÖ locators display the same service page). The consolidated HSL indexed text also confirms the chapter 12 provision attributed to amendment 2026:1124; committee proposal timing is not a substitute for enacted commencement. The previously associated MASAI correction DOI 10.1016/j.landig.2025.02.005 is unrelated (PubMed PMID 40015760), so that association was withdrawn in E468 and the earlier search log. Actual MASAI correction status remains unverified. [^correction-check]
+
+[^correction-check]: PubMed. Accelerating action for gender equality in health. https://pubmed.ncbi.nlm.nih.gov/40015760/ . Identity check, not an included study.
