@@ -1,0 +1,1237 @@
+{
+  "base": "160d13e5b8c25da2e129684f53441bcabacce1bd",
+  "package": {
+    "id": "C",
+    "title": "Economics, workforce and operations",
+    "owners": "Health economists, operations researchers, service managers and workforce representatives",
+    "deliverable": "Distinguish time, capacity, cash and outcomes; assess costs, confounding, review overlap, denominator and price year, real staffing and receiving resources. Independently run and inspect associated mathematical and simulation work."
+  },
+  "claims": [
+    {
+      "id": "C003",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A multisite longitudinal cohort study found associations between AI scribe adoption, lower documentation/EHR time and a modest increase in visits.",
+      "design": "observational",
+      "setting": "Five academic medical centers",
+      "comparator": "Adoption-related comparison",
+      "outcome": "EHR time, documentation time and visit quantity",
+      "locator": "Abstract, findings",
+      "limitations": "Confounding, local implementation and downstream capacity; no causal system-wide guarantee.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E003",
+          "record": "Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253  \nDesign: multisite longitudinal cohort; association, not causal guarantee. Relevant to task versus system productivity."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C005",
+      "package": "C",
+      "priority": "standard",
+      "wording": "In a five-center observational analysis of 8,581 ambulatory clinicians, AI scribe adoption was associated with 16.0 fewer minutes of documentation per eight scheduled patient hours (95% CI 13.7–18.3) and 0.49 additional weekly visits (95% CI 0.17–0.81).",
+      "design": "observational",
+      "setting": "US ambulatory academic care",
+      "comparator": "Adoption-related difference-in-differences comparison",
+      "outcome": "Documentation time, weekly visits",
+      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E003",
+          "record": "Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253  \nDesign: multisite longitudinal cohort; association, not causal guarantee. Relevant to task versus system productivity."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C010",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2024 umbrella review of ED patient flow included 39 research syntheses, identified heterogeneous interventions, and noted a relative concentration of studies within the ED rather than pre- and post-ED pathways.",
+      "design": "umbrella review",
+      "setting": "International emergency care literature",
+      "comparator": "Varied interventions",
+      "outcome": "Patient flow and quadruple aim",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "limitations": "Mixed designs and outcomes; overlap and formal appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E016",
+          "record": "Patient flow in emergency departments: a comprehensive umbrella review of solutions and challenges across the health system. https://pubmed.ncbi.nlm.nih.gov/38443894/ ; https://doi.org/10.1186/s12913-024-10725-6"
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C011",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 systematic review of boarding included 21 US-based studies and identified associations between prolonged boarding and worse patient and staff outcomes.",
+      "design": "systematic review",
+      "setting": "US emergency care 2014–2024",
+      "comparator": "Varying boarding exposure",
+      "outcome": "Patient and staff safety",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "limitations": "Associations, heterogeneous populations and definitions; causal effects uncertain.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E034",
+          "record": "Patient and staff safety implications of emergency department boarding: a systematic review (2026). https://pubmed.ncbi.nlm.nih.gov/42130677/  \nPrimary abstract checked; 21 US-based studies, literature 2014–2024. Associations; heterogeneous definitions and confounding."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C012",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A stepped-wedge randomized trial of 66 ambulatory practitioners reported a 0.44-point decrease in work exhaustion/interpersonal disengagement (95% CI 0.25–0.62 decrease) and 0.36 fewer hours per day spent on notes (95% CI 0.17–0.55 fewer hours) with ambient AI.",
+      "design": "randomized stepped-wedge trial",
+      "setting": "Ambulatory clinics in two US states",
+      "comparator": "Usual documentation",
+      "outcome": "Work exhaustion, note time",
+      "locator": "Primary abstract; see targeted reviews 02–03",
+      "limitations": "Not all wellbeing outcomes improved; work-outside-work result sensitive to extreme observations; not throughput or clinical outcome evidence.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E037",
+          "record": "Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/  \nPrimary abstract checked; 66 practitioners, stepped-wedge design, task/workforce outcomes."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C033",
+      "package": "C",
+      "priority": "standard",
+      "wording": "OECD's 2025 public-source health spending base projection reaches 8.4% of GDP in 2045, 1.5 percentage points higher; the model assumes up to 10% relative health-sector productivity improvement by 2045.",
+      "design": "official projection",
+      "setting": "OECD country averages",
+      "comparator": "Scenario assumptions",
+      "outcome": "Public-source spending share",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "limitations": "Projection, not observed expenditure or causal AI effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E118",
+          "record": "OECD, Health at a Glance 2025: Health spending projections. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html\n\nOpened chapter, definition and comparability and figure discussion. Public-source spending projection, not total expenditure or an AI forecast."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T19"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C034",
+      "package": "C",
+      "priority": "standard",
+      "wording": "OECD's 2024 fiscal sustainability report projected public-source health spending at 8.6% of GDP in 2040 in its base scenario (Table 3.2).",
+      "design": "official projection",
+      "setting": "OECD average",
+      "comparator": "Model alternatives",
+      "outcome": "Public-source spending share",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "limitations": "Different baseline, horizon and assumptions from E118; not total health spending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E119",
+          "record": "OECD, Fiscal Sustainability of Health Systems (2024): Long-term projections. https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html\n\nOpened chapter, Table 3.2 and projection discussion. Older baseline to 2040; not interchangeable with 2025 projections to 2045."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T19"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C035",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The 2026 OECD/European Commission executive summary reports EU health expenditure at 10.2% of GDP in 2024.",
+      "design": "official statistics",
+      "setting": "European Union",
+      "comparator": "Not applicable",
+      "outcome": "Total health expenditure",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "limitations": "Aggregate, not a country estimate or public-source expenditure projection.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E120",
+          "record": "OECD/European Commission, Health at a Glance: Europe 2026, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html\n\nOpened official summary, workforce and expenditure sections. Complements E046; shortage is a needs-based estimate, not a vacancy count."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T19"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C036",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The 2026 OECD/European Commission report estimates a shortage of nearly 1.2 million doctors, nurses and midwives in the EU in 2024.",
+      "design": "official estimate",
+      "setting": "European Union",
+      "comparator": "Not applicable",
+      "outcome": "Estimated workforce shortage",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "limitations": "Method-dependent, not a vacancy count or an estimate of AI replacement.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E120",
+          "record": "OECD/European Commission, Health at a Glance: Europe 2026, executive summary. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html\n\nOpened official summary, workforce and expenditure sections. Complements E046; shortage is a needs-based estimate, not a vacancy count."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T19"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C037",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2016 direct observation study of 57 US ambulatory physicians and 430 hours reported 27.0% office-day time in direct clinical face time and 49.2% in EHR/desk work.",
+      "design": "observational time-and-motion study",
+      "setting": "Four US ambulatory specialties",
+      "comparator": "Descriptive",
+      "outcome": "Observed time allocation",
+      "locator": "Official chapter/summary or opened primary abstract; review 07",
+      "limitations": "Self-selected practices, old data; desk work is not necessarily unnecessary or automatable.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E123",
+          "record": "Sinsky et al., Allocation of Physician Time in Ambulatory Practice: A Time and Motion Study in 4 Specialties (2016). https://doi.org/10.7326/M16-0961\n\nOpened primary PubMed abstract (PMID 27595430). 57 physicians, 430 observed hours; self-selected practices, descriptive, not a present-day global workload estimate."
+        }
+      ],
+      "recommendations": [
+        "R002",
+        "R011"
+      ],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C039",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 systematic synthesis of learning health system guidance identified six infrastructure pillars and ten improvement steps across knowledge-to-practice, practice-to-data and data-to-knowledge phases.",
+      "design": "systematic review of guidance",
+      "setting": "Implementation-focused learning health systems",
+      "comparator": "Not applicable",
+      "outcome": "Consolidated guidance",
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "limitations": "Same study represented by two source records; not a causal effect estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E128",
+          "record": "Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026). https://doi.org/10.1186/s13012-025-01482-z\n\nIndexed systematic review. Full methods and framework extraction pending."
+        },
+        {
+          "id": "E140",
+          "record": "Lane et al., Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement (2026), PubMed record. https://pubmed.ncbi.nlm.nih.gov/41514451/\n\nPrimary abstract opened. This is the same study as E128, not independent evidence; cite E128 as canonical study ID."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T10"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C040",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A digital health transformation review published online October 6, 2026 included 46 reports; the primary empirical synthesis reported sparse evidence on population health, cost, safety and equity.",
+      "design": "systematic review",
+      "setting": "Global digital health literature",
+      "comparator": "Not applicable",
+      "outcome": "Evidence distribution and implementation conditions",
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "limitations": "Heterogeneous qualitative/observational evidence; issue date January 2027; no pooled causal estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E135",
+          "record": "Alhazmi, From digital adoption to health-system transformation: A systematic review of outcomes, implementation barriers, and conditions for scale across global health systems. https://doi.org/10.1016/j.ijmedinf.2026.106756\n\nOnline October 6, 2026; January 2027 issue. Opened primary abstract; qualitative synthesis, not a pooled causal estimate."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T10"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C041",
+      "package": "C",
+      "priority": "standard",
+      "wording": "NHMRC living evidence guidance recommends a prioritized, iterative surveillance and update approach, with search frequency depending on topic priority, activity and resources.",
+      "design": "official methods guidance",
+      "setting": "Guideline development",
+      "comparator": "Not applicable",
+      "outcome": "Methodological guidance",
+      "locator": "Opened primary abstract or official methods guidance; review 08",
+      "limitations": "Not clinical efficacy evidence or a universal mandatory schedule.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E134",
+          "record": "Australian NHMRC, Living evidence and guidelines. https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines\n\nOpened methods guidance, including prioritization, surveillance and predeclared update thresholds."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T10"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C042",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The task-based framework of Acemoglu and Restrepo distinguishes automation of tasks from creation of new tasks and other effects on labor demand.",
+      "design": "economic theory",
+      "setting": "General economic theory",
+      "comparator": "Not applicable",
+      "outcome": "Mechanisms of task allocation",
+      "locator": "Indexed publisher/primary record; review 09",
+      "limitations": "No clinical or physician employment estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E141",
+          "record": "Acemoglu and Restrepo, Automation and New Tasks: How Technology Displaces and Reinstates Labor (2019). https://doi.org/10.1257/jep.33.2.3\n\nTask-based economic framework. Indexed publisher and NBER records; no healthcare-specific effect size inferred."
+        },
+        {
+          "id": "E142",
+          "record": "Acemoglu, Kong and Restrepo, Tasks at Work: Comparative Advantage, Technology and Labor Demand (2024). https://www.nber.org/papers/w32872\n\nNBER working paper; task allocation and substitution. Indexed record; separate theory from clinical evidence and note disclosed industry advisory relationship."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C043",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A systematic review of Theory of Constraints applications in healthcare predates contemporary generative AI.",
+      "design": "systematic review",
+      "setting": "Healthcare operations literature",
+      "comparator": "Varied interventions",
+      "outcome": "Constraint-based improvement",
+      "locator": "Indexed publisher/primary record; review 09",
+      "limitations": "No quantitative causal synthesis extracted; full appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E143",
+          "record": "Outcomes of managing healthcare services using the Theory of Constraints: A systematic review (2020). https://doi.org/10.1080/20476965.2020.1813056\n\nIndexed primary article; describes healthcare bottleneck interventions. Full design and bias appraisal pending; do not infer general causal magnitude."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C044",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2025 study of 5,172 customer-support agents reported a 15% average increase in issues resolved per hour with access to generative AI assistance.",
+      "design": "field study",
+      "setting": "Customer support",
+      "comparator": "No AI assistance under staggered introduction",
+      "outcome": "Issues resolved per hour",
+      "locator": "Indexed publisher/primary record; review 09",
+      "limitations": "Nonclinical setting; heterogeneous effects; cannot transport numerical estimate to patient care.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E150",
+          "record": "Brynjolfsson, Li and Raymond, Generative AI at Work (2025). https://doi.org/10.1093/qje/qjae044\n\nIndexed publisher abstract; 5,172 customer-support workers, reported 15% increase in issues resolved per hour. Nonclinical, setting-specific estimate."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T19"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C045",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A scoping review identifies methods incorporating implementation considerations into health economic evaluation, including value-of-information and value-of-implementation approaches.",
+      "design": "scoping review",
+      "setting": "Health technology evaluation literature",
+      "comparator": "Not applicable",
+      "outcome": "Methods",
+      "locator": "Indexed publisher/primary record; review 09",
+      "limitations": "No empirical estimate of AI value or appropriate delay.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E147",
+          "record": "What methods are currently available for incorporating implementation considerations within the economic evaluation of health technologies? A scoping review (2024). https://doi.org/10.1186/s12961-024-01220-9\n\nIndexed primary article; identifies value of information and implementation-adjusted economic methods. Full extraction pending."
+        }
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C052",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A UK NHS pre/post time-series evaluation of a hospital command centre found no consistent significant measurable improvement across its patient-flow and data-quality indicators.",
+      "design": "observational time-series study",
+      "setting": "One NHS hospital programme",
+      "comparator": "Preimplementation periods",
+      "outcome": "Flow and data quality",
+      "locator": "Official summary or indexed primary record; review 11",
+      "limitations": "Limited indicators, secular changes and one setting; no universal causal conclusion.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E173",
+          "record": "The impact of hospital command centre on patient flow and data quality: findings from the UK National Health Service (2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/\n\nIndexed article text describes time-series pre/post study and no consistent significant improvement across measured outcomes. Full appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T03"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C053",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The 2024 Cochrane admission avoidance hospital-at-home review reported six-month mortality RR 0.88 (95% CI 0.68–1.13; five trials, 1502 participants) for selected older populations.",
+      "design": "systematic review",
+      "setting": "Selected older patients",
+      "comparator": "Inpatient care",
+      "outcome": "Six-month mortality",
+      "locator": "Official summary or indexed primary record; review 11",
+      "limitations": "Original review moderate certainty; not proof of equivalence or AI benefit.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E177",
+          "record": "Cochrane. Admission avoidance hospital at home (2024). https://www.cochrane.org/evidence/CD007491_hospital-home-services-avoid-admission-hospital\n\nOfficial review summary, older selected patients; outcome-specific certainty and intervals available. This is not a test of generative AI."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T06"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C054",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2025 systematic review reported associations between higher personal GP continuity and lower mortality, admission and ED use.",
+      "design": "systematic review",
+      "setting": "Primary care populations",
+      "comparator": "Higher versus lower personal continuity",
+      "outcome": "Mortality and utilization",
+      "locator": "Official summary or indexed primary record; review 11",
+      "limitations": "Observational associations; residual confounding possible.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E178",
+          "record": "Personal GP continuity improves healthcare outcomes in primary care populations: a systematic review (2025). https://pubmed.ncbi.nlm.nih.gov/40355250/\n\nIndexed primary abstract; synthesis of associations with mortality, admission and ED use. Residual confounding and definition variation require appraisal."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T06"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C055",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 randomized crossover educational pilot reported higher immediate self-directed learning rubric performance with curriculum-aligned AI but no significant delayed retention difference in its primary analysis.",
+      "design": "randomized crossover pilot",
+      "setting": "Preclinical pathology learners",
+      "comparator": "Traditional preparation",
+      "outcome": "Learning rubric and retention",
+      "locator": "Official summary or indexed primary record; review 11",
+      "limitations": "Immediate educational performance is not clinical competence; full appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E183",
+          "record": "Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study (2026). https://mededu.jmir.org/2026/1/e102908/\n\nIndexed primary results; improved immediate rubric scores, no significant delayed retention difference in primary analysis. Pilot, not clinical competence evidence."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T06"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C056",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A 2026 simulated trauma education pilot found no improvement in performance from unstructured LLM use and raised possible group-reasoning disruption.",
+      "design": "randomized pilot",
+      "setting": "Medical student simulation",
+      "comparator": "No LLM assistance",
+      "outcome": "Simulated performance",
+      "locator": "Official summary or indexed primary record; review 11",
+      "limitations": "Small pilot and particular instructional design; no general effect inference.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E184",
+          "record": "Integrating Large Language Models Into Trauma Education for Medical Students: Randomized Controlled Pilot Trial (2026). https://pubmed.ncbi.nlm.nih.gov/41843765/\n\nIndexed primary abstract; unstructured LLM use did not improve simulated performance and may have disrupted group reasoning."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T06"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C070",
+      "package": "C",
+      "priority": "standard",
+      "wording": "Statistics Sweden reported 2024 current health expenditure of SEK 719 billion, 11.2% of GDP; general government financed 86% and households 13%.",
+      "design": "official national accounts",
+      "setting": "Sweden, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Current health expenditure and financing",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "limitations": "Rounded financing shares, nominal expenditure; not a regional budget or estimate of AI-addressable expenditure.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E216",
+          "record": "Statistics Sweden. System of Health Accounts 2024, statistical release 31 March 2026. https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/national-accounts/system-of-health-accounts-sha/pong/statistical-news/system-of-health-accounts-2024/\n\nOpened official release; current health expenditure, financing and function shares. This is not a regional provider budget."
+        }
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C071",
+      "package": "C",
+      "priority": "standard",
+      "wording": "SCB's corrected regional accounts table reports SEK 348,711 million in 2024 regional healthcare net costs excluding medicines under the pharmaceutical benefits scheme, of which SEK 64,689 million was primary care.",
+      "design": "official regional accounts",
+      "setting": "Swedish regions, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Net cost by activity",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "limitations": "Current prices, net costs and exclusion specified; do not add to or directly equate with SHA total.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E217",
+          "record": "Statistics Sweden. Costs by activity for regions, 2020–2024, corrected 28 April 2026. https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/rakenskapssammandrag-for-kommuner-och-regioner/pong/tabell-och-diagram/kommun--och-regionsektorn-2024/kostnader-per-verksamhetsomrade-for-regioner-20202024-korrigerad-2026-04-28/\n\nOpened official table and notes; net costs excluding medicines under the pharmaceutical benefits scheme, nominal SEK million. Corrected publication, not SHA totals."
+        }
+      ],
+      "recommendations": [
+        "R006"
+      ],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C074",
+      "package": "C",
+      "priority": "standard",
+      "wording": "SKR reported that in May 2026, 73% of patients waiting for an operation or other intervention had waited less than the 90-day guarantee limit, versus 68% one year earlier.",
+      "design": "official association descriptive statistics",
+      "setting": "Swedish waiting-list snapshot",
+      "comparator": "May 2025",
+      "outcome": "Waiting-list status",
+      "locator": "Official source, opened or indexed as documented; 2026-11-30",
+      "limitations": "Stock of waiting patients, not completed-episode wait probability; definition and reporting completeness require review.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E220",
+          "record": "SKR. Svensk vård har goda resultat – och stora skillnader (November 2026). https://skr.se/pressrum/aktuellt/nyhetsarkiv/svenskvardhargodaresultatochstoraskillnader.12411.html\n\nOpened official association summary; May waiting-list snapshot, not individual probability of treatment within guarantee."
+        },
+        {
+          "id": "E221",
+          "record": "SKR. Aktuellt vårdgarantiläge. https://extra.skr.se/vantetiderivarden/vantetidsstatistik/aktuelltvardgarantilage.46227.html\n\nIndexed official definitions, reporting schedules and waiting contacts. Extract underlying dated data before regional comparisons."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C077",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD/European Commission 2026 executive summary reports a 25% increase in doctor numbers over 2014–2024 and an estimated shortage of nearly 1.2 million doctors, nurses and midwives in the EU in 2024.",
+      "design": "official descriptive synthesis",
+      "setting": "EU workforce, 2014–2024",
+      "comparator": "Descriptive change",
+      "outcome": "Workforce supply and estimated shortage",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "limitations": "Shortage is a modeled estimate; not a count of vacant posts or an estimate of automatable work.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E225",
+          "record": "OECD/European Commission. Health at a Glance: Europe 2026, executive summary, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/executive-summary_18f5f64d.html\n\nOpened official HTML summary; same report as E012/E206, not independent evidence. Workforce shortage is an estimate, not observed vacant posts. Locator already appears in the register; same underlying source."
+        }
+      ],
+      "recommendations": [
+        "R011"
+      ],
+      "themeIds": [
+        "T09"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C078",
+      "package": "C",
+      "priority": "standard",
+      "wording": "WHO's WISN method uses activity time standards applied to healthcare workload components to assess staffing needs.",
+      "design": "official methodological guidance",
+      "setting": "Health workforce planning",
+      "comparator": "Not applicable",
+      "outcome": "Method",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "limitations": "Full manual not extracted; the project's synthetic model is not a WISN implementation.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E226",
+          "record": "WHO. Workload Indicators of Staffing Need (WISN): user's manual, revised edition. https://www.who.int/publications/i/item/9789240070066\n\nOpened official publication overview; activity time standards and workload planning. Full manual not examined."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T06",
+        "T09"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C079",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD 2024 long-term fiscal chapter projects public-source health expenditure reaching 8.6% of GDP in 2040 under its base policy scenario.",
+      "design": "official model-based projection",
+      "setting": "OECD country average, conditional projection",
+      "comparator": "2018 baseline",
+      "outcome": "Public-source expenditure share of GDP",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "limitations": "Source chapter's assumptions and aggregation matter; not total health spending, a realized outcome or an AI forecast.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E229",
+          "record": "OECD. Fiscal Sustainability of Health Systems: How to Finance More Resilient Health Systems When Money Is Tight? (2024). https://doi.org/10.1787/880f3195-en\n\nIndexed official report summary; conditional macroeconomic projections through 2040. Not an AI effect estimate."
+        },
+        {
+          "id": "E230",
+          "record": "OECD. Long-term projections: Different paths to fiscal sustainability of health systems (2024). https://www.oecd.org/en/publications/fiscal-sustainability-of-health-systems_880f3195-en/full-report/component-6.html\n\nIndexed official chapter; same report as E229, distinct public-source spending scenario. Do not mix with total expenditure. Locator already appears in the register; same underlying source."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T09"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C080",
+      "package": "C",
+      "priority": "standard",
+      "wording": "ISPOR-SMDM modeling guidance distinguishes parameter uncertainty, stochastic uncertainty, heterogeneity and structural uncertainty.",
+      "design": "expert task force report",
+      "setting": "Health decision modeling",
+      "comparator": "Not applicable",
+      "outcome": "Methodological guidance",
+      "locator": "Official HTML summary or indexed primary record; review 16",
+      "limitations": "No endorsement or validation of the project's models.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E228",
+          "record": "Briggs et al. Model parameter estimation and uncertainty analysis: ISPOR-SMDM Modeling Good Research Practices Task Force-6 (2012). https://www.ispor.org/heor-resources/good-practices/article/model-parameter-estimation-and-uncertainty-analysis\n\nOpened official article abstract. Distinguishes parameter, stochastic, heterogeneity and structural uncertainty."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T09"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C098",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A 2026 systematic review found 98 unique medical-AI economic evaluations across 91 included records; 36% clearly favored AI economically, rising to 44% among 51 evaluations classified as high quality.",
+      "design": "systematic review",
+      "setting": "Included economic evaluations across varied settings",
+      "comparator": "Study-specific alternatives",
+      "outcome": "Review-classified economic preference",
+      "locator": "Opened PubMed abstract PMID 42501469",
+      "limitations": "Opened abstract; classification and case mix matter; no pooled savings or prediction for a new tool. 30 November 2026 PubMed abstract recheck confirms the 91-record/98-evaluation distinction and percentages. Authors used JBI dominance ranking and assessed quality using JBI and CHEERS-AI. This does not establish a pooled causal or budget impact estimate.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E265",
+          "record": "Schmidt J et al. A systematic review of economic evidence of artificial intelligence in healthcare. Health Policy 2026;172:105715. https://doi.org/10.1016/j.healthpol.2026.105715\n\nOpened PubMed abstract PMID 42501469. 91 records, 98 unique evaluations. Review-defined economic preference, not probability of savings for a new intervention."
+        }
+      ],
+      "recommendations": [
+        "R012"
+      ],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C099",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A 2026 review of 117 medical-AI economic evaluations reported implementation costs in 28% and operational costs in 57% of included studies.",
+      "design": "systematic review",
+      "setting": "Economic evaluations searched through April 2025",
+      "comparator": "Not applicable",
+      "outcome": "Completeness of cost reporting",
+      "locator": "Indexed primary or official record; review 19",
+      "limitations": "Indexed primary record; no estimate of the size or direction of individual omitted costs; overlapping reviews likely. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E266",
+          "record": "Technological Maturity and Cost-Effectiveness of Medical Artificial Intelligence: A Systematic Review of Health Economic Evaluations. Value in Health (2026). https://doi.org/10.1016/j.jval.2026.01.014\n\nIndexed publisher and ISPOR abstract. 117 studies through April 2025; implementation and operational cost reporting incomplete. Full study-level appraisal pending."
+        }
+      ],
+      "recommendations": [
+        "R009",
+        "R012"
+      ],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C100",
+      "package": "C",
+      "priority": "standard",
+      "wording": "CHEERS-AI extends economic evaluation reporting guidance for interventions using AI.",
+      "design": "methods guidance",
+      "setting": "Health economic evaluation reporting",
+      "comparator": "CHEERS framework",
+      "outcome": "Reporting standards",
+      "locator": "Indexed primary or official record; review 19",
+      "limitations": "Not an economic-effect estimate or methodological certification.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E268",
+          "record": "Consolidated Health Economic Evaluation Reporting Standards for Interventions That Use Artificial Intelligence (CHEERS-AI), 2024. https://doi.org/10.1016/j.jval.2024.05.006\n\nIndexed publisher and EQUATOR records; established reporting guideline, not evidence that an intervention is cost-effective."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C101",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The Stanford 2025 AI Index reports that the price of inference at a GPT-3.5-equivalent MMLU score fell from $20 to $0.07 per million tokens between November 2022 and October 2024.",
+      "design": "descriptive benchmark-price analysis",
+      "setting": "Historical general-language benchmark price comparison",
+      "comparator": "Different systems at comparable MMLU score",
+      "outcome": "Price per million tokens",
+      "locator": "Indexed primary or official record; review 19",
+      "limitations": "Not equal clinical performance, equivalent agent task cost, total service cost, or future price trend.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E269",
+          "record": "Stanford HAI. The 2025 AI Index Report: Research and Development. https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development\n\nIndexed official HTML chapter. Fixed general MMLU performance price comparison, not clinical capability, total deployment cost or projected rate of decline."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C102",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The Oregon randomized insurance expansion study reported increased service use, reduced financial strain and lower depression rates but no significant improvement in its measured physical health outcomes over two years.",
+      "design": "randomized insurance experiment",
+      "setting": "Low-income uninsured adults in Oregon, historical lottery",
+      "comparator": "Control",
+      "outcome": "Use, financial and health outcomes",
+      "locator": "Indexed primary or official record; review 19",
+      "limitations": "Not an AI study; no general inference about contemporary access expansions or long-term effects.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E270",
+          "record": "Baicker K et al. The Oregon Experiment — Effects of Medicaid on Clinical Outcomes. NEJM 2013. https://doi.org/10.1056/NEJMsa1212321\n\nIndexed primary article and PubMed 23635051. Historical randomized insurance expansion, not AI; population and follow-up matter."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C103",
+      "package": "C",
+      "priority": "standard",
+      "wording": "WHO strategic purchasing guidance links purchasing decisions to population health needs and provider performance.",
+      "design": "official methods guidance",
+      "setting": "Health financing systems",
+      "comparator": "Not applicable",
+      "outcome": "Purchasing framework",
+      "locator": "Indexed primary or official record; review 19",
+      "limitations": "Policy and institutional context determine applicability; not evidence for a specific AI payment model.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E272",
+          "record": "WHO. Purchasing health services for universal health coverage: how to make it more strategic? (2019). https://www.who.int/publications/i/item/WHO-UCH-HGF-PolicyBrief-19.6\n\nIndexed official policy brief. Established strategic purchasing prior art."
+        },
+        {
+          "id": "E273",
+          "record": "European Observatory on Health Systems and Policies. Payment mechanisms. https://eurohealthobservatory.who.int/themes/health-system-functions/financing-and-payment/payment-mechanisms\n\nIndexed official overview. Mixed payment methods and differing incentives; not a universal payment recommendation."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T08"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C125",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD 2025 base scenario projects average real annual per-capita public health expenditure growth of 2.6% over 2024–2045, versus 2.3% in its cost-control scenario and 2.7% in its cost-pressure scenario.",
+      "design": "official conditional projection",
+      "setting": "OECD, public-source current expenditure",
+      "comparator": "Published policy scenarios or baseline",
+      "outcome": "Conditional projections",
+      "locator": "Official HTML opened 2026-11-30; projection assumptions as specified",
+      "limitations": "The OECD model includes productivity, income, demographics and technology; these are not measured AI effects or a forecast for any single country.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E118",
+          "record": "OECD, Health at a Glance 2025: Health spending projections. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/health-spending-projections_d3702f1a.html\n\nOpened chapter, definition and comparability and figure discussion. Public-source spending projection, not total expenditure or an AI forecast."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C126",
+      "package": "C",
+      "priority": "standard",
+      "wording": "Socialstyrelsen's June 2026 announcement describes Swedish primary-care staffing needs in 2040 of roughly 9,500–10,900 district nurses, 5,000–6,900 occupational therapists, 7,900–8,700 physiotherapists and 3,600–3,800 psychologists, with a separate mental-health staffing scenario of up to about 4,800 psychologists.",
+      "design": "official conditional projection",
+      "setting": "Sweden, primary care",
+      "comparator": "Published policy scenarios or baseline",
+      "outcome": "Conditional staffing projections",
+      "locator": "Official HTML opened 2026-11-30; projection assumptions as specified",
+      "limitations": "Persons, not necessarily FTE; based on 2023 staffing and organization, explicitly excluding unmeasurable future changes in technology, work methods and responsibilities. Full report appraisal pending.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E219",
+          "record": "Socialstyrelsen. Prognosbaserade riktvärden för bemanning i primärvården 2040. https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/\n\nOpened official announcement referencing report 2026-5-10277, 29 May 2026. Describes projections under current work patterns; report extraction pending, no AI adjustment asserted."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C127",
+      "package": "C",
+      "priority": "standard",
+      "wording": "The OECD/European Commission November 2026 chapter reproduces the 2024 Ageing Report baseline projection of EU public long-term-care expenditure increasing from 1.7% of GDP in 2022 to 2.6% in 2070.",
+      "design": "official conditional projection",
+      "setting": "GDP-weighted EU aggregate",
+      "comparator": "Published policy scenarios or baseline",
+      "outcome": "Conditional public LTC expenditure projection",
+      "locator": "Official HTML opened 2026-11-30; projection assumptions as specified",
+      "limitations": "Long-term care includes medical and social components under this definition; not the System of Health Accounts total or an AI forecast. Coverage changes could alter the projection.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E301",
+          "record": "OECD/European Commission. Public expenditure projections for health and long-term care. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/public-expenditure-projections-for-health-and-long-term-care_1867f208.html\n\nOfficial HTML chapter, including definitions and Figure 8.16 discussion, opened. Reproduces the 2024 Ageing Report baseline, not an independent projection. Healthcare and LTC boundaries differ from SHA; EU averages GDP-weighted. The executive summary and detailed chapter present different rounded public healthcare endpoint values (7.4% versus 7.3%); reconcile against the original data before quoting that endpoint. LTC figure agrees. E118 and E219 were also rechecked against official HTML; original Swedish report not opened."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T04"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C165",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A 2026 systematic review of hospital planning reforms reported increased travel distances with centralization and reduced length of stay (SMD -0.09, 95% CI -0.17 to -0.01).",
+      "design": "systematic review and meta-analysis",
+      "setting": "OECD hospital reforms",
+      "comparator": "Study-specific arrangements",
+      "outcome": "Travel and length of stay",
+      "locator": "Indexed primary abstract, full-text excerpt or official report section consulted 2026-11-30",
+      "limitations": "Different outcome populations and designs; does not establish universal centralization benefit.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E336",
+          "record": "Effects of hospital planning reforms on access, costs, efficiency, and quality of care in OECD countries: Systematic review and meta-analysis. https://pubmed.ncbi.nlm.nih.gov/42579955/\n\n2026 systematic review; indexed abstract reports increased travel distances with centralization and a length-of-stay SMD of -0.09 (95% CI -0.17 to -0.01). Heterogeneity, causal design and endpoint definitions require appraisal. Indexed excerpts consulted; independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T12"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C169",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A Singapore within-clinician observational time-motion study of 169 consultations reported an adjusted documentation-time difference of -0.8 minutes (95% CI -1.5 to -0.05) with an ambient scribe, and no significant total-cycle-time difference (-0.6 minutes, 95% CI -2.6 to 1.4).",
+      "design": "prospective observational QI",
+      "setting": "Nine outpatient clinicians in one Singapore center",
+      "comparator": "Sessions without scribe",
+      "outcome": "Documentation and total cycle time",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "limitations": "Publisher HTML Table 3; nonrandom allocation and small clinician sample; not proof of no total-cycle effect.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E341",
+          "record": "Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study. https://doi.org/10.2196/85580\n\nPublisher HTML opened, abstract and Table 3. Nine clinicians and 169 consultations; adjusted documentation difference -0.8 minutes (95% CI -1.5 to -0.05); total cycle difference -0.6 (95% CI -2.6 to 1.4). Observational QI, selection possible. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T13"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C170",
+      "package": "C",
+      "priority": "first-pass",
+      "wording": "A web-based randomized crossover coding trial in Sweden and Norway analyzed 15 participants and 300 notes; for longer notes, the reported median coding-time difference was 123 seconds (95% CI 81–164), whereas shorter-note time and accuracy differences were not statistically significant.",
+      "design": "randomized crossover trial",
+      "setting": "Scandinavian coding participants, selected texts",
+      "comparator": "Coding without tool",
+      "outcome": "Coding time and accuracy",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "limitations": "PMC HTML abstract and results; small selected sample, web task not full hospital workflow; no equivalence claim.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E342",
+          "record": "Artificial Intelligence to Improve Clinical Coding Practice in Scandinavia: Crossover Randomized Controlled Trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12244276/\n\nPMC HTML opened, abstract and results. 15 analyzed participants, 300 notes; longer texts median coding time difference 123 seconds, 95% CI 81–164; short texts and accuracy differences not significant. Web-based, small study. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T13"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C171",
+      "package": "C",
+      "priority": "standard",
+      "wording": "An inpatient ambient-scribe pre/post quality improvement evaluation reported daily note time of 41.9 versus 41.6 minutes (p=.77).",
+      "design": "pre/post QI",
+      "setting": "Participating acute care facilities",
+      "comparator": "Before implementation",
+      "outcome": "Daily time in notes",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "limitations": "Indexed abstract; uncontrolled comparison and no equivalence claim.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E343",
+          "record": "Ambient artificial intelligence scribe implementation in inpatient setting. https://pubmed.ncbi.nlm.nih.gov/42734144/\n\nIndexed primary abstract; inpatient pre/post QI, mean daily note time 41.9 versus 41.6 minutes, p=.77. Not a randomized comparison. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T13"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C172",
+      "package": "C",
+      "priority": "standard",
+      "wording": "A multicenter radiation oncology quality improvement study of 6,551 cases associated integrated prior-authorization workflow with lower denial rates and shorter authorization times.",
+      "design": "quality improvement study",
+      "setting": "Participating radiation oncology practice",
+      "comparator": "Before software implementation",
+      "outcome": "Denials and authorization time",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "limitations": "Indexed primary abstract and publisher excerpt; no isolated AI causal effect; clinical access and safety need separate evaluation.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E344",
+          "record": "Integrating Prior Authorization Into Clinical Workflows for Care Access and Practitioner Experience. https://pubmed.ncbi.nlm.nih.gov/41632136/\n\nIndexed primary abstract and publisher excerpt; 6,551 radiation oncology cases; integrated workflow associated with lower denials and authorization times. QI, not frontier AI trial. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T13"
+      ],
+      "independentReview": "pending"
+    },
+    {
+      "id": "C174",
+      "package": "C",
+      "priority": "standard",
+      "wording": "An open-label randomized crossover trial of two ambient scribe tools involving 160 outpatient clinicians reported no meaningful between-tool differences in after-hours documentation or patient-related burnout.",
+      "design": "randomized crossover trial",
+      "setting": "Outpatient clinicians at a tertiary center",
+      "comparator": "Alternative ambient scribe",
+      "outcome": "After-hours documentation and patient-related burnout",
+      "locator": "Primary HTML or indexed abstract, 2026-11-30; see limitations",
+      "limitations": "Indexed abstract; not a comparison with no AI; no equivalence claim.",
+      "registryStatus": "extracted",
+      "registryCertainty": "not assessed",
+      "wordingChanged": false,
+      "sourceRecordChanged": [],
+      "sources": [
+        {
+          "id": "E346",
+          "record": "Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout. https://pubmed.ncbi.nlm.nih.gov/41729180/\n\nIndexed primary abstract; open-label crossover of 160 outpatient clinicians; no meaningful differences between tools in after-hours documentation or patient-related burnout. Not a no-AI comparison. Independent appraisal pending."
+        }
+      ],
+      "recommendations": [],
+      "themeIds": [
+        "T13"
+      ],
+      "independentReview": "pending"
+    }
+  ],
+  "notice": "Unreviewed source records and proposed assignments; no proof of support or appointment."
+}
