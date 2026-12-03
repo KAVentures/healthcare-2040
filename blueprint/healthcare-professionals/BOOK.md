@@ -428,6 +428,14 @@ Practical proposal: document the exact context source, version, permissions, acc
 
 ## Reading specialty evidence without overstating it
 
+### The next stage of the pathway matters
+
+In a retrospective oncology chart evaluation, assisted abstraction improved the reported accuracy but did not demonstrate shorter review time. The abstract and main Results report different accuracy pairs, which require reconciliation. A chart-element score is not eligibility confirmation, consent or trial enrollment. [^hc-e244]
+
+In LINK-HF2, both groups wore sensors; only intervention clinicians received notifications. The trial did not establish superiority on its exploratory clinical outcomes, even though its post hoc alert-day analysis favored intervention. Some communicated notifications had no documented successful patient contact. [^hc-e241] The separate TIM-HF2 extension illustrates why the duration of a service and the observation period after it stops should not be combined indiscriminately. [^hc-e238]
+
+For local evaluation, separate generated information, independent review, appropriate action, actual completion and patient-important outcomes. Record the time and effort needed at each stage. The [comparative protocol](../../research/evidence-pilots/endpoint-transfer/PROTOCOL.md) is a research proposal, not a clinical guideline.
+
 The PRACTICE randomized noninferiority trial reported a −1.8 percentage-point adenoma-detection difference (95% CI −8.9 to 4.9) under a defined AI-assisted optical-diagnosis strategy and ten-point margin. This is not a general endorsement of automated optical diagnosis or evidence of long-term safety. (C032). [^hc-e112]
 
 The paired breast screening study reported reduced reading workload and greater cancer detection but also increased recall; recall noninferiority was not met. Ask whether the evaluation included the work created after an abnormal result and the outcomes that matter to patients. Time saved in reading need not be time saved across the pathway. (C057). [^hc-e186]
@@ -668,3 +676,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
 
 [^hc-e530]: Lion KC et al. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169:1117–1125. https://pubmed.ncbi.nlm.nih.gov/26501862/ [Source record E530](../../evidence/SOURCES.md#e530).
+
+[^hc-e244]: Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials: a randomized evaluation trial using retrospective electronic health records (2026). https://doi.org/10.1038/s41467-026-68873-8 ; https://pubmed.ncbi.nlm.nih.gov/41634037/ ; https://www.nature.com/articles/s41467-026-68873-8 [Source record E244](../../evidence/SOURCES.md#e244).
+
+[^hc-e241]: Artificial Intelligence-Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial (2026). https://doi.org/10.1016/j.jchf.2026.103422 ; https://pubmed.ncbi.nlm.nih.gov/42853165/ ; https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422 [Source record E241](../../evidence/SOURCES.md#e241).
+
+[^hc-e238]: Mortality and morbidity 1 year after stopping a remote patient management intervention: extended follow-up results from TIM-HF2 (2020). https://pubmed.ncbi.nlm.nih.gov/33328035/ ; https://doi.org/10.1016/S2589-7500(19)30195-5 [Source record E238](../../evidence/SOURCES.md#e238).
