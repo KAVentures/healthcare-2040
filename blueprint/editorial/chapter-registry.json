@@ -84,9 +84,13 @@
         "C216",
         "C217",
         "C218",
-        "C220"
+        "C220",
+        "C228",
+        "C230",
+        "C232",
+        "C233"
       ],
-      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy. Include published methodological debate and null patient-outcome evidence; compare actual configurations rather than model categories. New prevention and monitoring findings concern defined programmes and endpoints; no generalized prevention effect. Clinical agent benchmarks and execution failure subsets are not patient outcome evidence. Comparative safety findings are task- and context-specific; historical clinical harms and benchmark labels are not interchangeable. C116–C117 distinguish overall and advanced detection outcomes, with differing study subsets; C060 has a waitlist comparator and short follow-up. No general clinical efficacy inferred. C128–C133 distinguish long-term ordinary prevention, intermediate digital outcomes, AI monitoring feasibility and heterogeneous trial review classifications. Hospital evidence is configuration-specific and distinguishes process measures and observational associations from randomized clinical outcomes. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy. Include published methodological debate and null patient-outcome evidence; compare actual configurations rather than model categories. New prevention and monitoring findings concern defined programmes and endpoints; no generalized prevention effect. Clinical agent benchmarks and execution failure subsets are not patient outcome evidence. Comparative safety findings are task- and context-specific; historical clinical harms and benchmark labels are not interchangeable. C116–C117 distinguish overall and advanced detection outcomes, with differing study subsets; C060 has a waitlist comparator and short follow-up. No general clinical efficacy inferred. C128–C133 distinguish long-term ordinary prevention, intermediate digital outcomes, AI monitoring feasibility and heterogeneous trial review classifications. Hospital evidence is configuration-specific and distinguishes process measures and observational associations from randomized clinical outcomes. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     },
     {
@@ -110,9 +114,11 @@
         "C213",
         "C218",
         "C219",
-        "C220"
+        "C220",
+        "C231",
+        "C234"
       ],
-      "qualification": "One hospital command-centre study; causal limits. Other examples are proposed mechanisms. Hospital evidence is configuration-specific and distinguishes process measures and observational associations from randomized clinical outcomes. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "One hospital command-centre study; causal limits. Other examples are proposed mechanisms. Hospital evidence is configuration-specific and distinguishes process measures and observational associations from randomized clinical outcomes. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     },
     {
@@ -138,9 +144,10 @@
         "C125",
         "C126",
         "C127",
-        "C202"
+        "C202",
+        "C229"
       ],
-      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. C125–C127 are conditional official projections with distinct perimeters, not AI effect estimates. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. C125–C127 are conditional official projections with distinct perimeters, not AI effect estimates. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     },
     {
@@ -169,9 +176,10 @@
         "C223",
         "C224",
         "C225",
-        "C227"
+        "C227",
+        "C231"
       ],
-      "qualification": "Benchmark and simulated evidence; no claim that safety will be solved by a date. Clinical agent benchmarks and execution failure subsets are not patient outcome evidence. Comparative safety findings are task- and context-specific; historical clinical harms and benchmark labels are not interchangeable. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "Benchmark and simulated evidence; no claim that safety will be solved by a date. Clinical agent benchmarks and execution failure subsets are not patient outcome evidence. Comparative safety findings are task- and context-specific; historical clinical harms and benchmark labels are not interchangeable. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     },
     {
@@ -254,9 +262,10 @@
         "C224",
         "C225",
         "C226",
-        "C227"
+        "C227",
+        "C234"
       ],
-      "qualification": "No universal fairness threshold; country proposals provisional. Swedish SHA and regional net costs are distinct accounting perimeters; country policy descriptions are not evaluated effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. Country infrastructure and funding indicators describe reported policy and administrative context, not patient outcomes or comparative clinical readiness. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "No universal fairness threshold; country proposals provisional. Swedish SHA and regional net costs are distinct accounting perimeters; country policy descriptions are not evaluated effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. Country infrastructure and funding indicators describe reported policy and administrative context, not patient outcomes or comparative clinical readiness. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     },
     {
@@ -484,9 +493,15 @@
         "C064",
         "C202",
         "C212",
-        "C213"
+        "C213",
+        "C228",
+        "C229",
+        "C230",
+        "C232",
+        "C233",
+        "C234"
       ],
-      "qualification": "Configuration-specific noninferiority, detection, workload, study size, changed pathology reports, heterogeneous ICU review and referral-link use are different evidence types. None independently establishes patient benefit across settings. Independent appraisal pending. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "Configuration-specific noninferiority, detection, workload, study size, changed pathology reports, heterogeneous ICU review and referral-link use are different evidence types. None independently establishes patient benefit across settings. Independent appraisal pending. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     },
     {
@@ -521,9 +536,10 @@
         "C198",
         "C199",
         "C200",
-        "C201"
+        "C201",
+        "C231"
       ],
-      "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization.",
+      "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
     }
   ]
