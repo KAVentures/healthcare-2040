@@ -346,6 +346,750 @@
         "C200",
         "C201"
       ],
+      "claimAnchors": [
+        {
+          "id": "C046",
+          "line": 28,
+          "heading": "1. Why a new operating model is needed"
+        },
+        {
+          "id": "C047",
+          "line": 28,
+          "heading": "1. Why a new operating model is needed"
+        },
+        {
+          "id": "C024",
+          "line": 48,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C029",
+          "line": 48,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C059",
+          "line": 52,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C013",
+          "line": 54,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C025",
+          "line": 54,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C026",
+          "line": 54,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C001",
+          "line": 56,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C069",
+          "line": 56,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C006",
+          "line": 58,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "C090",
+          "line": 66,
+          "heading": "Prepare for agents that reason and act"
+        },
+        {
+          "id": "C091",
+          "line": 66,
+          "heading": "Prepare for agents that reason and act"
+        },
+        {
+          "id": "C093",
+          "line": 66,
+          "heading": "Prepare for agents that reason and act"
+        },
+        {
+          "id": "C095",
+          "line": 68,
+          "heading": "Prepare for agents that reason and act"
+        },
+        {
+          "id": "C096",
+          "line": 68,
+          "heading": "Prepare for agents that reason and act"
+        },
+        {
+          "id": "C030",
+          "line": 74,
+          "heading": "An intervention can work without improving the ultimate endpoint"
+        },
+        {
+          "id": "C116",
+          "line": 74,
+          "heading": "An intervention can work without improving the ultimate endpoint"
+        },
+        {
+          "id": "C117",
+          "line": 74,
+          "heading": "An intervention can work without improving the ultimate endpoint"
+        },
+        {
+          "id": "C060",
+          "line": 78,
+          "heading": "An intervention can work without improving the ultimate endpoint"
+        },
+        {
+          "id": "C052",
+          "line": 94,
+          "heading": "3. Design around the patient pathway"
+        },
+        {
+          "id": "C085",
+          "line": 102,
+          "heading": "Shift healthcare earlier, not merely faster"
+        },
+        {
+          "id": "C081",
+          "line": 104,
+          "heading": "Shift healthcare earlier, not merely faster"
+        },
+        {
+          "id": "C083",
+          "line": 104,
+          "heading": "Shift healthcare earlier, not merely faster"
+        },
+        {
+          "id": "C088",
+          "line": 108,
+          "heading": "Shift healthcare earlier, not merely faster"
+        },
+        {
+          "id": "C089",
+          "line": 108,
+          "heading": "Shift healthcare earlier, not merely faster"
+        },
+        {
+          "id": "C085",
+          "line": 114,
+          "heading": "Make prevention a complete service rather than a prediction"
+        },
+        {
+          "id": "C128",
+          "line": 114,
+          "heading": "Make prevention a complete service rather than a prediction"
+        },
+        {
+          "id": "C129",
+          "line": 116,
+          "heading": "Make prevention a complete service rather than a prediction"
+        },
+        {
+          "id": "C130",
+          "line": 116,
+          "heading": "Make prevention a complete service rather than a prediction"
+        },
+        {
+          "id": "C131",
+          "line": 116,
+          "heading": "Make prevention a complete service rather than a prediction"
+        },
+        {
+          "id": "C132",
+          "line": 116,
+          "heading": "Make prevention a complete service rather than a prediction"
+        },
+        {
+          "id": "C037",
+          "line": 124,
+          "heading": "4. The economics of cheap medical intelligence"
+        },
+        {
+          "id": "C005",
+          "line": 126,
+          "heading": "4. The economics of cheap medical intelligence"
+        },
+        {
+          "id": "C101",
+          "line": 138,
+          "heading": "When useful medical intelligence becomes abundant"
+        },
+        {
+          "id": "C098",
+          "line": 140,
+          "heading": "When useful medical intelligence becomes abundant"
+        },
+        {
+          "id": "C099",
+          "line": 140,
+          "heading": "When useful medical intelligence becomes abundant"
+        },
+        {
+          "id": "C102",
+          "line": 142,
+          "heading": "When useful medical intelligence becomes abundant"
+        },
+        {
+          "id": "C077",
+          "line": 148,
+          "heading": "A more demanding quantitative test"
+        },
+        {
+          "id": "C078",
+          "line": 148,
+          "heading": "A more demanding quantitative test"
+        },
+        {
+          "id": "C098",
+          "line": 162,
+          "heading": "A financing compact for the transition"
+        },
+        {
+          "id": "C099",
+          "line": 162,
+          "heading": "A financing compact for the transition"
+        },
+        {
+          "id": "C125",
+          "line": 172,
+          "heading": "What could happen to healthcare expenditure by 2040?"
+        },
+        {
+          "id": "C127",
+          "line": 172,
+          "heading": "What could happen to healthcare expenditure by 2040?"
+        },
+        {
+          "id": "C126",
+          "line": 174,
+          "heading": "What could happen to healthcare expenditure by 2040?"
+        },
+        {
+          "id": "C107",
+          "line": 194,
+          "heading": "Safety can advance through several mechanisms at once"
+        },
+        {
+          "id": "C108",
+          "line": 196,
+          "heading": "Safety can advance through several mechanisms at once"
+        },
+        {
+          "id": "C109",
+          "line": 196,
+          "heading": "Safety can advance through several mechanisms at once"
+        },
+        {
+          "id": "C110",
+          "line": 196,
+          "heading": "Safety can advance through several mechanisms at once"
+        },
+        {
+          "id": "C111",
+          "line": 196,
+          "heading": "Safety can advance through several mechanisms at once"
+        },
+        {
+          "id": "C112",
+          "line": 198,
+          "heading": "Safety can advance through several mechanisms at once"
+        },
+        {
+          "id": "C145",
+          "line": 226,
+          "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+        },
+        {
+          "id": "C146",
+          "line": 226,
+          "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+        },
+        {
+          "id": "C147",
+          "line": 226,
+          "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+        },
+        {
+          "id": "C148",
+          "line": 226,
+          "heading": "The AI-native hospital is a physical care institution with abundant intelligence"
+        },
+        {
+          "id": "C151",
+          "line": 242,
+          "heading": "Primary care as a continuous service rather than a series of contacts"
+        },
+        {
+          "id": "C152",
+          "line": 242,
+          "heading": "Primary care as a continuous service rather than a series of contacts"
+        },
+        {
+          "id": "C153",
+          "line": 242,
+          "heading": "Primary care as a continuous service rather than a series of contacts"
+        },
+        {
+          "id": "C154",
+          "line": 242,
+          "heading": "Primary care as a continuous service rather than a series of contacts"
+        },
+        {
+          "id": "C155",
+          "line": 242,
+          "heading": "Primary care as a continuous service rather than a series of contacts"
+        },
+        {
+          "id": "C157",
+          "line": 242,
+          "heading": "Primary care as a continuous service rather than a series of contacts"
+        },
+        {
+          "id": "C114",
+          "line": 264,
+          "heading": "Build the institutional capacity to keep up"
+        },
+        {
+          "id": "C115",
+          "line": 264,
+          "heading": "Build the institutional capacity to keep up"
+        },
+        {
+          "id": "C070",
+          "line": 288,
+          "heading": "A concrete starting point: Sweden"
+        },
+        {
+          "id": "C071",
+          "line": 288,
+          "heading": "A concrete starting point: Sweden"
+        },
+        {
+          "id": "C072",
+          "line": 290,
+          "heading": "A concrete starting point: Sweden"
+        },
+        {
+          "id": "C075",
+          "line": 294,
+          "heading": "A concrete starting point: Sweden"
+        },
+        {
+          "id": "C076",
+          "line": 294,
+          "heading": "A concrete starting point: Sweden"
+        },
+        {
+          "id": "C118",
+          "line": 306,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C019",
+          "line": 308,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C119",
+          "line": 308,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C120",
+          "line": 308,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C121",
+          "line": 308,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C122",
+          "line": 308,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C123",
+          "line": 310,
+          "heading": "Different institutions require different implementation sequences"
+        },
+        {
+          "id": "C104",
+          "line": 334,
+          "heading": "Work backwards from abundant cognitive capability"
+        },
+        {
+          "id": "C105",
+          "line": 334,
+          "heading": "Work backwards from abundant cognitive capability"
+        },
+        {
+          "id": "C134",
+          "line": 374,
+          "heading": "From periodic guideline updates to continuous institutional learning"
+        },
+        {
+          "id": "C135",
+          "line": 374,
+          "heading": "From periodic guideline updates to continuous institutional learning"
+        },
+        {
+          "id": "C136",
+          "line": 376,
+          "heading": "From periodic guideline updates to continuous institutional learning"
+        },
+        {
+          "id": "C139",
+          "line": 384,
+          "heading": "A second dividend: accelerating scientific discovery"
+        },
+        {
+          "id": "C140",
+          "line": 384,
+          "heading": "A second dividend: accelerating scientific discovery"
+        },
+        {
+          "id": "C141",
+          "line": 384,
+          "heading": "A second dividend: accelerating scientific discovery"
+        },
+        {
+          "id": "C142",
+          "line": 384,
+          "heading": "A second dividend: accelerating scientific discovery"
+        },
+        {
+          "id": "C143",
+          "line": 388,
+          "heading": "A second dividend: accelerating scientific discovery"
+        },
+        {
+          "id": "C144",
+          "line": 388,
+          "heading": "A second dividend: accelerating scientific discovery"
+        },
+        {
+          "id": "C159",
+          "line": 396,
+          "heading": "Cross-setting service design"
+        },
+        {
+          "id": "C160",
+          "line": 396,
+          "heading": "Cross-setting service design"
+        },
+        {
+          "id": "C161",
+          "line": 396,
+          "heading": "Cross-setting service design"
+        },
+        {
+          "id": "C162",
+          "line": 396,
+          "heading": "Cross-setting service design"
+        },
+        {
+          "id": "C163",
+          "line": 396,
+          "heading": "Cross-setting service design"
+        },
+        {
+          "id": "C164",
+          "line": 406,
+          "heading": "Regional access and shared capacity"
+        },
+        {
+          "id": "C165",
+          "line": 406,
+          "heading": "Regional access and shared capacity"
+        },
+        {
+          "id": "C166",
+          "line": 406,
+          "heading": "Regional access and shared capacity"
+        },
+        {
+          "id": "C167",
+          "line": 406,
+          "heading": "Regional access and shared capacity"
+        },
+        {
+          "id": "C168",
+          "line": 406,
+          "heading": "Regional access and shared capacity"
+        },
+        {
+          "id": "C169",
+          "line": 420,
+          "heading": "Administrative redesign"
+        },
+        {
+          "id": "C170",
+          "line": 420,
+          "heading": "Administrative redesign"
+        },
+        {
+          "id": "C171",
+          "line": 420,
+          "heading": "Administrative redesign"
+        },
+        {
+          "id": "C174",
+          "line": 420,
+          "heading": "Administrative redesign"
+        },
+        {
+          "id": "C175",
+          "line": 432,
+          "heading": "Rural and resource-constrained service packages"
+        },
+        {
+          "id": "C177",
+          "line": 432,
+          "heading": "Rural and resource-constrained service packages"
+        },
+        {
+          "id": "C178",
+          "line": 432,
+          "heading": "Rural and resource-constrained service packages"
+        },
+        {
+          "id": "C179",
+          "line": 432,
+          "heading": "Rural and resource-constrained service packages"
+        },
+        {
+          "id": "C180",
+          "line": 432,
+          "heading": "Rural and resource-constrained service packages"
+        },
+        {
+          "id": "C060",
+          "line": 454,
+          "heading": "Mental healthcare and continuity"
+        },
+        {
+          "id": "C181",
+          "line": 454,
+          "heading": "Mental healthcare and continuity"
+        },
+        {
+          "id": "C183",
+          "line": 454,
+          "heading": "Mental healthcare and continuity"
+        },
+        {
+          "id": "C184",
+          "line": 454,
+          "heading": "Mental healthcare and continuity"
+        },
+        {
+          "id": "C185",
+          "line": 454,
+          "heading": "Mental healthcare and continuity"
+        },
+        {
+          "id": "C194",
+          "line": 496,
+          "heading": "Representative observation and evaluating public-health programmes"
+        },
+        {
+          "id": "C195",
+          "line": 496,
+          "heading": "Representative observation and evaluating public-health programmes"
+        },
+        {
+          "id": "C196",
+          "line": 498,
+          "heading": "Representative observation and evaluating public-health programmes"
+        },
+        {
+          "id": "C015",
+          "line": 528,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C016",
+          "line": 528,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C017",
+          "line": 530,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C018",
+          "line": 530,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C019",
+          "line": 532,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C020",
+          "line": 532,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C021",
+          "line": 532,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C022",
+          "line": 532,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C023",
+          "line": 534,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C027",
+          "line": 534,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C067",
+          "line": 536,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C068",
+          "line": 536,
+          "heading": "International infrastructure: implementation evidence, not deployment promises"
+        },
+        {
+          "id": "C032",
+          "line": 543,
+          "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+        },
+        {
+          "id": "C057",
+          "line": 545,
+          "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+        },
+        {
+          "id": "C058",
+          "line": 547,
+          "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+        },
+        {
+          "id": "C061",
+          "line": 547,
+          "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+        },
+        {
+          "id": "C062",
+          "line": 549,
+          "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+        },
+        {
+          "id": "C064",
+          "line": 549,
+          "heading": "Specialty evidence: endpoint discipline and receiving-service accountability"
+        },
+        {
+          "id": "C033",
+          "line": 556,
+          "heading": "Workforce, spending and unmet need: the denominator matters"
+        },
+        {
+          "id": "C034",
+          "line": 556,
+          "heading": "Workforce, spending and unmet need: the denominator matters"
+        },
+        {
+          "id": "C035",
+          "line": 558,
+          "heading": "Workforce, spending and unmet need: the denominator matters"
+        },
+        {
+          "id": "C036",
+          "line": 558,
+          "heading": "Workforce, spending and unmet need: the denominator matters"
+        },
+        {
+          "id": "C038",
+          "line": 558,
+          "heading": "Workforce, spending and unmet need: the denominator matters"
+        },
+        {
+          "id": "C044",
+          "line": 560,
+          "heading": "Workforce, spending and unmet need: the denominator matters"
+        },
+        {
+          "id": "C197",
+          "line": 593,
+          "heading": "Active follow-up as a serious conventional comparator"
+        },
+        {
+          "id": "C199",
+          "line": 595,
+          "heading": "Active follow-up as a serious conventional comparator"
+        },
+        {
+          "id": "C198",
+          "line": 597,
+          "heading": "Active follow-up as a serious conventional comparator"
+        },
+        {
+          "id": "C200",
+          "line": 597,
+          "heading": "Active follow-up as a serious conventional comparator"
+        },
+        {
+          "id": "C201",
+          "line": 599,
+          "heading": "Active follow-up as a serious conventional comparator"
+        }
+      ],
+      "sourceAnchors": [
+        {
+          "id": "E121",
+          "line": 28,
+          "heading": "1. Why a new operating model is needed"
+        },
+        {
+          "id": "E107",
+          "line": 48,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "E191",
+          "line": 52,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "E038",
+          "line": 54,
+          "heading": "2. What the evidence tells us about technological progress"
+        },
+        {
+          "id": "E291",
+          "line": 264,
+          "heading": "Build the institutional capacity to keep up"
+        },
+        {
+          "id": "E316",
+          "line": 480,
+          "heading": "Emergency medicine, intensive care and real-time clinical intelligence"
+        }
+      ],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -4453,6 +5197,299 @@
         "C200",
         "C201"
       ],
+      "claimAnchors": [
+        {
+          "id": "C029",
+          "line": 22,
+          "heading": "2. What AI is already showing us"
+        },
+        {
+          "id": "C013",
+          "line": 24,
+          "heading": "2. What AI is already showing us"
+        },
+        {
+          "id": "C006",
+          "line": 26,
+          "heading": "2. What AI is already showing us"
+        },
+        {
+          "id": "C116",
+          "line": 34,
+          "heading": "Read the evidence as a clinician"
+        },
+        {
+          "id": "C060",
+          "line": 36,
+          "heading": "Read the evidence as a clinician"
+        },
+        {
+          "id": "C012",
+          "line": 38,
+          "heading": "Read the evidence as a clinician"
+        },
+        {
+          "id": "C090",
+          "line": 56,
+          "heading": "Working with increasingly capable medical agents"
+        },
+        {
+          "id": "C072",
+          "line": 100,
+          "heading": "Working across organizational boundaries"
+        },
+        {
+          "id": "C085",
+          "line": 126,
+          "heading": "Earlier care and a learning clinical service"
+        },
+        {
+          "id": "C063",
+          "line": 146,
+          "heading": "What implementation looks like in four clinical settings"
+        },
+        {
+          "id": "C130",
+          "line": 164,
+          "heading": "Prevention and continuity: the work after the signal"
+        },
+        {
+          "id": "C131",
+          "line": 164,
+          "heading": "Prevention and continuity: the work after the signal"
+        },
+        {
+          "id": "C132",
+          "line": 164,
+          "heading": "Prevention and continuity: the work after the signal"
+        },
+        {
+          "id": "C145",
+          "line": 172,
+          "heading": "A hospital where the next step is not lost"
+        },
+        {
+          "id": "C148",
+          "line": 172,
+          "heading": "A hospital where the next step is not lost"
+        },
+        {
+          "id": "C151",
+          "line": 180,
+          "heading": "Work within a genuinely longitudinal service"
+        },
+        {
+          "id": "C153",
+          "line": 180,
+          "heading": "Work within a genuinely longitudinal service"
+        },
+        {
+          "id": "C115",
+          "line": 244,
+          "heading": "What to ask of your organization"
+        },
+        {
+          "id": "C159",
+          "line": 282,
+          "heading": "Cross-setting responsibility"
+        },
+        {
+          "id": "C163",
+          "line": 282,
+          "heading": "Cross-setting responsibility"
+        },
+        {
+          "id": "C164",
+          "line": 292,
+          "heading": "Regional coordination"
+        },
+        {
+          "id": "C168",
+          "line": 292,
+          "heading": "Regional coordination"
+        },
+        {
+          "id": "C169",
+          "line": 304,
+          "heading": "Less administrative work"
+        },
+        {
+          "id": "C174",
+          "line": 304,
+          "heading": "Less administrative work"
+        },
+        {
+          "id": "C175",
+          "line": 314,
+          "heading": "Supporting community care"
+        },
+        {
+          "id": "C180",
+          "line": 314,
+          "heading": "Supporting community care"
+        },
+        {
+          "id": "C060",
+          "line": 334,
+          "heading": "Supporting mental healthcare"
+        },
+        {
+          "id": "C181",
+          "line": 334,
+          "heading": "Supporting mental healthcare"
+        },
+        {
+          "id": "C185",
+          "line": 334,
+          "heading": "Supporting mental healthcare"
+        },
+        {
+          "id": "C015",
+          "line": 394,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C016",
+          "line": 394,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C017",
+          "line": 396,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C018",
+          "line": 396,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C019",
+          "line": 396,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C020",
+          "line": 396,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C021",
+          "line": 396,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C022",
+          "line": 396,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C023",
+          "line": 398,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C027",
+          "line": 398,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C067",
+          "line": 400,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C068",
+          "line": 400,
+          "heading": "What national infrastructure means for everyday care"
+        },
+        {
+          "id": "C032",
+          "line": 407,
+          "heading": "Reading specialty evidence without overstating it"
+        },
+        {
+          "id": "C057",
+          "line": 409,
+          "heading": "Reading specialty evidence without overstating it"
+        },
+        {
+          "id": "C058",
+          "line": 411,
+          "heading": "Reading specialty evidence without overstating it"
+        },
+        {
+          "id": "C061",
+          "line": 411,
+          "heading": "Reading specialty evidence without overstating it"
+        },
+        {
+          "id": "C062",
+          "line": 413,
+          "heading": "Reading specialty evidence without overstating it"
+        },
+        {
+          "id": "C064",
+          "line": 413,
+          "heading": "Reading specialty evidence without overstating it"
+        },
+        {
+          "id": "C033",
+          "line": 420,
+          "heading": "Interpreting the economic argument"
+        },
+        {
+          "id": "C034",
+          "line": 420,
+          "heading": "Interpreting the economic argument"
+        },
+        {
+          "id": "C035",
+          "line": 420,
+          "heading": "Interpreting the economic argument"
+        },
+        {
+          "id": "C036",
+          "line": 420,
+          "heading": "Interpreting the economic argument"
+        },
+        {
+          "id": "C038",
+          "line": 420,
+          "heading": "Interpreting the economic argument"
+        },
+        {
+          "id": "C044",
+          "line": 422,
+          "heading": "Interpreting the economic argument"
+        },
+        {
+          "id": "C197",
+          "line": 452,
+          "heading": "A reminder is not a completed follow-up"
+        },
+        {
+          "id": "C199",
+          "line": 454,
+          "heading": "A reminder is not a completed follow-up"
+        },
+        {
+          "id": "C198",
+          "line": 456,
+          "heading": "A reminder is not a completed follow-up"
+        },
+        {
+          "id": "C200",
+          "line": 456,
+          "heading": "A reminder is not a completed follow-up"
+        },
+        {
+          "id": "C201",
+          "line": 458,
+          "heading": "A reminder is not a completed follow-up"
+        }
+      ],
+      "sourceAnchors": [],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -6224,6 +7261,174 @@
         "C200",
         "C201"
       ],
+      "claimAnchors": [
+        {
+          "id": "C029",
+          "line": 34,
+          "heading": "2. What is changing already?"
+        },
+        {
+          "id": "C006",
+          "line": 40,
+          "heading": "2. What is changing already?"
+        },
+        {
+          "id": "C046",
+          "line": 118,
+          "heading": "6. Make useful expertise available to more people"
+        },
+        {
+          "id": "C047",
+          "line": 118,
+          "heading": "6. Make useful expertise available to more people"
+        },
+        {
+          "id": "C015",
+          "line": 362,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C016",
+          "line": 362,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C017",
+          "line": 364,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C018",
+          "line": 364,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C019",
+          "line": 364,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C020",
+          "line": 364,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C021",
+          "line": 364,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C022",
+          "line": 364,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C023",
+          "line": 366,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C027",
+          "line": 366,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C067",
+          "line": 368,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C068",
+          "line": 368,
+          "heading": "Why countries may take different routes to connected healthcare"
+        },
+        {
+          "id": "C032",
+          "line": 375,
+          "heading": "What early specialty studies can and cannot tell us"
+        },
+        {
+          "id": "C057",
+          "line": 375,
+          "heading": "What early specialty studies can and cannot tell us"
+        },
+        {
+          "id": "C058",
+          "line": 377,
+          "heading": "What early specialty studies can and cannot tell us"
+        },
+        {
+          "id": "C061",
+          "line": 377,
+          "heading": "What early specialty studies can and cannot tell us"
+        },
+        {
+          "id": "C062",
+          "line": 379,
+          "heading": "What early specialty studies can and cannot tell us"
+        },
+        {
+          "id": "C064",
+          "line": 379,
+          "heading": "What early specialty studies can and cannot tell us"
+        },
+        {
+          "id": "C033",
+          "line": 386,
+          "heading": "Why workforce and healthcare spending numbers need context"
+        },
+        {
+          "id": "C034",
+          "line": 386,
+          "heading": "Why workforce and healthcare spending numbers need context"
+        },
+        {
+          "id": "C035",
+          "line": 386,
+          "heading": "Why workforce and healthcare spending numbers need context"
+        },
+        {
+          "id": "C036",
+          "line": 386,
+          "heading": "Why workforce and healthcare spending numbers need context"
+        },
+        {
+          "id": "C038",
+          "line": 386,
+          "heading": "Why workforce and healthcare spending numbers need context"
+        },
+        {
+          "id": "C044",
+          "line": 388,
+          "heading": "Why workforce and healthcare spending numbers need context"
+        },
+        {
+          "id": "C197",
+          "line": 407,
+          "heading": "Why a reminder is only the first step"
+        },
+        {
+          "id": "C199",
+          "line": 409,
+          "heading": "Why a reminder is only the first step"
+        },
+        {
+          "id": "C198",
+          "line": 411,
+          "heading": "Why a reminder is only the first step"
+        },
+        {
+          "id": "C200",
+          "line": 411,
+          "heading": "Why a reminder is only the first step"
+        },
+        {
+          "id": "C201",
+          "line": 411,
+          "heading": "Why a reminder is only the first step"
+        }
+      ],
+      "sourceAnchors": [],
       "unknownExplicitSources": [],
       "footnotes": [
         {
@@ -7315,6 +8520,94 @@
         "C116",
         "C117"
       ],
+      "claimAnchors": [
+        {
+          "id": "C001",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C006",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C007",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C013",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C029",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C085",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C090",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C107",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C109",
+          "line": 31,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C098",
+          "line": 33,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C103",
+          "line": 33,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C070",
+          "line": 34,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C076",
+          "line": 34,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C114",
+          "line": 34,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C115",
+          "line": 34,
+          "heading": "Priority review packages"
+        },
+        {
+          "id": "C116",
+          "line": 51,
+          "heading": "0.3-draft.2 update"
+        },
+        {
+          "id": "C117",
+          "line": 51,
+          "heading": "0.3-draft.2 update"
+        }
+      ],
+      "sourceAnchors": [],
       "unknownExplicitSources": [],
       "footnotes": [],
       "relativeLinks": [
@@ -7392,6 +8685,8 @@
       "citedSources": [],
       "explicitSources": [],
       "explicitClaims": [],
+      "claimAnchors": [],
+      "sourceAnchors": [],
       "unknownExplicitSources": [],
       "footnotes": [],
       "relativeLinks": [
