@@ -1,0 +1,251 @@
+{
+  "schema": "hc2040-language-access/0.1",
+  "checked": "2026-12-03",
+  "historical": {
+    "source": "E526",
+    "sets": 100,
+    "sentences": 647,
+    "rows": [
+      {
+        "language": "Spanish",
+        "errors": 53,
+        "potentialHarm": 15
+      },
+      {
+        "language": "Chinese",
+        "errors": 125,
+        "potentialHarm": 50
+      }
+    ]
+  },
+  "comparison": {
+    "source": "E527",
+    "sets": 50,
+    "sentences": 316,
+    "rows": [
+      {
+        "language": "Spanish",
+        "tool": "GPT-4",
+        "sentenceAccuracy": 97,
+        "setError": 16,
+        "setPotentialHarm": 0
+      },
+      {
+        "language": "Spanish",
+        "tool": "Google",
+        "sentenceAccuracy": 96,
+        "setError": 24,
+        "setPotentialHarm": 6
+      },
+      {
+        "language": "Chinese",
+        "tool": "GPT-4",
+        "sentenceAccuracy": 95,
+        "setError": 24,
+        "setPotentialHarm": 4
+      },
+      {
+        "language": "Chinese",
+        "tool": "Google",
+        "sentenceAccuracy": 90,
+        "setError": 56,
+        "setPotentialHarm": 6
+      },
+      {
+        "language": "Russian",
+        "tool": "GPT-4",
+        "sentenceAccuracy": 89,
+        "setError": 56,
+        "setPotentialHarm": 6
+      },
+      {
+        "language": "Russian",
+        "tool": "Google",
+        "sentenceAccuracy": 80,
+        "setError": 66,
+        "setPotentialHarm": 6
+      }
+    ],
+    "sentencePotentialHarmUpperPercent": 1
+  },
+  "professional": {
+    "source": "E528",
+    "sets": 34,
+    "sections": 148,
+    "margin": 0.2,
+    "domains": [
+      "fluency",
+      "adequacy",
+      "meaning",
+      "error-severity"
+    ],
+    "rows": [
+      {
+        "language": "Chinese",
+        "values": [
+          [
+            0.89,
+            0.72,
+            1.06
+          ],
+          [
+            0.49,
+            0.34,
+            0.64
+          ],
+          [
+            0.95,
+            0.77,
+            1.14
+          ],
+          [
+            0.91,
+            0.69,
+            1.12
+          ]
+        ]
+      },
+      {
+        "language": "Somali",
+        "values": [
+          [
+            1.71,
+            1.53,
+            1.89
+          ],
+          [
+            1.86,
+            1.68,
+            2.03
+          ],
+          [
+            1.97,
+            1.8,
+            2.13
+          ],
+          [
+            2.05,
+            1.86,
+            2.23
+          ]
+        ]
+      },
+      {
+        "language": "Spanish",
+        "values": [
+          [
+            0.38,
+            0.23,
+            0.53
+          ],
+          [
+            0.08,
+            -0.02,
+            0.19
+          ],
+          [
+            0.08,
+            -0.04,
+            0.2
+          ],
+          [
+            0.03,
+            -0.09,
+            0.14
+          ]
+        ]
+      },
+      {
+        "language": "Vietnamese",
+        "values": [
+          [
+            0.7,
+            0.55,
+            0.84
+          ],
+          [
+            0.54,
+            0.4,
+            0.68
+          ],
+          [
+            0.59,
+            0.42,
+            0.76
+          ],
+          [
+            0.83,
+            0.66,
+            1
+          ]
+        ]
+      }
+    ],
+    "differenceDirection": "professional minus AI",
+    "enrichedLanguage": "Vietnamese"
+  },
+  "later": {
+    "source": "E529",
+    "sets": 53,
+    "translations": 477,
+    "margin": 0.5,
+    "languages": [
+      "Spanish",
+      "Brazilian Portuguese",
+      "Simplified Chinese"
+    ],
+    "noninferiorityReported": {
+      "Spanish": [
+        "adequacy",
+        "meaning",
+        "severity"
+      ],
+      "Brazilian Portuguese": [
+        "adequacy",
+        "meaning",
+        "severity"
+      ],
+      "Simplified Chinese": [
+        "fluency",
+        "adequacy",
+        "meaning",
+        "severity"
+      ]
+    },
+    "numericIntervals": null
+  },
+  "interpretation": {
+    "source": "E530",
+    "approached": 290,
+    "enrolled": 249,
+    "arms": [
+      {
+        "id": "telephone",
+        "assigned": 107,
+        "survey": 91,
+        "diagnosisKnown": 87,
+        "correct": 52,
+        "lapses": 7
+      },
+      {
+        "id": "video",
+        "assigned": 142,
+        "survey": 117,
+        "diagnosisKnown": 114,
+        "correct": 85,
+        "lapses": 2
+      }
+    ]
+  },
+  "errors": {
+    "source": "E531",
+    "encounters": 57,
+    "professional": 20,
+    "adHoc": 27,
+    "none": 10,
+    "errors": 1884,
+    "potentialConsequencePercent": 18
+  },
+  "actualPatientHarm": null,
+  "pooledEffect": null
+}
