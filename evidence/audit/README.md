@@ -81,3 +81,7 @@ The [review freeze](review-freeze/README.md) preserves the candidate after PR #6
 ## Follow-up selected audit — 3 December 2026
 
 The [follow-up audit](review-freeze/FOLLOWUP_AUDIT_20261203.md) closes the frozen candidate's 110 remaining relative destinations (130/130 total) and checks 442 recognized canonical source-link fragments. At the newer pinned revision, all 43 homepage-linked reviews were rescanned (2,877 lines, 502 linked definitions, 734 uses, 408 distinct cited IDs, zero recognized structural issues). DOI/PubMed/PMC comparison found 326 occurrences in 306 definitions, all matching assigned identity lines; three shared matches belong to declared E128/E308 alias group. External identity and source support, the full checkout and independent appraisal remain open.
+
+## Service continuity evidence — 3 December 2026
+
+E513–E517 register four historical observational reports and one official guidance resource. The [extraction](../../research/evidence-pilots/service-continuity/EVIDENCE.md) preserves missing reporting timestamps, differing endpoint denominators and access limits. The release model passed 1,096 structural assertions with no errors or warnings: 517 source records, 510 distinct primary locators, 201 claims, 12 recommendations and 20 themes. Three generated structural snapshots were regenerated; independent scientific appraisal remains outstanding.
