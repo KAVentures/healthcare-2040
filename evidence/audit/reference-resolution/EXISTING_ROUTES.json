@@ -1,0 +1,323 @@
+{
+  "notice": "Additional selected scope; existing footnote locations only, not independent source support.",
+  "base": "4d89a673d72d89c27857ddc218cec19c69ef79ca",
+  "documents": [
+    {
+      "path": "systems/README.md",
+      "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+      "definitions": 7,
+      "linked": 7,
+      "issues": []
+    },
+    {
+      "path": "implementation/infrastructure/README.md",
+      "blob": "a329c6cd1fb2742c642c7c698dbb87e235ccbf82",
+      "definitions": 19,
+      "linked": 19,
+      "issues": []
+    },
+    {
+      "path": "implementation/financing/README.md",
+      "blob": "99095e114494571e2d2f8a41aaedce2e5cca27a8",
+      "definitions": 6,
+      "linked": 6,
+      "issues": []
+    },
+    {
+      "path": "governance/assurance/README.md",
+      "blob": "132919a7fa61feb032e4607d6f7d3047294523a7",
+      "definitions": 0,
+      "linked": 0,
+      "issues": []
+    },
+    {
+      "path": "blueprint/editorial/audience-review/README.md",
+      "blob": "98d62d6ee8f78ca47e10f26b389793c986b4dcf8",
+      "definitions": 3,
+      "linked": 3,
+      "issues": []
+    },
+    {
+      "path": "blueprint/public/ACCESSIBILITY_REVIEW.md",
+      "blob": "0baa7d9a00390a6d346c0f7d0d474bb0039d6502",
+      "definitions": 2,
+      "linked": 2,
+      "issues": []
+    },
+    {
+      "path": "research/evidence-pilots/follow-up/EXTRACTION.md",
+      "blob": "d8d66b06924c89b0f3db26610727cb6656dd284b",
+      "definitions": 0,
+      "linked": 0,
+      "issues": []
+    },
+    {
+      "path": "research/protocols/longitudinal-panel-accountability.md",
+      "blob": "bc9be30326be3ec9406a55141f57756afd1b035e",
+      "definitions": 0,
+      "linked": 0,
+      "issues": []
+    },
+    {
+      "path": "implementation/specialties/DECISION_PLAYBOOK.md",
+      "blob": "a3f6009049e8679bf32433092f5724e7e79299a3",
+      "definitions": 7,
+      "linked": 7,
+      "issues": []
+    }
+  ],
+  "previouslyUnlocated": 25,
+  "newlyLocated": 12,
+  "stillWithoutSelectedFootnote": [
+    "E083",
+    "E085",
+    "E086",
+    "E233",
+    "E238",
+    "E241",
+    "E244",
+    "E246",
+    "E247",
+    "E280",
+    "E281",
+    "E458",
+    "E459"
+  ],
+  "rows": [
+    {
+      "id": "E080",
+      "locations": [
+        {
+          "path": "implementation/financing/README.md",
+          "blob": "99095e114494571e2d2f8a41aaedce2e5cca27a8",
+          "line": 18,
+          "heading": "The financing problem",
+          "key": "hc-e080"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E081",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/README.md",
+          "blob": "a329c6cd1fb2742c642c7c698dbb87e235ccbf82",
+          "line": 50,
+          "heading": "Why standards matter",
+          "key": "hc-e081"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E082",
+      "locations": [
+        {
+          "path": "implementation/infrastructure/README.md",
+          "blob": "a329c6cd1fb2742c642c7c698dbb87e235ccbf82",
+          "line": 50,
+          "heading": "Why standards matter",
+          "key": "hc-e082"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E083",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E085",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E086",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E233",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E238",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E241",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E244",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E246",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E247",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E280",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E281",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E447",
+      "locations": [
+        {
+          "path": "systems/README.md",
+          "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+          "line": 24,
+          "heading": "Transportability",
+          "key": "hc-e447"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E448",
+      "locations": [
+        {
+          "path": "systems/README.md",
+          "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+          "line": 24,
+          "heading": "Transportability",
+          "key": "hc-e448"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E449",
+      "locations": [
+        {
+          "path": "systems/README.md",
+          "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+          "line": 24,
+          "heading": "Transportability",
+          "key": "hc-e449"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E450",
+      "locations": [
+        {
+          "path": "systems/README.md",
+          "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+          "line": 24,
+          "heading": "Transportability",
+          "key": "hc-e450"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E451",
+      "locations": [
+        {
+          "path": "systems/README.md",
+          "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+          "line": 24,
+          "heading": "Transportability",
+          "key": "hc-e451"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E452",
+      "locations": [
+        {
+          "path": "systems/README.md",
+          "blob": "c7f1160a5098391e51d3eb11b34196c6af6f3981",
+          "line": 24,
+          "heading": "Transportability",
+          "key": "hc-e452"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E458",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E459",
+      "locations": [],
+      "review": "pending"
+    },
+    {
+      "id": "E460",
+      "locations": [
+        {
+          "path": "blueprint/editorial/audience-review/README.md",
+          "blob": "98d62d6ee8f78ca47e10f26b389793c986b4dcf8",
+          "line": 17,
+          "heading": "Materials",
+          "key": "hc-e460"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E461",
+      "locations": [
+        {
+          "path": "blueprint/editorial/audience-review/README.md",
+          "blob": "98d62d6ee8f78ca47e10f26b389793c986b4dcf8",
+          "line": 17,
+          "heading": "Materials",
+          "key": "hc-e461"
+        },
+        {
+          "path": "blueprint/public/ACCESSIBILITY_REVIEW.md",
+          "blob": "0baa7d9a00390a6d346c0f7d0d474bb0039d6502",
+          "line": 32,
+          "heading": "Proposed accessibility review",
+          "key": "hc-e461"
+        }
+      ],
+      "review": "pending"
+    },
+    {
+      "id": "E462",
+      "locations": [
+        {
+          "path": "blueprint/editorial/audience-review/README.md",
+          "blob": "98d62d6ee8f78ca47e10f26b389793c986b4dcf8",
+          "line": 17,
+          "heading": "Materials",
+          "key": "hc-e462"
+        },
+        {
+          "path": "blueprint/public/ACCESSIBILITY_REVIEW.md",
+          "blob": "0baa7d9a00390a6d346c0f7d0d474bb0039d6502",
+          "line": 32,
+          "heading": "Proposed accessibility review",
+          "key": "hc-e462"
+        }
+      ],
+      "review": "pending"
+    }
+  ]
+}
