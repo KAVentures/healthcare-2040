@@ -1,14 +1,14 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 201 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 227 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 41 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 53 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 44 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 37 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 26 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 70 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 47 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 41 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 28 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -213,5 +213,31 @@ Generated from the current canonical registers. Editorial triage only. 201 claim
 | C199 | A | first-pass | E463 | T20 | — |
 | C200 | A | first-pass | E464 | T20 | — |
 | C201 | A | first-pass | E465 | T20 | — |
+| C202 | C | first-pass | E478 | T04, T18 | R002, R006 |
+| C203 | D | first-pass | E507, E508 | T14, T17 | — |
+| C204 | D | first-pass | E508 | T14, T17 | — |
+| C205 | B | first-pass | E509 | T03, T14 | R008 |
+| C206 | D | first-pass | E510 | T12, T14 | — |
+| C207 | C | first-pass | E513 | T05, T12 | R006 |
+| C208 | C | first-pass | E514 | T05, T12 | R006 |
+| C209 | B | first-pass | E515 | T05, T11 | R010 |
+| C210 | B | first-pass | E516 | T05, T11 | R010 |
+| C211 | D | first-pass | E517 | T05, T07 | — |
+| C212 | E | first-pass | E239, E240, E518, E519 | T10, T18 | — |
+| C213 | B | first-pass | E518 | T03, T18 | — |
+| C214 | B | first-pass | E390, E520 | T02, T06 | R011 |
+| C215 | B | first-pass | E521 | T02, T06 | R011 |
+| C216 | B | first-pass | E522 | T02, T06 | — |
+| C217 | B | first-pass | E523 | T02, T06 | R011 |
+| C218 | B | first-pass | E353 | T02, T03 | R010 |
+| C219 | B | first-pass | E353 | T03, T05 | R010 |
+| C220 | B | first-pass | E524 | T02, T03 | R008 |
+| C221 | E | first-pass | E242, E525 | T10 | R004 |
+| C222 | B | first-pass | E526 | T05, T08 | — |
+| C223 | B | first-pass | E527 | T05, T08, T17 | R005 |
+| C224 | B | first-pass | E528 | T05, T08, T17 | R005 |
+| C225 | B | first-pass | E529 | T05, T08, T17 | — |
+| C226 | B | first-pass | E530 | T08, T17 | R005 |
+| C227 | B | first-pass | E531 | T05, T08 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
