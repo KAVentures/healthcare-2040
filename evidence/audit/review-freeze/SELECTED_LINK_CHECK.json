@@ -1,0 +1,66 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "scope": "Twelve selected internal link destinations, not all 130 targets or anchor fragments",
+  "rows": [
+    {
+      "path": "blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md",
+      "blob": "ba7b1b802c8f85514db57b27bb529c34e3f6556e",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/editorial/RELEASE_CHECKLIST.md",
+      "blob": "396c291dad82908de2cf6c0a45a43882a0c2400d",
+      "state": "retrieved"
+    },
+    {
+      "path": "blueprint/editorial/audience-review/README.md",
+      "blob": "98d62d6ee8f78ca47e10f26b389793c986b4dcf8",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/infrastructure/federated-context/UNCERTAINTY_AWARE_CAPACITY.md",
+      "blob": "62cb472d13c79919af66483d01aa28f7854ffeed",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/national-programme/FIRST_100_DAYS.md",
+      "blob": "78713c845b6ef760b0bf8b586f6a97256aa04f91",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/national-programme/OUTCOME_REPORT.md",
+      "blob": "fddca5c29d2ebcc5c915ea67eb7c968d0aae3bd3",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/primary-community-2040/panel-audit/README.md",
+      "blob": "9f5902d8444a72196e2ec0b83715075418976ea1",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/follow-up/README.md",
+      "blob": "2bb9550ed80887b1f745c219a9472a1f59e58411",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/uncertainty-aware-capacity-selection/RESULTS.md",
+      "blob": "711cce6f28c6913b3ab77f0eccb1342405065d30",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/042-federated-context.md",
+      "blob": "b9c39468f05d6bcc5ccc87c61ba6d6a71251cb0f",
+      "state": "retrieved"
+    },
+    {
+      "path": "systems/sweden/REGION_MUNICIPAL_PILOT.md",
+      "blob": "5ddc1b10aebdc5584a92e6f641f519b1ac37003a",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/transition/QUANTITATIVE_DECISIONS.md",
+      "blob": "b6583876a970ebbb222eea4a6cc9492d9b12a991",
+      "state": "retrieved"
+    }
+  ]
+}
