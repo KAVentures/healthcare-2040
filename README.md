@@ -468,3 +468,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Robust independent audit resource design
 
 [Research package](research/evidence-pilots/deimplementation/audit-resource-design/README.md) · [Methods](research/evidence-pilots/deimplementation/audit-resource-design/METHODS.md) · [Prospective protocol](research/evidence-pilots/deimplementation/audit-resource-design/PROTOCOL.md) · [Results](research/evidence-pilots/deimplementation/audit-resource-design/RESULTS.md). 864 fictional design contexts, 540,000 matched stress settings and 2,700,000 policy evaluations. No actual clinical outcomes or authorization.
+
+## Multi-resource audit capacity and ordinary-care protection
+
+[Research package](research/evidence-pilots/deimplementation/multi-resource-audit/README.md) · [Methods](research/evidence-pilots/deimplementation/multi-resource-audit/METHODS.md) · [Results](research/evidence-pilots/deimplementation/multi-resource-audit/RESULTS.md). 576 fictional design contexts, 2,520,000 matched stress-risk settings, 7,560,000 policy evaluations. No actual clinical outcomes or authorization.

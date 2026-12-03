@@ -1,0 +1,9 @@
+# Stress design and reproducibility
+
+The grid constructs 576 fictional contexts (eight roster patterns, four gross capacity profiles, three ordinary-demand profiles, three access floors and two prior-risk profiles). For each, the nominal scenario and three declared training challenges are fixed before solving. The latter challenge reviewer loss, accessibility loss and increased accessibility cost. The robust design is protected only against this finite training set.
+
+The external stress grid crosses seven shock types and five levels with 125 risk vectors (five levels in each of three strata). Shock types include no change, role-specific losses, simultaneous losses and cost inflation. Some shocks repeat identical numerical values because level does not change all multipliers. Each is a parameter setting, not a distinct patient or sampled experiment. Risks are rounded to finite-roster event fractions for evaluating variance. No probability distribution is claimed.
+
+All three policies are compared in every matched context-stress-risk setting, including explicit infeasibility. No audit is executed when the plan is infeasible. For feasible plans, resource violations and baseline shortfalls are recorded separately. Shortfall units sum across roles only as a stress diagnostic; they are not interchangeable units of care. Report variance over feasible plans and conditional on capacity compliance; those averages have different denominators and are not matched causal comparisons.
+
+Do not infer a real failure probability or choose a clinical deployment based on average scenario performance. A future study should estimate local demand and resource costs, validate the uncertainty scenarios prospectively, model scheduling and role-specific skill mix, and assess recovery capacity independently.

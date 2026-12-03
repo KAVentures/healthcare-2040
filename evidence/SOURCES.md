@@ -2946,3 +2946,13 @@ Primary PMC Results section 4.2 opened 2026-12-04. Retrospective subgroup audit 
 Subasri V et al. Detecting and Remediating Harmful Data Shifts for the Responsible Deployment of Clinical AI Models. JAMA Netw Open. 2025;8:e2513685. https://doi.org/10.1001/jamanetworkopen.2025.13685 ; https://pubmed.ncbi.nlm.nih.gov/40465297/
 
 Indexed primary publisher and PubMed abstract/metadata checked 2026-12-04; direct publisher and PubMed retrieval unavailable. Seven hospitals, historical records; no prospective patient-outcome claim.
+
+## E577
+World Health Organization. Workload indicators of staffing need: user's manual, second edition. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240070066
+
+WHO official publication landing and WISN tool description checked 2026-12-04; workload-based staffing methodology. Full manual not appraised.
+
+## E578
+Bertsimas D, Sim M. The Price of Robustness. Operations Research. 2004;52(1):35–53. https://doi.org/10.1287/opre.1030.0065
+
+INFORMS indexed primary bibliographic record and abstract checked 2026-12-04. Robust optimization methodology, no clinical AI effect evidence. Project model is separate finite enumeration.

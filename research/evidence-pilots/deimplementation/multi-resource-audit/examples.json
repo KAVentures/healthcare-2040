@@ -1,0 +1,772 @@
+[
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 1,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      4,
+      5,
+      4
+    ],
+    "objective": 0.002831705484598046
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 1,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      5,
+      6,
+      2
+    ],
+    "objective": 0.004383921863260706
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 1,
+    "prior": 0,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      2,
+      3,
+      1
+    ],
+    "objective": 0.015217881292261455
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 1,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      4,
+      6,
+      3
+    ],
+    "objective": 0.007200765401953417
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 1,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      4,
+      7,
+      2
+    ],
+    "objective": 0.00854696052914028
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 1,
+    "prior": 1,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      2,
+      3,
+      1
+    ],
+    "objective": 0.030221872652141248
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 2,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      4,
+      5,
+      4
+    ],
+    "objective": 0.002831705484598046
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 2,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      5,
+      6,
+      2
+    ],
+    "objective": 0.004383921863260706
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 2,
+    "prior": 0,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      1,
+      1,
+      2
+    ],
+    "objective": 0.025495867768595037
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 2,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      4,
+      6,
+      3
+    ],
+    "objective": 0.007200765401953417
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 2,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      4,
+      7,
+      2
+    ],
+    "objective": 0.00854696052914028
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 2,
+    "prior": 1,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      1,
+      1,
+      2
+    ],
+    "objective": 0.06516528925619834
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 3,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      4,
+      5,
+      4
+    ],
+    "objective": 0.002831705484598046
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 3,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      4,
+      4,
+      3
+    ],
+    "objective": 0.004463436013022789
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 3,
+    "prior": 0,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 3,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      4,
+      6,
+      3
+    ],
+    "objective": 0.007200765401953417
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 3,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      3
+    ],
+    "objective": 0.010276922113698971
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 0,
+    "floor": 3,
+    "prior": 1,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 1,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      4,
+      3
+    ],
+    "objective": 0.005324317555722513
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 1,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      2
+    ],
+    "objective": 0.006275231655396944
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 1,
+    "prior": 0,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      2,
+      2,
+      1
+    ],
+    "objective": 0.017787377911344854
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 1,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      2
+    ],
+    "objective": 0.012859566741798147
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 1,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      2
+    ],
+    "objective": 0.012859566741798147
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 1,
+    "prior": 1,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      1,
+      3,
+      1
+    ],
+    "objective": 0.038292637114951164
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 2,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      4,
+      3
+    ],
+    "objective": 0.005324317555722513
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 2,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      2
+    ],
+    "objective": 0.006275231655396944
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 2,
+    "prior": 0,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 2,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      2
+    ],
+    "objective": 0.012859566741798147
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 2,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      3,
+      5,
+      2
+    ],
+    "objective": 0.012859566741798147
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 2,
+    "prior": 1,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 3,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      4,
+      3
+    ],
+    "objective": 0.005324317555722513
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 3,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      3,
+      3,
+      3
+    ],
+    "objective": 0.006609065865264211
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 3,
+    "prior": 0,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 3,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      4,
+      3
+    ],
+    "objective": 0.012873466065614826
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 3,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      2,
+      4,
+      3
+    ],
+    "objective": 0.015563720886551464
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 1,
+    "floor": 3,
+    "prior": 1,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 1,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      3,
+      2
+    ],
+    "objective": 0.00833082895066366
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 1,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      2,
+      3,
+      2
+    ],
+    "objective": 0.010052592036063108
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 1,
+    "prior": 0,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      1,
+      2,
+      1
+    ],
+    "objective": 0.022952667167543198
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 1,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      2,
+      4,
+      2
+    ],
+    "objective": 0.01814636551465064
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 1,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      2,
+      3,
+      2
+    ],
+    "objective": 0.022473938767843725
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 1,
+    "prior": 1,
+    "mode": "robust",
+    "status": "feasible",
+    "n": [
+      1,
+      2,
+      1
+    ],
+    "objective": 0.046947783621337336
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 2,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      3,
+      3,
+      2
+    ],
+    "objective": 0.00833082895066366
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 2,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      2,
+      3,
+      2
+    ],
+    "objective": 0.010052592036063108
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 2,
+    "prior": 0,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 2,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      2,
+      4,
+      2
+    ],
+    "objective": 0.01814636551465064
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 2,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      2,
+      3,
+      2
+    ],
+    "objective": 0.022473938767843725
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 2,
+    "prior": 1,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 3,
+    "prior": 0,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      2,
+      2,
+      3
+    ],
+    "objective": 0.010900325569747056
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 3,
+    "prior": 0,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      1,
+      3,
+      3
+    ],
+    "objective": 0.013496118206862006
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 3,
+    "prior": 0,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 3,
+    "prior": 1,
+    "mode": "pooled",
+    "status": "feasible",
+    "n": [
+      1,
+      3,
+      3
+    ],
+    "objective": 0.02796205860255447
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 3,
+    "prior": 1,
+    "mode": "nominal",
+    "status": "feasible",
+    "n": [
+      1,
+      3,
+      3
+    ],
+    "objective": 0.02796205860255447
+  },
+  {
+    "p": 0,
+    "pr": 0,
+    "reserve": 2,
+    "floor": 3,
+    "prior": 1,
+    "mode": "robust",
+    "status": "infeasible",
+    "n": null,
+    "objective": null
+  }
+]
