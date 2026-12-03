@@ -37,15 +37,15 @@ Verify actual supported release, local implementation guide/package version, Cap
 
 ## References
 
-Existing canonical source records are linked where already identified. The additional exact R4 pages are provisional local locators, not new independent clinical evidence or automatically registered source IDs. Canonical reconciliation and independent appraisal remain outstanding.
+Existing canonical source records are linked where already identified. The six additional exact R4 pages were reconciled to E469–E474 on 3 December 2026 after official version-pinned HTML recheck. They are companion technical pages, not independent clinical evidence. Independent appraisal and real conformance remain outstanding.
 
 [^r4-cap]: HL7. FHIR R4 (4.0.1), CapabilityStatement. https://hl7.org/fhir/R4/capabilitystatement.html [Source record E377](../../../evidence/SOURCES.md#e377).
-[^r4-http]: HL7. FHIR R4 (4.0.1), RESTful API, version-aware update. https://hl7.org/fhir/R4/http.html
-[^r4-bundle]: HL7. FHIR R4 (4.0.1), Bundle. https://hl7.org/fhir/R4/bundle.html
-[^r4-refs]: HL7. FHIR R4 (4.0.1), References. https://hl7.org/fhir/R4/references.html
+[^r4-http]: HL7. FHIR R4 (4.0.1), RESTful API, version-aware update. https://hl7.org/fhir/R4/http.html [Source record E469](../../../evidence/SOURCES.md#e469).
+[^r4-bundle]: HL7. FHIR R4 (4.0.1), Bundle. https://hl7.org/fhir/R4/bundle.html [Source record E470](../../../evidence/SOURCES.md#e470).
+[^r4-refs]: HL7. FHIR R4 (4.0.1), References. https://hl7.org/fhir/R4/references.html [Source record E471](../../../evidence/SOURCES.md#e471).
 [^r4-prov]: HL7. FHIR R4 (4.0.1), Provenance. https://hl7.org/fhir/R4/provenance.html [Source record E067](../../../evidence/SOURCES.md#e067).
 [^r4-map]: HL7. FHIR R4 (4.0.1), ConceptMap. https://hl7.org/fhir/R4/conceptmap.html [Source record E382](../../../evidence/SOURCES.md#e382).
 [^r4-equivalence]: HL7. FHIR R4 (4.0.1), ConceptMapEquivalence. https://www.hl7.org/fhir/R4/codesystem-concept-map-equivalence.html [Source record E383](../../../evidence/SOURCES.md#e383).
-[^r4-obs]: HL7. FHIR R4 (4.0.1), Observation, invariant obs-6. https://hl7.org/fhir/R4/observation.html
-[^r4-consent]: HL7. FHIR R4 (4.0.1), Consent. https://hl7.org/fhir/R4/consent.html
-[^r4-label]: HL7. FHIR R4 (4.0.1), Security Labels. https://hl7.org/fhir/R4/security-labels.html
+[^r4-obs]: HL7. FHIR R4 (4.0.1), Observation, invariant obs-6. https://hl7.org/fhir/R4/observation.html [Source record E472](../../../evidence/SOURCES.md#e472).
+[^r4-consent]: HL7. FHIR R4 (4.0.1), Consent. https://hl7.org/fhir/R4/consent.html [Source record E473](../../../evidence/SOURCES.md#e473).
+[^r4-label]: HL7. FHIR R4 (4.0.1), Security Labels. https://hl7.org/fhir/R4/security-labels.html [Source record E474](../../../evidence/SOURCES.md#e474).
