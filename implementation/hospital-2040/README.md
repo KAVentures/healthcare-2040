@@ -44,3 +44,7 @@ The [cross-setting programme](../cross-setting-2040/README.md) links hospital tr
 ## Local calibration and held-out validation
 
 The [calibration dossier](calibration/README.md) and [local worksheet](calibration/LOCAL_DOSSIER.md) specify data definitions, temporal separation, missing timestamps, simple baseline estimators and actual resource measurement before fitting a real hospital model. The executable fixture is fictional and does not establish a calibrated hospital or clinical readiness.
+
+## Interruption and receiving-capacity assessment
+
+The [continuity evidence pilot](../../research/evidence-pilots/service-continuity/README.md) records historical hospital spillover and laboratory downtime evidence and proposes a local evaluation protocol. Its fictional matched capacity exercise measures both origin cohorts and site resources; nominal transfers do not imply delivered care. Historical rates are not used to calibrate the exercise.
