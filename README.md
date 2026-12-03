@@ -440,3 +440,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Endpoint transfer and reference-resolution supplement
 
 [Research package](research/evidence-pilots/endpoint-transfer/README.md) · [Evidence recheck](research/evidence-pilots/endpoint-transfer/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/endpoint-transfer/PROTOCOL.md) · [Reference-resolution supplement](evidence/audit/reference-resolution/README.md). Seven new bounded observations distinguish chart abstraction, alert-supported monitoring, persistence after remote care ends and screening participation. The earlier 63-record source queue now has 50 recovered existing reference locations and 13 new explicit locations. No scientific appraisal or clinical authorization.
+
+## De-implementation safety uncertainty and restoration readiness
+
+[Methods, prospective protocol and synthetic model](research/evidence-pilots/deimplementation/safety-frontier/README.md). 120 fictional zero-event settings and 2,304 restoration queue configurations. No clinical deployment or empirical effect.
