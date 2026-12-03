@@ -1,0 +1,15 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "scope": "original 130 recognized relative file paths, not all repository links",
+  "previousRetrieved": 20,
+  "additionalRetrieved": 110,
+  "unavailable": [],
+  "totalTargets": 130,
+  "allTargetsRetrieved": true,
+  "fragmentOccurrences": 442,
+  "fragmentTargets": {
+    "evidence/SOURCES.md": 442
+  },
+  "externalLinksChecked": false,
+  "scientificSupportAssessed": false
+}

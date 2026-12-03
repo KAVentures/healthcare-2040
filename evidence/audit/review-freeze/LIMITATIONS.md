@@ -27,3 +27,7 @@ The synthetic handoff accepts only declared fictional submissions and validates 
 ## References
 
 [Selected status](STATUS.json), [review plan](REVIEW_PLAN.md), [review intake](../REVIEW_INTAKE.md), [prose-reference programme](../PROSE_REFERENCES.md), [passage impact index](../../living/impact/passage-index/README.md).
+
+## Follow-up to historical link queue
+
+The original 110 unresolved relative destinations were retrieved successfully in eight batches, and 442 recognized E-number fragments were checked against the canonical headings. See [follow-up audit](FOLLOWUP_AUDIT_20261203.md). The historical statement above is superseded for that selected link queue only. External link validity, arbitrary fragments, full checkout coverage and actual claim support remain outstanding.

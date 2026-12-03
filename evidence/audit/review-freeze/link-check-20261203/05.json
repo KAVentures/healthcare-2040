@@ -1,0 +1,75 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "implementation/therapeutics-2040/README.md",
+      "blob": "d6e9925dbe8199affe810f96d3c4a06696c50239",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/transition/SCORECARD.md",
+      "blob": "30e0aba022b9422a0e9d63b185e3b571fb10d3c6",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/workforce/README.md",
+      "blob": "322f816547275a7065f707a50769883585e02b78",
+      "state": "retrieved"
+    },
+    {
+      "path": "interventions/clinical/README.md",
+      "blob": "51c2adbb756030055167fb4e1bc9df893ae24d5d",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/assisted-telemedicine/extraction.json",
+      "blob": "be64d98871c22e05e2faae007c51be4e68fc4400",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/screening-investment/MODEL.md",
+      "blob": "551c99b37aa2f9c19f73a61980613eb1f0e89406",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/screening-investment/OPERATIONS.md",
+      "blob": "19f584ba8bef8370ebfa7e261e54b9d4dd8c306d",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/time-conversion/extraction.json",
+      "blob": "b436444d7746a811f21d24bf4353b774c34074e5",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/versioned-capability/E001.json",
+      "blob": "0ec7a21335c67ebd884cc28cd507b53baf2cbb97",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/versioned-capability/PROTOCOL.md",
+      "blob": "cd503177f843c09e725d195b72d408ce2229e5ed",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-pilots/versioned-capability/derived.json",
+      "blob": "573877f85ed88cf9f77f342d0d8a121a2f6f38fb",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-acute-care-monitoring.md",
+      "blob": "98e4c558d5cff50d1cf6f6172c0cf3fd73b6c80a",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-clinical-authority.md",
+      "blob": "4359b79e1998bb3aacc60dbbd472c2e5298f8f3d",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-evidence-recheck.md",
+      "blob": "8763f33ddd589aa6dd9907ab237221885d04f99d",
+      "state": "retrieved"
+    }
+  ]
+}

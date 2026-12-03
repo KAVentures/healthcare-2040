@@ -1,0 +1,75 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "research/evidence-reviews/2026-healthy-lifespan.md",
+      "blob": "8e80f7a415f155d7a584df9b4cb6df88ceebb291",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-medical-education-retention.md",
+      "blob": "e8478cd68b54beffe910f7a53ba88048a5f246c8",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-physical-care-robotics.md",
+      "blob": "a91def9470651b9d0028807c7e521b3065fb9d04",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-precision-diagnostics.md",
+      "blob": "5983ae9a5e67a34bdfbc1dab4a9ae5362d9d6f9c",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-public-health-intelligence.md",
+      "blob": "545cc96160bcc565815b1df37a2f759aee2a7587",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-publication-anchor-recheck.md",
+      "blob": "49d9f0256e53e5578a7a4eb19d72bc701d84ef22",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-therapeutic-innovation.md",
+      "blob": "37127d1c53b793dfd840aea3d9b40f3b5d80486f",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/evidence-reviews/2026-transition-regional-anchor-recheck.md",
+      "blob": "e4dea9050937cea2c09328e4273419db627735e5",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/protocols/uncertainty-aware-capacity-selection.md",
+      "blob": "086e589d9d86a18cff6a9570c4152bf743cbafd9",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/abundant-access/README.md",
+      "blob": "f5819bd3d1b7972ac88bad684e201a88a895e5df",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/discovery-verification/README.md",
+      "blob": "72546c8552aa5bd1d1be1badf7a8bb27b9b7fcae",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/hospital-flow/README.md",
+      "blob": "5ebd902159e983ef55beddc9f86137672469726a",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/longitudinal-prevention/README.md",
+      "blob": "3ee8a53bab0ef1aa8349a2d95d0bd046cb364d8e",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/multiresource-2040/README.md",
+      "blob": "0e6b68de5a592b552a93e46fd68dab1d086fa871",
+      "state": "retrieved"
+    }
+  ]
+}

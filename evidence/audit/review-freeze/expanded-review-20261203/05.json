@@ -1,0 +1,398 @@
+{
+  "base": "93a25ad2a8059a1818d1b8822e76995134c6de32",
+  "summary": {
+    "documents": 3,
+    "lines": 138,
+    "definitions": 24,
+    "linkedDefinitions": 24,
+    "anchors": 31,
+    "citedSources": [
+      "E012",
+      "E035",
+      "E036",
+      "E121",
+      "E225",
+      "E226",
+      "E227",
+      "E228",
+      "E229",
+      "E230",
+      "E231",
+      "E232",
+      "E310",
+      "E311",
+      "E400",
+      "E401",
+      "E402",
+      "E403",
+      "E404",
+      "E405",
+      "E428",
+      "E429",
+      "E430",
+      "E431"
+    ],
+    "explicitSources": [
+      "E012",
+      "E035",
+      "E036",
+      "E121",
+      "E225",
+      "E226",
+      "E227",
+      "E228",
+      "E229",
+      "E230",
+      "E231",
+      "E232",
+      "E310"
+    ],
+    "explicitClaims": [],
+    "issues": [],
+    "unknownSourceMentions": [],
+    "scientificSupportAssessed": false
+  },
+  "documents": [
+    {
+      "blob": "37127d1c53b793dfd840aea3d9b40f3b5d80486f",
+      "path": "research/evidence-reviews/2026-therapeutic-innovation.md",
+      "lineCount": 42,
+      "definitions": 8,
+      "anchors": 8,
+      "linkedDefinitions": 8,
+      "citedSources": [
+        "E310",
+        "E311",
+        "E400",
+        "E401",
+        "E402",
+        "E403",
+        "E404",
+        "E405"
+      ],
+      "explicitSources": [
+        "E310"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e310",
+          "line": 27,
+          "ids": [
+            "E310"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e311",
+          "line": 29,
+          "ids": [
+            "E311"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e400",
+          "line": 31,
+          "ids": [
+            "E400"
+          ],
+          "uses": [
+            11
+          ]
+        },
+        {
+          "key": "hc-e401",
+          "line": 33,
+          "ids": [
+            "E401"
+          ],
+          "uses": [
+            11
+          ]
+        },
+        {
+          "key": "hc-e402",
+          "line": 35,
+          "ids": [
+            "E402"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e403",
+          "line": 37,
+          "ids": [
+            "E403"
+          ],
+          "uses": [
+            13
+          ]
+        },
+        {
+          "key": "hc-e404",
+          "line": 39,
+          "ids": [
+            "E404"
+          ],
+          "uses": [
+            17
+          ]
+        },
+        {
+          "key": "hc-e405",
+          "line": 41,
+          "ids": [
+            "E405"
+          ],
+          "uses": [
+            17
+          ]
+        }
+      ],
+      "relativeLinkCount": 8
+    },
+    {
+      "blob": "57bc2d27af5e7f02ec21ab620e640082e0bfee39",
+      "path": "research/evidence-reviews/2026-transition-finance.md",
+      "lineCount": 32,
+      "definitions": 6,
+      "anchors": 6,
+      "linkedDefinitions": 6,
+      "citedSources": [
+        "E012",
+        "E121",
+        "E428",
+        "E429",
+        "E430",
+        "E431"
+      ],
+      "explicitSources": [
+        "E012",
+        "E121"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e012",
+          "line": 21,
+          "ids": [
+            "E012"
+          ],
+          "uses": [
+            5
+          ]
+        },
+        {
+          "key": "hc-e121",
+          "line": 23,
+          "ids": [
+            "E121"
+          ],
+          "uses": [
+            7
+          ]
+        },
+        {
+          "key": "hc-e428",
+          "line": 25,
+          "ids": [
+            "E428"
+          ],
+          "uses": [
+            5
+          ]
+        },
+        {
+          "key": "hc-e429",
+          "line": 27,
+          "ids": [
+            "E429"
+          ],
+          "uses": [
+            9
+          ]
+        },
+        {
+          "key": "hc-e430",
+          "line": 29,
+          "ids": [
+            "E430"
+          ],
+          "uses": [
+            11
+          ]
+        },
+        {
+          "key": "hc-e431",
+          "line": 31,
+          "ids": [
+            "E431"
+          ],
+          "uses": [
+            13
+          ]
+        }
+      ],
+      "relativeLinkCount": 6
+    },
+    {
+      "blob": "44a5ce70feaf1318e22af9baf5fba67a6fff42c5",
+      "path": "research/evidence-reviews/2026-workforce-and-quantitative-transition.md",
+      "lineCount": 64,
+      "definitions": 10,
+      "anchors": 17,
+      "linkedDefinitions": 10,
+      "citedSources": [
+        "E035",
+        "E036",
+        "E225",
+        "E226",
+        "E227",
+        "E228",
+        "E229",
+        "E230",
+        "E231",
+        "E232"
+      ],
+      "explicitSources": [
+        "E035",
+        "E036",
+        "E225",
+        "E226",
+        "E227",
+        "E228",
+        "E229",
+        "E230",
+        "E231",
+        "E232"
+      ],
+      "explicitClaims": [],
+      "unknownExplicitSources": [],
+      "issues": [],
+      "scientificSupportAssessed": false,
+      "footnotes": [
+        {
+          "key": "hc-e035",
+          "line": 45,
+          "ids": [
+            "E035"
+          ],
+          "uses": [
+            21
+          ]
+        },
+        {
+          "key": "hc-e036",
+          "line": 47,
+          "ids": [
+            "E036"
+          ],
+          "uses": [
+            21
+          ]
+        },
+        {
+          "key": "hc-e225",
+          "line": 49,
+          "ids": [
+            "E225"
+          ],
+          "uses": [
+            7,
+            39
+          ]
+        },
+        {
+          "key": "hc-e226",
+          "line": 51,
+          "ids": [
+            "E226"
+          ],
+          "uses": [
+            11,
+            39
+          ]
+        },
+        {
+          "key": "hc-e227",
+          "line": 53,
+          "ids": [
+            "E227"
+          ],
+          "uses": [
+            21,
+            39
+          ]
+        },
+        {
+          "key": "hc-e228",
+          "line": 55,
+          "ids": [
+            "E228"
+          ],
+          "uses": [
+            33,
+            39
+          ]
+        },
+        {
+          "key": "hc-e229",
+          "line": 57,
+          "ids": [
+            "E229"
+          ],
+          "uses": [
+            39
+          ]
+        },
+        {
+          "key": "hc-e230",
+          "line": 59,
+          "ids": [
+            "E230"
+          ],
+          "uses": [
+            15,
+            39
+          ]
+        },
+        {
+          "key": "hc-e231",
+          "line": 61,
+          "ids": [
+            "E231"
+          ],
+          "uses": [
+            27,
+            39
+          ]
+        },
+        {
+          "key": "hc-e232",
+          "line": 63,
+          "ids": [
+            "E232"
+          ],
+          "uses": [
+            15,
+            39
+          ]
+        }
+      ],
+      "relativeLinkCount": 10
+    }
+  ]
+}

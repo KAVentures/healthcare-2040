@@ -1,0 +1,75 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "implementation/prevention/LONGITUDINAL_SERVICE.md",
+      "blob": "fb3119e80b805eaa1228a46410ab5153385656c8",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/prevention/POLICY_PROGRAMME.md",
+      "blob": "0a9804e88f238ac14026969d2d427049d1256ebb",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/prevention/README.md",
+      "blob": "a8f496f1b6d53a3feb113d44db85efa0477635f5",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/primary-community-2040/README.md",
+      "blob": "22a28a8141662a54b4b70c362ea66d839820a1f9",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/public-health-2040/INTERVENTION_EVALUATION.md",
+      "blob": "dfb8877b0fc38a3ebc6517a2ffbd0a83cf6a9152",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/public-health-2040/README.md",
+      "blob": "c9ffa19065e34dfd9213f6331b8cd96128f41496",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/public-health-2040/REPRESENTATIVENESS.md",
+      "blob": "362a5bc6485145af3317e7098759eed927cd4116",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/regional-networks-2040/README.md",
+      "blob": "5824dc4fd63612010a3b784aff7994657e76fd56",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/research-native/README.md",
+      "blob": "b52b8499df9b22836536b356ff810755d241322d",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/resource-constrained-2040/README.md",
+      "blob": "051c281b2dbc15d2a1ad0861fab92a770c0d091e",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/responsibility-2040/README.md",
+      "blob": "923e763caf4a89823ec933b18ac87ee0027377b4",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/safety-frontier/README.md",
+      "blob": "63b6b5ec3fd5dee59705dcd6b54955519822f2af",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/specialties/DECISION_PLAYBOOK.md",
+      "blob": "a3f6009049e8679bf32433092f5724e7e79299a3",
+      "state": "retrieved"
+    },
+    {
+      "path": "implementation/specialties/README.md",
+      "blob": "a55a3e6e8d0e27ebfe6185214e9855b75a7bd37c",
+      "state": "retrieved"
+    }
+  ]
+}
