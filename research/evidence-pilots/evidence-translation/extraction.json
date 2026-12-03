@@ -1,0 +1,77 @@
+{
+  "schema": "hc2040-evidence-translation/0.1",
+  "checked": "2026-12-03",
+  "family": {
+    "historical": "E242",
+    "later": "E525",
+    "laterDate": "2026-06-22",
+    "sameHeadline": true,
+    "fullVersionDiff": null,
+    "studies": 292,
+    "arms": 678,
+    "mainStudies": 177,
+    "outcomes": 558,
+    "lowRisk": 133,
+    "unclearRisk": 41,
+    "highRisk": 113,
+    "lowMiddleIncomeStudies": 26,
+    "physicianRecipientStudies": 237,
+    "prescribingStudies": 138,
+    "testOrderingStudies": 103,
+    "educationArms": 377,
+    "reminderArms": 100,
+    "medianPP": 2.7,
+    "iqrPP": [
+      0,
+      8.6
+    ],
+    "meanPP": 6.2,
+    "meanCI": [
+      4.1,
+      8.2
+    ],
+    "oddsRatio": 1.47,
+    "oddsCI": [
+      1.31,
+      1.64
+    ],
+    "reviewRatedCertainty": "moderate",
+    "historicalPrescribingRow": {
+      "point": 6.1,
+      "interval": [
+        2.2,
+        4.5
+      ],
+      "usable": false
+    },
+    "actualPatientEffect": null,
+    "aiIncrementalEffect": null
+  },
+  "framework": {
+    "canonical": "E128",
+    "related": [
+      "E140",
+      "E308"
+    ],
+    "published": "2026-01-10",
+    "versionOfRecord": "2026-02-16",
+    "records": 12151,
+    "websites": 25,
+    "documents": 96,
+    "databases": 5,
+    "pillars": 6,
+    "steps": 10,
+    "phases": [
+      4,
+      3,
+      3
+    ],
+    "empiricalEffect": null
+  },
+  "limitations": [
+    "No duplicate review pooling.",
+    "No recovered individual study estimates or full version diff.",
+    "Risk-category counts do not sum to 292; residual retained without inferred category.",
+    "Framework is a guidance synthesis, not measured clinical efficacy."
+  ]
+}
