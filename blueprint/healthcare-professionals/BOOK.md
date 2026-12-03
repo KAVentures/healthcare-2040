@@ -85,6 +85,12 @@ Where review is necessary, evaluation should examine its actual value: material 
 
 ## 5. The patient journey is your unit of improvement
 
+### Correct information must be understood, not merely sent
+
+Comparative studies of discharge instruction translation found substantial variation across languages and evaluation designs. A high sentence-accuracy rate does not exclude errors in the full instruction set. A 2025 professional-translation comparison and a 2026 study using a different noninferiority margin and tool configuration cannot establish a universal translation-safety conclusion. [^hc-e527][^hc-e528][^hc-e529]
+
+A randomized comparison of human telephone and video interpretation found a difference in observed diagnosis comprehension, illustrating why the ordinary alternative also deserves measurement. [^hc-e530] In a local evaluation, preserve the patient's stated language and accessibility preferences, qualified support, exact source and translated versions, independent assessment, actual receipt, opportunity for questions and independently assessed understanding. A source change may require correction of information already received. Do not equate fluent text, a sent flag or a read receipt with comprehension. The [local worksheet](../../research/evidence-pilots/language-access/FIELD_RECORD.md) is a research aid, not a clinical translation rule.
+
 A patient may move through several teams during a single illness. Even excellent work at one stage can be undermined by an unavailable next service. A useful intervention must be evaluated where its outputs go.
 
 In emergency care, faster documentation or assessment may help a clinician, but if patients cannot move to staffed inpatient beds, throughput may change little. On a ward, a draft discharge summary may reduce work, but the patient still needs the required clinical assessment, appropriate medication information, an available receiving service and reliable follow-up. In primary care, a faster referral process may create additional specialist workload.
@@ -654,3 +660,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [Source record E525](../../evidence/SOURCES.md#e525).
 
 [^hc-e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).
+
+[^hc-e527]: Kong M et al. Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis. BMJ Qual Saf. 2026;35:150–158. https://doi.org/10.1136/bmjqs-2024-018384 [Source record E527](../../evidence/SOURCES.md#e527).
+
+[^hc-e528]: Martos M et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8:e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312 [Source record E528](../../evidence/SOURCES.md#e528).
+
+[^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
+
+[^hc-e530]: Lion KC et al. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169:1117–1125. https://pubmed.ncbi.nlm.nih.gov/26501862/ [Source record E530](../../evidence/SOURCES.md#e530).
