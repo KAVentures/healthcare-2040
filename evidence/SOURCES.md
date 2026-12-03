@@ -2776,3 +2776,18 @@ Primary PubMed abstract and figure captions opened 2026-12-03. Patient-month den
 Effectiveness of different de-implementation strategies in primary care: systematic review and meta-analysis. BMJ Med. 2025;4:e001343. https://doi.org/10.1136/bmjmed-2025-001343
 
 Indexed publisher and primary abstract checked 2026-12-03. Search through July 2024; 140 eligible trials. Overlap with individual reports must be mapped; not AI-specific.
+
+## E543
+Hanley JA, Lippman-Hand A. If nothing goes wrong, is everything all right? Interpreting zero numerators. JAMA. 1983;249:1743–1745. https://doi.org/10.1001/jama.1983.03330370053031
+
+Indexed primary identity checked 2026-12-03. Methodology; full-text appraisal pending.
+
+## E544
+CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomised trials. BMJ. 2023;381:e073725. https://doi.org/10.1136/bmj-2022-073725
+
+Indexed publisher reporting guidance checked 2026-12-03. Not AI effect evidence.
+
+## E545
+US FDA. Non-Inferiority Clinical Trials to Establish Effectiveness: Guidance for Industry. November 2016. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials
+
+Official guidance landing page checked 2026-12-03. Drug effectiveness guidance, not AI authorization.

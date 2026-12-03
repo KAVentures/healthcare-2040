@@ -1,0 +1,10 @@
+function zeroN(m,alpha=.05){if(!(m>0&&m<1&&alpha>0&&alpha<1))throw Error("probability");return Math.ceil(Math.log(alpha)/Math.log1p(-m));}
+
+function zeroUpper(n,alpha=.05){if(!Number.isSafeInteger(n)||n<1||!(alpha>0&&alpha<1))throw Error("input");return -Math.expm1(Math.log(alpha)/n);}
+
+function logical(n,o,k){if(![n,o,k].every(Number.isSafeInteger)||n<=0||k<0||o<k||n<o)throw Error("input");return {lower:k/n,upper:(k+n-o)/n,unknown:n-o};}
+
+function restore(days,burst,ordinary,incoming,capacity,window){if(!Array.from(arguments).every(x=>Number.isSafeInteger(x)&&x>=0)||!days||!window)throw Error("input");let q=[],total=0,done=0,late=0,lost=0;for(let t=0;t<days;t++){let n=incoming+(t===0?burst:0);total+=n;if(n)q.push([t,n]);let spare=Math.max(0,capacity-ordinary);lost+=Math.max(0,ordinary-capacity);while(spare&&q.length){let item=q[0],x=Math.min(spare,item[1]);item[1]-=x;spare-=x;done+=x;if(t-item[0]>=window)late+=x;if(!item[1])q.shift();}}let remaining=q.reduce((s,x)=>s+x[1],0),overdue=q.filter(x=>days-x[0]>=window).reduce((s,x)=>s+x[1],0);if(total!==done+remaining)throw Error("conservation");return {total,done,late,lost,remaining,overdue};}
+
+function grid(){let rows=0,logicalPass=0,completePass=0;for(const n of [100,300,1000,3000,10000])for(const missing of [0,.001,.005,.01,.025,.05])for(const threshold of [.001,.002,.005,.01]){let o=n-Math.floor(n*missing);let l=logical(n,o,0);rows++;if(l.upper<=threshold)logicalPass++;if(o===n&&zeroUpper(n)<=threshold)completePass++;}let queues=0,joint=0,overdue=0,ordinaryLost=0;for(const days of [7,14,30])for(const burst of [0,5,20,50])for(const ordinary of [5,10,15,20])for(const incoming of [0,2,5,10])for(const capacity of [10,15,20,25])for(const window of [1,3,7]){let q=restore(days,burst,ordinary,incoming,capacity,window);queues++;if(!q.late&&!q.remaining&&!q.lost)joint++;if(q.overdue)overdue++;if(q.lost)ordinaryLost++;}return {rows,logicalPass,completePass,queues,joint,overdue,ordinaryLost,zeroSample:[.001,.002,.005,.01].map(m=>({m,n95:zeroN(m),n975:zeroN(m,.025)}))};}
+export {zeroN,zeroUpper,logical,restore,grid};
