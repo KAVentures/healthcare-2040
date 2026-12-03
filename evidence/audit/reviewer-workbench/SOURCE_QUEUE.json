@@ -1,0 +1,2900 @@
+{
+  "base": "160d13e5b8c25da2e129684f53441bcabacce1bd",
+  "sourceCount": 322,
+  "withSelectedLexicalHits": 259,
+  "withoutSelectedLexicalHits": 63,
+  "rows": [
+    {
+      "id": "E007",
+      "selectedPassageCount": 7,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-administrative-redesign.md",
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-clinical-pathways.md",
+        "research/evidence-reviews/2026-pathway-productivity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E008",
+      "selectedPassageCount": 7,
+      "selectedDocuments": [
+        "research/evidence-pilots/oversight-failure/EVIDENCE.md",
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md",
+        "research/evidence-reviews/2026-safety-capability-frontier.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E009",
+      "selectedPassageCount": 5,
+      "selectedDocuments": [
+        "research/evidence-pilots/oversight-failure/EVIDENCE.md",
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E010",
+      "selectedPassageCount": 7,
+      "selectedDocuments": [
+        "research/evidence-pilots/oversight-failure/EVIDENCE.md",
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md",
+        "research/evidence-reviews/2026-safety-capability-frontier.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E011",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E012",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-transition-finance.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E013",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E014",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E015",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E017",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-acute-care-monitoring.md",
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-pathway-productivity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E018",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E019",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E020",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E021",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E022",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E023",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E024",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E025",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E029",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E030",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E031",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E032",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E033",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-acute-care-monitoring.md",
+        "research/evidence-reviews/2026-pathway-productivity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E035",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-pathway-productivity.md",
+        "research/evidence-reviews/2026-workforce-and-quantitative-transition.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E036",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-pathway-productivity.md",
+        "research/evidence-reviews/2026-workforce-and-quantitative-transition.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E040",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-human-ai-work-allocation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E041",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-human-ai-work-allocation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E042",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-human-ai-work-allocation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E043",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-human-ai-work-allocation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E044",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-human-ai-work-allocation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E045",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E046",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E048",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E051",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E053",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E055",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E058",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E061",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E063",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E064",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E065",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E066",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E067",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E068",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E069",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E070",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md",
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E074",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E075",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E077",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E078",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E079",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-international-infrastructure.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E080",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E081",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E082",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E083",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E084",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-portability-standards.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E085",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E086",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E088",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md",
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E091",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E093",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E094",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E095",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E096",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E097",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E098",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E100",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E101",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E102",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E103",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E104",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E105",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E106",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-autonomy-and-acceleration.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E108",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E109",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E111",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E113",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E115",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E116",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E117",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-acute-care-monitoring.md",
+        "research/evidence-reviews/2026-clinical-pathways.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E122",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E124",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E126",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E127",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md",
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E129",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md",
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E130",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-structural-baseline.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E131",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E132",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E133",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E136",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E137",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E138",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E139",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-learning-healthcare.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E144",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E145",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E146",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E148",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E149",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E151",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E152",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E153",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E154",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-investment-complementarity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E157",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E159",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E160",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E161",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E164",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E165",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E166",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E167",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E168",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-access-and-equity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E170",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E172",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E174",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E175",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E176",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E179",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md",
+        "research/evidence-reviews/2026-primary-community-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E180",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md",
+        "research/evidence-reviews/2026-primary-community-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E181",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E182",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E185",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-institutional-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E188",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E190",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E192",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E194",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-precision-diagnostics.md",
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E195",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E197",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E198",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E200",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-acute-care-monitoring.md",
+        "research/evidence-reviews/2026-hospital-operating-model.md",
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E201",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E202",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E203",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E205",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-specialty-transformation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E209",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-national-implementation-gap.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E211",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-national-implementation-gap.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E212",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-national-implementation-gap.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E213",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-national-implementation-gap.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E227",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-workforce-and-quantitative-transition.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E231",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-workforce-and-quantitative-transition.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E232",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-workforce-and-quantitative-transition.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E233",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E238",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E241",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E244",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E246",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E247",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E249",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E251",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E256",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E257",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E261",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E262",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E263",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E264",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-clinical-agents.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E267",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-abundant-intelligence-economics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E271",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-abundant-intelligence-economics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E280",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E281",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E287",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-safety-capability-frontier.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E289",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-safety-capability-frontier.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E290",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-safety-capability-frontier.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E298",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E331",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-cross-setting-transitions.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E334",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-cross-setting-transitions.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E338",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-regional-network-access.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E340",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-regional-network-access.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E347",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-resource-constrained-care.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E359",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-mental-health-continuity.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E362",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-public-health-intelligence.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E363",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-public-health-intelligence.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E369",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-public-health-intelligence.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E372",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-public-health-intelligence.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E377",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-portability-standards.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E378",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-portability-standards.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E379",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-portability-standards.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E380",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-portability-standards.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E381",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-portability-standards.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E382",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "research/evidence-reviews/2026-federated-context.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E383",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "research/evidence-reviews/2026-federated-context.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E384",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-federated-context.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E385",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "research/evidence-reviews/2026-federated-context.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E386",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-federated-context.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E387",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E388",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E389",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E390",
+      "selectedPassageCount": 6,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/retained-competence/EVIDENCE.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E391",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E392",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E393",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E394",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-clinical-authority.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E395",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-clinical-authority.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E396",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-clinical-authority.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E397",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-clinical-authority.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E398",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-clinical-authority.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E399",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-clinical-authority.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E400",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-therapeutic-innovation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E401",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-therapeutic-innovation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E402",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-therapeutic-innovation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E403",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-therapeutic-innovation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E404",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-therapeutic-innovation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E405",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-therapeutic-innovation.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E406",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E407",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E408",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E409",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E410",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E411",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E412",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E413",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E414",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E415",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-healthy-lifespan.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E416",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E417",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E418",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E419",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E420",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E421",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E422",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E423",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E424",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/public/BOOK.md",
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E425",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E426",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E427",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-physical-care-robotics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E428",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-transition-finance.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E429",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-transition-finance.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E430",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-transition-finance.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E431",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-transition-finance.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E432",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-national-rollout.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E433",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E434",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E435",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E436",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E437",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E438",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E439",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E440",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-precision-diagnostics.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E441",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-acute-care-monitoring.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E442",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-acute-care-monitoring.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E443",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-acute-care-monitoring.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E444",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-reviews/2026-acute-care-monitoring.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E445",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-acute-care-monitoring.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E446",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-public-health-intelligence.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E447",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E448",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E449",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E450",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E451",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E452",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E453",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E454",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "blueprint/policymakers/BOOK.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E455",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E458",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E459",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E460",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E461",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E462",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E466",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/follow-up/EXTRACTION.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E467",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-pilots/screening-investment/SOURCE_CHECK.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E468",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "research/evidence-pilots/screening-investment/SOURCE_CHECK.md",
+        "research/evidence-reviews/2026-capability-and-safety.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E469",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E470",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E471",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E472",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E473",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E474",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E475",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E476",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E477",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E478",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-pilots/screening-investment/SOURCE_CHECK.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E479",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E480",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E481",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E482",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E483",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E484",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E485",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E486",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E487",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E488",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E489",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E490",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E491",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E492",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E493",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E494",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E495",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E496",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E497",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E498",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E499",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E500",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E501",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E502",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E503",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E504",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E505",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E506",
+      "selectedPassageCount": 0,
+      "selectedDocuments": [],
+      "disposition": "review relevance; no selected lexical hit",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E507",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E508",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E509",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E510",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/assisted-telemedicine/EXTRACTION.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E511",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-pilots/administrative-workflows/EXTRACTION.md",
+        "research/evidence-reviews/2026-administrative-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E512",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-reviews/2026-administrative-redesign.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E513",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/service-continuity/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E514",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/service-continuity/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E515",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/service-continuity/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E516",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/service-continuity/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E517",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/service-continuity/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E518",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-pilots/prevention-participation/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E519",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "research/evidence-pilots/prevention-participation/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E520",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-pilots/retained-competence/EVIDENCE.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E521",
+      "selectedPassageCount": 5,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/retained-competence/EVIDENCE.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E522",
+      "selectedPassageCount": 2,
+      "selectedDocuments": [
+        "research/evidence-pilots/retained-competence/EVIDENCE.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E523",
+      "selectedPassageCount": 5,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/retained-competence/EVIDENCE.md",
+        "research/evidence-reviews/2026-medical-education-retention.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E524",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/stewardship/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E525",
+      "selectedPassageCount": 5,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/evidence-translation/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E526",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/language-access/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E527",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/language-access/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E528",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/language-access/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E529",
+      "selectedPassageCount": 4,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "blueprint/public/BOOK.md",
+        "research/evidence-pilots/language-access/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E530",
+      "selectedPassageCount": 3,
+      "selectedDocuments": [
+        "blueprint/healthcare-professionals/BOOK.md",
+        "blueprint/policymakers/BOOK.md",
+        "research/evidence-pilots/language-access/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    },
+    {
+      "id": "E531",
+      "selectedPassageCount": 1,
+      "selectedDocuments": [
+        "research/evidence-pilots/language-access/EVIDENCE.md"
+      ],
+      "disposition": "review prose use and possible graph linkage",
+      "independentReview": "pending"
+    }
+  ],
+  "notice": "Direct claim-source relation only. A source may be cited in prose, linked elsewhere or relevant without a registered claim. No automatic deletion or evidence grading."
+}
