@@ -54,13 +54,13 @@ export function codingArithmetic(x){
   actualPatientOutcome:null,actualCashSaved:null,causalInferenceFromPooledNotes:false};
 }
 function summarizeStrata(a,list){
- const rows=list.map(p=>({id:p.id,control:p.control,intervention:p.intervention,...countContrast(p.control,p.intervention,"denied")}));
+ const rows=list.map(p=>({id:p.id,control:p.control,intervention:p.intervention,contrast:countContrast(p.control,p.intervention,"denied")}));
  const residual={id:"not-listed",control:{n:a.control.n-sum(list.map(p=>p.control.n)),denied:a.control.denied-sum(list.map(p=>p.control.denied))},intervention:{n:a.intervention.n-sum(list.map(p=>p.intervention.n)),denied:a.intervention.denied-sum(list.map(p=>p.intervention.denied))}};
  for(const arm of [residual.control,residual.intervention])need(nat(arm.n)&&nat(arm.denied)&&arm.denied<=arm.n,"inconsistent stratum totals");
  if(residual.control.n===0&&residual.intervention.n===0)need(residual.control.denied===0&&residual.intervention.denied===0,"residual events without denominator");
  else{
   // Both arms have support in this extraction. Fail closed if one does not.
-  rows.push({...residual,...countContrast(residual.control,residual.intervention,"denied")});
+  rows.push({...residual,contrast:countContrast(residual.control,residual.intervention,"denied")});
  }
  const cWeights=rows.map(p=>p.control.n/a.control.n),iWeights=rows.map(p=>p.intervention.n/a.intervention.n);
  const controlStandardized=sum(rows.map((p,j)=>cWeights[j]*p.control.denied/p.control.n));
