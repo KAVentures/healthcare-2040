@@ -1,0 +1,75 @@
+{
+  "base": "374fb3e842fed8bd771bcecaacd62ffc1c8d0eb9",
+  "rows": [
+    {
+      "path": "research/simulations/projection-2040/README.md",
+      "blob": "cf29531acaa4eec8d9c55a2a584ae2c9bc271a01",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/regional-access/README.md",
+      "blob": "333bc80fae43602b205d0584b5524272f29f5df9",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/robust-investment/RESULTS.md",
+      "blob": "027a47219eeb872708d799da7b6157dcab10bc1d",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/screening-capacity/README.md",
+      "blob": "9d06b2f8d96ccaea5d161613a988ba5b6aac0a5e",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/transition-interface/README.md",
+      "blob": "b7a05770c4de0dc8d1ce5fb63950f24943c36de8",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/simulations/uncertainty-aware-capacity-selection/README.md",
+      "blob": "a9863196f7b5f4077bd20098a9f83f0ce975007d",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/001-investment-complementarity.md",
+      "blob": "833156a615eabd6639142076fe1c851f9fe0687e",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/002-cheaper-cognition.md",
+      "blob": "0f14029d52639a3a167dc2bf99d085fce97c8817",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/004-access-and-denominators.md",
+      "blob": "b34e532f20ef6e52f6732ffe742091e73e426e79",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/005-evaluation-reuse.md",
+      "blob": "57901a82b275c21c213c48e53d3ac855fce14747",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/013-portfolio-dividend.md",
+      "blob": "9ed3ed51eaf0192d369a74c494f21774d826eb05",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/018-transportability-bounds.md",
+      "blob": "dc7b681500c03cd180fbf5e0e6dae0d0c1722360",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/027-panel-denominators.md",
+      "blob": "7ff11f37afbd5f0f88a7f3c178c533d390b950b7",
+      "state": "retrieved"
+    },
+    {
+      "path": "research/working-papers/030-competence-retention.md",
+      "blob": "708ba9ada9d3f2a2ea2e35b1e892a58028db3829",
+      "state": "retrieved"
+    }
+  ]
+}
