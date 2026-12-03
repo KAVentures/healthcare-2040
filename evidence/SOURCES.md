@@ -2650,3 +2650,8 @@ Primary PubMed abstract inspected 2026-12-03. Selected narratives among safety r
 ASTP/ONC. 2025 SAFER Guide: Contingency Planning. https://healthit.gov/resources/2025-safer-guide-contingency-planning/ ; https://healthit.gov/clinical-quality-and-safety/safer-guides/selecting-or-upgrading-health-it/
 
 Official indexed HTML landing/overview checked 2026-12-03. Resource page updated May 6, 2026. Guidance identity and scope only; underlying PDF not appraised, no legal compliance or clinical readiness established.
+
+## E518
+Lalani B, Siew G, Valdez Y et al. User Engagement and Feature Preferences in an AI-Powered mHealth Intervention for Diabetes Prevention: Secondary Analysis of a Randomized Controlled Trial. JMIR Mhealth Uhealth. 2026;14:e92981. https://doi.org/10.2196/92981 ; https://pubmed.ncbi.nlm.nih.gov/42685343/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13583526/
+
+Primary PMC HTML Methods and Results inspected 2026-12-03. Post hoc complete-case analysis of 151 AI-assigned participants from E239 (NCT05056376); same trial family, not an independent trial. Observational engagement associations and feature survey (128 respondents); residual confounding, selection and reverse causation possible. No engagement intervention effect established.
