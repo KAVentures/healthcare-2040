@@ -1627,9 +1627,9 @@ A Digital Care Plan Nudge to Improve Primary Care Outcomes. 2025. https://pubmed
 Indexed primary abstract; direct PubMed browser challenge. Cluster randomized; appointment completion result post hoc.
 
 ## E323
-Wynberg et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/
+Wynberg E et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis. 2026;164:108382. https://pubmed.ncbi.nlm.nih.gov/41520774/ ; https://doi.org/10.1016/j.ijid.2026.108382
 
-Primary abstract opened. DOI 10.1016/j.ijid.2026.108382. Thirty primary health centres, 4,752 participants. Not a frontier LLM trial.
+Primary PubMed abstract rechecked 2026-12-03; indexed PMC excerpts, direct PMC unavailable. Thirty facilities, 4752 enrolled; crude prescription 56.1% versus 60.5%, adjusted OR 0.64 (0.20–1.99). No significant reduction established. Not a frontier LLM trial.
 
 ## E324
 Primary Care Telemedicine vs In-Person Antibiotic Prescribing for Pediatric Respiratory Tract Infections. 2026. https://pubmed.ncbi.nlm.nih.gov/42065885/
@@ -1785,9 +1785,9 @@ A cluster randomized trial assessing the effect of a digital health algorithm on
 Indexed primary abstract. Clinical decision-support package with point-of-care tests, training and mentorship. Potential overlap with related ePOCT+ reports; verify before pooling.
 
 ## E353
-Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. https://pubmed.ncbi.nlm.nih.gov/41746877/
+Kulinkina AV et al. Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. PLoS Med. 2026;23:e1004692. https://pubmed.ncbi.nlm.nih.gov/41746877/ ; https://doi.org/10.1371/journal.pmed.1004692
 
-Indexed primary abstract. Geographical allocation and heterogeneous uptake. No treatment-effect estimate extracted.
+Indexed primary abstract and PMC/publisher main-text excerpts rechecked 2026-12-03. Geographically allocated, 32 facilities, 47,822 new consultations; selected per-protocol and ITT sensitivity analyses differ. Day-7 failure noninferiority does not erase higher severe-outcome and hospitalization estimates in intervention-control comparison. Abstract and main text differ on lower PP prescription difference confidence bound. Full supplement appraisal pending.
 
 ## Mental healthcare continuity — 2026-11-30
 
@@ -2681,3 +2681,8 @@ Indexed publisher and primary abstract checked 2026-12-03; direct PubMed browser
 Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 ; https://pubmed.ncbi.nlm.nih.gov/43042411/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13773652/
 
 Indexed primary abstract and PMC main-text excerpts checked 2026-12-03; direct PMC unavailable. Five randomized trials, 3158 patients, current assisted performance; prediction intervals cross null and no included trial evaluated subsequent unaided retention. Contains related primary evidence, not an additional independent trial. Publisher date metadata inconsistent; year retained only.
+
+## E524
+Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 ; https://pubmed.ncbi.nlm.nih.gov/38110580/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10803249/
+
+Primary indexed abstract and figure-caption excerpts checked 2026-12-03. Published online 18 December 2023; 40 Tanzanian facilities, 44,306 included consultations; algorithm plus point-of-care tests and mentorship. Prespecified day-7 clinical failure noninferiority, distinct PP and ITT denominators. No isolated algorithm effect or resistance endpoint established; full appraisal pending.

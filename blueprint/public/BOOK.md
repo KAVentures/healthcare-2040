@@ -265,6 +265,12 @@ In a better-connected healthcare system, professionals could more easily ask for
 
 Existing research suggests that shared referral systems can sometimes shorten waits, but moving services farther away can make access harder. People should have appropriate choices, including accessible alternatives if digital care is not suitable. A good system measures whether people receive the care they need, not merely how many messages or appointments it produces. [^hc-e335]
 
+### The right treatment must actually reach the patient
+
+Studies of digital decision support in primary care have had different results. A trial in Cambodia did not show a clear reduction in antibiotic prescribing, while a trial in Tanzania found a large reduction and met its study's short-term recovery-related safety criterion. Research in Rwanda reported fewer prescriptions but also raised questions about some serious outcomes. [^hc-e323][^hc-e524][^hc-e353]
+
+The purpose of better technology is not simply to give fewer medicines. It is to help people receive appropriate care, including medicine when needed, and to make sure that follow-up and referrals work. Healthcare services should check how patients actually fare, not just how many recommendations the computer makes.
+
 ## Follow-up that reaches the patient
 
 Healthcare sometimes involves several steps: a result, a conversation, a further appointment or treatment. A better system should help the responsible team know whether those steps actually happened, while respecting your choice and privacy. A reminder may help, but it does not create an appointment or make treatment available. Some ordinary outreach programmes have improved follow-up, while other approaches have not demonstrated improvement. AI should be studied against these services, not assumed to be better.
@@ -539,3 +545,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e521]: Pedersen TA et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy. 2026;58:1003–1014. https://doi.org/10.1055/a-2858-7084 [Source record E521](../../evidence/SOURCES.md#e521).
 
 [^hc-e523]: Altal H et al. Artificial Intelligence-Assisted Colonoscopy Improves Adenoma Detection by Trainee and Less-Experienced Endoscopists: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [Source record E523](../../evidence/SOURCES.md#e523).
+
+[^hc-e323]: Wynberg E et al. Impact of an electronic clinical decision support algorithm (eCDSA) on antibiotic prescribing in primary care in Cambodia: A cluster randomised controlled trial. Int J Infect Dis. 2026;164:108382. https://doi.org/10.1016/j.ijid.2026.108382 [Source record E323](../../evidence/SOURCES.md#e323).
+
+[^hc-e353]: Kulinkina AV et al. Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial. PLoS Med. 2026;23:e1004692. https://doi.org/10.1371/journal.pmed.1004692 [Source record E353](../../evidence/SOURCES.md#e353).
+
+[^hc-e524]: Tan R et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care: a cluster randomized controlled trial. Nat Med. 2024;30:76–84. https://doi.org/10.1038/s41591-023-02633-9 [Source record E524](../../evidence/SOURCES.md#e524).

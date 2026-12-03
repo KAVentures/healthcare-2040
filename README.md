@@ -412,3 +412,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Retained professional competence and service resilience
 
 [Research package](research/evidence-pilots/retained-competence/README.md) · [Comparative evidence](research/evidence-pilots/retained-competence/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/retained-competence/PROTOCOL.md) · [Measurement worksheet](research/evidence-pilots/retained-competence/MEASUREMENT.md) · [Reproducible model](research/evidence-pilots/retained-competence/MODEL.md). Separates contemporaneous assistance from delayed independent ability, with versioned assessment accounting and protected-practice resource sensitivity. No actual competency or clinical authority.
+
+## Treatment access and stewardship: completed care rather than prescribing counts
+
+[Research package](research/evidence-pilots/stewardship/README.md) · [Study comparison](research/evidence-pilots/stewardship/EVIDENCE.md) · [Prospective protocol](research/evidence-pilots/stewardship/PROTOCOL.md) · [Field worksheet](research/evidence-pilots/stewardship/FIELD_RECORD.md) · [Model interpretation](research/evidence-pilots/stewardship/MODEL.md). Three distinct cluster studies including null and concerning results; separates actual prescribing, dispensing, referral, independent recovery and service capacity. No prescribing guidance or authorization.
