@@ -1,6 +1,6 @@
 # Interoperability boundaries
 
-FHIR R5 Provenance represents activities, agents and entities related to creation or revision of a resource; the specification discusses overlaps with AuditEvent, versioned references and transaction integrity.[^hc-e592] These are relevant design concepts for an accountable clinical record, not a mapping guarantee.
+FHIR R5 Provenance represents activities, agents and entities related to creation or revision of a resource; the specification discusses overlaps with AuditEvent, versioned references and transaction integrity.[^hc-e599] These are relevant design concepts for an accountable clinical record, not a mapping guarantee.
 
 | Prototype field | Proposed design question |
 |---|---|
@@ -15,4 +15,4 @@ Do not publish this synthetic event schema as a FHIR profile. It does not map to
 
 ## References
 
-[^hc-e592]: HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html [E592](../../../../evidence/SOURCES.md#e592).
+[^hc-e599]: HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html [E599](../../../../evidence/SOURCES.md#e599).

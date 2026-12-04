@@ -3018,11 +3018,46 @@ Yu A, McBeth L, Westcott C, Nicklas JM, Mueller S, Holliman BD, Ozkaynak M, Jone
 Primary PubMed indexed abstract and publisher indexed results inspected 2026-12-04. Thirty accepting-hospital clinicians from one academic centre, qualitative self-report; PMC direct retrieval challenged. Not an intervention-effect estimate.
 
 ## E591
+Semigran HL, Linder JA, Gidengil C, Mehrotra A. Evaluation of symptom checkers for self diagnosis and triage: audit study. BMJ. 2015;351:h3480. https://doi.org/10.1136/bmj.h3480 ; https://pubmed.ncbi.nlm.nih.gov/26157077/
+
+BMJ indexed full-text Results and PubMed abstract inspected 2026-12-04; 45 standardized vignettes, 23 tools, historical versions; repeated evaluations per vignette.
+
+## E592
+Triage Accuracy of Symptom Checker Apps: 5-Year Follow-up Evaluation. J Med Internet Res. 2022;24:e31810. https://doi.org/10.2196/31810 ; https://pubmed.ncbi.nlm.nih.gov/35536633/
+
+Publisher and PubMed indexed primary abstract inspected 2026-12-04; repeated index vignette set from E591, not independent patient cohort.
+
+## E593
+Riboli-Sasco E, El-Osta A, Alaa A et al. Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review. J Med Internet Res. 2023;25:e43803. https://doi.org/10.2196/43803 ; https://pubmed.ncbi.nlm.nih.gov/37266983/
+
+Indexed primary PubMed record and abstract inspected 2026-12-04; studies through February 2022; overlap with E591/E592 to assess.
+
+## E594
+Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/
+
+Indexed primary PMC Methods and Results and publisher Discussion inspected 2026-12-04. Finnish walk-in primary-care population already seeking care; nurse comparator, operational safe definition, developer participation in critical-case review.
+
+## E595
+Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/
+
+Primary PMC abstract, Results, Table 2 and Discussion opened 2026-12-04. Reanalysis of previously collected real patient input; 37 triage cases and 30 diagnosis cases, historical models, no outcome trial.
+
+## E596
+Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/
+
+Primary PubMed bibliographic record and indexed abstract inspected 2026-12-04; non-AI telephone triage; 42 practices, 77% primary outcome availability.
+
+## E597
+The diagnostic and triage accuracy of digital and online symptom checker tools: a systematic review. npj Digit Med. 2022;5:118. https://doi.org/10.1038/s41746-022-00667-w ; https://pubmed.ncbi.nlm.nih.gov/35977992/
+
+Indexed primary publisher Results and PubMed abstract inspected 2026-12-04. Ten heterogeneous studies; overlap with other review and primary reports unresolved.
+
+## E598
 Lamport L. Time, clocks, and the ordering of events in a distributed system. Commun ACM. 1978;21(7):558–565. https://doi.org/10.1145/359545.359563
 
 Bibliographic identity and indexed abstract/introductory text checked 2026-12-04. Distributed event ordering methodology; project uses an assumed authoritative sequence, not Lamport clocks.
 
-## E592
+## E599
 HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html
 
 Official HL7 R5 specification page inspected 2026-12-04. Provenance scope, version-specific references and transaction-pair guidance; not evidence of clinical AI effects or FHIR compliance of the prototype.

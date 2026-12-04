@@ -13,8 +13,8 @@ A stale reopening referring to a different completion freezes the ordered projec
 | Unverified or stale reopening | Invalid transition, freeze ordered projection |
 | Corrected clinical outcome | New evidence and separately reviewed analysis extract |
 
-HL7 FHIR Provenance provides context for version-specific resource history.[^hc-e592] This prototype does not implement FHIR correction semantics, clinical amendments, resource versioning or legal record retention.
+HL7 FHIR Provenance provides context for version-specific resource history.[^hc-e599] This prototype does not implement FHIR correction semantics, clinical amendments, resource versioning or legal record retention.
 
 ## References
 
-[^hc-e592]: HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html [E592](../../../../evidence/SOURCES.md#e592).
+[^hc-e599]: HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html [E599](../../../../evidence/SOURCES.md#e599).

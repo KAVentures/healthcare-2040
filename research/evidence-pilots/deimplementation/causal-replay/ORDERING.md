@@ -1,6 +1,6 @@
 # Explicit sequence, gaps and comparison policies
 
-Lamport formalized event causality as a partial order and provided logical-clock ordering methods.[^hc-e591] This laboratory does not derive order from clocks or implement Lamport clocks. It assumes a separately authenticated authoritative per-obligation contiguous sequence with unique positive integers, starting at one. Without that authority, the claimed convergence does not follow.
+Lamport formalized event causality as a partial order and provided logical-clock ordering methods.[^hc-e598] This laboratory does not derive order from clocks or implement Lamport clocks. It assumes a separately authenticated authoritative per-obligation contiguous sequence with unique positive integers, starting at one. Without that authority, the claimed convergence does not follow.
 
 ## Ordered projection
 
@@ -18,4 +18,4 @@ Do not infer that a timestamp, random UUID or ordering from the evaluated system
 
 ## References
 
-[^hc-e591]: Lamport L. Time, clocks, and the ordering of events in a distributed system. Commun ACM. 1978;21(7):558–565. https://doi.org/10.1145/359545.359563 [E591](../../../../evidence/SOURCES.md#e591).
+[^hc-e598]: Lamport L. Time, clocks, and the ordering of events in a distributed system. Commun ACM. 1978;21(7):558–565. https://doi.org/10.1145/359545.359563 [E598](../../../../evidence/SOURCES.md#e598).

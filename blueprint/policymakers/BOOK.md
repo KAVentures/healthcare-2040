@@ -656,6 +656,10 @@ A proposed lifecycle gate verifies actual data pipelines, clinically material er
 
 Large randomized comparisons demonstrate why intermediate medication outcomes should not substitute for patient outcomes: MedSafer increased deprescribing without a demonstrated ADE reduction, and OPERAM did not establish a reduction in drug-related admissions.[^hc-e580][^hc-e581][^hc-e582] A proposed system should compare conventional structured review with incremental AI support, protect receiving capacity, evaluate necessary-treatment omissions and inappropriate changes, and use independently verified patient outcomes. [Research programme](../../research/evidence-pilots/medication-continuity/README.md).
 
+## Measure completed first-contact access, not digital throughput
+
+A Finnish real-world instrument validation reported 53.7% exact nurse agreement and 97.6% under a broader study-defined safety category; these are not observed harm rates.[^hc-e594] Non-AI telephone triage in ESTEEM increased subsequent contacts, emphasizing downstream workload.[^hc-e596] A proposed procurement gate should evaluate completed appropriate care, under- and overtriage, accessible human alternatives, receiving capacity and independently measured outcomes against an optimized conventional comparator. [Research programme](../../research/evidence-pilots/access-triage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1111,3 +1115,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e581]: Blum MR et al. Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM): cluster randomised controlled trial. BMJ. 2021;374:n1585. https://doi.org/10.1136/bmj.n1585 ; https://pubmed.ncbi.nlm.nih.gov/34257088/ [Source record E581](../../evidence/SOURCES.md#e581).
 
 [^hc-e582]: Corrections: Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM). BMJ. 2022;379:o2859. https://doi.org/10.1136/bmj.o2859 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9713625/ [Source record E582](../../evidence/SOURCES.md#e582).
+
+[^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../evidence/SOURCES.md#e594).
+
+[^hc-e596]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E596](../../evidence/SOURCES.md#e596).

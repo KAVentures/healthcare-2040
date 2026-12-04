@@ -15,8 +15,8 @@ This is not a database crash test. It assumes the acknowledged input journal sur
 - Test backup restoration, corruption, split ownership, concurrent updates and failover.
 - Ensure clinical fallback is independent of the digital projection.
 
-FHIR R5 Provenance discusses an integrity concern when target resources and provenance are stored separately and suggests transaction pairing in the specified RESTful context.[^hc-e592] This is standards context, not certification of the proposed design. The prototype deliberately contains no persistence or external action API.
+FHIR R5 Provenance discusses an integrity concern when target resources and provenance are stored separately and suggests transaction pairing in the specified RESTful context.[^hc-e599] This is standards context, not certification of the proposed design. The prototype deliberately contains no persistence or external action API.
 
 ## References
 
-[^hc-e592]: HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html [E592](../../../../evidence/SOURCES.md#e592).
+[^hc-e599]: HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html [E599](../../../../evidence/SOURCES.md#e599).
