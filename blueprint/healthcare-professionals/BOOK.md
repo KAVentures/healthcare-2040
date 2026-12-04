@@ -521,7 +521,7 @@ RightRx reduced discrepancies but did not demonstrate improved adverse-event out
 
 ## First-contact routing is not completed clinical care
 
-A small historical ED patient-input study found that higher triage agreement could coexist with unsafe ratings, and a systematic review found substantial variation in symptom-checker performance.[^hc-e593][^hc-e591] The proposed workflow preserves approved clinical authority, uncertainty, human alternatives, receiving acceptance and independently verified actual care. Historical version results do not establish current performance. [Research programme](../../research/evidence-pilots/access-triage/README.md).
+A small historical ED patient-input study found that higher triage agreement could coexist with unsafe ratings, and a systematic review found substantial variation in symptom-checker performance.[^hc-e595][^hc-e593] The proposed workflow preserves approved clinical authority, uncertainty, human alternatives, receiving acceptance and independently verified actual care. Historical version results do not establish current performance. [Research programme](../../research/evidence-pilots/access-triage/README.md).
 
 ## References
 
@@ -749,6 +749,6 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e585]: Effectiveness of a multicomponent pharmacist intervention at hospital discharge for drug-related problems: A cluster randomised cross-over trial. Br J Clin Pharmacol. 2020;86:2441–2454. https://doi.org/10.1111/bcp.14349 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7688527/ [Source record E585](../../evidence/SOURCES.md#e585).
 
-[^hc-e593]: Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/ [Source record E593](../../evidence/SOURCES.md#e593).
+[^hc-e595]: Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/ [Source record E595](../../evidence/SOURCES.md#e595).
 
-[^hc-e591]: Riboli-Sasco E, El-Osta A, Alaa A et al. Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review. J Med Internet Res. 2023;25:e43803. https://doi.org/10.2196/43803 ; https://pubmed.ncbi.nlm.nih.gov/37266983/ [Source record E591](../../evidence/SOURCES.md#e591).
+[^hc-e593]: Riboli-Sasco E, El-Osta A, Alaa A et al. Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review. J Med Internet Res. 2023;25:e43803. https://doi.org/10.2196/43803 ; https://pubmed.ncbi.nlm.nih.gov/37266983/ [Source record E593](../../evidence/SOURCES.md#e593).

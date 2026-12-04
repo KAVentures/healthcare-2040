@@ -17,8 +17,8 @@ Compare current care, optimized conventional navigation and incremental AI assis
 | technology | currency, price year | verified local cost |
 | displacement | unrelated necessary care completed | independent sample |
 
-Increased contacts may reflect a changed workflow, not necessarily worse efficiency or patient outcomes. The ESTEEM randomized trial illustrates why downstream contacts must be measured.[^hc-e594] Cost-effectiveness requires measured clinical benefit, resource costs and uncertainty over a common horizon. Do not monetize unverified prevented harms or assume a digital encounter replaces a physical one. Compare improving receiving capacity and human access as alternatives to further automation.
+Increased contacts may reflect a changed workflow, not necessarily worse efficiency or patient outcomes. The ESTEEM randomized trial illustrates why downstream contacts must be measured.[^hc-e596] Cost-effectiveness requires measured clinical benefit, resource costs and uncertainty over a common horizon. Do not monetize unverified prevented harms or assume a digital encounter replaces a physical one. Compare improving receiving capacity and human access as alternatives to further automation.
 
 ## References
 
-[^hc-e594]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E594](../../../evidence/SOURCES.md#e594).
+[^hc-e596]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E596](../../../evidence/SOURCES.md#e596).

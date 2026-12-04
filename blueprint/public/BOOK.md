@@ -470,7 +470,7 @@ A proposed future service should make it easier to understand why medicines are 
 
 ## Getting an answer should lead to getting appropriate care
 
-A proposed future service should offer clear, accessible contact with healthcare professionals and verify that the next step is actually available. A Finnish study found that exact agreement between electronic advice and nurses was substantially lower than its broader definition of safe advice.[^hc-e592] A digital recommendation is not a guarantee of correct care or an available appointment. People should retain accessible human alternatives and appropriate follow-up. [Research programme](../../research/evidence-pilots/access-triage/README.md).
+A proposed future service should offer clear, accessible contact with healthcare professionals and verify that the next step is actually available. A Finnish study found that exact agreement between electronic advice and nurses was substantially lower than its broader definition of safe advice.[^hc-e594] A digital recommendation is not a guarantee of correct care or an available appointment. People should retain accessible human alternatives and appropriate follow-up. [Research programme](../../research/evidence-pilots/access-triage/README.md).
 
 ## References
 
@@ -648,4 +648,4 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e586]: Kripalani S et al. Effect of a pharmacist intervention on clinically important medication errors after hospital discharge: a randomized trial. Ann Intern Med. 2012;157:1–10. https://doi.org/10.7326/0003-4819-157-1-201207030-00003 ; https://pubmed.ncbi.nlm.nih.gov/22751755/ [Source record E586](../../evidence/SOURCES.md#e586).
 
-[^hc-e592]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E592](../../evidence/SOURCES.md#e592).
+[^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../evidence/SOURCES.md#e594).

@@ -10,11 +10,11 @@ Fictional 100 urgent episodes: 90 receive appropriate advice, 75 obtain an accep
 
 ## Undertriage and overtriage
 
-Use an approved ordering of urgency only where clinically appropriate. Some routes are not a simple ordinal scale, and multiple safe alternatives may exist. Report direction and clinically material severity of disagreements rather than a single accuracy percentage. A definition permitting one urgency level below reference must not be described as proof of absence of patient harm, as the Finnish example illustrates.[^hc-e592] Do not equate exact match with appropriate clinical action or inverse unsafe rate with perfect care.
+Use an approved ordering of urgency only where clinically appropriate. Some routes are not a simple ordinal scale, and multiple safe alternatives may exist. Report direction and clinically material severity of disagreements rather than a single accuracy percentage. A definition permitting one urgency level below reference must not be described as proof of absence of patient harm, as the Finnish example illustrates.[^hc-e594] Do not equate exact match with appropriate clinical action or inverse unsafe rate with perfect care.
 
 ## Access burden
 
-Report total contacts, role-specific minutes, transfers, clarifications, receiving queue and repeated attempts. A digital interaction may save sending time and create receiving burden. Compare same-day and longer follow-up under prespecified windows. The ESTEEM contact outcome is not a direct measure of all staff minutes.[^hc-e594] Count patient time and practical access barriers separately.
+Report total contacts, role-specific minutes, transfers, clarifications, receiving queue and repeated attempts. A digital interaction may save sending time and create receiving burden. Compare same-day and longer follow-up under prespecified windows. The ESTEEM contact outcome is not a direct measure of all staff minutes.[^hc-e596] Count patient time and practical access barriers separately.
 
 ## Selection and missingness
 
@@ -26,6 +26,6 @@ Let urgent demand U, routine demand R, true urgent routed fraction s and routine
 
 ## References
 
-[^hc-e592]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E592](../../../evidence/SOURCES.md#e592).
+[^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../../evidence/SOURCES.md#e594).
 
-[^hc-e594]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E594](../../../evidence/SOURCES.md#e594).
+[^hc-e596]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E596](../../../evidence/SOURCES.md#e596).

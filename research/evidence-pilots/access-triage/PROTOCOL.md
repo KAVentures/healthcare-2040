@@ -10,7 +10,7 @@ A: existing approved human and digital access pathways.
 B: A plus structured intake, authorized conventional decision support, accessible human clarification, reliable routing, receiving confirmation and independent follow-up.
 C: B plus versioned AI-assisted contextual intake, draft summarization, discrepancy detection and route suggestions subject to approved human clinical review. Identical permissions, protected emergency routes, clinical rules and receiving resources apply to B and C. Do not automate denial or delay of necessary care. The study distinguishes the B−A conventional reform increment and C−B AI increment.
 
-Historical agreement and unsafe-rating results motivate separate safety endpoints rather than deployment based on average accuracy.[^hc-e589][^hc-e592][^hc-e593] The contact-volume increase in ESTEEM motivates measuring downstream and repeat contacts.[^hc-e594]
+Historical agreement and unsafe-rating results motivate separate safety endpoints rather than deployment based on average accuracy.[^hc-e591][^hc-e594][^hc-e595] The contact-volume increase in ESTEEM motivates measuring downstream and repeat contacts.[^hc-e596]
 
 ## Scope and eligibility
 
@@ -55,10 +55,10 @@ Obtain clinical, statistical, privacy, operational, patient and independent safe
 
 ## References
 
-[^hc-e589]: Semigran HL, Linder JA, Gidengil C, Mehrotra A. Evaluation of symptom checkers for self diagnosis and triage: audit study. BMJ. 2015;351:h3480. https://doi.org/10.1136/bmj.h3480 ; https://pubmed.ncbi.nlm.nih.gov/26157077/ [Source record E589](../../../evidence/SOURCES.md#e589).
+[^hc-e591]: Semigran HL, Linder JA, Gidengil C, Mehrotra A. Evaluation of symptom checkers for self diagnosis and triage: audit study. BMJ. 2015;351:h3480. https://doi.org/10.1136/bmj.h3480 ; https://pubmed.ncbi.nlm.nih.gov/26157077/ [Source record E591](../../../evidence/SOURCES.md#e591).
 
-[^hc-e592]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E592](../../../evidence/SOURCES.md#e592).
+[^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../../evidence/SOURCES.md#e594).
 
-[^hc-e593]: Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/ [Source record E593](../../../evidence/SOURCES.md#e593).
+[^hc-e595]: Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/ [Source record E595](../../../evidence/SOURCES.md#e595).
 
-[^hc-e594]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E594](../../../evidence/SOURCES.md#e594).
+[^hc-e596]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E596](../../../evidence/SOURCES.md#e596).
