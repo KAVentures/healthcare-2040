@@ -1,0 +1,72 @@
+{
+  "experiment": {
+    "orders": 40320,
+    "contexts": 967680,
+    "runs": 3870720,
+    "checks": 32901120,
+    "byMode": {
+      "blind": {
+        "runs": 967680,
+        "attempts": 1865088,
+        "effects": 1865088,
+        "duplicates": 0,
+        "regressions": 32016,
+        "staleAtEffect": 631728,
+        "expiredAtEffect": 975168,
+        "blocked": 0,
+        "unknown": 230208,
+        "finalMatch": 560520,
+        "conflictRuns": 483840,
+        "conflictFreeMatch": 483840
+      },
+      "dedup": {
+        "runs": 967680,
+        "attempts": 1865088,
+        "effects": 1184760,
+        "duplicates": 680328,
+        "regressions": 12096,
+        "staleAtEffect": 274608,
+        "expiredAtEffect": 466128,
+        "blocked": 0,
+        "unknown": 132348,
+        "finalMatch": 559080,
+        "conflictRuns": 483840,
+        "conflictFreeMatch": 479520
+      },
+      "monotone": {
+        "runs": 967680,
+        "attempts": 1865088,
+        "effects": 1172664,
+        "duplicates": 674088,
+        "regressions": 0,
+        "staleAtEffect": 262512,
+        "expiredAtEffect": 454032,
+        "blocked": 18336,
+        "unknown": 130332,
+        "finalMatch": 565992,
+        "conflictRuns": 483840,
+        "conflictFreeMatch": 483840
+      },
+      "authoritative": {
+        "runs": 967680,
+        "attempts": 1865088,
+        "effects": 675288,
+        "duplicates": 221040,
+        "regressions": 0,
+        "staleAtEffect": 0,
+        "expiredAtEffect": 0,
+        "blocked": 968760,
+        "unknown": 39772,
+        "finalMatch": 507816,
+        "conflictRuns": 483840,
+        "conflictFreeMatch": 483840
+      }
+    },
+    "matched": {
+      "dedupStaleAuthoritativeNot": 265488,
+      "monotoneStaleAuthoritativeNot": 254736,
+      "monotoneExpiredAuthoritativeNot": 414240
+    }
+  },
+  "focused": 11
+}

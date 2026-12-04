@@ -496,3 +496,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Transactional recovery and downstream reconciliation
 
 [Research package](research/evidence-pilots/deimplementation/transactional-recovery/README.md) · [Transactions](research/evidence-pilots/deimplementation/transactional-recovery/TRANSACTIONS.md) · [Results](research/evidence-pilots/deimplementation/transactional-recovery/RESULTS.md). 40,320 fictional event orders, 4,596,480 transaction and delivery attempts. Abstract model only; no clinical deployment or empirical AI effect.
+
+## Revision-aware notification delivery and stale-worker fencing
+
+[Research package](research/evidence-pilots/deimplementation/revision-fencing/README.md) · [Fencing contract](research/evidence-pilots/deimplementation/revision-fencing/FENCING.md) · [Results](research/evidence-pilots/deimplementation/revision-fencing/RESULTS.md). 967,680 fictional matched interleavings and 3,870,720 policy runs; abstract model only, no clinical effect or deployment authorization.
