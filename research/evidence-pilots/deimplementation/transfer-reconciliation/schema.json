@@ -1,0 +1,41 @@
+{
+  "status": "synthetic research-only",
+  "obligation": {
+    "stable": "id",
+    "states": [
+      "queue",
+      "accepted",
+      "transit",
+      "reconciliation",
+      "complete"
+    ],
+    "conservation": "created=completed+open"
+  },
+  "ledger": {
+    "event": [
+      "id",
+      "type",
+      "attempt",
+      "destination",
+      "evidence"
+    ],
+    "states": [
+      "origin",
+      "accepted",
+      "transit",
+      "receiver",
+      "reconciliation",
+      "completed"
+    ],
+    "idempotency": "exact signature duplicate; conflict if same id differs",
+    "rejectedReplay": "no automatic recovery"
+  },
+  "constraints": [
+    "clinical oversight",
+    "actual independent evidence",
+    "privacy",
+    "receiver origin separately",
+    "no automatic clinical transfer"
+  ],
+  "privacy": "no identifiable data"
+}

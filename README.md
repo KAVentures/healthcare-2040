@@ -482,3 +482,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Regional recovery and cross-service capacity
 
 [Research package](research/evidence-pilots/deimplementation/regional-recovery/README.md) · [Methods](research/evidence-pilots/deimplementation/regional-recovery/METHODS.md) · [Results](research/evidence-pilots/deimplementation/regional-recovery/RESULTS.md). 124,416 matched fictional regional contexts and 622,080 policy simulations. No clinical deployment or empirical AI effect.
+
+## Regional transfer cancellation and accountable reconciliation
+
+[Research package](research/evidence-pilots/deimplementation/transfer-reconciliation/README.md) · [Ledger](research/evidence-pilots/deimplementation/transfer-reconciliation/LEDGER.md) · [Results](research/evidence-pilots/deimplementation/transfer-reconciliation/RESULTS.md). 123,840 fictional matched network contexts, 495,360 policy simulations and 50,400 event-order permutations. No clinical deployment or empirical AI effect.

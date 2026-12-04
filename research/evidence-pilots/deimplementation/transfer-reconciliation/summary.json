@@ -1,0 +1,80 @@
+{
+  "network": {
+    "contexts": 123840,
+    "evaluations": 495360,
+    "checks": 2972160,
+    "alternateOnly": 1496,
+    "receiverWorse": 256,
+    "byMode": {
+      "local": {
+        "rows": 123840,
+        "clinicalClear": 80754,
+        "clinicalLate": 118422,
+        "clinicalOpen": 193500,
+        "receiverLate": 14448,
+        "receiverOpen": 4128,
+        "accessOpen": 79980,
+        "accepted": 0,
+        "cancelled": 0,
+        "interrupted": 0,
+        "reconciled": 0,
+        "transferredComplete": 0,
+        "openReconciliation": 0
+      },
+      "single": {
+        "rows": 123840,
+        "clinicalClear": 78548,
+        "clinicalLate": 140288,
+        "clinicalOpen": 129652,
+        "receiverLate": 20076,
+        "receiverOpen": 29072,
+        "accessOpen": 48152,
+        "accepted": 170736,
+        "cancelled": 27424,
+        "interrupted": 16072,
+        "reconciled": 6700,
+        "transferredComplete": 124308,
+        "openReconciliation": 9372
+      },
+      "alternate": {
+        "rows": 123840,
+        "clinicalClear": 78890,
+        "clinicalLate": 134292,
+        "clinicalOpen": 104080,
+        "receiverLate": 20246,
+        "receiverOpen": 24636,
+        "accessOpen": 38956,
+        "accepted": 195504,
+        "cancelled": 32360,
+        "interrupted": 19200,
+        "reconciled": 8736,
+        "transferredComplete": 141840,
+        "openReconciliation": 10464
+      },
+      "protected-alternate": {
+        "rows": 123840,
+        "clinicalClear": 83972,
+        "clinicalLate": 107575,
+        "clinicalOpen": 149144,
+        "receiverLate": 14448,
+        "receiverOpen": 4640,
+        "accessOpen": 59899,
+        "accepted": 87372,
+        "cancelled": 14854,
+        "interrupted": 8568,
+        "reconciled": 3918,
+        "transferredComplete": 63950,
+        "openReconciliation": 4650
+      }
+    }
+  },
+  "ledger": {
+    "sequences": 50400,
+    "transitions": 1179360,
+    "completed": 176,
+    "rejected": 305352,
+    "duplicates": 393120,
+    "conflicts": 393120
+  },
+  "checks": 384
+}

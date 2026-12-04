@@ -3006,3 +3006,13 @@ Primary PubMed bibliographic record and abstract opened 2026-12-04. Rapid review
 Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192
 
 Indexed primary Elsevier metadata and abstract inspected 2026-12-04; direct publisher retrieval unavailable. Pandemic-specific hybrid transport and destination simulation, not prospective clinical outcomes.
+
+## E589
+Reichheld A, Yang J, Sokol-Hessner L, Quinn G. Defining Best Practices for Interhospital Transfers. J Healthc Qual. 2021;43(4):214–224. https://doi.org/10.1097/JHQ.0000000000000293
+
+Publisher HTML abstract and bibliographic metadata opened 2026-12-04; literature review, expert/stakeholder interviews, institutional survey and failure-mode analysis. Process-improvement work, not clinical outcome trial; full-text appraisal pending.
+
+## E590
+Yu A, McBeth L, Westcott C, Nicklas JM, Mueller S, Holliman BD, Ozkaynak M, Jones CD. Information exchange, responsibilities and expectation management in interhospital transfers: a qualitative study of hospital medicine physicians and advanced practice providers. BMJ Open Qual. 2024;13:e002768. https://doi.org/10.1136/bmjoq-2024-002768
+
+Primary PubMed indexed abstract and publisher indexed results inspected 2026-12-04. Thirty accepting-hospital clinicians from one academic centre, qualitative self-report; PMC direct retrieval challenged. Not an intervention-effect estimate.
