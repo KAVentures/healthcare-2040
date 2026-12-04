@@ -1,0 +1,9 @@
+# Prospective operational protocol
+
+Before review, establish the eligible unit, endpoint, time window and clinically meaningful gates; freeze independent roster permutations and record their hashes. Specify all group definitions, objective weights, family risk, mixture, coverage regime, and the complete reference uncertainty protocol. Register why a shared cap is defensible and how cap violations are detected. If using the predictable regime, document the information available to the policy and independent randomization. If auxiliary signals are not covered by the likelihood model, use a justified all-prefix design or decline certification.
+
+During review, record actual group and position, independent reference result, unresolved reason, access barriers, evidence provenance and cap status. Do not substitute inaccessible cases or reveal future audit labels to an allegedly predictable policy. Maintain a ledger of total, weighted and individual group upper bounds. If a computation fails, scope changes, the reference envelope is no longer credible or the data source is compromised, preserve the record and suspend the assurance claim.
+
+Evaluate all registered gates without collapsing them into one favorable score. Record budget expenditure separately from clinical follow-up. A passing count gate is a claim only about a specified frame and endpoint, not authorization for individual patient closure or product deployment. If a service cannot establish assurance, alternatives include more independent capacity, better reference methods, narrower scope, maintaining ordinary care and non-AI improvements.
+
+Use an independent prospective shadow evaluation. Compare AI-assisted workflows with usual care and non-AI improvements on clinically important outcomes, staff workload, access, rework and downstream capacity. Review any weights and gates with qualified clinicians and patient representatives. No actual medical threshold is set by this research.

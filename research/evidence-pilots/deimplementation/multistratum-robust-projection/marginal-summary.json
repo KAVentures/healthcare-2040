@@ -1,0 +1,288 @@
+{
+  "verification": {
+    "oracleCases": 2880,
+    "oracleLeaves": 448648,
+    "marginalSets": 8640,
+    "referenceChecks": 8640,
+    "optimizedComparisons": 96332,
+    "referenceTransitions": 340644
+  },
+  "targeted": {
+    "designs": 216,
+    "strict": 214,
+    "shared": 198,
+    "objectiveComparisons": 432,
+    "transitions": 3859580,
+    "strictMarginals": 381,
+    "cases": [
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.25,
+        "cap": 0,
+        "mix": "uniform",
+        "predictable": 14,
+        "allPrefix": 18,
+        "relaxed": 20,
+        "groupPredictable": [
+          9,
+          10
+        ],
+        "groupAllPrefix": [
+          9,
+          10
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.25,
+        "cap": 0,
+        "mix": "low",
+        "predictable": 10,
+        "allPrefix": 17,
+        "relaxed": 21,
+        "groupPredictable": [
+          7,
+          8
+        ],
+        "groupAllPrefix": [
+          9,
+          10
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.25,
+        "cap": 1,
+        "mix": "uniform",
+        "predictable": 17,
+        "allPrefix": 20,
+        "relaxed": 20,
+        "groupPredictable": [
+          10,
+          11
+        ],
+        "groupAllPrefix": [
+          10,
+          11
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.25,
+        "cap": 1,
+        "mix": "low",
+        "predictable": 17,
+        "allPrefix": 20,
+        "relaxed": 21,
+        "groupPredictable": [
+          10,
+          11
+        ],
+        "groupAllPrefix": [
+          10,
+          11
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.25,
+        "cap": 2,
+        "mix": "uniform",
+        "predictable": 20,
+        "allPrefix": 21,
+        "relaxed": 20,
+        "groupPredictable": [
+          10,
+          11
+        ],
+        "groupAllPrefix": [
+          10,
+          11
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.5,
+        "cap": 0,
+        "mix": "uniform",
+        "predictable": 8,
+        "allPrefix": 11,
+        "relaxed": 12,
+        "groupPredictable": [
+          6,
+          6
+        ],
+        "groupAllPrefix": [
+          6,
+          7
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.5,
+        "cap": 0,
+        "mix": "low",
+        "predictable": 5,
+        "allPrefix": 10,
+        "relaxed": 13,
+        "groupPredictable": [
+          4,
+          4
+        ],
+        "groupAllPrefix": [
+          6,
+          7
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.5,
+        "cap": 1,
+        "mix": "uniform",
+        "predictable": 10,
+        "allPrefix": 13,
+        "relaxed": 12,
+        "groupPredictable": [
+          7,
+          8
+        ],
+        "groupAllPrefix": [
+          7,
+          8
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.5,
+        "cap": 1,
+        "mix": "low",
+        "predictable": 10,
+        "allPrefix": 13,
+        "relaxed": 13,
+        "groupPredictable": [
+          7,
+          8
+        ],
+        "groupAllPrefix": [
+          7,
+          8
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.5,
+        "cap": 2,
+        "mix": "uniform",
+        "predictable": 12,
+        "allPrefix": 15,
+        "relaxed": 12,
+        "groupPredictable": [
+          7,
+          8
+        ],
+        "groupAllPrefix": [
+          7,
+          8
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.5,
+        "cap": 2,
+        "mix": "low",
+        "predictable": 13,
+        "allPrefix": 15,
+        "relaxed": 13,
+        "groupPredictable": [
+          7,
+          8
+        ],
+        "groupAllPrefix": [
+          7,
+          8
+        ]
+      },
+      {
+        "H": 2,
+        "N": 12,
+        "fraction": 0.75,
+        "cap": 0,
+        "mix": "uniform",
+        "predictable": 5,
+        "allPrefix": 7,
+        "relaxed": 8,
+        "groupPredictable": [
+          3,
+          4
+        ],
+        "groupAllPrefix": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "scaling": {
+    "designs": 144,
+    "groupsCompared": 1152,
+    "optimizedComparisons": 152148,
+    "referenceTransitions": 1652736,
+    "largeCandidateChecks": 50412,
+    "strictOuter": 1,
+    "byH": [
+      {
+        "H": 4,
+        "checkedMarginals": 96,
+        "optimizedPredictableComparisons": 2608,
+        "referenceTransitions": 26324,
+        "referenceCoverage": "all"
+      },
+      {
+        "H": 8,
+        "checkedMarginals": 192,
+        "optimizedPredictableComparisons": 6158,
+        "referenceTransitions": 171036,
+        "referenceCoverage": "all"
+      },
+      {
+        "H": 12,
+        "checkedMarginals": 288,
+        "optimizedPredictableComparisons": 9512,
+        "referenceTransitions": 378782,
+        "referenceCoverage": "all"
+      },
+      {
+        "H": 16,
+        "checkedMarginals": 384,
+        "optimizedPredictableComparisons": 12232,
+        "referenceTransitions": 546992,
+        "referenceCoverage": "all"
+      },
+      {
+        "H": 24,
+        "checkedMarginals": 96,
+        "optimizedPredictableComparisons": 19330,
+        "referenceTransitions": 203284,
+        "referenceCoverage": "four prespecified per design"
+      },
+      {
+        "H": 32,
+        "checkedMarginals": 96,
+        "optimizedPredictableComparisons": 26234,
+        "referenceTransitions": 326318,
+        "referenceCoverage": "four prespecified per design"
+      }
+    ]
+  }
+}

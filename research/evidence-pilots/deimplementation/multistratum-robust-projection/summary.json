@@ -1,0 +1,31 @@
+{
+  "verification": {
+    "oracleCases": 4320,
+    "oracleLeaves": 361272,
+    "scoreComparisons": 45996,
+    "witnesses": 4320,
+    "transitions": 280512,
+    "monotonicityChecks": 2880,
+    "invalidInputChecks": 7
+  },
+  "sequential": {
+    "settings": 1152,
+    "allPrefixChecks": 1152,
+    "predictableChecks": 3456,
+    "sequenceTuples": 4224,
+    "gridStates": 236160,
+    "pathStates": 109440
+  },
+  "experiment": {
+    "designs": 240,
+    "projections": 6600,
+    "transitions": 4755944,
+    "weightedTransitions": 2172820,
+    "peakStates": 1294,
+    "witnesses": 6600,
+    "allPrefixWider": 0,
+    "sharedTighter": 304,
+    "nonrectangular": 304,
+    "weightedNonrectangular": 304
+  }
+}

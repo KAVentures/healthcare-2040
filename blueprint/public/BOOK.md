@@ -532,6 +532,10 @@ An average result is not proof that everyone receives equally reliable care. A s
 
 An overall evaluation result may not tell us how reliable care is for different groups. Services should explain what was checked, what is uncertain, and how people can obtain human follow-up. See [the synthetic joint confidence region study](../../research/evidence-pilots/deimplementation/joint-confidence-region/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Multigroup statistical assurance and shared uncertainty
+
+When services evaluate different patient groups, they should explain what records and uncertainty were included, and avoid using one favorable overall result to imply everyone receives reliable care. Human follow-up and correction routes should remain available. See [the synthetic multistratum projection study](../../research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
