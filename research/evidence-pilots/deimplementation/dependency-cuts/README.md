@@ -11,6 +11,7 @@ W3C PROV-DM distinguishes entities, activities, agents and derivation; these are
 - [Exact minimal paths and cuts](CUTS.md)
 - [Uncertain dependency scenarios](UNCERTAINTY.md)
 - [Conditional verification planning](PLANNING.md)
+- [Failed, unresolved and possibly incorrect check outcomes](OBSERVATIONS.md)
 - [Independent audit protocol](AUDIT.md)
 - [Workflow and example cases](WORKFLOW.md)
 - [Clinical and equity boundaries](CLINICAL.md)

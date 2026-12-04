@@ -1,0 +1,38 @@
+{
+  "verification": {
+    "checks": 60160,
+    "worldChecks": 9600,
+    "monotone": 6400,
+    "allUnknown": 5760
+  },
+  "grid": {
+    "contexts": 12960,
+    "plans": 112320,
+    "outcomes": 882180,
+    "widthImproved": 510,
+    "identityImproved": 753,
+    "zeroWidth": 2592,
+    "zeroAmbiguity": 2592,
+    "baselineWidth": 38880,
+    "optimizedWidth": 37982,
+    "baselineAmbiguity": 43416,
+    "optimizedAmbiguity": 42043,
+    "byError": {
+      "0": {
+        "contexts": 4320,
+        "widthImproved": 510,
+        "identityImproved": 723
+      },
+      "1": {
+        "contexts": 4320,
+        "widthImproved": 0,
+        "identityImproved": 30
+      },
+      "2": {
+        "contexts": 4320,
+        "widthImproved": 0,
+        "identityImproved": 0
+      }
+    }
+  }
+}
