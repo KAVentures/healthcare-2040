@@ -500,3 +500,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Revision-aware notification delivery and stale-worker fencing
 
 [Research package](research/evidence-pilots/deimplementation/revision-fencing/README.md) · [Fencing contract](research/evidence-pilots/deimplementation/revision-fencing/FENCING.md) · [Results](research/evidence-pilots/deimplementation/revision-fencing/RESULTS.md). 967,680 fictional matched interleavings and 3,870,720 policy runs; abstract model only, no clinical effect or deployment authorization.
+
+## Authority partitions, validation-use races and reconciliation
+
+[Research package](research/evidence-pilots/deimplementation/authority-partition/README.md) · [Information limit](research/evidence-pilots/deimplementation/authority-partition/IMPOSSIBILITY.md) · [Results](research/evidence-pilots/deimplementation/authority-partition/RESULTS.md). 1,161,600 matched fictional timing contexts, 8,131,200 policy evaluations; abstract engineering model only, no clinical effect or deployment authorization.

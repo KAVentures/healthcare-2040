@@ -1,0 +1,243 @@
+{
+  "experiment": {
+    "contexts": 1161600,
+    "evaluations": 8131200,
+    "freshContexts": 378960,
+    "obsoleteContexts": 782640,
+    "unavailableReads": 448305,
+    "checkUseRaceContexts": 159768,
+    "remoteIndistinguishablePairs": 61239,
+    "byMode": {
+      "blind": {
+        "runs": 1161600,
+        "freshAccept": 378960,
+        "freshBlocked": 0,
+        "staleAccept": 782640,
+        "staleBlocked": 0,
+        "staleDuration": 10538757,
+        "residual": 416220,
+        "exposureRuns": 1000212,
+        "maxDuration": 31,
+        "validAtUseLaterStale": 217572
+      },
+      "local": {
+        "runs": 1161600,
+        "freshAccept": 378960,
+        "freshBlocked": 0,
+        "staleAccept": 156036,
+        "staleBlocked": 626604,
+        "staleDuration": 1642389,
+        "residual": 0,
+        "exposureRuns": 373608,
+        "maxDuration": 21,
+        "validAtUseLaterStale": 217572
+      },
+      "ttl": {
+        "runs": 1161600,
+        "freshAccept": 108760,
+        "freshBlocked": 270200,
+        "staleAccept": 31284,
+        "staleBlocked": 751356,
+        "staleDuration": 429909,
+        "residual": 0,
+        "exposureRuns": 96307,
+        "maxDuration": 21,
+        "validAtUseLaterStale": 65023
+      },
+      "remote": {
+        "runs": 1161600,
+        "freshAccept": 237087,
+        "freshBlocked": 141873,
+        "staleAccept": 61239,
+        "staleBlocked": 721401,
+        "staleDuration": 974127,
+        "residual": 0,
+        "exposureRuns": 206991,
+        "maxDuration": 21,
+        "validAtUseLaterStale": 145752
+      },
+      "remote-ttl": {
+        "runs": 1161600,
+        "freshAccept": 73891,
+        "freshBlocked": 305069,
+        "staleAccept": 11663,
+        "staleBlocked": 770977,
+        "staleDuration": 294253,
+        "residual": 0,
+        "exposureRuns": 58416,
+        "maxDuration": 21,
+        "validAtUseLaterStale": 46753
+      },
+      "atomic-reference": {
+        "runs": 1161600,
+        "freshAccept": 258477,
+        "freshBlocked": 120483,
+        "staleAccept": 0,
+        "staleBlocked": 782640,
+        "staleDuration": 614025,
+        "residual": 0,
+        "exposureRuns": 154194,
+        "maxDuration": 21,
+        "validAtUseLaterStale": 154194
+      },
+      "advisory": {
+        "runs": 1161600,
+        "freshAccept": 0,
+        "freshBlocked": 378960,
+        "staleAccept": 0,
+        "staleBlocked": 782640,
+        "staleDuration": 0,
+        "residual": 0,
+        "exposureRuns": 0,
+        "maxDuration": 0,
+        "validAtUseLaterStale": 0
+      }
+    },
+    "byProfile": {
+      "none": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 4971,
+        "remoteFreshBlocked": 0,
+        "atomicFreshBlocked": 0,
+        "remoteUnavailable": 0
+      },
+      "all-early": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 2340,
+        "remoteFreshBlocked": 19656,
+        "atomicFreshBlocked": 7248,
+        "remoteUnavailable": 43560
+      },
+      "all-middle": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 2256,
+        "remoteFreshBlocked": 28209,
+        "atomicFreshBlocked": 18351,
+        "remoteUnavailable": 85305
+      },
+      "all-late": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 5916,
+        "remoteFreshBlocked": 12612,
+        "atomicFreshBlocked": 19335,
+        "remoteUnavailable": 58080
+      },
+      "read-only": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 1293,
+        "remoteFreshBlocked": 28932,
+        "atomicFreshBlocked": 22692,
+        "remoteUnavailable": 94380
+      },
+      "reply-only": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 1560,
+        "remoteFreshBlocked": 27471,
+        "atomicFreshBlocked": 22692,
+        "remoteUnavailable": 74415
+      },
+      "invalidation-only": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 8910,
+        "remoteFreshBlocked": 0,
+        "atomicFreshBlocked": 0,
+        "remoteUnavailable": 0
+      },
+      "repair-only": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 8499,
+        "remoteFreshBlocked": 0,
+        "atomicFreshBlocked": 0,
+        "remoteUnavailable": 0
+      },
+      "source-check": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 1467,
+        "remoteFreshBlocked": 24993,
+        "atomicFreshBlocked": 30165,
+        "remoteUnavailable": 92565
+      },
+      "revocation-repair": {
+        "contexts": 116160,
+        "fresh": 37896,
+        "obsolete": 78264,
+        "remoteStale": 24027,
+        "remoteFreshBlocked": 0,
+        "atomicFreshBlocked": 0,
+        "remoteUnavailable": 0
+      }
+    },
+    "byTTL": {
+      "2": {
+        "contexts": 387200,
+        "fresh": 126320,
+        "obsolete": 260880,
+        "ttlStale": 198,
+        "ttlFreshBlocked": 121840,
+        "remoteTTLStale": 108,
+        "remoteTTLFreshBlocked": 122288
+      },
+      "5": {
+        "contexts": 387200,
+        "fresh": 126320,
+        "obsolete": 260880,
+        "ttlStale": 4534,
+        "ttlFreshBlocked": 102160,
+        "remoteTTLStale": 1859,
+        "remoteTTLFreshBlocked": 107882
+      },
+      "10": {
+        "contexts": 387200,
+        "fresh": 126320,
+        "obsolete": 260880,
+        "ttlStale": 26552,
+        "ttlFreshBlocked": 46200,
+        "remoteTTLStale": 9696,
+        "remoteTTLFreshBlocked": 74899
+      }
+    },
+    "byRepair": {
+      "0": {
+        "contexts": 393600,
+        "remoteExposure": 208353,
+        "localExposure": 302922,
+        "atomicExposure": 112581
+      },
+      "2": {
+        "contexts": 384000,
+        "remoteExposure": 316596,
+        "localExposure": 530958,
+        "atomicExposure": 202701
+      },
+      "6": {
+        "contexts": 384000,
+        "remoteExposure": 449178,
+        "localExposure": 808509,
+        "atomicExposure": 298743
+      }
+    }
+  },
+  "audit": {
+    "checks": 269836,
+    "clockComparisons": 67200,
+    "indistinguishable": 516
+  }
+}
