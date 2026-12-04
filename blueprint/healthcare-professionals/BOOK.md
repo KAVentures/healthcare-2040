@@ -559,6 +559,10 @@ Separate the original observation from a copied notification, a generated summar
 
 The mathematical model can describe multiple compatible identity and error explanations. It cannot determine which explanation is clinically correct, and must not automatically merge records, alter treatment or cancel follow-up. Independent clinical review, accessible contact and escalation of urgent concerns remain necessary. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
 
+### Independent audit capacity and group-level assurance
+
+Continue individual clinical follow-up regardless of aggregate audit scores. Unresolved cases remain unresolved; do not mark them reassuring merely because records are difficult to access. Independent review capacity and ordinary-care coverage must both be protected. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
