@@ -492,3 +492,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Causal replay, correction and accountable recovery
 
 [Research package](research/evidence-pilots/deimplementation/causal-replay/README.md) · [Ordering](research/evidence-pilots/deimplementation/causal-replay/ORDERING.md) · [Results](research/evidence-pilots/deimplementation/causal-replay/RESULTS.md). 161,280 fictional event orders and 5,160,960 applications; no clinical deployment or empirical AI effect.
+
+## Transactional recovery and downstream reconciliation
+
+[Research package](research/evidence-pilots/deimplementation/transactional-recovery/README.md) · [Transactions](research/evidence-pilots/deimplementation/transactional-recovery/TRANSACTIONS.md) · [Results](research/evidence-pilots/deimplementation/transactional-recovery/RESULTS.md). 40,320 fictional event orders, 4,596,480 transaction and delivery attempts. Abstract model only; no clinical deployment or empirical AI effect.

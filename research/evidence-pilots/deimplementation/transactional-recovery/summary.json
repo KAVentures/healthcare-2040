@@ -1,0 +1,23 @@
+{
+  "experiment": {
+    "orders": 40320,
+    "policyRuns": 322560,
+    "attempts": 4596480,
+    "checks": 12579840,
+    "byMode": {
+      "idempotent": {
+        "runs": 161280,
+        "complete": 161280,
+        "duplicateEffects": 0,
+        "missingEffects": 0
+      },
+      "non-idempotent": {
+        "runs": 161280,
+        "complete": 80640,
+        "duplicateEffects": 201600,
+        "missingEffects": 0
+      }
+    }
+  },
+  "focused": 87
+}
