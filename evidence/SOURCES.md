@@ -3071,3 +3071,18 @@ Primary PMC HTML abstract, Methods, Table 1 and Discussion opened 2026-12-04. 76
 Office of the National Coordinator for Health Information Technology. 2025 SAFER Guides: Contingency Planning, System Management, Patient Identification and Clinician Communication. https://healthit.gov/clinical-quality-and-safety/safer-guides/ (overview updated February 27, 2026).
 
 Official HTML overview opened 2026-12-04; scope of contingency planning and clinical process guides. Individual PDF guides not appraised. US recommended-practice guidance, not a Swedish legal standard or clinical-effect study.
+
+## E602
+Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/
+
+Primary PubMed bibliographic record and abstract Methods/Results opened 2026-12-04. 5,375 reviewed records, 14 Dutch hospitals, 498 record-reviewed adverse events, 18 matched four reporting sources. Historical overlap relative to record review, not absolute sensitivity or AI effect.
+
+## E603
+International Working Group for Disease Monitoring and Forecasting. Capture-recapture and multiple-record systems estimation I: History and theoretical development. Am J Epidemiol. 1995;142(10):1047–1058. https://pubmed.ncbi.nlm.nih.gov/7485050/
+
+Primary PubMed record and abstract opened 2026-12-04. Review of closed-population capture-recapture and assumptions; no clinical effect. Full appraisal pending.
+
+## E604
+Brenner H. Use and limitations of the capture-recapture method in disease monitoring with two dependent sources. Epidemiology. 1995;6(1):42–48. https://doi.org/10.1097/00001648-199501000-00009 ; https://pubmed.ncbi.nlm.nih.gov/7888444/
+
+Primary PubMed record and abstract opened 2026-12-04. Two-source dependence sensitivity in surveillance; no AI effect. Full appraisal pending.

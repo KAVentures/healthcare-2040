@@ -508,3 +508,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Human fallback capacity and post-outage reconciliation
 
 [Research package](research/evidence-pilots/deimplementation/reconciliation-capacity/README.md) · [Evidence](research/evidence-pilots/deimplementation/reconciliation-capacity/EVIDENCE.md) · [Playbook](research/evidence-pilots/deimplementation/reconciliation-capacity/PLAYBOOK.md) · [Results](research/evidence-pilots/deimplementation/reconciliation-capacity/RESULTS.md). 373,248 matched fictional resource contexts and 1,866,240 policy evaluations. No actual clinical outcomes or authorization.
+
+## Affected-obligation ascertainment and recovery denominator
+
+[Research package](research/evidence-pilots/deimplementation/affected-roster/README.md) · [Evidence](research/evidence-pilots/deimplementation/affected-roster/EVIDENCE.md) · [Bounds](research/evidence-pilots/deimplementation/affected-roster/BOUNDS.md) · [Independent audit](research/evidence-pilots/deimplementation/affected-roster/AUDIT.md) · [Results](research/evidence-pilots/deimplementation/affected-roster/RESULTS.md). 52,600 fictional roster contexts, 315,600 sensitivity evaluations and 8,820 audit settings. No clinical effect or deployment authorization.

@@ -4694,6 +4694,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not pooled estimate or current performance; half of included studies used real patients; overlap with E593 unresolved."
+    },
+    {
+      "id": "C292",
+      "type": "observation",
+      "text": "A retrospective Dutch study reviewed 5,375 records in 14 hospitals, identifying 498 adverse events; 18 (3.6%) matched at least one of four reporting systems.",
+      "sources": [
+        "E602"
+      ],
+      "locator": "research/evidence-pilots/deimplementation/affected-roster/EVIDENCE.md; PubMed abstract Methods and Results",
+      "setting": "Historical Dutch hospital record review",
+      "comparator": "Record-reviewed adverse events versus informal/formal complaints, claims and professional incident reports",
+      "outcome": "Event overlap with reporting sources",
+      "design": "retrospective record linkage",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Overlap relative to record review, not absolute sensitivity or clinical AI effect; historical setting and linkage uncertainty; independent full-text appraisal pending."
     }
   ]
 }

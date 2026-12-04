@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {bounds,brute,auditBound,combined,grid,auditGrid,verify} from './model.mjs';
+const q={M:100,a:30,b:25,lo:10,hi:10,recovered:45,orLo:1,orHi:1};
+test('logical bounds and conditional equality',()=>{const l=bounds(q,false),c=bounds(q);assert.equal(l.nMin,45);assert.equal(l.nMax,100);assert.equal(l.coverageLower,.45);assert.equal(c.nMin,75);assert.equal(c.nMax,75);});
+test('uncertain overlap and recovered subset',()=>{const x=bounds({...q,lo:8,hi:12,recovered:46},false);assert.equal(x.uMin,46);assert.equal(x.uMax,47);});
+test('unknown reference cannot narrow upper',()=>{assert.ok(auditBound(55,20,0,3).upper>=auditBound(55,20,0,0).upper);});
+test('audit frame cannot be uncertain',()=>assert.throws(()=>combined({...q,lo:9},20,0,0)));
+test('zero sample and determinate census',()=>{assert.equal(auditBound(20,0,0,0).upper,20);assert.equal(auditBound(20,20,3,0).upper,3);});
+test('saved experiment and finite verification reproduce',()=>{const x=JSON.parse(fs.readFileSync(new URL('./summary.json',import.meta.url),'utf8'));assert.deepEqual(grid(),x.grid);assert.deepEqual(auditGrid(),x.audit);assert.deepEqual(verify(),x.verification);});

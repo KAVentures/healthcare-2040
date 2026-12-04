@@ -472,6 +472,16 @@ A proposed future service should make it easier to understand why medicines are 
 
 A proposed future service should offer clear, accessible contact with healthcare professionals and verify that the next step is actually available. A Finnish study found that exact agreement between electronic advice and nurses was substantially lower than its broader definition of safe advice.[^hc-e594] A digital recommendation is not a guarantee of correct care or an available appointment. People should retain accessible human alternatives and appropriate follow-up. [Research programme](../../research/evidence-pilots/access-triage/README.md).
 
+## When the system recovers, the care must recover too
+
+A historical hospital study in the Netherlands found that only a small portion of the adverse events identified by reviewing patient records were also found in the reporting systems it examined: 18 of 498.[^hc-e602] That does not tell us how often modern AI systems cause harm. It illustrates why a report list is not necessarily a complete picture of what needs attention.
+
+A future healthcare service should check not only whether the computers work again, but whether people received the care they needed. If a referral, test result or appointment was missed, a team should remain responsible for checking what happened and arranging appropriate follow-up. People who could not use the normal digital service should have an accessible human alternative.
+
+A service should distinguish between something it has confirmed, something it has not yet been able to check, and care that remains outstanding. The goal is less administrative burden and better access to actual care, not just fewer open tickets. These are proposed safeguards, not a promise that a particular service is ready.
+
+[Research programme and independent audit methods](../../research/evidence-pilots/deimplementation/affected-roster/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -649,3 +659,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e586]: Kripalani S et al. Effect of a pharmacist intervention on clinically important medication errors after hospital discharge: a randomized trial. Ann Intern Med. 2012;157:1–10. https://doi.org/10.7326/0003-4819-157-1-201207030-00003 ; https://pubmed.ncbi.nlm.nih.gov/22751755/ [Source record E586](../../evidence/SOURCES.md#e586).
 
 [^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../evidence/SOURCES.md#e594).
+
+[^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
