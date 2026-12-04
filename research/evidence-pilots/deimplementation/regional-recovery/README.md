@@ -4,7 +4,7 @@
 
 The question is whether a regional network can preserve necessary ordinary and recovery work when local capacity is disrupted, without moving the backlog to another service or excluding people needing accessibility support. The proposed model separates actual completion from referral acceptance, transport, arrival and reservation. It includes a deliberately inadmissible acceptance-first comparator; none of the policies is clinical triage guidance.
 
-Wright et al. examined non-critical transfers through a rapid review, practitioner interviews and a citizen panel; communication and timely appropriate transfer were central concerns.[^hc-e580] Watzinger et al. developed a pandemic-specific hybrid simulation for transport and destination allocation; it provides methodological context, not evidence that the present prototype or AI improves clinical outcomes.[^hc-e581]
+Wright et al. examined non-critical transfers through a rapid review, practitioner interviews and a citizen panel; communication and timely appropriate transfer were central concerns.[^hc-e587] Watzinger et al. developed a pandemic-specific hybrid simulation for transport and destination allocation; it provides methodological context, not evidence that the present prototype or AI improves clinical outcomes.[^hc-e588]
 
 ## Research outputs
 
@@ -28,6 +28,6 @@ All capacities, costs, deadlines, access groups and demand inputs are synthetic.
 
 ## References
 
-[^hc-e580]: Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/ [E580](../../../../evidence/SOURCES.md#e580).
+[^hc-e587]: Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/ [E587](../../../../evidence/SOURCES.md#e587).
 
-[^hc-e581]: Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192 [E581](../../../../evidence/SOURCES.md#e581).
+[^hc-e588]: Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192 [E588](../../../../evidence/SOURCES.md#e588).

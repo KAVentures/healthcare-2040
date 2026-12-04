@@ -652,6 +652,10 @@ A proposed safety infrastructure should combine accessible patient and staff rep
 
 A proposed lifecycle gate verifies actual data pipelines, clinically material errors, subgroup outcomes, receiving capacity and compatible restoration. One prospective infection-risk validation attributed its observed performance gap primarily to infrastructure shift.[^hc-e572] Another real-time evaluation found no monitored out-of-control performance points over a year.[^hc-e573] Retaining a version, repairing a pipeline, recalibrating, or changing the model should be distinct options. Compare independent outcomes and burden rather than rewarding release frequency. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
 
+## Medication policy should reward clinically appropriate care
+
+Large randomized comparisons demonstrate why intermediate medication outcomes should not substitute for patient outcomes: MedSafer increased deprescribing without a demonstrated ADE reduction, and OPERAM did not establish a reduction in drug-related admissions.[^hc-e580][^hc-e581][^hc-e582] A proposed system should compare conventional structured review with incremental AI support, protect receiving capacity, evaluate necessary-treatment omissions and inappropriate changes, and use independently verified patient outcomes. [Research programme](../../research/evidence-pilots/medication-continuity/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1101,3 +1105,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e572]: Otles E, Oh J, Li B et al. Mind the Performance Gap: Examining Dataset Shift During Prospective Validation. Proceedings of Machine Learning Research. 2021;149:506–534. https://proceedings.mlr.press/v149/otles21a.html [Source record E572](../../evidence/SOURCES.md#e572).
 
 [^hc-e573]: Schinkel M, Boerman AW, Paranjape K, Wiersinga WJ, Nanayakkara PWB. Detecting changes in the performance of a clinical machine learning tool over time. EBioMedicine. 2023;97:104823. https://doi.org/10.1016/j.ebiom.2023.104823 ; https://pubmed.ncbi.nlm.nih.gov/37793210/ [Source record E573](../../evidence/SOURCES.md#e573).
+
+[^hc-e580]: McDonald EG et al. The MedSafer Study—Electronic Decision Support for Deprescribing in Hospitalized Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2022;182:265–273. https://doi.org/10.1001/jamainternmed.2021.7429 ; https://pubmed.ncbi.nlm.nih.gov/35040926/ [Source record E580](../../evidence/SOURCES.md#e580).
+
+[^hc-e581]: Blum MR et al. Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM): cluster randomised controlled trial. BMJ. 2021;374:n1585. https://doi.org/10.1136/bmj.n1585 ; https://pubmed.ncbi.nlm.nih.gov/34257088/ [Source record E581](../../evidence/SOURCES.md#e581).
+
+[^hc-e582]: Corrections: Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM). BMJ. 2022;379:o2859. https://doi.org/10.1136/bmj.o2859 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9713625/ [Source record E582](../../evidence/SOURCES.md#e582).

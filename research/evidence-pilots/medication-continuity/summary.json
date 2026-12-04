@@ -1,0 +1,178 @@
+{
+  "contexts": 147456,
+  "evaluations": 589824,
+  "checks": 5308416,
+  "stats": {
+    "basic": {
+      "rows": 147456,
+      "moreJustified": 49728,
+      "moreUnjustified": 42912,
+      "moreUnresolved": 11365,
+      "dominatesStructured": 10164,
+      "dominatedByStructured": 0,
+      "meanMissed": 150.90573749521482,
+      "meanUnjustified": 2.89919478973073,
+      "meanUnresolved": 3.8168332710275044,
+      "meanReviewWork": 43.96587721353546,
+      "minimumWorstRegret": 228,
+      "meanWorstRegret": 54.46240099409157
+    },
+    "structured": {
+      "rows": 147456,
+      "moreJustified": 0,
+      "moreUnjustified": 0,
+      "moreUnresolved": 0,
+      "dominatesStructured": 0,
+      "dominatedByStructured": 0,
+      "meanMissed": 145.3190004940962,
+      "meanUnjustified": 3.006973912659602,
+      "meanUnresolved": 4.36435707733559,
+      "meanReviewWork": 61.84206249999584,
+      "minimumWorstRegret": 7733,
+      "meanWorstRegret": 34.409983073078074
+    },
+    "broad": {
+      "rows": 147456,
+      "moreJustified": 80064,
+      "moreUnjustified": 97200,
+      "moreUnresolved": 17595,
+      "dominatesStructured": 0,
+      "dominatedByStructured": 45216,
+      "meanMissed": 142.29724240030384,
+      "meanUnjustified": 3.9613073685708935,
+      "meanUnresolved": 5.422818765396253,
+      "meanReviewWork": 78.27371093748398,
+      "minimumWorstRegret": 41140,
+      "meanWorstRegret": 33.42389158319915
+    },
+    "targeted": {
+      "rows": 147456,
+      "moreJustified": 147456,
+      "moreUnjustified": 10944,
+      "moreUnresolved": 22544,
+      "dominatesStructured": 114629,
+      "dominatedByStructured": 0,
+      "meanMissed": 138.22879981418643,
+      "meanUnjustified": 2.1399741689527993,
+      "meanUnresolved": 5.39979836446609,
+      "meanReviewWork": 47.31521770832318,
+      "minimumWorstRegret": 98358,
+      "meanWorstRegret": 9.932926249364439
+    }
+  },
+  "weights": [
+    {
+      "omission": 1,
+      "commission": 1,
+      "unresolved": 1
+    },
+    {
+      "omission": 1,
+      "commission": 4,
+      "unresolved": 2
+    },
+    {
+      "omission": 4,
+      "commission": 1,
+      "unresolved": 2
+    },
+    {
+      "omission": 1,
+      "commission": 2,
+      "unresolved": 4
+    },
+    {
+      "omission": 2,
+      "commission": 2,
+      "unresolved": 1
+    }
+  ],
+  "focusedChecks": 7,
+  "example": {
+    "context": {
+      "prevalence": 0.2,
+      "sensitivity": 0.85,
+      "falsePositive": 0.15,
+      "reviewAccuracy": 0.95,
+      "followNeed": 0.6,
+      "followCapacity": 30,
+      "reviewBudget": 60,
+      "acceptance": 0.75,
+      "sourceCoverage": 0.7
+    },
+    "policies": [
+      {
+        "id": "basic",
+        "warranted": 200,
+        "unwarranted": 800,
+        "trueProposal": 65.45,
+        "falseProposal": 46.2,
+        "candidates": 111.65,
+        "reviewed": 92.3076923076923,
+        "justified": 38.55437665782493,
+        "unjustified": 1.4323607427055716,
+        "missed": 161.44562334217505,
+        "backlog": 19.3423076923077,
+        "followDemand": 23.9920424403183,
+        "followed": 19.5,
+        "unresolved": 4.492042440318301,
+        "reviewWork": 60,
+        "worstRegret": 66.08699869353484
+      },
+      {
+        "id": "structured",
+        "warranted": 200,
+        "unwarranted": 800,
+        "trueProposal": 95.2,
+        "falseProposal": 54.6,
+        "candidates": 149.8,
+        "reviewed": 75,
+        "justified": 33.96028037383178,
+        "unjustified": 1.0251168224299076,
+        "missed": 166.03971962616822,
+        "backlog": 74.80000000000001,
+        "followDemand": 20.991238317757013,
+        "followed": 20.991238317757013,
+        "unresolved": 0,
+        "reviewWork": 60,
+        "worstRegret": 75.07205502859529
+      },
+      {
+        "id": "broad",
+        "warranted": 200,
+        "unwarranted": 800,
+        "trueProposal": 119,
+        "falseProposal": 84,
+        "candidates": 203,
+        "reviewed": 70.58823529411765,
+        "justified": 29.482758620689655,
+        "unjustified": 1.0953346855983783,
+        "missed": 170.51724137931035,
+        "backlog": 132.41176470588235,
+        "followDemand": 18.34685598377282,
+        "followed": 18.34685598377282,
+        "unresolved": 0,
+        "reviewWork": 60,
+        "worstRegret": 93.0523599043322
+      },
+      {
+        "id": "targeted",
+        "warranted": 200,
+        "unwarranted": 800,
+        "trueProposal": 107.10000000000001,
+        "falseProposal": 33.6,
+        "candidates": 140.70000000000002,
+        "reviewed": 100,
+        "justified": 54.235074626865654,
+        "unjustified": 0.8955223880597023,
+        "missed": 145.76492537313436,
+        "backlog": 40.70000000000002,
+        "followDemand": 33.078358208955216,
+        "followed": 30,
+        "unresolved": 3.0783582089552155,
+        "reviewWork": 60,
+        "worstRegret": 0
+      }
+    ]
+  }
+}

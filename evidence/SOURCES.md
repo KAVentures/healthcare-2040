@@ -2963,11 +2963,46 @@ Hu X, Barnes S, Golden B. Applying queueing theory to the study of emergency dep
 Indexed primary Wiley publisher abstract and bibliographic identity checked 2026-12-04. Survey of queueing models and comparable simulation studies; no AI clinical outcome effect. Full appraisal pending.
 
 ## E580
+McDonald EG et al. The MedSafer Study—Electronic Decision Support for Deprescribing in Hospitalized Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2022;182:265–273. https://doi.org/10.1001/jamainternmed.2021.7429 ; https://pubmed.ncbi.nlm.nih.gov/35040926/
+
+Primary PubMed abstract and conflict disclosure inspected 2026-12-04. Three clusters across 11 hospitals; baseline imbalance, incomplete follow-up; two authors disclosed copyright and business co-ownership.
+
+## E581
+Blum MR et al. Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM): cluster randomised controlled trial. BMJ. 2021;374:n1585. https://doi.org/10.1136/bmj.n1585 ; https://pubmed.ncbi.nlm.nih.gov/34257088/
+
+Indexed primary abstract and linked correction E582 inspected 2026-12-04. Four countries; competing death and selected adherence analyses; no AI-specific effect.
+
+## E582
+Corrections: Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM). BMJ. 2022;379:o2859. https://doi.org/10.1136/bmj.o2859 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9713625/
+
+Full correction text opened 2026-12-04. Error in Morisky adherence score calculation required revision of Tables 1 and 5 and supplementary eTable 7; conclusions unchanged per correction. Same study family as E581.
+
+## E583
+O'Mahony D et al. Prevention of adverse drug reactions in hospitalized older patients with multi-morbidity and polypharmacy: the SENATOR randomized controlled clinical trial. Age Ageing. 2020;49:605–614. https://doi.org/10.1093/ageing/afaa072 ; https://pubmed.ncbi.nlm.nih.gov/32484850/
+
+Indexed primary publisher Results and PubMed abstract inspected 2026-12-04. Direct PubMed page blocked; low implementation fidelity; no LLM inference.
+
+## E584
+Tamblyn R et al. Effect of an Electronic Medication Reconciliation Intervention on Adverse Drug Events: A Cluster Randomized Trial. JAMA Netw Open. 2019;2:e1910756. https://doi.org/10.1001/jamanetworkopen.2019.10756 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6755531/
+
+Indexed primary HTML Results/Table 2 and PubMed abstract inspected 2026-12-04. Four units at one hospital; consent selection, limited clusters; postdischarge outcomes.
+
+## E585
+Effectiveness of a multicomponent pharmacist intervention at hospital discharge for drug-related problems: A cluster randomised cross-over trial. Br J Clin Pharmacol. 2020;86:2441–2454. https://doi.org/10.1111/bcp.14349 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7688527/
+
+Indexed primary abstract, publisher Results and PMC text inspected 2026-12-04. Direct PubMed blocked. 48 units/22 hospitals, crossover, three excluded patients. Title/DOI used to avoid guessing author list.
+
+## E586
+Kripalani S et al. Effect of a pharmacist intervention on clinically important medication errors after hospital discharge: a randomized trial. Ann Intern Med. 2012;157:1–10. https://doi.org/10.7326/0003-4819-157-1-201207030-00003 ; https://pubmed.ncbi.nlm.nih.gov/22751755/
+
+Primary PubMed record opened and indexed abstract Results inspected 2026-12-04. 851 participants; limited generalizability; no demonstrated benefit on primary endpoint.
+
+## E587
 Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/
 
 Primary PubMed bibliographic record and abstract opened 2026-12-04. Rapid review, twelve practitioner interviews, fifteen citizen-panel participants; non-critical transfers and communication, not AI clinical effect. Full appraisal pending.
 
-## E581
+## E588
 Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192
 
 Indexed primary Elsevier metadata and abstract inspected 2026-12-04; direct publisher retrieval unavailable. Pandemic-specific hybrid transport and destination simulation, not prospective clinical outcomes.

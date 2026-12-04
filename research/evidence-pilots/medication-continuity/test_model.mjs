@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluate,loss,dominates,worstRegret,levels,policies,weights,summarize} from './model.mjs';
+const x={"prevalence":0.2,"sensitivity":0.85,"falsePositive":0.15,"reviewAccuracy":0.95,"followNeed":0.6,"followCapacity":30,"reviewBudget":60,"acceptance":0.75,"sourceCoverage":0.7};
+test('zero review budget',()=>assert.equal(evaluate({...x,reviewBudget:0},policies[0]).reviewed,0));
+test('no warranted opportunities',()=>assert.equal(evaluate({...x,prevalence:0},policies[1]).justified,0));
+test('zero receiving capacity',()=>assert.equal(evaluate({...x,followCapacity:0},policies[1]).followed,0));
+test('perfect review rejects unwarranted candidates',()=>assert.equal(evaluate({...x,reviewAccuracy:1},policies[3]).unjustified,0));
+test('dominance is strict',()=>{const v=evaluate(x,policies[0]);assert.ok(dominates({...v,missed:0},v));assert.ok(!dominates(v,v));});
+test('single choice regret zero',()=>assert.equal(worstRegret([evaluate(x,policies[0])],weights)[0],0));
+test('negative weight and invalid probability rejected',()=>{assert.throws(()=>loss(evaluate(x,policies[0]),{omission:-1,commission:1,unresolved:1}));assert.throws(()=>evaluate({...x,sourceCoverage:2},policies[0]));});
+test('small matched grid',()=>{const l=Object.fromEntries(Object.entries(levels).map(([k,v])=>[k,[v[0]]]));const s=summarize({...l,reviewBudget:[20,60],followCapacity:[10,30]},policies,weights);assert.equal(s.contexts,4);assert.equal(s.evaluations,16);assert.equal(s.checks,144);});
+test('saved dimensions',async()=>{const fs=await import('node:fs/promises');const s=JSON.parse(await fs.readFile(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(s.contexts,147456);assert.equal(s.evaluations,589824);assert.equal(s.checks,5308416);});

@@ -1,6 +1,6 @@
 # Transfer, recovery and accountability contract
 
-Wright and colleagues report that transfer appropriateness, destination decisions, communication and delay were concerns in their review, interviews and citizen panel.[^hc-e580] The following contract is a proposed design response, not an evaluated intervention.
+Wright and colleagues report that transfer appropriateness, destination decisions, communication and delay were concerns in their review, interviews and citizen panel.[^hc-e587] The following contract is a proposed design response, not an evaluated intervention.
 
 | Stage | Evidence required | If incomplete |
 |---|---|---|
@@ -25,4 +25,4 @@ Record the source version, event time, responsibility, actual completion and con
 
 ## References
 
-[^hc-e580]: Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/ [E580](../../../../evidence/SOURCES.md#e580).
+[^hc-e587]: Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/ [E587](../../../../evidence/SOURCES.md#e587).

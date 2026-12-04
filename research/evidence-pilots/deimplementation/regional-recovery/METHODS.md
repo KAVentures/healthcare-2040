@@ -33,10 +33,10 @@ A job can complete only if the receiver's capability allows it and every resourc
 
 For each origin and class, created = completed + open. Late completions are a subset of completed; overdue open a subset of open. Accepted = arrived + in-transit. Transferred completion is a subset of arrivals and is attributed to the origin. Accessibility cohorts retain their own denominators. Conservation assertions are checked for every simulation.
 
-Queueing and simulation methodology provides context for using simplified models carefully.[^hc-e579] A real transfer simulation may require explicit transport and destination scheduling; the hybrid COVID-19 simulation of Watzinger et al. demonstrates a substantially different domain-specific model.[^hc-e581] This package is independent and does not reproduce those algorithms.
+Queueing and simulation methodology provides context for using simplified models carefully.[^hc-e579] A real transfer simulation may require explicit transport and destination scheduling; the hybrid COVID-19 simulation of Watzinger et al. demonstrates a substantially different domain-specific model.[^hc-e588] This package is independent and does not reproduce those algorithms.
 
 ## References
 
 [^hc-e579]: Hu X, Barnes S, Golden B. Applying queueing theory to the study of emergency department operations: a survey and a discussion of comparable simulation studies. Int Trans Oper Res. 2018;25(1):7–49. https://doi.org/10.1111/itor.12400 [E579](../../../../evidence/SOURCES.md#e579).
 
-[^hc-e581]: Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192 [E581](../../../../evidence/SOURCES.md#e581).
+[^hc-e588]: Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192 [E588](../../../../evidence/SOURCES.md#e588).

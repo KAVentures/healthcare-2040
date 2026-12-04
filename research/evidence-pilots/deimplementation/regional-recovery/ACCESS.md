@@ -8,7 +8,7 @@ A real pilot should involve patients and accessibility representatives before se
 
 Preserve source and destination denominators, actual communication needs, transport waiting, accessible alternatives, unresolved records, actual completed care, and patient-reported experience. Do not infer accessibility needs from the evaluated system alone. Do not use the flag as a reason to systematically deny appropriate transfer.
 
-The transfer review by Wright et al. included a small citizen panel and identified delay and communication as important concerns.[^hc-e580] That qualitative finding does not quantify the incidence of harm or establish the effect of AI. The model is not validated against those participants.
+The transfer review by Wright et al. included a small citizen panel and identified delay and communication as important concerns.[^hc-e587] That qualitative finding does not quantify the incidence of harm or establish the effect of AI. The model is not validated against those participants.
 
 ## Guardrails
 
@@ -16,4 +16,4 @@ Report receiver-origin ordinary and recovery obligations separately. A source be
 
 ## References
 
-[^hc-e580]: Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/ [E580](../../../../evidence/SOURCES.md#e580).
+[^hc-e587]: Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/ [E587](../../../../evidence/SOURCES.md#e587).

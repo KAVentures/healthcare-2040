@@ -4420,6 +4420,152 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Primary indexed record only; no numerical performance claim extracted; not prospective outcome evidence."
+    },
+    {
+      "id": "C275",
+      "type": "observation",
+      "text": "MedSafer reported 30-day adverse drug events in 138/2742 controls (5.0%) and 111/2247 intervention participants (4.9%); adjusted risk difference −0.8 percentage points (95% CI −2.9 to 1.3).",
+      "sources": [
+        "E580"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "setting": "11 Canadian hospitals, 5,698 participants in three clusters",
+      "comparator": "Electronic deprescribing report versus usual reconciliation",
+      "outcome": "30-day adverse drug events",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "4,989 completed ADE interview; small cluster count and baseline imbalance; no equivalence claim; developer commercial interest disclosed."
+    },
+    {
+      "id": "C276",
+      "type": "observation",
+      "text": "At least one potentially inappropriate medication was deprescribed in 795/2667 controls (29.8%) versus 1249/2256 intervention participants (55.4%); adjusted risk difference 22.2 points (95% CI 16.9–27.4).",
+      "sources": [
+        "E580"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "setting": "Same MedSafer trial as C275",
+      "comparator": "Electronic report versus usual reconciliation",
+      "outcome": "Deprescribing process endpoint",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different endpoint denominator; process improvement not proof of harm reduction; not an independent trial."
+    },
+    {
+      "id": "C277",
+      "type": "observation",
+      "text": "OPERAM enrolled 2,008 older adults in 110 clusters; first drug-related admission occurred in 211/963 intervention versus 234/1045 control participants; reported hazard ratio 0.95 (95% CI 0.77–1.17).",
+      "sources": [
+        "E581",
+        "E582"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "setting": "Four European countries, older adults with multimorbidity and polypharmacy",
+      "comparator": "Joint physician/pharmacist software-assisted optimization versus usual care",
+      "outcome": "First drug-related hospital admission within 12 months",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Death treated as competing event in reported primary analysis; correction concerns adherence scores, not a new trial; no equivalence."
+    },
+    {
+      "id": "C278",
+      "type": "observation",
+      "text": "The linked OPERAM correction identifies a coding error in adherence-score computation and revisions to two tables and one supplementary table; authors state conclusions unchanged.",
+      "sources": [
+        "E581",
+        "E582"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; PMC correction body",
+      "setting": "Same OPERAM study family",
+      "comparator": "Correction versus original report",
+      "outcome": "Corrected reporting",
+      "design": "published erratum",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No corrected adherence values extracted; not independent evidence."
+    },
+    {
+      "id": "C279",
+      "type": "observation",
+      "text": "In SENATOR, primary adverse drug reaction endpoint occurred in 189/772 intervention participants (24.5%) and 190/765 controls (24.8%); odds ratio 0.98 (95% CI 0.77–1.24).",
+      "sources": [
+        "E583"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "setting": "1,537 hospitalized older adults with multimorbidity/polypharmacy",
+      "comparator": "Software-guided medication advice plus standard care versus standard care",
+      "outcome": "In-hospital adverse drug reactions",
+      "design": "randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Low uptake of recommendations; indexed publisher text; no demonstrated clinical effect."
+    },
+    {
+      "id": "C280",
+      "type": "observation",
+      "text": "RightRx reported medication discrepancies in 437/1655 intervention patients (26.4%) versus 1029/1836 controls (56.0%); adjusted odds ratio 0.24 (95% CI 0.12–0.57).",
+      "sources": [
+        "E584"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary Table 2/Results",
+      "setting": "3,491 analyzed discharged patients, four units at one Canadian hospital",
+      "comparator": "Electronic reconciliation versus usual care",
+      "outcome": "Any medication discrepancy",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Four units; process endpoint, not medication-related harm."
+    },
+    {
+      "id": "C281",
+      "type": "observation",
+      "text": "In the same RightRx trial, 30-day ADEs occurred in 76/1655 (4.6%) intervention versus 73/1836 (4.0%) controls; reported adjusted odds ratio 0.97 (95% CI 0.33–1.48).",
+      "sources": [
+        "E584"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary Table 2/Results",
+      "setting": "Same RightRx trial as C280",
+      "comparator": "Electronic reconciliation versus usual care",
+      "outcome": "Adverse drug events within 30 days",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Adjusted estimate not crude odds ratio; wide interval and limited clusters; no evidence of equivalence."
+    },
+    {
+      "id": "C282",
+      "type": "observation",
+      "text": "A 48-unit cluster crossover trial enrolled 1,092 patients; reported drug-related problems at seven days were 44.0% versus 50.6%, odds ratio 0.77 (95% CI 0.61–0.98); severe iatrogenic problems 5.2% versus 8.7%, OR 0.57 (0.35–0.93).",
+      "sources": [
+        "E585"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "setting": "22 French hospitals",
+      "comparator": "Pharmacist reconciliation and community communication versus usual care",
+      "outcome": "Drug-related problems and severe iatrogenic problems",
+      "design": "cluster randomized crossover trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Three exclusions; composite includes process/availability problems; no significant difference in unplanned hospitalization at day 35; no AI."
+    },
+    {
+      "id": "C283",
+      "type": "observation",
+      "text": "In a randomized trial with 851 participants, the pharmacist-led bundle did not significantly reduce clinically important medication errors (incidence rate ratio 0.92, 95% CI 0.77–1.10) or adverse drug events (1.09, 0.86–1.39).",
+      "sources": [
+        "E586"
+      ],
+      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "setting": "Hospital discharge cardiovascular disease study",
+      "comparator": "Pharmacist reconciliation, counseling, adherence aids and telephone follow-up versus usual care",
+      "outcome": "30-day clinically important errors and ADEs",
+      "design": "randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Site and population limit generalizability; bundle effect, not component effects."
     }
   ]
 }
