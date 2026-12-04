@@ -563,6 +563,14 @@ The mathematical model can describe multiple compatible identity and error expla
 
 Continue individual clinical follow-up regardless of aggregate audit scores. Unresolved cases remain unresolved; do not mark them reassuring merely because records are difficult to access. Independent review capacity and ordinary-care coverage must both be protected. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
 
+## When several verification routes share a dependency
+
+A referral, laboratory result or completion notification can reach multiple clinical systems through different interfaces yet depend on the same underlying observation. Provenance standards describe how entities relate to activities, derivations and responsible agents.[^hc-e612] They do not determine whether an assertion is clinically true.
+
+For a proposed local exercise, distinguish original clinical evidence from copied or generated information. Review whether claimed fallback routes share a necessary service, source or reviewer. Keep unknown provenance explicit. Test system behavior only in approved non-live conditions and preserve actual clinical ownership and escalation during disruption.
+
+An independent check may establish that a dependency is functioning, establish failure, or remain unresolved. It may also be wrong. Record these outcomes separately; do not treat an unanswered check as a successful verification. Even complete knowledge of the number of unavailable technical routes does not identify which obligations are affected. Independently confirm actual clinical indication, responsible team and necessary care. The mathematical planning model is not a clinical triage policy or a basis for repeating or cancelling treatment. [Research programme: dependency cuts, verification planning and imperfect observations](../../research/evidence-pilots/deimplementation/dependency-cuts/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -800,3 +808,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
+
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).

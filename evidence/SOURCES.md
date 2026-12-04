@@ -3121,3 +3121,13 @@ Duke institutional bibliographic record and abstract and indexed primary publish
 Waudby-Smith I, Ramdas A. Confidence sequences for sampling without replacement. Advances in Neural Information Processing Systems 33 (2020). https://proceedings.neurips.cc/paper/2020/hash/e96c7de8f6390b1e6c71556e4e0a4959-Abstract.html ; https://arxiv.org/abs/2006.04347.
 
 Primary publisher and preprint indexed abstracts and author identity inspected 2026-12-04. Methodological evidence on simultaneous sequential confidence sets for sampling without replacement; not evidence of clinical AI effects. Full independent appraisal pending.
+
+## E612
+Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/
+
+Official Recommendation HTML opened 2026-12-04; sections 2.1 and 5 inspected for entities, activities, agents and derivation. Methodological standards context only; no clinical effect or compliance claim.
+
+## E613
+NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35
+
+Official historical HTML appendix inspected 2026-12-04 for cut-set concepts and scope limitations. Explicitly obsolete and cancelled in 2004; not a current requirement or clinical standard. No clinical effect.
