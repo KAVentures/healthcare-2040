@@ -528,6 +528,10 @@ When services use samples rather than review every record, they should decide th
 
 An average result is not proof that everyone receives equally reliable care. A service may adjust which randomized records it reviews, but it should explain which groups were assessed and what remains uncertain. See [the synthetic adaptive audit study](../../research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Joint statistical assurance and reference uncertainty
+
+An overall evaluation result may not tell us how reliable care is for different groups. Services should explain what was checked, what is uncertain, and how people can obtain human follow-up. See [the synthetic joint confidence region study](../../research/evidence-pilots/deimplementation/joint-confidence-region/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
