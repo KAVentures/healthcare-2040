@@ -10,6 +10,7 @@ Doidge and Harron discuss distinct downstream consequences of linkage error, inc
 - [Ratio and scope bounds](BOUNDS.md)
 - [Proofs and independent enumeration](PROOFS.md)
 - [Budget calibration and probability audit](CALIBRATION.md)
+- [Calibrated confidence-bound interface](CALIBRATED_BOUNDS.md)
 - [Feasibility and Pareto diagnostic](FRONTIER.md)
 - [Implementation workflow](WORKFLOW.md)
 - [Risk and access](ACCESS.md)

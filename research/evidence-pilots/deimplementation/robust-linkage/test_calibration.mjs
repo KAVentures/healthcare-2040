@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {frameSizes,calibrate,solveCalibrated,verifyCalibration} from './calibration.mjs';
+const p={left:['R'],right:['A'],edges:[[0,0]],confirmed:[[0,0]]};
+const sizes=frameSizes(p);
+const audits=Object.fromEntries(Object.entries(sizes).map(([k,M])=>[k,{M,n:M,y:0,u:0,fp:0,fn:0,alphaNum:1,alphaDen:80}]));
+test('determinate zero-error census reduces to strict budget',()=>{const z=solveCalibrated(p,1,0,audits);assert.deepEqual(z.budget,[0,0,0,0]);assert.equal(z.bounds.supportedMin,1);assert.equal(z.bounds.actualRecoveredMin,1);assert.equal(z.coverageFloor,.95);});
+test('reject incomplete frame and alpha overrun',()=>{assert.throws(()=>calibrate(p,{...audits,affected:{...audits.affected,M:1}}));assert.throws(()=>calibrate(p,{...audits,recovery:{...audits.recovery,alphaDen:20}}));});
+test('reproduce independent calibration exercise',()=>assert.deepEqual(verifyCalibration(),JSON.parse(fs.readFileSync(new URL('./calibration-summary.json',import.meta.url),'utf8'))));
