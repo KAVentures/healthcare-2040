@@ -10,6 +10,7 @@
 - [Operational adoption protocol](PROTOCOL.md)
 - [Safety, equity and clinical ownership](SAFETY.md)
 - [Independent validation plan](VALIDATION.md)
+- [Fast exact marginal projection](MARGINALS.md), [worked examples](WORKED-EXAMPLES.md), [marginal model](marginal-model.mjs) and [marginal summary](marginal-summary.json)
 - [Results](RESULTS.md), [reproduction](REPRODUCE.md), [model](model.mjs) and [summary](summary.json)
 
 The study uses fictional rosters and exact arithmetic, not clinical outcomes. No patient data, actual clinical gates, clinical-effect estimates or deployment authorization.
