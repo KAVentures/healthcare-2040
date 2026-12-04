@@ -1,0 +1,50 @@
+{
+  "verification": {
+    "oracleComparisons": 11826,
+    "monotonicityChecks": 11340,
+    "riskChecks": 3942
+  },
+  "totals": {
+    "rows": 84240,
+    "riskChecks": 42192,
+    "naiveViolations": 167,
+    "exactMorePower": 1898,
+    "exactLessPower": 0,
+    "exactLessWork": 3735,
+    "exactMoreWork": 0
+  },
+  "shards": [
+    {
+      "N": 12,
+      "rows": 4212
+    },
+    {
+      "N": 16,
+      "rows": 5508
+    },
+    {
+      "N": 20,
+      "rows": 6804
+    },
+    {
+      "N": 24,
+      "rows": 8100
+    },
+    {
+      "N": 32,
+      "rows": 10692
+    },
+    {
+      "N": 40,
+      "rows": 13284
+    },
+    {
+      "N": 48,
+      "rows": 15876
+    },
+    {
+      "N": 60,
+      "rows": 19764
+    }
+  ]
+}

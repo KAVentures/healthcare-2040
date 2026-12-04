@@ -520,6 +520,10 @@ In the proposed future system, several computers may repeat the same test result
 
 Finding out that a system failed is not the same as fixing it. Finding out that some records are incomplete is not the same as identifying every person affected. The goal is actual necessary care, with a responsible team and appropriate follow-up, not merely better information about technical problems. The research examples describe proposed safeguards, not a promise of safety for a particular service. [Research programme: dependency cuts, verification planning and imperfect observations](../../research/evidence-pilots/deimplementation/dependency-cuts/README.md).
 
+### Early audit stopping and assurance
+
+When services use samples rather than review every record, they should decide the evidence needed before seeing the results, explain what remains uncertain and retain routes for individual follow-up. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

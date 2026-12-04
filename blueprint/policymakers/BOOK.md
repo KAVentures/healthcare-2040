@@ -714,6 +714,10 @@ The accompanying research derives exact finite cut sets and compares conditional
 
 A procurement decision should require actual independently verified care, appropriate staffing, accessibility, ordinary-service preservation and accountable recovery, regardless of a favorable synthetic graph. [Research programme: dependency cuts, verification planning and imperfect observations](../../research/evidence-pilots/deimplementation/dependency-cuts/README.md).
 
+### Early audit stopping and assurance
+
+Require prospective error-controlled audit stop rules rather than allowing repeated nominal tests until favorable findings emerge. Preserve separate group gates, scope and reference assumptions, and fund ordinary-care protection. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

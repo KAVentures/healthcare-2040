@@ -571,6 +571,10 @@ For a proposed local exercise, distinguish original clinical evidence from copie
 
 An independent check may establish that a dependency is functioning, establish failure, or remain unresolved. It may also be wrong. Record these outcomes separately; do not treat an unanswered check as a successful verification. Even complete knowledge of the number of unavailable technical routes does not identify which obligations are affected. Independently confirm actual clinical indication, responsible team and necessary care. The mathematical planning model is not a clinical triage policy or a basis for repeating or cancelling treatment. [Research programme: dependency cuts, verification planning and imperfect observations](../../research/evidence-pilots/deimplementation/dependency-cuts/README.md).
 
+### Early audit stopping and assurance
+
+An early audit stop may be statistically valid only under a registered design. Treat unresolved evidence conservatively and continue all necessary individual clinical follow-up regardless of the population-level result. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
