@@ -512,3 +512,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Affected-obligation ascertainment and recovery denominator
 
 [Research package](research/evidence-pilots/deimplementation/affected-roster/README.md) · [Evidence](research/evidence-pilots/deimplementation/affected-roster/EVIDENCE.md) · [Bounds](research/evidence-pilots/deimplementation/affected-roster/BOUNDS.md) · [Independent audit](research/evidence-pilots/deimplementation/affected-roster/AUDIT.md) · [Results](research/evidence-pilots/deimplementation/affected-roster/RESULTS.md). 52,600 fictional roster contexts, 315,600 sensitivity evaluations and 8,820 audit settings. No clinical effect or deployment authorization.
+
+## Joint linkage, uncertain affected status and bounded recovery
+
+[Research package](research/evidence-pilots/deimplementation/joint-linkage/README.md) · [Algorithm](research/evidence-pilots/deimplementation/joint-linkage/ALGORITHM.md) · [Exact audit](research/evidence-pilots/deimplementation/joint-linkage/AUDIT.md) · [Results](research/evidence-pilots/deimplementation/joint-linkage/RESULTS.md). 73,728 fictional linkage contexts, 442,368 scope evaluations and 266,592 verification assertions. No clinical deployment authorization.

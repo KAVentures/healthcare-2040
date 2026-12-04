@@ -533,6 +533,14 @@ An independent off-list audit can test whether recognized cases are incomplete, 
 
 [Research programme and independent audit methods](../../research/evidence-pilots/deimplementation/affected-roster/README.md).
 
+## Reconciliation: distinguish identity, evidence and clinical outcome
+
+In a historical mother–baby hospital linkage example, Harron and colleagues reported high aggregate precision and recall while observing differences in linkage errors across record characteristics.[^hc-e605] The finding motivates checking whether errors affect the particular clinical outcome, rather than assuming high match rates establish accuracy.
+
+In a local non-live reconciliation exercise, retain the original eligible clinical obligation and its independent evidence. Review possible matches and confirmed matches separately. Two records may describe the same recovered obligation; one patient may also have several distinct obligations. Never automatically merge conflicting clinical records because a matching model proposes an edge. A verified affected record and a record with unresolved status can coexist; unresolved evidence must not override confirmed evidence. Actual clinical contradictions require qualified independent review.
+
+If an off-list sample is used, freeze its frame before selection. Record every sampled case, including unresolved ones, and distinguish possible false positives and false negatives in the reference process. A mathematical sensitivity bound is conditional on its independently justified assumptions; do not treat it as clinical certification. Preserve clinical indication, urgency, actual delivered care and current responsibility regardless of whether the research analysis is complete. [Research programme and mathematical verification](../../research/evidence-pilots/deimplementation/joint-linkage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -764,3 +772,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e593]: Riboli-Sasco E, El-Osta A, Alaa A et al. Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review. J Med Internet Res. 2023;25:e43803. https://doi.org/10.2196/43803 ; https://pubmed.ncbi.nlm.nih.gov/37266983/ [Source record E593](../../evidence/SOURCES.md#e593).
 
 [^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
+
+[^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).

@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {feasibleTuples,bruteTuples,summarize,verifyLinkage,linkageGrid} from './model.mjs';
+import {auditStratum,auditCombined,verifyAudit,auditGrid} from './audit.mjs';
+test('optional duplicate recovery is counted jointly',()=>{const p={left:['R'],right:['R'],edges:[[0,0]],forced:[],M:2,outside:0};const z=summarize(p);assert.equal(z.recoveredMin,1);assert.equal(z.recoveredMax,2);assert.equal(z.coverageLower,.5);assert.equal(z.coverageUpper,1);});
+test('contradictory required link incompatible',()=>{const p={left:['N'],right:['A'],edges:[[0,0]],forced:[[0,0]],M:2,outside:0};assert.equal(summarize(p).status,'incompatible');});
+test('unbounded outside scope preserves infimum',()=>{const p={left:['R'],right:[],edges:[],forced:[],M:1,outside:null};const z=summarize(p);assert.equal(z.affectedMax,null);assert.equal(z.coverageLower,0);assert.equal(z.lowerAttained,false);});
+test('zero denominator undefined',()=>{const p={left:['N'],right:[],edges:[],forced:[],M:1,outside:0};assert.equal(summarize(p).coverageLower,null);});
+test('error budget and unresolved increase possible sample positives',()=>{const s={M:50,n:20,y:2,u:3,fp:1,fn:1,alphaNum:1,alphaDen:20};const z=auditStratum(s);assert.equal(z.sampleUpper,6);assert.equal(z.sampleLower,1);assert.ok(z.upper>=auditStratum({...s,u:0,fn:0}).upper);});
+test('multiple strata keep unbounded outside explicit',()=>{const s={M:20,n:10,y:0,u:0,fp:0,fn:0,alphaNum:1,alphaDen:40};const z=auditCombined([{...s,id:'a'},{...s,id:'b'}],null);assert.equal(z.upper,null);assert.ok(z.coveredFrameUpper>=0);assert.throws(()=>auditCombined([{...s,id:'a'},{...s,id:'a'}],0));});
+test('reproduce full experiments',()=>{const s=JSON.parse(fs.readFileSync(new URL('./summary.json',import.meta.url),'utf8'));assert.deepEqual(verifyLinkage(),s.linkageVerification);assert.deepEqual(linkageGrid(),s.linkage);assert.deepEqual(verifyAudit(),s.auditVerification);assert.deepEqual(auditGrid(),s.audit);});

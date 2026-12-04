@@ -482,6 +482,14 @@ A service should distinguish between something it has confirmed, something it ha
 
 [Research programme and independent audit methods](../../research/evidence-pilots/deimplementation/affected-roster/README.md).
 
+## Counting care fairly when records disagree
+
+Research on linking healthcare records has shown why a high matching rate alone is not enough to determine whether the particular information being studied is reliable.[^hc-e605] That research examined historical hospital records, not today's AI services.
+
+In a proposed future service, if two records describe the same missed referral or test, the team should check whether they describe one need or two. If records disagree, a qualified person should review them and make sure there is a clear next step. A computer should not automatically erase a need because it cannot match the record.
+
+The service should also look for people missing from the usual records, including people who could not use the normal digital service. If it cannot establish how many people may have been missed, it should say so rather than claim that everyone received care. An accessible human contact route and actual necessary care matter more than a tidy dashboard. [Research programme and mathematical verification](../../research/evidence-pilots/deimplementation/joint-linkage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -661,3 +669,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../evidence/SOURCES.md#e594).
 
 [^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
+
+[^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).

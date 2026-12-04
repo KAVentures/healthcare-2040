@@ -1,0 +1,13 @@
+{
+  "contexts": 24576,
+  "checks": 24579,
+  "splitContexts": 14736,
+  "peak": 13,
+  "large": {
+    "records": 128,
+    "components": 64,
+    "tuples": 65,
+    "peak": 65,
+    "cappedTuples": 27
+  }
+}
