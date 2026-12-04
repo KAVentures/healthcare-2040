@@ -1,0 +1,68 @@
+{
+  "audit": {
+    "pathChecks": 2304,
+    "cutChecks": 6912,
+    "planChecks": 1536,
+    "extra": 3,
+    "checks": 10755
+  },
+  "experiment": {
+    "contexts": 29160,
+    "policyEvaluations": 116640,
+    "feasiblePlans": 635040,
+    "greedyWorse": 3604,
+    "robustBetterThanNominal": 4104,
+    "zeroAfter": 17331,
+    "baselineZero": 10152,
+    "worstSum": {
+      "none": 65754,
+      "greedy": 33949,
+      "nominal": 34729,
+      "robust": 27601
+    },
+    "byGraph": {
+      "0": {
+        "contexts": 4860,
+        "greedyWorse": 416,
+        "nominalWorse": 1177,
+        "baselineZero": 2376,
+        "robustZero": 3633
+      },
+      "1": {
+        "contexts": 4860,
+        "greedyWorse": 335,
+        "nominalWorse": 902,
+        "baselineZero": 1188,
+        "robustZero": 3321
+      },
+      "2": {
+        "contexts": 4860,
+        "greedyWorse": 980,
+        "nominalWorse": 828,
+        "baselineZero": 1512,
+        "robustZero": 2106
+      },
+      "3": {
+        "contexts": 4860,
+        "greedyWorse": 414,
+        "nominalWorse": 0,
+        "baselineZero": 1296,
+        "robustZero": 2142
+      },
+      "4": {
+        "contexts": 4860,
+        "greedyWorse": 895,
+        "nominalWorse": 19,
+        "baselineZero": 1620,
+        "robustZero": 2682
+      },
+      "5": {
+        "contexts": 4860,
+        "greedyWorse": 564,
+        "nominalWorse": 1178,
+        "baselineZero": 2160,
+        "robustZero": 3447
+      }
+    }
+  }
+}

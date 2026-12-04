@@ -3116,3 +3116,13 @@ Primary PMC HTML header, abstract, introduction and Section 2 inspected 2026-12-
 Steorts RC, Hall R, Fienberg SE. A Bayesian Approach to Graphical Record Linkage and Deduplication. J Am Stat Assoc. 2016;111(516):1660–1672. https://doi.org/10.1080/01621459.2015.1105807
 
 Duke institutional bibliographic record and abstract and indexed primary publisher abstract inspected 2026-12-04. Graphical Bayesian linkage and deduplication methodology; no AI clinical effect. Full-text appraisal pending.
+
+## E611
+Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/
+
+Official Recommendation HTML opened 2026-12-04; sections 2.1 and 5 inspected for entities, activities, agents and derivation. Methodological standards context only; no clinical effect or compliance claim.
+
+## E612
+NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35
+
+Official historical HTML appendix inspected 2026-12-04 for cut-set concepts and scope limitations. Explicitly obsolete and cancelled in 2004; not a current requirement or clinical standard. No clinical effect.

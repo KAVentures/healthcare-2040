@@ -524,3 +524,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Multifile identity, evidence provenance and correlated errors
 
 [Research package](research/evidence-pilots/deimplementation/multifile-provenance/README.md) · [Algorithm](research/evidence-pilots/deimplementation/multifile-provenance/ALGORITHM.md) · [Provenance](research/evidence-pilots/deimplementation/multifile-provenance/PROVENANCE.md) · [Results](research/evidence-pilots/deimplementation/multifile-provenance/RESULTS.md). 62,208 fictional budget evaluations and 116,741 verification assertions. No clinical deployment authorization.
+
+## Uncertain provenance, common dependency cuts and robust verification planning
+
+[Research package](research/evidence-pilots/deimplementation/dependency-cuts/README.md) · [Cut sets](research/evidence-pilots/deimplementation/dependency-cuts/CUTS.md) · [Planning](research/evidence-pilots/deimplementation/dependency-cuts/PLANNING.md) · [Results](research/evidence-pilots/deimplementation/dependency-cuts/RESULTS.md). 29,160 matched fictional planning contexts and 635,040 affordable robust check sets evaluated. No clinical deployment authorization.
