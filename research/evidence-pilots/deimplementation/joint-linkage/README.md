@@ -9,6 +9,7 @@ Harron et al. describe distinct linkage-quality evaluation approaches and illust
 - [Scope and estimands](ESTIMANDS.md)
 - [Linkage and evidence semantics](LINKAGE.md)
 - [Exact joint identification algorithm](ALGORITHM.md)
+- [Component-wise matching for disconnected graphs](COMPONENTS.md)
 - [Open universe and recovery](UNIVERSE.md)
 - [Reference-error-aware audits](AUDIT.md)
 - [Multiple sampling frames](STRATA.md)

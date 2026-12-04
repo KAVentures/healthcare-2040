@@ -16,4 +16,4 @@ Take the minimum or maximum across feasible tuples. Count tuples are not matchin
 
 ## Scaling proposal
 
-A real implementation could split a graph into independent connected components and convolve feasible count sets, then apply global frame constraints. This is not implemented here. Any global constraints coupling components must be retained. Do not combine extrema componentwise for a nonlinear ratio without proving joint attainability.
+A real implementation could split a graph into independent connected components and convolve feasible count sets, then apply global frame constraints. The exact implementation and its separate validation are in [COMPONENTS.md](COMPONENTS.md). Any global constraints coupling components must be retained. Do not combine extrema componentwise for a nonlinear ratio without proving joint attainability.
