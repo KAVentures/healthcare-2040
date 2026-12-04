@@ -587,6 +587,10 @@ A joint statistical region can assess an overall count and group counts without 
 
 An audit of several groups should preserve uncertainty about reference labels and distinguish a valid overall projection from separate group claims. Keep clinical follow-up and urgent escalation independent of aggregate statistical decisions. See [the synthetic multistratum projection study](../../research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Compute-limited audit assurance and conservative decisions
+
+An audit may be computationally inconclusive even when some candidate results appear reassuring. Use a proven conservative upper bound, maintain unresolved evidence and continue necessary clinical follow-up independently of statistical or computational status. See [the synthetic budget-limited audit study](../../research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

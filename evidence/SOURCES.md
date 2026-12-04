@@ -3136,3 +3136,8 @@ Official historical HTML appendix inspected 2026-12-04 for cut-set concepts and 
 Spertus JV, Sridhar M, Stark PB. Sequential stratified inference for the mean. arXiv:2409.06680, initially posted 10 September 2024. https://arxiv.org/abs/2409.06680
 
 Primary arXiv HTML abstract and introduction inspected 2026-12-04. Methodological work on anytime-valid stratified finite-population tests, conservative combining of confidence bounds and union-of-intersections supermartingale methods. No clinical effect; present implementation is a conservative prefix union, not a replication. Full independent appraisal and publication status verification pending.
+
+## E615
+Lawler EL, Wood DE. Branch-and-Bound Methods: A Survey. Operations Research. 1966;14(4):699–719. https://doi.org/10.1287/opre.14.4.699
+
+Primary INFORMS bibliographic record and abstract opened 2026-12-04; methodological context for branch-and-bound optimization and computation/storage trade-offs, not a clinical effect study or proof of the project implementation. Full independent appraisal pending.

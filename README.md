@@ -538,3 +538,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Joint confidence regions for adaptive audits](research/evidence-pilots/deimplementation/joint-confidence-region/README.md): exact likelihood-ratio confidence regions, protected-group and total projections, reference uncertainty envelopes, and resource-sensitive comparisons.
 
 - [Multistratum robust audit projections](research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md): exact max-product dynamic programming, shared uncertainty caps, weighted and protected-group assurance, and all-prefix protection.
+
+- [Budget-limited conservative audit projections](research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md): certified rounded objectives, interruptible branch-and-bound, computational uncertainty and fail-closed decisions.

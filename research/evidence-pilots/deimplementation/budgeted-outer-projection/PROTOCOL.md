@@ -1,0 +1,11 @@
+# Prospective operational and evaluation protocol
+
+Before an audit, record eligibility, scope, endpoint and clinically meaningful gates with qualified oversight. Freeze and independently validate roster identities, disjoint groups, random permutations and reference methods. Register uncertainty caps, weights, confidence regime and mixture. Separate statistical error budget from compute limits and reviewer capacity. Record how auxiliary information is handled by the selected sampling regime.
+
+For each observation snapshot, hash all immutable design inputs and reference evidence version. Validate local support and score arithmetic. Choose an exact, quantized or bounded-search algorithm based on independently tested resource requirements. Record the conservative fallback before starting. Never use an expired checkpoint from a different reference version. Keep human escalation independent of computation.
+
+During computation, track preparation work, peak state count, expansions, visited children, and actual elapsed time and memory in an authorized deployment evaluation. Checkpoint only completed tables or atomic frontier transitions. Independently verify lower witnesses. Verify upper containment by replay or a separately validated algorithm, not by inspecting a favorable example. Fail closed if data or computation is corrupt. A bounded expansion count alone is insufficient to guarantee a production service-level latency objective.
+
+Before publishing a result, confirm all registered gates and reference assumptions; document where an audit is inconclusive. Measure the operational burden of reviewer and compute capacity together, including ordinary-care staffing protection, interpretation, contact, record access, remediation and second review. Compare ordinary care, non-AI improvements and AI-enabled workflows using patient-relevant outcomes rather than the synthetic maximum alone.
+
+An independent shadow study should measure decision agreement between exact and approximate projections, unresolved cases, compute failures, resource use and subgroup-specific outcomes. Report discrepancy causes and negative results. No real patient records belong in the repository. Obtain independent statistical, clinical, operational and patient review before actual deployment.
