@@ -1,0 +1,40 @@
+{
+  "stress": {
+    "graphs": 648,
+    "contexts": 7776,
+    "evaluations": 62208,
+    "incompatible": 14463,
+    "compatible": 47745,
+    "possibleOvercount": 15327,
+    "certainOvercount": 3447,
+    "unbounded": 15915,
+    "zeroPossible": 8739,
+    "maxGap": 3,
+    "byOrigin": {
+      "0": {
+        "evaluations": 20736,
+        "compatible": 15915,
+        "possible": 0,
+        "certain": 0
+      },
+      "1": {
+        "evaluations": 20736,
+        "compatible": 15915,
+        "possible": 3726,
+        "certain": 261
+      },
+      "2": {
+        "evaluations": 20736,
+        "compatible": 15915,
+        "possible": 11601,
+        "certain": 3186
+      }
+    }
+  },
+  "audit": {
+    "tupleChecks": 6144,
+    "rangeChecks": 110592,
+    "extra": 5,
+    "checks": 116741
+  }
+}
