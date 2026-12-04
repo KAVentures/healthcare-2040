@@ -512,6 +512,14 @@ People should be able to ask who is responsible, whether the actual care took pl
 
 A favorable average audit result does not necessarily mean care works equally well for everyone. Services should examine whether people with different access needs are represented, keep accessible routes for questions and correction, and explain what remains uncertain. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
 
+## Different systems should not rely on the same unchecked information
+
+A standard for describing provenance explains how information can be connected to the activities and sources that produced it.[^hc-e612] That helps explain where a record came from; it does not prove that the record is correct.
+
+In the proposed future system, several computers may repeat the same test result or message. If they all depend on the same source, a problem in that source may affect every copy. A service should have an appropriate way to check the underlying information and an accessible human alternative when necessary.
+
+Finding out that a system failed is not the same as fixing it. Finding out that some records are incomplete is not the same as identifying every person affected. The goal is actual necessary care, with a responsible team and appropriate follow-up, not merely better information about technical problems. The research examples describe proposed safeguards, not a promise of safety for a particular service. [Research programme: dependency cuts, verification planning and imperfect observations](../../research/evidence-pilots/deimplementation/dependency-cuts/README.md).
+
 ### Early audit stopping and assurance
 
 When services use samples rather than review every record, they should decide the evidence needed before seeing the results, explain what remains uncertain and retain routes for individual follow-up. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
@@ -701,3 +709,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
+
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).

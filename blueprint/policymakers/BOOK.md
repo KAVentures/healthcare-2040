@@ -704,6 +704,16 @@ Fund independent verification, staffed ordinary-care capacity and accessible hum
 
 Set separate, prospective assurance gates for protected strata and the overall obligation roster. Fund independent review, account for unequal access and review cost, and publish unresolved scope and reference uncertainty. A pooled favorable bound cannot certify every subgroup. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
 
+## Procurement: verify shared dependencies, not merely separate suppliers
+
+The proposed health-system architecture should preserve underlying evidence and derivation across copies, interfaces and AI-generated summaries. W3C PROV-DM provides a vocabulary for describing entities, activities, agents and derivation.[^hc-e612] A provenance representation alone does not establish a dependency's reliability, the truth of a clinical assertion or clinical benefit.
+
+Require an independently reviewed inventory of necessary dependencies and alternative verification routes for high-consequence workflows. Separate nominally distinct systems may share an original observation, reviewer, identity service or infrastructure dependency. Ask vendors to demonstrate their actual fallback and recovery boundaries in approved non-live exercises, including common failures and unresolved provenance. A list of alternative interfaces is insufficient evidence of independent service availability.
+
+The accompanying research derives exact finite cut sets and compares conditional verification plans across alternative dependency graphs. It also examines failed, unresolved and possibly incorrect check results. Importantly, successful information gathering is not the same as repairing a failed dependency or delivering necessary care. The model's toy costs and failure budgets are not staffing targets, estimated probabilities or release thresholds.
+
+A procurement decision should require actual independently verified care, appropriate staffing, accessibility, ordinary-service preservation and accountable recovery, regardless of a favorable synthetic graph. [Research programme: dependency cuts, verification planning and imperfect observations](../../research/evidence-pilots/deimplementation/dependency-cuts/README.md).
+
 ### Early audit stopping and assurance
 
 Require prospective error-controlled audit stop rules rather than allowing repeated nominal tests until favorable findings emerge. Preserve separate group gates, scope and reference assumptions, and fund ordinary-care protection. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
@@ -1175,3 +1185,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
+
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).
