@@ -1,0 +1,146 @@
+{
+  "verification": {
+    "oracleChecks": 1488,
+    "nullChecks": 1140,
+    "likelihoodChecks": 285,
+    "uncertaintyChecks": 4725
+  },
+  "totals": {
+    "rows": 801792,
+    "riskChecks": 696168,
+    "candidateChecks": 7749640,
+    "nonrectangular": 22288,
+    "alternativePairs": 35208,
+    "uniformHigher": 5719,
+    "uniformLower": 1946,
+    "lowHigher": 7388,
+    "lowLower": 1480,
+    "uniformCheaperEqual": 7800,
+    "lowCheaperEqual": 9407,
+    "uniformCostlierEqual": 3323,
+    "lowCostlierEqual": 2560,
+    "groupGap": 47037
+  },
+  "bySize": [
+    {
+      "sizes": [
+        4,
+        7
+      ],
+      "rows": 34560,
+      "riskChecks": 31752,
+      "candidateChecks": 16800,
+      "nonrectangular": 13,
+      "alternativePairs": 936,
+      "uniformHigher": 0,
+      "uniformLower": 0,
+      "lowHigher": 0,
+      "lowLower": 0,
+      "uniformCheaperEqual": 0,
+      "lowCheaperEqual": 58,
+      "uniformCostlierEqual": 0,
+      "lowCostlierEqual": 9,
+      "groupGap": 101
+    },
+    {
+      "sizes": [
+        6,
+        9
+      ],
+      "rows": 60480,
+      "riskChecks": 53568,
+      "candidateChecks": 73920,
+      "nonrectangular": 126,
+      "alternativePairs": 2304,
+      "uniformHigher": 25,
+      "uniformLower": 4,
+      "lowHigher": 201,
+      "lowLower": 8,
+      "uniformCheaperEqual": 126,
+      "lowCheaperEqual": 267,
+      "uniformCostlierEqual": 12,
+      "lowCostlierEqual": 17,
+      "groupGap": 1017
+    },
+    {
+      "sizes": [
+        8,
+        12
+      ],
+      "rows": 101088,
+      "riskChecks": 88560,
+      "candidateChecks": 300300,
+      "nonrectangular": 698,
+      "alternativePairs": 4176,
+      "uniformHigher": 284,
+      "uniformLower": 66,
+      "lowHigher": 640,
+      "lowLower": 19,
+      "uniformCheaperEqual": 436,
+      "lowCheaperEqual": 873,
+      "uniformCostlierEqual": 176,
+      "lowCostlierEqual": 108,
+      "groupGap": 3293
+    },
+    {
+      "sizes": [
+        10,
+        14
+      ],
+      "rows": 142560,
+      "riskChecks": 122688,
+      "candidateChecks": 777920,
+      "nonrectangular": 2120,
+      "alternativePairs": 6624,
+      "uniformHigher": 1205,
+      "uniformLower": 139,
+      "lowHigher": 1371,
+      "lowLower": 85,
+      "uniformCheaperEqual": 1503,
+      "lowCheaperEqual": 1606,
+      "uniformCostlierEqual": 425,
+      "lowCostlierEqual": 312,
+      "groupGap": 7739
+    },
+    {
+      "sizes": [
+        12,
+        16
+      ],
+      "rows": 190944,
+      "riskChecks": 166104,
+      "candidateChecks": 1763580,
+      "nonrectangular": 5109,
+      "alternativePairs": 8280,
+      "uniformHigher": 1297,
+      "uniformLower": 436,
+      "lowHigher": 1833,
+      "lowLower": 303,
+      "uniformCheaperEqual": 1892,
+      "lowCheaperEqual": 2229,
+      "uniformCostlierEqual": 884,
+      "lowCostlierEqual": 626,
+      "groupGap": 11358
+    },
+    {
+      "sizes": [
+        14,
+        20
+      ],
+      "rows": 272160,
+      "riskChecks": 233496,
+      "candidateChecks": 4817120,
+      "nonrectangular": 14222,
+      "alternativePairs": 12888,
+      "uniformHigher": 2908,
+      "uniformLower": 1301,
+      "lowHigher": 3343,
+      "lowLower": 1065,
+      "uniformCheaperEqual": 3843,
+      "lowCheaperEqual": 4374,
+      "uniformCostlierEqual": 1826,
+      "lowCostlierEqual": 1488,
+      "groupGap": 23529
+    }
+  ]
+}

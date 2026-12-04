@@ -1,0 +1,11 @@
+# Implementation decision record
+
+A statistical assurance service is a separate evaluation component, not a clinical task router. Register the frozen roster identity, eligibility and time horizon; endpoint and severity; adjudication method; group definitions and overlap; review capacity and ordinary-care protection; family risk; inference method and mixture; stop rule; policy; and all clinical escalation obligations.
+
+Generate independent within-group random permutations in an authorized environment. Conceal future case labels from allocation. At each step record the chosen group, sample position, verified result, unresolved evidence, plausible count ranges, resource use, reference provenance and decision. Compute the current joint region or robust envelope and separate total, group-one, group-two and joint statuses. Do not display a total-only result as a joint result. Record budget exhaustion as noncertification, not a clinical adverse outcome. An inaccessible or unresolved case remains visible.
+
+The model assumes constant positive integer cost per review. Real implementation needs separate constraints for clinical time, records access, translation, second review, contact and remediation. A capacity plan must reserve ordinary clinical care and urgent-response capacity before allocating audit reviews. Check that the independent evaluation itself does not worsen service access. Compare manual, non-AI and AI-enabled workflows and count downstream workload as well as direct review time.
+
+A scalable implementation must validate approximation or pruning against exact small instances. A safe outer approximation can include additional candidate pairs but cannot remove a genuinely retained candidate: it may reduce power but preserves coverage if all other assumptions hold. Under time or memory exhaustion, return an explicit conservative noncertification or previous valid claim with scope and time, never an approximate success. Do not infer independence from separate files or dashboards.
+
+Publish only privacy-protected aggregates, methods and limitations; identifying records stay in authorized clinical systems. Include audit version, threshold justification, failure budgets, scope changes, conflicts and correction route. Obtain independent statistical, clinical, operational and patient review before applying any real assurance claim.

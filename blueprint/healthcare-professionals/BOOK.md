@@ -579,6 +579,10 @@ An early audit stop may be statistically valid only under a registered design. T
 
 An audit can adapt its randomized sampling between groups under a registered simultaneous design. Keep unresolved records visible, and do not infer individual clinical completion or group-level safety from an aggregate-only count certificate. See [the synthetic adaptive audit study](../../research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Joint statistical assurance and reference uncertainty
+
+A joint statistical region can assess an overall count and group counts without treating them as the same claim. Keep uncertain evidence and individual clinical follow-up visible regardless of the statistical decision. See [the synthetic joint confidence region study](../../research/evidence-pilots/deimplementation/joint-confidence-region/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
