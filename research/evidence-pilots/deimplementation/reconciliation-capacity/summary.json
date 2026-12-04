@@ -1,0 +1,90 @@
+{
+  "experiment": {
+    "contexts": 373248,
+    "evaluations": 1866240,
+    "conservationChecks": 48522240,
+    "byMode": {
+      "review-first": {
+        "ordinaryClear": 112476,
+        "reconciliationClear": 74544,
+        "clinicalGate": 112476,
+        "jointClear": 29004,
+        "ordinaryLate": 848114,
+        "ordinaryOpen": 2769464,
+        "ordinaryBacklogUnits": 15009992,
+        "reviewOpen": 374112,
+        "accessOpen": 1112736,
+        "recoveryOpen": 375384,
+        "unknown": 930480,
+        "recovered": 1231344,
+        "exposure": 14177784
+      },
+      "ordinary-first": {
+        "ordinaryClear": 279072,
+        "reconciliationClear": 41876,
+        "clinicalGate": 145790,
+        "jointClear": 27432,
+        "ordinaryLate": 349488,
+        "ordinaryOpen": 630720,
+        "ordinaryBacklogUnits": 3808512,
+        "reviewOpen": 1724832,
+        "accessOpen": 1439024,
+        "recoveryOpen": 387940,
+        "unknown": 633224,
+        "recovered": 722096,
+        "exposure": 21284264
+      },
+      "protected": {
+        "ordinaryClear": 279072,
+        "reconciliationClear": 44400,
+        "clinicalGate": 200354,
+        "jointClear": 41936,
+        "ordinaryLate": 349488,
+        "ordinaryOpen": 630720,
+        "ordinaryBacklogUnits": 3808512,
+        "reviewOpen": 2130412,
+        "accessOpen": 1193552,
+        "recoveryOpen": 108884,
+        "unknown": 624452,
+        "recovered": 926864,
+        "exposure": 20833376
+      },
+      "reserved-access": {
+        "ordinaryClear": 279072,
+        "reconciliationClear": 43844,
+        "clinicalGate": 200522,
+        "jointClear": 41498,
+        "ordinaryLate": 349488,
+        "ordinaryOpen": 630720,
+        "ordinaryBacklogUnits": 3808512,
+        "reviewOpen": 2076408,
+        "accessOpen": 1252556,
+        "recoveryOpen": 108148,
+        "unknown": 622688,
+        "recovered": 927024,
+        "exposure": 20839064
+      },
+      "surge-protected": {
+        "ordinaryClear": 291600,
+        "reconciliationClear": 54830,
+        "clinicalGate": 218711,
+        "jointClear": 50212,
+        "ordinaryLate": 329616,
+        "ordinaryOpen": 453600,
+        "ordinaryBacklogUnits": 3165696,
+        "reviewOpen": 1688826,
+        "accessOpen": 1142292,
+        "recoveryOpen": 117812,
+        "unknown": 708690,
+        "recovered": 1067000,
+        "exposure": 19605490
+      }
+    },
+    "matched": {
+      "protectedOrdinaryOnly": 166596,
+      "surgeRecoveryOnly": 10430,
+      "protectedAccessWorse": 132
+    }
+  },
+  "focused": 1260
+}

@@ -3061,3 +3061,13 @@ Bibliographic identity and indexed abstract/introductory text checked 2026-12-04
 HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html
 
 Official HL7 R5 specification page inspected 2026-12-04. Provenance scope, version-specific references and transaction-pair guidance; not evidence of clinical AI effects or FHIR compliance of the prototype.
+
+## E600
+Larsen E, Fong A, Wernz C, Ratwani RM. Implications of electronic health record downtime: an analysis of patient safety event reports. J Am Med Inform Assoc. 2018;25(2):187–191. https://doi.org/10.1093/jamia/ocx057 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7647128/
+
+Primary PMC HTML abstract, Methods, Table 1 and Discussion opened 2026-12-04. 76 explicitly downtime-associated reports from 80,381 reports; voluntary reporting, one health system, no harm-score analysis and no patient-level incidence or AI effect.
+
+## E601
+Office of the National Coordinator for Health Information Technology. 2025 SAFER Guides: Contingency Planning, System Management, Patient Identification and Clinician Communication. https://healthit.gov/clinical-quality-and-safety/safer-guides/ (overview updated February 27, 2026).
+
+Official HTML overview opened 2026-12-04; scope of contingency planning and clinical process guides. Individual PDF guides not appraised. US recommended-practice guidance, not a Swedish legal standard or clinical-effect study.
