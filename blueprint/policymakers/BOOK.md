@@ -700,6 +700,10 @@ The research appendix supplies a deterministic partition and sensitivity model d
 
 Fund independent verification, staffed ordinary-care capacity and accessible human review. Keep unresolved obligations visible while identity or provenance is disputed. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
 
+### Independent audit capacity and group-level assurance
+
+Set separate, prospective assurance gates for protected strata and the overall obligation roster. Fund independent review, account for unequal access and review cost, and publish unresolved scope and reference uncertainty. A pooled favorable bound cannot certify every subgroup. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

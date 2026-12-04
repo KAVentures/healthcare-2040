@@ -3116,3 +3116,8 @@ Primary PMC HTML header, abstract, introduction and Section 2 inspected 2026-12-
 Steorts RC, Hall R, Fienberg SE. A Bayesian Approach to Graphical Record Linkage and Deduplication. J Am Stat Assoc. 2016;111(516):1660–1672. https://doi.org/10.1080/01621459.2015.1105807
 
 Duke institutional bibliographic record and abstract and indexed primary publisher abstract inspected 2026-12-04. Graphical Bayesian linkage and deduplication methodology; no AI clinical effect. Full-text appraisal pending.
+
+## E611
+Waudby-Smith I, Ramdas A. Confidence sequences for sampling without replacement. Advances in Neural Information Processing Systems 33 (2020). https://proceedings.neurips.cc/paper/2020/hash/e96c7de8f6390b1e6c71556e4e0a4959-Abstract.html ; https://arxiv.org/abs/2006.04347.
+
+Primary publisher and preprint indexed abstracts and author identity inspected 2026-12-04. Methodological evidence on simultaneous sequential confidence sets for sampling without replacement; not evidence of clinical AI effects. Full independent appraisal pending.

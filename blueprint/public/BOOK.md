@@ -508,6 +508,10 @@ In the proposed system, a laboratory result or a message saying that care has be
 
 People should be able to ask who is responsible, whether the actual care took place and how incorrect records can be corrected. A service should say when it cannot verify that everyone affected has been reached. Mathematical models can help expose uncertainty, but cannot replace actual care or a qualified clinical assessment. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
 
+### Independent audit capacity and group-level assurance
+
+A favorable average audit result does not necessarily mean care works equally well for everyone. Services should examine whether people with different access needs are represented, keep accessible routes for questions and correction, and explain what remains uncertain. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
