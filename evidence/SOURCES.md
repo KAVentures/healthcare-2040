@@ -3016,3 +3016,13 @@ Publisher HTML abstract and bibliographic metadata opened 2026-12-04; literature
 Yu A, McBeth L, Westcott C, Nicklas JM, Mueller S, Holliman BD, Ozkaynak M, Jones CD. Information exchange, responsibilities and expectation management in interhospital transfers: a qualitative study of hospital medicine physicians and advanced practice providers. BMJ Open Qual. 2024;13:e002768. https://doi.org/10.1136/bmjoq-2024-002768
 
 Primary PubMed indexed abstract and publisher indexed results inspected 2026-12-04. Thirty accepting-hospital clinicians from one academic centre, qualitative self-report; PMC direct retrieval challenged. Not an intervention-effect estimate.
+
+## E591
+Lamport L. Time, clocks, and the ordering of events in a distributed system. Commun ACM. 1978;21(7):558–565. https://doi.org/10.1145/359545.359563
+
+Bibliographic identity and indexed abstract/introductory text checked 2026-12-04. Distributed event ordering methodology; project uses an assumed authoritative sequence, not Lamport clocks.
+
+## E592
+HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html
+
+Official HL7 R5 specification page inspected 2026-12-04. Provenance scope, version-specific references and transaction-pair guidance; not evidence of clinical AI effects or FHIR compliance of the prototype.
