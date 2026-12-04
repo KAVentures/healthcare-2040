@@ -670,6 +670,16 @@ Allocate independent verification and receiving-service resources before discret
 
 [Research programme and independent audit methods](../../research/evidence-pilots/deimplementation/affected-roster/README.md).
 
+## Recovery assurance requires identity and denominator integrity
+
+A high record linkage rate alone does not establish that the specific outcome of interest is accurately measured. Harron and colleagues illustrate this in a historical maternal–baby hospital linkage exercise (claim C293): in a reference cohort of 72,817 babies, the reported linkage precision was 99.1% and recall 98.7%, but errors differed across record characteristics.[^hc-e605] This is a methodological example, not an estimate of current health-system or AI linkage quality.
+
+A proposed health-system recovery standard should preserve original clinical obligations rather than assume that one message equals one patient or need. Require independent within-source deduplication, verified and disputed cross-source identity, explicit affected-status evidence and the actual care cutoff. A recovery count is jointly uncertain when two recovered records may refer to the same obligation. Report compatible ranges, not independently combined favorable numerator and denominator values.
+
+Require a documented boundary for the candidate population, including paper records, affected receiving services and people who cannot use normal digital routes. If the omitted scope cannot be bounded, the programme should not publish a finite worst-case total or positive guaranteed recovery fraction. Sampling can improve knowledge inside a fixed verified frame; it does not repair missing frame coverage. Require independently justified reference-error budgets if claiming a confidence bound robust to classification errors.
+
+These requirements are proposed procurement and clinical-governance gates, not a basis for withholding necessary care. Fund independent review, appropriate human alternatives and protected ordinary-care capacity. [Research programme and mathematical verification](../../research/evidence-pilots/deimplementation/joint-linkage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1131,3 +1141,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e596]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E596](../../evidence/SOURCES.md#e596).
 
 [^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
+
+[^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).

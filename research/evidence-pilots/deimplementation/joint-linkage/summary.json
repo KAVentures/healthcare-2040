@@ -1,0 +1,100 @@
+{
+  "linkage": {
+    "contexts": 73728,
+    "evaluations": 442368,
+    "incompatible": 104739,
+    "coverageAmbiguous": 259796,
+    "positiveDenominatorUncertain": 29376,
+    "unbounded": 112543,
+    "naiveRecoveredOutside": 34083,
+    "naiveCoverageOutside": 14073,
+    "forcedNarrower": 4568,
+    "byGraph": {
+      "0": {
+        "contexts": 12288,
+        "incompatible": 13071,
+        "ambiguous": 46596,
+        "unbounded": 20219
+      },
+      "1": {
+        "contexts": 12288,
+        "incompatible": 16998,
+        "ambiguous": 43064,
+        "unbounded": 18910
+      },
+      "2": {
+        "contexts": 12288,
+        "incompatible": 14877,
+        "ambiguous": 44941,
+        "unbounded": 19617
+      },
+      "3": {
+        "contexts": 12288,
+        "incompatible": 30144,
+        "ambiguous": 35278,
+        "unbounded": 14528
+      },
+      "4": {
+        "contexts": 12288,
+        "incompatible": 14283,
+        "ambiguous": 45401,
+        "unbounded": 19815
+      },
+      "5": {
+        "contexts": 12288,
+        "incompatible": 15366,
+        "ambiguous": 44516,
+        "unbounded": 19454
+      }
+    }
+  },
+  "linkageVerification": {
+    "graphs": 36864,
+    "worlds": 73728,
+    "checks": 110592
+  },
+  "audit": {
+    "settings": 9072,
+    "evaluations": 27216,
+    "errorWidened": 2268,
+    "unresolvedWidened": 4113,
+    "upperNarrower": 4500,
+    "byFraction": {
+      "1": {
+        "settings": 1512,
+        "errorWidened": 621,
+        "unknownWidened": 909
+      },
+      "0.05": {
+        "settings": 1512,
+        "errorWidened": 75,
+        "unknownWidened": 315
+      },
+      "0.1": {
+        "settings": 1512,
+        "errorWidened": 153,
+        "unknownWidened": 486
+      },
+      "0.25": {
+        "settings": 1512,
+        "errorWidened": 339,
+        "unknownWidened": 702
+      },
+      "0.5": {
+        "settings": 1512,
+        "errorWidened": 492,
+        "unknownWidened": 828
+      },
+      "0.75": {
+        "settings": 1512,
+        "errorWidened": 588,
+        "unknownWidened": 873
+      }
+    }
+  },
+  "auditVerification": {
+    "cases": 16575,
+    "errorCases": 122850,
+    "checks": 156000
+  }
+}

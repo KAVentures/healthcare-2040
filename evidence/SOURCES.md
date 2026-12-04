@@ -3086,3 +3086,13 @@ Primary PubMed record and abstract opened 2026-12-04. Review of closed-populatio
 Brenner H. Use and limitations of the capture-recapture method in disease monitoring with two dependent sources. Epidemiology. 1995;6(1):42–48. https://doi.org/10.1097/00001648-199501000-00009 ; https://pubmed.ncbi.nlm.nih.gov/7888444/
 
 Primary PubMed record and abstract opened 2026-12-04. Two-source dependence sensitivity in surveillance; no AI effect. Full appraisal pending.
+
+## E605
+Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/
+
+Primary PMC HTML abstract, methods and results/discussion inspected 2026-12-04. Methodological linkage-quality guidance and historical mother-baby illustration; no AI clinical effect. Full independent appraisal pending.
+
+## E606
+Sadinle M. Bayesian Estimation of Bipartite Matchings for Record Linkage. J Am Stat Assoc. 2017;112(518):600–612. https://doi.org/10.1080/01621459.2016.1148612
+
+Indexed primary publisher abstract and bibliographic identity inspected 2026-12-04; direct publisher retrieval unavailable; pagination corroborated by RePEc. Bayesian bipartite matching methodology; present model computes deterministic feasible sets, not posterior estimates.

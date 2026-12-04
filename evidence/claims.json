@@ -4710,6 +4710,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Overlap relative to record review, not absolute sensitivity or clinical AI effect; historical setting and linkage uncertainty; independent full-text appraisal pending."
+    },
+    {
+      "id": "C293",
+      "type": "observation",
+      "text": "In a historical mother–baby linkage illustration, a reference cohort of 72,817 babies contained 71,884 true matches among 72,520 linked records; the authors reported 99.1% positive predictive value and 98.7% sensitivity, with differences in characteristics of records affected by linkage error.",
+      "sources": [
+        "E605"
+      ],
+      "locator": "Primary full text, Evaluating linkage using the gold standard dataset, and Table 1; research/evidence-pilots/deimplementation/joint-linkage/ACCESS.md",
+      "setting": "Historical English hospital maternity records and reference subset",
+      "comparator": "Indirect-identifier linkage compared with reference linkage using direct identifiers",
+      "outcome": "Linkage precision, recall and differential linkage errors",
+      "design": "methodological illustration with retrospective reference comparison",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Reference subset and uncertain links excluded; not all healthcare obligations or current AI performance; no clinical effect; independent appraisal pending."
     }
   ]
 }
