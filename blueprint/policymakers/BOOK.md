@@ -690,6 +690,16 @@ The intended governance distinction is between actual necessary care, what the s
 
 [Research programme and audit calibration](../../research/evidence-pilots/deimplementation/robust-linkage/README.md).
 
+## Procurement: provenance before corroboration
+
+The proposed architecture should retain the origin of a clinical assertion across copied and derived records, rather than count the number of systems carrying it as independent confirmation. Multifile record-linkage research distinguishes identity across files from duplication within files and explicitly recognizes different data collection processes.[^hc-e609] That methodological work does not establish clinical effectiveness of AI.
+
+A procurement evaluation should require original obligation identity, reviewed candidate and confirmed links, explicit handling of contradictory transitive links, source versions, underlying observations, and declared shared dependencies. Where several records originate from a single measurement or summary, a coverage dashboard should not imply several independent observations. Distinct origins are not automatically statistically independent or clinically sufficient either.
+
+The research appendix supplies a deterministic partition and sensitivity model distinguishing actual care, positive evidence support, file-level corroboration and origin-level corroboration. It permits independently justified pair, assertion and error-family budgets, reports incompatible inputs, and withholds finite upper counts when omitted scope is unbounded. It is not a validated clinical deployment tool, and its small exact computations do not establish production scalability.
+
+Fund independent verification, staffed ordinary-care capacity and accessible human review. Keep unresolved obligations visible while identity or provenance is disputed. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1155,3 +1165,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).
 
 [^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
+
+[^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).

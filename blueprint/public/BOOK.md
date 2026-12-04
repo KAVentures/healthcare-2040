@@ -500,6 +500,14 @@ People whose needs are not visible in the usual digital systems should also be i
 
 [Research programme and audit calibration](../../research/evidence-pilots/deimplementation/robust-linkage/README.md).
 
+## Several matching records can still repeat the same mistake
+
+Researchers have studied ways of connecting information from multiple files while accounting for duplicate records and uncertainty.[^hc-e609] That research is about record linkage, not proof that a future AI service is safe.
+
+In the proposed system, a laboratory result or a message saying that care has been completed might be copied to several different records. Seeing it several times does not necessarily mean that several people independently checked the care. If information is contradictory, an accountable human team should check the underlying evidence and arrange any necessary follow-up.
+
+People should be able to ask who is responsible, whether the actual care took place and how incorrect records can be corrected. A service should say when it cannot verify that everyone affected has been reached. Mathematical models can help expose uncertainty, but cannot replace actual care or a qualified clinical assessment. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -683,3 +691,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).
 
 [^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
+
+[^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).

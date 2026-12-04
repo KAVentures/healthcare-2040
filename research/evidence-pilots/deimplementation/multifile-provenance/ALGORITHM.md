@@ -1,0 +1,11 @@
+# Exact subset partition solver
+
+Let the remaining records be a bit mask. Choose its least significant set bit and enumerate every subset containing it as the next entity block. If the unique-file premise applies, discard blocks with repeated files. For each block compute missing internal pairs and confirmed pairs crossing from the block into the remaining records. Choose each possible latent state, yielding additive counts and record-error costs plus a marked-origin bit mask.
+
+Recursively solve the remaining mask. Combine block and suffix tuples by ordinary addition except for the marked-origin mask, which is combined by bitwise OR. Prune tuples with costs above the requested budget. Deduplicate identical tuples. Memoize solutions for each remaining mask. The empty mask contributes the zero tuple.
+
+The tuple is (E,A,R,S,F,O,g,c,a,r,H), where E is represented entities, A affected, R actually recovered, S supported, F two-file supported, O two-origin supported, and H the bit mask of erroneous origin families. The number of erroneous families is the population count of H. Retaining H rather than just its cardinality is necessary to compute exact shared-origin costs across blocks.
+
+Every asserted confirmed edge crossing two different blocks is charged once when the first of its endpoints is removed. Every absent internal pair is charged once in its block. The independent oracle uses a restricted-growth representation of set partitions and enumerates all latent assignments, computing pair costs directly from final group membership.
+
+The solver supports at most ten records in total, origin and file indices 0 through 9, and a configurable per-mask tuple-state cap (default 250,000). It raises errors if limits are exceeded. This is a finite research algorithm, not a production-scale entity resolution tool. Output retains the maximum explored budget, and summarization refuses a larger budget. It does not preserve multiplicities, assign probabilities, optimize evidence collection or estimate actual linkage accuracy.

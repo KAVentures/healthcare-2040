@@ -551,6 +551,14 @@ Independently assess the actual care and any urgent concerns through the approve
 
 [Research programme and audit calibration](../../research/evidence-pilots/deimplementation/robust-linkage/README.md).
 
+## Reconciliation across several clinical records
+
+Multifile identity must be evaluated jointly: if two confirmed links imply that three records represent the same original obligation, the third relationship cannot simply be treated independently. Multifile partitioning is a recognized methodological approach to linkage and duplicate detection.[^hc-e609] Its application here is a proposed research exercise rather than an authorized clinical procedure.
+
+Separate the original observation from a copied notification, a generated summary or a dashboard entry. Several systems can carry the same assertion; their agreement is not necessarily independent verification. Review actual evidence, indication, service delivery, patient preference and current accountable team. If an assertion is contradicted or its origin cannot be established, preserve uncertainty and obtain appropriate clinical review.
+
+The mathematical model can describe multiple compatible identity and error explanations. It cannot determine which explanation is clinically correct, and must not automatically merge records, alter treatment or cancel follow-up. Independent clinical review, accessible contact and escalation of urgent concerns remain necessary. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -786,3 +794,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).
 
 [^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
+
+[^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).

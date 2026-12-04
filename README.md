@@ -520,3 +520,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Robust linkage and evidence-error sensitivity for clinical recovery
 
 [Research package](research/evidence-pilots/deimplementation/robust-linkage/README.md) · [Error budgets](research/evidence-pilots/deimplementation/robust-linkage/BUDGETS.md) · [Calibration](research/evidence-pilots/deimplementation/robust-linkage/CALIBRATION.md) · [Results](research/evidence-pilots/deimplementation/robust-linkage/RESULTS.md). 248,832 fictional budget evaluations and 102,400 verification assertions. No clinical deployment authorization.
+
+## Multifile identity, evidence provenance and correlated errors
+
+[Research package](research/evidence-pilots/deimplementation/multifile-provenance/README.md) · [Algorithm](research/evidence-pilots/deimplementation/multifile-provenance/ALGORITHM.md) · [Provenance](research/evidence-pilots/deimplementation/multifile-provenance/PROVENANCE.md) · [Results](research/evidence-pilots/deimplementation/multifile-provenance/RESULTS.md). 62,208 fictional budget evaluations and 116,741 verification assertions. No clinical deployment authorization.

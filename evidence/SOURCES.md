@@ -3106,3 +3106,13 @@ Primary PubMed bibliographic record and abstract and indexed publisher text insp
 Doidge JC, Harron KL. Corrigendum to: Reflections on modern methods: linkage error bias. Int J Epidemiol. 2020;49(2):709. https://doi.org/10.1093/ije/dyaa028 ; https://pubmed.ncbi.nlm.nih.gov/32091094/
 
 Correction notice bibliographic identity verified against indexed publisher and PubMed metadata 2026-12-04. Full correction not retrieved; no substantive correction content relied on.
+
+## E609
+Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/
+
+Primary PMC HTML header, abstract, introduction and Section 2 inspected 2026-12-04. Multifile partition representation and Bayesian methodology; current model is deterministic, not a replication or clinical-effect study. Full independent appraisal pending.
+
+## E610
+Steorts RC, Hall R, Fienberg SE. A Bayesian Approach to Graphical Record Linkage and Deduplication. J Am Stat Assoc. 2016;111(516):1660–1672. https://doi.org/10.1080/01621459.2015.1105807
+
+Duke institutional bibliographic record and abstract and indexed primary publisher abstract inspected 2026-12-04. Graphical Bayesian linkage and deduplication methodology; no AI clinical effect. Full-text appraisal pending.
