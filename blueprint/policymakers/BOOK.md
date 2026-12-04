@@ -718,6 +718,10 @@ A procurement decision should require actual independently verified care, approp
 
 Require prospective error-controlled audit stop rules rather than allowing repeated nominal tests until favorable findings emerge. Preserve separate group gates, scope and reference assumptions, and fund ordinary-care protection. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
 
+### Adaptive audit allocation and protected-group assurance
+
+Require prospective, simultaneous group and aggregate assurance before interpreting adaptive audit allocations; distinguish the statistical total-only claim from group-level claims and protect funded review and ordinary-care capacity. See [the synthetic adaptive audit study](../../research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

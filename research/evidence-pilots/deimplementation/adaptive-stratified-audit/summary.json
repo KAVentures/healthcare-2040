@@ -1,0 +1,149 @@
+{
+  "verification": {
+    "oracleChecks": 1984,
+    "riskChecks": 1520,
+    "boundChecks": 990
+  },
+  "totals": {
+    "rows": 924480,
+    "riskChecks": 802008,
+    "unsafeGroupTotal": 9520,
+    "groupBoundGap": 25308,
+    "positive": 69992,
+    "policyComparisons": 30618,
+    "gainBetter": 3347,
+    "gainWorse": 3317,
+    "gainCheaperEqual": 6558,
+    "gainCostlierEqual": 4082
+  },
+  "bySize": [
+    {
+      "sizes": [
+        4,
+        7
+      ],
+      "rows": 34560,
+      "riskChecks": 31752,
+      "unsafeGroupTotal": 28,
+      "groupBoundGap": 76,
+      "positive": 740,
+      "policyComparisons": 702,
+      "gainBetter": 12,
+      "gainWorse": 20,
+      "gainCheaperEqual": 106,
+      "gainCostlierEqual": 36
+    },
+    {
+      "sizes": [
+        5,
+        8
+      ],
+      "rows": 46656,
+      "riskChecks": 39744,
+      "unsafeGroupTotal": 194,
+      "groupBoundGap": 598,
+      "positive": 2846,
+      "policyComparisons": 1728,
+      "gainBetter": 40,
+      "gainWorse": 126,
+      "gainCheaperEqual": 380,
+      "gainCostlierEqual": 228
+    },
+    {
+      "sizes": [
+        6,
+        9
+      ],
+      "rows": 60480,
+      "riskChecks": 53568,
+      "unsafeGroupTotal": 170,
+      "groupBoundGap": 508,
+      "positive": 2734,
+      "policyComparisons": 1728,
+      "gainBetter": 48,
+      "gainWorse": 122,
+      "gainCheaperEqual": 308,
+      "gainCostlierEqual": 218
+    },
+    {
+      "sizes": [
+        7,
+        10
+      ],
+      "rows": 76032,
+      "riskChecks": 66096,
+      "unsafeGroupTotal": 434,
+      "groupBoundGap": 1168,
+      "positive": 4114,
+      "policyComparisons": 2484,
+      "gainBetter": 114,
+      "gainWorse": 228,
+      "gainCheaperEqual": 538,
+      "gainCostlierEqual": 276
+    },
+    {
+      "sizes": [
+        8,
+        12
+      ],
+      "rows": 101088,
+      "riskChecks": 88560,
+      "unsafeGroupTotal": 570,
+      "groupBoundGap": 1591,
+      "positive": 5760,
+      "policyComparisons": 3132,
+      "gainBetter": 175,
+      "gainWorse": 305,
+      "gainCheaperEqual": 784,
+      "gainCostlierEqual": 382
+    },
+    {
+      "sizes": [
+        10,
+        14
+      ],
+      "rows": 142560,
+      "riskChecks": 122688,
+      "unsafeGroupTotal": 1297,
+      "groupBoundGap": 3699,
+      "positive": 10056,
+      "policyComparisons": 4968,
+      "gainBetter": 449,
+      "gainWorse": 446,
+      "gainCheaperEqual": 772,
+      "gainCostlierEqual": 769
+    },
+    {
+      "sizes": [
+        12,
+        16
+      ],
+      "rows": 190944,
+      "riskChecks": 166104,
+      "unsafeGroupTotal": 2026,
+      "groupBoundGap": 5442,
+      "positive": 14679,
+      "policyComparisons": 6210,
+      "gainBetter": 601,
+      "gainWorse": 646,
+      "gainCheaperEqual": 1364,
+      "gainCostlierEqual": 811
+    },
+    {
+      "sizes": [
+        14,
+        20
+      ],
+      "rows": 272160,
+      "riskChecks": 233496,
+      "unsafeGroupTotal": 4801,
+      "groupBoundGap": 12226,
+      "positive": 29063,
+      "policyComparisons": 9666,
+      "gainBetter": 1908,
+      "gainWorse": 1424,
+      "gainCheaperEqual": 2306,
+      "gainCostlierEqual": 1362
+    }
+  ]
+}
