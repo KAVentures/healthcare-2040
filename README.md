@@ -536,3 +536,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Adaptive stratified audit allocation](research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md): simultaneous prefix assurance, adaptive sampling, protected-group versus total gates, and exact resource-sensitive operating characteristics.
 
 - [Joint confidence regions for adaptive audits](research/evidence-pilots/deimplementation/joint-confidence-region/README.md): exact likelihood-ratio confidence regions, protected-group and total projections, reference uncertainty envelopes, and resource-sensitive comparisons.
+
+- [Multistratum robust audit projections](research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md): exact max-product dynamic programming, shared uncertainty caps, weighted and protected-group assurance, and all-prefix protection.

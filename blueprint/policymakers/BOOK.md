@@ -726,6 +726,10 @@ Require prospective, simultaneous group and aggregate assurance before interpret
 
 Require independent prospective evidence that a joint audit preserves both aggregate and protected-group assurance, including its scope, reference uncertainty and resource constraints. Statistical efficiency is not a substitute for clinical outcomes or ordinary-care protection. See [the synthetic joint confidence region study](../../research/evidence-pilots/deimplementation/joint-confidence-region/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Multigroup statistical assurance and shared uncertainty
+
+Require independently justified shared reference uncertainty, separate group and overall projections, and a coverage regime appropriate to how reviews are selected. Exact or conservatively approximated computation must fail closed; statistical assurance is not clinical effectiveness. See [the synthetic multistratum projection study](../../research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
