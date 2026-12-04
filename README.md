@@ -56,6 +56,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Medication continuity and safe optimization](research/evidence-pilots/medication-continuity/README.md) · [Prospective protocol](research/evidence-pilots/medication-continuity/PROTOCOL.md)
 
+[First-contact access and triage](research/evidence-pilots/access-triage/README.md) · [Prospective protocol](research/evidence-pilots/access-triage/PROTOCOL.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

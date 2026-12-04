@@ -4566,6 +4566,134 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Site and population limit generalizability; bundle effect, not component effects."
+    },
+    {
+      "id": "C284",
+      "type": "observation",
+      "text": "Across 532 vignette-tool triage evaluations, appropriate triage advice was reported in 57% (95% CI 52–61%); the reported proportions for emergent, non-emergent and self-care cases were 80%, 55% and 33%.",
+      "sources": [
+        "E589"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; BMJ Results",
+      "setting": "45 standardized vignettes, 23 identified historical symptom checkers",
+      "comparator": "Tool advice versus vignette reference",
+      "outcome": "Triage agreement by urgency",
+      "design": "vignette audit",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Evaluations are not unique patients; vignette distribution artificial; no clinical outcomes."
+    },
+    {
+      "id": "C285",
+      "type": "observation",
+      "text": "Using the same 45 vignettes, 22 tools evaluated in 2020 had median triage accuracy 55.8% (IQR 15.1%) compared with the 2015 index study's median 59.1% (IQR 15.5%).",
+      "sources": [
+        "E590"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; primary abstract Results",
+      "setting": "Historical 2015 and 2020 symptom-checker samples",
+      "comparator": "Repeated index vignette set",
+      "outcome": "Median tool-level accuracy",
+      "design": "follow-up vignette audit",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Median across tools differs from E589 pooled evaluation percentage; tool composition and versions changed; related vignette family."
+    },
+    {
+      "id": "C286",
+      "type": "observation",
+      "text": "A systematic review included 14 studies; nine of 13 studies assessing triage were described as suboptimal overall, and every included study had at least one unclear risk-of-bias domain.",
+      "sources": [
+        "E591"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; primary abstract Results",
+      "setting": "Literature January 2010–February 2022",
+      "comparator": "Varied symptom checkers and reference methods",
+      "outcome": "Narrative synthesis and QUADAS-2 assessment",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Study counts, not patient risks or pooled accuracy; heterogeneous reference standards and overlapping reports."
+    },
+    {
+      "id": "C287",
+      "type": "observation",
+      "text": "In 877 Finnish walk-in primary-care assessments, exact agreement with nurse triage was 471/877 (53.7%); the study-defined safe category included 856/877 (97.6%). Exact agreement among nurse-urgent cases was 244/344 (70.9%).",
+      "sources": [
+        "E592"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; PMC Methods and Results",
+      "setting": "Finnish walk-in primary care, selected chief symptoms",
+      "comparator": "Omaolo electronic assessment versus nurse triage",
+      "outcome": "Exact match and study-defined safety",
+      "design": "real-world instrument validation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Safe definition permits up to one urgency level below nurse assessment; not an observed no-harm rate; already presenting patients, not home self-triage."
+    },
+    {
+      "id": "C288",
+      "type": "observation",
+      "text": "The Omaolo study identified 21 critical assessments for further review; its authors reported no indication of compromised patient safety on that review.",
+      "sources": [
+        "E592"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; PMC Methods and Results",
+      "setting": "Same 877-case cohort",
+      "comparator": "Review of critical assessments",
+      "outcome": "Expert assessment of potential safety",
+      "design": "instrument validation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review group included tool developers; no age/sex data collected; no independent prospective patient-harm comparison."
+    },
+    {
+      "id": "C289",
+      "type": "observation",
+      "text": "On 37 reused ED patient-input cases, triage agreement with at least two of three physician reviewers was 23/37 Ada, 22/37 ChatGPT 3.5, 28/37 ChatGPT 4.0, and 26/37 WebMD; ratings of unsafe triage were respectively 5, 15, 8 and 7.",
+      "sources": [
+        "E593"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; PMC Results Table 2",
+      "setting": "Small historical ED patient-input dataset",
+      "comparator": "Four tools against physician reference",
+      "outcome": "Agreement and unsafe triage ratings",
+      "design": "retrospective clinical data analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not actual care outcomes, independent sample or current model performance; 37 selected cases."
+    },
+    {
+      "id": "C290",
+      "type": "observation",
+      "text": "In the ESTEEM cluster trial, 42 practices enrolled 20,990 patients and 16,211 provided primary outcome data. GP telephone triage increased 28-day contacts versus usual care (rate ratio 1.33, 95% CI 1.30–1.36), as did nurse triage (1.48, 1.44–1.52).",
+      "sources": [
+        "E594"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; primary abstract Results",
+      "setting": "English primary care, same-day requests",
+      "comparator": "GP/nurse telephone triage versus usual care",
+      "outcome": "28-day patient contacts",
+      "design": "cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Non-AI intervention; contacts are not total minutes or clinical harm; 23% missing primary data."
+    },
+    {
+      "id": "C291",
+      "type": "observation",
+      "text": "Ten studies met inclusion criteria; six assessed triage accuracy and reported a range of approximately 49–90% across study estimates.",
+      "sources": [
+        "E595"
+      ],
+      "locator": "research/evidence-pilots/access-triage/EVIDENCE.md; publisher Results",
+      "setting": "Heterogeneous digital symptom-checker research",
+      "comparator": "Varied tools and reference methods",
+      "outcome": "Study-level triage accuracy range",
+      "design": "systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not pooled estimate or current performance; half of included studies used real patients; overlap with E591 unresolved."
     }
   ]
 }

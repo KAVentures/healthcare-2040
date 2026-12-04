@@ -468,6 +468,10 @@ A proposed healthcare service should check changes before and after releasing ne
 
 A proposed future service should make it easier to understand why medicines are being reviewed and who will follow up. A randomized electronic deprescribing study found more potentially inappropriate medicines were discontinued but did not demonstrate fewer adverse drug events.[^hc-e580] A pharmacist-led discharge bundle also did not establish fewer clinically important medication errors in a separate trial.[^hc-e586] The aim is appropriate treatment, not simply fewer medicines; patients need accessible clinician contact and clear, reviewed information. [Research programme](../../research/evidence-pilots/medication-continuity/README.md).
 
+## Getting an answer should lead to getting appropriate care
+
+A proposed future service should offer clear, accessible contact with healthcare professionals and verify that the next step is actually available. A Finnish study found that exact agreement between electronic advice and nurses was substantially lower than its broader definition of safe advice.[^hc-e592] A digital recommendation is not a guarantee of correct care or an available appointment. People should retain accessible human alternatives and appropriate follow-up. [Research programme](../../research/evidence-pilots/access-triage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -643,3 +647,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e580]: McDonald EG et al. The MedSafer Study—Electronic Decision Support for Deprescribing in Hospitalized Older Adults: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2022;182:265–273. https://doi.org/10.1001/jamainternmed.2021.7429 ; https://pubmed.ncbi.nlm.nih.gov/35040926/ [Source record E580](../../evidence/SOURCES.md#e580).
 
 [^hc-e586]: Kripalani S et al. Effect of a pharmacist intervention on clinically important medication errors after hospital discharge: a randomized trial. Ann Intern Med. 2012;157:1–10. https://doi.org/10.7326/0003-4819-157-1-201207030-00003 ; https://pubmed.ncbi.nlm.nih.gov/22751755/ [Source record E586](../../evidence/SOURCES.md#e586).
+
+[^hc-e592]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E592](../../evidence/SOURCES.md#e592).

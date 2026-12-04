@@ -519,6 +519,10 @@ A longitudinal AKI prediction study reported deteriorating calibration despite m
 
 RightRx reduced discrepancies but did not demonstrate improved adverse-event outcomes; a pharmacist discharge crossover trial reported improved drug-related problem outcomes without significant unplanned-admission reduction.[^hc-e584][^hc-e585] Proposed practice design distinguishes actual use, source assertions, indication, authorized decisions, patient preference, receiving responsibility and verified follow-up. AI suggestions remain proposals rather than prescriptions. [Research programme](../../research/evidence-pilots/medication-continuity/README.md).
 
+## First-contact routing is not completed clinical care
+
+A small historical ED patient-input study found that higher triage agreement could coexist with unsafe ratings, and a systematic review found substantial variation in symptom-checker performance.[^hc-e593][^hc-e591] The proposed workflow preserves approved clinical authority, uncertainty, human alternatives, receiving acceptance and independently verified actual care. Historical version results do not establish current performance. [Research programme](../../research/evidence-pilots/access-triage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -744,3 +748,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e584]: Tamblyn R et al. Effect of an Electronic Medication Reconciliation Intervention on Adverse Drug Events: A Cluster Randomized Trial. JAMA Netw Open. 2019;2:e1910756. https://doi.org/10.1001/jamanetworkopen.2019.10756 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6755531/ [Source record E584](../../evidence/SOURCES.md#e584).
 
 [^hc-e585]: Effectiveness of a multicomponent pharmacist intervention at hospital discharge for drug-related problems: A cluster randomised cross-over trial. Br J Clin Pharmacol. 2020;86:2441–2454. https://doi.org/10.1111/bcp.14349 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7688527/ [Source record E585](../../evidence/SOURCES.md#e585).
+
+[^hc-e593]: Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/ [Source record E593](../../evidence/SOURCES.md#e593).
+
+[^hc-e591]: Riboli-Sasco E, El-Osta A, Alaa A et al. Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review. J Med Internet Res. 2023;25:e43803. https://doi.org/10.2196/43803 ; https://pubmed.ncbi.nlm.nih.gov/37266983/ [Source record E591](../../evidence/SOURCES.md#e591).
