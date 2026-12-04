@@ -730,6 +730,10 @@ Require independent prospective evidence that a joint audit preserves both aggre
 
 Require independently justified shared reference uncertainty, separate group and overall projections, and a coverage regime appropriate to how reviews are selected. Exact or conservatively approximated computation must fail closed; statistical assurance is not clinical effectiveness. See [the synthetic multistratum projection study](../../research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Compute-limited audit assurance and conservative decisions
+
+Require independently verified conservative bounds for interrupted audit computations, separate computational uncertainty from clinical and reference uncertainty, and fund ordinary-care protection. An incomplete favorable calculation must not substitute for subgroup assurance or clinical outcome evaluation. See [the synthetic budget-limited audit study](../../research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

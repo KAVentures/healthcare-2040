@@ -1,0 +1,28 @@
+{
+  "verification": {
+    "designs": 2160,
+    "oracleLeaves": 148628,
+    "exactChecks": 2160,
+    "roundingChecks": 8640,
+    "searchChecks": 12960,
+    "witnesses": 21600,
+    "monotoneChecks": 10800,
+    "invalidChecks": 6
+  },
+  "experiment": {
+    "designs": 480,
+    "roundingRows": 1920,
+    "searchRows": 2880,
+    "roundingTransitions": 3897808,
+    "exactTransitions": 4087088,
+    "searchVisited": 179529,
+    "searchExact": 1186,
+    "roundingExact": 16,
+    "upperGateSafeChecks": 14400,
+    "witnessGateChecks": 14400,
+    "zeroExpansionExact": 12,
+    "maxRoundGap": 233,
+    "maxSearchGap": 273,
+    "searchMonotone": 2400
+  }
+}

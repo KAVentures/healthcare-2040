@@ -536,6 +536,10 @@ An overall evaluation result may not tell us how reliable care is for different 
 
 When services evaluate different patient groups, they should explain what records and uncertainty were included, and avoid using one favorable overall result to imply everyone receives reliable care. Human follow-up and correction routes should remain available. See [the synthetic multistratum projection study](../../research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Compute-limited audit assurance and conservative decisions
+
+A healthcare service should explain when its evaluation is incomplete or uncertain. A calculation that did not finish is not a guarantee of safe care; people should retain accessible routes for human follow-up and correction. See [the synthetic budget-limited audit study](../../research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
