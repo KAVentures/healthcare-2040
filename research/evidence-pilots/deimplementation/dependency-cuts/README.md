@@ -4,7 +4,7 @@
 
 The earlier family model assigned one evidence origin per file. This package instead describes overlapping necessary dependencies, alternative sufficient verification routes, and an explicitly enumerated set of plausible dependency graphs. It evaluates minimal combinations of modeled dependency failures that defeat verification and a conditional minimax plan for independent dependency checks.
 
-W3C PROV-DM distinguishes entities, activities, agents and derivation; these are context for preserving provenance, not fault semantics.[^hc-e611] Historical NASA fault-tree methodology describes minimal cut sets and emphasizes the need to identify relevant failure contributors; the cited directive is explicitly obsolete, not a current requirement.[^hc-e612]
+W3C PROV-DM distinguishes entities, activities, agents and derivation; these are context for preserving provenance, not fault semantics.[^hc-e612] Historical NASA fault-tree methodology describes minimal cut sets and emphasizes the need to identify relevant failure contributors; the cited directive is explicitly obsolete, not a current requirement.[^hc-e613]
 
 - [Estimands](ESTIMANDS.md)
 - [Graph and unknown semantics](GRAPH.md)
@@ -26,6 +26,6 @@ The code is a bounded Boolean evidence-availability model, not clinical adjudica
 
 ## References
 
-[^hc-e611]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [E611](../../../../evidence/SOURCES.md#e611).
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [E612](../../../../evidence/SOURCES.md#e612).
 
-[^hc-e612]: NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35 [E612](../../../../evidence/SOURCES.md#e612).
+[^hc-e613]: NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35 [E613](../../../../evidence/SOURCES.md#e613).

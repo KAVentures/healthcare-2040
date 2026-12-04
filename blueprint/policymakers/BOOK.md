@@ -700,9 +700,13 @@ The research appendix supplies a deterministic partition and sensitivity model d
 
 Fund independent verification, staffed ordinary-care capacity and accessible human review. Keep unresolved obligations visible while identity or provenance is disputed. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
 
+### Independent audit capacity and group-level assurance
+
+Set separate, prospective assurance gates for protected strata and the overall obligation roster. Fund independent review, account for unequal access and review cost, and publish unresolved scope and reference uncertainty. A pooled favorable bound cannot certify every subgroup. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
+
 ## Procurement: verify shared dependencies, not merely separate suppliers
 
-The proposed health-system architecture should preserve underlying evidence and derivation across copies, interfaces and AI-generated summaries. W3C PROV-DM provides a vocabulary for describing entities, activities, agents and derivation.[^hc-e611] A provenance representation alone does not establish a dependency's reliability, the truth of a clinical assertion or clinical benefit.
+The proposed health-system architecture should preserve underlying evidence and derivation across copies, interfaces and AI-generated summaries. W3C PROV-DM provides a vocabulary for describing entities, activities, agents and derivation.[^hc-e612] A provenance representation alone does not establish a dependency's reliability, the truth of a clinical assertion or clinical benefit.
 
 Require an independently reviewed inventory of necessary dependencies and alternative verification routes for high-consequence workflows. Separate nominally distinct systems may share an original observation, reviewer, identity service or infrastructure dependency. Ask vendors to demonstrate their actual fallback and recovery boundaries in approved non-live exercises, including common failures and unresolved provenance. A list of alternative interfaces is insufficient evidence of independent service availability.
 
@@ -1178,4 +1182,4 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
 
-[^hc-e611]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E611](../../evidence/SOURCES.md#e611).
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).

@@ -4,7 +4,7 @@ Each graph is an ordered directed acyclic list of nodes, with shared root indice
 
 A node may reuse an earlier node, representing common derivation or a shared dependency. Repeated inputs are rejected rather than counted as separate witnesses. A graph may contain several nodes referencing the same root. Empty AND/OR inputs are not permitted; an unknown node must be explicit. Cycles, forward references and invalid indices are rejected.
 
-W3C PROV-DM describes derivation and activities associated with producing or using entities.[^hc-e611] A provenance link does not itself specify whether a downstream claim fails when a particular input fails. The proposed AND/OR dependency semantics require separate domain review. An actual clinical observation, copied result, model-generated summary and human confirmation may have different necessary dependencies.
+W3C PROV-DM describes derivation and activities associated with producing or using entities.[^hc-e612] A provenance link does not itself specify whether a downstream claim fails when a particular input fails. The proposed AND/OR dependency semantics require separate domain review. An actual clinical observation, copied result, model-generated summary and human confirmation may have different necessary dependencies.
 
 For a real system, record versioned dependencies and evidence for each necessary/sufficient relation. An undeclared dependency can invalidate every calculated cut or assurance claim. When provenance is uncertain, retain alternative graphs or an explicit unknown route. Do not equate missing provenance with independence.
 
@@ -12,4 +12,4 @@ The code caps roots at 12, nodes at 80, targets at 16, and requires compatible o
 
 ## References
 
-[^hc-e611]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [E611](../../../../evidence/SOURCES.md#e611).
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [E612](../../../../evidence/SOURCES.md#e612).

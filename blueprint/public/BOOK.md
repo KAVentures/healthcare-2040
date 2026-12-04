@@ -508,9 +508,13 @@ In the proposed system, a laboratory result or a message saying that care has be
 
 People should be able to ask who is responsible, whether the actual care took place and how incorrect records can be corrected. A service should say when it cannot verify that everyone affected has been reached. Mathematical models can help expose uncertainty, but cannot replace actual care or a qualified clinical assessment. [Research programme and exact multifile sensitivity model](../../research/evidence-pilots/deimplementation/multifile-provenance/README.md).
 
+### Independent audit capacity and group-level assurance
+
+A favorable average audit result does not necessarily mean care works equally well for everyone. Services should examine whether people with different access needs are represented, keep accessible routes for questions and correction, and explain what remains uncertain. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
+
 ## Different systems should not rely on the same unchecked information
 
-A standard for describing provenance explains how information can be connected to the activities and sources that produced it.[^hc-e611] That helps explain where a record came from; it does not prove that the record is correct.
+A standard for describing provenance explains how information can be connected to the activities and sources that produced it.[^hc-e612] That helps explain where a record came from; it does not prove that the record is correct.
 
 In the proposed future system, several computers may repeat the same test result or message. If they all depend on the same source, a problem in that source may affect every copy. A service should have an appropriate way to check the underlying information and an accessible human alternative when necessary.
 
@@ -702,4 +706,4 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
 
-[^hc-e611]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E611](../../evidence/SOURCES.md#e611).
+[^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).

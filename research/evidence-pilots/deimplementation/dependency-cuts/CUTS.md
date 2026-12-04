@@ -4,7 +4,7 @@ Represent a root subset by a bit mask. A path is a set of roots sufficient for a
 
 A target survives a root failure set F exactly when some minimal path P has empty intersection with F. It fails when F intersects every path. Enumerate root masks satisfying that hitting condition and retain inclusion-minimal masks. If no path exists, the empty set is a cut: the target is unresolved before any modeled failure. This does not imply a real patient adverse event.
 
-Historical fault-tree methodology uses minimal combinations sufficient for a specified top event, while noting that model boundaries and identified contributors limit completeness.[^hc-e612] The current model is an independently derived monotone Boolean exercise, not a reproduction of that procedure or an assertion of current compliance.
+Historical fault-tree methodology uses minimal combinations sufficient for a specified top event, while noting that model boundaries and identified contributors limit completeness.[^hc-e613] The current model is an independently derived monotone Boolean exercise, not a reproduction of that procedure or an assertion of current compliance.
 
 ## Exactness
 
@@ -14,4 +14,4 @@ A path cap or intermediate cap raises an exception; it does not yield incomplete
 
 ## References
 
-[^hc-e612]: NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35 [E612](../../../../evidence/SOURCES.md#e612).
+[^hc-e613]: NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35 [E613](../../../../evidence/SOURCES.md#e613).
