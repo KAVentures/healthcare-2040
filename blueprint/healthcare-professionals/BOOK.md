@@ -523,6 +523,16 @@ RightRx reduced discrepancies but did not demonstrate improved adverse-event out
 
 A small historical ED patient-input study found that higher triage agreement could coexist with unsafe ratings, and a systematic review found substantial variation in symptom-checker performance.[^hc-e595][^hc-e593] The proposed workflow preserves approved clinical authority, uncertainty, human alternatives, receiving acceptance and independently verified actual care. Historical version results do not establish current performance. [Research programme](../../research/evidence-pilots/access-triage/README.md).
 
+## Reconciliation after outages: preserve the original obligation
+
+A Dutch retrospective comparison found that 18 of 498 adverse events identified by record review matched one or more of four reporting systems.[^hc-e602] That historical overlap does not establish the true number of adverse events or measure an AI system's safety. It is a useful reminder to verify across independent sources and avoid treating the incident-report list as a complete roster.
+
+For a proposed local exercise, define an eligible service window, enumerate original clinical obligations, distinguish repeated messages from distinct needs, and review uncertain matches with qualified people. Keep the original indication, urgency, location, responsible team, and actual necessary care separately visible. A receiving-service acceptance, a recovered interface or a green completion status is not actual care. If an obligation remains unverified, record the uncertainty and the appropriate owner and next step.
+
+An independent off-list audit can test whether recognized cases are incomplete, but its results depend on a fixed sampling frame, valid selection and accurate reference evidence. Do not replace selected inaccessible cases by convenient ones. Preserve the original analysis when newly identified cases are added for operational follow-up. Address clinical concerns through approved escalation regardless of whether an audit has completed. Protect ordinary workload and accessibility while reconciling records.
+
+[Research programme and independent audit methods](../../research/evidence-pilots/deimplementation/affected-roster/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -752,3 +762,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e595]: Comparison of Diagnostic and Triage Accuracy of Ada Health and WebMD Symptom Checkers, ChatGPT, and Physicians for Patients in an Emergency Department: Clinical Data Analysis Study. J Med Internet Res. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/ [Source record E595](../../evidence/SOURCES.md#e595).
 
 [^hc-e593]: Riboli-Sasco E, El-Osta A, Alaa A et al. Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review. J Med Internet Res. 2023;25:e43803. https://doi.org/10.2196/43803 ; https://pubmed.ncbi.nlm.nih.gov/37266983/ [Source record E593](../../evidence/SOURCES.md#e593).
+
+[^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).

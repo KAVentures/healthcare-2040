@@ -660,6 +660,16 @@ Large randomized comparisons demonstrate why intermediate medication outcomes sh
 
 A Finnish real-world instrument validation reported 53.7% exact nurse agreement and 97.6% under a broader study-defined safety category; these are not observed harm rates.[^hc-e594] Non-AI telephone triage in ESTEEM increased subsequent contacts, emphasizing downstream workload.[^hc-e596] A proposed procurement gate should evaluate completed appropriate care, under- and overtriage, accessible human alternatives, receiving capacity and independently measured outcomes against an optimized conventional comparator. [Research programme](../../research/evidence-pilots/access-triage/README.md).
 
+## Recovery after a digital disruption: count the people whose needs were missed
+
+An AI-enabled service must not measure recovery only as the percentage of recognized incident tickets that have been closed. A retrospective Dutch study (claim C292) found that of 498 adverse events identified by review of 5,375 records in 14 hospitals, 18 were matched to at least one of four reporting systems.[^hc-e602] The observation is historical and relative to the record review; it is not absolute reporting sensitivity, an estimate of current harm, or an AI effect. It motivates independent scrutiny of the recovery denominator.
+
+A proposed public-system contract should require a clearly bounded eligible universe, verified original obligations across sources, transparent linkage uncertainty, and an independently sampled off-list frame wherever feasible. Require separate reporting of known-list resolution, possible unseen affected obligations, independently verified actual care, unresolved reference evidence, and uncertainty. Do not equate complete known-list recovery with complete population recovery.
+
+Allocate independent verification and receiving-service resources before discretionary automation. A hospital or region must be able to identify affected obligations beyond its own event messages; include appropriate accessible alternatives and human contact. In procurement, ask for a demonstrated ability to reconstruct the affected roster after interruptions, preserve disputed links, and verify actual necessary service. A synthetic interval or favorable dashboard does not establish clinical readiness. No clinically necessary action should be withheld merely because an affected-roster audit remains incomplete.
+
+[Research programme and independent audit methods](../../research/evidence-pilots/deimplementation/affected-roster/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1119,3 +1129,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e594]: Liu V, Kaila M, Koskela T. Triage Accuracy and the Safety of User-Initiated Symptom Assessment With an Electronic Symptom Checker in a Real-Life Setting: Instrument Validation Study. JMIR Hum Factors. 2024;11:e55099. https://doi.org/10.2196/55099 ; https://pubmed.ncbi.nlm.nih.gov/39326038/ [Source record E594](../../evidence/SOURCES.md#e594).
 
 [^hc-e596]: Campbell JL, Fletcher E, Britten N et al. Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled trial and cost-consequence analysis. Lancet. 2014;384:1859–1868. https://doi.org/10.1016/S0140-6736(14)61058-8 ; https://pubmed.ncbi.nlm.nih.gov/25098487/ [Source record E596](../../evidence/SOURCES.md#e596).
+
+[^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).

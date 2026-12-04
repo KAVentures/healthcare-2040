@@ -1,0 +1,208 @@
+{
+  "grid": {
+    "contexts": 52600,
+    "evaluations": 315600,
+    "compatible": 219312,
+    "orIncompatible": 96288,
+    "orNarrower": 145323,
+    "optimisticUnion": 10480,
+    "overlapAmbiguity": 40632,
+    "chapmanUnder": 0,
+    "chapmanOver": 0,
+    "byBand": {
+      "0:1000000000": {
+        "contexts": 52600,
+        "compatible": 52600,
+        "narrower": 1535,
+        "meanWidth": 120.52439163498099
+      },
+      "0.25:4": {
+        "contexts": 52600,
+        "compatible": 37788,
+        "narrower": 31085,
+        "meanWidth": 78.18418545570022
+      },
+      "0.5:2": {
+        "contexts": 52600,
+        "compatible": 33694,
+        "narrower": 28359,
+        "meanWidth": 58.73410696266397
+      },
+      "1:1": {
+        "contexts": 52600,
+        "compatible": 28456,
+        "narrower": 27180,
+        "meanWidth": 23.400337362946303
+      },
+      "2:8": {
+        "contexts": 52600,
+        "compatible": 25411,
+        "narrower": 18936,
+        "meanWidth": 64.61898390460824
+      },
+      "0.125:0.5": {
+        "contexts": 52600,
+        "compatible": 41363,
+        "narrower": 38228,
+        "meanWidth": 48.259483112927015
+      }
+    },
+    "examples": [
+      {
+        "q": {
+          "M": 80,
+          "a": 24,
+          "b": 36,
+          "lo": 8,
+          "hi": 12,
+          "recovered": 50,
+          "orLo": 0,
+          "orHi": 1000000000
+        },
+        "logical": {
+          "status": "bounded",
+          "nMin": 50,
+          "nMax": 80,
+          "xMin": 0,
+          "xMax": 30,
+          "uMin": 50,
+          "uMax": 52,
+          "feasible": 90,
+          "openMin": 0,
+          "openMax": 30,
+          "coverageLower": 0.625,
+          "coverageUpper": 1
+        },
+        "conditional": [
+          {
+            "lo": 0,
+            "hi": 1000000000,
+            "status": "bounded",
+            "nMin": 50,
+            "nMax": 80,
+            "xMin": 0,
+            "xMax": 30,
+            "uMin": 50,
+            "uMax": 52,
+            "feasible": 90,
+            "openMin": 0,
+            "openMax": 30,
+            "coverageLower": 0.625,
+            "coverageUpper": 1
+          },
+          {
+            "lo": 0.25,
+            "hi": 4,
+            "status": "bounded",
+            "nMin": 60,
+            "nMax": 80,
+            "xMin": 10,
+            "xMax": 30,
+            "uMin": 50,
+            "uMax": 52,
+            "feasible": 54,
+            "openMin": 10,
+            "openMax": 30,
+            "coverageLower": 0.625,
+            "coverageUpper": 0.8333333333333334
+          },
+          {
+            "lo": 0.5,
+            "hi": 2,
+            "status": "bounded",
+            "nMin": 69,
+            "nMax": 80,
+            "xMin": 19,
+            "xMax": 30,
+            "uMin": 50,
+            "uMax": 52,
+            "feasible": 20,
+            "openMin": 19,
+            "openMax": 30,
+            "coverageLower": 0.625,
+            "coverageUpper": 0.7246376811594203
+          },
+          {
+            "lo": 1,
+            "hi": 1,
+            "status": "incompatible",
+            "feasible": 0
+          },
+          {
+            "lo": 2,
+            "hi": 8,
+            "status": "incompatible",
+            "feasible": 0
+          },
+          {
+            "lo": 0.125,
+            "hi": 0.5,
+            "status": "bounded",
+            "nMin": 55,
+            "nMax": 80,
+            "xMin": 5,
+            "xMax": 28,
+            "uMin": 50,
+            "uMax": 52,
+            "feasible": 53,
+            "openMin": 5,
+            "openMax": 30,
+            "coverageLower": 0.625,
+            "coverageUpper": 0.9090909090909091
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "contexts": 8820,
+    "exactAuditNarrower": 2551,
+    "unknownWider": 3832,
+    "censusExact": 1572,
+    "zeroSampleLogical": 2520,
+    "byFraction": {
+      "0": {
+        "contexts": 1260,
+        "narrower": 0,
+        "unknownWider": 0
+      },
+      "1": {
+        "contexts": 1260,
+        "narrower": 0,
+        "unknownWider": 768
+      },
+      "0.05": {
+        "contexts": 1260,
+        "narrower": 406,
+        "unknownWider": 400
+      },
+      "0.1": {
+        "contexts": 1260,
+        "narrower": 484,
+        "unknownWider": 528
+      },
+      "0.25": {
+        "contexts": 1260,
+        "narrower": 569,
+        "unknownWider": 664
+      },
+      "0.5": {
+        "contexts": 1260,
+        "narrower": 571,
+        "unknownWider": 736
+      },
+      "0.75": {
+        "contexts": 1260,
+        "narrower": 521,
+        "unknownWider": 736
+      }
+    },
+    "examples": []
+  },
+  "verification": {
+    "checks": 97561,
+    "comparisons": 29120,
+    "coverageCases": 34220,
+    "maxCoverageViolation": 0
+  }
+}
