@@ -1,0 +1,133 @@
+{
+  "grid": {
+    "graphs": 1728,
+    "contexts": 15552,
+    "evaluations": 248832,
+    "incompatible": 25776,
+    "rescued": 30576,
+    "lowerWidened": 53568,
+    "upperWidened": 60640,
+    "supportBelowActualPossible": 221193,
+    "unbounded": 74352,
+    "byBudget": {
+      "1000": {
+        "runs": 15552,
+        "incompatible": 2826,
+        "rescued": 696,
+        "lowerWidened": 340,
+        "upperWidened": 348
+      },
+      "1001": {
+        "runs": 15552,
+        "incompatible": 2826,
+        "rescued": 696,
+        "lowerWidened": 4876,
+        "upperWidened": 4884
+      },
+      "1010": {
+        "runs": 15552,
+        "incompatible": 348,
+        "rescued": 3174,
+        "lowerWidened": 3226,
+        "upperWidened": 4106
+      },
+      "1011": {
+        "runs": 15552,
+        "incompatible": 348,
+        "rescued": 3174,
+        "lowerWidened": 5220,
+        "upperWidened": 6100
+      },
+      "1100": {
+        "runs": 15552,
+        "incompatible": 1548,
+        "rescued": 1974,
+        "lowerWidened": 340,
+        "upperWidened": 348
+      },
+      "1101": {
+        "runs": 15552,
+        "incompatible": 1548,
+        "rescued": 1974,
+        "lowerWidened": 4876,
+        "upperWidened": 4884
+      },
+      "1110": {
+        "runs": 15552,
+        "incompatible": 348,
+        "rescued": 3174,
+        "lowerWidened": 3226,
+        "upperWidened": 4106
+      },
+      "1111": {
+        "runs": 15552,
+        "incompatible": 348,
+        "rescued": 3174,
+        "lowerWidened": 5220,
+        "upperWidened": 6100
+      },
+      "0000": {
+        "runs": 15552,
+        "incompatible": 3522,
+        "rescued": 0,
+        "lowerWidened": 0,
+        "upperWidened": 0
+      },
+      "0100": {
+        "runs": 15552,
+        "incompatible": 2304,
+        "rescued": 1218,
+        "lowerWidened": 0,
+        "upperWidened": 0
+      },
+      "0010": {
+        "runs": 15552,
+        "incompatible": 996,
+        "rescued": 2526,
+        "lowerWidened": 3194,
+        "upperWidened": 4074
+      },
+      "0110": {
+        "runs": 15552,
+        "incompatible": 996,
+        "rescued": 2526,
+        "lowerWidened": 3194,
+        "upperWidened": 4074
+      },
+      "0001": {
+        "runs": 15552,
+        "incompatible": 3522,
+        "rescued": 0,
+        "lowerWidened": 4708,
+        "upperWidened": 4708
+      },
+      "0101": {
+        "runs": 15552,
+        "incompatible": 2304,
+        "rescued": 1218,
+        "lowerWidened": 4708,
+        "upperWidened": 4708
+      },
+      "0011": {
+        "runs": 15552,
+        "incompatible": 996,
+        "rescued": 2526,
+        "lowerWidened": 5220,
+        "upperWidened": 6100
+      },
+      "0111": {
+        "runs": 15552,
+        "incompatible": 996,
+        "rescued": 2526,
+        "lowerWidened": 5220,
+        "upperWidened": 6100
+      }
+    }
+  },
+  "verification": {
+    "graphs": 4096,
+    "extrema": 65536,
+    "frontiers": 32768,
+    "checks": 102400
+  }
+}
