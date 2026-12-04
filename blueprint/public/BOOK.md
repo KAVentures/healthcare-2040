@@ -490,6 +490,16 @@ In a proposed future service, if two records describe the same missed referral o
 
 The service should also look for people missing from the usual records, including people who could not use the normal digital service. If it cannot establish how many people may have been missed, it should say so rather than claim that everyone received care. An accessible human contact route and actual necessary care matter more than a tidy dashboard. [Research programme and mathematical verification](../../research/evidence-pilots/deimplementation/joint-linkage/README.md).
 
+## Check the care itself, not just the record
+
+Research on linked records describes several ways in which mistakes in matching information can distort the picture obtained from those records.[^hc-e607] It is not a study of modern AI patient outcomes.
+
+In the proposed future system, a record may say that care has been completed when it has not, or it may fail to show care that did happen. A team should check what happened rather than simply count messages. If records disagree, there should be an accountable human route to correct the information and arrange any necessary follow-up.
+
+People whose needs are not visible in the usual digital systems should also be included in recovery. If the service is uncertain about whether everyone has been reached, it should say so. Mathematical models can help identify uncertainty, but they cannot replace actual care or a qualified clinical assessment.
+
+[Research programme and audit calibration](../../research/evidence-pilots/deimplementation/robust-linkage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -671,3 +681,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
 
 [^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).
+
+[^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.

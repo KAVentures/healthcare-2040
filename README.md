@@ -516,3 +516,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Joint linkage, uncertain affected status and bounded recovery
 
 [Research package](research/evidence-pilots/deimplementation/joint-linkage/README.md) · [Algorithm](research/evidence-pilots/deimplementation/joint-linkage/ALGORITHM.md) · [Exact audit](research/evidence-pilots/deimplementation/joint-linkage/AUDIT.md) · [Results](research/evidence-pilots/deimplementation/joint-linkage/RESULTS.md). 73,728 fictional linkage contexts, 442,368 scope evaluations and 266,592 verification assertions. No clinical deployment authorization.
+
+## Robust linkage and evidence-error sensitivity for clinical recovery
+
+[Research package](research/evidence-pilots/deimplementation/robust-linkage/README.md) · [Error budgets](research/evidence-pilots/deimplementation/robust-linkage/BUDGETS.md) · [Calibration](research/evidence-pilots/deimplementation/robust-linkage/CALIBRATION.md) · [Results](research/evidence-pilots/deimplementation/robust-linkage/RESULTS.md). 248,832 fictional budget evaluations and 102,400 verification assertions. No clinical deployment authorization.

@@ -3096,3 +3096,13 @@ Primary PMC HTML abstract, methods and results/discussion inspected 2026-12-04. 
 Sadinle M. Bayesian Estimation of Bipartite Matchings for Record Linkage. J Am Stat Assoc. 2017;112(518):600–612. https://doi.org/10.1080/01621459.2016.1148612
 
 Indexed primary publisher abstract and bibliographic identity inspected 2026-12-04; direct publisher retrieval unavailable; pagination corroborated by RePEc. Bayesian bipartite matching methodology; present model computes deterministic feasible sets, not posterior estimates.
+
+## E607
+Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/
+
+Primary PubMed bibliographic record and abstract and indexed publisher text inspected 2026-12-04; PMC direct retrieval challenged. Methodological discussion of linkage error bias, not AI clinical effect. Correction E608 separately registered; independent full appraisal pending.
+
+## E608
+Doidge JC, Harron KL. Corrigendum to: Reflections on modern methods: linkage error bias. Int J Epidemiol. 2020;49(2):709. https://doi.org/10.1093/ije/dyaa028 ; https://pubmed.ncbi.nlm.nih.gov/32091094/
+
+Correction notice bibliographic identity verified against indexed publisher and PubMed metadata 2026-12-04. Full correction not retrieved; no substantive correction content relied on.

@@ -541,6 +541,16 @@ In a local non-live reconciliation exercise, retain the original eligible clinic
 
 If an off-list sample is used, freeze its frame before selection. Record every sampled case, including unresolved ones, and distinguish possible false positives and false negatives in the reference process. A mathematical sensitivity bound is conditional on its independently justified assumptions; do not treat it as clinical certification. Preserve clinical indication, urgency, actual delivered care and current responsibility regardless of whether the research analysis is complete. [Research programme and mathematical verification](../../research/evidence-pilots/deimplementation/joint-linkage/README.md).
 
+## When the reconciliation evidence is contradictory
+
+Linkage mistakes can affect the outcome being studied, rather than merely the number of records that match.[^hc-e607] A proposed local exercise should therefore distinguish missing candidate identities, wrongly confirmed identities, wrong affected-status assertions and wrong positive recovery assertions. An observed record indicating that a clinical obligation was affected is not evidence that the necessary care did or did not subsequently occur.
+
+Keep the original clinical identity, actual indication, accountable team and source provenance visible. A model may find several mathematically compatible explanations for a contradiction; it cannot select the actual clinical explanation. A feasible correction is not verified evidence. Do not automatically merge records, amend clinical outcomes, repeat treatment or cancel follow-up because a sensitivity solver permits a particular interpretation.
+
+Independently assess the actual care and any urgent concerns through the approved local route. If a research audit is undertaken, preserve the fixed selection frame and all selected unresolved cases. Report actual care and administrative recovery separately. Clinical care and human escalation must remain available while records and research evidence are being reconciled.
+
+[Research programme and audit calibration](../../research/evidence-pilots/deimplementation/robust-linkage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -774,3 +784,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
 
 [^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).
+
+[^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.

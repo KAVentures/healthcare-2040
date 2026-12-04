@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {worlds,brute,summarize,frontier,verify,grid} from './model.mjs';
+test('missing edge budget enables possible one-entity world',()=>{const p={left:['R'],right:['R'],edges:[],confirmed:[]};const t=worlds(p);assert.equal(summarize(t,1,0,[0,0,0,0]).status,'incompatible');assert.equal(summarize(t,1,0,[1,0,0,0]).supportedMin,1);});
+test('confirmed contradiction has distinct feasible repairs',()=>{const p={left:['N'],right:['A'],edges:[[0,0]],confirmed:[[0,0]]};const t=worlds(p);assert.equal(summarize(t,2,0,[0,0,0,0]).status,'incompatible');assert.ok(frontier(t,2).some(c=>c.join(',')==='0,1,0,0'));assert.ok(frontier(t,2).some(c=>c.join(',')==='0,0,1,0'));});
+test('actual and supported recovery differ',()=>{const t=worlds({left:['A'],right:[],edges:[],confirmed:[]});const z=summarize(t,1,0,[0,0,0,0]);assert.equal(z.actualCoverageUpper,1);assert.equal(z.supportedCoverageUpper,0);});
+test('unbounded scope',()=>{const t=worlds({left:['R'],right:[],edges:[],confirmed:[]});const z=summarize(t,1,null,[0,0,0,0]);assert.equal(z.affectedMax,null);assert.equal(z.supportedCoverageLower,0);});
+test('explicit state limit',()=>assert.throws(()=>worlds({left:['U','U'],right:['U','U'],edges:[],confirmed:[]},[1,1,1,1],1)));
+test('saved experiments reproduce',()=>{const s=JSON.parse(fs.readFileSync(new URL('./summary.json',import.meta.url),'utf8'));assert.deepEqual(verify(),s.verification);assert.deepEqual(grid(),s.grid);});

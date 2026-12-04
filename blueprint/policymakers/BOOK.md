@@ -680,6 +680,16 @@ Require a documented boundary for the candidate population, including paper reco
 
 These requirements are proposed procurement and clinical-governance gates, not a basis for withholding necessary care. Fund independent review, appropriate human alternatives and protected ordinary-care capacity. [Research programme and mathematical verification](../../research/evidence-pilots/deimplementation/joint-linkage/README.md).
 
+## Recovery assurance when the evidence itself may be wrong
+
+A proposed procurement and recovery contract must distinguish the coverage of candidate links, the correctness of confirmed links, the accuracy of affected-status assertions and the correctness of positive recovery evidence. These are different sources of error. The methodological work of Doidge and Harron describes multiple ways that erroneous linkage can affect downstream analysis, including measurement, selection and entity splitting or merging.[^hc-e607] It does not estimate an error rate for a healthcare AI programme.
+
+The research appendix defines four separately auditable maximum error counts and propagates them jointly into affected and recovery bounds. An independent probability sample from a fixed, enumerated error frame can contribute a statistical upper budget, conditional on its sampling and reference assumptions. Require the frame, selection record, unresolved cases, uncertainty and simultaneous error allocation to be disclosed. A sample of asserted matches alone cannot establish that the candidate graph contains every true link. If the underlying population or a required audit frame is incomplete, a favorable conditional interval is insufficient to certify recovery.
+
+The intended governance distinction is between actual necessary care, what the system reports, and what independent evidence supports. Do not select error limits or linkage rules to make a programme pass. Require accountable investigation of contradictions and accessible clinical follow-up, protect ordinary care and preserve unresolved obligations during withdrawal. A synthetic sensitivity study does not demonstrate clinical benefit or authorize automation.
+
+[Research programme and audit calibration](../../research/evidence-pilots/deimplementation/robust-linkage/README.md).
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1143,3 +1153,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e602]: Christiaans-Dingelhoff I, Smits M, Zwaan L, Lubberding S, van der Wal G, Wagner C. To what extent are adverse events found in patient records reported by patients and healthcare professionals via complaints, claims and incident reports? BMC Health Serv Res. 2011;11:49. https://doi.org/10.1186/1472-6963-11-49 ; https://pubmed.ncbi.nlm.nih.gov/21356056/ [Source record E602](../../evidence/SOURCES.md#e602).
 
 [^hc-e605]: Harron K et al. A guide to evaluating linkage quality for the analysis of linked data. Int J Epidemiol. 2017;46(5):1699–1710. https://doi.org/10.1093/ije/dyx177 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5837697/ [Source record E605](../../evidence/SOURCES.md#e605).
+
+[^hc-e607]: Doidge JC, Harron KL. Reflections on modern methods: linkage error bias. Int J Epidemiol. 2019;48(6):2050–2060. https://doi.org/10.1093/ije/dyz203 ; https://pubmed.ncbi.nlm.nih.gov/31633184/ [Source record E607](../../evidence/SOURCES.md#e607). See also the [registered correction E608](../../evidence/SOURCES.md#e608); its substantive content has not been appraised.
