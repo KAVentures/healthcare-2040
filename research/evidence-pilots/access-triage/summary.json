@@ -1,0 +1,138 @@
+{
+  "contexts": 625000,
+  "evaluations": 2500000,
+  "checks": 20000000,
+  "stats": {
+    "current": {
+      "rows": 625000,
+      "moreUrgent": 0,
+      "fewerUrgent": 0,
+      "moreOrdinaryMiss": 0,
+      "moreRoutineUse": 0,
+      "dominates": 0,
+      "meanUrgentMiss": 150.38124594201528,
+      "meanOrdinaryMiss": 110.74168839947937,
+      "meanRoutineUse": 34.435169880256844,
+      "meanBacklog": 37.56469354172066
+    },
+    "structured": {
+      "rows": 625000,
+      "moreUrgent": 493150,
+      "fewerUrgent": 0,
+      "moreOrdinaryMiss": 143384,
+      "moreRoutineUse": 385506,
+      "dominates": 92700,
+      "meanUrgentMiss": 139.60650705441563,
+      "meanOrdinaryMiss": 114.49523376853621,
+      "meanRoutineUse": 36.58140616667315,
+      "meanBacklog": 51.67953145973873
+    },
+    "broad": {
+      "rows": 625000,
+      "moreUrgent": 493150,
+      "fewerUrgent": 0,
+      "moreOrdinaryMiss": 159762,
+      "moreRoutineUse": 377893,
+      "dominates": 94813,
+      "meanUrgentMiss": 135.5377100470343,
+      "meanOrdinaryMiss": 121.57193853398608,
+      "meanRoutineUse": 57.24843574248774,
+      "meanBacklog": 88.94472070856055
+    },
+    "targeted": {
+      "rows": 625000,
+      "moreUrgent": 493150,
+      "fewerUrgent": 0,
+      "moreOrdinaryMiss": 112507,
+      "moreRoutineUse": 0,
+      "dominates": 380643,
+      "meanUrgentMiss": 134.03037269462638,
+      "meanOrdinaryMiss": 113.70774515958072,
+      "meanRoutineUse": 28.30569733135001,
+      "meanBacklog": 49.50548767326946
+    }
+  },
+  "example": {
+    "context": {
+      "urgentShare": 0.15,
+      "coverage": 0.7,
+      "sensitivity": 0.7,
+      "falsePositive": 0.15,
+      "acceptance": 0.75,
+      "capacity": 100,
+      "fallback": 0.35,
+      "ordinary": 80,
+      "reserve": 0.3
+    },
+    "policies": [
+      {
+        "id": "current",
+        "urgent": 150,
+        "routine": 850,
+        "directUrgent": 58.8,
+        "directRoutine": 62.474999999999994,
+        "rescued": 15.959999999999999,
+        "requestedUrgent": 56.06999999999999,
+        "requestedRoutine": 46.856249999999996,
+        "completedUrgent": 56.06999999999999,
+        "completedRoutine": 13.930000000000007,
+        "completedOrdinary": 30,
+        "missedUrgent": 93.93,
+        "ordinaryMiss": 50,
+        "backlog": 32.92624999999998,
+        "unused": 0
+      },
+      {
+        "id": "structured",
+        "urgent": 150,
+        "routine": 850,
+        "directUrgent": 69.82499999999999,
+        "directRoutine": 71.39999999999999,
+        "rescued": 22.449,
+        "requestedUrgent": 69.20549999999999,
+        "requestedRoutine": 53.55,
+        "completedUrgent": 69.20549999999999,
+        "completedRoutine": 0.7945000000000135,
+        "completedOrdinary": 30,
+        "missedUrgent": 80.79450000000001,
+        "ordinaryMiss": 50,
+        "backlog": 52.755499999999984,
+        "unused": 0
+      },
+      {
+        "id": "broad",
+        "urgent": 150,
+        "routine": 850,
+        "directUrgent": 84.52499999999999,
+        "directRoutine": 133.875,
+        "rescued": 18.333000000000002,
+        "requestedUrgent": 77.14349999999999,
+        "requestedRoutine": 100.40625,
+        "completedUrgent": 70,
+        "completedRoutine": 0,
+        "completedOrdinary": 30,
+        "missedUrgent": 80,
+        "ordinaryMiss": 50,
+        "backlog": 107.54974999999999,
+        "unused": 0
+      },
+      {
+        "id": "targeted",
+        "urgent": 150,
+        "routine": 850,
+        "directUrgent": 77.175,
+        "directRoutine": 53.55,
+        "rescued": 25.48875,
+        "requestedUrgent": 76.9978125,
+        "requestedRoutine": 40.162499999999994,
+        "completedUrgent": 70,
+        "completedRoutine": 0,
+        "completedOrdinary": 30,
+        "missedUrgent": 80,
+        "ordinaryMiss": 50,
+        "backlog": 47.16031249999999,
+        "unused": 0
+      }
+    ]
+  }
+}

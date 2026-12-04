@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluateValidated as evaluate,levels,policies,summarize} from './model.mjs';
+const x={"urgentShare":0.15,"coverage":0.7,"sensitivity":0.7,"falsePositive":0.15,"acceptance":0.75,"capacity":100,"fallback":0.35,"ordinary":80,"reserve":0.3};
+test('no capacity, no completion',()=>{const v=evaluate({...x,capacity:0},policies[0]);assert.equal(v.completedUrgent,0);assert.equal(v.completedOrdinary,0);});
+test('no urgent opportunities',()=>assert.equal(evaluate({...x,urgentShare:0},policies[2]).missedUrgent,0));
+test('zero coverage preserves fallback',()=>{const v=evaluate({...x,coverage:0},policies[3]);assert.equal(v.directUrgent,0);assert.ok(v.rescued>0);});
+test('ordinary reserve',()=>{for(const p of policies)assert.ok(evaluate(x,p).completedOrdinary>=Math.min(x.ordinary,x.capacity*x.reserve)-1e-8);});
+test('invalid inputs rejected',()=>assert.throws(()=>evaluate({...x,coverage:2},policies[0])));
+test('small grid',()=>{const l=Object.fromEntries(Object.entries(levels).map(([k,v])=>[k,[v[0]]]));const s=summarize({...l,capacity:[40,100],reserve:[0,.3]},policies);assert.equal(s.contexts,4);assert.equal(s.evaluations,16);assert.equal(s.checks,128);});
+test('saved grid dimensions',async()=>{const fs=await import('node:fs/promises');const s=JSON.parse(await fs.readFile(new URL('./summary.json',import.meta.url),'utf8'));assert.equal(s.contexts,625000);assert.equal(s.evaluations,2500000);assert.equal(s.checks,20000000);});

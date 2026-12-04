@@ -19,3 +19,7 @@ Compare existing navigation, simplified forms/rules, human support and AI-assist
 ## Gates and stop conditions
 
 Require current service information, authorized access, accessible alternatives, responsible receiving team, tested escalation and privacy controls. Clinical prioritization requires separate clinical evaluation. Pause if patients cannot reach appropriate care, urgent exceptions are mishandled, or access disparities worsen. No universal expected throughput gain.
+
+## First-contact access research
+
+See [first-contact access and triage](../../research/evidence-pilots/access-triage/README.md) for targeted evidence, independent comparative protocol, accessible fallback, receiving-capacity evaluation, and a synthetic stress model. This is a research proposal rather than clinical routing guidance.
