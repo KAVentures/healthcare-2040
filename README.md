@@ -532,3 +532,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 [Research package](research/evidence-pilots/deimplementation/dependency-cuts/README.md) · [Cut sets](research/evidence-pilots/deimplementation/dependency-cuts/CUTS.md) · [Planning](research/evidence-pilots/deimplementation/dependency-cuts/PLANNING.md) · [Results](research/evidence-pilots/deimplementation/dependency-cuts/RESULTS.md). 29,160 matched fictional planning contexts and 635,040 affordable robust check sets evaluated. No clinical deployment authorization.
 
 - [Exact sequential audit boundaries](research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md): preregistered early stopping, exact path-count calibration, reference uncertainty sensitivity, and workload comparisons.
+
+- [Adaptive stratified audit allocation](research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md): simultaneous prefix assurance, adaptive sampling, protected-group versus total gates, and exact resource-sensitive operating characteristics.

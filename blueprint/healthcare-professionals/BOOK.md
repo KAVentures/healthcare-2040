@@ -575,6 +575,10 @@ An independent check may establish that a dependency is functioning, establish f
 
 An early audit stop may be statistically valid only under a registered design. Treat unresolved evidence conservatively and continue all necessary individual clinical follow-up regardless of the population-level result. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
 
+### Adaptive audit allocation and protected-group assurance
+
+An audit can adapt its randomized sampling between groups under a registered simultaneous design. Keep unresolved records visible, and do not infer individual clinical completion or group-level safety from an aggregate-only count certificate. See [the synthetic adaptive audit study](../../research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

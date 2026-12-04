@@ -524,6 +524,10 @@ Finding out that a system failed is not the same as fixing it. Finding out that 
 
 When services use samples rather than review every record, they should decide the evidence needed before seeing the results, explain what remains uncertain and retain routes for individual follow-up. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
 
+### Adaptive audit allocation and protected-group assurance
+
+An average result is not proof that everyone receives equally reliable care. A service may adjust which randomized records it reviews, but it should explain which groups were assessed and what remains uncertain. See [the synthetic adaptive audit study](../../research/evidence-pilots/deimplementation/adaptive-stratified-audit/README.md), which does not establish clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

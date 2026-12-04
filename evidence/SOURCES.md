@@ -3131,3 +3131,8 @@ Official Recommendation HTML opened 2026-12-04; sections 2.1 and 5 inspected for
 NASA. NASA Procedures and Guidelines for Mishap Reporting, Investigating, and Recordkeeping, NPR 8621.1, Appendix I-3.5, Fault Tree Analysis. Effective 2 June 2000; cancelled 11 February 2004. Historical methodological reference only. https://nodis3.gsfc.nasa.gov/displayCA.cfm?Internal_ID=N_PR_8621_0001_&page_name=AppdxI35
 
 Official historical HTML appendix inspected 2026-12-04 for cut-set concepts and scope limitations. Explicitly obsolete and cancelled in 2004; not a current requirement or clinical standard. No clinical effect.
+
+## E614
+Spertus JV, Sridhar M, Stark PB. Sequential stratified inference for the mean. arXiv:2409.06680, initially posted 10 September 2024. https://arxiv.org/abs/2409.06680
+
+Primary arXiv HTML abstract and introduction inspected 2026-12-04. Methodological work on anytime-valid stratified finite-population tests, conservative combining of confidence bounds and union-of-intersections supermartingale methods. No clinical effect; present implementation is a conservative prefix union, not a replication. Full independent appraisal and publication status verification pending.
