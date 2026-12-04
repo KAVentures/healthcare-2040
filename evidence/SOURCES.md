@@ -2996,3 +2996,13 @@ Indexed primary abstract, publisher Results and PMC text inspected 2026-12-04. D
 Kripalani S et al. Effect of a pharmacist intervention on clinically important medication errors after hospital discharge: a randomized trial. Ann Intern Med. 2012;157:1–10. https://doi.org/10.7326/0003-4819-157-1-201207030-00003 ; https://pubmed.ncbi.nlm.nih.gov/22751755/
 
 Primary PubMed record opened and indexed abstract Results inspected 2026-12-04. 851 participants; limited generalizability; no demonstrated benefit on primary endpoint.
+
+## E587
+Wright B, Baker T, Lennox A, Waxman B, Bragge P. Optimising acute non-critical inter-hospital transfers: A review of evidence, practice and patient perspectives. Aust J Rural Health. 2024;32(1):5–16. https://doi.org/10.1111/ajr.13080 ; https://pubmed.ncbi.nlm.nih.gov/38108541/
+
+Primary PubMed bibliographic record and abstract opened 2026-12-04. Rapid review, twelve practitioner interviews, fifteen citizen-panel participants; non-critical transfers and communication, not AI clinical effect. Full appraisal pending.
+
+## E588
+Watzinger S, Olave-Rojas D, Bathe J, Renner HJ, Wnent J, Hannappel L, Gräsner JT, Nickel S. A flexible hybrid simulation model for hospital capacity management through multimodal transfers of COVID-19 patients. Simulation Modelling Practice and Theory. 2025;144:103192. https://doi.org/10.1016/j.simpat.2025.103192
+
+Indexed primary Elsevier metadata and abstract inspected 2026-12-04; direct publisher retrieval unavailable. Pandemic-specific hybrid transport and destination simulation, not prospective clinical outcomes.

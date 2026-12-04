@@ -1,0 +1,101 @@
+{
+  "stats": {
+    "contexts": 124416,
+    "evaluations": 622080,
+    "conservationAssertions": 6842880,
+    "byPolicy": {
+      "local": {
+        "rows": 124416,
+        "clinicalClear": 26160,
+        "auditClear": 65136,
+        "jointClear": 16008,
+        "ordinaryLate": 133344,
+        "recoveryLate": 736848,
+        "clinicalOpen": 804816,
+        "receiverLate": 124704,
+        "receiverOpen": 111888,
+        "accessLate": 317160,
+        "accessOpen": 328176,
+        "accepted": 0,
+        "transferredComplete": 0,
+        "lateTransfer": 0,
+        "blockedTransfer": 0
+      },
+      "accept-first": {
+        "rows": 124416,
+        "clinicalClear": 23278,
+        "auditClear": 72868,
+        "jointClear": 22866,
+        "ordinaryLate": 511876,
+        "recoveryLate": 766756,
+        "clinicalOpen": 1005452,
+        "receiverLate": 302758,
+        "receiverOpen": 385160,
+        "accessLate": 567296,
+        "accessOpen": 529256,
+        "accepted": 749640,
+        "transferredComplete": 635904,
+        "lateTransfer": 277186,
+        "blockedTransfer": 3900972
+      },
+      "reserved": {
+        "rows": 124416,
+        "clinicalClear": 41340,
+        "auditClear": 65436,
+        "jointClear": 23898,
+        "ordinaryLate": 465060,
+        "recoveryLate": 539258,
+        "clinicalOpen": 644000,
+        "receiverLate": 192470,
+        "receiverOpen": 278512,
+        "accessLate": 429384,
+        "accessOpen": 333768,
+        "accepted": 596088,
+        "transferredComplete": 588308,
+        "lateTransfer": 157560,
+        "blockedTransfer": 3171828
+      },
+      "deadline-reserved": {
+        "rows": 124416,
+        "clinicalClear": 41868,
+        "auditClear": 65436,
+        "jointClear": 24162,
+        "ordinaryLate": 504116,
+        "recoveryLate": 504472,
+        "clinicalOpen": 656726,
+        "receiverLate": 188464,
+        "receiverOpen": 254846,
+        "accessLate": 436174,
+        "accessOpen": 339524,
+        "accepted": 549450,
+        "transferredComplete": 542646,
+        "lateTransfer": 12302,
+        "blockedTransfer": 3207240
+      },
+      "protected-local": {
+        "rows": 124416,
+        "clinicalClear": 37224,
+        "auditClear": 65136,
+        "jointClear": 21540,
+        "ordinaryLate": 492840,
+        "recoveryLate": 610416,
+        "clinicalOpen": 781488,
+        "receiverLate": 104616,
+        "receiverOpen": 98928,
+        "accessLate": 476568,
+        "accessOpen": 398160,
+        "accepted": 0,
+        "transferredComplete": 0,
+        "lateTransfer": 0,
+        "blockedTransfer": 0
+      }
+    },
+    "matched": {
+      "reservedClinicalOnly": 5286,
+      "deadlineClinicalOnly": 5736,
+      "receiverWorseReserved": 28824,
+      "acceptedNotCompleted": 2716
+    }
+  },
+  "checks": 1620
+}

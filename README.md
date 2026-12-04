@@ -478,3 +478,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Time-dependent verification and recovery capacity
 
 [Research package](research/evidence-pilots/deimplementation/temporal-capacity/README.md) · [Methods](research/evidence-pilots/deimplementation/temporal-capacity/METHODS.md) · [Results](research/evidence-pilots/deimplementation/temporal-capacity/RESULTS.md). 69,984 matched fictional temporal contexts and 279,936 policy simulations. No clinical deployment or empirical effect.
+
+## Regional recovery and cross-service capacity
+
+[Research package](research/evidence-pilots/deimplementation/regional-recovery/README.md) · [Methods](research/evidence-pilots/deimplementation/regional-recovery/METHODS.md) · [Results](research/evidence-pilots/deimplementation/regional-recovery/RESULTS.md). 124,416 matched fictional regional contexts and 622,080 policy simulations. No clinical deployment or empirical AI effect.

@@ -1,0 +1,41 @@
+{
+  "status": "synthetic research-only",
+  "obligation": {
+    "required": [
+      "id",
+      "origin",
+      "kind",
+      "born",
+      "due",
+      "access",
+      "cost",
+      "transferred"
+    ],
+    "states": [
+      "origin-queue",
+      "in-transit",
+      "receiver-queue",
+      "completed"
+    ],
+    "conservation": "created=done+open",
+    "clinicalWarning": "fictional class and deadline are not clinical triage rules"
+  },
+  "transfer": {
+    "states": [
+      "accepted",
+      "arrived",
+      "completed"
+    ],
+    "conservation": "accepted=arrived+in-transit",
+    "reservation": "nominal claim, released at planned arrival day"
+  },
+  "outcomes": [
+    "late",
+    "open",
+    "overdue",
+    "origin",
+    "receiver-origin",
+    "access-stratum"
+  ],
+  "privacy": "no identifiable patient records"
+}
