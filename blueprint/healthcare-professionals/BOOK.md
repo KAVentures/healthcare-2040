@@ -563,6 +563,10 @@ The mathematical model can describe multiple compatible identity and error expla
 
 Continue individual clinical follow-up regardless of aggregate audit scores. Unresolved cases remain unresolved; do not mark them reassuring merely because records are difficult to access. Independent review capacity and ordinary-care coverage must both be protected. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
 
+### Early audit stopping and assurance
+
+An early audit stop may be statistically valid only under a registered design. Treat unresolved evidence conservatively and continue all necessary individual clinical follow-up regardless of the population-level result. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

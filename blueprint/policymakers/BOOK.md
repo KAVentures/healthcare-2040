@@ -704,6 +704,10 @@ Fund independent verification, staffed ordinary-care capacity and accessible hum
 
 Set separate, prospective assurance gates for protected strata and the overall obligation roster. Fund independent review, account for unequal access and review cost, and publish unresolved scope and reference uncertainty. A pooled favorable bound cannot certify every subgroup. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
 
+### Early audit stopping and assurance
+
+Require prospective error-controlled audit stop rules rather than allowing repeated nominal tests until favorable findings emerge. Preserve separate group gates, scope and reference assumptions, and fund ordinary-care protection. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

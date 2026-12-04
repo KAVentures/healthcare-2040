@@ -512,6 +512,10 @@ People should be able to ask who is responsible, whether the actual care took pl
 
 A favorable average audit result does not necessarily mean care works equally well for everyone. Services should examine whether people with different access needs are represented, keep accessible routes for questions and correction, and explain what remains uncertain. See the [synthetic audit capacity study](../../research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md), which does not establish clinical benefit or authorize deployment.
 
+### Early audit stopping and assurance
+
+When services use samples rather than review every record, they should decide the evidence needed before seeing the results, explain what remains uncertain and retain routes for individual follow-up. See [the synthetic sequential audit study](../../research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md) for a research-only design comparison; it provides no clinical deployment authorization.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

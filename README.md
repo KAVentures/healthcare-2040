@@ -526,3 +526,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 [Research package](research/evidence-pilots/deimplementation/multifile-provenance/README.md) · [Algorithm](research/evidence-pilots/deimplementation/multifile-provenance/ALGORITHM.md) · [Provenance](research/evidence-pilots/deimplementation/multifile-provenance/PROVENANCE.md) · [Results](research/evidence-pilots/deimplementation/multifile-provenance/RESULTS.md). 62,208 fictional budget evaluations and 116,741 verification assertions. No clinical deployment authorization.
 
 - [Stratified audit capacity and simultaneous assurance](research/evidence-pilots/deimplementation/stratified-audit-capacity/README.md): exact finite-population confidence bounds and synthetic protected-group versus aggregate audit allocation comparisons.
+
+- [Exact sequential audit boundaries](research/evidence-pilots/deimplementation/sequential-audit-boundaries/README.md): preregistered early stopping, exact path-count calibration, reference uncertainty sensitivity, and workload comparisons.
