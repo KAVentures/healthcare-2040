@@ -3051,3 +3051,13 @@ Primary PubMed bibliographic record and indexed abstract inspected 2026-12-04; n
 The diagnostic and triage accuracy of digital and online symptom checker tools: a systematic review. npj Digit Med. 2022;5:118. https://doi.org/10.1038/s41746-022-00667-w ; https://pubmed.ncbi.nlm.nih.gov/35977992/
 
 Indexed primary publisher Results and PubMed abstract inspected 2026-12-04. Ten heterogeneous studies; overlap with other review and primary reports unresolved.
+
+## E598
+Lamport L. Time, clocks, and the ordering of events in a distributed system. Commun ACM. 1978;21(7):558–565. https://doi.org/10.1145/359545.359563
+
+Bibliographic identity and indexed abstract/introductory text checked 2026-12-04. Distributed event ordering methodology; project uses an assumed authoritative sequence, not Lamport clocks.
+
+## E599
+HL7 International. FHIR Release 5, version 5.0.0: Provenance resource. https://hl7.org/fhir/R5/provenance.html
+
+Official HL7 R5 specification page inspected 2026-12-04. Provenance scope, version-specific references and transaction-pair guidance; not evidence of clinical AI effects or FHIR compliance of the prototype.

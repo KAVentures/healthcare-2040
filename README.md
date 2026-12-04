@@ -488,3 +488,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Regional transfer cancellation and accountable reconciliation
 
 [Research package](research/evidence-pilots/deimplementation/transfer-reconciliation/README.md) · [Ledger](research/evidence-pilots/deimplementation/transfer-reconciliation/LEDGER.md) · [Results](research/evidence-pilots/deimplementation/transfer-reconciliation/RESULTS.md). 123,840 fictional matched network contexts, 495,360 policy simulations and 50,400 event-order permutations. No clinical deployment or empirical AI effect.
+
+## Causal replay, correction and accountable recovery
+
+[Research package](research/evidence-pilots/deimplementation/causal-replay/README.md) · [Ordering](research/evidence-pilots/deimplementation/causal-replay/ORDERING.md) · [Results](research/evidence-pilots/deimplementation/causal-replay/RESULTS.md). 161,280 fictional event orders and 5,160,960 applications; no clinical deployment or empirical AI effect.

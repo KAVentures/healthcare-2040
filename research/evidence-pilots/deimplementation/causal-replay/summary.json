@@ -1,0 +1,59 @@
+{
+  "experiment": {
+    "orders": 161280,
+    "policyRuns": 322560,
+    "applications": 5160960,
+    "invariantChecks": 5160960,
+    "byMode": {
+      "ordered": {
+        "runs": 161280,
+        "exact": 161280,
+        "terminal": 161280,
+        "duplicates": 1290240,
+        "rejected": 0,
+        "buffered": 851904
+      },
+      "direct": {
+        "runs": 161280,
+        "exact": 4,
+        "terminal": 7932,
+        "duplicates": 1290240,
+        "rejected": 999684,
+        "buffered": 0
+      }
+    },
+    "byTrace": [
+      {
+        "trace": 1,
+        "orders": 40320,
+        "orderedExact": 40320,
+        "directExact": 1
+      },
+      {
+        "trace": 2,
+        "orders": 40320,
+        "orderedExact": 40320,
+        "directExact": 1
+      },
+      {
+        "trace": 3,
+        "orders": 40320,
+        "orderedExact": 40320,
+        "directExact": 1
+      },
+      {
+        "trace": 4,
+        "orders": 40320,
+        "orderedExact": 40320,
+        "directExact": 1
+      }
+    ]
+  },
+  "audit": {
+    "gapCases": 2048,
+    "crashCuts": 204,
+    "conflictCases": 64,
+    "invalidCases": 32,
+    "checks": 2584
+  }
+}
