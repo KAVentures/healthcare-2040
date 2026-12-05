@@ -1,0 +1,3150 @@
+{
+  "status": "synthetic finite-horizon nonanticipative migration, no clinical outcomes",
+  "tally": {
+    "fixtures": 512,
+    "initials": 1629,
+    "contexts": 78192,
+    "policySearches": 547344,
+    "dpCells": 9572560,
+    "candidateVisits": 8468552,
+    "orderingChecks": 469152,
+    "witnessReplays": 254839,
+    "witnessSteps": 6564891,
+    "referenceCases": 72,
+    "nominalFeasible": 47636,
+    "blindFeasible": 34367,
+    "delayFeasible": 34367,
+    "observeFeasible": 36257,
+    "clairvoyantFeasible": 36281,
+    "rectFeasible": 34512,
+    "overlapFeasible": 31419,
+    "nominalFrozenFails": 15308,
+    "delayGain": 0,
+    "observeGain": 1890,
+    "clairvoyantGap": 24,
+    "rectLoss": 1745,
+    "overlapLoss": 4838
+  },
+  "strata": {
+    "0:1:1:1": {
+      "contexts": 2560,
+      "blind": 205,
+      "delay": 205,
+      "observe": 410,
+      "clairvoyant": 414,
+      "rect": 205,
+      "overlap": 200
+    },
+    "0:1:1:2": {
+      "contexts": 2560,
+      "blind": 857,
+      "delay": 857,
+      "observe": 884,
+      "clairvoyant": 884,
+      "rect": 870,
+      "overlap": 432
+    },
+    "0:1:2:1": {
+      "contexts": 2560,
+      "blind": 158,
+      "delay": 158,
+      "observe": 168,
+      "clairvoyant": 168,
+      "rect": 158,
+      "overlap": 0
+    },
+    "0:1:2:2": {
+      "contexts": 2560,
+      "blind": 347,
+      "delay": 347,
+      "observe": 379,
+      "clairvoyant": 379,
+      "rect": 378,
+      "overlap": 0
+    },
+    "0:2:1:1": {
+      "contexts": 2560,
+      "blind": 1218,
+      "delay": 1218,
+      "observe": 1429,
+      "clairvoyant": 1433,
+      "rect": 1225,
+      "overlap": 1205
+    },
+    "0:2:1:2": {
+      "contexts": 2560,
+      "blind": 1638,
+      "delay": 1638,
+      "observe": 1642,
+      "clairvoyant": 1642,
+      "rect": 1639,
+      "overlap": 1443
+    },
+    "0:2:2:1": {
+      "contexts": 2560,
+      "blind": 901,
+      "delay": 901,
+      "observe": 1213,
+      "clairvoyant": 1213,
+      "rect": 901,
+      "overlap": 881
+    },
+    "0:2:2:2": {
+      "contexts": 2560,
+      "blind": 1307,
+      "delay": 1307,
+      "observe": 1338,
+      "clairvoyant": 1338,
+      "rect": 1326,
+      "overlap": 1224
+    },
+    "0:3:1:1": {
+      "contexts": 2560,
+      "blind": 2038,
+      "delay": 2038,
+      "observe": 2038,
+      "clairvoyant": 2038,
+      "rect": 2038,
+      "overlap": 2038
+    },
+    "0:3:1:2": {
+      "contexts": 2560,
+      "blind": 2038,
+      "delay": 2038,
+      "observe": 2038,
+      "clairvoyant": 2038,
+      "rect": 2038,
+      "overlap": 2038
+    },
+    "0:3:2:1": {
+      "contexts": 2560,
+      "blind": 1888,
+      "delay": 1888,
+      "observe": 1896,
+      "clairvoyant": 1896,
+      "rect": 1888,
+      "overlap": 1882
+    },
+    "0:3:2:2": {
+      "contexts": 2560,
+      "blind": 1896,
+      "delay": 1896,
+      "observe": 1896,
+      "clairvoyant": 1896,
+      "rect": 1896,
+      "overlap": 1896
+    },
+    "1:1:1:1": {
+      "contexts": 3956,
+      "blind": 330,
+      "delay": 330,
+      "observe": 527,
+      "clairvoyant": 529,
+      "rect": 330,
+      "overlap": 318
+    },
+    "1:1:1:2": {
+      "contexts": 3956,
+      "blind": 1044,
+      "delay": 1044,
+      "observe": 1074,
+      "clairvoyant": 1074,
+      "rect": 1063,
+      "overlap": 542
+    },
+    "1:1:2:1": {
+      "contexts": 3956,
+      "blind": 266,
+      "delay": 266,
+      "observe": 289,
+      "clairvoyant": 289,
+      "rect": 266,
+      "overlap": 0
+    },
+    "1:1:2:2": {
+      "contexts": 3956,
+      "blind": 502,
+      "delay": 502,
+      "observe": 525,
+      "clairvoyant": 525,
+      "rect": 522,
+      "overlap": 0
+    },
+    "1:2:1:1": {
+      "contexts": 3956,
+      "blind": 1579,
+      "delay": 1579,
+      "observe": 1838,
+      "clairvoyant": 1844,
+      "rect": 1581,
+      "overlap": 1559
+    },
+    "1:2:1:2": {
+      "contexts": 3956,
+      "blind": 2145,
+      "delay": 2145,
+      "observe": 2151,
+      "clairvoyant": 2151,
+      "rect": 2150,
+      "overlap": 1887
+    },
+    "1:2:2:1": {
+      "contexts": 3956,
+      "blind": 1033,
+      "delay": 1033,
+      "observe": 1506,
+      "clairvoyant": 1514,
+      "rect": 1033,
+      "overlap": 1001
+    },
+    "1:2:2:2": {
+      "contexts": 3956,
+      "blind": 1642,
+      "delay": 1642,
+      "observe": 1679,
+      "clairvoyant": 1679,
+      "rect": 1670,
+      "overlap": 1547
+    },
+    "1:3:1:1": {
+      "contexts": 3956,
+      "blind": 2951,
+      "delay": 2951,
+      "observe": 2951,
+      "clairvoyant": 2951,
+      "rect": 2951,
+      "overlap": 2951
+    },
+    "1:3:1:2": {
+      "contexts": 3956,
+      "blind": 2953,
+      "delay": 2953,
+      "observe": 2953,
+      "clairvoyant": 2953,
+      "rect": 2953,
+      "overlap": 2953
+    },
+    "1:3:2:1": {
+      "contexts": 3956,
+      "blind": 2712,
+      "delay": 2712,
+      "observe": 2714,
+      "clairvoyant": 2714,
+      "rect": 2712,
+      "overlap": 2703
+    },
+    "1:3:2:2": {
+      "contexts": 3956,
+      "blind": 2719,
+      "delay": 2719,
+      "observe": 2719,
+      "clairvoyant": 2719,
+      "rect": 2719,
+      "overlap": 2719
+    }
+  },
+  "examples": {
+    "observeGain": {
+      "seed": 0,
+      "rev": false,
+      "x": 4,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 1,
+      "shock": 1,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "demands": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "floors": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "ids": [
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    0,
+                    5,
+                    6
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              3
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              4
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              5
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    5
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              6
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    6
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    "rectLoss": {
+      "seed": 0,
+      "rev": false,
+      "x": 4,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 1,
+      "shock": 1,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "demands": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "floors": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "ids": [
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    0,
+                    5,
+                    6
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              3
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              4
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              5
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    5
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              6
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    6
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    "overlapLoss": {
+      "seed": 0,
+      "rev": false,
+      "x": 4,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 1,
+      "shock": 1,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "demands": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "floors": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "ids": [
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    0,
+                    5,
+                    6
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              3
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              4
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              5
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    5
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              6
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    6
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    "nominalFrozenFails": {
+      "seed": 0,
+      "rev": false,
+      "x": 4,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 1,
+      "shock": 1,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "demands": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "floors": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "ids": [
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    0,
+                    5,
+                    6
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              3
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              4
+            ],
+            "policy": {
+              "b": 5,
+              "children": [
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 1,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              5
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    5
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              6
+            ],
+            "policy": {
+              "b": 4,
+              "children": [
+                {
+                  "ids": [
+                    6
+                  ],
+                  "policy": {
+                    "b": 5,
+                    "children": [
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 1,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 1
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    "clairvoyantGap": {
+      "seed": 3,
+      "rev": false,
+      "x": 12,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 2,
+      "shock": 1,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        6
+      ],
+      "demands": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "coverage": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "caps": [
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "floors": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null,
+        null,
+        [
+          {
+            "ids": [
+              0
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    0
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          0
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                0
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              1
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    1
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          1
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                1
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              2
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    2
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          2
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                2
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              3
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    3
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          3
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                3
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              4
+            ],
+            "policy": {
+              "b": 12,
+              "children": [
+                {
+                  "ids": [
+                    4
+                  ],
+                  "policy": {
+                    "b": 13,
+                    "children": [
+                      {
+                        "ids": [
+                          4
+                        ],
+                        "policy": {
+                          "b": 5,
+                          "children": [
+                            {
+                              "ids": [
+                                4
+                              ],
+                              "policy": {
+                                "end": 5
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              5
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    5
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          5
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                5
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "ids": [
+              6
+            ],
+            "policy": {
+              "b": 8,
+              "children": [
+                {
+                  "ids": [
+                    6
+                  ],
+                  "policy": {
+                    "b": 10,
+                    "children": [
+                      {
+                        "ids": [
+                          6
+                        ],
+                        "policy": {
+                          "b": 2,
+                          "children": [
+                            {
+                              "ids": [
+                                6
+                              ],
+                              "policy": {
+                                "end": 2
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        null,
+        null
+      ]
+    }
+  }
+}
