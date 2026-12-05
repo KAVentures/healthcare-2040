@@ -3341,3 +3341,13 @@ Publisher-indexed results and PubMed indexed Abstract checked 2026-12-05: 511 po
 Welch VA, Norheim OF, Jull J, Cookson R, Sommerfelt H, Tugwell P; CONSORT-Equity and Boston Equity Symposium. CONSORT-Equity 2017 extension and elaboration for better reporting of health equity in randomised trials. BMJ. 2017;359:j5085. https://doi.org/10.1136/bmj.j5085 ; https://www.bmj.com/content/359/bmj.j5085
 
 Publisher-indexed article passages on prespecified equity questions, subgroup analysis and additive versus multiplicative effect modification, and EQUATOR bibliographic record checked 2026-12-05. Reporting guidance for equity-relevant randomized trials; does not determine the project's estimand, sample size, equity threshold or clinical effectiveness. Independent appraisal pending.
+
+## E656
+Manski CF. Partial identification with missing data: concepts and findings. International Journal of Approximate Reasoning. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006
+
+Publisher-indexed bibliographic record and abstract checked 2026-12-05 for identification regions under incomplete information and the role of additional assumptions. Direct publisher page unavailable. General methodological context; not a claim that the project's specific finite formulas are novel or a source of clinical effects. Full-text and independent appraisal pending.
+
+## E657
+Yee K, Hoopes M, Giebultowicz S, Elliott MN, McConnell KJ. Implications of missingness in self-reported data for estimating racial and ethnic disparities in Medicaid quality measures. Health Serv Res. 2022;57(6):1370–1378. https://doi.org/10.1111/1475-6773.14025 ; https://pubmed.ncbi.nlm.nih.gov/35802064/
+
+Indexed PubMed abstract, publisher-indexed results and institutional bibliographic record checked 2026-12-05. Cross-sectional comparison of self-reported and algorithmically imputed demographic data for 22 measures using 2017 Oregon Medicaid claims and EHR data. Missingness and ascertainment affected disparity estimates in that setting; imputation is not ground truth and the study is not a recommendation to infer individual attributes, nor a legal standard, causal effect or AI trial. Direct PMC access blocked; independent appraisal pending.
