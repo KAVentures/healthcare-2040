@@ -1,0 +1,11 @@
+# Independent verification and next research steps
+
+Reimplement the daily transition in another language; independently check class conservation, route invariance, bed limits, maturity timing, weekends, activation delay, group accounting and terminal stocks. Test zero capacity, zero arrivals, saturated beds, empty and nonempty initial stocks, no community exits, intervention activation after the horizon, and large integer limits. The present grid is not exhaustive over those edge conditions.
+
+Verify each action mask, cost and timing. Recompute baseline and all scenario-specific oracle losses independently. Enumerate all binary-signal policies for a wider subset and independently solve the joint-signal problem by constrained optimization. Verify that every possible outcome has a feasible decision, no decision accesses hidden true scenario, ambiguity sets are nested, budget and group gates apply to every compatible scenario, and ties do not alter objective validity. Test scenario-set expansion and measurement errors outside the assumed set. The current proof of decomposition is conditional on uncoupled branch choices.
+
+Perform sensitivity to initial stock, horizon, longer and stochastic stays, correlated surges, external referrals, different route proportions, resource sharing, overtime, demand responses, adverse effects and actual non-AI alternatives. Replace arbitrary capacity and cost units with independently sourced parameter ranges from authorized local data. Validate out of sample before using the model for decisions. Report uncertainty and negative findings.
+
+Develop a real economic evaluation with total costs, health outcomes, patient and staff time, access, downstream work, distributional outcomes and opportunity cost. A minimax regret criterion is one possible decision rule; compare expected-value approaches only where a defensible probability distribution is available, and compare constrained worst-case loss, Pareto options and explicit clinical gates. Do not claim robust optimality beyond the finite stipulated scenarios.
+
+Conduct independent clinical, patient, implementation and health-economic review. The literature search is targeted methodological context, not a systematic synthesis; the abstract-level findings do not establish clinical benefit of these actions. No patient data or production deployment.

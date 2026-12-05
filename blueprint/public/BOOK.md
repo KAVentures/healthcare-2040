@@ -556,6 +556,10 @@ A service should distinguish earlier evaluation results from current findings, i
 
 A service should explain when an evaluation is historical, incomplete or cannot be verified after recovery. An earlier result is not a guarantee of current care; accessible human follow-up and correction routes should remain available. See [the synthetic transactional receipt study](../../research/evidence-pilots/deimplementation/transactional-proof-receipts/README.md), which does not establish production durability, security or clinical effectiveness.
 
+### Measuring constraints before choosing an investment
+
+A faster first step does not necessarily mean a person receives complete care sooner. Services should compare improvements across the whole pathway, protect human access and explain uncertainty; urgent care should not wait for an investment study. See [the synthetic measurement-sequencing study](../../research/simulations/ed-measurement-sequencing/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
