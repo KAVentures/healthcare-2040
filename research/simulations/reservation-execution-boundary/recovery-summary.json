@@ -1,0 +1,6613 @@
+{
+  "status": "synthetic two-period recovery and confirmation",
+  "tally": {
+    "contexts": 196608,
+    "policyEvaluations": 983040,
+    "replayRecords": 3440640,
+    "orderingChecks": 4227072,
+    "referenceCases": 96,
+    "referenceCandidates": 41664,
+    "robustBeatsMyopic": 30292,
+    "robustBeatsDeadline": 35076,
+    "clairvoyantGap": 5712,
+    "myopicBeatsNoFollowup": 142582,
+    "maxRobustGain": 7,
+    "maxOracleGap": 6,
+    "unconfirmedRecords": 1338482,
+    "expiredRecords": 547600,
+    "pendingRecords": 2411236,
+    "confirmedGapContexts": 79867
+  },
+  "strata": {
+    "0:0:3:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 71,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 44,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 71,
+      "confirmedGap": 0
+    },
+    "0:0:3:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 101,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 57,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:3:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 28,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:4:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 44,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "0:0:4:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 101,
+      "confirmedGap": 0
+    },
+    "0:0:4:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 114,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 28,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 28,
+      "confirmedGap": 0
+    },
+    "0:0:5:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 42,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 0
+    },
+    "0:0:5:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 42,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:5:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 28,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 28,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 57,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 28,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 114,
+      "confirmedGap": 0
+    },
+    "0:0:6:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 42,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 43,
+      "confirmedGap": 0
+    },
+    "0:0:6:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "0:1:3:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:3:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:3:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 185
+    },
+    "0:1:3:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:3:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 43,
+      "confirmedGap": 199
+    },
+    "0:1:3:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 156
+    },
+    "0:1:3:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "0:1:3:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "0:1:3:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 71,
+      "confirmedGap": 141
+    },
+    "0:1:3:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "0:1:3:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "0:1:3:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "0:1:3:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:3:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:3:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 44,
+      "confirmedGap": 185
+    },
+    "0:1:3:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:3:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 185
+    },
+    "0:1:3:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:3:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:3:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:3:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:3:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "0:1:3:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 71,
+      "confirmedGap": 198
+    },
+    "0:1:3:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 141
+    },
+    "0:1:3:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:3:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:3:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 43,
+      "confirmedGap": 214
+    },
+    "0:1:3:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:3:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 101,
+      "confirmedGap": 213
+    },
+    "0:1:3:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:3:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:3:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:3:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:3:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:3:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:3:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "0:1:3:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:3:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:3:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:3:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:3:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 43,
+      "confirmedGap": 214
+    },
+    "0:1:3:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:3:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:3:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:3:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 57,
+      "confirmedGap": 213
+    },
+    "0:1:3:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:3:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 198
+    },
+    "0:1:3:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:4:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 227
+    },
+    "0:1:4:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:4:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 28,
+      "confirmedGap": 214
+    },
+    "0:1:4:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "0:1:4:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:4:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 184
+    },
+    "0:1:4:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:4:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 156
+    },
+    "0:1:4:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "0:1:4:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "0:1:4:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:4:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:4:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 200
+    },
+    "0:1:4:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 227
+    },
+    "0:1:4:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:4:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:4:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:4:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 185
+    },
+    "0:1:4:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:4:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 43,
+      "confirmedGap": 199
+    },
+    "0:1:4:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 156
+    },
+    "0:1:4:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:4:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:4:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 228
+    },
+    "0:1:4:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "0:1:4:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 200
+    },
+    "0:1:4:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 44,
+      "confirmedGap": 185
+    },
+    "0:1:4:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 185
+    },
+    "0:1:4:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 58,
+      "confirmedGap": 185
+    },
+    "0:1:4:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:4:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:4:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:4:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:4:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:4:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 228
+    },
+    "0:1:4:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "0:1:4:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:4:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 43,
+      "confirmedGap": 214
+    },
+    "0:1:4:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:4:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 101,
+      "confirmedGap": 213
+    },
+    "0:1:4:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:5:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 114,
+      "confirmedGap": 213
+    },
+    "0:1:5:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:5:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:5:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:5:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 28,
+      "confirmedGap": 186
+    },
+    "0:1:5:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "0:1:5:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "0:1:5:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "0:1:5:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 227
+    },
+    "0:1:5:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:5:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 28,
+      "confirmedGap": 214
+    },
+    "0:1:5:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "0:1:5:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:5:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:5:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 42,
+      "confirmedGap": 242
+    },
+    "0:1:5:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 43,
+      "confirmedGap": 200
+    },
+    "0:1:5:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:5:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "0:1:5:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 200
+    },
+    "0:1:5:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:5:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 44,
+      "confirmedGap": 227
+    },
+    "0:1:5:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:5:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:5:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:5:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:5:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:5:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 42,
+      "confirmedGap": 242
+    },
+    "0:1:5:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:5:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 228
+    },
+    "0:1:5:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "0:1:5:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 43,
+      "confirmedGap": 200
+    },
+    "0:1:5:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:6:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 28,
+      "confirmedGap": 228
+    },
+    "0:1:6:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "0:1:6:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 28,
+      "confirmedGap": 242
+    },
+    "0:1:6:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "0:1:6:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 57,
+      "confirmedGap": 199
+    },
+    "0:1:6:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:6:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "0:1:6:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "0:1:6:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 28,
+      "confirmedGap": 228
+    },
+    "0:1:6:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 112,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "0:1:6:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:6:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:6:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 114,
+      "confirmedGap": 213
+    },
+    "0:1:6:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "0:1:6:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:6:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "0:1:6:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 99,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 127,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "0:1:6:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 42,
+      "confirmedGap": 242
+    },
+    "0:1:6:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 71,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "0:1:6:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 43,
+      "confirmedGap": 200
+    },
+    "0:1:6:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 15,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:0:3:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:3:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 0
+    },
+    "1:0:4:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:4:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 0
+    },
+    "1:0:5:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 100,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 100,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:5:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 71,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 71,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 0
+    },
+    "1:0:6:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:0:6:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 0
+    },
+    "1:1:3:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 212
+    },
+    "1:1:3:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 183
+    },
+    "1:1:3:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:3:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:3:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:3:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:3:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "1:1:3:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "1:1:3:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "1:1:3:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "1:1:3:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 212
+    },
+    "1:1:3:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 183
+    },
+    "1:1:3:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:3:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "1:1:3:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 127
+    },
+    "1:1:3:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:3:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:3:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:3:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:3:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:3:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:3:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:3:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:3:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:3:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:3:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:3:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 0,
+      "confirmedGap": 199
+    },
+    "1:1:4:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 227
+    },
+    "1:1:4:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:4:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:4:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:4:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 168
+    },
+    "1:1:4:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 168
+    },
+    "1:1:4:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:4:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:4:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:4:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:4:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 227
+    },
+    "1:1:4:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:4:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 212
+    },
+    "1:1:4:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 183
+    },
+    "1:1:4:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:4:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 126
+    },
+    "1:1:4:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:4:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:4:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 29,
+      "confirmedGap": 212
+    },
+    "1:1:4:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 183
+    },
+    "1:1:4:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:4:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 86,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:4:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:4:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:4:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:4:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:4:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 72,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:4:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 43,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:4:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 29,
+      "oracleGap": 0,
+      "confirmedGap": 171
+    },
+    "1:1:5:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 227
+    },
+    "1:1:5:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:5:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:5:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:5:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:5:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:5:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:5:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:5:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:5:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:5:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:5:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:5:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 227
+    },
+    "1:1:5:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:5:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 227
+    },
+    "1:1:5:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:5:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:5:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 157
+    },
+    "1:1:5:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:5:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:5:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 28,
+      "oracleGap": 58,
+      "confirmedGap": 227
+    },
+    "1:1:5:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 14,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:5:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 100,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 100,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:5:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:5:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 101,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:5:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:5:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 57,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:6:3:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:3:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:3:0:1:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 71,
+      "confirmedGap": 242
+    },
+    "1:1:6:3:0:1:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:6:3:0:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "1:1:6:3:0:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 228
+    },
+    "1:1:6:3:1:0:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:6:3:1:0:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:6:3:1:1:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:6:3:1:1:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:6:3:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:6:3:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:6:4:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:4:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:4:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:4:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:4:0:2:0": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 71,
+      "confirmedGap": 242
+    },
+    "1:1:6:4:0:2:1": {
+      "contexts": 256,
+      "robustGain": 42,
+      "oracleGap": 0,
+      "confirmedGap": 242
+    },
+    "1:1:6:4:1:0:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:6:4:1:0:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:6:4:1:1:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 227
+    },
+    "1:1:6:4:1:1:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:6:4:1:2:0": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:6:4:1:2:1": {
+      "contexts": 256,
+      "robustGain": 0,
+      "oracleGap": 0,
+      "confirmedGap": 170
+    },
+    "1:1:6:5:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:5:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:5:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:5:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:5:0:2:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:5:0:2:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:5:1:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:6:5:1:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:6:5:1:1:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:6:5:1:1:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:6:5:1:2:0": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 72,
+      "confirmedGap": 227
+    },
+    "1:1:6:5:1:2:1": {
+      "contexts": 256,
+      "robustGain": 85,
+      "oracleGap": 0,
+      "confirmedGap": 213
+    },
+    "1:1:6:6:0:0:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:0:0:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:0:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:0:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:0:2:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:0:2:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:1:0:0": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:1:0:1": {
+      "contexts": 256,
+      "robustGain": 143,
+      "oracleGap": 0,
+      "confirmedGap": 256
+    },
+    "1:1:6:6:1:1:0": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:6:6:1:1:1": {
+      "contexts": 256,
+      "robustGain": 58,
+      "oracleGap": 0,
+      "confirmedGap": 214
+    },
+    "1:1:6:6:1:2:0": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    },
+    "1:1:6:6:1:2:1": {
+      "contexts": 256,
+      "robustGain": 44,
+      "oracleGap": 0,
+      "confirmedGap": 200
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 3,
+      "c1": 5,
+      "reserve": 0,
+      "shock": 0,
+      "common": 0,
+      "values": [
+        7,
+        11,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            }
+          ],
+          "score": 7,
+          "confirmedScore": 7
+        },
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            }
+          ],
+          "score": 11,
+          "confirmedScore": 11
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 3,
+      "c1": 5,
+      "reserve": 0,
+      "shock": 0,
+      "common": 1,
+      "values": [
+        7,
+        11,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            }
+          ],
+          "score": 7,
+          "confirmedScore": 7
+        },
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            }
+          ],
+          "score": 11,
+          "confirmedScore": 11
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 3,
+      "c1": 6,
+      "reserve": 0,
+      "shock": 0,
+      "common": 0,
+      "values": [
+        7,
+        11,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            }
+          ],
+          "score": 7,
+          "confirmedScore": 7
+        },
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            }
+          ],
+          "score": 11,
+          "confirmedScore": 11
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 3,
+      "c1": 6,
+      "reserve": 0,
+      "shock": 0,
+      "common": 1,
+      "values": [
+        7,
+        11,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            }
+          ],
+          "score": 7,
+          "confirmedScore": 7
+        },
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            }
+          ],
+          "score": 11,
+          "confirmedScore": 11
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 3,
+      "c1": 6,
+      "reserve": 0,
+      "shock": 1,
+      "common": 0,
+      "values": [
+        7,
+        11,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            }
+          ],
+          "score": 7,
+          "confirmedScore": 7
+        },
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            }
+          ],
+          "score": 11,
+          "confirmedScore": 11
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 3,
+      "c1": 6,
+      "reserve": 0,
+      "shock": 1,
+      "common": 1,
+      "values": [
+        7,
+        11,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            },
+            {
+              "first": 4,
+              "second": 0,
+              "executed": 4,
+              "confirmed": 4,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 2,
+              "score": 7,
+              "confirmedScore": 7
+            }
+          ],
+          "score": 7,
+          "confirmedScore": 7
+        },
+        {
+          "first": 4,
+          "records": [
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            },
+            {
+              "first": 4,
+              "second": 2,
+              "executed": 6,
+              "confirmed": 6,
+              "unconfirmed": 0,
+              "expired": 9,
+              "active": 0,
+              "score": 11,
+              "confirmedScore": 11
+            }
+          ],
+          "score": 11,
+          "confirmedScore": 11
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 4,
+      "c1": 5,
+      "reserve": 0,
+      "shock": 0,
+      "common": 0,
+      "values": [
+        8,
+        12,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 5,
+          "records": [
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            },
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            },
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            }
+          ],
+          "score": 8,
+          "confirmedScore": 8
+        },
+        {
+          "first": 5,
+          "records": [
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            },
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            },
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            }
+          ],
+          "score": 12,
+          "confirmedScore": 12
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "deadline": 1,
+      "missing": 0,
+      "c0": 4,
+      "c1": 5,
+      "reserve": 0,
+      "shock": 0,
+      "common": 1,
+      "values": [
+        8,
+        12,
+        13,
+        13,
+        13
+      ],
+      "witnesses": [
+        {
+          "first": 5,
+          "records": [
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            },
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            },
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            },
+            {
+              "first": 5,
+              "second": 0,
+              "executed": 5,
+              "confirmed": 5,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 2,
+              "score": 8,
+              "confirmedScore": 8
+            }
+          ],
+          "score": 8,
+          "confirmedScore": 8
+        },
+        {
+          "first": 5,
+          "records": [
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            },
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            },
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            },
+            {
+              "first": 5,
+              "second": 2,
+              "executed": 7,
+              "confirmed": 7,
+              "unconfirmed": 0,
+              "expired": 8,
+              "active": 0,
+              "score": 12,
+              "confirmedScore": 12
+            }
+          ],
+          "score": 12,
+          "confirmedScore": 12
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": 9,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        },
+        {
+          "first": null,
+          "records": [
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            },
+            {
+              "first": 9,
+              "second": 6,
+              "executed": 15,
+              "confirmed": 15,
+              "unconfirmed": 0,
+              "expired": 0,
+              "active": 0,
+              "score": 13,
+              "confirmedScore": 13
+            }
+          ],
+          "score": 13,
+          "confirmedScore": 13
+        }
+      ]
+    }
+  ]
+}
