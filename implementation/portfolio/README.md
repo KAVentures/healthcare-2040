@@ -124,3 +124,7 @@ Use [partial-outcome migration research](../../research/simulations/partial-outc
 ## Require evidence of follow-up, not merely acknowledgement
 
 Use [the unreliable-receipts study](../../research/simulations/unreliable-receipts/README.md) to strengthen information reliability and completion-reconciliation gates A6 and A8. Repeated readings may share upstream errors; independently validate the actual observation relation and separate dispatch, receipt, review, action and clinical completion. The [clinical translation and acceptance catalogue](../../research/simulations/unreliable-receipts/CLINICAL_TRANSLATION.md) and [prospective protocol](../../research/simulations/unreliable-receipts/PROTOCOL.md) address real evidence requirements and patient follow-up. Preserve ordinary care, accountable unresolved obligations and conventional escalation.
+
+## Deliver follow-up as a clinical service
+
+Use the [closed-loop follow-up delivery playbook](FOLLOWUP_DELIVERY_PLAYBOOK.md) to move from verification research to actual service design: a complete original obligation roster, clinical ownership, accessible patient communication, receiving capacity, independently assessed outcomes, and an optimized conventional comparator before assessing incremental AI value. Preserve ordinary care, patient choice and conventional escalation.
