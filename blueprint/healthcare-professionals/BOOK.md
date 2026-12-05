@@ -719,6 +719,13 @@ When evaluating a new care pathway, distinguish a missing communication preferen
 The [aggregate membership-bound study](../../research/simulations/unknown-membership-bounds/README.md) is a fictional example of partial identification: it checks how missing group and outcome information can change the range of defensible descriptive conclusions.[^hc-e656] The method is a research tool for evaluating aggregate evidence, not a way to predict an individual's identity, clinical risk or priority. For a patient in your care, reassess actual needs through appropriate communication, current indication and authorized clinical responsibility.
 
 
+## Preserve the distinction between review consensus and clinical evidence
+
+Two qualified reviewers can independently reach the same conclusion from the same incomplete source. This does not demonstrate that a clinical action occurred, that an obligation is finished, or that a diagnosis is correct. Keep original evidence, provenance, uncertainty, initial ratings, resolution and subsequent corrections distinguishable. Use an appropriately qualified and genuinely independent evidence source where available, and maintain the responsible clinician's authority and current assessment.
+
+Diagnostic methodology illustrates the assumptions required when an error-free reference is unavailable.[^hc-e658] The project's [adjudication assurance package](../../research/simulations/adjudication-error-assurance/README.md) derives conditional bounds for fictional binary ratings with specified error caps; no patient-level rating or clinical action is recommended. The proposed [evaluation protocol](../../research/simulations/adjudication-error-assurance/PROTOCOL.md) describes review sampling, source dependency, masking where appropriate, disagreement resolution and documentation of missing ratings. Do not force a genuinely indeterminate outcome into a negative or positive category. Research review must not delay necessary care or replace professional judgment.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -982,3 +989,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e460]: Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. [Canonical E460](../../evidence/SOURCES.md#e460). Official Overview and Action passages rechecked 2026-12-05.
 
 [^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../evidence/SOURCES.md#e656).
+
+[^hc-e658]: Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/. PubMed record and Abstract checked 2026-12-06; methodology, not actual reviewer accuracy. [Canonical E658](../../evidence/SOURCES.md#e658).
