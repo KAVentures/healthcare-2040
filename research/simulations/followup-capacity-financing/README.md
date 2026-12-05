@@ -42,7 +42,7 @@ Run from this directory:
     node model.mjs > reproduced.json
     node -e "const fs=require('fs');if(JSON.stringify(JSON.parse(fs.readFileSync('summary.json')))!==JSON.stringify(JSON.parse(fs.readFileSync('reproduced.json'))))process.exit(1)"
 
-The calculation executed in the JavaScript authoring runtime. The summary retains exact aggregate counts, twelve review-capacity/fee strata and selected witnesses. It deliberately omits redundant per-context rows; the executable regenerates the full search. The Node commands were not separately executed under Node and repository CI was not awaited. Independent clinical, economic and scientific appraisal remains pending.
+The calculation executed in the JavaScript authoring runtime; the committed source was then fetched and re-executed, reproducing the stored parsed JSON exactly. All 24 primary-objective reference comparisons passed. New footnote definitions in the three manuscripts, implementation dossier and study README were structurally checked against the three canonical source IDs. The summary retains exact aggregate counts, twelve review-capacity/fee strata and selected witnesses. It deliberately omits redundant per-context rows; the executable regenerates the full search. The Node commands were not separately executed under Node and repository CI was not awaited. Independent clinical, economic and scientific appraisal remains pending.
 
 ## References
 
