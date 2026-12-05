@@ -576,3 +576,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Concurrent prepared menus and ordinary-service protection](research/simulations/concurrent-prepared-menus/README.md): 4,608 matched fictional contexts and 13,824 exact policy optimizations comparing isolated resource accounting, simultaneous shared capacity and protected ordinary-care reserves. No actual clinical or staffing conclusions.
 
 - [Whole-network capacity hyperedges and protected-service recourse](research/simulations/network-capacity-hyperedges/README.md): 9,216 matched fictional contexts and 36,864 exact policy optimizations compare pairwise and full simultaneous capacity, protected ordinary service, and worst-site objectives. Includes complete generated context data; no clinical deployment or staffing recommendation.
+
+## Adaptive verification with contingent costs and delays
+
+[Research package](research/simulations/adaptive-verification/README.md) · [Decision-tree proof](research/simulations/adaptive-verification/DECISION.md) · [Main results](research/simulations/adaptive-verification/RESULTS.md) · [Expanded-fault audit](research/simulations/adaptive-verification/STRESS.md) · [Local protocol](research/simulations/adaptive-verification/PROTOCOL.md) · [Three audience briefs](research/simulations/adaptive-verification/AUDIENCES.md). Two deterministic calculations using the same fictional pathway bank; 11,520 architecture-design rows and 11,520 fault-expansion rows. No empirical outcomes or deployment authorization.
