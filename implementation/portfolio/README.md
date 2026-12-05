@@ -62,3 +62,7 @@ Compare a common early improvement with later evidence-guided additions; registe
 ## When early changes alter later evidence
 
 Register how an early intervention could change the observation used for later decisions, including ascertainment and missingness. Compare preintervention and action-dependent evidence, test every feasible observation, preserve safe human fallback and avoid interpreting a missing signal as reassurance. See [the synthetic action-dependent observation laboratory](../../research/simulations/endogenous-hospital-observations/README.md). No clinical deployment inference.
+
+## Redundancy and shared failure
+
+Compare independent reference strategies, preserve source disagreements and distinguish erasure from confidently wrong readings. Map shared dependencies and fund a feasible fallback before irreversible nonurgent investment. Evaluate the original and expanded uncertainty sets; a feasible fallback need not be economically optimal. See [the synthetic redundant-measurement laboratory](../../research/simulations/redundant-measurement/README.md) and [prospective protocol](../../research/simulations/redundant-measurement/PROTOCOL.md). Do not defer urgent safety remediation for measurement or optimization.
