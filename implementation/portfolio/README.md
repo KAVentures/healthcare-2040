@@ -120,3 +120,7 @@ Extend gate A12 with [temporal migration research](../../research/simulations/te
 ## Validate partial effects and uncertain receiving outcomes
 
 Use [partial-outcome migration research](../../research/simulations/partial-outcome-migration/README.md) to extend gate A12. An interruption may leave some effects applied; an expected-state guard may reject without identifying actual state. Establish actual receiving semantics, observation reliability, compatible states, recovery margin and independent clinical outcomes. Do not equate an electronic failure report with nonperformance or a successful retry with care completion.
+
+## Require evidence of follow-up, not merely acknowledgement
+
+Use [the unreliable-receipts study](../../research/simulations/unreliable-receipts/README.md) to strengthen information reliability and completion-reconciliation gates A6 and A8. Repeated readings may share upstream errors; independently validate the actual observation relation and separate dispatch, receipt, review, action and clinical completion. The [clinical translation and acceptance catalogue](../../research/simulations/unreliable-receipts/CLINICAL_TRANSLATION.md) and [prospective protocol](../../research/simulations/unreliable-receipts/PROTOCOL.md) address real evidence requirements and patient follow-up. Preserve ordinary care, accountable unresolved obligations and conventional escalation.
