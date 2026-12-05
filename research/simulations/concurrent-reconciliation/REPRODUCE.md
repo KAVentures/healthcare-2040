@@ -6,7 +6,7 @@ Both models are standalone JavaScript with no third-party package dependencies. 
     node crash-windows.mjs > reproduced-crash.json
     node -e "const fs=require('fs');for(const [a,b] of [['summary.json','reproduced-concurrent.json'],['crash-summary.json','reproduced-crash.json']]){if(JSON.stringify(JSON.parse(fs.readFileSync(a)))!==JSON.stringify(JSON.parse(fs.readFileSync(b))))process.exit(1)}"
 
-The calculation functions were executed during authoring. The Node commands and entry points have not separately been executed in Node. No CI wait was requested.
+The calculation functions were executed during authoring, then both committed source files were fetched from GitHub and re-executed in the JavaScript authoring runtime. Both reproduced the committed JSON exactly. Local package links, footnote definitions and canonical evidence IDs were also checked. The Node commands and entry points have not separately been executed in Node. No CI wait was requested.
 
 The summaries retain all graph counts and shortest selected counterexamples for the full stress configurations. Each graph internally discovers and replays its own first counterexample per reachable predicate. Small crash graphs are additionally checked by unmemoized enumeration of every event trace using the same transition semantics.
 
