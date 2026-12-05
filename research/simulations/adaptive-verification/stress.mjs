@@ -52,9 +52,7 @@ function evaluate(P,train,test,policy,baseFee,queryFee,S){
  const learned=new Map(train.map((n,k)=>[n.y,{node:n,plan:policy.picked[k]}]));
  const all=[...new Set(test.flatMap(n=>n.ids))].sort((a,b)=>a-b);
  const index=new Map(P.grouped[policy.e].map(j=>[P.p[j].final,j]));
- const sameEarlyBackup=leaves(P,policy.e,1,baseFee+queryFee,all,S).sort((a,b)=>cmp([a.R,a.A,a.C,a.f],[b.R,b.A,b.C,b.f]))[0];
- // Sorting a cached array would alter the mask tie order. Restore it immediately.
- const backupList=leaves(P,policy.e,1,baseFee+queryFee,all,S);backupList.sort((a,b)=>a.f-b.f);
+ const sameEarlyBackup=[...leaves(P,policy.e,1,baseFee+queryFee,all,S)].sort((a,b)=>cmp([a.R,a.A,a.C,a.f],[b.R,b.A,b.C,b.f]))[0];
  const counts={edges:0,unknownLabels:0,unknownEdges:0,blockedEdges:0,knownGateViolations:0,gateViolations:0,R:0,A:0,C:0};
  for(const n of test){
   const learnedNode=learned.get(n.y);check(learnedNode,"first projection unchanged");
@@ -114,8 +112,8 @@ function runStress(){
  const rows={},examples={};
  for(const delay of [1,3,7,14]){
   rows[delay]=[];
-  for(const lag of [0,3])for(const budget of [3,5,7,9,12])for(const tol of [0,2])for(const prefix of [false,true])for(const [t,b] of [[1,1],[5,3]]){
-   const P=prepared(data[delay],data[delay+lag],p,{budget,tol,prefix,t,b,delay,lag},S);
+  for(const lag of [0,3])for(const budget of [3,5,7,9,12])for(const tol of [0,2])for(const prefix of [false,true])for(const [t,boardingWeight] of [[1,1],[5,3]]){
+   const P=prepared(data[delay],data[delay+lag],p,{budget,tol,prefix,t,b:boardingWeight,delay,lag},S);
    for(const baseFee of [0,1])for(const queryFee of [0,1,2]){
     S.designs++;
     const fits=Object.fromEntries(Object.entries(trees).map(([name,n])=>[name,optimize(P,n,baseFee,queryFee,[0,1,2],S)]));
@@ -136,9 +134,9 @@ function runStress(){
       if(f.valid){check(cmp(f.repair,[f.R,f.A,f.C])<=0,"fixed repair no worse than valid frozen");S.relationChecks++;}
       const delta=f.repair[0]-opt.key[0];q.repairSuboptimal+=Number(delta>0);q.repairMaxPenalty=Math.max(q.repairMaxPenalty,delta);
      }else{S.notRepairable++;check(!f.valid,"valid frozen implies repair exists");S.relationChecks++;}
-     const severity=f.gateViolations+f.blockedEdges;
-     if(!examples[key]||severity>examples[key].severity)examples[key]={severity,delay,lag,budget,tol,prefix,t,b,baseFee,queryFee,oldRegret:old.key[0],newRegret:opt.key[0],oldModes:old.picked.map(x=>x.mode),frozen:f};
-     rows[delay].push([delay,lag,budget,tol,Number(prefix),t,b,baseFee,queryFee,a,b,old.key[0],opt.key[0],old.queryBranches,f.unknownLabels,f.unknownEdges,f.blockedEdges,f.gateViolations,f.edges,Number(f.valid),f.valid?f.R:"",f.repair?f.repair[0]:"",f.repair?f.repair[0]-opt.key[0]:""].join(","));
+     const severity=f.gateViolations+f.blockedEdges,penalty=f.valid?f.R-opt.key[0]:null;
+     if(!examples[key]||severity>examples[key].severity||(severity===examples[key].severity&&(penalty??0)>(examples[key].penalty??0)))examples[key]={severity,penalty,delay,lag,budget,tol,prefix,t,boardingWeight,baseFee,queryFee,oldRegret:old.key[0],newRegret:opt.key[0],oldModes:old.picked.map(x=>x.mode),frozen:f};
+     rows[delay].push([delay,lag,budget,tol,Number(prefix),t,boardingWeight,baseFee,queryFee,a,b,old.key[0],opt.key[0],old.queryBranches,f.unknownLabels,f.unknownEdges,f.blockedEdges,f.gateViolations,f.edges,Number(f.valid),f.valid?f.R:"",f.repair?f.repair[0]:"",f.repair?f.repair[0]-opt.key[0]:""].join(","));
     }
    }
   }
