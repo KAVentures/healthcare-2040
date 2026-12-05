@@ -623,6 +623,10 @@ An earlier workflow change can alter both a measured queue and the meaning of th
 
 An early workflow change can change the operational signals used to assess later improvements. Verify the observation definitions and avoid interpreting a changed aggregate as proof of the cause or clinical effect. Continue necessary care independently. See [the synthetic action-dependent measurement study](../../research/simulations/action-dependent-measurement/README.md), which does not establish clinical or economic effects.
 
+### Limited operational playbooks for staged improvement
+
+Before later workflow changes, verify that each anticipated observation has a feasible response and that staff have the training and capacity to implement it. A missing observation must not compromise ordinary care or urgent escalation. See [the synthetic limited-menu research](../../research/simulations/limited-investment-playbooks/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

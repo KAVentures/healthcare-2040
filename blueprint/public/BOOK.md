@@ -572,6 +572,10 @@ An improvement can change what a healthcare service measures. Services should ex
 
 An improvement can change how a service measures its workload. Services should check whether earlier evaluations still apply, explain uncertainty and keep accessible human care and correction routes. See [the synthetic action-dependent measurement study](../../research/simulations/action-dependent-measurement/README.md), which does not establish clinical or economic effects.
 
+### Limited operational playbooks for staged improvement
+
+Services can prepare several possible improvements in advance, but should consider the work needed to make each option ready and keep human help available regardless of which option is selected. See [the synthetic limited-menu research](../../research/simulations/limited-investment-playbooks/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
