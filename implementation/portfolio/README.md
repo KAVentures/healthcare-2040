@@ -58,3 +58,7 @@ Compare immediate investment with a costed, time-limited measurement phase that 
 ## Staging while measuring
 
 Compare a common early improvement with later evidence-guided additions; register sunk costs, feasible branch budgets, ordinary-care protection and short-term as well as final outcomes. Compare the same staged timing without informative measurement to distinguish information from timing flexibility. See [the synthetic staged laboratory](../../research/simulations/staged-hospital-investment/README.md). Never defer urgent remediation for the study.
+
+## When early changes alter later evidence
+
+Register how an early intervention could change the observation used for later decisions, including ascertainment and missingness. Compare preintervention and action-dependent evidence, test every feasible observation, preserve safe human fallback and avoid interpreting a missing signal as reassurance. See [the synthetic action-dependent observation laboratory](../../research/simulations/endogenous-hospital-observations/README.md). No clinical deployment inference.

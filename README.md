@@ -552,3 +552,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Measurement-before-investment hospital laboratory](research/simulations/ed-measurement-sequencing/README.md): robust portfolio sequencing under ambiguous constraint signals, costs, delays and separate synthetic group gates.
 
 - [Staged hospital investment laboratory](research/simulations/staged-hospital-investment/README.md): common early commitment, signal-dependent additions, prefix gates, and separate information/timing comparisons.
+
+- [Action-dependent hospital observation laboratory](research/simulations/endogenous-hospital-observations/README.md): staged decisions under endogenous measurement, missing observations, frozen-model transfer failures and robust alternatives.

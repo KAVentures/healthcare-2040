@@ -758,6 +758,10 @@ Compare immediate investment with a costed measurement phase that may distinguis
 
 Compare staged investments with immediate and delayed alternatives, accounting for shared early commitments, later contingent costs and actual clinical safeguards. Separate value of information from timing flexibility; require prospective local evaluation. See [the synthetic staged investment laboratory](../../research/simulations/staged-hospital-investment/README.md), which does not establish clinical or economic effects.
 
+### When improvements change the evidence used for later decisions
+
+Require prospective validation of measurements used to choose staged investments when early interventions change the system being measured. Compare policies under plausible missing or ambiguous observations and preserve ordinary-care and clinical governance constraints. See [the synthetic action-dependent observation study](../../research/simulations/endogenous-hospital-observations/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

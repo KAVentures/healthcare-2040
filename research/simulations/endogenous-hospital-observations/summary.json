@@ -1,0 +1,286 @@
+{
+  "total": {
+    "pathwayRows": 31104,
+    "pathwayAssertions": 155520,
+    "prefixInvariance": 27008,
+    "staticInvariance": 3072,
+    "designs": 9216,
+    "optimizerCalls": 28672,
+    "candidateEvaluations": 5004736,
+    "candidateRejections": 1014724,
+    "verifiedEdges": 2340080,
+    "structuralChecks": 249483,
+    "nestingChecks": 78096,
+    "referenceSettings": 24,
+    "referencePolicies": 672,
+    "frozenUncoveredDesigns": 1008,
+    "frozenGateViolationDesigns": 0,
+    "frozenInfeasibleDesigns": 1008,
+    "frozenUncoveredEdges": 11776,
+    "frozenGateViolationEdges": 0,
+    "frozenFeasibleRegretWorseThanPredicted": 16,
+    "frozenFeasibleRegretWorseThanActual": 0,
+    "actualBeatsBlind": 16,
+    "actualBeatsImmediate": 0,
+    "unionBeatsBlind": 16,
+    "unionPricePositive": 0,
+    "unionAvoidsNaiveFailure": 1008,
+    "universalMissingChecks": 6912,
+    "changedObservationDesigns": 5536,
+    "changedObservationScenarioMasks": 4384,
+    "changedObservationEdges": 79152
+  },
+  "by": {
+    "stock:exact": {
+      "n": 768,
+      "changed": 528,
+      "uncovered": 176,
+      "gateViolation": 0,
+      "infeasible": 176,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "stock:adjacent": {
+      "n": 768,
+      "changed": 352,
+      "uncovered": 0,
+      "gateViolation": 0,
+      "infeasible": 0,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "stock:selective-missing": {
+      "n": 768,
+      "changed": 352,
+      "uncovered": 0,
+      "gateViolation": 0,
+      "infeasible": 0,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "stock:universal-missing": {
+      "n": 768,
+      "changed": 352,
+      "uncovered": 0,
+      "gateViolation": 0,
+      "infeasible": 0,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "completion:exact": {
+      "n": 768,
+      "changed": 576,
+      "uncovered": 264,
+      "gateViolation": 0,
+      "infeasible": 264,
+      "actualBetterBlind": 8,
+      "unionBetterBlind": 8,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "completion:adjacent": {
+      "n": 768,
+      "changed": 584,
+      "uncovered": 56,
+      "gateViolation": 0,
+      "infeasible": 56,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "completion:selective-missing": {
+      "n": 768,
+      "changed": 584,
+      "uncovered": 56,
+      "gateViolation": 0,
+      "infeasible": 56,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "completion:universal-missing": {
+      "n": 768,
+      "changed": 584,
+      "uncovered": 56,
+      "gateViolation": 0,
+      "infeasible": 56,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "joint:exact": {
+      "n": 768,
+      "changed": 400,
+      "uncovered": 400,
+      "gateViolation": 0,
+      "infeasible": 400,
+      "actualBetterBlind": 8,
+      "unionBetterBlind": 8,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "joint:adjacent": {
+      "n": 768,
+      "changed": 408,
+      "uncovered": 0,
+      "gateViolation": 0,
+      "infeasible": 0,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "joint:selective-missing": {
+      "n": 768,
+      "changed": 408,
+      "uncovered": 0,
+      "gateViolation": 0,
+      "infeasible": 0,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    },
+    "joint:universal-missing": {
+      "n": 768,
+      "changed": 408,
+      "uncovered": 0,
+      "gateViolation": 0,
+      "infeasible": 0,
+      "actualBetterBlind": 0,
+      "unionBetterBlind": 0,
+      "unionPrice": 0,
+      "actualBetterImmediate": 0,
+      "maxUnionPrice": 0
+    }
+  },
+  "examples": {
+    "unionPrice": {
+      "budget": 3,
+      "tol": 0,
+      "t": 0,
+      "b": 1,
+      "delay": 1,
+      "prefixGate": false,
+      "m": 0,
+      "kind": "stock",
+      "noise": "exact",
+      "immediate": 1781,
+      "blind": 1781,
+      "frozen": 1781,
+      "actual": 1781,
+      "union": 1781,
+      "deployed": {
+        "regret": 1781,
+        "absolute": 6516,
+        "edges": 32,
+        "uncovered": 0,
+        "violations": 0,
+        "feasible": true
+      },
+      "changed": 0,
+      "early": [
+        0,
+        0,
+        0
+      ],
+      "branches": [
+        "0:8",
+        "0:8",
+        "0:8"
+      ]
+    },
+    "bestInformation": {
+      "budget": 5,
+      "tol": 0,
+      "t": 5,
+      "b": 1,
+      "delay": 3,
+      "prefixGate": false,
+      "m": 1,
+      "kind": "completion",
+      "noise": "exact",
+      "immediate": 2533,
+      "blind": 5377,
+      "frozen": 4745,
+      "actual": 4745,
+      "union": 4745,
+      "deployed": {
+        "regret": 4745,
+        "absolute": 8918,
+        "edges": 32,
+        "uncovered": 0,
+        "violations": 0,
+        "feasible": true
+      },
+      "changed": 0,
+      "early": [
+        0,
+        0,
+        0
+      ],
+      "branches": [
+        "0:8|1:18",
+        "0:8|1:18",
+        "0:8|1:18"
+      ]
+    },
+    "uncovered": {
+      "budget": 7,
+      "tol": 0,
+      "t": 0,
+      "b": 1,
+      "delay": 7,
+      "prefixGate": false,
+      "m": 0,
+      "kind": "completion",
+      "noise": "exact",
+      "immediate": 2356,
+      "blind": 2356,
+      "frozen": 2356,
+      "actual": 2356,
+      "union": 2356,
+      "deployed": {
+        "regret": 943,
+        "absolute": 2640,
+        "edges": 32,
+        "uncovered": 20,
+        "violations": 0,
+        "feasible": false
+      },
+      "changed": 22,
+      "early": [
+        26,
+        26,
+        26
+      ],
+      "branches": [
+        "0:26|1:26",
+        "1:26|2:26",
+        "0:26|1:26|2:26"
+      ]
+    }
+  }
+}

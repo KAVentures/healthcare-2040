@@ -1,0 +1,195 @@
+{
+  "totals": {
+    "rows": 9216,
+    "originalComparisons": 18432,
+    "originalMissingDesigns": 1008,
+    "defaultAvailableForMissing": 1008,
+    "defaultRepairs": 1008,
+    "defaultRepairWorseThanUnion": 0,
+    "defaultRepairEqualUnion": 1008,
+    "defaultRepairBetterThanUnion": 0,
+    "defaultRepairWorseThanActual": 0,
+    "defaultFallbackEdges": 11776,
+    "constantExtensionRepairs": 1008,
+    "fixedEarlyUnionFeasible": 9216,
+    "fixedEarlyUnionInfeasible": 0,
+    "fixedEarlyUnionPricePositive": 0,
+    "fixedEarlyUnionRepairs": 1008,
+    "thresholdDesigns": 768,
+    "thresholdComparisons": 9984,
+    "exactFullBetterBlind": 196,
+    "exactFullBetterImmediate": 120,
+    "thresholdFamilyBetterBlind": 24,
+    "thresholdUncertaintyBetterBlind": 0,
+    "thresholdPricePositive": 24,
+    "thresholdSpreadPositive": 24,
+    "fullStrictlyBetterThanEveryBin": 588,
+    "thresholdRows": 2304
+  },
+  "by": {
+    "stock:exact": {
+      "rows": 768,
+      "missing": 176,
+      "defaultRepairs": 176,
+      "constantRepairs": 176,
+      "fixedUnionRepairs": 176
+    },
+    "stock:adjacent": {
+      "rows": 768,
+      "missing": 0,
+      "defaultRepairs": 0,
+      "constantRepairs": 0,
+      "fixedUnionRepairs": 0
+    },
+    "stock:selective-missing": {
+      "rows": 768,
+      "missing": 0,
+      "defaultRepairs": 0,
+      "constantRepairs": 0,
+      "fixedUnionRepairs": 0
+    },
+    "stock:universal-missing": {
+      "rows": 768,
+      "missing": 0,
+      "defaultRepairs": 0,
+      "constantRepairs": 0,
+      "fixedUnionRepairs": 0
+    },
+    "completion:exact": {
+      "rows": 768,
+      "missing": 264,
+      "defaultRepairs": 264,
+      "constantRepairs": 264,
+      "fixedUnionRepairs": 264
+    },
+    "completion:adjacent": {
+      "rows": 768,
+      "missing": 56,
+      "defaultRepairs": 56,
+      "constantRepairs": 56,
+      "fixedUnionRepairs": 56
+    },
+    "completion:selective-missing": {
+      "rows": 768,
+      "missing": 56,
+      "defaultRepairs": 56,
+      "constantRepairs": 56,
+      "fixedUnionRepairs": 56
+    },
+    "completion:universal-missing": {
+      "rows": 768,
+      "missing": 56,
+      "defaultRepairs": 56,
+      "constantRepairs": 56,
+      "fixedUnionRepairs": 56
+    },
+    "joint:exact": {
+      "rows": 768,
+      "missing": 400,
+      "defaultRepairs": 400,
+      "constantRepairs": 400,
+      "fixedUnionRepairs": 400
+    },
+    "joint:adjacent": {
+      "rows": 768,
+      "missing": 0,
+      "defaultRepairs": 0,
+      "constantRepairs": 0,
+      "fixedUnionRepairs": 0
+    },
+    "joint:selective-missing": {
+      "rows": 768,
+      "missing": 0,
+      "defaultRepairs": 0,
+      "constantRepairs": 0,
+      "fixedUnionRepairs": 0
+    },
+    "joint:universal-missing": {
+      "rows": 768,
+      "missing": 0,
+      "defaultRepairs": 0,
+      "constantRepairs": 0,
+      "fixedUnionRepairs": 0
+    }
+  },
+  "examples": {
+    "thresholdPrice": {
+      "key": "3:5:0:5:1:0:1",
+      "kind": "completion",
+      "blind": 5377,
+      "immediate": 2533,
+      "full": 4078,
+      "minus5": 5377,
+      "original": 4745,
+      "plus5": 5377,
+      "union": 5377,
+      "lo": 4745,
+      "hi": 5377
+    },
+    "fullInformation": {
+      "key": "3:7:0:5:3:0:0",
+      "kind": "stock",
+      "blind": 4971,
+      "immediate": 4971,
+      "full": 1325,
+      "minus5": 4971,
+      "original": 4971,
+      "plus5": 4971,
+      "union": 4971,
+      "lo": 4971,
+      "hi": 4971
+    },
+    "largestMissing": {
+      "key": "7:7:0:0:1:0:0",
+      "kind": "completion",
+      "noise": "exact",
+      "early": 26,
+      "original": {
+        "missing": 20,
+        "bad": 0,
+        "regret": 943,
+        "edges": 32,
+        "fallbackEdges": 0,
+        "ok": false
+      },
+      "defaultFinal": 26,
+      "repaired": {
+        "missing": 0,
+        "bad": 0,
+        "regret": 2356,
+        "edges": 32,
+        "fallbackEdges": 20,
+        "ok": true
+      },
+      "actual": 2356,
+      "union": 2356,
+      "fixedUnion": 2356
+    },
+    "repairPrice": {
+      "key": "1:5:0:0:1:0:1",
+      "kind": "completion",
+      "noise": "exact",
+      "early": 2,
+      "original": {
+        "missing": 16,
+        "bad": 0,
+        "regret": 3622,
+        "edges": 32,
+        "fallbackEdges": 0,
+        "ok": false
+      },
+      "defaultFinal": 18,
+      "repaired": {
+        "missing": 0,
+        "bad": 0,
+        "regret": 3622,
+        "edges": 32,
+        "fallbackEdges": 16,
+        "ok": true
+      },
+      "actual": 3622,
+      "union": 3622,
+      "fixedUnion": 3622
+    }
+  }
+}
