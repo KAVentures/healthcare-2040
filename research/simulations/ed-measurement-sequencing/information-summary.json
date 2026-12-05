@@ -1,0 +1,184 @@
+{
+  "totals": {
+    "rows": 3456,
+    "informationPositive": 506,
+    "informationZero": 2950,
+    "netPositive": 262,
+    "netZero": 370,
+    "netNegative": 2824,
+    "positiveInformationNegativeNet": 244,
+    "partialPositiveInformation": 0,
+    "partialNetPositive": 0,
+    "freePerfectPositive": 88,
+    "opportunityPositive": 2976,
+    "opportunityZero": 480,
+    "opportunityNegative": 0,
+    "checks": 13824
+  },
+  "by": {
+    "beds:perfect": {
+      "rows": 288,
+      "positiveInformation": 74,
+      "positiveNet": 42,
+      "negativeNet": 228,
+      "zeroNet": 18,
+      "sumInformation": 31812,
+      "sumOpportunity": 527336,
+      "sumNet": -495524
+    },
+    "beds:partial": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "beds:uninformative": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "community:perfect": {
+      "rows": 288,
+      "positiveInformation": 162,
+      "positiveNet": 88,
+      "negativeNet": 192,
+      "zeroNet": 8,
+      "sumInformation": 198564,
+      "sumOpportunity": 527336,
+      "sumNet": -328772
+    },
+    "community:partial": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "community:uninformative": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "ai:perfect": {
+      "rows": 288,
+      "positiveInformation": 88,
+      "positiveNet": 16,
+      "negativeNet": 248,
+      "zeroNet": 24,
+      "sumInformation": 17006,
+      "sumOpportunity": 527336,
+      "sumNet": -510330
+    },
+    "ai:partial": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "ai:uninformative": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "joint:perfect": {
+      "rows": 288,
+      "positiveInformation": 182,
+      "positiveNet": 116,
+      "negativeNet": 172,
+      "zeroNet": 0,
+      "sumInformation": 247850,
+      "sumOpportunity": 527336,
+      "sumNet": -279486
+    },
+    "joint:partial": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    },
+    "joint:uninformative": {
+      "rows": 288,
+      "positiveInformation": 0,
+      "positiveNet": 0,
+      "negativeNet": 248,
+      "zeroNet": 40,
+      "sumInformation": 0,
+      "sumOpportunity": 527336,
+      "sumNet": -527336
+    }
+  },
+  "examples": {
+    "largestNetGain": {
+      "budget": "7",
+      "gate_tolerance": "0",
+      "terminal_weight": "5",
+      "boarding_weight": "3",
+      "measurement": "joint",
+      "noise": "perfect",
+      "delay": "0",
+      "measurement_cost": "0",
+      "static_worst_regret": "4971",
+      "measurement_worst_regret": "634",
+      "gain": "4337",
+      "measurement_worst_loss": "9338",
+      "signal_policy": "0:26|1:26|2:22|3:26",
+      "scenario_signal_edges": "32",
+      "blindRegret": 4971,
+      "information": 4337,
+      "opportunity": 0,
+      "net": 4337,
+      "freeRegret": 634
+    },
+    "informationButLoss": {
+      "budget": "9",
+      "gate_tolerance": "0",
+      "terminal_weight": "5",
+      "boarding_weight": "3",
+      "measurement": "beds",
+      "noise": "perfect",
+      "delay": "7",
+      "measurement_cost": "2",
+      "static_worst_regret": "2204",
+      "measurement_worst_regret": "8312",
+      "gain": "-6108",
+      "measurement_worst_loss": "12697",
+      "signal_policy": "0:26|1:12",
+      "scenario_signal_edges": "32",
+      "blindRegret": 8331,
+      "information": 19,
+      "opportunity": 6127,
+      "net": -6108,
+      "freeRegret": 784
+    }
+  }
+}

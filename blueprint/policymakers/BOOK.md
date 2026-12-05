@@ -750,6 +750,10 @@ Require strict and independently verified proof interchange, explicit work-limit
 
 Require independently verified recovery and version-aware evidence governance. A consistent restored backup is not automatically current, and a historical receipt is not a current safety claim. Maintain separate clinical outcome and subgroup requirements. See [the synthetic transactional receipt study](../../research/evidence-pilots/deimplementation/transactional-proof-receipts/README.md), which does not establish production durability, security or clinical effectiveness.
 
+### Measuring constraints before choosing an investment
+
+Compare immediate investment with a costed measurement phase that may distinguish uncertain constraints. Require clinical and group-specific gates, real economic evaluation and independently validated data; a favorable modeled regret is not authorization. See [the synthetic measurement-sequencing study](../../research/simulations/ed-measurement-sequencing/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

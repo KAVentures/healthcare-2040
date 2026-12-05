@@ -50,3 +50,7 @@ See [decision brief](DECISION_BRIEF.md), [synthetic model](../../research/simula
 Registered source identities and existing supplemental locators are reproduced from the project records. No new independent appraisal or complete uncited-prose audit is implied. Local references are provisional remediation items; exact identity and claim support must be checked before release.
 
 [^hc-e035]: NHS England. Demand and capacity models. https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/ ; ED model: https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/demand-and-capacity-emergency-department-model/   [Source record E035](../../evidence/SOURCES.md#e035).
+
+## Measurement before commitment
+
+Compare immediate investment with a costed, time-limited measurement phase that may inform a later portfolio. Register ambiguous and missing measurement outcomes, protect ordinary-care capacity, compare feasible decisions for every compatible scenario, and distinguish a model score from clinical benefit. See [the synthetic robust sequencing laboratory](../../research/simulations/ed-measurement-sequencing/README.md). Do not defer urgent safety remediation while measuring.

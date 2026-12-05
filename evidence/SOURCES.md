@@ -3181,3 +3181,18 @@ Official indexed documentation consulted 2026-12-05 for backup snapshot semantic
 Laurie B, Messeri E, Stradling R. Certificate Transparency Version 2.0. RFC 9162. December 2021. https://www.rfc-editor.org/rfc/rfc9162.html
 
 Official indexed RFC HTML consulted 2026-12-05 for append-only Merkle consistency proof context. The project implements a simple hash chain, not RFC 9162. No clinical evidence or independent security appraisal.
+
+## E624
+Grant KL, Bayley CJ, Premji Z, Lang E, Innes G. Throughput interventions to reduce emergency department crowding: A systematic review. CJEM. 2020;22(6):864–874. https://doi.org/10.1017/cem.2020.426 ; https://pubmed.ncbi.nlm.nih.gov/33448916/
+
+Primary PubMed bibliographic record and abstract opened 2026-12-05. Includes 94 studies, mostly observational; intervention effects on throughput varied. No parameter transfer or clinical-effect claim for the project model; independent full-text appraisal pending.
+
+## E625
+Asplin BR et al. A conceptual model of emergency department crowding. Ann Emerg Med. 2003;42(2):173–180. https://doi.org/10.1067/mem.2003.302 ; https://pubmed.ncbi.nlm.nih.gov/12883504/
+
+Primary publisher indexed search result and PubMed indexed abstract snippet retrieved 2026-12-05. Input, throughput and output framework; direct PubMed page returned browser interstitial. No full-text appraisal or empirical effect size claimed.
+
+## E626
+Outcomes of boarding critically ill patients in U.S. EDs: A systematic review and meta-analysis. PMID 41151219. https://pubmed.ncbi.nlm.nih.gov/41151219/ ; https://www.sciencedirect.com/science/article/pii/S0735675725006977
+
+Publisher indexed summary and PubMed indexed abstract retrieved 2026-12-05; direct PubMed page returned browser interstitial. Pooled comparison did not show a statistically significant mortality increase, with heterogeneity and limitations; absence of significance does not establish safety. Context-specific contrary evidence, not a parameter estimate for the fictional model. Full bibliographic and independent full-text appraisal pending.
