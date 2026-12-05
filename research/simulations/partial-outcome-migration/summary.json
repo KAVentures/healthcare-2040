@@ -1,0 +1,1060 @@
+{
+  "status": "synthetic finite partial-effect and ambiguous-observation migration",
+  "tally": {
+    "fixtures": 512,
+    "initials": 1658,
+    "contexts": 79584,
+    "searches": 557088,
+    "cells": 4824477,
+    "actions": 7750433,
+    "ordering": 477504,
+    "replays": 261204,
+    "replaySteps": 1343756,
+    "leaves": 506207,
+    "ambiguousVisits": 11066,
+    "queryVisits": 111,
+    "references": 238,
+    "nominal": 45075,
+    "stutter": 39798,
+    "partial": 34512,
+    "coarse": 34512,
+    "query": 34512,
+    "extended": 39283,
+    "overlap": 33512,
+    "stutterLoss": 5277,
+    "partialLoss": 5286,
+    "ambiguityLoss": 0,
+    "queryRescue": 0,
+    "extensionRescue": 4771,
+    "overlapLoss": 1000
+  },
+  "strata": {
+    "0:1:0:1": {
+      "contexts": 2672,
+      "nominal": 496,
+      "stutter": 468,
+      "partial": 468,
+      "coarse": 468,
+      "query": 468,
+      "extended": 496,
+      "overlap": 468
+    },
+    "0:1:0:2": {
+      "contexts": 2672,
+      "nominal": 1281,
+      "stutter": 1281,
+      "partial": 469,
+      "coarse": 469,
+      "query": 469,
+      "extended": 496,
+      "overlap": 469
+    },
+    "0:1:2:1": {
+      "contexts": 2672,
+      "nominal": 347,
+      "stutter": 168,
+      "partial": 168,
+      "coarse": 168,
+      "query": 168,
+      "extended": 196,
+      "overlap": 0
+    },
+    "0:1:2:2": {
+      "contexts": 2672,
+      "nominal": 745,
+      "stutter": 619,
+      "partial": 169,
+      "coarse": 169,
+      "query": 169,
+      "extended": 196,
+      "overlap": 0
+    },
+    "0:2:0:1": {
+      "contexts": 2672,
+      "nominal": 1538,
+      "stutter": 1487,
+      "partial": 1487,
+      "coarse": 1487,
+      "query": 1487,
+      "extended": 1538,
+      "overlap": 1487
+    },
+    "0:2:0:2": {
+      "contexts": 2672,
+      "nominal": 1961,
+      "stutter": 1961,
+      "partial": 1498,
+      "coarse": 1498,
+      "query": 1498,
+      "extended": 1538,
+      "overlap": 1498
+    },
+    "0:2:2:1": {
+      "contexts": 2672,
+      "nominal": 1501,
+      "stutter": 847,
+      "partial": 847,
+      "coarse": 847,
+      "query": 847,
+      "extended": 1369,
+      "overlap": 847
+    },
+    "0:2:2:2": {
+      "contexts": 2672,
+      "nominal": 1960,
+      "stutter": 1528,
+      "partial": 864,
+      "coarse": 864,
+      "query": 864,
+      "extended": 1370,
+      "overlap": 847
+    },
+    "0:3:0:1": {
+      "contexts": 2672,
+      "nominal": 2337,
+      "stutter": 2323,
+      "partial": 2323,
+      "coarse": 2323,
+      "query": 2323,
+      "extended": 2337,
+      "overlap": 2323
+    },
+    "0:3:0:2": {
+      "contexts": 2672,
+      "nominal": 2337,
+      "stutter": 2337,
+      "partial": 2337,
+      "coarse": 2337,
+      "query": 2337,
+      "extended": 2337,
+      "overlap": 2337
+    },
+    "0:3:2:1": {
+      "contexts": 2672,
+      "nominal": 2333,
+      "stutter": 2075,
+      "partial": 2075,
+      "coarse": 2075,
+      "query": 2075,
+      "extended": 2333,
+      "overlap": 2075
+    },
+    "0:3:2:2": {
+      "contexts": 2672,
+      "nominal": 2337,
+      "stutter": 2098,
+      "partial": 2093,
+      "coarse": 2093,
+      "query": 2093,
+      "extended": 2334,
+      "overlap": 2078
+    },
+    "1:1:0:1": {
+      "contexts": 3960,
+      "nominal": 667,
+      "stutter": 594,
+      "partial": 594,
+      "coarse": 594,
+      "query": 594,
+      "extended": 667,
+      "overlap": 594
+    },
+    "1:1:0:2": {
+      "contexts": 3960,
+      "nominal": 1637,
+      "stutter": 1635,
+      "partial": 595,
+      "coarse": 595,
+      "query": 595,
+      "extended": 667,
+      "overlap": 595
+    },
+    "1:1:2:1": {
+      "contexts": 3960,
+      "nominal": 522,
+      "stutter": 278,
+      "partial": 278,
+      "coarse": 278,
+      "query": 278,
+      "extended": 321,
+      "overlap": 0
+    },
+    "1:1:2:2": {
+      "contexts": 3960,
+      "nominal": 1012,
+      "stutter": 820,
+      "partial": 278,
+      "coarse": 278,
+      "query": 278,
+      "extended": 325,
+      "overlap": 0
+    },
+    "1:2:0:1": {
+      "contexts": 3960,
+      "nominal": 2105,
+      "stutter": 1968,
+      "partial": 1968,
+      "coarse": 1968,
+      "query": 1968,
+      "extended": 2105,
+      "overlap": 1968
+    },
+    "1:2:0:2": {
+      "contexts": 3960,
+      "nominal": 2507,
+      "stutter": 2507,
+      "partial": 1995,
+      "coarse": 1995,
+      "query": 1995,
+      "extended": 2105,
+      "overlap": 1995
+    },
+    "1:2:2:1": {
+      "contexts": 3960,
+      "nominal": 2051,
+      "stutter": 1066,
+      "partial": 1066,
+      "coarse": 1066,
+      "query": 1066,
+      "extended": 1827,
+      "overlap": 1066
+    },
+    "1:2:2:2": {
+      "contexts": 3960,
+      "nominal": 2499,
+      "stutter": 1877,
+      "partial": 1097,
+      "coarse": 1097,
+      "query": 1097,
+      "extended": 1834,
+      "overlap": 1071
+    },
+    "1:3:0:1": {
+      "contexts": 3960,
+      "nominal": 3225,
+      "stutter": 3173,
+      "partial": 3173,
+      "coarse": 3173,
+      "query": 3173,
+      "extended": 3225,
+      "overlap": 3173
+    },
+    "1:3:0:2": {
+      "contexts": 3960,
+      "nominal": 3228,
+      "stutter": 3228,
+      "partial": 3225,
+      "coarse": 3225,
+      "query": 3225,
+      "extended": 3225,
+      "overlap": 3225
+    },
+    "1:3:2:1": {
+      "contexts": 3960,
+      "nominal": 3221,
+      "stutter": 2685,
+      "partial": 2685,
+      "coarse": 2685,
+      "query": 2685,
+      "extended": 3221,
+      "overlap": 2685
+    },
+    "1:3:2:2": {
+      "contexts": 3960,
+      "nominal": 3228,
+      "stutter": 2775,
+      "partial": 2760,
+      "coarse": 2760,
+      "query": 2760,
+      "extended": 3221,
+      "overlap": 2711
+    }
+  },
+  "examples": {
+    "partialLoss": {
+      "seed": 0,
+      "rev": false,
+      "x": 8,
+      "l": 0,
+      "f": 0,
+      "s": 1,
+      "h": 0,
+      "arity": 2,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "demands": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "floors": [
+        1,
+        2
+      ],
+      "outcomes": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        {
+          "z": -1,
+          "children": [
+            {
+              "B": 256,
+              "b": 0,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 256,
+                    "b": 0,
+                    "w": {
+                      "z": 1,
+                      "children": [
+                        {
+                          "B": 2,
+                          "b": 0,
+                          "w": {
+                            "B": 2,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "z": -1,
+          "children": [
+            {
+              "B": 256,
+              "b": 1,
+              "w": {
+                "z": 1,
+                "children": [
+                  {
+                    "B": 2,
+                    "b": 1,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 2,
+                          "b": 1,
+                          "w": {
+                            "B": 2,
+                            "b": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "B": 256,
+                    "b": 0,
+                    "w": {
+                      "z": 1,
+                      "children": [
+                        {
+                          "B": 2,
+                          "b": 0,
+                          "w": {
+                            "B": 2,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "extensionRescue": {
+      "seed": 0,
+      "rev": false,
+      "x": 8,
+      "l": 0,
+      "f": 0,
+      "s": 2,
+      "h": 2,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "demands": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "floors": [
+        0,
+        1
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "witnesses": [
+        {
+          "z": -1,
+          "children": [
+            {
+              "B": 256,
+              "b": 0,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 256,
+                    "b": 0,
+                    "w": {
+                      "z": 10,
+                      "children": [
+                        {
+                          "B": 1024,
+                          "b": 0,
+                          "w": {
+                            "B": 1024,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "z": -1,
+          "children": [
+            {
+              "B": 256,
+              "b": 1,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 256,
+                    "b": 1,
+                    "w": {
+                      "z": 10,
+                      "children": [
+                        {
+                          "B": 1024,
+                          "b": 1,
+                          "w": {
+                            "z": -1,
+                            "children": [
+                              {
+                                "B": 1024,
+                                "b": 1,
+                                "w": {
+                                  "B": 1024,
+                                  "b": 1
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "B": 256,
+                          "b": 0,
+                          "w": {
+                            "z": 10,
+                            "children": [
+                              {
+                                "B": 1024,
+                                "b": 0,
+                                "w": {
+                                  "B": 1024,
+                                  "b": 0
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        null
+      ]
+    },
+    "overlapLoss": {
+      "seed": 0,
+      "rev": true,
+      "x": 2,
+      "l": 0,
+      "f": 0,
+      "s": 1,
+      "h": 2,
+      "arity": 1,
+      "old": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        8,
+        0,
+        0
+      ],
+      "demands": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "caps": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "floors": [
+        0,
+        0
+      ],
+      "outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "witnesses": [
+        {
+          "z": -1,
+          "children": [
+            {
+              "B": 4,
+              "b": 0,
+              "w": {
+                "z": 0,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 0,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 0,
+                          "w": {
+                            "B": 1,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "z": 0,
+          "children": [
+            {
+              "B": 1,
+              "b": 1,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 1,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 1,
+                          "w": {
+                            "B": 1,
+                            "b": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "B": 4,
+              "b": 0,
+              "w": {
+                "z": 0,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 0,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 0,
+                          "w": {
+                            "B": 1,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "z": 0,
+          "children": [
+            {
+              "B": 1,
+              "b": 1,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 1,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 1,
+                          "w": {
+                            "B": 1,
+                            "b": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "B": 4,
+              "b": 0,
+              "w": {
+                "z": 0,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 0,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 0,
+                          "w": {
+                            "B": 1,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "z": 0,
+          "children": [
+            {
+              "B": 1,
+              "b": 1,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 1,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 1,
+                          "w": {
+                            "B": 1,
+                            "b": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "B": 4,
+              "b": 0,
+              "w": {
+                "z": 0,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 0,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 0,
+                          "w": {
+                            "B": 1,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "z": 0,
+          "children": [
+            {
+              "B": 1,
+              "b": 1,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 1,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 1,
+                          "w": {
+                            "B": 1,
+                            "b": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "B": 4,
+              "b": 0,
+              "w": {
+                "z": 0,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 0,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 0,
+                          "w": {
+                            "B": 1,
+                            "b": 0
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "z": 0,
+          "children": [
+            {
+              "B": 1,
+              "b": 1,
+              "w": {
+                "z": -1,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 1,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 1,
+                          "w": {
+                            "z": -1,
+                            "children": [
+                              {
+                                "B": 1,
+                                "b": 1,
+                                "w": {
+                                  "B": 1,
+                                  "b": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "B": 4,
+              "b": 0,
+              "w": {
+                "z": 0,
+                "children": [
+                  {
+                    "B": 1,
+                    "b": 0,
+                    "w": {
+                      "z": -1,
+                      "children": [
+                        {
+                          "B": 1,
+                          "b": 0,
+                          "w": {
+                            "z": -1,
+                            "children": [
+                              {
+                                "B": 1,
+                                "b": 0,
+                                "w": {
+                                  "B": 1,
+                                  "b": 0
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        null
+      ]
+    }
+  }
+}
