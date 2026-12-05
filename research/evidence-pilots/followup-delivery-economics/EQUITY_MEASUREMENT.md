@@ -121,6 +121,15 @@ Prespecify handling of small groups, multiple comparisons, clustering, repeated 
 
 This decision record is a research proposal, not a validated scale gate or a clinical priority algorithm. The final protocol must establish clinically meaningful criteria, safety review, approved data use, accessibility, independent oversight and local stop authority before any live exposure.
 
+## 7. When group membership itself is unknown
+
+Do not treat unrecorded group membership as evidence of belonging to a default group, or silently remove those records from the original denominator. The [aggregate membership-bound study](../../simulations/unknown-membership-bounds/README.md) derives sharp descriptive gap endpoints when both membership and binary outcomes are missing. It uses counts in a three-by-three table, not individual-level attribute inference. The two target groups must be mutually exclusive and exhaustive, the binary outcome must be meaningful for every eligible record, and verified labels and outcomes must be correct.
+
+For each possible number of unknown-membership records allocated to one group, the algorithm computes attainable best and worst descriptive differences. Any externally imposed membership-count restriction requires an independent rationale. Report the full range of assumptions and whether either group may be empty. This interval is conditional on the specified observed cohort and is not a statistical confidence interval or causal effect. Where different arms share people or membership constraints, independent extreme assignments may not be jointly attainable.
+
+A 2022 Oregon Medicaid study illustrates that missing demographic information can affect disparity estimates; its imputation approach is not a ground truth or a recommendation to infer an individual's attributes.[^hc-e657] Partial identification provides a methodological alternative to pretending that the missing information is known.[^hc-e656] Use lawful data minimization, qualified review and appropriate disclosure protection. If missingness makes a clinically important equity question unresolved, report it and investigate the pathway without delaying necessary care.
+
+
 ## References
 
 [^hc-e655]: Welch VA, Norheim OF, Jull J, Cookson R, Sommerfelt H, Tugwell P; CONSORT-Equity and Boston Equity Symposium. CONSORT-Equity 2017 extension and elaboration for better reporting of health equity in randomised trials. BMJ. 2017;359:j5085. https://doi.org/10.1136/bmj.j5085. [Canonical E655](../../../evidence/SOURCES.md#e655). Publisher-indexed passages and EQUATOR bibliographic record checked 2026-12-05; reporting guidance, no clinical effect or universal fairness margin.
@@ -128,3 +137,7 @@ This decision record is a research proposal, not a validated scale gate or a cli
 [^hc-e634]: National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955. [Canonical E634](../../../evidence/SOURCES.md#e634). Official publisher summary and indexed sensitivity recommendations rechecked 2026-12-05; no full-report appraisal.
 
 Independent clinical, statistical, economic, legal and privacy review and final author approval remain outstanding. No actual observations, clinical effects or validated equity thresholds are reported.
+
+[^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../../evidence/SOURCES.md#e656).
+
+[^hc-e657]: Yee K, Hoopes M, Giebultowicz S, Elliott MN, McConnell KJ. Implications of missingness in self-reported data for estimating racial and ethnic disparities in Medicaid quality measures. Health Serv Res. 2022;57(6):1370–1378. https://doi.org/10.1111/1475-6773.14025. Indexed abstract/results checked 2026-12-05; observational measurement study, not individual inference guidance. [Canonical E657](../../../evidence/SOURCES.md#e657).
