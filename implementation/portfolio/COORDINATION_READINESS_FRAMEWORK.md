@@ -1,0 +1,110 @@
+# Integrated readiness framework for reliable AI-enabled coordination
+
+Project author: Koyar Afrasyab, M.D. AI-assisted research modeling and drafting.
+
+**Status:** proposed investment and implementation review framework, not a clinical guideline, safety certificate, procurement approval or production architecture. The linked calculations are synthetic. No patient data or measured clinical outcomes are included.
+
+## Purpose
+
+Healthcare transformation should improve the actual delivery of necessary care, not just generate better plans, more records, or more tasks. Before scaling an AI-enabled coordination pathway, establish what it is intended to change, whether the change is feasible under real service conditions, and whether the resulting care is independently confirmed. Assess conventional non-AI improvements alongside AI approaches.
+
+This framework consolidates the project's recent finite research into a single sequence of review gates. The proposed gates need qualified local assessment and evidence. They are not validated thresholds.
+
+## A. Readiness gates
+
+| Gate | Decision question | Required local evidence | Linked research |
+|---|---|---|---|
+| A1 — Scope and outcome | What necessary care or service obligation is affected? | Original eligible roster, current care process, meaningful comparator, clinical owner and independently ascertainable outcomes | [Uncertain completion](../../research/simulations/uncertain-completion-reconciliation/README.md) |
+| A2 — Preparation | Can every proposed alternative actually be prepared? | Qualified staff, training, dependencies, maintenance costs, authorization and shared readiness budget | [Role-constrained readiness](../../research/simulations/role-constrained-readiness/README.md) |
+| A3 — Timing | Can preparation and activation occur in the actual available windows? | Time-indexed qualified capacity, precedence, shared commitments and observed disruptions | [Calendar readiness](../../research/simulations/calendar-constrained-readiness/README.md), [nonanticipative recovery](../../research/simulations/nonanticipative-calendar-recovery/README.md) |
+| A4 — Concurrent demand | Does the full network fit within actual available resources? | All concurrent obligations and receiving-owner capacity, separate resource units, ordinary-service protections | [Network capacity](../../research/simulations/network-capacity-hyperedges/README.md) |
+| A5 — Fault support | Which simultaneous or dependent faults can occur? | Joint outage evidence, excluded-state rationale, fallback availability, common dependencies | [Regional outage recourse](../../research/simulations/regional-outage-recourse/README.md) |
+| A6 — Information | What does each service actually know before deciding? | Time-pinned local observations, delivery consistency, missing and stale readings, actual verification cost | [Discordant signals](../../research/simulations/discordant-outage-signals/README.md) |
+| A7 — Admission | Is the planned action currently authorized and feasible at execution? | Actual receiving capacity, resource commitments, current clinical scope and validity interval | [Reservation and recovery](../../research/simulations/reservation-execution-boundary/README.md) |
+| A8 — Reconciliation | Is the task incomplete, completed, or unknown? | Independent identity linkage and actual effect/completion evidence; repeat-action justification | [Uncertain completion](../../research/simulations/uncertain-completion-reconciliation/README.md) |
+| A9 — Receiving effect | Can concurrent attempts or late messages create inappropriate new effects? | Actual effect boundary, stable semantic identity, current authority, retry and retention semantics | [Concurrent reconciliation](../../research/simulations/concurrent-reconciliation/README.md) |
+| A10 — Partial recovery | Which effects actually occurred and which recovery actions are available? | Dependency meanings, partial execution, irreversibility, current receiving evidence and escalation | [Partial workflow recovery](../../research/simulations/partial-workflow-recovery/README.md) |
+| A11 — Future arrivals | Can recovery be invalidated by a later effect? | In-flight requests, receiver withdrawal enforcement, supported possible arrival set, recovery interruption | [Interrupted compensation](../../research/simulations/interrupted-compensation/README.md) |
+| A12 — Migration | Can existing work remain valid when rules or authority change? | Versioned contracts, reauthorization semantics, locked obligations, permitted transitions and actual activation evidence | [Versioned recovery](../../research/simulations/versioned-recovery/README.md) |
+
+Use a gate outcome of demonstrated within scope, not demonstrated, or not applicable with rationale. A missing evidence record is not a pass. A pass at one gate does not imply a pass at a later gate. Record exact version, setting, relevant time window, reviewer, evidence and unresolved owner. Do not aggregate all gates into a single compensatory score that hides a hard clinical or technical constraint.
+
+## B. A common evidence ledger
+
+Create one local record per originally eligible obligation. Link to it any authorized digital intent, delivery attempts, actual receiving effects, resource commitments, withdrawal decisions, subsequent authorized work and independently assessed care outcomes. Use separate identifiers rather than assuming one workflow task corresponds to one patient outcome.
+
+| Field group | Minimum proposed content |
+|---|---|
+| Eligibility | Original inclusion, clinical or service scope, time boundary, owner and comparator |
+| Decision evidence | Available observations, timestamps, version, uncertainty and excluded information |
+| Capacity | Qualified unit, resource owner, interval, current commitments, protected ordinary-service obligations |
+| Authorized intent | Semantic identity, actual scope, current authority, version and expiry |
+| Effect | Receiving evidence, actual occurrence, active state where relevant, historical record |
+| Reconciliation | Explicit uncertainty, independent evidence source, affected dependencies and next owner |
+| Migration | Old/new contract meanings, actual current state, permitted modifications and verified transition |
+| Outcome | Independently verified completed care, unresolved needs, delays, missing evidence and corrections |
+
+Do not treat an unacknowledged effect as necessarily absent. Historical ambulatory follow-up research explicitly highlights limitations of relying on documented follow-up alone.[^hc-e633] The source does not estimate a modern AI failure rate or establish a preferred recovery algorithm.
+
+The proposed evidence ledger does not replace a medical record, nor prescribe data retention or access permissions. Actual data governance, lawful access, identity linkage, security and privacy require local review. Do not put identifiable patient data in the public project repository.
+
+## C. Worked decision: changing a pathway while work remains active
+
+Consider a fictional administrative coordination service with active digital steps A and B. The proposed new contract introduces a prerequisite C for B. An old request is still in flight. A is not permitted to be removed and a new C cannot yet be authorized.
+
+1. Establish the original clinical obligation and its owner; do not infer completion from A or B.
+2. Freeze the old and new semantic contract versions, actual active-state evidence and known pending requests.
+3. Establish whether the old request can still create an effect after withdrawal or reauthorization.
+4. Check whether the current active set satisfies the new contract. If it does not, determine whether authorized removal-only, addition-only, or some separately verified mixed transition is available.
+5. Where a required prerequisite cannot be added and the dependent cannot be removed, record the infeasibility. Do not relabel an invalid state as a successful rollout.
+6. Where a mathematically valid endpoint exists, demonstrate the actual transition and intermediate constraints. Atomic endpoint existence in the finite model does not make distributed effects atomic.
+7. Preserve existing care, clinical responsibility and the conventional escalation route while the technical transition is assessed.
+
+The example is intentionally synthetic. Neither the order nor the classifications are real clinical instructions. Engineering guidance for idempotent API retries and compensating transactions motivates treating request identity, actual effects and recovery separately; it does not make medical actions reversible.[^hc-e638][^hc-e639][^hc-e644]
+
+## D. Staged investment decisions
+
+| Stage | Permitted evidence-generating activity | Decision boundary |
+|---|---|---|
+| Inventory | Map service, actual authority, dependencies, receiving contracts and baseline outcomes | Establish feasible scope and comparator |
+| Synthetic falsification | Use test effects and intentionally defective comparators only in isolation | Document counterexamples, unsupported assumptions and residual uncertainty |
+| Retrospective replay | Use authorized, time-pinned data without future information leakage | Establish whether the mechanism remains valid under real recorded conditions |
+| Prospective silent evaluation | Observe current workflows without changing clinical decisions | Check actual feasibility, verification burden and independently measured outcomes |
+| Independently reviewed pilot | Only separately approved clinical exposure with oversight and conventional fallback | Evaluate meaningful outcomes and safety within prespecified local scope |
+| Scale assessment | Repeat evidence and capacity checks for actual new sites, versions and populations | No automatic transfer of readiness or efficacy |
+
+An unsafe comparator must never become an exposed clinical arm merely to obtain a contrast. Do not postpone necessary care or urgent safety remediation for research. Prespecify local stop authority and independent monitoring before any actual workflow change.
+
+## E. Outcome and analysis plan
+
+Keep distinct denominators for original obligations, authorized digital intents, actual receiving effects, service episodes and patient-level outcomes. Avoid counting repeated acknowledgements as additional completed care. Assess unintended repeated effects separately from clinically indicated repeated treatment or testing.
+
+For technical measures, report invalid dependency state, stale-authorization effect, wrong receipt, false closure, unconfirmed outcome, partial recovery, blocked migration and ordinary-service resource consumption. Define the cutoff and distinguish transient pending states from unresolved outcomes. For clinical evaluation, independently measure completed necessary care, delays, missed needs, inappropriate repetition, patient experience, harms, ordinary-service displacement and relevant subgroup outcomes.
+
+Prespecify handling of missing observations and relevant dependence among services, patients, staff and faults. The National Research Council report on missing data motivates explicit design and analysis assumptions, not a particular operational reconciliation policy.[^hc-e634] No simulated state count, loss weight, or resource unit is a clinical sample size, endpoint threshold or observed incident rate.
+
+## F. Handoff and review template
+
+For each candidate pathway, require a locally reviewed dossier containing:
+
+- a versioned original-obligation and authority map;
+- qualified capacity and ordinary-service protection inventory;
+- evidence-source and receiving-contract inventory;
+- fault and information-availability support with exclusion rationale;
+- synthetic replay report with negative findings;
+- independent outcome ascertainment and missingness plan;
+- proposed migration and recovery acceptance criteria;
+- accountable unresolved-need and conventional escalation plan;
+- local governance review, costs, conflicts and decision rationale.
+
+Track unsupported capabilities explicitly. In particular, do not claim perfect current-state observations, atomic external effects, permanently valid authorization, independence of repeated messages, or a reversible clinical operation without appropriate evidence. Each local gate can require clinical, technical, security, privacy, legal, workforce, statistical, procurement or ethics expertise. A mathematical proof under a toy model is not independent clinical appraisal.
+
+## References
+
+[^hc-e633]: Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. J Gen Intern Med. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5. [Canonical E633](../../evidence/SOURCES.md#e633). Previously source-checked historical context.
+[^hc-e634]: National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: National Academies Press; 2010. https://doi.org/10.17226/12955. [Canonical E634](../../evidence/SOURCES.md#e634). Previously source-checked trial-methodology background.
+[^hc-e638]: Fielding R, Nottingham M, Reschke J, eds. HTTP Semantics. RFC 9110, STD 97. IETF; 2022. https://doi.org/10.17487/RFC9110. [Section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2); [canonical E638](../../evidence/SOURCES.md#e638). HTTP semantics only.
+[^hc-e639]: Featonby M. Making retries safe with idempotent APIs. Amazon Builders' Library. https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/. [Canonical E639](../../evidence/SOURCES.md#e639). Previously source-checked vendor engineering experience.
+[^hc-e644]: Microsoft. Compensating Transaction pattern. Azure Architecture Center. Microsoft Learn. https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction. [Canonical E644](../../evidence/SOURCES.md#e644). Previously source-checked vendor technical guidance.
+
+Source retrieval and appraisal limits remain as documented in the canonical register. No new independent appraisal or clinical-effect evidence is claimed.
