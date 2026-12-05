@@ -3196,3 +3196,8 @@ Primary publisher indexed search result and PubMed indexed abstract snippet retr
 Outcomes of boarding critically ill patients in U.S. EDs: A systematic review and meta-analysis. PMID 41151219. https://pubmed.ncbi.nlm.nih.gov/41151219/ ; https://www.sciencedirect.com/science/article/pii/S0735675725006977
 
 Publisher indexed summary and PubMed indexed abstract retrieved 2026-12-05; direct PubMed page returned browser interstitial. Pooled comparison did not show a statistically significant mortality increase, with heterogeneity and limitations; absence of significance does not establish safety. Context-specific contrary evidence, not a parameter estimate for the fictional model. Full bibliographic and independent full-text appraisal pending.
+
+## E627
+Ben-Tal A, Goryashko A, Guslitzer E, Nemirovski A. Adjustable robust solutions of uncertain linear programs. Mathematical Programming. 2004;99:351–376. https://doi.org/10.1007/s10107-003-0454-y
+
+Primary publisher indexed abstract and bibliographic record retrieved 2026-12-05 for pre-information and adjustable decisions under uncertainty. Methodological context only; the project uses a finite discrete schedule enumeration, not a replication of the linear-programming method. Full-text appraisal pending.

@@ -1,0 +1,9 @@
+# Clinical and economic boundaries
+
+The early mask represents an abstract irreversible investment, not irreversible medical treatment. It must not be used to prioritize patients, decide whether to admit or discharge, reduce necessary staffing, or close clinical obligations. Clinical judgment, urgent escalation, accessible human care and independent ordinary-care capacity remain active throughout evaluation.
+
+The two fictional groups do not represent actual protected categories. Their aggregate no-worsening tests cannot establish equitable access, equal safety or individual outcomes. A realistic evaluation must consider relevant local patient groups, barriers to digital access, language and disability accommodations, patient choice, privacy and small-cell protection. The prefix comparison is useful for detecting a stipulated short-term operational deterioration, but no horizon-based aggregate proxy protects every patient.
+
+Measurement may consume time that could be used for care and may involve privacy risks. Budget accounting must include role-specific effort, integration, training, operations, oversight, correction, ongoing cost, opportunity cost, downstream resources and non-AI alternatives. Distinguish released time, additional appropriate care, wellbeing improvements and cash savings. Do not value a patient episode solely through its modeled stock exposure.
+
+Maintain a reversible fallback wherever feasible, explicit stop rules with independently justified clinical thresholds, named ownership and incident review. A low model regret does not override clinical or governance constraints. If reference evidence is inadequate or measurement does not distinguish decision-relevant states, report that uncertainty; do not silently select favorable assumptions. The model is not validated for real patient outcomes or investment recommendations.

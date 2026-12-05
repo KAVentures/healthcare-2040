@@ -1,0 +1,2437 @@
+{
+  "totals": {
+    "simulations": 31104,
+    "days": 870912,
+    "assertions": 11321856,
+    "prefixInvariance": 27008,
+    "staticInvariance": 3072,
+    "designs": 9216,
+    "policyEvaluations": 1581976,
+    "gateRejected": 322776,
+    "edges": 970752,
+    "referenceChecks": 12,
+    "referencePolicies": 228,
+    "nestingChecks": 27648,
+    "informationChecks": 21504,
+    "stagedBetterImmediate": 616,
+    "stagedEqualImmediate": 3344,
+    "stagedWorseImmediate": 5256,
+    "stagedBetterWait": 6608,
+    "stagedEqualWait": 2608,
+    "stagedBetterBlind": 904,
+    "stagedEqualBlind": 8312,
+    "partialBetterImmediate": 0,
+    "partialBetterBlind": 0,
+    "partialBetterWait": 2288,
+    "blindBetterImmediate": 0,
+    "positiveInformationNegativeNet": 288,
+    "stageWithoutSignalBetter": 0,
+    "measurementChosenEarly": 6828
+  },
+  "by": {
+    "beds:perfect:1:0:0": {
+      "n": 32,
+      "netPositive": 14,
+      "netEqual": 18,
+      "netNegative": 0,
+      "infoPositive": 14,
+      "stageBetterWait": 8
+    },
+    "beds:partial:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "beds:uninformative:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "community:perfect:1:0:0": {
+      "n": 32,
+      "netPositive": 28,
+      "netEqual": 4,
+      "netNegative": 0,
+      "infoPositive": 28,
+      "stageBetterWait": 4
+    },
+    "community:partial:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "community:uninformative:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "ai:perfect:1:0:0": {
+      "n": 32,
+      "netPositive": 14,
+      "netEqual": 18,
+      "netNegative": 0,
+      "infoPositive": 14,
+      "stageBetterWait": 2
+    },
+    "ai:partial:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "ai:uninformative:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "joint:perfect:1:0:0": {
+      "n": 32,
+      "netPositive": 32,
+      "netEqual": 0,
+      "netNegative": 0,
+      "infoPositive": 32,
+      "stageBetterWait": 8
+    },
+    "joint:partial:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "joint:uninformative:1:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "beds:perfect:1:1:0": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 14,
+      "stageBetterWait": 0
+    },
+    "beds:partial:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "beds:uninformative:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "community:perfect:1:1:0": {
+      "n": 32,
+      "netPositive": 10,
+      "netEqual": 4,
+      "netNegative": 18,
+      "infoPositive": 20,
+      "stageBetterWait": 0
+    },
+    "community:partial:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "community:uninformative:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "ai:perfect:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 2,
+      "stageBetterWait": 4
+    },
+    "ai:partial:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "ai:uninformative:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "joint:perfect:1:1:0": {
+      "n": 32,
+      "netPositive": 16,
+      "netEqual": 0,
+      "netNegative": 16,
+      "infoPositive": 24,
+      "stageBetterWait": 0
+    },
+    "joint:partial:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "joint:uninformative:1:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "beds:perfect:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 6
+    },
+    "beds:partial:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "beds:uninformative:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "community:perfect:1:2:0": {
+      "n": 32,
+      "netPositive": 10,
+      "netEqual": 0,
+      "netNegative": 22,
+      "infoPositive": 24,
+      "stageBetterWait": 0
+    },
+    "community:partial:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "community:uninformative:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "ai:perfect:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 6
+    },
+    "ai:partial:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "ai:uninformative:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "joint:perfect:1:2:0": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 0,
+      "netNegative": 20,
+      "infoPositive": 24,
+      "stageBetterWait": 0
+    },
+    "joint:partial:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "joint:uninformative:1:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "beds:perfect:1:0:1": {
+      "n": 32,
+      "netPositive": 14,
+      "netEqual": 18,
+      "netNegative": 0,
+      "infoPositive": 14,
+      "stageBetterWait": 8
+    },
+    "beds:partial:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "beds:uninformative:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "community:perfect:1:0:1": {
+      "n": 32,
+      "netPositive": 28,
+      "netEqual": 4,
+      "netNegative": 0,
+      "infoPositive": 28,
+      "stageBetterWait": 4
+    },
+    "community:partial:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "community:uninformative:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "ai:perfect:1:0:1": {
+      "n": 32,
+      "netPositive": 14,
+      "netEqual": 18,
+      "netNegative": 0,
+      "infoPositive": 14,
+      "stageBetterWait": 2
+    },
+    "ai:partial:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "ai:uninformative:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "joint:perfect:1:0:1": {
+      "n": 32,
+      "netPositive": 32,
+      "netEqual": 0,
+      "netNegative": 0,
+      "infoPositive": 32,
+      "stageBetterWait": 8
+    },
+    "joint:partial:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "joint:uninformative:1:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 8
+    },
+    "beds:perfect:1:1:1": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 14,
+      "stageBetterWait": 0
+    },
+    "beds:partial:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "beds:uninformative:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "community:perfect:1:1:1": {
+      "n": 32,
+      "netPositive": 10,
+      "netEqual": 4,
+      "netNegative": 18,
+      "infoPositive": 20,
+      "stageBetterWait": 0
+    },
+    "community:partial:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "community:uninformative:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "ai:perfect:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 2,
+      "stageBetterWait": 4
+    },
+    "ai:partial:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "ai:uninformative:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "joint:perfect:1:1:1": {
+      "n": 32,
+      "netPositive": 16,
+      "netEqual": 0,
+      "netNegative": 16,
+      "infoPositive": 24,
+      "stageBetterWait": 0
+    },
+    "joint:partial:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "joint:uninformative:1:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 4
+    },
+    "beds:perfect:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 6
+    },
+    "beds:partial:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "beds:uninformative:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "community:perfect:1:2:1": {
+      "n": 32,
+      "netPositive": 10,
+      "netEqual": 0,
+      "netNegative": 22,
+      "infoPositive": 24,
+      "stageBetterWait": 0
+    },
+    "community:partial:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "community:uninformative:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "ai:perfect:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 6
+    },
+    "ai:partial:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "ai:uninformative:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "joint:perfect:1:2:1": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 0,
+      "netNegative": 20,
+      "infoPositive": 24,
+      "stageBetterWait": 0
+    },
+    "joint:partial:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "joint:uninformative:1:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 10
+    },
+    "beds:perfect:3:0:0": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 20,
+      "netNegative": 0,
+      "infoPositive": 12,
+      "stageBetterWait": 32
+    },
+    "beds:partial:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:3:0:0": {
+      "n": 32,
+      "netPositive": 28,
+      "netEqual": 4,
+      "netNegative": 0,
+      "infoPositive": 28,
+      "stageBetterWait": 24
+    },
+    "community:partial:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:3:0:0": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 20,
+      "netNegative": 0,
+      "infoPositive": 12,
+      "stageBetterWait": 32
+    },
+    "ai:partial:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:3:0:0": {
+      "n": 32,
+      "netPositive": 32,
+      "netEqual": 0,
+      "netNegative": 0,
+      "infoPositive": 32,
+      "stageBetterWait": 20
+    },
+    "joint:partial:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:3:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:3:1:0": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 8,
+      "stageBetterWait": 32
+    },
+    "beds:partial:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:3:1:0": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 4,
+      "netNegative": 20,
+      "infoPositive": 18,
+      "stageBetterWait": 26
+    },
+    "community:partial:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 2,
+      "stageBetterWait": 30
+    },
+    "ai:partial:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:3:1:0": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 0,
+      "netNegative": 20,
+      "infoPositive": 22,
+      "stageBetterWait": 26
+    },
+    "joint:partial:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:3:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:partial:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:uninformative:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:perfect:3:2:0": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 22,
+      "stageBetterWait": 18
+    },
+    "community:partial:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:uninformative:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:perfect:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 24
+    },
+    "ai:partial:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:uninformative:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:perfect:3:2:0": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 22,
+      "stageBetterWait": 18
+    },
+    "joint:partial:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:uninformative:3:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:perfect:3:0:1": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 20,
+      "netNegative": 0,
+      "infoPositive": 12,
+      "stageBetterWait": 32
+    },
+    "beds:partial:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:3:0:1": {
+      "n": 32,
+      "netPositive": 28,
+      "netEqual": 4,
+      "netNegative": 0,
+      "infoPositive": 28,
+      "stageBetterWait": 24
+    },
+    "community:partial:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:3:0:1": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 20,
+      "netNegative": 0,
+      "infoPositive": 12,
+      "stageBetterWait": 32
+    },
+    "ai:partial:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:3:0:1": {
+      "n": 32,
+      "netPositive": 32,
+      "netEqual": 0,
+      "netNegative": 0,
+      "infoPositive": 32,
+      "stageBetterWait": 20
+    },
+    "joint:partial:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:3:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:3:1:1": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 8,
+      "stageBetterWait": 32
+    },
+    "beds:partial:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:3:1:1": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 4,
+      "netNegative": 20,
+      "infoPositive": 18,
+      "stageBetterWait": 26
+    },
+    "community:partial:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 2,
+      "stageBetterWait": 30
+    },
+    "ai:partial:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:3:1:1": {
+      "n": 32,
+      "netPositive": 12,
+      "netEqual": 0,
+      "netNegative": 20,
+      "infoPositive": 22,
+      "stageBetterWait": 26
+    },
+    "joint:partial:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:3:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:partial:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:uninformative:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:perfect:3:2:1": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 22,
+      "stageBetterWait": 18
+    },
+    "community:partial:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:uninformative:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:perfect:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 24
+    },
+    "ai:partial:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:uninformative:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:perfect:3:2:1": {
+      "n": 32,
+      "netPositive": 8,
+      "netEqual": 0,
+      "netNegative": 24,
+      "infoPositive": 22,
+      "stageBetterWait": 18
+    },
+    "joint:partial:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:uninformative:3:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:perfect:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:7:0:0": {
+      "n": 32,
+      "netPositive": 16,
+      "netEqual": 16,
+      "netNegative": 0,
+      "infoPositive": 16,
+      "stageBetterWait": 24
+    },
+    "community:partial:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:7:0:0": {
+      "n": 32,
+      "netPositive": 4,
+      "netEqual": 28,
+      "netNegative": 0,
+      "infoPositive": 4,
+      "stageBetterWait": 32
+    },
+    "ai:partial:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:7:0:0": {
+      "n": 32,
+      "netPositive": 16,
+      "netEqual": 16,
+      "netNegative": 0,
+      "infoPositive": 16,
+      "stageBetterWait": 24
+    },
+    "joint:partial:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:7:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 4,
+      "stageBetterWait": 28
+    },
+    "community:partial:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:partial:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 4,
+      "stageBetterWait": 28
+    },
+    "joint:partial:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:7:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:partial:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:uninformative:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:perfect:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 20
+    },
+    "community:partial:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:uninformative:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:perfect:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 4,
+      "stageBetterWait": 24
+    },
+    "ai:partial:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:uninformative:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:perfect:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 20
+    },
+    "joint:partial:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:uninformative:7:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:perfect:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:7:0:1": {
+      "n": 32,
+      "netPositive": 16,
+      "netEqual": 16,
+      "netNegative": 0,
+      "infoPositive": 16,
+      "stageBetterWait": 24
+    },
+    "community:partial:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:7:0:1": {
+      "n": 32,
+      "netPositive": 4,
+      "netEqual": 28,
+      "netNegative": 0,
+      "infoPositive": 4,
+      "stageBetterWait": 32
+    },
+    "ai:partial:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:7:0:1": {
+      "n": 32,
+      "netPositive": 16,
+      "netEqual": 16,
+      "netNegative": 0,
+      "infoPositive": 16,
+      "stageBetterWait": 24
+    },
+    "joint:partial:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:7:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 4,
+      "stageBetterWait": 28
+    },
+    "community:partial:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:partial:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 4,
+      "stageBetterWait": 28
+    },
+    "joint:partial:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:7:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:partial:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:uninformative:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:perfect:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 20
+    },
+    "community:partial:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:uninformative:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:perfect:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 4,
+      "stageBetterWait": 24
+    },
+    "ai:partial:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:uninformative:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:perfect:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 6,
+      "stageBetterWait": 20
+    },
+    "joint:partial:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:uninformative:7:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:perfect:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:partial:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:partial:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:partial:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:14:0:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:partial:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:partial:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:partial:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:14:1:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:partial:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:uninformative:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:perfect:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:partial:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:uninformative:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:perfect:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:partial:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:uninformative:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:perfect:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:partial:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:uninformative:14:2:0": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:perfect:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:partial:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:partial:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:partial:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:14:0:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 32,
+      "netNegative": 0,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:partial:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:uninformative:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:perfect:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:partial:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "community:uninformative:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:perfect:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:partial:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "ai:uninformative:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:perfect:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:partial:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "joint:uninformative:14:1:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 8,
+      "netNegative": 24,
+      "infoPositive": 0,
+      "stageBetterWait": 32
+    },
+    "beds:perfect:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:partial:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "beds:uninformative:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:perfect:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:partial:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "community:uninformative:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:perfect:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:partial:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "ai:uninformative:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:perfect:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:partial:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    },
+    "joint:uninformative:14:2:1": {
+      "n": 32,
+      "netPositive": 0,
+      "netEqual": 0,
+      "netNegative": 32,
+      "infoPositive": 0,
+      "stageBetterWait": 24
+    }
+  },
+  "examples": {
+    "bestNet": {
+      "budget": 7,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "delay": 1,
+      "prefix": false,
+      "m": 0,
+      "kind": "joint",
+      "noise": "perfect",
+      "immediate": 4971,
+      "unmeasured": 4971,
+      "blind": 4971,
+      "wait": 770,
+      "stage": 634,
+      "net": 4337,
+      "info": 4337,
+      "penalty": 0,
+      "early": 2,
+      "branches": [
+        [
+          0,
+          26
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          26
+        ]
+      ]
+    },
+    "worstNet": {
+      "budget": 3,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "delay": 1,
+      "prefix": false,
+      "m": 2,
+      "kind": "beds",
+      "noise": "perfect",
+      "immediate": 3694,
+      "unmeasured": 3694,
+      "blind": 9121,
+      "wait": 9121,
+      "stage": 9121,
+      "net": -5427,
+      "info": 0,
+      "penalty": 5427,
+      "early": 0,
+      "branches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "bestVersusWait": {
+      "budget": 9,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "delay": 14,
+      "prefix": false,
+      "m": 0,
+      "kind": "beds",
+      "noise": "perfect",
+      "immediate": 2204,
+      "unmeasured": 2204,
+      "blind": 2204,
+      "wait": 11068,
+      "stage": 2204,
+      "net": 0,
+      "info": 0,
+      "penalty": 0,
+      "early": 28,
+      "branches": [
+        [
+          0,
+          28
+        ],
+        [
+          1,
+          28
+        ]
+      ]
+    }
+  }
+}
