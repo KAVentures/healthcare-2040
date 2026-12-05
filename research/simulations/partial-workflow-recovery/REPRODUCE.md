@@ -7,7 +7,7 @@ Three standalone JavaScript entry points have no third-party package dependencie
     node kernel.mjs > reproduced-kernel.json
     node -e "const fs=require('fs');for(const [a,b] of [['summary.json','reproduced-workflow.json'],['compensation-summary.json','reproduced-compensation.json'],['kernel-summary.json','reproduced-kernel.json']]){if(JSON.stringify(JSON.parse(fs.readFileSync(a)))!==JSON.stringify(JSON.parse(fs.readFileSync(b))))process.exit(1)}"
 
-The calculation functions were executed during authoring. The Node entry points and shell reproduction commands were not separately executed under Node. No CI wait was requested.
+The calculation functions were executed during authoring, then all three committed source files were fetched from GitHub and re-executed in the JavaScript authoring runtime. Each reproduced its committed JSON exactly. Ten documentation files, fifteen package-local links, eighteen inline footnote uses and all four cited canonical evidence IDs were structurally checked. The Node entry points and shell reproduction commands were not separately executed under Node. No CI wait was requested.
 
 The summaries retain configuration or factor strata and selected witnesses. The forward explorer checks reachable finite states rather than a probability sample. The compensation calculation uses a finite fixed history, successful compensation and synthetic budgets. The kernel verifies all topologically ordered four-vertex edge sets, every nonempty support of prerequisite-closed histories and every irreversible mask; it uses a representative history for intermediate execution replay and a universal reference for set feasibility.
 
