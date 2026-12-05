@@ -1,0 +1,5450 @@
+{
+  "status": "synthetic uncertain completion and verification model",
+  "tally": {
+    "contexts": 147456,
+    "optimizations": 884736,
+    "replayEvents": 4317588,
+    "ordering": 737280,
+    "referenceCases": 32,
+    "referenceCandidates": 8672,
+    "naiveDuplicateContexts": 135664,
+    "naiveDuplicateEvents": 351210,
+    "paidGain": 80794,
+    "erasureLoss": 80794,
+    "freeGain": 135664,
+    "idealGap": 120194,
+    "paidUsesVerification": 80794,
+    "paidConfirmedGap": 0,
+    "paidFullClosure": 0,
+    "maxPaidGain": 15,
+    "maxErasureLoss": 9
+  },
+  "strata": {
+    "0:0:0:2:2:1": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:0:0:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:0:0:2:3:1": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:2:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 170,
+      "idealGap": 128
+    },
+    "0:0:0:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:2:5:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 170,
+      "idealGap": 85
+    },
+    "0:0:0:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:2:6:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 170,
+      "idealGap": 85
+    },
+    "0:0:0:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:2:7:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 170,
+      "idealGap": 85
+    },
+    "0:0:0:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:3:2:1": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 170,
+      "idealGap": 127
+    },
+    "0:0:0:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:3:3:1": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:3:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:3:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:5:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:5:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:6:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:6:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:7:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:3:7:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:4:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:0:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:4:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "0:0:0:4:3:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:4:4:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:4:4:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:4:5:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:0:0:4:5:2": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:4:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:0:4:6:2": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:4:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:0:4:7:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:5:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:0:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:5:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:5:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:5:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:5:4:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:5:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:0:0:5:5:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:0:5:6:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:0:0:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:0:5:7:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:0:0:6:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:0:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:6:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:4:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:0:6:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:0:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:0:7:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:4:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:0:7:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:0:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:1:2:2:1": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:0:1:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:0:1:2:3:1": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 169,
+      "idealGap": 148
+    },
+    "0:0:1:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:0:1:2:4:1": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 169,
+      "idealGap": 106
+    },
+    "0:0:1:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:0:1:2:5:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 169,
+      "idealGap": 85
+    },
+    "0:0:1:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:0:1:2:6:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 169,
+      "idealGap": 85
+    },
+    "0:0:1:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:0:1:2:7:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 169,
+      "idealGap": 85
+    },
+    "0:0:1:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:0:1:3:2:1": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 170,
+      "idealGap": 127
+    },
+    "0:0:1:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:1:3:3:1": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 170,
+      "idealGap": 149
+    },
+    "0:0:1:3:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:1:3:4:1": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:0:1:3:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:0:1:3:5:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:0:1:3:5:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:0:1:3:6:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:0:1:3:6:2": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:0:1:3:7:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:0:1:3:7:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:0:1:4:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:1:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:1:4:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 129
+    },
+    "0:0:1:4:3:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:0:1:4:4:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 235,
+      "idealGap": 171
+    },
+    "0:0:1:4:4:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 235,
+      "idealGap": 214
+    },
+    "0:0:1:4:5:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 149
+    },
+    "0:0:1:4:5:2": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "0:0:1:4:6:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 128
+    },
+    "0:0:1:4:6:2": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "0:0:1:4:7:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 128
+    },
+    "0:0:1:4:7:2": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 256,
+      "idealGap": 214
+    },
+    "0:0:1:5:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:1:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:1:5:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 172
+    },
+    "0:0:1:5:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:0:1:5:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 235,
+      "idealGap": 192
+    },
+    "0:0:1:5:4:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 235,
+      "idealGap": 235
+    },
+    "0:0:1:5:5:1": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "0:0:1:5:5:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:0:1:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 127
+    },
+    "0:0:1:5:6:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:0:1:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 127
+    },
+    "0:0:1:5:7:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 192
+    },
+    "0:0:1:6:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:1:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:1:6:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 172
+    },
+    "0:0:1:6:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:0:1:6:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 235,
+      "idealGap": 170
+    },
+    "0:0:1:6:4:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 235,
+      "idealGap": 235
+    },
+    "0:0:1:6:5:1": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 148
+    },
+    "0:0:1:6:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "0:0:1:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 106
+    },
+    "0:0:1:6:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:0:1:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 85
+    },
+    "0:0:1:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "0:0:1:7:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:0:1:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:0:1:7:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 172
+    },
+    "0:0:1:7:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:0:1:7:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 235,
+      "idealGap": 170
+    },
+    "0:0:1:7:4:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 235,
+      "idealGap": 235
+    },
+    "0:0:1:7:5:1": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 148
+    },
+    "0:0:1:7:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 212
+    },
+    "0:0:1:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 106
+    },
+    "0:0:1:7:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:0:1:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 85
+    },
+    "0:0:1:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 128
+    },
+    "0:1:0:2:2:1": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:1:0:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:1:0:2:3:1": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:2:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 170,
+      "idealGap": 128
+    },
+    "0:1:0:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:2:5:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 170,
+      "idealGap": 85
+    },
+    "0:1:0:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:2:6:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 170,
+      "idealGap": 85
+    },
+    "0:1:0:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:2:7:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 170,
+      "idealGap": 85
+    },
+    "0:1:0:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:3:2:1": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 170,
+      "idealGap": 127
+    },
+    "0:1:0:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:3:3:1": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:3:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:3:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:5:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:5:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:6:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:6:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:7:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:3:7:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:4:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:0:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:4:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "0:1:0:4:3:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:4:4:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:4:4:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:4:5:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:1:0:4:5:2": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:4:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:0:4:6:2": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:4:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:0:4:7:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:5:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:0:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:5:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:5:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:5:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:5:4:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:5:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:1:0:5:5:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:0:5:6:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:1:0:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:0:5:7:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:1:0:6:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:0:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:6:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:4:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:0:6:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:0:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:0:7:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:4:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:0:7:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:0:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:1:2:2:1": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:1:1:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 85,
+      "idealGap": 85
+    },
+    "0:1:1:2:3:1": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 169,
+      "idealGap": 148
+    },
+    "0:1:1:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:1:1:2:4:1": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 169,
+      "idealGap": 106
+    },
+    "0:1:1:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:1:1:2:5:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 169,
+      "idealGap": 85
+    },
+    "0:1:1:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:1:1:2:6:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 169,
+      "idealGap": 85
+    },
+    "0:1:1:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:1:1:2:7:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 169,
+      "idealGap": 85
+    },
+    "0:1:1:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 169,
+      "idealGap": 169
+    },
+    "0:1:1:3:2:1": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 170,
+      "idealGap": 127
+    },
+    "0:1:1:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:1:3:3:1": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 170,
+      "idealGap": 149
+    },
+    "0:1:1:3:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:1:3:4:1": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:1:1:3:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:1:1:3:5:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:1:1:3:5:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:1:1:3:6:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:1:1:3:6:2": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:1:1:3:7:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 213,
+      "idealGap": 171
+    },
+    "0:1:1:3:7:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "0:1:1:4:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:1:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:1:4:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 129
+    },
+    "0:1:1:4:3:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:1:1:4:4:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 235,
+      "idealGap": 171
+    },
+    "0:1:1:4:4:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 235,
+      "idealGap": 214
+    },
+    "0:1:1:4:5:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 149
+    },
+    "0:1:1:4:5:2": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "0:1:1:4:6:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 128
+    },
+    "0:1:1:4:6:2": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "0:1:1:4:7:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 128
+    },
+    "0:1:1:4:7:2": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 256,
+      "idealGap": 214
+    },
+    "0:1:1:5:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:1:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:1:5:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 172
+    },
+    "0:1:1:5:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:1:1:5:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 235,
+      "idealGap": 192
+    },
+    "0:1:1:5:4:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 235,
+      "idealGap": 235
+    },
+    "0:1:1:5:5:1": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "0:1:1:5:5:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "0:1:1:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 127
+    },
+    "0:1:1:5:6:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:1:1:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 127
+    },
+    "0:1:1:5:7:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 192
+    },
+    "0:1:1:6:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:1:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:1:6:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 172
+    },
+    "0:1:1:6:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:1:1:6:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 235,
+      "idealGap": 170
+    },
+    "0:1:1:6:4:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 235,
+      "idealGap": 235
+    },
+    "0:1:1:6:5:1": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 148
+    },
+    "0:1:1:6:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "0:1:1:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 106
+    },
+    "0:1:1:6:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "0:1:1:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 85
+    },
+    "0:1:1:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "0:1:1:7:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 170,
+      "idealGap": 84
+    },
+    "0:1:1:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 170,
+      "idealGap": 170
+    },
+    "0:1:1:7:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 214,
+      "idealGap": 172
+    },
+    "0:1:1:7:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 214,
+      "idealGap": 193
+    },
+    "0:1:1:7:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 235,
+      "idealGap": 170
+    },
+    "0:1:1:7:4:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 235,
+      "idealGap": 235
+    },
+    "0:1:1:7:5:1": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 148
+    },
+    "0:1:1:7:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 212
+    },
+    "0:1:1:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 106
+    },
+    "0:1:1:7:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "0:1:1:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 85
+    },
+    "0:1:1:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 128
+    },
+    "1:0:0:2:2:1": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:3:1": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 214
+    },
+    "1:0:0:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:5:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:0:0:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:6:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:0:0:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:2:7:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:0:0:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:2:1": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:0:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:0:3:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:5:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:6:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:3:7:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:0:0:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:0:0:4:3:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:4:2": {
+      "contexts": 256,
+      "paidGain": 128,
+      "erasureLoss": 128,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:5:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:4:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:0:0:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:5:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:0:0:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:0:0:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:0:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:2:2:1": {
+      "contexts": 256,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "duplicateRisk": 213,
+      "idealGap": 192
+    },
+    "1:0:1:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "1:0:1:2:3:1": {
+      "contexts": 256,
+      "paidGain": 63,
+      "erasureLoss": 63,
+      "duplicateRisk": 234,
+      "idealGap": 213
+    },
+    "1:0:1:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:2:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 234,
+      "idealGap": 171
+    },
+    "1:0:1:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:2:5:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 234,
+      "idealGap": 150
+    },
+    "1:0:1:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:2:6:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 234,
+      "idealGap": 150
+    },
+    "1:0:1:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:2:7:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 234,
+      "idealGap": 150
+    },
+    "1:0:1:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:3:2:1": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 234,
+      "idealGap": 191
+    },
+    "1:0:1:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:3:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 234,
+      "idealGap": 191
+    },
+    "1:0:1:3:3:2": {
+      "contexts": 256,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:3:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 192
+    },
+    "1:0:1:3:4:2": {
+      "contexts": 256,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:3:5:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:1:3:5:2": {
+      "contexts": 256,
+      "paidGain": 63,
+      "erasureLoss": 63,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:3:6:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:1:3:6:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:3:7:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:1:3:7:2": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:4:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:0:1:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:4:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:0:1:4:3:2": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:4:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 192
+    },
+    "1:0:1:4:4:2": {
+      "contexts": 256,
+      "paidGain": 128,
+      "erasureLoss": 128,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:4:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "1:0:1:4:5:2": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:4:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "1:0:1:4:6:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:4:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "1:0:1:4:7:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:5:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:0:1:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:5:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:5:3:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:5:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:5:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:5:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:5:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:5:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:5:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:6:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:0:1:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:6:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:6:3:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:6:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:6:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:6:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:6:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:6:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:7:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:0:1:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:0:1:7:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:7:3:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:7:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:0:1:7:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:7:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:0:1:7:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:1:7:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:0:1:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:0:1:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:2:1": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:3:1": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 256,
+      "idealGap": 214
+    },
+    "1:1:0:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:5:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:1:0:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:6:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:1:0:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:2:7:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:1:0:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:2:1": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:0:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:3:1": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:0:3:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:5:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:6:2": {
+      "contexts": 256,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:3:7:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:1:0:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:1:0:4:3:2": {
+      "contexts": 256,
+      "paidGain": 43,
+      "erasureLoss": 43,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:4:2": {
+      "contexts": 256,
+      "paidGain": 128,
+      "erasureLoss": 128,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:5:2": {
+      "contexts": 256,
+      "paidGain": 170,
+      "erasureLoss": 170,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:4:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:1:0:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:5:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:1:0:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:2:1": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 170
+    },
+    "1:1:0:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:3:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:3:2": {
+      "contexts": 256,
+      "paidGain": 86,
+      "erasureLoss": 86,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:4:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:5:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:6:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:0:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:2:2:1": {
+      "contexts": 256,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "duplicateRisk": 213,
+      "idealGap": 192
+    },
+    "1:1:1:2:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 213,
+      "idealGap": 213
+    },
+    "1:1:1:2:3:1": {
+      "contexts": 256,
+      "paidGain": 63,
+      "erasureLoss": 63,
+      "duplicateRisk": 234,
+      "idealGap": 213
+    },
+    "1:1:1:2:3:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:2:4:1": {
+      "contexts": 256,
+      "paidGain": 127,
+      "erasureLoss": 127,
+      "duplicateRisk": 234,
+      "idealGap": 171
+    },
+    "1:1:1:2:4:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:2:5:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 234,
+      "idealGap": 150
+    },
+    "1:1:1:2:5:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:2:6:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 234,
+      "idealGap": 150
+    },
+    "1:1:1:2:6:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:2:7:1": {
+      "contexts": 256,
+      "paidGain": 148,
+      "erasureLoss": 148,
+      "duplicateRisk": 234,
+      "idealGap": 150
+    },
+    "1:1:1:2:7:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:3:2:1": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 234,
+      "idealGap": 191
+    },
+    "1:1:1:3:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:3:3:1": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 234,
+      "idealGap": 191
+    },
+    "1:1:1:3:3:2": {
+      "contexts": 256,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:3:4:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 192
+    },
+    "1:1:1:3:4:2": {
+      "contexts": 256,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:3:5:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:1:3:5:2": {
+      "contexts": 256,
+      "paidGain": 63,
+      "erasureLoss": 63,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:3:6:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:1:3:6:2": {
+      "contexts": 256,
+      "paidGain": 85,
+      "erasureLoss": 85,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:3:7:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:1:3:7:2": {
+      "contexts": 256,
+      "paidGain": 106,
+      "erasureLoss": 106,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:4:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:1:1:4:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:4:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 171
+    },
+    "1:1:1:4:3:2": {
+      "contexts": 256,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:4:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 192
+    },
+    "1:1:1:4:4:2": {
+      "contexts": 256,
+      "paidGain": 128,
+      "erasureLoss": 128,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:4:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "1:1:1:4:5:2": {
+      "contexts": 256,
+      "paidGain": 149,
+      "erasureLoss": 149,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:4:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "1:1:1:4:6:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:4:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 191
+    },
+    "1:1:1:4:7:2": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:5:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:1:1:5:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:5:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:5:3:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:5:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:5:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:5:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:5:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:5:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:5:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:5:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:5:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:6:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:1:1:6:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:6:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:6:3:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:6:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:6:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:6:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:6:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:6:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:6:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:6:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:6:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:7:2:1": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 234,
+      "idealGap": 148
+    },
+    "1:1:1:7:2:2": {
+      "contexts": 256,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "duplicateRisk": 234,
+      "idealGap": 234
+    },
+    "1:1:1:7:3:1": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:7:3:2": {
+      "contexts": 256,
+      "paidGain": 107,
+      "erasureLoss": 107,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:7:4:1": {
+      "contexts": 256,
+      "paidGain": 213,
+      "erasureLoss": 213,
+      "duplicateRisk": 256,
+      "idealGap": 235
+    },
+    "1:1:1:7:4:2": {
+      "contexts": 256,
+      "paidGain": 171,
+      "erasureLoss": 171,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:7:5:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 234
+    },
+    "1:1:1:7:5:2": {
+      "contexts": 256,
+      "paidGain": 192,
+      "erasureLoss": 192,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:7:6:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:1:7:6:2": {
+      "contexts": 256,
+      "paidGain": 235,
+      "erasureLoss": 235,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    },
+    "1:1:1:7:7:1": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 213
+    },
+    "1:1:1:7:7:2": {
+      "contexts": 256,
+      "paidGain": 256,
+      "erasureLoss": 256,
+      "duplicateRisk": 256,
+      "idealGap": 256
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        4,
+        6
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        14,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        4,
+        7
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        14,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        5,
+        4
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        10,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 4,
+          "score": 10,
+          "confirmed": 10,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 4,
+              "positive": 0,
+              "retry": 12
+            },
+            {
+              "seen": 4,
+              "positive": 4,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 10,
+          "confirmed": 10,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        5,
+        5
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        10,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 4,
+          "score": 10,
+          "confirmed": 10,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 4,
+              "positive": 0,
+              "retry": 12
+            },
+            {
+              "seen": 4,
+              "positive": 4,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 10,
+          "confirmed": 10,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        5,
+        6
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        14,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        5,
+        7
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        14,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        6,
+        4
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        10,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 4,
+          "score": 10,
+          "confirmed": 10,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 4,
+              "positive": 0,
+              "retry": 12
+            },
+            {
+              "seen": 4,
+              "positive": 4,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 10,
+          "confirmed": 10,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": 0,
+      "limit": 0,
+      "deadline": 0,
+      "cap": [
+        6,
+        5
+      ],
+      "fee": 1,
+      "states": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "scores": [
+        14,
+        8,
+        14,
+        10,
+        8,
+        14
+      ],
+      "witnesses": [
+        {
+          "v": 0,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 10
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 2,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 2,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 2,
+              "positive": 2,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 4,
+          "score": 10,
+          "confirmed": 10,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 4,
+              "positive": 0,
+              "retry": 12
+            },
+            {
+              "seen": 4,
+              "positive": 4,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 0,
+          "score": 8,
+          "confirmed": 8,
+          "retry": 1,
+          "actions": [
+            {
+              "seen": 0,
+              "positive": 0,
+              "retry": 8
+            }
+          ]
+        },
+        {
+          "v": 6,
+          "score": 14,
+          "confirmed": 14,
+          "retry": 2,
+          "actions": [
+            {
+              "seen": 6,
+              "positive": 0,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 2,
+              "retry": 12
+            },
+            {
+              "seen": 6,
+              "positive": 4,
+              "retry": 10
+            },
+            {
+              "seen": 6,
+              "positive": 6,
+              "retry": 8
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 4,
+          "duplicates": 2,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 10,
+          "confirmed": 10,
+          "unresolved": 1
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 8,
+          "confirmed": 8,
+          "unresolved": 2
+        },
+        {
+          "visits": 4,
+          "duplicates": 0,
+          "worst": 14,
+          "confirmed": 14,
+          "unresolved": 1
+        }
+      ]
+    }
+  ]
+}
