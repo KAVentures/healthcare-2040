@@ -7,7 +7,7 @@
     "candidateChecks": 1707008,
     "maximalSetChecks": 1707008,
     "orderChecks": 27605,
-    "strictInformationBlock": 42156
+    "blockedCertainReversiblePairs": 42156
   },
   "results": [
     {
@@ -45,7 +45,7 @@
       "supports": 65535,
       "pairs": 1048560,
       "candidates": 1048560,
-      "strictInformationBlock": 0
+      "blockedCertainReversiblePairs": 0
     },
     {
       "graph": 1,
@@ -78,7 +78,7 @@
       "supports": 4095,
       "pairs": 65520,
       "candidates": 65520,
-      "strictInformationBlock": 1860
+      "blockedCertainReversiblePairs": 1860
     },
     {
       "graph": 2,
@@ -111,7 +111,7 @@
       "supports": 4095,
       "pairs": 65520,
       "candidates": 65520,
-      "strictInformationBlock": 1860
+      "blockedCertainReversiblePairs": 1860
     },
     {
       "graph": 3,
@@ -142,7 +142,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 1986
+      "blockedCertainReversiblePairs": 1986
     },
     {
       "graph": 4,
@@ -175,7 +175,7 @@
       "supports": 4095,
       "pairs": 65520,
       "candidates": 65520,
-      "strictInformationBlock": 1860
+      "blockedCertainReversiblePairs": 1860
     },
     {
       "graph": 5,
@@ -206,7 +206,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 1986
+      "blockedCertainReversiblePairs": 1986
     },
     {
       "graph": 6,
@@ -237,7 +237,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 1986
+      "blockedCertainReversiblePairs": 1986
     },
     {
       "graph": 7,
@@ -267,7 +267,7 @@
       "supports": 511,
       "pairs": 8176,
       "candidates": 8176,
-      "strictInformationBlock": 2013
+      "blockedCertainReversiblePairs": 2013
     },
     {
       "graph": 8,
@@ -300,7 +300,7 @@
       "supports": 4095,
       "pairs": 65520,
       "candidates": 65520,
-      "strictInformationBlock": 1860
+      "blockedCertainReversiblePairs": 1860
     },
     {
       "graph": 9,
@@ -329,7 +329,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 10,
@@ -360,7 +360,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 702
+      "blockedCertainReversiblePairs": 702
     },
     {
       "graph": 11,
@@ -389,7 +389,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 12,
@@ -419,7 +419,7 @@
       "supports": 511,
       "pairs": 8176,
       "candidates": 8176,
-      "strictInformationBlock": 807
+      "blockedCertainReversiblePairs": 807
     },
     {
       "graph": 13,
@@ -447,7 +447,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 525
+      "blockedCertainReversiblePairs": 525
     },
     {
       "graph": 14,
@@ -476,7 +476,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 600
+      "blockedCertainReversiblePairs": 600
     },
     {
       "graph": 15,
@@ -504,7 +504,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 525
+      "blockedCertainReversiblePairs": 525
     },
     {
       "graph": 16,
@@ -537,7 +537,7 @@
       "supports": 4095,
       "pairs": 65520,
       "candidates": 65520,
-      "strictInformationBlock": 1860
+      "blockedCertainReversiblePairs": 1860
     },
     {
       "graph": 17,
@@ -566,7 +566,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 18,
@@ -596,7 +596,7 @@
       "supports": 511,
       "pairs": 8176,
       "candidates": 8176,
-      "strictInformationBlock": 807
+      "blockedCertainReversiblePairs": 807
     },
     {
       "graph": 19,
@@ -624,7 +624,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 525
+      "blockedCertainReversiblePairs": 525
     },
     {
       "graph": 20,
@@ -655,7 +655,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 702
+      "blockedCertainReversiblePairs": 702
     },
     {
       "graph": 21,
@@ -684,7 +684,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 22,
@@ -713,7 +713,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 600
+      "blockedCertainReversiblePairs": 600
     },
     {
       "graph": 23,
@@ -741,7 +741,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 525
+      "blockedCertainReversiblePairs": 525
     },
     {
       "graph": 24,
@@ -772,7 +772,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 1986
+      "blockedCertainReversiblePairs": 1986
     },
     {
       "graph": 25,
@@ -799,7 +799,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 282
+      "blockedCertainReversiblePairs": 282
     },
     {
       "graph": 26,
@@ -828,7 +828,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 600
+      "blockedCertainReversiblePairs": 600
     },
     {
       "graph": 27,
@@ -855,7 +855,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 282
+      "blockedCertainReversiblePairs": 282
     },
     {
       "graph": 28,
@@ -884,7 +884,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 600
+      "blockedCertainReversiblePairs": 600
     },
     {
       "graph": 29,
@@ -911,7 +911,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 282
+      "blockedCertainReversiblePairs": 282
     },
     {
       "graph": 30,
@@ -939,7 +939,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 377
+      "blockedCertainReversiblePairs": 377
     },
     {
       "graph": 31,
@@ -966,7 +966,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 282
+      "blockedCertainReversiblePairs": 282
     },
     {
       "graph": 32,
@@ -999,7 +999,7 @@
       "supports": 4095,
       "pairs": 65520,
       "candidates": 65520,
-      "strictInformationBlock": 1860
+      "blockedCertainReversiblePairs": 1860
     },
     {
       "graph": 33,
@@ -1029,7 +1029,7 @@
       "supports": 511,
       "pairs": 8176,
       "candidates": 8176,
-      "strictInformationBlock": 807
+      "blockedCertainReversiblePairs": 807
     },
     {
       "graph": 34,
@@ -1058,7 +1058,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 35,
@@ -1086,7 +1086,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 525
+      "blockedCertainReversiblePairs": 525
     },
     {
       "graph": 36,
@@ -1117,7 +1117,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 702
+      "blockedCertainReversiblePairs": 702
     },
     {
       "graph": 37,
@@ -1146,7 +1146,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 600
+      "blockedCertainReversiblePairs": 600
     },
     {
       "graph": 38,
@@ -1175,7 +1175,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 39,
@@ -1203,7 +1203,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 525
+      "blockedCertainReversiblePairs": 525
     },
     {
       "graph": 40,
@@ -1232,7 +1232,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 41,
@@ -1258,7 +1258,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 42,
@@ -1285,7 +1285,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 162
+      "blockedCertainReversiblePairs": 162
     },
     {
       "graph": 43,
@@ -1311,7 +1311,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 44,
@@ -1339,7 +1339,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 267
+      "blockedCertainReversiblePairs": 267
     },
     {
       "graph": 45,
@@ -1365,7 +1365,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 46,
@@ -1392,7 +1392,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 162
+      "blockedCertainReversiblePairs": 162
     },
     {
       "graph": 47,
@@ -1418,7 +1418,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 48,
@@ -1449,7 +1449,7 @@
       "supports": 1023,
       "pairs": 16368,
       "candidates": 16368,
-      "strictInformationBlock": 702
+      "blockedCertainReversiblePairs": 702
     },
     {
       "graph": 49,
@@ -1477,7 +1477,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 267
+      "blockedCertainReversiblePairs": 267
     },
     {
       "graph": 50,
@@ -1505,7 +1505,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 267
+      "blockedCertainReversiblePairs": 267
     },
     {
       "graph": 51,
@@ -1532,7 +1532,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 254
+      "blockedCertainReversiblePairs": 254
     },
     {
       "graph": 52,
@@ -1562,7 +1562,7 @@
       "supports": 511,
       "pairs": 8176,
       "candidates": 8176,
-      "strictInformationBlock": 333
+      "blockedCertainReversiblePairs": 333
     },
     {
       "graph": 53,
@@ -1590,7 +1590,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 267
+      "blockedCertainReversiblePairs": 267
     },
     {
       "graph": 54,
@@ -1618,7 +1618,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 267
+      "blockedCertainReversiblePairs": 267
     },
     {
       "graph": 55,
@@ -1645,7 +1645,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 254
+      "blockedCertainReversiblePairs": 254
     },
     {
       "graph": 56,
@@ -1674,7 +1674,7 @@
       "supports": 255,
       "pairs": 4080,
       "candidates": 4080,
-      "strictInformationBlock": 504
+      "blockedCertainReversiblePairs": 504
     },
     {
       "graph": 57,
@@ -1700,7 +1700,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 58,
@@ -1727,7 +1727,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 162
+      "blockedCertainReversiblePairs": 162
     },
     {
       "graph": 59,
@@ -1753,7 +1753,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 60,
@@ -1781,7 +1781,7 @@
       "supports": 127,
       "pairs": 2032,
       "candidates": 2032,
-      "strictInformationBlock": 267
+      "blockedCertainReversiblePairs": 267
     },
     {
       "graph": 61,
@@ -1807,7 +1807,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     },
     {
       "graph": 62,
@@ -1834,7 +1834,7 @@
       "supports": 63,
       "pairs": 1008,
       "candidates": 1008,
-      "strictInformationBlock": 162
+      "blockedCertainReversiblePairs": 162
     },
     {
       "graph": 63,
@@ -1860,7 +1860,7 @@
       "supports": 31,
       "pairs": 496,
       "candidates": 496,
-      "strictInformationBlock": 129
+      "blockedCertainReversiblePairs": 129
     }
   ],
   "examples": [
