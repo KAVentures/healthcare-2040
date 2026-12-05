@@ -102,7 +102,7 @@ function reference(p,cap,fee,common){
  }optimum=Math.max(optimum,worst);
  }return {optimum,visits};
 }
-const tally={contexts:0,optimizations:0,replayEvents:0,ordering:0,referenceCases:0,referenceCandidates:0,singleGain:0,redundantGain:0,adaptiveGain:0,commonFaultLoss:0,adaptiveBeatsRedundant:0,idealGap:0,maxAdaptiveGain:0,maxCommonFaultLoss:0};
+const tally={contexts:0,optimizations:0,replayEvents:0,ordering:0,referenceCases:0,referenceCandidates:0,singleGain:0,redundantGain:0,adaptiveGain:0,commonFaultLoss:0,adaptiveBeatsRedundant:0,idealGap:0,maxAdaptiveGain:0,maxCommonFaultLoss:0,expandedBlindEqual:0};
 const strata={},examples=[];
 for(let seed=0;seed<128;seed++)for(let layout=0;layout<2;layout++)for(let limit=0;limit<2;limit++)for(let deadline=0;deadline<2;deadline++){
  const p=make(seed,layout,limit,deadline);
@@ -112,6 +112,7 @@ for(let seed=0;seed<128;seed++)for(let layout=0;layout<2;layout++)for(let limit=
  const [b,s,r,a,c,o]=v;
  // Redundant and single are not nested; adaptive can reproduce both. Common-fault support expands adaptive.
  assert(b<=s&&b<=r&&s<=a&&r<=a&&c<=a&&b<=c&&a<=o,"inclusion");tally.ordering+=7;
+ assert(c===b,"all-zero indistinguishability");tally.expandedBlindEqual++;tally.ordering++;
  tally.contexts++;tally.optimizations+=6;tally.singleGain+=Number(s>b);tally.redundantGain+=Number(r>b);tally.adaptiveGain+=Number(a>b);tally.commonFaultLoss+=Number(c<a);tally.adaptiveBeatsRedundant+=Number(a>r);tally.idealGap+=Number(o>a);tally.maxAdaptiveGain=Math.max(tally.maxAdaptiveGain,a-b);tally.maxCommonFaultLoss=Math.max(tally.maxCommonFaultLoss,a-c);
  if(seed===0&&cap===6){for(const [common,i] of [[false,3],[true,4]]){const z=reference(p,cap,fee,common);assert(z.optimum===v[i],"direct reference");tally.referenceCases++;tally.referenceCandidates+=z.visits;}}
  const k=[layout,limit,deadline,cap,fee].join(":");const srow=strata[k]??={contexts:0,adaptiveGain:0,commonFaultLoss:0,idealGap:0};srow.contexts++;srow.adaptiveGain+=Number(a>b);srow.commonFaultLoss+=Number(c<a);srow.idealGap+=Number(o>a);
