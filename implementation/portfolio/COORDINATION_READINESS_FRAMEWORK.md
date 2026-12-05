@@ -25,7 +25,7 @@ This framework consolidates the project's recent finite research into a single s
 | A9 — Receiving effect | Can concurrent attempts or late messages create inappropriate new effects? | Actual effect boundary, stable semantic identity, current authority, retry and retention semantics | [Concurrent reconciliation](../../research/simulations/concurrent-reconciliation/README.md) |
 | A10 — Partial recovery | Which effects actually occurred and which recovery actions are available? | Dependency meanings, partial execution, irreversibility, current receiving evidence and escalation | [Partial workflow recovery](../../research/simulations/partial-workflow-recovery/README.md) |
 | A11 — Future arrivals | Can recovery be invalidated by a later effect? | In-flight requests, receiver withdrawal enforcement, supported possible arrival set, recovery interruption | [Interrupted compensation](../../research/simulations/interrupted-compensation/README.md) |
-| A12 — Migration | Can existing work remain valid when rules or authority change? | Versioned contracts, reauthorization semantics, locked obligations, permitted transitions and actual activation evidence | [Versioned recovery](../../research/simulations/versioned-recovery/README.md) |
+| A12 — Migration | Can existing work remain valid when rules or authority change? | Versioned contracts, reauthorization semantics, locked obligations, permitted transitions, intermediate continuity and resource constraints, and actual activation evidence | [Versioned recovery](../../research/simulations/versioned-recovery/README.md), [executable migration](../../research/simulations/executable-migration/README.md) |
 
 Use a gate outcome of demonstrated within scope, not demonstrated, or not applicable with rationale. A missing evidence record is not a pass. A pass at one gate does not imply a pass at a later gate. Record exact version, setting, relevant time window, reviewer, evidence and unresolved owner. Do not aggregate all gates into a single compensatory score that hides a hard clinical or technical constraint.
 
@@ -99,6 +99,22 @@ For each candidate pathway, require a locally reviewed dossier containing:
 
 Track unsupported capabilities explicitly. In particular, do not claim perfect current-state observations, atomic external effects, permanently valid authorization, independence of repeated messages, or a reversible clinical operation without appropriate evidence. Each local gate can require clinical, technical, security, privacy, legal, workforce, statistical, procurement or ethics expertise. A mathematical proof under a toy model is not independent clinical appraisal.
 
+## G. Validate the entire migration path, not only the endpoint
+
+Gate A12 now requires three separate assessments: whether the new contract has a valid candidate endpoint, whether an activation state meets both the current and new contracts, and whether that joint state is reachable through permitted intermediate states from the actual current state. The distinction between feasible states and reachable configurations follows the general mathematical reconfiguration framework.[^hc-e645] The project's [cardinality theorem](../../research/simulations/executable-migration/METHOD.md) and [heterogeneous-resource model](../../research/simulations/executable-migration/RESOURCE_MODEL.md) illustrate mechanisms; they do not establish clinical readiness.
+
+| Assessment | Local evidence required | If not demonstrated |
+|---|---|---|
+| New endpoint | Actual new-rule semantics, authority and feasible state | Revise candidate design |
+| Joint activation | Current and new rules, actual constraints and independently verified compatible state | No claim of compatible activation |
+| Intermediate reachability | Permitted operation sequence, actual receiving capability, qualified time-indexed resources and continuing service obligations | Retain unresolved status; investigate staged preparation or alternatives |
+| Composite transition | Actual indivisibility, temporary resource requirements, partial failure and recovery behavior | Do not assume a modeled multi-bit move is executable |
+| Outcome | Independently verified actual care and unresolved needs | No clinical completion or benefit claim |
+
+For the worked migration example above, a candidate state may satisfy the new contract while violating the old contract. Even if both contracts permit an endpoint, changing one operation at a time may violate a required service floor or available capacity. A proposed simultaneous change must be independently justified at the actual receiving boundary; no mathematical path proves that several remote operations commit atomically. No toy coverage unit or arity is an actual staffing requirement or clinical threshold.
+
+For future evaluations use the [fifteen proposed acceptance cases](../../research/simulations/executable-migration/CONTRACT.md) and [prospective protocol](../../research/simulations/executable-migration/PROTOCOL.md). Include conventional alternatives, actual intermediate effects and protection of necessary care. Preserve accountable unresolved obligations if a transition cannot be verified.
+
 ## References
 
 [^hc-e633]: Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. J Gen Intern Med. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5. [Canonical E633](../../evidence/SOURCES.md#e633). Previously source-checked historical context.
@@ -106,5 +122,7 @@ Track unsupported capabilities explicitly. In particular, do not claim perfect c
 [^hc-e638]: Fielding R, Nottingham M, Reschke J, eds. HTTP Semantics. RFC 9110, STD 97. IETF; 2022. https://doi.org/10.17487/RFC9110. [Section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2); [canonical E638](../../evidence/SOURCES.md#e638). HTTP semantics only.
 [^hc-e639]: Featonby M. Making retries safe with idempotent APIs. Amazon Builders' Library. https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/. [Canonical E639](../../evidence/SOURCES.md#e639). Previously source-checked vendor engineering experience.
 [^hc-e644]: Microsoft. Compensating Transaction pattern. Azure Architecture Center. Microsoft Learn. https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction. [Canonical E644](../../evidence/SOURCES.md#e644). Previously source-checked vendor technical guidance.
+
+[^hc-e645]: Nishimura N. Introduction to Reconfiguration. Algorithms. 2018;11(4):52. https://doi.org/10.3390/a11040052. [Canonical E645](../../evidence/SOURCES.md#e645). Publisher Sections 1–2 and bibliographic record checked 2026-12-05; mathematical context only.
 
 Source retrieval and appraisal limits remain as documented in the canonical register. No new independent appraisal or clinical-effect evidence is claimed.
