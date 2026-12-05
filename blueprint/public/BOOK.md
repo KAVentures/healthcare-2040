@@ -618,6 +618,19 @@ Services need the right people and preparation in the right order, not only a bu
 
 A planned improvement should have a practical response to unexpected staffing or technical problems. Services should be able to postpone discretionary changes without compromising necessary care, human assistance or communication. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
 
+## A message about your care should lead somewhere
+
+Imagine having a test, receiving an explanation and knowing who will help you with the next step. If a referral is delayed or a result is changed, the care team should be able to see what happened, what remains unfinished and who is responsible. This is a goal for healthcare redesign, not a promise that every current service works this way.
+
+Research gives us reasons to look beyond reminders. One US study of people overdue for follow-up after certain abnormal cancer screening results found better follow-up with a package that included active outreach than with usual care (C197). It was a study of conventional services, not a trial of AI or proof that the same approach works everywhere.[^hc-e456] A separate older study measured whether clinicians acknowledged certain test results and asked them about subsequent actions; that was not the same as independently checking that all necessary care occurred (C303).[^hc-e650]
+
+For the future, the service should make it easy to understand which team is responsible, whether a next step is still pending, and how to get help if information conflicts. Access to an online result should be an option, not the only way to receive appropriate information. If a message or electronic record is wrong, the service should have a way to investigate without transferring clinical responsibility to the patient. US diagnostic-excellence guidance similarly emphasizes reliable communication and clear responsibility for follow-up (C304).[^hc-e651] It does not define rights or legal duties in every country.
+
+When evaluating new AI services, ask whether people actually received appropriate care, whether they understood their options, whether the service reached people who did not use a portal, and whether waiting times or access to other necessary care changed. Better software can be valuable, but the goal is better care.
+
+The [proposed service playbook](../../implementation/portfolio/FOLLOWUP_DELIVERY_PLAYBOOK.md) explains how teams might organize and evaluate this approach. It remains a research proposal, not medical advice about any individual's test results.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -815,3 +828,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
 
 [^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).
+
+[^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed abstract rechecked 2026-12-05; historical tool evaluation and clinician survey.
+
+[^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
