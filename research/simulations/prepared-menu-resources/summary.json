@@ -1,0 +1,511 @@
+{
+  "status": "synthetic; executed assertions passed",
+  "tally": {
+    "contexts": 13824,
+    "policies": 41472,
+    "menuCandidates": 588672,
+    "witnessEdges": 345600,
+    "oracleCases": 648,
+    "oracleAssignments": 839808,
+    "orderingChecks": 56448,
+    "countOptimistic": 3049,
+    "sharedImprovesAdditive": 628,
+    "sharedMatchesCount": 10775,
+    "strictPrepPenaltyMax": 14,
+    "moreCapacityHelps": 1961,
+    "moreMenusHelps": 1488,
+    "confusionWorsens": 1197
+  },
+  "strata": {
+    "0:2:1": {
+      "contexts": 384,
+      "countOptimistic": 86,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 11
+    },
+    "1:2:1": {
+      "contexts": 384,
+      "countOptimistic": 86,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 11
+    },
+    "2:2:1": {
+      "contexts": 384,
+      "countOptimistic": 86,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 11
+    },
+    "0:2:2": {
+      "contexts": 384,
+      "countOptimistic": 307,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "1:2:2": {
+      "contexts": 384,
+      "countOptimistic": 230,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "2:2:2": {
+      "contexts": 384,
+      "countOptimistic": 172,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "0:2:4": {
+      "contexts": 384,
+      "countOptimistic": 317,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "1:2:4": {
+      "contexts": 384,
+      "countOptimistic": 251,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "2:2:4": {
+      "contexts": 384,
+      "countOptimistic": 177,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "0:4:1": {
+      "contexts": 384,
+      "countOptimistic": 6,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 6
+    },
+    "1:4:1": {
+      "contexts": 384,
+      "countOptimistic": 6,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 6
+    },
+    "2:4:1": {
+      "contexts": 384,
+      "countOptimistic": 6,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 6
+    },
+    "0:4:2": {
+      "contexts": 384,
+      "countOptimistic": 162,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 13
+    },
+    "1:4:2": {
+      "contexts": 384,
+      "countOptimistic": 106,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 13
+    },
+    "2:4:2": {
+      "contexts": 384,
+      "countOptimistic": 64,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 13
+    },
+    "0:4:4": {
+      "contexts": 384,
+      "countOptimistic": 179,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 14
+    },
+    "1:4:4": {
+      "contexts": 384,
+      "countOptimistic": 132,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 13
+    },
+    "2:4:4": {
+      "contexts": 384,
+      "countOptimistic": 70,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 13
+    },
+    "0:6:1": {
+      "contexts": 384,
+      "countOptimistic": 0,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 0
+    },
+    "1:6:1": {
+      "contexts": 384,
+      "countOptimistic": 0,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 0
+    },
+    "2:6:1": {
+      "contexts": 384,
+      "countOptimistic": 0,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 0
+    },
+    "0:6:2": {
+      "contexts": 384,
+      "countOptimistic": 95,
+      "sharedImprovesAdditive": 68,
+      "maxGap": 10
+    },
+    "1:6:2": {
+      "contexts": 384,
+      "countOptimistic": 57,
+      "sharedImprovesAdditive": 42,
+      "maxGap": 12
+    },
+    "2:6:2": {
+      "contexts": 384,
+      "countOptimistic": 37,
+      "sharedImprovesAdditive": 27,
+      "maxGap": 8
+    },
+    "0:6:4": {
+      "contexts": 384,
+      "countOptimistic": 148,
+      "sharedImprovesAdditive": 77,
+      "maxGap": 13
+    },
+    "1:6:4": {
+      "contexts": 384,
+      "countOptimistic": 85,
+      "sharedImprovesAdditive": 48,
+      "maxGap": 12
+    },
+    "2:6:4": {
+      "contexts": 384,
+      "countOptimistic": 42,
+      "sharedImprovesAdditive": 30,
+      "maxGap": 8
+    },
+    "0:8:1": {
+      "contexts": 384,
+      "countOptimistic": 0,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 0
+    },
+    "1:8:1": {
+      "contexts": 384,
+      "countOptimistic": 0,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 0
+    },
+    "2:8:1": {
+      "contexts": 384,
+      "countOptimistic": 0,
+      "sharedImprovesAdditive": 0,
+      "maxGap": 0
+    },
+    "0:8:2": {
+      "contexts": 384,
+      "countOptimistic": 25,
+      "sharedImprovesAdditive": 68,
+      "maxGap": 4
+    },
+    "1:8:2": {
+      "contexts": 384,
+      "countOptimistic": 9,
+      "sharedImprovesAdditive": 45,
+      "maxGap": 3
+    },
+    "2:8:2": {
+      "contexts": 384,
+      "countOptimistic": 5,
+      "sharedImprovesAdditive": 30,
+      "maxGap": 1
+    },
+    "0:8:4": {
+      "contexts": 384,
+      "countOptimistic": 60,
+      "sharedImprovesAdditive": 104,
+      "maxGap": 10
+    },
+    "1:8:4": {
+      "contexts": 384,
+      "countOptimistic": 34,
+      "sharedImprovesAdditive": 58,
+      "maxGap": 7
+    },
+    "2:8:4": {
+      "contexts": 384,
+      "countOptimistic": 9,
+      "sharedImprovesAdditive": 31,
+      "maxGap": 5
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 1,
+      "noise": 0,
+      "values": [
+        2,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 1,
+      "noise": 1,
+      "values": [
+        2,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 1,
+      "noise": 2,
+      "values": [
+        2,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 2,
+      "noise": 0,
+      "values": [
+        0,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 2,
+      "noise": 1,
+      "values": [
+        2,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 2,
+      "noise": 2,
+      "values": [
+        2,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 4,
+      "noise": 0,
+      "values": [
+        0,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    },
+    {
+      "seed": 0,
+      "severity": 0,
+      "branch": 2,
+      "prep": 2,
+      "cap": 4,
+      "noise": 1,
+      "values": [
+        2,
+        11,
+        11
+      ],
+      "menus": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedPrep": 0
+    }
+  ]
+}

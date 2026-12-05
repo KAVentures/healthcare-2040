@@ -566,3 +566,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Action-dependent hospital measurement: expanded sensitivity grid](research/simulations/action-dependent-measurement/README.md): 36,864 matched configurations using aggregate prefix pressure, completion and imbalance indicators; frozen-policy transfer and conservative union diagnostics. Complements the existing endogenous-observation and measurement-failure studies.
 
 - [Limited hospital investment playbooks](research/simulations/limited-investment-playbooks/README.md): exact menu-constrained recourse, 147,456 cap-specific synthetic decisions and independent enumeration checks.
+
+## Prepared hospital investment menus and shared resources
+
+[Research package](research/simulations/prepared-menu-resources/README.md) · [Exact method](research/simulations/prepared-menu-resources/METHOD.md) · [Executed results](research/simulations/prepared-menu-resources/RESULTS.md) · [Prospective protocol](research/simulations/prepared-menu-resources/PROTOCOL.md) · [Audience briefs](research/simulations/prepared-menu-resources/AUDIENCES.md). 13,824 matched fictional contexts and 41,472 policy evaluations distinguish count-only limits, shared setup costs and duplicated preparation; no actual clinical outcome, staffing or procurement recommendation.
