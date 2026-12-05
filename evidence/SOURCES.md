@@ -3301,3 +3301,8 @@ Publisher HTML Abstract and Cite as record checked 2026-12-05 for robust dynamic
 Nilim A, El Ghaoui L. Robust Control of Markov Decision Processes with Uncertain Transition Matrices. Operations Research. 2005;53(5):780–798. https://doi.org/10.1287/opre.1050.0216 ; https://people.eecs.berkeley.edu/~elghaoui/pubs_rob_mdp.html
 
 Publisher-indexed bibliographic record and author-hosted HTML Abstract and Bibtex checked 2026-12-05 for finite-state robust control and transition uncertainty. Methodological context only; no full-text appraisal, clinical outcome estimates or project parameters.
+
+## E648
+Chatterjee K, Doyen L, Henzinger TA, Raskin JF. Algorithms for Omega-Regular Games with Imperfect Information. Logical Methods in Computer Science. 2007;3(3):4. https://doi.org/10.2168/LMCS-3(3:4)2007 ; https://lmcs.episciences.org/1094
+
+Official journal HTML bibliographic record and abstract, and UC Berkeley technical report abstract (UCB/EECS-2006-89), checked 2026-12-05 for observation-based strategies and fixed-point algorithms over sets of states. Methodological context only. The project uses a finite-horizon deterministic sure-winning game, not a replication of the omega-regular or probabilistic algorithms. Full text and independent appraisal pending; no clinical effect or model parameter implied.
