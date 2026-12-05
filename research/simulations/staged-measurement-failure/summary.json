@@ -1,0 +1,93 @@
+{
+  "stats": {
+    "simulations": 31104,
+    "days": 870912,
+    "pathChecks": 11321856,
+    "candidates": 1165888,
+    "candidateEdges": 16069274,
+    "rejected": 271200,
+    "selectedEdges": 267264,
+    "optimizations": 4032,
+    "designs": 576,
+    "relationChecks": 7488,
+    "bruteChecks": 48,
+    "brutePolicies": 34992,
+    "subsetChecks": 160
+  },
+  "by": {
+    "perfect": {
+      "betterPaid": 196,
+      "equalPaid": 380,
+      "worsePaid": 0,
+      "betterUnpaid": 136,
+      "equalUnpaid": 184,
+      "worseUnpaid": 256,
+      "maxInformation": 4337,
+      "maxOpportunityLoss": 5427
+    },
+    "selective-erasure": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maxInformation": 0,
+      "maxOpportunityLoss": 5427
+    },
+    "selective-error": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maxInformation": 0,
+      "maxOpportunityLoss": 5427
+    },
+    "universal-erasure": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maxInformation": 0,
+      "maxOpportunityLoss": 5427
+    },
+    "universal-error": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maxInformation": 0,
+      "maxOpportunityLoss": 5427
+    }
+  },
+  "example": {
+    "delay": 1,
+    "budget": 7,
+    "tol": 0,
+    "prefix": false,
+    "t": 5,
+    "b": 3,
+    "m": 0,
+    "channel": "perfect",
+    "unpaid": 4971,
+    "paid": 4971,
+    "measured": 634,
+    "info": 4337,
+    "policy": [
+      634,
+      9338,
+      7,
+      2,
+      26,
+      26,
+      22,
+      26
+    ]
+  }
+}
