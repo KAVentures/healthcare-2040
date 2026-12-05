@@ -3291,3 +3291,13 @@ Primary HTML Solution, Problems and considerations, and When to use this pattern
 Nishimura N. Introduction to Reconfiguration. Algorithms. 2018;11(4):52. https://doi.org/10.3390/a11040052 ; https://www.mdpi.com/1999-4893/11/4/52
 
 Publisher HTML bibliographic record, abstract, introduction, and Section 2 (feasible configurations, adjacency, reachability and shortest transformation) checked 2026-12-05. Mathematical methodology for distinguishing feasible endpoints from reachable states and single-item changes from simultaneous exchanges. Not a source of model parameters, clinical effect estimates, or deployment evidence. Independent critical appraisal pending.
+
+## E646
+Iyengar GN. Robust Dynamic Programming. Mathematics of Operations Research. 2005;30(2):257–280. https://doi.org/10.1287/moor.1040.0129
+
+Publisher HTML Abstract and Cite as record checked 2026-12-05 for robust dynamic programming and rectangularity assumptions on uncertainty. The project's finite scenario-history and stutter games are deterministic constructions, not replications of this stochastic model. No full-text or independent appraisal, clinical effects or parameters implied.
+
+## E647
+Nilim A, El Ghaoui L. Robust Control of Markov Decision Processes with Uncertain Transition Matrices. Operations Research. 2005;53(5):780–798. https://doi.org/10.1287/opre.1050.0216 ; https://people.eecs.berkeley.edu/~elghaoui/pubs_rob_mdp.html
+
+Publisher-indexed bibliographic record and author-hosted HTML Abstract and Bibtex checked 2026-12-05 for finite-state robust control and transition uncertainty. Methodological context only; no full-text appraisal, clinical outcome estimates or project parameters.
