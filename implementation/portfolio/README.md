@@ -128,3 +128,7 @@ Use [the unreliable-receipts study](../../research/simulations/unreliable-receip
 ## Deliver follow-up as a clinical service
 
 Use the [closed-loop follow-up delivery playbook](FOLLOWUP_DELIVERY_PLAYBOOK.md) to move from verification research to actual service design: a complete original obligation roster, clinical ownership, accessible patient communication, receiving capacity, independently assessed outcomes, and an optimized conventional comparator before assessing incremental AI value. Preserve ordinary care, patient choice and conventional escalation.
+
+## Finance the completed follow-up pathway
+
+Use the [capacity and financing dossier](FOLLOWUP_CAPACITY_FINANCING.md) with the [follow-up delivery playbook](FOLLOWUP_DELIVERY_PLAYBOOK.md). Measure actual cash expenditure, resource use, protected ordinary work, receiving capacity, patient outcomes and staff burden separately. The [synthetic planning study](../../research/simulations/followup-capacity-financing/README.md) illustrates possible constraints, not a local staffing or budget recommendation.
