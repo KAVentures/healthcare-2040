@@ -1,0 +1,9 @@
+# Reproduction and data dictionary
+
+Run `node model.mjs` with ES module and BigInt support to reproduce summary.json. Run `node model.mjs --csv` to additionally generate the complete fault-matrix.csv, intentionally not committed as bulk repeated outputs. No external dependencies or network. The authoring runtime executed the same calculation functions, not the Node filesystem wrapper.
+
+The grid crosses 64 deterministic seeds, two mixtures, two coverage regimes, two requested shared caps, and four successive expansion increments (0,1,3,12). Each design has two to four groups, population sizes up to six, and nonnegative integer weights. Each successor is checked against an independent raw enumeration. Every successor then undergoes twenty publication/recovery scenarios. No random clinical sampling or actual storage failure occurred. The epoch/head operations are simulated in one process.
+
+CSV fields: seed, groups, mixture, coverage, requested_cap, expansion_increment, oracle_max, fault, expected, recovered, publish_accepted, old_revision, new_revision, recovered_revision, recovered_lower, recovered_upper. Missing recovery fields indicate unavailable. The row key is the full combination of design, expansion increment and fault. Repeated recovery rows are correlated synthetic scenarios, not patients or observed failures.
+
+Evidence search record, 5 December 2026: searched official SQLite atomic commit and isolation documentation. Retrieved indexed official primary documentation for E616 and E617, including atomicity under stated crash assumptions and snapshot visibility of committed transactions. Used as conceptual storage-method context, not verification of the simulated store or a real database adapter. E615 reused from the prior branch-and-bound study. No clinical empirical search or systematic review. Independent appraisal pending.

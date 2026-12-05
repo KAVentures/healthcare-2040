@@ -540,6 +540,10 @@ When services evaluate different patient groups, they should explain what record
 
 A healthcare service should explain when its evaluation is incomplete or uncertain. A calculation that did not finish is not a guarantee of safe care; people should retain accessible routes for human follow-up and correction. See [the synthetic budget-limited audit study](../../research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Verifiable audit recovery and interruption handling
+
+Services should be transparent when an evaluation is unfinished or cannot be verified. A reliable computer record alone does not prove that care was delivered; human follow-up and correction routes should remain available. See [the synthetic replayable checkpoint study](../../research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md), which does not establish real storage durability, clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

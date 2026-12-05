@@ -540,3 +540,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Multistratum robust audit projections](research/evidence-pilots/deimplementation/multistratum-robust-projection/README.md): exact max-product dynamic programming, shared uncertainty caps, weighted and protected-group assurance, and all-prefix protection.
 
 - [Budget-limited conservative audit projections](research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md): certified rounded objectives, interruptible branch-and-bound, computational uncertainty and fail-closed decisions.
+
+- [Replayable audit checkpoint proofs](research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md): independently checked proof cuts, simulated atomic publication, stale-writer fencing and fail-closed recovery.

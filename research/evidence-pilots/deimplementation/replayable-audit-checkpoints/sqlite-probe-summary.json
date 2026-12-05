@@ -1,0 +1,10 @@
+{
+  "sqlite_version": "3.46.1",
+  "python_version": "3.13.5",
+  "repeats_per_journal": 3,
+  "crash_checks": 24,
+  "stale_checks": 6,
+  "duplicate_checks": 6,
+  "reader_checks": 3,
+  "integrity_checks": 24
+}

@@ -3141,3 +3141,13 @@ Primary arXiv HTML abstract and introduction inspected 2026-12-04. Methodologica
 Lawler EL, Wood DE. Branch-and-Bound Methods: A Survey. Operations Research. 1966;14(4):699–719. https://doi.org/10.1287/opre.14.4.699
 
 Primary INFORMS bibliographic record and abstract opened 2026-12-04; methodological context for branch-and-bound optimization and computation/storage trade-offs, not a clinical effect study or proof of the project implementation. Full independent appraisal pending.
+
+## E616
+SQLite. Atomic Commit In SQLite. https://www.sqlite.org/atomiccommit.html
+
+Official indexed documentation retrieved 2026-12-05 for transaction atomicity and crash assumptions. Methodological storage context only; no verification of the project model, deployed storage adapter or clinical effects.
+
+## E617
+SQLite. Isolation In SQLite. https://www.sqlite.org/isolation.html
+
+Official indexed documentation retrieved 2026-12-05 for isolation and committed snapshot visibility. Methodological context only; no project implementation or clinical validation. Independent appraisal pending.

@@ -734,6 +734,10 @@ Require independently justified shared reference uncertainty, separate group and
 
 Require independently verified conservative bounds for interrupted audit computations, separate computational uncertainty from clinical and reference uncertainty, and fund ordinary-care protection. An incomplete favorable calculation must not substitute for subgroup assurance or clinical outcome evaluation. See [the synthetic budget-limited audit study](../../research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Verifiable audit recovery and interruption handling
+
+Require independently checked conservative computational proofs and tested transactional recovery for interrupted audits. Uncommitted or stale results must not become assurance claims; clinical outcomes, group evidence and ordinary-care protection remain separate requirements. See [the synthetic replayable checkpoint study](../../research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md), which does not establish real storage durability, clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

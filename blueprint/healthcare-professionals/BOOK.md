@@ -591,6 +591,10 @@ An audit of several groups should preserve uncertainty about reference labels an
 
 An audit may be computationally inconclusive even when some candidate results appear reassuring. Use a proven conservative upper bound, maintain unresolved evidence and continue necessary clinical follow-up independently of statistical or computational status. See [the synthetic budget-limited audit study](../../research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md), which does not establish clinical benefit or deployment readiness.
 
+### Verifiable audit recovery and interruption handling
+
+After an interrupted evaluation, use only a verified committed result bound to the correct observation and reference version. Keep clinical follow-up and escalation independent of computation and recovery status. See [the synthetic replayable checkpoint study](../../research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md), which does not establish real storage durability, clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
