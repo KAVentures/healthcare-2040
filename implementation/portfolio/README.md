@@ -72,3 +72,7 @@ For an expanded threshold and loss-weight sensitivity exercise, see [action-depe
 ## Prepare a limited set of feasible playbooks
 
 Compare full measurement-guided flexibility with a small number of preplanned operational alternatives. Account for real readiness costs and shared commitments, and check every possible observation against clinical and operational requirements. See [the synthetic limited-menu study](../../research/simulations/limited-investment-playbooks/README.md). Never defer urgent care for optimization.
+
+## Conditional verification rather than mandatory measurement
+
+For nonurgent investments, compare acting now, deferring without acquiring information, and requesting a secondary observation with an explicit contingent fee and delay. Evaluate common-cause failures and confidently wrong familiar labels. Preserve each feasible path budget, ordinary-care protection, and authority to revise terminal decisions and acquisition choices separately. See [the synthetic adaptive verification laboratory](../../research/simulations/adaptive-verification/README.md) and [prospective protocol](../../research/simulations/adaptive-verification/PROTOCOL.md). Do not defer urgent safety remediation for the study.
