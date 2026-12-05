@@ -3266,3 +3266,13 @@ Primary engineering article sections Reducing client complexity with idempotent 
 Herlihy M, Wing JM. Linearizability: A Correctness Condition for Concurrent Objects. ACM Transactions on Programming Languages and Systems. 1990;12(3):463–492. https://doi.org/10.1145/78969.78972 ; https://dblp.org/rec/journals/toplas/HerlihyW90.html
 
 DBLP bibliographic record and indexed author-hosted article abstract consulted 2026-12-05; direct ACM publisher page unavailable. General concurrency correctness context only, no full-paper proof appraisal or claim that this project implements or verifies general linearizability. No clinical safety or outcome evidence.
+
+## E641
+Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening
+
+Official Cochrane HTML structured abstract, search methods, results and citation accessed 2026-12-05; search through March 2022. Outcome-specific certainty judgments are review authors' assessments, not independently reassessed by Healthcare 2040. Distinguish decision quality from actual treatment benefit and costs. Full individual trials and pooled analysis not independently appraised.
+
+## E642
+Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/
+
+Primary PMC HTML summary, methods/results and limitations, and PubMed bibliographic record and conflict disclosure accessed 2026-12-05. Single-center open-label RCT; intervention combines education, preference elicitation and predictions; control education alone. Postrandomization exclusions, multiple comparisons without adjustment, nonblinded clinicians, and no peer-reviewed original model-development/validation publication noted by authors. Funding AHRQ; developer affiliations and institutional royalty agreement disclosed. Not a generative-AI intervention or independent clinical validation.

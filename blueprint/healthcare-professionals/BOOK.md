@@ -129,6 +129,20 @@ The result-review system should distinguish released, accessed, clinically asses
 
 The [proposed evaluation protocol](../../research/evidence-reviews/2026-result-access-and-responsibility.md) includes sample workflow and escalation tests. It is not a clinical guideline or authorization to deploy an unvalidated tool.
 
+### Use decision support to clarify choices, not to choose for patients
+
+An AI-native service should help patients make difficult choices without substituting a machine's preferences for theirs. Conventional decision aids have an evidence base: a Cochrane review published in 2024 found better knowledge and probably better alignment of decisions with informed patient values (C297). The effect is not the same as improved disease outcomes. [^hc-e641]
+
+In a 2025 knee osteoarthritis trial, the AI-enabled group received education, preference assessment and individualized outcome predictions. Its mean decision-quality score exceeded that of the education-only group (C299); appointment duration and knee replacement rates were reported as similar. The trial was open-label and single-center, and the incremental contribution of prediction cannot be separated from preferences and education. [^hc-e642]
+
+A practical proposed workflow is to establish which decision is actually open, confirm clinical eligibility and urgency, give comparable descriptions of reasonable options, explain the uncertainty in personalized estimates, invite the patient to identify what matters, and document a mutually understood plan. If the person prefers to delegate aspects of the decision or needs more time, record that without treating the absence of a click as agreement. Use a qualified interpreter where needed. A decision-support system must never infer consent from continued conversation.
+
+Where risk estimates come from a model, verify its population, endpoint, time horizon and missing inputs before presenting a personalized number. A predicted outcome under an observed treatment is not automatically an estimate of the causal benefit of choosing that treatment over another. If reliable individualized comparisons are unavailable, explain this and present the best applicable evidence without false precision.
+
+Evaluate the real clinical encounter, including corrections, time, values congruence, downstream care and the experience of people who decline the digital tool. The conventional aid is a serious comparator, not an inferior placebo. Previsit and in-visit use have different observed time estimates in the Cochrane review (C298); neither proves local savings. [^hc-e641]
+
+The [implementation companion](../../research/evidence-reviews/2026-informed-choice-and-ai-decision-support.md) proposes practical tests for safe personalization.
+
 ## 6. Your specialty may change differently from another
 
 The project proposes task-specific plans for twelve clinical disciplines. A radiologist, surgeon, psychiatrist and community nurse work with different types of information, physical demands and clinical responsibilities. The same model capability can therefore produce different benefits and risks.
@@ -904,3 +918,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e636]: Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/ [Source record E636](../../evidence/SOURCES.md#e636).
 
 [^hc-e637]: Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/ [Source record E637](../../evidence/SOURCES.md#e637).
+
+[^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
+
+[^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).
