@@ -1,0 +1,3136 @@
+{
+  "status": "fictional finite mechanism; runtime assertions executed",
+  "tally": {
+    "fixtures": 128,
+    "contexts": 9216,
+    "policyProfiles": 13024,
+    "optimizations": 36864,
+    "witnessReplays": 36864,
+    "witnessEvents": 2630016,
+    "oracleCases": 96,
+    "oracleAssignments": 69984,
+    "inequalities": 36864,
+    "pairwiseOptimistic": 470,
+    "pairwiseTransferFails": 496,
+    "protectedPenalty": 700,
+    "networkTransferFails": 712,
+    "balancedImprovesIndividual": 540,
+    "balancedCostsTotal": 528,
+    "maxPairwiseGap": 22,
+    "maxReserveGap": 12,
+    "maxIndividualGain": 2,
+    "adjacentChecks": 132096
+  },
+  "strata": {
+    "0:0:3:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:3:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:3:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:3:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "0:0:3:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:3:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "0:0:3:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:3:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:3:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:3:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "0:0:3:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:3:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "0:0:3:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:3:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:3:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:3:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "0:0:3:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:0:3:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 31,
+      "balancedGain": 0
+    },
+    "0:0:4:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:4:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:4:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:4:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:4:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:4:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:4:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:4:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:4:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:4:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:4:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:4:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:4:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:4:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:4:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:4:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:0:4:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:0:4:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:0:5:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:5:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:5:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:5:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:5:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:5:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:5:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:5:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:5:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:0:5:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 2,
+      "balancedGain": 4
+    },
+    "0:0:5:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:0:5:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 2,
+      "balancedGain": 4
+    },
+    "0:0:5:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:5:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:5:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:0:5:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 2,
+      "balancedGain": 4
+    },
+    "0:0:5:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:0:5:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 1,
+      "balancedGain": 7
+    },
+    "0:0:6:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:6:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:6:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 11,
+      "transferFailure": 12,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:6:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 11,
+      "transferFailure": 12,
+      "reserveGap": 6,
+      "balancedGain": 1
+    },
+    "0:0:6:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 11,
+      "transferFailure": 12,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:0:6:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 11,
+      "transferFailure": 12,
+      "reserveGap": 6,
+      "balancedGain": 1
+    },
+    "0:0:6:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:6:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:6:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 14,
+      "transferFailure": 17,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:0:6:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 14,
+      "transferFailure": 17,
+      "reserveGap": 11,
+      "balancedGain": 3
+    },
+    "0:0:6:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 14,
+      "transferFailure": 17,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:0:6:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 14,
+      "transferFailure": 17,
+      "reserveGap": 11,
+      "balancedGain": 3
+    },
+    "0:0:6:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:6:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:0:6:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 23,
+      "transferFailure": 23,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:0:6:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 23,
+      "transferFailure": 23,
+      "reserveGap": 11,
+      "balancedGain": 3
+    },
+    "0:0:6:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 10,
+      "transferFailure": 12,
+      "reserveGap": 0,
+      "balancedGain": 6
+    },
+    "0:0:6:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 10,
+      "transferFailure": 12,
+      "reserveGap": 26,
+      "balancedGain": 7
+    },
+    "0:1:3:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:3:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:3:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:3:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "0:1:3:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:3:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "0:1:3:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:3:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:3:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:3:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "0:1:3:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:3:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "0:1:3:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:3:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:3:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:3:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "0:1:3:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:1:3:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 31,
+      "balancedGain": 0
+    },
+    "0:1:4:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:4:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:4:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:4:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:4:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:4:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:4:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:4:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:4:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:4:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:4:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:4:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:4:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:4:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:4:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:4:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:4:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:1:4:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:1:5:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:5:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:5:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:5:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:5:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:5:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:5:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:5:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:5:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:5:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:5:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:5:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:5:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:5:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:5:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:5:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "0:1:5:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 7
+    },
+    "0:1:5:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 1,
+      "balancedGain": 7
+    },
+    "0:1:6:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:6:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:6:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:6:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 4,
+      "balancedGain": 1
+    },
+    "0:1:6:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "0:1:6:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 4,
+      "balancedGain": 1
+    },
+    "0:1:6:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:6:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:6:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:1:6:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 7,
+      "balancedGain": 4
+    },
+    "0:1:6:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:1:6:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 7,
+      "balancedGain": 4
+    },
+    "0:1:6:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:6:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "0:1:6:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 17,
+      "transferFailure": 17,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "0:1:6:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 17,
+      "transferFailure": 17,
+      "reserveGap": 7,
+      "balancedGain": 4
+    },
+    "0:1:6:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 9,
+      "transferFailure": 9,
+      "reserveGap": 0,
+      "balancedGain": 6
+    },
+    "0:1:6:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 9,
+      "transferFailure": 9,
+      "reserveGap": 25,
+      "balancedGain": 7
+    },
+    "1:0:3:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:3:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:3:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:3:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "1:0:3:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:3:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "1:0:3:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:3:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:3:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:3:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "1:0:3:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:3:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "1:0:3:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:3:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:3:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:3:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "1:0:3:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:0:3:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 24,
+      "balancedGain": 0
+    },
+    "1:0:4:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:4:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:4:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:4:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:4:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:4:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:4:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:4:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:4:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:4:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:4:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:4:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:4:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:4:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:4:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:4:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:4:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:0:4:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:0:5:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:5:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:5:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:5:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:5:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:5:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:5:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:5:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:5:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:5:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:5:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:5:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:5:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:5:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:5:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:5:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:5:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:0:5:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:0:6:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:6:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:6:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 4,
+      "transferFailure": 4,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:6:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 4,
+      "transferFailure": 4,
+      "reserveGap": 4,
+      "balancedGain": 1
+    },
+    "1:0:6:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 4,
+      "transferFailure": 4,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:0:6:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 4,
+      "transferFailure": 4,
+      "reserveGap": 4,
+      "balancedGain": 1
+    },
+    "1:0:6:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:6:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:6:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 7,
+      "transferFailure": 8,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:6:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 7,
+      "transferFailure": 8,
+      "reserveGap": 8,
+      "balancedGain": 4
+    },
+    "1:0:6:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 7,
+      "transferFailure": 8,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:6:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 7,
+      "transferFailure": 8,
+      "reserveGap": 8,
+      "balancedGain": 4
+    },
+    "1:0:6:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:6:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:0:6:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 13,
+      "transferFailure": 13,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:6:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 13,
+      "transferFailure": 13,
+      "reserveGap": 8,
+      "balancedGain": 4
+    },
+    "1:0:6:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 14,
+      "transferFailure": 15,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:0:6:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 14,
+      "transferFailure": 15,
+      "reserveGap": 18,
+      "balancedGain": 5
+    },
+    "1:1:3:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:3:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:3:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:3:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "1:1:3:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:3:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 14,
+      "balancedGain": 0
+    },
+    "1:1:3:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:3:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:3:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:3:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "1:1:3:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:3:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "1:1:3:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:3:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:3:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:3:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 21,
+      "balancedGain": 0
+    },
+    "1:1:3:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:1:3:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 24,
+      "balancedGain": 0
+    },
+    "1:1:4:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:4:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:4:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:4:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:4:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:4:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:4:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:4:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:4:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:4:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:4:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:4:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:4:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:4:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:4:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:4:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:4:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:1:4:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:1:5:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:5:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:5:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:5:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:5:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:5:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:5:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:5:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:5:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:5:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:5:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:5:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:5:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:5:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:5:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:5:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 4
+    },
+    "1:1:5:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:1:5:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 0,
+      "transferFailure": 0,
+      "reserveGap": 0,
+      "balancedGain": 5
+    },
+    "1:1:6:3:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:6:3:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 2,
+      "transferFailure": 2,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:6:3:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:6:3:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 4,
+      "balancedGain": 1
+    },
+    "1:1:6:3:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 1
+    },
+    "1:1:6:3:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 4,
+      "balancedGain": 1
+    },
+    "1:1:6:6:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:6:6:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:6:6:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "1:1:6:6:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 7,
+      "balancedGain": 4
+    },
+    "1:1:6:6:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "1:1:6:6:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 1,
+      "transferFailure": 1,
+      "reserveGap": 7,
+      "balancedGain": 4
+    },
+    "1:1:6:9:1:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:6:9:1:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 0
+    },
+    "1:1:6:9:2:0": {
+      "contexts": 32,
+      "pairwiseGap": 11,
+      "transferFailure": 11,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "1:1:6:9:2:1": {
+      "contexts": 32,
+      "pairwiseGap": 11,
+      "transferFailure": 11,
+      "reserveGap": 7,
+      "balancedGain": 4
+    },
+    "1:1:6:9:3:0": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 0,
+      "balancedGain": 3
+    },
+    "1:1:6:9:3:1": {
+      "contexts": 32,
+      "pairwiseGap": 5,
+      "transferFailure": 5,
+      "reserveGap": 14,
+      "balancedGain": 5
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "noise": 0,
+      "support": 0,
+      "cap": 6,
+      "prep": 9,
+      "menu": 2,
+      "reserve": 0,
+      "values": [
+        {
+          "regret": 16,
+          "individual": 9,
+          "actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            9,
+            8
+          ]
+        },
+        {
+          "regret": 21,
+          "individual": 11,
+          "actions": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        },
+        {
+          "regret": 21,
+          "individual": 11,
+          "actions": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        },
+        {
+          "regret": 21,
+          "individual": 11,
+          "actions": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "noise": 0,
+      "support": 0,
+      "cap": 6,
+      "prep": 9,
+      "menu": 2,
+      "reserve": 1,
+      "values": [
+        {
+          "regret": 16,
+          "individual": 9,
+          "actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            9,
+            8
+          ]
+        },
+        {
+          "regret": 21,
+          "individual": 11,
+          "actions": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "noise": 0,
+      "support": 1,
+      "cap": 6,
+      "prep": 9,
+      "menu": 2,
+      "reserve": 0,
+      "values": [
+        {
+          "regret": 16,
+          "individual": 9,
+          "actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            9,
+            8
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "noise": 0,
+      "support": 1,
+      "cap": 6,
+      "prep": 9,
+      "menu": 2,
+      "reserve": 1,
+      "values": [
+        {
+          "regret": 16,
+          "individual": 9,
+          "actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            9,
+            8
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 27,
+          "individual": 11,
+          "actions": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "noise": 1,
+      "support": 0,
+      "cap": 6,
+      "prep": 9,
+      "menu": 3,
+      "reserve": 0,
+      "values": [
+        {
+          "regret": 29,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            7
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "noise": 1,
+      "support": 0,
+      "cap": 6,
+      "prep": 9,
+      "menu": 3,
+      "reserve": 1,
+      "values": [
+        {
+          "regret": 29,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            7
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "noise": 1,
+      "support": 0,
+      "cap": 6,
+      "prep": 9,
+      "menu": 3,
+      "reserve": 0,
+      "values": [
+        {
+          "regret": 21,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            2,
+            2,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            8,
+            8
+          ]
+        },
+        {
+          "regret": 26,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        },
+        {
+          "regret": 26,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        },
+        {
+          "regret": 26,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "noise": 1,
+      "support": 0,
+      "cap": 6,
+      "prep": 9,
+      "menu": 3,
+      "reserve": 1,
+      "values": [
+        {
+          "regret": 21,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            2,
+            2,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            8,
+            8
+          ]
+        },
+        {
+          "regret": 26,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            6,
+            6
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        },
+        {
+          "regret": 30,
+          "individual": 12,
+          "actions": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            3,
+            3
+          ],
+          "full": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "noise": 0,
+      "support": 0,
+      "cap": 6,
+      "prep": 3,
+      "menu": 2,
+      "reserve": 0,
+      "values": [
+        {
+          "regret": 28,
+          "individual": 12,
+          "actions": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            7,
+            7
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "noise": 0,
+      "support": 0,
+      "cap": 6,
+      "prep": 3,
+      "menu": 2,
+      "reserve": 1,
+      "values": [
+        {
+          "regret": 28,
+          "individual": 12,
+          "actions": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            7,
+            7
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "noise": 0,
+      "support": 0,
+      "cap": 6,
+      "prep": 3,
+      "menu": 3,
+      "reserve": 0,
+      "values": [
+        {
+          "regret": 28,
+          "individual": 12,
+          "actions": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            7,
+            7
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "noise": 0,
+      "support": 0,
+      "cap": 6,
+      "prep": 3,
+      "menu": 3,
+      "reserve": 1,
+      "values": [
+        {
+          "regret": 28,
+          "individual": 12,
+          "actions": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pair": [
+            6,
+            6
+          ],
+          "full": [
+            7,
+            7
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        },
+        {
+          "regret": 33,
+          "individual": 12,
+          "actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -574,3 +574,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Shared readiness budgets for contingent hospital investment](research/simulations/shared-readiness-budgets/README.md): common capability preparation costs, exact coupled menu optimization, and branch-only relaxation diagnostics. Complements the parallel prepared-menu resource study.
 
 - [Concurrent prepared menus and ordinary-service protection](research/simulations/concurrent-prepared-menus/README.md): 4,608 matched fictional contexts and 13,824 exact policy optimizations comparing isolated resource accounting, simultaneous shared capacity and protected ordinary-care reserves. No actual clinical or staffing conclusions.
+
+- [Whole-network capacity hyperedges and protected-service recourse](research/simulations/network-capacity-hyperedges/README.md): 9,216 matched fictional contexts and 36,864 exact policy optimizations compare pairwise and full simultaneous capacity, protected ordinary service, and worst-site objectives. Includes complete generated context data; no clinical deployment or staffing recommendation.
