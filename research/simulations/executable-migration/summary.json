@@ -13,7 +13,6 @@
     "jointNoSingle": 57321,
     "swapRescues": 57321,
     "swapStillBlocked": 0,
-    "monotoneNoMixed": 0,
     "unboundedTheoremChecks": 422656,
     "zeroFloorChecks": 971264,
     "orderingChecks": 6339840,
