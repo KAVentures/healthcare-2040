@@ -1,0 +1,8 @@
+{
+  "scheduleChecks": 4608,
+  "calendarFeasible": 1989,
+  "aggregateFeasible": 3504,
+  "falseAggregate": 1515,
+  "referenceChecks": 2304,
+  "referenceWork": 32883
+}
