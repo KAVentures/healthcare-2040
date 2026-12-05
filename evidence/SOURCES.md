@@ -3216,3 +3216,8 @@ Official final publication HTML bibliographic record and abstract consulted 2026
 Hanasusanto GA, Kuhn D, Wiesemann W. K-Adaptability in Two-Stage Robust Binary Programming. Operations Research. 2015;63(4):877–891. https://doi.org/10.1287/opre.2015.1392
 
 Publisher indexed abstract and bibliographic record consulted 2026-12-05 for finite preselected recourse alternatives. The project uses a discrete partial-observation label partition; no replication, clinical effect or full-text appraisal claimed.
+
+## E631
+Aissi H, Bazgan C, Vanderpooten D. Min–max and min–max regret versions of combinatorial optimization problems: A survey. European Journal of Operational Research. 2009;197(2):427–438. https://doi.org/10.1016/j.ejor.2008.09.012
+
+Publisher indexed abstract and bibliographic record checked 2026-12-05 for discrete-scenario minimax regret and combinatorial optimization context. Methodological orientation only; no full-text or independent appraisal, clinical outcome, parameter estimate, or novelty claim.
