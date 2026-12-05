@@ -3326,3 +3326,13 @@ Official HTML sections Patient, Family, and Caregiver Engagement; Actions B (sys
 Sullivan SD, Mauskopf JA, Augustovski F, et al. Budget impact analysis-principles of good practice: report of the ISPOR 2012 Budget Impact Analysis Good Practice II Task Force. Value Health. 2014;17(1):5–14. https://doi.org/10.1016/j.jval.2013.08.2291 ; https://pubmed.ncbi.nlm.nih.gov/24438712/
 
 PubMed bibliographic record and Abstract (Results and Conclusions) checked 2026-12-05 for eligible population, current and anticipated intervention mix, local budget-holder inputs, uptake, alternative scenarios and verification. Methodological guidance, not a local reimbursement requirement, AI effect estimate, or independent appraisal. Full report appraisal pending.
+
+## E653
+Monasterio G, Fernández-López MJ, Valero E, Martin U, Ayala-García A. Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies. J Med Internet Res. 2026;28:e81841. https://doi.org/10.2196/81841 ; https://www.jmir.org/2026/1/e81841
+
+Publisher HTML bibliographic record, Abstract, Methods, Results (Figure 4 context and Table 1), Discussion and Conclusions checked 2026-12-05. Eighteen heterogeneous observational studies; narrative synthesis of differential use/access, not a pooled causal effect or measured clinical outcomes. Authors note heterogeneity and limits of causal inference; portal-specific findings vary across determinants. No independent appraisal.
+
+## E654
+Language Barriers and Access to Hospital Patient Portals in the US. JAMA Netw Open. 2025;8(10):e2537864. https://doi.org/10.1001/jamanetworkopen.2025.37864 ; https://pubmed.ncbi.nlm.nih.gov/41100083/
+
+Publisher-indexed results and PubMed indexed Abstract checked 2026-12-05: 511 portal-bearing hospitals among 514 eligible hospitals in a selected 51-county US sample; 24/511 supported the county's most common language other than English or Spanish. Hospital platform language availability, not patient-level portal use, interpreter quality, clinical outcomes or US national prevalence. Direct publisher and PubMed opens failed; full-text and independent appraisal pending.
