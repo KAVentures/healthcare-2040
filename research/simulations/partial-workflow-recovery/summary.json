@@ -1,0 +1,7996 @@
+{
+  "status": "bounded synthetic three-effect workflow; no patient data",
+  "totals": {
+    "systems": 240,
+    "states": 196168,
+    "edges": 550525,
+    "assertions": 947689,
+    "referenceSystems": 12,
+    "referenceVisits": 48074
+  },
+  "full": [
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 14440,
+      "edges": 43241,
+      "assertions": 72147,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 6496,
+        "unacknowledged": 13112,
+        "afterCancel": 5820,
+        "brokenPrerequisite": 10807,
+        "falseClosure": 1380,
+        "fullButOpen": 6338
+      },
+      "terminal": {
+        "total": 2383,
+        "partial": 952,
+        "fullOpen": 1152,
+        "closed": 472,
+        "cancelled": 1911,
+        "noEffect": 23
+      },
+      "witnesses": {
+        "partial": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "unacknowledged": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "afterCancel": {
+          "path": [
+            "step 0 send",
+            "withdraw forward authorization",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 1,
+            "afterCancel": 1,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "brokenPrerequisite": {
+          "path": [
+            "step 0 send",
+            "step 1 send",
+            "step 1 deliver"
+          ],
+          "state": {
+            "actual": 2,
+            "ack": 0,
+            "sent": 3,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 2,
+            "tries": [
+              1,
+              1,
+              0
+            ],
+            "phase": [
+              1,
+              2,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "falseClosure": {
+          "path": [
+            "step 0 send",
+            "step 1 send",
+            "step 2 send",
+            "close aggregate record"
+          ],
+          "state": {
+            "actual": 0,
+            "ack": 0,
+            "sent": 7,
+            "closed": 1,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              1,
+              1,
+              1
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "fullButOpen": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver",
+            "step 1 send",
+            "step 1 deliver",
+            "step 2 send",
+            "step 2 deliver"
+          ],
+          "state": {
+            "actual": 7,
+            "ack": 0,
+            "sent": 7,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              2,
+              2,
+              2
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 206,
+      "edges": 275,
+      "assertions": 708,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 108,
+        "unacknowledged": 98,
+        "afterCancel": 42,
+        "fullButOpen": 80
+      },
+      "terminal": {
+        "total": 79,
+        "partial": 36,
+        "fullOpen": 32,
+        "closed": 8,
+        "cancelled": 71,
+        "noEffect": 3
+      },
+      "witnesses": {
+        "partial": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "unacknowledged": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "afterCancel": {
+          "path": [
+            "step 0 send",
+            "withdraw forward authorization",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 1,
+            "afterCancel": 1,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "fullButOpen": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver",
+            "step 0 receive response",
+            "step 1 send",
+            "step 1 deliver",
+            "step 1 receive response",
+            "step 2 send",
+            "step 2 deliver"
+          ],
+          "state": {
+            "actual": 7,
+            "ack": 3,
+            "sent": 7,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              0,
+              0,
+              2
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 178,
+      "edges": 275,
+      "assertions": 650,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 102,
+        "unacknowledged": 70,
+        "fullButOpen": 56
+      },
+      "terminal": {
+        "total": 51,
+        "partial": 24,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 43,
+        "noEffect": 3
+      },
+      "witnesses": {
+        "partial": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "unacknowledged": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "fullButOpen": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver",
+            "step 0 receive response",
+            "step 1 send",
+            "step 1 deliver",
+            "step 1 receive response",
+            "step 2 send",
+            "step 2 deliver"
+          ],
+          "state": {
+            "actual": 7,
+            "ack": 3,
+            "sent": 7,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              0,
+              0,
+              2
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 885,
+      "edges": 1409,
+      "assertions": 3198,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 450,
+        "unacknowledged": 294,
+        "fullButOpen": 352
+      },
+      "terminal": {
+        "total": 212,
+        "partial": 65,
+        "fullOpen": 80,
+        "closed": 64,
+        "cancelled": 148,
+        "noEffect": 3
+      },
+      "witnesses": {
+        "partial": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "unacknowledged": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "fullButOpen": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver",
+            "step 0 receive response",
+            "step 1 send",
+            "step 1 deliver",
+            "step 1 receive response",
+            "step 2 send",
+            "step 2 deliver"
+          ],
+          "state": {
+            "actual": 7,
+            "ack": 3,
+            "sent": 7,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              0,
+              0,
+              2
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 3439,
+      "edges": 13289,
+      "assertions": 20187,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1834,
+        "unacknowledged": 2515,
+        "falseClosure": 690,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 275,
+        "partial": 124,
+        "fullOpen": 64,
+        "closed": 120,
+        "cancelled": 155,
+        "noEffect": 23
+      },
+      "witnesses": {
+        "partial": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "unacknowledged": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver"
+          ],
+          "state": {
+            "actual": 1,
+            "ack": 0,
+            "sent": 1,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              0,
+              0
+            ],
+            "phase": [
+              2,
+              0,
+              0
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "falseClosure": {
+          "path": [
+            "step 0 send",
+            "step 1 send",
+            "step 2 send",
+            "close aggregate record"
+          ],
+          "state": {
+            "actual": 0,
+            "ack": 0,
+            "sent": 7,
+            "closed": 1,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              1,
+              1,
+              1
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "fullButOpen": {
+          "path": [
+            "step 0 send",
+            "step 0 deliver",
+            "step 1 send",
+            "step 1 deliver",
+            "step 2 send",
+            "step 2 deliver"
+          ],
+          "state": {
+            "actual": 7,
+            "ack": 0,
+            "sent": 7,
+            "closed": 0,
+            "cancel": 0,
+            "afterCancel": 0,
+            "broken": 0,
+            "tries": [
+              1,
+              1,
+              1
+            ],
+            "phase": [
+              2,
+              2,
+              2
+            ],
+            "reads": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "reference": null
+    }
+  ],
+  "systems": [
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 135,
+      "edges": 306,
+      "assertions": 599,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 66,
+        "unacknowledged": 101,
+        "brokenPrerequisite": 94,
+        "falseClosure": 27,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 4758,
+        "states": 135
+      }
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 233,
+      "edges": 584,
+      "assertions": 1072,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 146,
+        "unacknowledged": 151,
+        "brokenPrerequisite": 152,
+        "falseClosure": 72,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 13,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 13,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 395,
+      "edges": 800,
+      "assertions": 1616,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 178,
+        "unacknowledged": 305,
+        "afterCancel": 184,
+        "brokenPrerequisite": 282,
+        "falseClosure": 27,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 31,
+        "partial": 8,
+        "fullOpen": 18,
+        "closed": 4,
+        "cancelled": 27,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 612,
+      "edges": 1389,
+      "assertions": 2639,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 366,
+        "unacknowledged": 425,
+        "afterCancel": 250,
+        "brokenPrerequisite": 420,
+        "falseClosure": 72,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 69,
+        "partial": 42,
+        "fullOpen": 18,
+        "closed": 13,
+        "cancelled": 56,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 356,
+      "edges": 928,
+      "assertions": 1662,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 135,
+        "unacknowledged": 322,
+        "brokenPrerequisite": 258,
+        "falseClosure": 55,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 32,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 32,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 524,
+      "edges": 1430,
+      "assertions": 2500,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 285,
+        "unacknowledged": 442,
+        "brokenPrerequisite": 369,
+        "falseClosure": 134,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 59,
+        "partial": 26,
+        "fullOpen": 0,
+        "closed": 59,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 1080,
+      "edges": 2579,
+      "assertions": 4765,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 369,
+        "unacknowledged": 990,
+        "afterCancel": 531,
+        "brokenPrerequisite": 798,
+        "falseClosure": 55,
+        "fullButOpen": 594
+      },
+      "terminal": {
+        "total": 205,
+        "partial": 28,
+        "fullOpen": 144,
+        "closed": 32,
+        "cancelled": 173,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1469,
+      "edges": 3698,
+      "assertions": 6662,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 729,
+        "unacknowledged": 1282,
+        "afterCancel": 663,
+        "brokenPrerequisite": 1068,
+        "falseClosure": 134,
+        "fullButOpen": 594
+      },
+      "terminal": {
+        "total": 319,
+        "partial": 138,
+        "fullOpen": 144,
+        "closed": 59,
+        "cancelled": 260,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 135,
+      "edges": 306,
+      "assertions": 598,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 66,
+        "unacknowledged": 101,
+        "brokenPrerequisite": 94,
+        "falseClosure": 27,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1753,
+      "edges": 4672,
+      "assertions": 8200,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1092,
+        "unacknowledged": 1162,
+        "brokenPrerequisite": 1184,
+        "falseClosure": 576,
+        "fullButOpen": 256
+      },
+      "terminal": {
+        "total": 104,
+        "partial": 64,
+        "fullOpen": 0,
+        "closed": 104,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 395,
+      "edges": 800,
+      "assertions": 1616,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 178,
+        "unacknowledged": 305,
+        "afterCancel": 184,
+        "brokenPrerequisite": 282,
+        "falseClosure": 27,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 31,
+        "partial": 8,
+        "fullOpen": 18,
+        "closed": 4,
+        "cancelled": 27,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 4566,
+      "edges": 10753,
+      "assertions": 19911,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2668,
+        "unacknowledged": 3238,
+        "afterCancel": 1892,
+        "brokenPrerequisite": 3248,
+        "falseClosure": 576,
+        "fullButOpen": 1408
+      },
+      "terminal": {
+        "total": 483,
+        "partial": 284,
+        "fullOpen": 144,
+        "closed": 104,
+        "cancelled": 379,
+        "noEffect": 23
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 3400,
+      "edges": 9815,
+      "assertions": 16637,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 651,
+        "unacknowledged": 3265,
+        "brokenPrerequisite": 2534,
+        "falseClosure": 267,
+        "fullButOpen": 1372
+      },
+      "terminal": {
+        "total": 256,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 256,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 5686,
+      "edges": 19365,
+      "assertions": 30759,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2793,
+        "unacknowledged": 5095,
+        "brokenPrerequisite": 4151,
+        "falseClosure": 1380,
+        "fullButOpen": 1372
+      },
+      "terminal": {
+        "total": 472,
+        "partial": 208,
+        "fullOpen": 0,
+        "closed": 472,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 6568,
+      "edges": 18267,
+      "assertions": 31429,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1285,
+        "unacknowledged": 6294,
+        "afterCancel": 1407,
+        "brokenPrerequisite": 4930,
+        "falseClosure": 267,
+        "fullButOpen": 3902
+      },
+      "terminal": {
+        "total": 847,
+        "partial": 62,
+        "fullOpen": 528,
+        "closed": 256,
+        "cancelled": 591,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 14440,
+      "edges": 43241,
+      "assertions": 72147,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 6496,
+        "unacknowledged": 13112,
+        "afterCancel": 5820,
+        "brokenPrerequisite": 10807,
+        "falseClosure": 1380,
+        "fullButOpen": 6338
+      },
+      "terminal": {
+        "total": 2383,
+        "partial": 952,
+        "fullOpen": 1152,
+        "closed": 472,
+        "cancelled": 1911,
+        "noEffect": 23
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 148,
+      "edges": 338,
+      "assertions": 657,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 78,
+        "unacknowledged": 109,
+        "brokenPrerequisite": 92,
+        "falseClosure": 27,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 9512,
+        "states": 148
+      }
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 253,
+      "edges": 636,
+      "assertions": 1164,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 162,
+        "unacknowledged": 161,
+        "brokenPrerequisite": 144,
+        "falseClosure": 72,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 13,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 13,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 441,
+      "edges": 883,
+      "assertions": 1791,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 222,
+        "unacknowledged": 335,
+        "afterCancel": 204,
+        "brokenPrerequisite": 276,
+        "falseClosure": 27,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 37,
+        "partial": 14,
+        "fullOpen": 18,
+        "closed": 4,
+        "cancelled": 33,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 676,
+      "edges": 1517,
+      "assertions": 2895,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 422,
+        "unacknowledged": 461,
+        "afterCancel": 274,
+        "brokenPrerequisite": 400,
+        "falseClosure": 72,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 80,
+        "partial": 52,
+        "fullOpen": 18,
+        "closed": 13,
+        "cancelled": 67,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 381,
+      "edges": 993,
+      "assertions": 1777,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 159,
+        "unacknowledged": 342,
+        "brokenPrerequisite": 252,
+        "falseClosure": 55,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 32,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 32,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 558,
+      "edges": 1521,
+      "assertions": 2659,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 315,
+        "unacknowledged": 466,
+        "brokenPrerequisite": 348,
+        "falseClosure": 134,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 59,
+        "partial": 26,
+        "fullOpen": 0,
+        "closed": 59,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 1172,
+      "edges": 2763,
+      "assertions": 5133,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 459,
+        "unacknowledged": 1066,
+        "afterCancel": 573,
+        "brokenPrerequisite": 771,
+        "falseClosure": 55,
+        "fullButOpen": 594
+      },
+      "terminal": {
+        "total": 229,
+        "partial": 52,
+        "fullOpen": 144,
+        "closed": 32,
+        "cancelled": 197,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1585,
+      "edges": 3943,
+      "assertions": 7139,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 837,
+        "unacknowledged": 1370,
+        "afterCancel": 711,
+        "brokenPrerequisite": 1005,
+        "falseClosure": 134,
+        "fullButOpen": 594
+      },
+      "terminal": {
+        "total": 352,
+        "partial": 170,
+        "fullOpen": 144,
+        "closed": 59,
+        "cancelled": 293,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 148,
+      "edges": 338,
+      "assertions": 656,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 78,
+        "unacknowledged": 109,
+        "brokenPrerequisite": 92,
+        "falseClosure": 27,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1833,
+      "edges": 4888,
+      "assertions": 8576,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1156,
+        "unacknowledged": 1202,
+        "brokenPrerequisite": 1088,
+        "falseClosure": 576,
+        "fullButOpen": 256
+      },
+      "terminal": {
+        "total": 104,
+        "partial": 64,
+        "fullOpen": 0,
+        "closed": 104,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 441,
+      "edges": 883,
+      "assertions": 1791,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 222,
+        "unacknowledged": 335,
+        "afterCancel": 204,
+        "brokenPrerequisite": 276,
+        "falseClosure": 27,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 37,
+        "partial": 14,
+        "fullOpen": 18,
+        "closed": 4,
+        "cancelled": 33,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 4822,
+      "edges": 11273,
+      "assertions": 20943,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2892,
+        "unacknowledged": 3382,
+        "afterCancel": 1988,
+        "brokenPrerequisite": 2976,
+        "falseClosure": 576,
+        "fullButOpen": 1408
+      },
+      "terminal": {
+        "total": 527,
+        "partial": 324,
+        "fullOpen": 144,
+        "closed": 104,
+        "cancelled": 423,
+        "noEffect": 27
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 3513,
+      "edges": 10132,
+      "assertions": 17180,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 763,
+        "unacknowledged": 3365,
+        "brokenPrerequisite": 2492,
+        "falseClosure": 267,
+        "fullButOpen": 1372
+      },
+      "terminal": {
+        "total": 256,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 256,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 5856,
+      "edges": 19908,
+      "assertions": 31642,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2947,
+        "unacknowledged": 5225,
+        "brokenPrerequisite": 3836,
+        "falseClosure": 1380,
+        "fullButOpen": 1372
+      },
+      "terminal": {
+        "total": 472,
+        "partial": 208,
+        "fullOpen": 0,
+        "closed": 472,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 6860,
+      "edges": 18955,
+      "assertions": 32701,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1575,
+        "unacknowledged": 6552,
+        "afterCancel": 1473,
+        "brokenPrerequisite": 4751,
+        "falseClosure": 267,
+        "fullButOpen": 3902
+      },
+      "terminal": {
+        "total": 903,
+        "partial": 118,
+        "fullOpen": 528,
+        "closed": 256,
+        "cancelled": 647,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 14984,
+      "edges": 44562,
+      "assertions": 74556,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 7008,
+        "unacknowledged": 13544,
+        "afterCancel": 6024,
+        "brokenPrerequisite": 9869,
+        "falseClosure": 1380,
+        "fullButOpen": 6338
+      },
+      "terminal": {
+        "total": 2515,
+        "partial": 1080,
+        "fullOpen": 1152,
+        "closed": 472,
+        "cancelled": 2043,
+        "noEffect": 27
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 86,
+      "edges": 200,
+      "assertions": 396,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 48,
+        "unacknowledged": 59,
+        "falseClosure": 19,
+        "brokenPrerequisite": 36,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 2,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 2,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 9515,
+        "states": 86
+      }
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 169,
+      "edges": 440,
+      "assertions": 801,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 112,
+        "unacknowledged": 97,
+        "falseClosure": 56,
+        "brokenPrerequisite": 64,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 9,
+        "partial": 6,
+        "fullOpen": 0,
+        "closed": 9,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 279,
+      "edges": 560,
+      "assertions": 1145,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 140,
+        "unacknowledged": 205,
+        "afterCancel": 142,
+        "falseClosure": 19,
+        "brokenPrerequisite": 128,
+        "fullButOpen": 112
+      },
+      "terminal": {
+        "total": 23,
+        "partial": 8,
+        "fullOpen": 12,
+        "closed": 2,
+        "cancelled": 21,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 466,
+      "edges": 1073,
+      "assertions": 2032,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 296,
+        "unacknowledged": 301,
+        "afterCancel": 200,
+        "falseClosure": 56,
+        "brokenPrerequisite": 200,
+        "fullButOpen": 112
+      },
+      "terminal": {
+        "total": 56,
+        "partial": 36,
+        "fullOpen": 12,
+        "closed": 9,
+        "cancelled": 47,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 207,
+      "edges": 543,
+      "assertions": 980,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 93,
+        "unacknowledged": 180,
+        "falseClosure": 37,
+        "brokenPrerequisite": 96,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 16,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 16,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 340,
+      "edges": 945,
+      "assertions": 1648,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 207,
+        "unacknowledged": 268,
+        "falseClosure": 98,
+        "brokenPrerequisite": 150,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 35,
+        "partial": 18,
+        "fullOpen": 0,
+        "closed": 35,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 722,
+      "edges": 1690,
+      "assertions": 3161,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 279,
+        "unacknowledged": 648,
+        "afterCancel": 399,
+        "falseClosure": 37,
+        "brokenPrerequisite": 363,
+        "fullButOpen": 378
+      },
+      "terminal": {
+        "total": 137,
+        "partial": 24,
+        "fullOpen": 96,
+        "closed": 16,
+        "cancelled": 121,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1041,
+      "edges": 2609,
+      "assertions": 4718,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 567,
+        "unacknowledged": 876,
+        "afterCancel": 513,
+        "falseClosure": 98,
+        "brokenPrerequisite": 507,
+        "fullButOpen": 378
+      },
+      "terminal": {
+        "total": 228,
+        "partial": 110,
+        "fullOpen": 96,
+        "closed": 35,
+        "cancelled": 193,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 86,
+      "edges": 200,
+      "assertions": 395,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 48,
+        "unacknowledged": 59,
+        "falseClosure": 19,
+        "brokenPrerequisite": 36,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 2,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 2,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1233,
+      "edges": 3472,
+      "assertions": 5961,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 824,
+        "unacknowledged": 736,
+        "falseClosure": 448,
+        "brokenPrerequisite": 512,
+        "fullButOpen": 128
+      },
+      "terminal": {
+        "total": 72,
+        "partial": 48,
+        "fullOpen": 0,
+        "closed": 72,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 279,
+      "edges": 560,
+      "assertions": 1145,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 140,
+        "unacknowledged": 205,
+        "afterCancel": 142,
+        "falseClosure": 19,
+        "brokenPrerequisite": 128,
+        "fullButOpen": 112
+      },
+      "terminal": {
+        "total": 23,
+        "partial": 8,
+        "fullOpen": 12,
+        "closed": 2,
+        "cancelled": 21,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 3386,
+      "edges": 8177,
+      "assertions": 14976,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2120,
+        "unacknowledged": 2264,
+        "afterCancel": 1496,
+        "falseClosure": 448,
+        "brokenPrerequisite": 1600,
+        "fullButOpen": 896
+      },
+      "terminal": {
+        "total": 369,
+        "partial": 232,
+        "fullOpen": 96,
+        "closed": 72,
+        "cancelled": 297,
+        "noEffect": 25
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 1791,
+      "edges": 5176,
+      "assertions": 8781,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 413,
+        "unacknowledged": 1705,
+        "falseClosure": 169,
+        "brokenPrerequisite": 896,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 128,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 128,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 3492,
+      "edges": 12004,
+      "assertions": 19011,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1967,
+        "unacknowledged": 2995,
+        "falseClosure": 988,
+        "brokenPrerequisite": 1694,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 280,
+        "partial": 144,
+        "fullOpen": 0,
+        "closed": 280,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 3762,
+      "edges": 10255,
+      "assertions": 17806,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 883,
+        "unacknowledged": 3574,
+        "afterCancel": 1035,
+        "falseClosure": 169,
+        "brokenPrerequisite": 1959,
+        "fullButOpen": 2182
+      },
+      "terminal": {
+        "total": 497,
+        "partial": 48,
+        "fullOpen": 320,
+        "closed": 128,
+        "cancelled": 369,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatch",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 9792,
+      "edges": 28882,
+      "assertions": 48493,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 4918,
+        "unacknowledged": 8670,
+        "afterCancel": 4482,
+        "falseClosure": 988,
+        "brokenPrerequisite": 5157,
+        "fullButOpen": 3946
+      },
+      "terminal": {
+        "total": 1657,
+        "partial": 736,
+        "fullOpen": 768,
+        "closed": 280,
+        "cancelled": 1377,
+        "noEffect": 25
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 50,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 6,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 11,
+        "states": 11
+      }
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 58,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 8,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 27,
+      "edges": 29,
+      "assertions": 104,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 16,
+        "unacknowledged": 9,
+        "afterCancel": 6,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 33,
+      "edges": 38,
+      "assertions": 125,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 20,
+        "unacknowledged": 9,
+        "afterCancel": 6,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 6,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 10,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 58,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 8,
+        "unacknowledged": 6,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 67,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 10,
+        "unacknowledged": 6,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 7,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 36,
+      "edges": 41,
+      "assertions": 134,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 18,
+        "afterCancel": 9,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 14,
+        "partial": 8,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 13,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 50,
+      "assertions": 155,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 26,
+        "unacknowledged": 18,
+        "afterCancel": 9,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 10,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 16,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 49,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 6,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 65,
+      "edges": 64,
+      "assertions": 211,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 14,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 15,
+        "partial": 6,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 27,
+      "edges": 29,
+      "assertions": 104,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 16,
+        "unacknowledged": 9,
+        "afterCancel": 6,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 150,
+      "edges": 177,
+      "assertions": 498,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 84,
+        "unacknowledged": 42,
+        "afterCancel": 28,
+        "fullButOpen": 48
+      },
+      "terminal": {
+        "total": 51,
+        "partial": 24,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 43,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 65,
+      "edges": 64,
+      "assertions": 211,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 27,
+        "unacknowledged": 35,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 15,
+        "partial": 3,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 86,
+      "edges": 99,
+      "assertions": 288,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 45,
+        "unacknowledged": 35,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 22,
+        "partial": 9,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 143,
+      "edges": 177,
+      "assertions": 484,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 63,
+        "unacknowledged": 84,
+        "afterCancel": 21,
+        "fullButOpen": 68
+      },
+      "terminal": {
+        "total": 51,
+        "partial": 18,
+        "fullOpen": 24,
+        "closed": 8,
+        "cancelled": 43,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 206,
+      "edges": 275,
+      "assertions": 708,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 108,
+        "unacknowledged": 98,
+        "afterCancel": 42,
+        "fullButOpen": 80
+      },
+      "terminal": {
+        "total": 79,
+        "partial": 36,
+        "fullOpen": 32,
+        "closed": 8,
+        "cancelled": 71,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 85,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 92,
+        "states": 20
+      }
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 121,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 10,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 228,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 30,
+        "afterCancel": 22,
+        "fullButOpen": 20
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 85,
+      "edges": 134,
+      "assertions": 324,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 58,
+        "unacknowledged": 36,
+        "afterCancel": 26,
+        "fullButOpen": 20
+      },
+      "terminal": {
+        "total": 20,
+        "partial": 13,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 19,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 121,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 18,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 1,
+        "fullOpen": 3,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 66,
+      "assertions": 166,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 29,
+        "unacknowledged": 22,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 6,
+        "fullOpen": 3,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 101,
+      "edges": 159,
+      "assertions": 381,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 51,
+        "unacknowledged": 70,
+        "afterCancel": 42,
+        "fullButOpen": 45
+      },
+      "terminal": {
+        "total": 30,
+        "partial": 12,
+        "fullOpen": 16,
+        "closed": 1,
+        "cancelled": 29,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 131,
+      "edges": 221,
+      "assertions": 503,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 79,
+        "unacknowledged": 82,
+        "afterCancel": 48,
+        "fullButOpen": 45
+      },
+      "terminal": {
+        "total": 42,
+        "partial": 23,
+        "fullOpen": 16,
+        "closed": 1,
+        "cancelled": 41,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 84,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 177,
+      "edges": 304,
+      "assertions": 674,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 132,
+        "unacknowledged": 66,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 10,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 228,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 30,
+        "afterCancel": 22,
+        "fullButOpen": 20
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 526,
+      "edges": 897,
+      "assertions": 1969,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 348,
+        "unacknowledged": 246,
+        "afterCancel": 180,
+        "fullButOpen": 160
+      },
+      "terminal": {
+        "total": 111,
+        "partial": 68,
+        "fullOpen": 32,
+        "closed": 8,
+        "cancelled": 103,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 177,
+      "edges": 304,
+      "assertions": 674,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 69,
+        "unacknowledged": 135,
+        "fullButOpen": 98
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 1,
+        "fullOpen": 10,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 306,
+      "edges": 645,
+      "assertions": 1273,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 195,
+        "unacknowledged": 195,
+        "fullButOpen": 98
+      },
+      "terminal": {
+        "total": 34,
+        "partial": 15,
+        "fullOpen": 10,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 475,
+      "edges": 865,
+      "assertions": 1835,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 165,
+        "unacknowledged": 380,
+        "afterCancel": 129,
+        "fullButOpen": 298
+      },
+      "terminal": {
+        "total": 111,
+        "partial": 30,
+        "fullOpen": 72,
+        "closed": 8,
+        "cancelled": 103,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 970,
+      "edges": 1965,
+      "assertions": 3925,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 516,
+        "unacknowledged": 690,
+        "afterCancel": 366,
+        "fullButOpen": 436
+      },
+      "terminal": {
+        "total": 259,
+        "partial": 120,
+        "fullOpen": 128,
+        "closed": 8,
+        "cancelled": 251,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 86,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 149,
+        "states": 20
+      }
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 122,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 10,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 229,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 46,
+        "unacknowledged": 30,
+        "afterCancel": 22,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 85,
+      "edges": 134,
+      "assertions": 325,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 60,
+        "unacknowledged": 36,
+        "afterCancel": 26,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 20,
+        "partial": 13,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 19,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 122,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 18,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 66,
+      "assertions": 167,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 29,
+        "unacknowledged": 22,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 101,
+      "edges": 159,
+      "assertions": 382,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 83,
+        "unacknowledged": 70,
+        "afterCancel": 42,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 30,
+        "partial": 24,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 29,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 131,
+      "edges": 221,
+      "assertions": 504,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 103,
+        "unacknowledged": 82,
+        "afterCancel": 48,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 42,
+        "partial": 33,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 41,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 85,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 121,
+      "edges": 184,
+      "assertions": 443,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 72,
+        "unacknowledged": 40,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 229,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 46,
+        "unacknowledged": 30,
+        "afterCancel": 22,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 338,
+      "edges": 537,
+      "assertions": 1234,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 232,
+        "unacknowledged": 144,
+        "afterCancel": 104,
+        "fullButOpen": 48
+      },
+      "terminal": {
+        "total": 81,
+        "partial": 48,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 73,
+        "noEffect": 9
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 121,
+      "edges": 184,
+      "assertions": 443,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 81,
+        "unacknowledged": 85,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 5,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 196,
+      "edges": 372,
+      "assertions": 781,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 135,
+        "unacknowledged": 115,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 28,
+        "partial": 15,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 309,
+      "edges": 521,
+      "assertions": 1160,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 225,
+        "unacknowledged": 232,
+        "afterCancel": 75,
+        "fullButOpen": 68
+      },
+      "terminal": {
+        "total": 81,
+        "partial": 48,
+        "fullOpen": 24,
+        "closed": 8,
+        "cancelled": 73,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receipt",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 588,
+      "edges": 1120,
+      "assertions": 2317,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 450,
+        "unacknowledged": 394,
+        "afterCancel": 204,
+        "fullButOpen": 80
+      },
+      "terminal": {
+        "total": 169,
+        "partial": 120,
+        "fullOpen": 32,
+        "closed": 8,
+        "cancelled": 161,
+        "noEffect": 9
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 52,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 6,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 11,
+        "states": 11
+      }
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 60,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 8,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 27,
+      "edges": 29,
+      "assertions": 102,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 16,
+        "unacknowledged": 6,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 38,
+      "assertions": 117,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 6,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 60,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 8,
+        "unacknowledged": 6,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 69,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 10,
+        "unacknowledged": 6,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 7,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 33,
+      "edges": 41,
+      "assertions": 126,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 20,
+        "unacknowledged": 12,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 6,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 10,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 36,
+      "edges": 50,
+      "assertions": 141,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 12,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 6,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 10,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 51,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 6,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 65,
+      "edges": 64,
+      "assertions": 213,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 14,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 15,
+        "partial": 6,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 27,
+      "edges": 29,
+      "assertions": 102,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 16,
+        "unacknowledged": 6,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 136,
+      "edges": 177,
+      "assertions": 468,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 84,
+        "unacknowledged": 28,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 37,
+        "partial": 18,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 29,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 65,
+      "edges": 64,
+      "assertions": 213,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 27,
+        "unacknowledged": 35,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 15,
+        "partial": 3,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 86,
+      "edges": 99,
+      "assertions": 290,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 45,
+        "unacknowledged": 35,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 22,
+        "partial": 9,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 136,
+      "edges": 177,
+      "assertions": 468,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 66,
+        "unacknowledged": 70,
+        "fullButOpen": 56
+      },
+      "terminal": {
+        "total": 44,
+        "partial": 18,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 36,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 178,
+      "edges": 275,
+      "assertions": 650,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 102,
+        "unacknowledged": 70,
+        "fullButOpen": 56
+      },
+      "terminal": {
+        "total": 51,
+        "partial": 24,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 43,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 87,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 92,
+        "states": 20
+      }
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 123,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 10,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 226,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 46,
+        "unacknowledged": 20,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 71,
+      "edges": 126,
+      "assertions": 286,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 55,
+        "unacknowledged": 22,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 123,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 18,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 1,
+        "fullOpen": 3,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 66,
+      "assertions": 168,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 29,
+        "unacknowledged": 22,
+        "fullButOpen": 9
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 6,
+        "fullOpen": 3,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 85,
+      "edges": 149,
+      "assertions": 337,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 60,
+        "unacknowledged": 44,
+        "fullButOpen": 18
+      },
+      "terminal": {
+        "total": 20,
+        "partial": 13,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 19,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 97,
+      "edges": 197,
+      "assertions": 409,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 71,
+        "unacknowledged": 48,
+        "fullButOpen": 18
+      },
+      "terminal": {
+        "total": 20,
+        "partial": 13,
+        "fullOpen": 4,
+        "closed": 1,
+        "cancelled": 19,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 86,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 177,
+      "edges": 304,
+      "assertions": 676,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 132,
+        "unacknowledged": 66,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 10,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 226,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 46,
+        "unacknowledged": 20,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 428,
+      "edges": 833,
+      "assertions": 1707,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 344,
+        "unacknowledged": 148,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 61,
+        "partial": 42,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 53,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 177,
+      "edges": 304,
+      "assertions": 676,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 69,
+        "unacknowledged": 135,
+        "fullButOpen": 98
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 1,
+        "fullOpen": 10,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 306,
+      "edges": 645,
+      "assertions": 1275,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 195,
+        "unacknowledged": 195,
+        "fullButOpen": 98
+      },
+      "terminal": {
+        "total": 34,
+        "partial": 15,
+        "fullOpen": 10,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 428,
+      "edges": 833,
+      "assertions": 1707,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 218,
+        "unacknowledged": 310,
+        "fullButOpen": 196
+      },
+      "terminal": {
+        "total": 84,
+        "partial": 42,
+        "fullOpen": 32,
+        "closed": 8,
+        "cancelled": 76,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 710,
+      "edges": 1741,
+      "assertions": 3179,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 494,
+        "unacknowledged": 430,
+        "fullButOpen": 196
+      },
+      "terminal": {
+        "total": 111,
+        "partial": 68,
+        "fullOpen": 32,
+        "closed": 8,
+        "cancelled": 103,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 88,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 149,
+        "states": 20
+      }
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 124,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 10,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 227,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 20,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 71,
+      "edges": 126,
+      "assertions": 287,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 41,
+        "unacknowledged": 22,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 45,
+      "assertions": 124,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 18,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 66,
+      "assertions": 169,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 29,
+        "unacknowledged": 22,
+        "fullButOpen": 3
+      },
+      "terminal": {
+        "total": 11,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 85,
+      "edges": 149,
+      "assertions": 338,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 58,
+        "unacknowledged": 44,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 20,
+        "partial": 13,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 19,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 97,
+      "edges": 197,
+      "assertions": 410,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 65,
+        "unacknowledged": 48,
+        "fullButOpen": 6
+      },
+      "terminal": {
+        "total": 20,
+        "partial": 13,
+        "fullOpen": 2,
+        "closed": 1,
+        "cancelled": 19,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 87,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 121,
+      "edges": 184,
+      "assertions": 445,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 72,
+        "unacknowledged": 40,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 61,
+      "edges": 86,
+      "assertions": 227,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 20,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 282,
+      "edges": 505,
+      "assertions": 1088,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 168,
+        "unacknowledged": 88,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 49,
+        "partial": 24,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 41,
+        "noEffect": 9
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 121,
+      "edges": 184,
+      "assertions": 445,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 81,
+        "unacknowledged": 85,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 5,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 196,
+      "edges": 372,
+      "assertions": 783,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 135,
+        "unacknowledged": 115,
+        "fullButOpen": 28
+      },
+      "terminal": {
+        "total": 28,
+        "partial": 15,
+        "fullOpen": 4,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 282,
+      "edges": 505,
+      "assertions": 1088,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 198,
+        "unacknowledged": 190,
+        "fullButOpen": 56
+      },
+      "terminal": {
+        "total": 64,
+        "partial": 36,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 56,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "receiptGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 444,
+      "edges": 1008,
+      "assertions": 1915,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 306,
+        "unacknowledged": 250,
+        "fullButOpen": 56
+      },
+      "terminal": {
+        "total": 81,
+        "partial": 48,
+        "fullOpen": 16,
+        "closed": 8,
+        "cancelled": 73,
+        "noEffect": 9
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 51,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 6,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 69,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 10,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 32,
+      "assertions": 111,
+      "maxDepth": 11,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 6,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 36,
+      "edges": 47,
+      "assertions": 138,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 22,
+        "unacknowledged": 6,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 44,
+      "edges": 43,
+      "assertions": 150,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 14,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 58,
+      "edges": 57,
+      "assertions": 192,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 30,
+        "unacknowledged": 14,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 15,
+        "partial": 6,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 101,
+      "edges": 128,
+      "assertions": 349,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 54,
+        "unacknowledged": 28,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 30,
+        "partial": 12,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 22,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 115,
+      "edges": 163,
+      "assertions": 412,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 66,
+        "unacknowledged": 28,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 30,
+        "partial": 12,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 22,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 51,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 6,
+        "unacknowledged": 3,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 197,
+      "edges": 209,
+      "assertions": 622,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 108,
+        "unacknowledged": 39,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 40,
+        "partial": 12,
+        "fullOpen": 0,
+        "closed": 27,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 30,
+      "edges": 32,
+      "assertions": 111,
+      "maxDepth": 11,
+      "counts": {
+        "partial": 18,
+        "unacknowledged": 6,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 4,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 7,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 406,
+      "edges": 561,
+      "assertions": 1392,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 252,
+        "unacknowledged": 78,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 93,
+        "partial": 36,
+        "fullOpen": 27,
+        "closed": 27,
+        "cancelled": 66,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 275,
+      "edges": 274,
+      "assertions": 843,
+      "maxDepth": 22,
+      "counts": {
+        "partial": 65,
+        "unacknowledged": 105,
+        "fullButOpen": 144
+      },
+      "terminal": {
+        "total": 64,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 64,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 443,
+      "edges": 526,
+      "assertions": 1431,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 195,
+        "unacknowledged": 147,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 106,
+        "partial": 25,
+        "fullOpen": 16,
+        "closed": 64,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 549,
+      "edges": 716,
+      "assertions": 1833,
+      "maxDepth": 22,
+      "counts": {
+        "partial": 190,
+        "unacknowledged": 210,
+        "fullButOpen": 288
+      },
+      "terminal": {
+        "total": 170,
+        "partial": 40,
+        "fullOpen": 64,
+        "closed": 64,
+        "cancelled": 106,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 885,
+      "edges": 1409,
+      "assertions": 3198,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 450,
+        "unacknowledged": 294,
+        "fullButOpen": 352
+      },
+      "terminal": {
+        "total": 212,
+        "partial": 65,
+        "fullOpen": 80,
+        "closed": 64,
+        "cancelled": 148,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 86,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 66,
+      "assertions": 168,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 33,
+        "unacknowledged": 12,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 75,
+      "edges": 107,
+      "assertions": 275,
+      "maxDepth": 12,
+      "counts": {
+        "partial": 59,
+        "unacknowledged": 22,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 97,
+      "edges": 182,
+      "assertions": 394,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 79,
+        "unacknowledged": 26,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 84,
+      "edges": 133,
+      "assertions": 319,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 42,
+        "unacknowledged": 42,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 142,
+      "edges": 239,
+      "assertions": 541,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 98,
+        "unacknowledged": 58,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 10,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 253,
+      "edges": 468,
+      "assertions": 992,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 174,
+        "unacknowledged": 108,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 42,
+        "partial": 24,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 34,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 311,
+      "edges": 669,
+      "assertions": 1309,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 230,
+        "unacknowledged": 124,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 42,
+        "partial": 24,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 34,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 86,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 626,
+      "edges": 1217,
+      "assertions": 2487,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 483,
+        "unacknowledged": 228,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 49,
+        "partial": 21,
+        "fullOpen": 0,
+        "closed": 27,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 75,
+      "edges": 107,
+      "assertions": 275,
+      "maxDepth": 12,
+      "counts": {
+        "partial": 59,
+        "unacknowledged": 22,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1507,
+      "edges": 3258,
+      "assertions": 6290,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1245,
+        "unacknowledged": 510,
+        "fullButOpen": 216
+      },
+      "terminal": {
+        "total": 138,
+        "partial": 81,
+        "fullOpen": 27,
+        "closed": 27,
+        "cancelled": 111,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 555,
+      "edges": 954,
+      "assertions": 2082,
+      "maxDepth": 22,
+      "counts": {
+        "partial": 165,
+        "unacknowledged": 345,
+        "fullButOpen": 324
+      },
+      "terminal": {
+        "total": 64,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 64,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1523,
+      "edges": 3430,
+      "assertions": 6494,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 967,
+        "unacknowledged": 875,
+        "fullButOpen": 484
+      },
+      "terminal": {
+        "total": 146,
+        "partial": 45,
+        "fullOpen": 36,
+        "closed": 64,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 1349,
+      "edges": 2688,
+      "assertions": 5404,
+      "maxDepth": 22,
+      "counts": {
+        "partial": 630,
+        "unacknowledged": 810,
+        "fullButOpen": 648
+      },
+      "terminal": {
+        "total": 210,
+        "partial": 80,
+        "fullOpen": 64,
+        "closed": 64,
+        "cancelled": 146,
+        "noEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 3477,
+      "edges": 9137,
+      "assertions": 16109,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 2426,
+        "unacknowledged": 1918,
+        "fullButOpen": 968
+      },
+      "terminal": {
+        "total": 324,
+        "partial": 157,
+        "fullOpen": 100,
+        "closed": 64,
+        "cancelled": 260,
+        "noEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 87,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 42,
+      "edges": 66,
+      "assertions": 169,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 23,
+        "unacknowledged": 12,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 75,
+      "edges": 107,
+      "assertions": 276,
+      "maxDepth": 11,
+      "counts": {
+        "partial": 41,
+        "unacknowledged": 22,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 97,
+      "edges": 182,
+      "assertions": 395,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 51,
+        "unacknowledged": 26,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 64,
+      "edges": 88,
+      "assertions": 235,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 36,
+        "unacknowledged": 28,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 8,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 100,
+      "edges": 148,
+      "assertions": 367,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 60,
+        "unacknowledged": 36,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 8,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 177,
+      "edges": 298,
+      "assertions": 671,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 108,
+        "unacknowledged": 68,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 36,
+        "partial": 16,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 28,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 213,
+      "edges": 416,
+      "assertions": 861,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 132,
+        "unacknowledged": 76,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 36,
+        "partial": 16,
+        "fullOpen": 8,
+        "closed": 8,
+        "cancelled": 28,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 20,
+      "edges": 28,
+      "assertions": 87,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 13,
+        "unacknowledged": 8,
+        "fullButOpen": 2
+      },
+      "terminal": {
+        "total": 1,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 1,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 340,
+      "edges": 545,
+      "assertions": 1244,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 195,
+        "unacknowledged": 102,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 43,
+        "partial": 15,
+        "fullOpen": 0,
+        "closed": 27,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 75,
+      "edges": 107,
+      "assertions": 276,
+      "maxDepth": 11,
+      "counts": {
+        "partial": 41,
+        "unacknowledged": 22,
+        "fullButOpen": 4
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 6,
+        "fullOpen": 1,
+        "closed": 1,
+        "cancelled": 11,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 773,
+      "edges": 1460,
+      "assertions": 3025,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 453,
+        "unacknowledged": 222,
+        "fullButOpen": 108
+      },
+      "terminal": {
+        "total": 108,
+        "partial": 45,
+        "fullOpen": 27,
+        "closed": 27,
+        "cancelled": 81,
+        "noEffect": 9
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 345,
+      "edges": 444,
+      "assertions": 1153,
+      "maxDepth": 22,
+      "counts": {
+        "partial": 133,
+        "unacknowledged": 165,
+        "fullButOpen": 144
+      },
+      "terminal": {
+        "total": 64,
+        "partial": 0,
+        "fullOpen": 0,
+        "closed": 64,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 713,
+      "edges": 1252,
+      "assertions": 2697,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 409,
+        "unacknowledged": 329,
+        "fullButOpen": 176
+      },
+      "terminal": {
+        "total": 116,
+        "partial": 35,
+        "fullOpen": 16,
+        "closed": 64,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 749,
+      "edges": 1209,
+      "assertions": 2726,
+      "maxDepth": 22,
+      "counts": {
+        "partial": 368,
+        "unacknowledged": 360,
+        "fullButOpen": 288
+      },
+      "terminal": {
+        "total": 180,
+        "partial": 48,
+        "fullOpen": 64,
+        "closed": 64,
+        "cancelled": 116,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "statusGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1533,
+      "edges": 3341,
+      "assertions": 6426,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 932,
+        "unacknowledged": 700,
+        "fullButOpen": 352
+      },
+      "terminal": {
+        "total": 240,
+        "partial": 87,
+        "fullOpen": 80,
+        "closed": 64,
+        "cancelled": 176,
+        "noEffect": 9
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 111,
+      "edges": 254,
+      "assertions": 497,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 72,
+        "unacknowledged": 57,
+        "falseClosure": 39,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 3,
+        "partial": 2,
+        "fullOpen": 0,
+        "closed": 3,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 4758,
+        "states": 111
+      }
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 133,
+      "edges": 375,
+      "assertions": 661,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 72,
+        "unacknowledged": 57,
+        "falseClosure": 48,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 201,
+      "edges": 463,
+      "assertions": 885,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 114,
+        "unacknowledged": 89,
+        "falseClosure": 39,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 13,
+        "partial": 7,
+        "fullOpen": 1,
+        "closed": 3,
+        "cancelled": 10,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 223,
+      "edges": 649,
+      "assertions": 1115,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 114,
+        "unacknowledged": 89,
+        "falseClosure": 48,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 14,
+        "partial": 7,
+        "fullOpen": 1,
+        "closed": 4,
+        "cancelled": 10,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 206,
+      "edges": 584,
+      "assertions": 1016,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 129,
+        "unacknowledged": 152,
+        "falseClosure": 63,
+        "fullButOpen": 27
+      },
+      "terminal": {
+        "total": 14,
+        "partial": 6,
+        "fullOpen": 0,
+        "closed": 14,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 228,
+      "edges": 741,
+      "assertions": 1217,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 129,
+        "unacknowledged": 152,
+        "falseClosure": 72,
+        "fullButOpen": 27
+      },
+      "terminal": {
+        "total": 15,
+        "partial": 6,
+        "fullOpen": 0,
+        "closed": 15,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 348,
+      "edges": 1020,
+      "assertions": 1736,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 204,
+        "unacknowledged": 236,
+        "falseClosure": 63,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 40,
+        "partial": 20,
+        "fullOpen": 8,
+        "closed": 14,
+        "cancelled": 26,
+        "noEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 370,
+      "edges": 1254,
+      "assertions": 2014,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 204,
+        "unacknowledged": 236,
+        "falseClosure": 72,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 41,
+        "partial": 20,
+        "fullOpen": 8,
+        "closed": 15,
+        "cancelled": 26,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 406,
+      "edges": 987,
+      "assertions": 1819,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 262,
+        "unacknowledged": 213,
+        "falseClosure": 156,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 12,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 969,
+      "edges": 2950,
+      "assertions": 4908,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 524,
+        "unacknowledged": 426,
+        "falseClosure": 384,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 32,
+        "partial": 16,
+        "fullOpen": 0,
+        "closed": 32,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 710,
+      "edges": 1730,
+      "assertions": 3170,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 404,
+        "unacknowledged": 326,
+        "falseClosure": 156,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 37,
+        "partial": 21,
+        "fullOpen": 4,
+        "closed": 12,
+        "cancelled": 25,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1576,
+      "edges": 4899,
+      "assertions": 8071,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 808,
+        "unacknowledged": 652,
+        "falseClosure": 384,
+        "fullButOpen": 128
+      },
+      "terminal": {
+        "total": 81,
+        "partial": 42,
+        "fullOpen": 8,
+        "closed": 32,
+        "cancelled": 49,
+        "noEffect": 23
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 1956,
+      "edges": 6114,
+      "assertions": 10046,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1190,
+        "unacknowledged": 1650,
+        "falseClosure": 582,
+        "fullButOpen": 343
+      },
+      "terminal": {
+        "total": 112,
+        "partial": 48,
+        "fullOpen": 0,
+        "closed": 112,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 2193,
+      "edges": 8313,
+      "assertions": 12719,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1190,
+        "unacknowledged": 1650,
+        "falseClosure": 690,
+        "fullButOpen": 343
+      },
+      "terminal": {
+        "total": 120,
+        "partial": 48,
+        "fullOpen": 0,
+        "closed": 120,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 3073,
+      "edges": 9788,
+      "assertions": 15954,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1834,
+        "unacknowledged": 2515,
+        "falseClosure": 582,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 260,
+        "partial": 124,
+        "fullOpen": 64,
+        "closed": 112,
+        "cancelled": 148,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "chain",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 3439,
+      "edges": 13289,
+      "assertions": 20187,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1834,
+        "unacknowledged": 2515,
+        "falseClosure": 690,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 275,
+        "partial": 124,
+        "fullOpen": 64,
+        "closed": 120,
+        "cancelled": 155,
+        "noEffect": 23
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 148,
+      "edges": 338,
+      "assertions": 655,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 106,
+        "unacknowledged": 81,
+        "falseClosure": 51,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 9512,
+        "states": 148
+      }
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 173,
+      "edges": 480,
+      "assertions": 846,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 106,
+        "unacknowledged": 81,
+        "falseClosure": 60,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 5,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 269,
+      "edges": 615,
+      "assertions": 1173,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 170,
+        "unacknowledged": 128,
+        "falseClosure": 51,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 18,
+        "partial": 11,
+        "fullOpen": 1,
+        "closed": 4,
+        "cancelled": 14,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 294,
+      "edges": 837,
+      "assertions": 1445,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 170,
+        "unacknowledged": 128,
+        "falseClosure": 60,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 11,
+        "fullOpen": 1,
+        "closed": 5,
+        "cancelled": 14,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 281,
+      "edges": 795,
+      "assertions": 1377,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 201,
+        "unacknowledged": 214,
+        "falseClosure": 90,
+        "fullButOpen": 27
+      },
+      "terminal": {
+        "total": 18,
+        "partial": 10,
+        "fullOpen": 0,
+        "closed": 18,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 306,
+      "edges": 985,
+      "assertions": 1617,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 201,
+        "unacknowledged": 214,
+        "falseClosure": 99,
+        "fullButOpen": 27
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 10,
+        "fullOpen": 0,
+        "closed": 19,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 477,
+      "edges": 1387,
+      "assertions": 2361,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 321,
+        "unacknowledged": 336,
+        "falseClosure": 90,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 55,
+        "partial": 34,
+        "fullOpen": 8,
+        "closed": 18,
+        "cancelled": 37,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 502,
+      "edges": 1675,
+      "assertions": 2699,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 321,
+        "unacknowledged": 336,
+        "falseClosure": 99,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 56,
+        "partial": 34,
+        "fullOpen": 8,
+        "closed": 19,
+        "cancelled": 37,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 528,
+      "edges": 1267,
+      "assertions": 2343,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 378,
+        "unacknowledged": 297,
+        "falseClosure": 204,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 16,
+        "partial": 12,
+        "fullOpen": 0,
+        "closed": 16,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1225,
+      "edges": 3632,
+      "assertions": 6102,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 756,
+        "unacknowledged": 594,
+        "falseClosure": 480,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 40,
+        "partial": 24,
+        "fullOpen": 0,
+        "closed": 40,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 918,
+      "edges": 2210,
+      "assertions": 4066,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 588,
+        "unacknowledged": 458,
+        "falseClosure": 204,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 51,
+        "partial": 33,
+        "fullOpen": 4,
+        "closed": 16,
+        "cancelled": 35,
+        "noEffect": 10
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 2004,
+      "edges": 6057,
+      "assertions": 10085,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1176,
+        "unacknowledged": 916,
+        "falseClosure": 480,
+        "fullButOpen": 128
+      },
+      "terminal": {
+        "total": 109,
+        "partial": 66,
+        "fullOpen": 8,
+        "closed": 40,
+        "cancelled": 69,
+        "noEffect": 27
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 2641,
+      "edges": 8256,
+      "assertions": 13558,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1869,
+        "unacknowledged": 2265,
+        "falseClosure": 876,
+        "fullButOpen": 343
+      },
+      "terminal": {
+        "total": 144,
+        "partial": 80,
+        "fullOpen": 0,
+        "closed": 144,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 2896,
+      "edges": 10927,
+      "assertions": 16739,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1869,
+        "unacknowledged": 2265,
+        "falseClosure": 984,
+        "fullButOpen": 343
+      },
+      "terminal": {
+        "total": 152,
+        "partial": 80,
+        "fullOpen": 0,
+        "closed": 152,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 4161,
+      "edges": 13213,
+      "assertions": 21555,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 2898,
+        "unacknowledged": 3475,
+        "falseClosure": 876,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 350,
+        "partial": 212,
+        "fullOpen": 64,
+        "closed": 144,
+        "cancelled": 206,
+        "noEffect": 10
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "fork",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 4563,
+      "edges": 17480,
+      "assertions": 26626,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2898,
+        "unacknowledged": 3475,
+        "falseClosure": 984,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 367,
+        "partial": 212,
+        "fullOpen": 64,
+        "closed": 152,
+        "cancelled": 215,
+        "noEffect": 27
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 86,
+      "edges": 200,
+      "assertions": 393,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 60,
+        "unacknowledged": 51,
+        "falseClosure": 27,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 2,
+        "partial": 1,
+        "fullOpen": 0,
+        "closed": 2,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": {
+        "visits": 9515,
+        "states": 86
+      }
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 137,
+      "edges": 376,
+      "assertions": 670,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 88,
+        "unacknowledged": 65,
+        "falseClosure": 48,
+        "fullButOpen": 8
+      },
+      "terminal": {
+        "total": 5,
+        "partial": 3,
+        "fullOpen": 0,
+        "closed": 5,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 205,
+      "edges": 439,
+      "assertions": 869,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 128,
+        "unacknowledged": 96,
+        "falseClosure": 27,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 16,
+        "partial": 9,
+        "fullOpen": 1,
+        "closed": 2,
+        "cancelled": 14,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 256,
+      "edges": 712,
+      "assertions": 1244,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 156,
+        "unacknowledged": 110,
+        "falseClosure": 48,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 19,
+        "partial": 11,
+        "fullOpen": 1,
+        "closed": 5,
+        "cancelled": 14,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 175,
+      "edges": 479,
+      "assertions": 849,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 111,
+        "unacknowledged": 140,
+        "falseClosure": 48,
+        "fullButOpen": 27
+      },
+      "terminal": {
+        "total": 12,
+        "partial": 4,
+        "fullOpen": 0,
+        "closed": 12,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 240,
+      "edges": 735,
+      "assertions": 1235,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 153,
+        "unacknowledged": 168,
+        "falseClosure": 75,
+        "fullButOpen": 27
+      },
+      "terminal": {
+        "total": 17,
+        "partial": 8,
+        "fullOpen": 0,
+        "closed": 17,
+        "cancelled": 0,
+        "noEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 359,
+      "edges": 991,
+      "assertions": 1729,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 225,
+        "unacknowledged": 250,
+        "falseClosure": 48,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 45,
+        "partial": 24,
+        "fullOpen": 8,
+        "closed": 12,
+        "cancelled": 33,
+        "noEffect": 5
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 1,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 424,
+      "edges": 1371,
+      "assertions": 2239,
+      "maxDepth": 10,
+      "counts": {
+        "partial": 267,
+        "unacknowledged": 278,
+        "falseClosure": 75,
+        "fullButOpen": 54
+      },
+      "terminal": {
+        "total": 50,
+        "partial": 28,
+        "fullOpen": 8,
+        "closed": 17,
+        "cancelled": 33,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 156,
+      "edges": 376,
+      "assertions": 708,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 108,
+        "unacknowledged": 95,
+        "falseClosure": 54,
+        "fullButOpen": 16
+      },
+      "terminal": {
+        "total": 4,
+        "partial": 2,
+        "fullOpen": 0,
+        "closed": 4,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 977,
+      "edges": 2928,
+      "assertions": 4902,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 632,
+        "unacknowledged": 480,
+        "falseClosure": 384,
+        "fullButOpen": 64
+      },
+      "terminal": {
+        "total": 40,
+        "partial": 24,
+        "fullOpen": 0,
+        "closed": 40,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 358,
+      "edges": 802,
+      "assertions": 1538,
+      "maxDepth": 13,
+      "counts": {
+        "partial": 224,
+        "unacknowledged": 174,
+        "falseClosure": 54,
+        "fullButOpen": 32
+      },
+      "terminal": {
+        "total": 23,
+        "partial": 13,
+        "fullOpen": 2,
+        "closed": 4,
+        "cancelled": 19,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": false,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 1762,
+      "edges": 5289,
+      "assertions": 8833,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1088,
+        "unacknowledged": 792,
+        "falseClosure": 384,
+        "fullButOpen": 128
+      },
+      "terminal": {
+        "total": 105,
+        "partial": 64,
+        "fullOpen": 8,
+        "closed": 40,
+        "cancelled": 65,
+        "noEffect": 25
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 1535,
+      "edges": 4632,
+      "assertions": 7722,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 833,
+        "unacknowledged": 1395,
+        "falseClosure": 384,
+        "fullButOpen": 343
+      },
+      "terminal": {
+        "total": 96,
+        "partial": 32,
+        "fullOpen": 0,
+        "closed": 96,
+        "cancelled": 0,
+        "noEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": false,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 2282,
+      "edges": 8374,
+      "assertions": 12958,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 1379,
+        "unacknowledged": 1785,
+        "falseClosure": 726,
+        "fullButOpen": 343
+      },
+      "terminal": {
+        "total": 136,
+        "partial": 64,
+        "fullOpen": 0,
+        "closed": 136,
+        "cancelled": 0,
+        "noEffect": 8
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": false,
+        "reads": 1
+      },
+      "states": 2599,
+      "edges": 7911,
+      "assertions": 13129,
+      "maxDepth": 19,
+      "counts": {
+        "partial": 1484,
+        "unacknowledged": 2265,
+        "falseClosure": 384,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 246,
+        "partial": 112,
+        "fullOpen": 64,
+        "closed": 96,
+        "cancelled": 150,
+        "noEffect": 6
+      },
+      "reference": null
+    },
+    {
+      "mode": "dispatchGate",
+      "layout": "join",
+      "b": {
+        "attempts": 2,
+        "loss": true,
+        "cancel": true,
+        "drop": true,
+        "reads": 1
+      },
+      "states": 3835,
+      "edges": 14397,
+      "assertions": 22087,
+      "maxDepth": 16,
+      "counts": {
+        "partial": 2324,
+        "unacknowledged": 2865,
+        "falseClosure": 726,
+        "fullButOpen": 686
+      },
+      "terminal": {
+        "total": 321,
+        "partial": 168,
+        "fullOpen": 64,
+        "closed": 136,
+        "cancelled": 185,
+        "noEffect": 25
+      },
+      "reference": null
+    }
+  ]
+}

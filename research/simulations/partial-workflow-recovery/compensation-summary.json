@@ -1,0 +1,2578 @@
+{
+  "status": "synthetic cancellation compensation under partial evidence; historical effects retained",
+  "tally": {
+    "contexts": 21504,
+    "optimizations": 129024,
+    "replayEvents": 332795,
+    "ordering": 86016,
+    "referenceCases": 48,
+    "referenceCandidates": 2688,
+    "naiveInvalidContexts": 3698,
+    "naiveInvalidEvents": 6024,
+    "naiveBlockedEvents": 6024,
+    "paidGain": 7122,
+    "erasureLoss": 7111,
+    "idealGap": 5629,
+    "freeGain": 10318,
+    "paidZeroReversible": 7574,
+    "paidIrreversibleResidual": 16044,
+    "paidZeroWithIrreversible": 4212,
+    "maxPaidGain": 18
+  },
+  "strata": {
+    "chain:0:0:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 27,
+      "paidGain": 3,
+      "erasureLoss": 3,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 27,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 20,
+      "erasureLoss": 20,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 3,
+      "erasureLoss": 3,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 40,
+      "erasureLoss": 40,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 8,
+      "erasureLoss": 8,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 53,
+      "erasureLoss": 53,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 25,
+      "erasureLoss": 25,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 53,
+      "erasureLoss": 53,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 40,
+      "erasureLoss": 40,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 53,
+      "erasureLoss": 53,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 53,
+      "erasureLoss": 53,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 53,
+      "erasureLoss": 53,
+      "irreversibleResidual": 93
+    },
+    "chain:0:0:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 53,
+      "erasureLoss": 53,
+      "irreversibleResidual": 93
+    },
+    "chain:0:1:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 27,
+      "paidGain": 4,
+      "erasureLoss": 4,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 27,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 20,
+      "erasureLoss": 20,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 4,
+      "erasureLoss": 4,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 40,
+      "erasureLoss": 40,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 52,
+      "erasureLoss": 52,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 26,
+      "erasureLoss": 26,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 52,
+      "erasureLoss": 52,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 40,
+      "erasureLoss": 40,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 52,
+      "erasureLoss": 52,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 52,
+      "erasureLoss": 52,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 52,
+      "erasureLoss": 52,
+      "irreversibleResidual": 86
+    },
+    "chain:0:1:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 52,
+      "erasureLoss": 52,
+      "irreversibleResidual": 86
+    },
+    "chain:1:0:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 4,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 4,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 24,
+      "erasureLoss": 24,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 19,
+      "erasureLoss": 19,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 48,
+      "erasureLoss": 48,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 34,
+      "erasureLoss": 34,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 48,
+      "erasureLoss": 48,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 42,
+      "erasureLoss": 42,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 48,
+      "erasureLoss": 48,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 48,
+      "erasureLoss": 48,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 48,
+      "erasureLoss": 48,
+      "irreversibleResidual": 96
+    },
+    "chain:1:0:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 48,
+      "erasureLoss": 48,
+      "irreversibleResidual": 96
+    },
+    "chain:1:1:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 4,
+      "paidGain": 10,
+      "erasureLoss": 10,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 4,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 27,
+      "erasureLoss": 27,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 10,
+      "erasureLoss": 10,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 44,
+      "erasureLoss": 44,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 21,
+      "erasureLoss": 21,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 50,
+      "erasureLoss": 50,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 36,
+      "erasureLoss": 36,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 50,
+      "erasureLoss": 50,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 44,
+      "erasureLoss": 44,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 50,
+      "erasureLoss": 50,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 50,
+      "erasureLoss": 50,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 50,
+      "erasureLoss": 50,
+      "irreversibleResidual": 93
+    },
+    "chain:1:1:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 50,
+      "erasureLoss": 50,
+      "irreversibleResidual": 93
+    },
+    "fork:0:0:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 26,
+      "paidGain": 5,
+      "erasureLoss": 5,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 26,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 37,
+      "paidGain": 25,
+      "erasureLoss": 25,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 37,
+      "paidGain": 5,
+      "erasureLoss": 5,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 40,
+      "paidGain": 49,
+      "erasureLoss": 49,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 40,
+      "paidGain": 12,
+      "erasureLoss": 12,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 70,
+      "erasureLoss": 70,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 32,
+      "erasureLoss": 32,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 72,
+      "erasureLoss": 72,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 49,
+      "erasureLoss": 49,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 74,
+      "erasureLoss": 74,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 72,
+      "erasureLoss": 72,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 74,
+      "erasureLoss": 74,
+      "irreversibleResidual": 87
+    },
+    "fork:0:0:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 42,
+      "paidGain": 72,
+      "erasureLoss": 72,
+      "irreversibleResidual": 87
+    },
+    "fork:0:1:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 24,
+      "paidGain": 8,
+      "erasureLoss": 8,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 24,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 33,
+      "paidGain": 25,
+      "erasureLoss": 25,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 33,
+      "paidGain": 8,
+      "erasureLoss": 8,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 37,
+      "paidGain": 49,
+      "erasureLoss": 49,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 37,
+      "paidGain": 10,
+      "erasureLoss": 10,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 67,
+      "erasureLoss": 67,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 35,
+      "erasureLoss": 35,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 49,
+      "erasureLoss": 49,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 72,
+      "erasureLoss": 72,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 72,
+      "erasureLoss": 72,
+      "irreversibleResidual": 81
+    },
+    "fork:0:1:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 41,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 81
+    },
+    "fork:1:0:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 7,
+      "paidGain": 11,
+      "erasureLoss": 11,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 7,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 29,
+      "erasureLoss": 29,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 11,
+      "erasureLoss": 11,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 46,
+      "erasureLoss": 46,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 20,
+      "erasureLoss": 20,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 59,
+      "erasureLoss": 59,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 38,
+      "erasureLoss": 38,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 59,
+      "erasureLoss": 59,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 46,
+      "erasureLoss": 46,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 59,
+      "erasureLoss": 59,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 59,
+      "erasureLoss": 59,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 59,
+      "erasureLoss": 59,
+      "irreversibleResidual": 104
+    },
+    "fork:1:0:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 59,
+      "erasureLoss": 59,
+      "irreversibleResidual": 104
+    },
+    "fork:1:1:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 7,
+      "paidGain": 15,
+      "erasureLoss": 15,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 7,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 37,
+      "erasureLoss": 37,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 15,
+      "erasureLoss": 15,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 54,
+      "erasureLoss": 54,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 25,
+      "erasureLoss": 25,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 47,
+      "erasureLoss": 47,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 54,
+      "erasureLoss": 54,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "irreversibleResidual": 101
+    },
+    "fork:1:1:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 9,
+      "paidGain": 64,
+      "erasureLoss": 64,
+      "irreversibleResidual": 101
+    },
+    "parallel:0:0:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 21,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 21,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 35,
+      "erasureLoss": 35,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 56,
+      "erasureLoss": 56,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 15,
+      "erasureLoss": 15,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 75,
+      "erasureLoss": 75,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 41,
+      "erasureLoss": 41,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 79,
+      "erasureLoss": 79,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 56,
+      "erasureLoss": 56,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 83,
+      "erasureLoss": 83,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 78,
+      "erasureLoss": 78,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 87,
+      "erasureLoss": 87,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:0:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 82,
+      "erasureLoss": 82,
+      "irreversibleResidual": 96
+    },
+    "parallel:0:1:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 21,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 21,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 36,
+      "erasureLoss": 36,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 9,
+      "erasureLoss": 9,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 54,
+      "erasureLoss": 53,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 14,
+      "erasureLoss": 14,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 70,
+      "erasureLoss": 70,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 31,
+      "paidGain": 40,
+      "erasureLoss": 40,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 75,
+      "erasureLoss": 75,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 54,
+      "erasureLoss": 54,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 80,
+      "erasureLoss": 80,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 74,
+      "erasureLoss": 74,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 83,
+      "erasureLoss": 83,
+      "irreversibleResidual": 92
+    },
+    "parallel:0:1:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 32,
+      "paidGain": 78,
+      "erasureLoss": 78,
+      "irreversibleResidual": 92
+    },
+    "parallel:1:0:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 16,
+      "erasureLoss": 16,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 46,
+      "erasureLoss": 46,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 16,
+      "erasureLoss": 16,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 61,
+      "erasureLoss": 61,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 35,
+      "erasureLoss": 35,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 68,
+      "erasureLoss": 68,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 56,
+      "erasureLoss": 56,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 62,
+      "erasureLoss": 62,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:0:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 69,
+      "erasureLoss": 69,
+      "irreversibleResidual": 111
+    },
+    "parallel:1:1:2:1": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 17,
+      "erasureLoss": 17,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:2:2": {
+      "contexts": 128,
+      "naiveInvalid": 6,
+      "paidGain": 0,
+      "erasureLoss": 0,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:3:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 49,
+      "erasureLoss": 49,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:3:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 17,
+      "erasureLoss": 17,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:4:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 67,
+      "erasureLoss": 67,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:4:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 37,
+      "erasureLoss": 37,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:5:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 74,
+      "erasureLoss": 73,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:5:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 62,
+      "erasureLoss": 62,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:6:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 75,
+      "erasureLoss": 73,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:6:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 68,
+      "erasureLoss": 68,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:7:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 75,
+      "erasureLoss": 73,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:7:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 75,
+      "erasureLoss": 75,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:8:1": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 75,
+      "erasureLoss": 71,
+      "irreversibleResidual": 106
+    },
+    "parallel:1:1:8:2": {
+      "contexts": 128,
+      "naiveInvalid": 10,
+      "paidGain": 75,
+      "erasureLoss": 74,
+      "irreversibleResidual": 106
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 2,
+      "fee": 1,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 1,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 3,
+      "fee": 1,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 1,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 3,
+      "fee": 2,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 2,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 4,
+      "fee": 1,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 1,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 4,
+      "fee": 2,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 2,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 5,
+      "fee": 1,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 1,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 5,
+      "fee": 2,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 2,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "layout": "chain",
+      "ip": 1,
+      "limit": 0,
+      "cap": 6,
+      "fee": 1,
+      "states": [
+        0,
+        1
+      ],
+      "known": 0,
+      "irreversible": 6,
+      "objectives": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "q": 0,
+          "r": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 1,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "q": 0,
+          "r": 1,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 0,
+              "y": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "q": 1,
+          "r": 0,
+          "cost": 0,
+          "branches": [
+            {
+              "seen": 1,
+              "y": 0,
+              "c": 0
+            },
+            {
+              "seen": 1,
+              "y": 1,
+              "c": 1
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 1,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": false
+        },
+        {
+          "visits": 2,
+          "invalid": 0,
+          "unsupported": 0,
+          "blocked": 0,
+          "worst": 0,
+          "irreversible": 0,
+          "history": 1,
+          "zeroReversible": true
+        }
+      ]
+    }
+  ]
+}
