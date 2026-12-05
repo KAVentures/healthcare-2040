@@ -1,0 +1,11 @@
+# Fault model, adversarial cases and explicit exclusions
+
+The fault matrix exercises twenty deterministic publication or recovery scenarios for every successive certificate in the synthetic grid. It includes missing/torn staged objects, stale epoch and head, duplicate publication, corrupt or missing authoritative head, reference mismatch, forged declared upper, invalid witness, dropped and duplicate cut prefixes, wrong design, wrong revision, wrong exactness, ancestor overlap and out-of-range option index. The altered proof is validated even if its JSON is syntactically valid.
+
+A dropped cut must not be accepted just because the remaining bounds look plausible: omitted subtrees may contain the largest retained score. A duplicate or overlapping cut can invalidate accounting and hide checker defects; the trie rejects both. A forged upper is rejected even when it is conservatively larger, because the versioned schema promises the recomputed deterministic value. An intentionally wider alternative bound would require a separately defined certificate type.
+
+The fault model is intentionally bounded. It does not model malicious storage administrators, authenticated transport, compromised computation, rollback of the entire store, epoch integer overflow in long-lived services, distributed split brain, Byzantine replicas, clock errors, corruption of the trusted design, large denial-of-service proofs, privacy attacks or actual power-loss durability. The simulated store trusts the current epoch/head and a common process. A replay of an old complete store may not be detectable without an independent monotonic authority.
+
+Do not use the model as evidence that SQLite, PostgreSQL, a filesystem, an object store or a particular cloud configuration is safe. For a real implementation, explicitly state the threat and crash model, configure durability, enforce transactional CAS and immutable body storage, protect proof access, and perform authorized fault injection against actual deployment infrastructure.
+
+A statistical proof verifies a constrained count under its assumptions. It cannot certify that the reference evidence is accurate, patients received necessary care, or an AI workflow caused better outcomes. Known safety events remain actionable even if storage, proof verification or the audit fails.

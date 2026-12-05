@@ -1,0 +1,14 @@
+{
+  "designs": 512,
+  "oracleLeaves": 34132,
+  "certificates": 2048,
+  "proofNodes": 6974,
+  "proofLeaves": 5472,
+  "exactCertificates": 1561,
+  "monotoneChecks": 2048,
+  "faultChecks": 40960,
+  "rejections": 28672,
+  "oldRecovered": 28672,
+  "newRecovered": 6144,
+  "unavailable": 6144
+}
