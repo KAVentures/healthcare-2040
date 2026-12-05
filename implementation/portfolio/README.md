@@ -132,3 +132,7 @@ Use the [closed-loop follow-up delivery playbook](FOLLOWUP_DELIVERY_PLAYBOOK.md)
 ## Finance the completed follow-up pathway
 
 Use the [capacity and financing dossier](FOLLOWUP_CAPACITY_FINANCING.md) with the [follow-up delivery playbook](FOLLOWUP_DELIVERY_PLAYBOOK.md). Measure actual cash expenditure, resource use, protected ordinary work, receiving capacity, patient outcomes and staff burden separately. The [synthetic planning study](../../research/simulations/followup-capacity-financing/README.md) illustrates possible constraints, not a local staffing or budget recommendation.
+
+## Evaluate actual follow-up value before scale
+
+Use the [prospective clinical and economic protocol](../../research/evidence-pilots/followup-delivery-economics/PROTOCOL.md) and [local measurement specification](../../research/evidence-pilots/followup-delivery-economics/MEASUREMENT.md) with the existing follow-up delivery and financing dossiers. These are unapproved research proposals, not clinical exposure authorization.
