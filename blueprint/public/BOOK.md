@@ -664,6 +664,13 @@ Sometimes the information available to researchers is incomplete, so several dif
 Services should explain what they can establish, what remains uncertain and how necessary care will continue. People should be able to express preferences through appropriate routes without being penalized for not using a digital service or for leaving an optional question unanswered.
 
 
+## Check what happened, not only what the record says
+
+Imagine that two reviewers look at the same hospital record and agree that a follow-up step is complete. If the record itself is wrong, their agreement does not necessarily mean the step actually happened. An evaluation of new technology should therefore look at how the service checks actual care, handles missing information and corrects mistakes.
+
+The problem of assessing medical tests without a perfectly accurate reference has been studied in medical statistics.[^hc-e658] The project's [fictional research example](../../research/simulations/adjudication-error-assurance/README.md) shows why even agreement between reviewers may leave uncertainty. It does not show that a particular hospital or AI system made errors. People whose records are incomplete should not simply disappear from a service evaluation. The goal is to learn whether care improved while protecting access, privacy and the ability to get help from the responsible team.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -875,3 +882,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e460]: Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. [Canonical E460](../../evidence/SOURCES.md#e460). Official Overview and Action passages rechecked 2026-12-05.
 
 [^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../evidence/SOURCES.md#e656).
+
+[^hc-e658]: Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/. PubMed record and Abstract checked 2026-12-06; methodology, not actual reviewer accuracy. [Canonical E658](../../evidence/SOURCES.md#e658).
