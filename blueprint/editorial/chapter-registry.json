@@ -1,6 +1,6 @@
 {
   "version": "0.3-draft.2",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
@@ -537,7 +537,10 @@
         "C199",
         "C200",
         "C201",
-        "C231"
+        "C231",
+        "C294",
+        "C295",
+        "C296"
       ],
       "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"

@@ -117,6 +117,18 @@ A physician may gain substantial time from better information processing, yet a 
 
 The project's [synthetic multi-resource model](../../research/simulations/multiresource-2040/README.md) demonstrates these dependencies. It is not a staffing tool. Appropriate patient care, professional competence, meaningful outcomes and reliable escalation must be evaluated directly.
 
+### Make result access and clinical follow-up distinct
+
+A patient may see an investigation result before the clinical team discusses it. A survey of previous portal users at four US centers found that most respondents answering the preference question wanted immediate access, but its low response rate and prior-use eligibility limit generalization (C294). A later single-center survey with verified recent result viewing found that a subset had meaningful worry while waiting (C296); it did not establish the causal effect of portal timing. [^hc-e635][^hc-e637]
+
+Do not assume clearer text will make the inbox disappear. A 2025 observational quality improvement study of curated explanations found no clinically meaningful overall change in messaging after release of selected test results (C295). It did not measure understanding or clinician time. [^hc-e636]
+
+For a proposed local pilot, explain before ordering what the test is for, how results may arrive and which team remains responsible. Keep the original value, units, reference interval, collection time and source distinguishable from any AI explanation. Do not equate an out-of-range flag with urgency or a normal flag with absence of disease. Define a coverage arrangement for leave, transfers, amended results and failed contact. If the patient sees a message first, they should be able to ask for clarification through a supported route without losing their place in the clinical pathway.
+
+The result-review system should distinguish released, accessed, clinically assessed, communicated, action ordered, action completed and unresolved. An AI draft or a portal read receipt must not close a result obligation. Measure whether appropriate care was completed, whether patients understood the next step, which messages required a clinician, and whether work moved to nurses, interpreters or family members. Use the same definitions in the comparator pathway.
+
+The [proposed evaluation protocol](../../research/evidence-reviews/2026-result-access-and-responsibility.md) includes sample workflow and escalation tests. It is not a clinical guideline or authorization to deploy an unvalidated tool.
+
 ## 6. Your specialty may change differently from another
 
 The project proposes task-specific plans for twelve clinical disciplines. A radiologist, surgeon, psychiatrist and community nurse work with different types of information, physical demands and clinical responsibilities. The same model capability can therefore produce different benefits and risks.
@@ -886,3 +898,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
 
 [^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).
+
+[^hc-e635]: Steitz BD, Turer RW, Lin CT, et al. Perspectives of Patients About Immediate Access to Test Results Through an Online Patient Portal. JAMA Network Open. 2023;6(3):e233572. https://doi.org/10.1001/jamanetworkopen.2023.3572 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10028486/ [Source record E635](../../evidence/SOURCES.md#e635).
+
+[^hc-e636]: Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/ [Source record E636](../../evidence/SOURCES.md#e636).
+
+[^hc-e637]: Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/ [Source record E637](../../evidence/SOURCES.md#e637).

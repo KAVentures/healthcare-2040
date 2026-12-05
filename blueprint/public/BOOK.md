@@ -187,6 +187,16 @@ Researchers already know that some preventive programmes can delay disease over 
 
 A device may detect a change before a person notices it. That is valuable only if it leads to appropriate assessment and care. More notifications do not necessarily mean better health. The future we should work toward is one where unnecessary investigations and worry are reduced, important care is not missed, and you retain meaningful choice about optional monitoring. Healthcare organizations must measure those outcomes rather than count how often people use an app.
 
+### Seeing a test result should not mean being left on your own
+
+A future healthcare service could let you see your results promptly and help you understand what they mean. Some people want access before they speak to their care team; others want support when reading difficult information. In a survey of people who had already used online test results at four US medical centers, most respondents wanted immediate access, even before a healthcare professional reviewed the result. Fewer than one in five people who received the survey responded, so it does not tell us what everyone wants. Another survey found that some people were worried while waiting for results, while most reported less anxiety after viewing them. [^hc-e635][^hc-e637]
+
+Better explanations are worth pursuing, but they are not a substitute for care. One study found that adding clearer information to selected test results made little overall difference to how often people sent messages to their healthcare team. It did not show whether people understood their results better. [^hc-e636]
+
+Imagine that you receive a result in an app. The original report is visible, the explanation is clearly labeled, and you can see which team is responsible and how to ask questions. If you need another test or appointment, the team still has to make sure that the appropriate next step happens. You should not lose access to care if you cannot use the app, need an interpreter or prefer another way to communicate.
+
+This is a proposal for better healthcare, not a promise that every service already operates this way. An AI explanation should never be the only way to get help or be treated as proof that the responsible team has reviewed your result. The success of a new service should be judged by whether people understand what happens next and receive appropriate care, not just by how many results were sent or messages avoided.
+
 ## 8. Will healthcare become cheaper?
 
 Better technology may reduce the resources required for some tasks. That could make it possible to help more people, improve care or reduce costs. But the total amount spent on healthcare does not automatically fall.
@@ -783,3 +793,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
 
 [^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).
+
+[^hc-e635]: Steitz BD, Turer RW, Lin CT, et al. Perspectives of Patients About Immediate Access to Test Results Through an Online Patient Portal. JAMA Network Open. 2023;6(3):e233572. https://doi.org/10.1001/jamanetworkopen.2023.3572 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10028486/ [Source record E635](../../evidence/SOURCES.md#e635).
+
+[^hc-e636]: Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/ [Source record E636](../../evidence/SOURCES.md#e636).
+
+[^hc-e637]: Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/ [Source record E637](../../evidence/SOURCES.md#e637).
