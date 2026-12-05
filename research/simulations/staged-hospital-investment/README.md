@@ -5,6 +5,7 @@
 - [Pathway model and assumptions](MODEL.md)
 - [Optimization and proof](DECISION.md)
 - [Results and interpretation](RESULTS.md)
+- [Predecessor cross-check and prefix-gate sensitivity](CROSSCHECK.md), [script](crosscheck.mjs) and [summary](crosscheck-summary.json)
 - [Prospective evaluation protocol](PROTOCOL.md)
 - [Clinical and equity safeguards](SAFEGUARDS.md)
 - [Reproduction and data dictionary](REPRODUCE.md)
