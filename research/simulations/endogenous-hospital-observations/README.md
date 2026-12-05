@@ -5,6 +5,7 @@
 - [Observation model](OBSERVATIONS.md)
 - [Optimization and missingness theorem](DECISIONS.md)
 - [Results and worked cases](RESULTS.md)
+- [Fallback repair and threshold sensitivity](FALLBACK.md), [independent diagnostic](fallback.mjs), [summary](fallback-summary.json), [fallback results](fallback-results.csv), [threshold results](threshold-results.csv)
 - [Field study design and safeguards](PROTOCOL.md)
 - [Reproduction and limitations](REPRODUCE.md)
 - [Executable model](model.mjs), [summary](summary.json), [paired policies](policy-results.csv)
