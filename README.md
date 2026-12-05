@@ -558,3 +558,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Staged hospital investment under measurement failure
 
 [Research package](research/simulations/staged-measurement-failure/README.md) · [Decision proof](research/simulations/staged-measurement-failure/DECISION.md) · [Executed results](research/simulations/staged-measurement-failure/RESULTS.md) · [Prospective protocol](research/simulations/staged-measurement-failure/PROTOCOL.md) · [Three audience briefs](research/simulations/staged-measurement-failure/AUDIENCES.md). Recomputes the 31,104 fictional pathway simulations of the staged-investment bank; 576 new matched measurement-reliability designs and 4,032 exact policy optimizations. No actual hospital outcomes, procurement or clinical authorization.
+
+## Redundant hospital measurements and common-cause failure
+
+[Research package](research/simulations/redundant-measurement/README.md) · [Decision proofs](research/simulations/redundant-measurement/DECISION.md) · [Executed results](research/simulations/redundant-measurement/RESULTS.md) · [Fault expansion audit](research/simulations/redundant-measurement/HOLDOUT.md) · [Local protocol](research/simulations/redundant-measurement/PROTOCOL.md) · [Three audience briefs](research/simulations/redundant-measurement/AUDIENCES.md). Reuses the fictional pathway bank in two separate experiments; 8,064 architecture rows and 4,032 paired fault-expansion configurations. No clinical deployment inference.
