@@ -1,0 +1,1352 @@
+{
+  "status": "finite synthetic versioned digital effects, not actual clinical care",
+  "totals": {
+    "systems": 128,
+    "states": 4098837,
+    "edges": 21162901,
+    "assertions": 29362343
+  },
+  "full": [
+    {
+      "mode": "snapshot",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 901308,
+      "edges": 4828256,
+      "assertions": 6630911,
+      "counts": {
+        "broken": 533284,
+        "invalidCurrent": 321244,
+        "stale": 532076,
+        "wrongVersion": 304344,
+        "duplicates": 361492,
+        "falseClose": 45712,
+        "closedNotCurrent": 43696
+      },
+      "witnesses": {
+        "broken": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 0,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "invalidCurrent": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 0,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "path": [
+            "send 1/0",
+            "withdraw",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 0,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 1,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "wrongVersion": {
+          "path": [
+            "send 1/0",
+            "revise dependency contract",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 1,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 1,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "duplicates": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "send 1/0",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 1,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "falseClose": {
+          "path": [
+            "send 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "send 2/1",
+            "deliver 2/0",
+            "deliver 1/0",
+            "deliver 2/1",
+            "declare current generation complete"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 13,
+            "keys": 0,
+            "ack": 13,
+            "closed": 1,
+            "stale": 1,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 1,
+            "tries": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "closedNotCurrent": {
+          "path": [
+            "send 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "send 2/1",
+            "deliver 2/0",
+            "deliver 1/0",
+            "deliver 2/1",
+            "declare current generation complete"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 13,
+            "keys": 0,
+            "ack": 13,
+            "closed": 1,
+            "stale": 1,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 1,
+            "tries": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "currentAuthority",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 853776,
+      "edges": 4565686,
+      "assertions": 6273278,
+      "counts": {
+        "broken": 505444,
+        "invalidCurrent": 308808,
+        "wrongVersion": 287984,
+        "stale": 484544,
+        "duplicates": 342112,
+        "falseClose": 45712,
+        "closedNotCurrent": 43696
+      },
+      "witnesses": {
+        "broken": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 0,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "invalidCurrent": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 0,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "wrongVersion": {
+          "path": [
+            "send 1/0",
+            "revise dependency contract",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 1,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 1,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "path": [
+            "send 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 1,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "duplicates": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "send 1/0",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 1,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "falseClose": {
+          "path": [
+            "send 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "send 2/1",
+            "deliver 2/0",
+            "deliver 1/0",
+            "deliver 2/1",
+            "declare current generation complete"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 13,
+            "keys": 0,
+            "ack": 13,
+            "closed": 1,
+            "stale": 1,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 1,
+            "tries": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "closedNotCurrent": {
+          "path": [
+            "send 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "send 2/1",
+            "deliver 2/0",
+            "deliver 1/0",
+            "deliver 2/1",
+            "declare current generation complete"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 13,
+            "keys": 0,
+            "ack": 13,
+            "closed": 1,
+            "stale": 1,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 1,
+            "tries": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "versionFence",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 249144,
+      "edges": 1507228,
+      "assertions": 2005529,
+      "counts": {
+        "broken": 135128,
+        "invalidCurrent": 75620,
+        "duplicates": 87248
+      },
+      "witnesses": {
+        "broken": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 0,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "invalidCurrent": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 0,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "duplicates": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "send 1/0",
+            "deliver 1/0"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 0,
+            "ack": 1,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 1,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "epochKey",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 161896,
+      "edges": 1034084,
+      "assertions": 1357884,
+      "counts": {
+        "broken": 86704,
+        "invalidCurrent": 50220
+      },
+      "witnesses": {
+        "broken": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 2,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "invalidCurrent": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 2,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "stableStepKey",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 152128,
+      "edges": 980974,
+      "assertions": 1285265,
+      "counts": {
+        "broken": 80500,
+        "invalidCurrent": 50532,
+        "wrongReceipt": 77040,
+        "falseClose": 13488,
+        "closedNotCurrent": 9264
+      },
+      "witnesses": {
+        "broken": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 2,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "invalidCurrent": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 2,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "wrongReceipt": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "deliver 2/0"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 0,
+            "hist": 1,
+            "keys": 1,
+            "ack": 5,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 1,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "falseClose": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "send 2/1",
+            "deliver 2/0",
+            "deliver 2/1",
+            "declare current generation complete"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 9,
+            "keys": 3,
+            "ack": 13,
+            "closed": 1,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 1,
+            "falseClose": 1,
+            "tries": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "closedNotCurrent": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/0",
+            "send 2/1",
+            "deliver 2/0",
+            "deliver 2/1",
+            "declare current generation complete"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 0,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 9,
+            "keys": 3,
+            "ack": 13,
+            "closed": 1,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 1,
+            "falseClose": 1,
+            "tries": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "generationKey",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 161896,
+      "edges": 1034084,
+      "assertions": 1357886,
+      "counts": {
+        "broken": 86704,
+        "invalidCurrent": 50220
+      },
+      "witnesses": {
+        "broken": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 2,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "invalidCurrent": {
+          "path": [
+            "send 1/1",
+            "deliver 1/1"
+          ],
+          "state": {
+            "epoch": 1,
+            "version": 0,
+            "authorized": 1,
+            "a": 0,
+            "b": 1,
+            "hist": 2,
+            "keys": 2,
+            "ack": 2,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 1,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "generationGuard",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 75192,
+      "edges": 478587,
+      "assertions": 628983,
+      "counts": {
+        "invalidCurrent": 11424
+      },
+      "witnesses": {
+        "invalidCurrent": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/1",
+            "deliver 2/1",
+            "revise dependency contract"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 1,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 9,
+            "keys": 9,
+            "ack": 9,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "generationGuardClosure",
+      "b": {
+        "attempts": 2,
+        "reauthorize": true,
+        "revise": true,
+        "loss": true,
+        "drop": true
+      },
+      "states": 71060,
+      "edges": 446860,
+      "assertions": 588993,
+      "counts": {
+        "invalidCurrent": 11424
+      },
+      "witnesses": {
+        "invalidCurrent": {
+          "path": [
+            "send 1/0",
+            "deliver 1/0",
+            "withdraw",
+            "reauthorize generation 2",
+            "send 2/1",
+            "deliver 2/1",
+            "revise dependency contract"
+          ],
+          "state": {
+            "epoch": 2,
+            "version": 1,
+            "authorized": 1,
+            "a": 1,
+            "b": 2,
+            "hist": 9,
+            "keys": 9,
+            "ack": 9,
+            "closed": 0,
+            "stale": 0,
+            "wrongVersion": 0,
+            "broken": 0,
+            "duplicates": 0,
+            "wrongReceipt": 0,
+            "falseClose": 0,
+            "tries": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "pending": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "systems": [
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":46,"edges":65,"assertions":167,"counts":{"broken":14,"invalidCurrent":9,"stale":8}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":82,"edges":115,"assertions":289,"counts":{"broken":32,"invalidCurrent":18,"stale":20}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":146,"edges":279,"assertions":585,"counts":{"broken":48,"invalidCurrent":33,"stale":28,"wrongVersion":34}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":266,"edges":525,"assertions":1071,"counts":{"broken":108,"invalidCurrent":66,"stale":68,"wrongVersion":76}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":1232,"edges":2759,"assertions":5253,"counts":{"broken":526,"invalidCurrent":252,"stale":580,"falseClose":36,"closedNotCurrent":72}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":4076,"edges":9709,"assertions":17891,"counts":{"broken":1948,"invalidCurrent":612,"stale":2416,"falseClose":96,"closedNotCurrent":192}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":4902,"edges":14391,"assertions":24229,"counts":{"broken":2304,"invalidCurrent":1741,"stale":2288,"wrongVersion":1374,"falseClose":140,"closedNotCurrent":180}},
+    {"mode":"snapshot","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":15490,"edges":50702,"assertions":81716,"counts":{"broken":8192,"invalidCurrent":5638,"stale":8812,"wrongVersion":4708,"falseClose":376,"closedNotCurrent":472}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":304,"edges":587,"assertions":1210,"counts":{"broken":127,"invalidCurrent":55,"stale":62,"duplicates":90}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":648,"edges":1517,"assertions":2828,"counts":{"broken":299,"invalidCurrent":110,"stale":158,"duplicates":210}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":1162,"edges":2902,"assertions":5245,"counts":{"broken":507,"invalidCurrent":223,"stale":234,"wrongVersion":350,"duplicates":342}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":2526,"edges":7780,"assertions":12851,"counts":{"broken":1189,"invalidCurrent":446,"stale":594,"wrongVersion":822,"duplicates":798}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":38652,"edges":126437,"assertions":203776,"counts":{"broken":18676,"invalidCurrent":4955,"stale":21312,"duplicates":14768,"falseClose":2504,"closedNotCurrent":4296}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":179452,"edges":768837,"assertions":1127776,"counts":{"broken":89076,"invalidCurrent":13460,"stale":110312,"duplicates":73760,"falseClose":7136,"closedNotCurrent":12384}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":196407,"edges":791361,"assertions":1184214,"counts":{"broken":110838,"invalidCurrent":70968,"stale":104719,"wrongVersion":63808,"duplicates":74243,"falseClose":15772,"closedNotCurrent":15096}},
+    {"mode":"snapshot","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":901308,"edges":4828256,"assertions":6630911,"counts":{"broken":533284,"invalidCurrent":321244,"stale":532076,"wrongVersion":304344,"duplicates":361492,"falseClose":45712,"closedNotCurrent":43696}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":38,"edges":61,"assertions":143,"counts":{"broken":10,"invalidCurrent":6}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":62,"edges":103,"assertions":233,"counts":{"broken":22,"invalidCurrent":12}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":118,"edges":251,"assertions":497,"counts":{"broken":34,"invalidCurrent":22,"wrongVersion":24}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":198,"edges":445,"assertions":851,"counts":{"broken":74,"invalidCurrent":44,"wrongVersion":52}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":1152,"edges":2615,"assertions":4950,"counts":{"broken":486,"invalidCurrent":222,"stale":500,"falseClose":36,"closedNotCurrent":72}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":3876,"edges":9209,"assertions":16992,"counts":{"broken":1848,"invalidCurrent":552,"stale":2216,"falseClose":96,"closedNotCurrent":192}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":4566,"edges":13559,"assertions":22726,"counts":{"broken":2136,"invalidCurrent":1610,"wrongVersion":1274,"stale":1952,"falseClose":140,"closedNotCurrent":180}},
+    {"mode":"currentAuthority","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":14670,"edges":47926,"assertions":77301,"counts":{"broken":7782,"invalidCurrent":5376,"wrongVersion":4468,"stale":7992,"falseClose":376,"closedNotCurrent":472}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":242,"edges":539,"assertions":1034,"counts":{"broken":96,"invalidCurrent":40,"duplicates":60}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":490,"edges":1337,"assertions":2328,"counts":{"broken":220,"invalidCurrent":80,"duplicates":140}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":928,"edges":2600,"assertions":4471,"counts":{"broken":390,"invalidCurrent":166,"wrongVersion":264,"duplicates":228}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":1932,"edges":6722,"assertions":10601,"counts":{"broken":892,"invalidCurrent":332,"wrongVersion":604,"duplicates":532}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":36312,"edges":120007,"assertions":192667,"counts":{"broken":17506,"invalidCurrent":4490,"stale":18972,"duplicates":13708,"falseClose":2504,"closedNotCurrent":4296}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":170556,"edges":728371,"assertions":1069519,"counts":{"broken":84628,"invalidCurrent":12380,"stale":101416,"duplicates":70320,"falseClose":7136,"closedNotCurrent":12384}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":184102,"edges":748585,"assertions":1116829,"counts":{"broken":103932,"invalidCurrent":67282,"wrongVersion":59760,"stale":92414,"duplicates":68536,"falseClose":15772,"closedNotCurrent":15096}},
+    {"mode":"currentAuthority","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":853776,"edges":4565686,"assertions":6273278,"counts":{"broken":505444,"invalidCurrent":308808,"wrongVersion":287984,"stale":484544,"duplicates":342112,"falseClose":45712,"closedNotCurrent":43696}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":38,"edges":61,"assertions":145,"counts":{"broken":10,"invalidCurrent":6}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":62,"edges":103,"assertions":235,"counts":{"broken":22,"invalidCurrent":12}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":94,"edges":219,"assertions":415,"counts":{"broken":22,"invalidCurrent":14}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":146,"edges":365,"assertions":665,"counts":{"broken":48,"invalidCurrent":28}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":652,"edges":1685,"assertions":2997,"counts":{"broken":236,"invalidCurrent":132}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":1660,"edges":4741,"assertions":8069,"counts":{"broken":740,"invalidCurrent":300}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":2002,"edges":6903,"assertions":10915,"counts":{"broken":714,"invalidCurrent":514}},
+    {"mode":"versionFence","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":4798,"edges":18784,"assertions":28388,"counts":{"broken":2198,"invalidCurrent":1484}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":242,"edges":539,"assertions":1036,"counts":{"broken":96,"invalidCurrent":40,"duplicates":60}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":490,"edges":1337,"assertions":2330,"counts":{"broken":220,"invalidCurrent":80,"duplicates":140}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":664,"edges":1956,"assertions":3297,"counts":{"broken":258,"invalidCurrent":110,"duplicates":144}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":1328,"edges":4840,"assertions":7509,"counts":{"broken":590,"invalidCurrent":220,"duplicates":336}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":17340,"edges":63915,"assertions":98608,"counts":{"broken":8020,"invalidCurrent":2740,"duplicates":5600}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":69140,"edges":338943,"assertions":477236,"counts":{"broken":33920,"invalidCurrent":6880,"duplicates":25720}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":64204,"edges":291870,"assertions":420291,"counts":{"broken":32000,"invalidCurrent":18670,"duplicates":19350}},
+    {"mode":"versionFence","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":249144,"edges":1507228,"assertions":2005529,"counts":{"broken":135128,"invalidCurrent":75620,"duplicates":87248}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":38,"edges":61,"assertions":145,"counts":{"broken":10,"invalidCurrent":6}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":62,"edges":103,"assertions":235,"counts":{"broken":22,"invalidCurrent":12}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":94,"edges":219,"assertions":415,"counts":{"broken":22,"invalidCurrent":14}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":146,"edges":365,"assertions":665,"counts":{"broken":48,"invalidCurrent":28}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":652,"edges":1685,"assertions":2997,"counts":{"broken":236,"invalidCurrent":132}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":1660,"edges":4741,"assertions":8069,"counts":{"broken":740,"invalidCurrent":300}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":2002,"edges":6903,"assertions":10915,"counts":{"broken":714,"invalidCurrent":514}},
+    {"mode":"epochKey","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":4798,"edges":18784,"assertions":28388,"counts":{"broken":2198,"invalidCurrent":1484}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":182,"edges":439,"assertions":811,"counts":{"broken":66,"invalidCurrent":30}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":350,"edges":1061,"assertions":1769,"counts":{"broken":150,"invalidCurrent":60}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":520,"edges":1632,"assertions":2680,"counts":{"broken":186,"invalidCurrent":86}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":992,"edges":3948,"assertions":5940,"counts":{"broken":422,"invalidCurrent":172}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":11740,"edges":45609,"assertions":69097,"counts":{"broken":5220,"invalidCurrent":1980}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":43420,"edges":225725,"assertions":312573,"counts":{"broken":21060,"invalidCurrent":4860}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":44854,"edges":213585,"assertions":303301,"counts":{"broken":21448,"invalidCurrent":13032}},
+    {"mode":"epochKey","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":161896,"edges":1034084,"assertions":1357884,"counts":{"broken":86704,"invalidCurrent":50220}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":38,"edges":61,"assertions":145,"counts":{"broken":10,"invalidCurrent":6}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":62,"edges":103,"assertions":235,"counts":{"broken":22,"invalidCurrent":12}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":94,"edges":219,"assertions":415,"counts":{"broken":22,"invalidCurrent":14}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":146,"edges":365,"assertions":665,"counts":{"broken":48,"invalidCurrent":28}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":652,"edges":1685,"assertions":3024,"counts":{"broken":236,"invalidCurrent":132,"wrongReceipt":92,"falseClose":16,"closedNotCurrent":16}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":1596,"edges":4709,"assertions":7936,"counts":{"broken":708,"invalidCurrent":300,"wrongReceipt":472,"falseClose":40,"closedNotCurrent":40}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":2014,"edges":6916,"assertions":10979,"counts":{"broken":722,"invalidCurrent":538,"wrongReceipt":252,"falseClose":58,"closedNotCurrent":42}},
+    {"mode":"stableStepKey","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":4690,"edges":18648,"assertions":28063,"counts":{"broken":2154,"invalidCurrent":1472,"wrongReceipt":1244,"falseClose":140,"closedNotCurrent":100}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":182,"edges":439,"assertions":811,"counts":{"broken":66,"invalidCurrent":30}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":350,"edges":1061,"assertions":1769,"counts":{"broken":150,"invalidCurrent":60}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":520,"edges":1632,"assertions":2680,"counts":{"broken":186,"invalidCurrent":86}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":992,"edges":3948,"assertions":5940,"counts":{"broken":422,"invalidCurrent":172}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":11740,"edges":45609,"assertions":69124,"counts":{"broken":5220,"invalidCurrent":1980,"wrongReceipt":3708,"falseClose":864,"closedNotCurrent":864}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":38236,"edges":200669,"assertions":277176,"counts":{"broken":18468,"invalidCurrent":4860,"wrongReceipt":18936,"falseClose":2376,"closedNotCurrent":2376}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":46774,"edges":222672,"assertions":316255,"counts":{"broken":22396,"invalidCurrent":15132,"wrongReceipt":15792,"falseClose":5016,"closedNotCurrent":3480}},
+    {"mode":"stableStepKey","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":152128,"edges":980974,"assertions":1285265,"counts":{"broken":80500,"invalidCurrent":50532,"wrongReceipt":77040,"falseClose":13488,"closedNotCurrent":9264}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":38,"edges":61,"assertions":147,"counts":{"broken":10,"invalidCurrent":6}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":62,"edges":103,"assertions":237,"counts":{"broken":22,"invalidCurrent":12}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":94,"edges":219,"assertions":417,"counts":{"broken":22,"invalidCurrent":14}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":146,"edges":365,"assertions":667,"counts":{"broken":48,"invalidCurrent":28}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":652,"edges":1685,"assertions":2999,"counts":{"broken":236,"invalidCurrent":132}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":1660,"edges":4741,"assertions":8071,"counts":{"broken":740,"invalidCurrent":300}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":2002,"edges":6903,"assertions":10917,"counts":{"broken":714,"invalidCurrent":514}},
+    {"mode":"generationKey","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":4798,"edges":18784,"assertions":28390,"counts":{"broken":2198,"invalidCurrent":1484}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":182,"edges":439,"assertions":813,"counts":{"broken":66,"invalidCurrent":30}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":350,"edges":1061,"assertions":1771,"counts":{"broken":150,"invalidCurrent":60}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":520,"edges":1632,"assertions":2682,"counts":{"broken":186,"invalidCurrent":86}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":992,"edges":3948,"assertions":5942,"counts":{"broken":422,"invalidCurrent":172}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":11740,"edges":45609,"assertions":69099,"counts":{"broken":5220,"invalidCurrent":1980}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":43420,"edges":225725,"assertions":312575,"counts":{"broken":21060,"invalidCurrent":4860}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":44854,"edges":213585,"assertions":303303,"counts":{"broken":21448,"invalidCurrent":13032}},
+    {"mode":"generationKey","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":161896,"edges":1034084,"assertions":1357886,"counts":{"broken":86704,"invalidCurrent":50220}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":28,"edges":50,"assertions":110,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":40,"edges":77,"assertions":161,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":72,"edges":182,"assertions":330,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":98,"edges":277,"assertions":477,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":416,"edges":1150,"assertions":1986,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":920,"edges":2792,"assertions":4636,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":1288,"edges":4744,"assertions":7332,"counts":{"invalidCurrent":40}},
+    {"mode":"generationGuard","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":2600,"edges":10902,"assertions":16114,"counts":{"invalidCurrent":224}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":116,"edges":282,"assertions":518,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":200,"edges":613,"assertions":1017,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":334,"edges":1054,"assertions":1726,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":570,"edges":2288,"assertions":3432,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":6520,"edges":25442,"assertions":38486,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":22360,"edges":116520,"assertions":161244,"counts":{}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":23406,"edges":111888,"assertions":158712,"counts":{"invalidCurrent":1848}},
+    {"mode":"generationGuard","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":75192,"edges":478587,"assertions":628983,"counts":{"invalidCurrent":11424}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":28,"edges":50,"assertions":111,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":40,"edges":77,"assertions":162,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":72,"edges":182,"assertions":331,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":98,"edges":277,"assertions":478,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":404,"edges":1110,"assertions":1923,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":906,"edges":2730,"assertions":4547,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":1248,"edges":4592,"assertions":7101,"counts":{"invalidCurrent":40}},
+    {"mode":"generationGuardClosure","b":{"attempts":1,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":2554,"edges":10674,"assertions":15795,"counts":{"invalidCurrent":224}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":false,"drop":true},"states":116,"edges":277,"assertions":514,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":false,"revise":false,"loss":true,"drop":true},"states":200,"edges":608,"assertions":1013,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":false,"drop":true},"states":320,"edges":988,"assertions":1633,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":false,"revise":true,"loss":true,"drop":true},"states":556,"edges":2202,"assertions":3319,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":false,"drop":true},"states":5980,"edges":22570,"assertions":34535,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":true,"revise":false,"loss":true,"drop":true},"states":21388,"edges":109526,"assertions":152307,"counts":{}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":false,"drop":true},"states":20960,"edges":98005,"assertions":139938,"counts":{"invalidCurrent":1848}},
+    {"mode":"generationGuardClosure","b":{"attempts":2,"reauthorize":true,"revise":true,"loss":true,"drop":true},"states":71060,"edges":446860,"assertions":588993,"counts":{"invalidCurrent":11424}}
+  ]
+}
