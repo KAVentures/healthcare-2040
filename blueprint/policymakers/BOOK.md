@@ -742,6 +742,10 @@ Require independently checked conservative computational proofs and tested trans
 
 Require independently verified mathematical results to be published through tested, version-aware transactional mechanisms; audit the actual storage engine and relevant defects before deployment. Preserve distinct clinical, subgroup and statistical governance requirements. See [the integrated synthetic SQLite experiment](../../research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md), which does not establish production durability or clinical effectiveness.
 
+### Strict audit interchange and ambiguous publication
+
+Require strict and independently verified proof interchange, explicit work-limit failure states and transactional reconciliation of ambiguous publication acknowledgments. Historical receipts do not establish current assurance, and clinical outcomes and group-specific evaluation remain separate requirements. See [the synthetic wire and receipt study](../../research/evidence-pilots/deimplementation/strict-audit-wire-receipts/README.md), which does not establish storage durability, clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

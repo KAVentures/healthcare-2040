@@ -1,0 +1,485 @@
+{
+  "totals": {
+    "designs": 1152,
+    "assignments": 162152,
+    "proofs": 2304,
+    "work": 1749056,
+    "wireChecks": 2304,
+    "proofRejections": 10368,
+    "limitChecks": 8064,
+    "publicationChecks": 8064,
+    "replayChecks": 10368,
+    "anchorChecks": 4608,
+    "noncanonicalRejections": 13824
+  },
+  "samples": [
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 0,
+        "a": 20,
+        "mix": "uniform",
+        "mode": "predictable"
+      },
+      "old": "6:17",
+      "next": "17:17",
+      "assignments": 30
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 1,
+        "a": 20,
+        "mix": "uniform",
+        "mode": "predictable"
+      },
+      "old": "3:20",
+      "next": "20:20",
+      "assignments": 150
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 2,
+        "a": 20,
+        "mix": "uniform",
+        "mode": "predictable"
+      },
+      "old": "0:22",
+      "next": "22:22",
+      "assignments": 300
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 0,
+        "a": 20,
+        "mix": "uniform",
+        "mode": "all-prefix"
+      },
+      "old": "6:17",
+      "next": "17:17",
+      "assignments": 30
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 1,
+        "a": 20,
+        "mix": "uniform",
+        "mode": "all-prefix"
+      },
+      "old": "3:20",
+      "next": "20:20",
+      "assignments": 150
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 2,
+        "a": 20,
+        "mix": "uniform",
+        "mode": "all-prefix"
+      },
+      "old": "0:22",
+      "next": "22:22",
+      "assignments": 300
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 0,
+        "a": 20,
+        "mix": "low",
+        "mode": "predictable"
+      },
+      "old": "6:17",
+      "next": "17:17",
+      "assignments": 30
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 1,
+        "a": 20,
+        "mix": "low",
+        "mode": "predictable"
+      },
+      "old": "12:20",
+      "next": "20:20",
+      "assignments": 150
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 2,
+        "a": 20,
+        "mix": "low",
+        "mode": "predictable"
+      },
+      "old": "12:22",
+      "next": "22:22",
+      "assignments": 300
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 0,
+        "a": 20,
+        "mix": "low",
+        "mode": "all-prefix"
+      },
+      "old": "6:17",
+      "next": "17:17",
+      "assignments": 30
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 1,
+        "a": 20,
+        "mix": "low",
+        "mode": "all-prefix"
+      },
+      "old": "12:20",
+      "next": "20:20",
+      "assignments": 150
+    },
+    {
+      "design": {
+        "schema": 2,
+        "scope": "synthetic-1",
+        "reference": "r1",
+        "groups": [
+          {
+            "N": 3,
+            "n": 1,
+            "x": 1,
+            "r": 1
+          },
+          {
+            "N": 6,
+            "n": 2,
+            "x": 0,
+            "r": 1
+          },
+          {
+            "N": 4,
+            "n": 3,
+            "x": 1,
+            "r": 1
+          }
+        ],
+        "weights": [
+          1,
+          2,
+          3
+        ],
+        "cap": 2,
+        "a": 20,
+        "mix": "low",
+        "mode": "all-prefix"
+      },
+      "old": "12:22",
+      "next": "22:22",
+      "assignments": 300
+    }
+  ]
+}
