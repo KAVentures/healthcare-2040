@@ -3276,3 +3276,13 @@ Official Cochrane HTML structured abstract, search methods, results and citation
 Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/
 
 Primary PMC HTML summary, methods/results and limitations, and PubMed bibliographic record and conflict disclosure accessed 2026-12-05. Single-center open-label RCT; intervention combines education, preference elicitation and predictions; control education alone. Postrandomization exclusions, multiple comparisons without adjustment, nonblinded clinicians, and no peer-reviewed original model-development/validation publication noted by authors. Funding AHRQ; developer affiliations and institutional royalty agreement disclosed. Not a generative-AI intervention or independent clinical validation.
+
+## E643
+Garcia-Molina H, Salem K. Sagas. Proceedings of the 1987 ACM SIGMOD International Conference on Management of Data. 1987:249–259. https://doi.org/10.1145/38713.38742
+
+Indexed ACM bibliographic record and abstract consulted 2026-12-05 for long-lived transaction decomposition and compensating transactions following partial execution. Direct DOI open failed; full text not appraised. Technical methodology only, not a clinical trial, implementation validation or evidence that physical care can be undone.
+
+## E644
+Microsoft. Compensating Transaction pattern. Azure Architecture Center. Microsoft Learn. Updated 20 April 2026. https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction
+
+Primary HTML Solution, Problems and considerations, and When to use this pattern consulted 2026-12-05. Domain-specific compensation, irreversible steps, compensation failure and audit, and manual review context. Vendor engineering guidance, not a clinical standard, clinical efficacy study or independent appraisal.
