@@ -13,9 +13,10 @@ The previous algorithm produced a conservative upper bound from an in-memory sea
 - [Clinical safeguards and independent validation](VALIDATION.md)
 - [Audience guidance](AUDIENCES.md)
 - [Reproduction and data dictionary](REPRODUCE.md)
+- [Separate real SQLite process-exit probe](SQLITE-PROBE.md), [Python script](sqlite_probe.py) and [probe results](sqlite-probe-summary.json)
 - [Executable model](model.mjs) and [summary](summary.json)
 
-The study uses fictional rosters and a simulated in-memory store with stipulated atomic pointer updates. It is not a tested durable database, security implementation or clinical-effect study. No patient data, actual medical thresholds or deployment authorization.
+The study uses fictional rosters and a simulated in-memory store with stipulated atomic pointer updates. The proof-cut model itself is not a tested durable database, security implementation or clinical-effect study. A separate local SQLite probe tests synthetic body/head transactions under abrupt process exits, not integration with the mathematical checker or power-loss durability. No patient data, actual medical thresholds or deployment authorization.
 
 ## References
 
