@@ -7,7 +7,7 @@ The three standalone JavaScript entry points have no third-party package depende
     node expanded-fault.mjs > reproduced-expanded-fault.json
     node -e "const fs=require('fs');for(const [a,b] of [['summary.json','reproduced-one-round.json'],['adaptive-summary.json','reproduced-repeat-error.json'],['expanded-fault-summary.json','reproduced-expanded-fault.json']]){if(JSON.stringify(JSON.parse(fs.readFileSync(a)))!==JSON.stringify(JSON.parse(fs.readFileSync(b))))process.exit(1)}"
 
-The calculation functions were executed in the authoring runtime. The committed entry points and shell reproduction commands were not separately executed under Node. No CI wait was requested.
+The calculation functions were executed in the authoring runtime. All three source calculations were fetched back and reproduced their stored JSON summaries in the JavaScript authoring runtime; the expanded variant was additionally rerun after adding an explicit equality assertion. The committed entry points and shell reproduction commands were not separately executed under Node. No CI wait was requested.
 
 The expanded-fault entry point intentionally retains the previous experiment's complete grid and comparator architecture with a changed second-reading relation for the common-fault mode. Five comparator architectures are unchanged; their repeated computations are not independent evidence. The summaries preserve factor strata and selected witnesses rather than all repeated events.
 
