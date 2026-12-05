@@ -4902,6 +4902,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Official section rechecked 2026-12-05; not a Swedish legal standard, causal estimate, AI-specific endorsement or independent appraisal."
+    },
+    {
+      "id": "C305",
+      "type": "observation",
+      "text": "A 2026 systematic review of European public health systems included 18 observational studies and described social gradients in use of digital health services, including lower use among older adults and people with less education, fewer socioeconomic resources or limited digital skills. Portal-specific findings were mixed for some determinants.",
+      "sources": [
+        "E653"
+      ],
+      "locator": "Publisher HTML Abstract Results/Conclusions; Results paragraph preceding Figure 4; Discussion",
+      "setting": "European public health systems, heterogeneous digital services and populations",
+      "comparator": "Observational comparisons across social determinants",
+      "outcome": "Access to or use of digital health tools, not completed care",
+      "design": "Systematic review with narrative synthesis of observational studies",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Publisher passages checked 2026-12-05. Heterogeneity, cross-sectional predominance and risk of bias limit causal inference, transfer and clinical-outcome claims; no independent appraisal."
+    },
+    {
+      "id": "C306",
+      "type": "observation",
+      "text": "In a 2025 cross-sectional study of 511 US hospitals with patient portals within a selected 51-county sample, 24 (4.7%) offered portal access in their county's most common language other than English or Spanish.",
+      "sources": [
+        "E654"
+      ],
+      "locator": "PubMed indexed Abstract Results; publisher-indexed Results, Language Accessibility of Hospital Patient Portals",
+      "setting": "Selected 51 US counties in 17 states; 511 hospitals with portals among 514 eligible hospitals",
+      "comparator": "Descriptive platform availability",
+      "outcome": "Portal language availability, not patient-level access, use or clinical outcomes",
+      "design": "Cross-sectional hospital platform assessment",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Indexed abstract and publisher results checked 2026-12-05; direct opens blocked. No national prevalence estimate, local legal conclusion or AI-effect claim; independent appraisal pending."
     }
   ]
 }
