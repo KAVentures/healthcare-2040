@@ -592,3 +592,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Calendar-constrained readiness and staged hospital investment](research/simulations/calendar-constrained-readiness/README.md): exact task precedence and role calendars, aggregate-capacity false feasibility, and contingent portfolio sensitivity.
 
 - [Discordant regional outage signals and verified admission](research/simulations/discordant-outage-signals/README.md): 159,744 matched fictional contexts and 884,736 policy-mode optimizations examine independent site signals, shared admission, rejected proposals and stale capacity. Includes finite proofs, prospective research protocol and three audience briefs; no clinical deployment or staffing recommendation.
+
+- [Nonanticipative calendar recovery](research/simulations/nonanticipative-calendar-recovery/README.md): disruption-sensitive implementation schedules, history-dependent recovery, exact feasibility comparisons and an independently checked counterexample.

@@ -786,6 +786,10 @@ Require role-specific implementation resource plans in addition to financial app
 
 Require independently verified resource calendars and prerequisite schedules alongside financial and aggregate staffing approval. A funded portfolio may still be impossible to activate on time. Protect ordinary-care capacity and evaluate actual outcomes. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
 
+### Adaptive readiness under implementation disruption
+
+Require contingency readiness that is executable with information available at the time, not retrospective knowledge of staffing disruptions. Protect ordinary care and require safe deferral of discretionary changes when resources or evidence are unavailable. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

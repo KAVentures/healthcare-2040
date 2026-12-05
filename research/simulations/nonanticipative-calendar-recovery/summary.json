@@ -1,0 +1,321 @@
+{
+  "ref": {
+    "counts": {
+      "cases": 18432,
+      "nominal": 7956,
+      "clairvoyant": 4928,
+      "online": 4928,
+      "static": 4372,
+      "perfectInformationGap": 0,
+      "adaptivityGain": 556,
+      "disruptionLoss": 3028,
+      "referenceChecks": 3936,
+      "referenceSchedules": 77838,
+      "singleScenarioChecks": 1632
+    },
+    "examples": {
+      "adaptive": {
+        "l": 0,
+        "j": 0,
+        "f": 3,
+        "phase": "early",
+        "m": 0,
+        "mask": 2,
+        "C": [
+          [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "tasks": [
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "values": [
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    }
+  },
+  "counter": {
+    "tasks": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "C": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "clairvoyant": true,
+    "online": false,
+    "reference": {
+      "ok": false,
+      "schedules": 2,
+      "assignments": 0
+    }
+  },
+  "totals": {
+    "matched": 36864,
+    "disruptionSettings": 9437184,
+    "onlineDecisions": 37748736,
+    "comparisonDecisions": 113246208,
+    "uniqueCalls": 1600512,
+    "cacheHits": 36148224,
+    "auditedWitnesses": 2202624,
+    "edges": 149778432,
+    "nestingChecks": 226492416,
+    "nominalGap": 2969904,
+    "clairvoyantGap": 0,
+    "staticGap": 1538304,
+    "onlineInformation": 1256,
+    "nominalInfeasible": 0,
+    "clairvoyantInfeasible": 245760,
+    "onlineInfeasible": 245760,
+    "staticInfeasible": 983040,
+    "maxNominalGap": 12052,
+    "maxClairvoyantGap": 0,
+    "maxStaticGap": 12052,
+    "partitionSteps": 28235600,
+    "cellScans": 7073068
+  },
+  "byFamily": [
+    {
+      "n": 2359296,
+      "nominalGap": 130564,
+      "clairvoyantGap": 0,
+      "staticGap": 0,
+      "onlineInformation": 408
+    },
+    {
+      "n": 2359296,
+      "nominalGap": 531480,
+      "clairvoyantGap": 0,
+      "staticGap": 0,
+      "onlineInformation": 272
+    },
+    {
+      "n": 2359296,
+      "nominalGap": 1074456,
+      "clairvoyantGap": 0,
+      "staticGap": 0,
+      "onlineInformation": 312
+    },
+    {
+      "n": 2359296,
+      "nominalGap": 1233404,
+      "clairvoyantGap": 0,
+      "staticGap": 1538304,
+      "onlineInformation": 264
+    }
+  ],
+  "byDelay": {
+    "1": {
+      "matched": 9216,
+      "disruptionSettings": 2359296,
+      "onlineDecisions": 9437184,
+      "comparisonDecisions": 28311552,
+      "uniqueCalls": 400128,
+      "cacheHits": 9037056,
+      "auditedWitnesses": 550656,
+      "edges": 37444608,
+      "nestingChecks": 56623104,
+      "nominalGap": 731136,
+      "clairvoyantGap": 0,
+      "staticGap": 391680,
+      "onlineInformation": 192,
+      "nominalInfeasible": 0,
+      "clairvoyantInfeasible": 61440,
+      "onlineInfeasible": 61440,
+      "staticInfeasible": 245760,
+      "maxNominalGap": 12052,
+      "maxClairvoyantGap": 0,
+      "maxStaticGap": 12052,
+      "partitionSteps": 5346800,
+      "cellScans": 769556
+    },
+    "3": {
+      "matched": 9216,
+      "disruptionSettings": 2359296,
+      "onlineDecisions": 9437184,
+      "comparisonDecisions": 28311552,
+      "uniqueCalls": 400128,
+      "cacheHits": 9037056,
+      "auditedWitnesses": 550656,
+      "edges": 37444608,
+      "nestingChecks": 56623104,
+      "nominalGap": 746180,
+      "clairvoyantGap": 0,
+      "staticGap": 391680,
+      "onlineInformation": 864,
+      "nominalInfeasible": 0,
+      "clairvoyantInfeasible": 61440,
+      "onlineInfeasible": 61440,
+      "staticInfeasible": 245760,
+      "maxNominalGap": 12052,
+      "maxClairvoyantGap": 0,
+      "maxStaticGap": 12052,
+      "partitionSteps": 8004704,
+      "cellScans": 1938576
+    },
+    "7": {
+      "matched": 9216,
+      "disruptionSettings": 2359296,
+      "onlineDecisions": 9437184,
+      "comparisonDecisions": 28311552,
+      "uniqueCalls": 400128,
+      "cacheHits": 9037056,
+      "auditedWitnesses": 550656,
+      "edges": 37444608,
+      "nestingChecks": 56623104,
+      "nominalGap": 749164,
+      "clairvoyantGap": 0,
+      "staticGap": 363264,
+      "onlineInformation": 184,
+      "nominalInfeasible": 0,
+      "clairvoyantInfeasible": 61440,
+      "onlineInfeasible": 61440,
+      "staticInfeasible": 245760,
+      "maxNominalGap": 12052,
+      "maxClairvoyantGap": 0,
+      "maxStaticGap": 12052,
+      "partitionSteps": 7489212,
+      "cellScans": 2233620
+    },
+    "14": {
+      "matched": 9216,
+      "disruptionSettings": 2359296,
+      "onlineDecisions": 9437184,
+      "comparisonDecisions": 28311552,
+      "uniqueCalls": 400128,
+      "cacheHits": 9037056,
+      "auditedWitnesses": 550656,
+      "edges": 37444608,
+      "nestingChecks": 56623104,
+      "nominalGap": 743424,
+      "clairvoyantGap": 0,
+      "staticGap": 391680,
+      "onlineInformation": 16,
+      "nominalInfeasible": 0,
+      "clairvoyantInfeasible": 61440,
+      "onlineInfeasible": 61440,
+      "staticInfeasible": 245760,
+      "maxNominalGap": 12052,
+      "maxClairvoyantGap": 0,
+      "maxStaticGap": 12052,
+      "partitionSteps": 7394884,
+      "cellScans": 2131316
+    }
+  }
+}

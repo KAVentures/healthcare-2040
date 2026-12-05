@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "C": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  ],
+  "clairvoyant": true,
+  "online": false,
+  "reference": {
+    "ok": false,
+    "schedules": 2,
+    "assignments": 0
+  }
+}

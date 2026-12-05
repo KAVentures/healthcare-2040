@@ -1,0 +1,187 @@
+{
+  "counts": {
+    "matched": 9216,
+    "disruptionSettings": 2359296,
+    "onlineDecisions": 9437184,
+    "comparisonDecisions": 28311552,
+    "uniqueCalls": 400128,
+    "cacheHits": 9037056,
+    "auditedWitnesses": 550656,
+    "edges": 37444608,
+    "nestingChecks": 56623104,
+    "nominalGap": 749164,
+    "clairvoyantGap": 0,
+    "staticGap": 363264,
+    "onlineInformation": 184,
+    "nominalInfeasible": 0,
+    "clairvoyantInfeasible": 61440,
+    "onlineInfeasible": 61440,
+    "staticInfeasible": 245760,
+    "maxNominalGap": 12052,
+    "maxClairvoyantGap": 0,
+    "maxStaticGap": 12052,
+    "partitionSteps": 7489212,
+    "cellScans": 2233620
+  },
+  "by": [
+    {
+      "n": 589824,
+      "nominalGap": 33388,
+      "clairvoyantGap": 0,
+      "staticGap": 0,
+      "onlineInformation": 144
+    },
+    {
+      "n": 589824,
+      "nominalGap": 135168,
+      "clairvoyantGap": 0,
+      "staticGap": 0,
+      "onlineInformation": 0
+    },
+    {
+      "n": 589824,
+      "nominalGap": 270336,
+      "clairvoyantGap": 0,
+      "staticGap": 0,
+      "onlineInformation": 40
+    },
+    {
+      "n": 589824,
+      "nominalGap": 310272,
+      "clairvoyantGap": 0,
+      "staticGap": 363264,
+      "onlineInformation": 0
+    }
+  ],
+  "examples": {
+    "nominal": {
+      "gap": 12052,
+      "d": 7,
+      "budget": 9,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "prefix": false,
+      "m": 0,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 0,
+      "level": 0,
+      "layout": 3,
+      "family": 2,
+      "regrets": [
+        [
+          2204,
+          2204,
+          2204,
+          2204
+        ],
+        [
+          14256,
+          14256,
+          14256,
+          14256
+        ],
+        [
+          14256,
+          14256,
+          14256,
+          14256
+        ],
+        [
+          14256,
+          14256,
+          14256,
+          14256
+        ]
+      ]
+    },
+    "clairvoyant": {
+      "gap": 0,
+      "d": 7,
+      "budget": 3,
+      "tol": 0,
+      "t": 0,
+      "b": 1,
+      "prefix": false,
+      "m": 0,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 0,
+      "level": 0,
+      "layout": 0,
+      "family": 0,
+      "regrets": [
+        [
+          1781,
+          1781,
+          1781,
+          1781
+        ],
+        [
+          1781,
+          1781,
+          1781,
+          1781
+        ],
+        [
+          1781,
+          1781,
+          1781,
+          1781
+        ],
+        [
+          1781,
+          1781,
+          1781,
+          1781
+        ]
+      ]
+    },
+    "static": {
+      "gap": 12052,
+      "d": 7,
+      "budget": 9,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "prefix": false,
+      "m": 0,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 0,
+      "level": 0,
+      "layout": 0,
+      "family": 3,
+      "regrets": [
+        [
+          2204,
+          2204,
+          2204,
+          2204
+        ],
+        [
+          2204,
+          2204,
+          2204,
+          2204
+        ],
+        [
+          2204,
+          2204,
+          2204,
+          2204
+        ],
+        [
+          14256,
+          14256,
+          14256,
+          14256
+        ]
+      ]
+    }
+  }
+}

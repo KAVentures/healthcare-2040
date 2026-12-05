@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "cases": 18432,
+    "nominal": 7956,
+    "clairvoyant": 4928,
+    "online": 4928,
+    "static": 4372,
+    "perfectInformationGap": 0,
+    "adaptivityGain": 556,
+    "disruptionLoss": 3028,
+    "referenceChecks": 3936,
+    "referenceSchedules": 77838,
+    "singleScenarioChecks": 1632
+  },
+  "examples": {
+    "adaptive": {
+      "l": 0,
+      "j": 0,
+      "f": 3,
+      "phase": "early",
+      "m": 0,
+      "mask": 2,
+      "C": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "tasks": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "values": [
+        true,
+        true,
+        true,
+        false
+      ]
+    }
+  }
+}
