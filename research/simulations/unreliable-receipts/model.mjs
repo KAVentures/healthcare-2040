@@ -24,7 +24,7 @@ function audit(m,target,B,budget,w){if(w.y!==undefined){check(classifier(target,
 function direct(m,target,support,budget){
 let states=[];for(const x of xs)if(support&bit(x)){if(m==="persistent"||m==="dualSource")for(const f of faults)states.push([x,f]);else states.push([x,Number(m==="erasure"||m==="flip")]);}
 function rec(S,b){const v=S.map(([x])=>(x&target)===target);if(v.every(x=>x===v[0]))return true;for(const a of acts(m))if(cost(a)<=b){let g=[[],[],[]];for(const [x,f] of S){const i=a%3,y=(x>>i)&1;if(a>=3)g[y].push([x,f]);else if(m==="persistent"||m==="dualSource")g[y^((f>>i)&1)].push([x,f]);else{g[y].push([x,f]);if(f&&m==="erasure")g[2].push([x,0]);if(f&&m==="flip")g[y^1].push([x,0]);}}if(g.every(z=>!z.length||rec(z,b-cost(a))))return true;}return false;}return rec(states,budget);}
-const tally={supports:0,contexts:0,decisions:0,memoCells:0,actionVisits:0,ordering:0,positivePolicies:0,witnessNodes:0,witnessLeaves:0,referenceCases:0,persistentTheoremChecks:0,exactVsErasure:0,exactVsFlip:0,exactVsPersistent:0,dualRescue:0,dualVsTrusted:0};
+const tally={supports:0,contexts:0,decisions:0,memoCells:0,actionVisits:0,ordering:0,positivePolicies:0,witnessNodes:0,witnessLeaves:0,referenceCases:0,persistentTheoremChecks:0,erasureTheoremChecks:0,exactVsErasure:0,exactVsFlip:0,exactVsPersistent:0,dualRescue:0,dualVsTrusted:0};
 const results={},examples={};for(const m of modes)results[m]=Array(7).fill(0);
 for(let target=1;target<=7;target++){
 const solvers=modes.map(m=>solver(m,target));
@@ -32,6 +32,8 @@ for(let S=1;S<=all;S++){tally.supports++;const initial=modes.map(m=>init(S,m));c
 for(let b=0;b<=6;b++){const w=solvers.map((s,i)=>s.rec(initial[i],b)),[e,er,f,p,d,tr]=w.map(Boolean);tally.contexts++;tally.decisions+=6;
 check((!er||e)&&(!f||e)&&(!p||e)&&(!d||e)&&(!p||d)&&(!tr||d)&&(!tr||e),"inclusion");tally.ordering+=7;
 if(b>=3){check(p===identifiable,"persistent signature theorem");tally.persistentTheoremChecks++;}
+const already=classifier(target,initial[0])>=0,priorExact=b>0&&!!solvers[0].rec(initial[0],b-1);
+check(er===(already||priorExact),"one-erasure exact-depth theorem");tally.erasureTheoremChecks++;
 if(b===6)check(d&&tr,"trusted three bits suffice");
 for(let i=0;i<modes.length;i++)if(w[i]){results[modes[i]][b]++;tally.positivePolicies++;const z=audit(modes[i],target,initial[i],b,w[i]);tally.witnessNodes+=z.nodes;tally.witnessLeaves+=z.leaves;}
 const flags={exactVsErasure:e&&!er,exactVsFlip:e&&!f,exactVsPersistent:e&&!p,dualRescue:d&&!p,dualVsTrusted:d&&!tr};for(const [k,v] of Object.entries(flags)){tally[k]+=Number(v);if(v&&!examples[k])examples[k]={target,S,actual:xs.filter(x=>S&bit(x)),budget:b,feasible:w.map(Boolean),witnesses:w};}
