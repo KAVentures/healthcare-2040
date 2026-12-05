@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-05",
-  "notice": "Proposed review assignments; later registered claims may not yet be covered. No reviewers appointed; no independent appraisal completed.",
+  "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
       "id": "A",
@@ -3492,6 +3492,835 @@
       ],
       "status": "independent review pending",
       "scope": "Check exact primary source, protocol and supplement, selection, outcome unit, denominators, analysis, uncertainty and applicability; contextual recommendation link is not validation."
+    },
+    {
+      "claim": "C235",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E532"
+      ],
+      "theme_ids": [
+        "T21"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Trial-design methods and non-AI QI trial; distinguish exposure time and calendar time; no clinical AI effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C236",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E533"
+      ],
+      "theme_ids": [
+        "T21"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Trial-design methods and non-AI QI trial; distinguish exposure time and calendar time; no clinical AI effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C237",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E534"
+      ],
+      "theme_ids": [
+        "T21"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Trial-design methods and non-AI QI trial; distinguish exposure time and calendar time; no clinical AI effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C238",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E535"
+      ],
+      "theme_ids": [
+        "T21"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Trial-design methods and non-AI QI trial; distinguish exposure time and calendar time; no clinical AI effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C239",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E536"
+      ],
+      "theme_ids": [
+        "T21"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Trial-design methods and non-AI QI trial; distinguish exposure time and calendar time; no clinical AI effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C240",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E537"
+      ],
+      "theme_ids": [
+        "T22"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Different de-implementation interventions and endpoints; retain rebound, heterogeneity and balancing harms; no universal reduction target. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C241",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E538"
+      ],
+      "theme_ids": [
+        "T22"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Different de-implementation interventions and endpoints; retain rebound, heterogeneity and balancing harms; no universal reduction target. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C242",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E539",
+        "E540"
+      ],
+      "theme_ids": [
+        "T22"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Different de-implementation interventions and endpoints; retain rebound, heterogeneity and balancing harms; no universal reduction target. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C243",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E541"
+      ],
+      "theme_ids": [
+        "T22"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Different de-implementation interventions and endpoints; retain rebound, heterogeneity and balancing harms; no universal reduction target. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C244",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E542"
+      ],
+      "theme_ids": [
+        "T22"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Different de-implementation interventions and endpoints; retain rebound, heterogeneity and balancing harms; no universal reduction target. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C245",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E548"
+      ],
+      "theme_ids": [
+        "T23"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C246",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E548"
+      ],
+      "theme_ids": [
+        "T23"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C247",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E549"
+      ],
+      "theme_ids": [
+        "T23"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C248",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E550"
+      ],
+      "theme_ids": [
+        "T23"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C249",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E551"
+      ],
+      "theme_ids": [
+        "T23"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C250",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E554"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C251",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E554"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C252",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E555"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C253",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E555"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C254",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E556"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C255",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E557"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C256",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E557"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C257",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E558"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C258",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E559"
+      ],
+      "theme_ids": [
+        "T24"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C259",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E562"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C260",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E562"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C261",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E563"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C262",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E564"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C263",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E565"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C264",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E565"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C265",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E566"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C266",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E567"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C267",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E568"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C268",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E570"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C269",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E571"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C270",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E572"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C271",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E573"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C272",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E574"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C273",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E575"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C274",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E576"
+      ],
+      "theme_ids": [
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C275",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E580"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C276",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E580"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C277",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E581",
+        "E582"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C278",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E581",
+        "E582"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C279",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E583"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C280",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E584"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C281",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E584"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C282",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E585"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C283",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E586"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C284",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E591"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C285",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E592"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C286",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E593"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C287",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E594"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C288",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E594"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C289",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E595"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C290",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E596"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C291",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E597"
+      ],
+      "theme_ids": [
+        "T28"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C292",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E602"
+      ],
+      "theme_ids": [
+        "T25"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
+    },
+    {
+      "claim": "C293",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E605"
+      ],
+      "theme_ids": [
+        "T29"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Historical linkage illustration, not clinical AI reliability; examine missing and incorrect links and selection. Verify original source, denominator, design, uncertainty, limitations and applicability; thematic routing is not source appraisal."
     },
     {
       "claim": "C294",

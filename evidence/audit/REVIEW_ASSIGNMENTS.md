@@ -1,14 +1,14 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 234 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the canonical registers as of 5 December 2026. Editorial triage only. 296 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 44 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 73 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 56 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 117 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 48 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 41 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 28 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 42 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -230,7 +230,7 @@ Generated from the current canonical registers. Editorial triage only. 234 claim
 | C216 | B | first-pass | E522 | T02, T06 | — |
 | C217 | B | first-pass | E523 | T02, T06 | R011 |
 | C218 | B | first-pass | E353 | T02, T03 | R010 |
-| C219 | B | first-pass | E353 | T03, T05 | R010 |
+| C219 | B | first-pass | E353 | T05, T03 | R010 |
 | C220 | B | first-pass | E524 | T02, T03 | R008 |
 | C221 | E | first-pass | E242, E525 | T10 | R004 |
 | C222 | B | first-pass | E526 | T05, T08 | — |
@@ -246,5 +246,65 @@ Generated from the current canonical registers. Editorial triage only. 234 claim
 | C232 | A | first-pass | E241 | T02, T18 | — |
 | C233 | B | first-pass | E237, E238 | T02, T18 | R008 |
 | C234 | B | first-pass | E247 | T03, T08, T18 | R005 |
-
-[Review packets](packets/README.md). Assignment is not completed review.
+| C235 | E | first-pass | E532 | T21 | — |
+| C236 | E | first-pass | E533 | T21 | — |
+| C237 | E | first-pass | E534 | T21 | — |
+| C238 | E | first-pass | E535 | T21 | — |
+| C239 | E | first-pass | E536 | T21 | — |
+| C240 | B | first-pass | E537 | T22 | — |
+| C241 | B | first-pass | E538 | T22 | — |
+| C242 | B | first-pass | E539, E540 | T22 | — |
+| C243 | B | first-pass | E541 | T22 | — |
+| C244 | B | first-pass | E542 | T22 | — |
+| C245 | A | first-pass | E548 | T23 | — |
+| C246 | A | first-pass | E548 | T23 | — |
+| C247 | A | first-pass | E549 | T23 | — |
+| C248 | A | first-pass | E550 | T23 | — |
+| C249 | A | first-pass | E551 | T23 | — |
+| C250 | B | first-pass | E554 | T24 | — |
+| C251 | B | first-pass | E554 | T24 | — |
+| C252 | B | first-pass | E555 | T24 | — |
+| C253 | B | first-pass | E555 | T24 | — |
+| C254 | B | first-pass | E556 | T24 | — |
+| C255 | B | first-pass | E557 | T24 | — |
+| C256 | B | first-pass | E557 | T24 | — |
+| C257 | B | first-pass | E558 | T24 | — |
+| C258 | B | first-pass | E559 | T24 | — |
+| C259 | B | first-pass | E562 | T25 | — |
+| C260 | B | first-pass | E562 | T25 | — |
+| C261 | B | first-pass | E563 | T25 | — |
+| C262 | B | first-pass | E564 | T25 | — |
+| C263 | B | first-pass | E565 | T25 | — |
+| C264 | B | first-pass | E565 | T25 | — |
+| C265 | B | first-pass | E566 | T25 | — |
+| C266 | B | first-pass | E567 | T25 | — |
+| C267 | B | first-pass | E568 | T25 | — |
+| C268 | A | first-pass | E570 | T26 | — |
+| C269 | A | first-pass | E571 | T26 | — |
+| C270 | A | first-pass | E572 | T26 | — |
+| C271 | A | first-pass | E573 | T26 | — |
+| C272 | A | first-pass | E574 | T26 | — |
+| C273 | A | first-pass | E575 | T26 | — |
+| C274 | A | first-pass | E576 | T26 | — |
+| C275 | B | first-pass | E580 | T27 | — |
+| C276 | B | first-pass | E580 | T27 | — |
+| C277 | B | first-pass | E581, E582 | T27 | — |
+| C278 | B | first-pass | E581, E582 | T27 | — |
+| C279 | B | first-pass | E583 | T27 | — |
+| C280 | B | first-pass | E584 | T27 | — |
+| C281 | B | first-pass | E584 | T27 | — |
+| C282 | B | first-pass | E585 | T27 | — |
+| C283 | B | first-pass | E586 | T27 | — |
+| C284 | B | first-pass | E591 | T28 | — |
+| C285 | B | first-pass | E592 | T28 | — |
+| C286 | B | first-pass | E593 | T28 | — |
+| C287 | B | first-pass | E594 | T28 | — |
+| C288 | B | first-pass | E594 | T28 | — |
+| C289 | B | first-pass | E595 | T28 | — |
+| C290 | B | first-pass | E596 | T28 | — |
+| C291 | B | first-pass | E597 | T28 | — |
+| C292 | B | first-pass | E602 | T25 | — |
+| C293 | D | first-pass | E605 | T29 | — |
+| C294 | B | first-pass | E635 | T20 | — |
+| C295 | B | first-pass | E636 | T20 | — |
+| C296 | B | first-pass | E637 | T20 | — |
