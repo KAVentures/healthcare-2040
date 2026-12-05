@@ -72,3 +72,7 @@ For an expanded threshold and loss-weight sensitivity exercise, see [action-depe
 ## Prepare a limited set of feasible playbooks
 
 Compare full measurement-guided flexibility with a small number of preplanned operational alternatives. Account for real readiness costs and shared commitments, and check every possible observation against clinical and operational requirements. See [the synthetic limited-menu study](../../research/simulations/limited-investment-playbooks/README.md). Never defer urgent care for optimization.
+
+## Charge for preparing unrealized alternatives
+
+Record shared and alternative-specific readiness costs before selecting a contingent portfolio. A per-realized-branch budget can omit costs already incurred for unselected options. Compare actual preparation and ordinary-care resource use, and independently evaluate clinical outcomes. See [the synthetic shared-readiness study](../../research/simulations/shared-readiness-budgets/README.md).

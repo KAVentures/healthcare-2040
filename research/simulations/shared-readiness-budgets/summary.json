@@ -1,0 +1,1461 @@
+{
+  "ref": {
+    "matrices": 1024,
+    "checks": 4096,
+    "policies": 287338
+  },
+  "totals": {
+    "matched": 36864,
+    "profileEvaluations": 147456,
+    "capEvaluations": 589824,
+    "directEdges": 40108032,
+    "capChecks": 442368,
+    "feeChecks": 442368,
+    "relaxationChecks": 294912,
+    "blindChecks": 184320,
+    "freeInformation": 124,
+    "freeTwoRetains": 36864,
+    "penaltyConfigurations": 364,
+    "informationConfigurations": 132,
+    "twoRetains": 147456,
+    "threeRetains": 147456,
+    "relaxationGap": 16,
+    "maxReadinessPenalty": 2155,
+    "maxRelaxationGap": 338,
+    "positiveReadinessWitness": 2688,
+    "earlyChanges": 29652,
+    "cellScans": 7073068,
+    "partitionSteps": 17708300,
+    "uniqueFrontiers": 723504,
+    "resourceSets": 166208,
+    "dominatedSets": 94976
+  },
+  "byProfile": [
+    {
+      "n": 36864,
+      "penalty": 0,
+      "information": 124,
+      "twoRetains": 36864,
+      "threeRetains": 36864,
+      "relaxationGap": 0,
+      "positiveReadiness": 0,
+      "maxPenalty": 0,
+      "maxRelaxation": 0
+    },
+    {
+      "n": 36864,
+      "penalty": 116,
+      "information": 8,
+      "twoRetains": 36864,
+      "threeRetains": 36864,
+      "relaxationGap": 8,
+      "positiveReadiness": 2688,
+      "maxPenalty": 2155,
+      "maxRelaxation": 338
+    },
+    {
+      "n": 36864,
+      "penalty": 124,
+      "information": 0,
+      "twoRetains": 36864,
+      "threeRetains": 36864,
+      "relaxationGap": 8,
+      "positiveReadiness": 0,
+      "maxPenalty": 2155,
+      "maxRelaxation": 338
+    },
+    {
+      "n": 36864,
+      "penalty": 124,
+      "information": 0,
+      "twoRetains": 36864,
+      "threeRetains": 36864,
+      "relaxationGap": 0,
+      "positiveReadiness": 0,
+      "maxPenalty": 2155,
+      "maxRelaxation": 0
+    }
+  ],
+  "byDelay": {
+    "1": {
+      "counts": {
+        "matched": 9216,
+        "profileEvaluations": 36864,
+        "capEvaluations": 147456,
+        "directEdges": 10027008,
+        "capChecks": 110592,
+        "feeChecks": 110592,
+        "relaxationChecks": 73728,
+        "blindChecks": 46080,
+        "freeInformation": 24,
+        "freeTwoRetains": 9216,
+        "penaltyConfigurations": 72,
+        "informationConfigurations": 24,
+        "twoRetains": 36864,
+        "threeRetains": 36864,
+        "relaxationGap": 0,
+        "maxReadinessPenalty": 639,
+        "maxRelaxationGap": 0,
+        "positiveReadinessWitness": 1920,
+        "earlyChanges": 24576,
+        "cellScans": 769556,
+        "partitionSteps": 3449684,
+        "uniqueFrontiers": 119136,
+        "resourceSets": 41552,
+        "dominatedSets": 23744
+      },
+      "by": [
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 24,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 24,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 1920,
+          "maxPenalty": 639,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 24,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 639,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 24,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 639,
+          "maxRelaxation": 0
+        }
+      ],
+      "examples": {
+        "penalty": {
+          "d": 1,
+          "budget": 5,
+          "tol": 0,
+          "t": 5,
+          "b": 1,
+          "prefix": false,
+          "m": 1,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 1,
+          "regrets": [
+            5377,
+            5377,
+            5377,
+            5377
+          ],
+          "zero": 4738,
+          "relaxedR": 5377,
+          "penalty": 639,
+          "gap": 0,
+          "early": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  18
+                ]
+              ],
+              "u": 18,
+              "charge": 0,
+              "totalCost": 5
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  18
+                ]
+              ],
+              "u": 18,
+              "charge": 0,
+              "totalCost": 5
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  18
+                ]
+              ],
+              "u": 18,
+              "charge": 0,
+              "totalCost": 5
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  18
+                ]
+              ],
+              "u": 18,
+              "charge": 0,
+              "totalCost": 5
+            }
+          ]
+        },
+        "relaxation": {
+          "d": 1,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        },
+        "information": {
+          "d": 1,
+          "budget": 5,
+          "tol": 0,
+          "t": 5,
+          "b": 1,
+          "prefix": false,
+          "m": 1,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            5377,
+            4738,
+            4738,
+            4738
+          ],
+          "zero": 4738,
+          "relaxedR": 4738,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  18
+                ],
+                [
+                  1,
+                  18
+                ]
+              ],
+              "u": 18,
+              "charge": 0,
+              "totalCost": 5
+            },
+            {
+              "edges": 32,
+              "distinct": 2,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  18
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 5
+            },
+            {
+              "edges": 32,
+              "distinct": 2,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  18
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 5
+            },
+            {
+              "edges": 32,
+              "distinct": 2,
+              "branches": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  18
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 5
+            }
+          ]
+        }
+      }
+    },
+    "3": {
+      "counts": {
+        "matched": 9216,
+        "profileEvaluations": 36864,
+        "capEvaluations": 147456,
+        "directEdges": 10027008,
+        "capChecks": 110592,
+        "feeChecks": 110592,
+        "relaxationChecks": 73728,
+        "blindChecks": 46080,
+        "freeInformation": 100,
+        "freeTwoRetains": 9216,
+        "penaltyConfigurations": 292,
+        "informationConfigurations": 108,
+        "twoRetains": 36864,
+        "threeRetains": 36864,
+        "relaxationGap": 16,
+        "maxReadinessPenalty": 2155,
+        "maxRelaxationGap": 338,
+        "positiveReadinessWitness": 768,
+        "earlyChanges": 5076,
+        "cellScans": 1938576,
+        "partitionSteps": 4997640,
+        "uniqueFrontiers": 201024,
+        "resourceSets": 41552,
+        "dominatedSets": 23744
+      },
+      "by": [
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 100,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 92,
+          "information": 8,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 8,
+          "positiveReadiness": 768,
+          "maxPenalty": 2155,
+          "maxRelaxation": 338
+        },
+        {
+          "n": 9216,
+          "penalty": 100,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 8,
+          "positiveReadiness": 0,
+          "maxPenalty": 2155,
+          "maxRelaxation": 338
+        },
+        {
+          "n": 9216,
+          "penalty": 100,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 2155,
+          "maxRelaxation": 0
+        }
+      ],
+      "examples": {
+        "penalty": {
+          "d": 3,
+          "budget": 7,
+          "tol": 0,
+          "t": 5,
+          "b": 3,
+          "prefix": false,
+          "m": 0,
+          "kind": "imbalance",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 1,
+          "regrets": [
+            4971,
+            4971,
+            4971,
+            4971
+          ],
+          "zero": 2816,
+          "relaxedR": 4971,
+          "penalty": 2155,
+          "gap": 0,
+          "early": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  26
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 7
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  26
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 7
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  26
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 7
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  26
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 7
+            }
+          ]
+        },
+        "relaxation": {
+          "d": 3,
+          "budget": 9,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "imbalance",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 2,
+          "regrets": [
+            1915,
+            1915,
+            1915,
+            1915
+          ],
+          "zero": 1577,
+          "relaxedR": 1577,
+          "penalty": 338,
+          "gap": 338,
+          "early": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  28
+                ],
+                [
+                  1,
+                  28
+                ]
+              ],
+              "u": 28,
+              "charge": 0,
+              "totalCost": 8
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  28
+                ],
+                [
+                  1,
+                  28
+                ]
+              ],
+              "u": 28,
+              "charge": 0,
+              "totalCost": 8
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  28
+                ],
+                [
+                  1,
+                  28
+                ]
+              ],
+              "u": 28,
+              "charge": 0,
+              "totalCost": 8
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  28
+                ],
+                [
+                  1,
+                  28
+                ]
+              ],
+              "u": 28,
+              "charge": 0,
+              "totalCost": 8
+            }
+          ]
+        },
+        "information": {
+          "d": 3,
+          "budget": 7,
+          "tol": 0,
+          "t": 5,
+          "b": 3,
+          "prefix": false,
+          "m": 0,
+          "kind": "imbalance",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            4971,
+            2816,
+            2816,
+            2816
+          ],
+          "zero": 2816,
+          "relaxedR": 2816,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            26,
+            18,
+            18,
+            18
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  0,
+                  26
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 26,
+              "charge": 0,
+              "totalCost": 7
+            },
+            {
+              "edges": 32,
+              "distinct": 2,
+              "branches": [
+                [
+                  0,
+                  22
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 30,
+              "charge": 0,
+              "totalCost": 7
+            },
+            {
+              "edges": 32,
+              "distinct": 2,
+              "branches": [
+                [
+                  0,
+                  22
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 30,
+              "charge": 0,
+              "totalCost": 7
+            },
+            {
+              "edges": 32,
+              "distinct": 2,
+              "branches": [
+                [
+                  0,
+                  22
+                ],
+                [
+                  1,
+                  26
+                ]
+              ],
+              "u": 30,
+              "charge": 0,
+              "totalCost": 7
+            }
+          ]
+        }
+      }
+    },
+    "7": {
+      "counts": {
+        "matched": 9216,
+        "profileEvaluations": 36864,
+        "capEvaluations": 147456,
+        "directEdges": 10027008,
+        "capChecks": 110592,
+        "feeChecks": 110592,
+        "relaxationChecks": 73728,
+        "blindChecks": 46080,
+        "freeInformation": 0,
+        "freeTwoRetains": 9216,
+        "penaltyConfigurations": 0,
+        "informationConfigurations": 0,
+        "twoRetains": 36864,
+        "threeRetains": 36864,
+        "relaxationGap": 0,
+        "maxReadinessPenalty": 0,
+        "maxRelaxationGap": 0,
+        "positiveReadinessWitness": 0,
+        "earlyChanges": 0,
+        "cellScans": 2233620,
+        "partitionSteps": 4666668,
+        "uniqueFrontiers": 212896,
+        "resourceSets": 41552,
+        "dominatedSets": 23744
+      },
+      "by": [
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        }
+      ],
+      "examples": {
+        "penalty": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        },
+        "relaxation": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        },
+        "information": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        }
+      }
+    },
+    "14": {
+      "counts": {
+        "matched": 9216,
+        "profileEvaluations": 36864,
+        "capEvaluations": 147456,
+        "directEdges": 10027008,
+        "capChecks": 110592,
+        "feeChecks": 110592,
+        "relaxationChecks": 73728,
+        "blindChecks": 46080,
+        "freeInformation": 0,
+        "freeTwoRetains": 9216,
+        "penaltyConfigurations": 0,
+        "informationConfigurations": 0,
+        "twoRetains": 36864,
+        "threeRetains": 36864,
+        "relaxationGap": 0,
+        "maxReadinessPenalty": 0,
+        "maxRelaxationGap": 0,
+        "positiveReadinessWitness": 0,
+        "earlyChanges": 0,
+        "cellScans": 2131316,
+        "partitionSteps": 4594308,
+        "uniqueFrontiers": 190448,
+        "resourceSets": 41552,
+        "dominatedSets": 23744
+      },
+      "by": [
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        },
+        {
+          "n": 9216,
+          "penalty": 0,
+          "information": 0,
+          "twoRetains": 9216,
+          "threeRetains": 9216,
+          "relaxationGap": 0,
+          "positiveReadiness": 0,
+          "maxPenalty": 0,
+          "maxRelaxation": 0
+        }
+      ],
+      "examples": {
+        "penalty": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        },
+        "relaxation": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        },
+        "information": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "profile": 0,
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "zero": 1781,
+          "relaxedR": 1781,
+          "penalty": 0,
+          "gap": 0,
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "witness": [
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            },
+            {
+              "edges": 32,
+              "distinct": 1,
+              "branches": [
+                [
+                  1,
+                  8
+                ]
+              ],
+              "u": 8,
+              "charge": 0,
+              "totalCost": 3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

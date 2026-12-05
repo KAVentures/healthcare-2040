@@ -570,3 +570,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Prepared hospital investment menus and shared resources
 
 [Research package](research/simulations/prepared-menu-resources/README.md) · [Exact method](research/simulations/prepared-menu-resources/METHOD.md) · [Executed results](research/simulations/prepared-menu-resources/RESULTS.md) · [Prospective protocol](research/simulations/prepared-menu-resources/PROTOCOL.md) · [Audience briefs](research/simulations/prepared-menu-resources/AUDIENCES.md). 13,824 matched fictional contexts and 41,472 policy evaluations distinguish count-only limits, shared setup costs and duplicated preparation; no actual clinical outcome, staffing or procurement recommendation.
+
+- [Shared readiness budgets for contingent hospital investment](research/simulations/shared-readiness-budgets/README.md): common capability preparation costs, exact coupled menu optimization, and branch-only relaxation diagnostics. Complements the parallel prepared-menu resource study.

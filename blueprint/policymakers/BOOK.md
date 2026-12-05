@@ -770,6 +770,10 @@ Require independent validation of measurement instruments after early interventi
 
 A contingent investment plan may require preparing multiple alternative operating models. Compare a bounded menu with full flexibility, charge actual readiness costs, and require independent clinical and economic evaluation. See [the synthetic limited-menu research](../../research/simulations/limited-investment-playbooks/README.md), which does not establish clinical or economic effects.
 
+### Shared preparation costs across alternative improvements
+
+Include preparation and reservation costs across all contingent operating plans, including alternatives not selected. Distinguish shared capabilities from separate costs and require independently validated clinical outcomes and actual economic evaluation. See [the synthetic shared-readiness analysis](../../research/simulations/shared-readiness-budgets/README.md), which does not establish actual economic or clinical effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
