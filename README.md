@@ -550,3 +550,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Transactional proof receipts and anchored recovery](research/evidence-pilots/deimplementation/transactional-proof-receipts/README.md): actual SQLite proof/receipt/history transactions, abrupt exits, idempotency, backup rollback and anchored fork rejection.
 
 - [Measurement-before-investment hospital laboratory](research/simulations/ed-measurement-sequencing/README.md): robust portfolio sequencing under ambiguous constraint signals, costs, delays and separate synthetic group gates.
+
+- [Staged hospital investment laboratory](research/simulations/staged-hospital-investment/README.md): common early commitment, signal-dependent additions, prefix gates, and separate information/timing comparisons.

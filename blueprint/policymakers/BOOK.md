@@ -754,6 +754,10 @@ Require independently verified recovery and version-aware evidence governance. A
 
 Compare immediate investment with a costed measurement phase that may distinguish uncertain constraints. Require clinical and group-specific gates, real economic evaluation and independently validated data; a favorable modeled regret is not authorization. See [the synthetic measurement-sequencing study](../../research/simulations/ed-measurement-sequencing/README.md), which does not establish clinical or economic effects.
 
+### Staged improvements while evaluating constraints
+
+Compare staged investments with immediate and delayed alternatives, accounting for shared early commitments, later contingent costs and actual clinical safeguards. Separate value of information from timing flexibility; require prospective local evaluation. See [the synthetic staged investment laboratory](../../research/simulations/staged-hospital-investment/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

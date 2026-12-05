@@ -1,0 +1,55 @@
+{
+  "predecessor": {
+    "schedules": 4032,
+    "staticCount": 2048,
+    "wait": 1984,
+    "fieldChecks": 72576
+  },
+  "prefix": {
+    "pairs": 4608,
+    "gateChangedStageRegret": 0,
+    "gateChangedWaitRegret": 0,
+    "gateChangedImmediateRegret": 0,
+    "gateChangedEarlyMask": 0,
+    "gateChangedBranches": 0,
+    "stageRegretHigher": 0,
+    "stageRegretLower": 0,
+    "stageRegretEqual": 4608,
+    "netPositiveWithout": 308,
+    "netPositiveWith": 308,
+    "netPositiveBoth": 308,
+    "netPositiveLost": 0,
+    "netPositiveGained": 0,
+    "zeroCostStagedBetterWait": 1202
+  },
+  "byDelay": {
+    "1": {
+      "pairs": 1152,
+      "stageChanged": 0,
+      "earlyChanged": 0,
+      "netLost": 0,
+      "netGained": 0
+    },
+    "3": {
+      "pairs": 1152,
+      "stageChanged": 0,
+      "earlyChanged": 0,
+      "netLost": 0,
+      "netGained": 0
+    },
+    "7": {
+      "pairs": 1152,
+      "stageChanged": 0,
+      "earlyChanged": 0,
+      "netLost": 0,
+      "netGained": 0
+    },
+    "14": {
+      "pairs": 1152,
+      "stageChanged": 0,
+      "earlyChanged": 0,
+      "netLost": 0,
+      "netGained": 0
+    }
+  }
+}

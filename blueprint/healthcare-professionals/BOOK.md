@@ -611,6 +611,10 @@ After an interruption or restore, verify the current observation/reference scope
 
 When an assessment workflow becomes faster, verify whether downstream staffed beds, discharge support and community care can absorb the work. Measure rework and clinical outcomes, and do not postpone urgent care while evaluating a portfolio. See [the synthetic measurement-sequencing study](../../research/simulations/ed-measurement-sequencing/README.md), which does not establish clinical or economic effects.
 
+### Staged improvements while evaluating constraints
+
+An early workflow change should be assessed before later additions, with appropriate clinical escalation and ordinary-care protection. Do not assume faster assessment improves downstream completion, and verify both short-term and longer-term outcomes. See [the synthetic staged investment laboratory](../../research/simulations/staged-hospital-investment/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

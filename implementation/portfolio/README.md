@@ -54,3 +54,7 @@ Registered source identities and existing supplemental locators are reproduced f
 ## Measurement before commitment
 
 Compare immediate investment with a costed, time-limited measurement phase that may inform a later portfolio. Register ambiguous and missing measurement outcomes, protect ordinary-care capacity, compare feasible decisions for every compatible scenario, and distinguish a model score from clinical benefit. See [the synthetic robust sequencing laboratory](../../research/simulations/ed-measurement-sequencing/README.md). Do not defer urgent safety remediation while measuring.
+
+## Staging while measuring
+
+Compare a common early improvement with later evidence-guided additions; register sunk costs, feasible branch budgets, ordinary-care protection and short-term as well as final outcomes. Compare the same staged timing without informative measurement to distinguish information from timing flexibility. See [the synthetic staged laboratory](../../research/simulations/staged-hospital-investment/README.md). Never defer urgent remediation for the study.
