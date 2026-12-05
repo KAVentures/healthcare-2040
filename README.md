@@ -554,3 +554,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Staged hospital investment laboratory](research/simulations/staged-hospital-investment/README.md): common early commitment, signal-dependent additions, prefix gates, and separate information/timing comparisons.
 
 - [Action-dependent hospital observation laboratory](research/simulations/endogenous-hospital-observations/README.md): staged decisions under endogenous measurement, missing observations, frozen-model transfer failures and robust alternatives.
+
+## Staged hospital investment under measurement failure
+
+[Research package](research/simulations/staged-measurement-failure/README.md) · [Decision proof](research/simulations/staged-measurement-failure/DECISION.md) · [Executed results](research/simulations/staged-measurement-failure/RESULTS.md) · [Prospective protocol](research/simulations/staged-measurement-failure/PROTOCOL.md) · [Three audience briefs](research/simulations/staged-measurement-failure/AUDIENCES.md). Recomputes the 31,104 fictional pathway simulations of the staged-investment bank; 576 new matched measurement-reliability designs and 4,032 exact policy optimizations. No actual hospital outcomes, procurement or clinical authorization.
