@@ -10,3 +10,5 @@
 - [Synthetic capacity arithmetic](../../simulations/followup-capacity-financing/README.md): planning examples only, not a basis for a clinical sample size or local economic parameter.
 
 The protocol and measurement companion contain inline citations and bibliographies. Independent scientific review, local clinical and statistical design, ethics and data-governance approvals, and author approval are required before exposure. Do not upload identifiable patient information.
+
+- [Equity measurement companion](EQUITY_MEASUREMENT.md): group-specific complete-cohort bounds, differential missingness, composition effects and prespecified equity reporting.
