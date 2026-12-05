@@ -619,6 +619,10 @@ An early workflow change should be assessed before later additions, with appropr
 
 An earlier workflow change can alter both a measured queue and the meaning of that measurement. Verify evidence under the current workflow; an unavailable observation must not be treated as reassuring. Maintain independent clinical follow-up and escalation. See [the synthetic action-dependent observation study](../../research/simulations/endogenous-hospital-observations/README.md), which does not establish clinical or economic effects.
 
+### Revalidating measurements after early investment
+
+An early workflow change can change the operational signals used to assess later improvements. Verify the observation definitions and avoid interpreting a changed aggregate as proof of the cause or clinical effect. Continue necessary care independently. See [the synthetic action-dependent measurement study](../../research/simulations/action-dependent-measurement/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

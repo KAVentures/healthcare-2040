@@ -66,3 +66,5 @@ Register how an early intervention could change the observation used for later d
 ## Redundancy and shared failure
 
 Compare independent reference strategies, preserve source disagreements and distinguish erasure from confidently wrong readings. Map shared dependencies and fund a feasible fallback before irreversible nonurgent investment. Evaluate the original and expanded uncertainty sets; a feasible fallback need not be economically optimal. See [the synthetic redundant-measurement laboratory](../../research/simulations/redundant-measurement/README.md) and [prospective protocol](../../research/simulations/redundant-measurement/PROTOCOL.md). Do not defer urgent safety remediation for measurement or optimization.
+
+For an expanded threshold and loss-weight sensitivity exercise, see [action-dependent measurement](../../research/simulations/action-dependent-measurement/README.md). Its frozen-policy transfer explicitly reports undefined branches rather than imputing a favorable action. All counts are synthetic.

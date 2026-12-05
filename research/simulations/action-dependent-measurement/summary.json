@@ -1,0 +1,1775 @@
+{
+  "totals": {
+    "designs": 36864,
+    "sourceRows": 31104,
+    "signalChanges": 17794,
+    "signalComparisons": 196608,
+    "candidateEvaluations": 1420208,
+    "directEdges": 12533760,
+    "assertions": 380088,
+    "actualBetterImmediate": 40,
+    "actualEqualImmediate": 15328,
+    "actualWorseImmediate": 21496,
+    "actualBetterBlind": 124,
+    "actualBetterWait": 27400,
+    "unionPenalty": 44,
+    "unionEqualsActual": 36820,
+    "frozenInvalid": 840,
+    "frozenUnknown": 840,
+    "frozenGateFailure": 0,
+    "frozenUnknownEdges": 8512,
+    "frozenGateEdges": 0,
+    "frozenValidWorse": 48,
+    "frozenValidEqual": 35976,
+    "frozenClaimUnderstates": 36,
+    "referenceChecks": 36,
+    "referencePolicies": 516,
+    "missingBetterBlind": 0,
+    "missingDesigns": 9216
+  },
+  "byDelay": {
+    "1": {
+      "totals": {
+        "designs": 9216,
+        "sourceRows": 7776,
+        "signalChanges": 2272,
+        "signalComparisons": 49152,
+        "candidateEvaluations": 141468,
+        "directEdges": 3133440,
+        "assertions": 95008,
+        "actualBetterImmediate": 0,
+        "actualEqualImmediate": 3840,
+        "actualWorseImmediate": 5376,
+        "actualBetterBlind": 24,
+        "actualBetterWait": 2112,
+        "unionPenalty": 0,
+        "unionEqualsActual": 9216,
+        "frozenInvalid": 224,
+        "frozenUnknown": 224,
+        "frozenGateFailure": 0,
+        "frozenUnknownEdges": 3584,
+        "frozenGateEdges": 0,
+        "frozenValidWorse": 0,
+        "frozenValidEqual": 8992,
+        "frozenClaimUnderstates": 0,
+        "referenceChecks": 9,
+        "referencePolicies": 99,
+        "missingBetterBlind": 0,
+        "missingDesigns": 2304
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 8,
+          "unionPenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "invalid": 56,
+          "unknown": 56,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 8,
+          "unionPenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "invalid": 56,
+          "unknown": 56,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 8,
+          "unionPenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "invalid": 56,
+          "unknown": 56,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "invalid": 56,
+          "unknown": 56,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        }
+      },
+      "examples": {
+        "regret": {
+          "d": 1,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 1781,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "union": {
+          "d": 1,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 1781,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "gain": {
+          "d": 1,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 1781,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 0,
+            "branches": [
+              {
+                "y": 0,
+                "f": 8
+              },
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "unknown": {
+          "d": 1,
+          "budget": 5,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 1,
+          "kind": "completion",
+          "threshold": 1,
+          "noise": "exact",
+          "immediate": 1955,
+          "blind": 3622,
+          "wait": 3622,
+          "actual": 3622,
+          "frozen": 3622,
+          "union": 3622,
+          "frozenActual": null,
+          "unknown": 16,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 2,
+            "branches": [
+              {
+                "y": 0,
+                "f": 18
+              },
+              {
+                "y": 1,
+                "f": 18
+              }
+            ],
+            "worst": 3622,
+            "abs": 7305,
+            "maxCost": 5
+          },
+          "frozenPolicy": {
+            "e": 2,
+            "branches": [
+              {
+                "y": 0,
+                "f": 18
+              }
+            ],
+            "worst": 3622,
+            "abs": 7305,
+            "maxCost": 5
+          },
+          "unionPolicy": {
+            "e": 2,
+            "branches": [
+              {
+                "y": 0,
+                "f": 18
+              },
+              {
+                "y": 1,
+                "f": 18
+              }
+            ],
+            "worst": 3622,
+            "abs": 7305,
+            "maxCost": 5
+          }
+        }
+      }
+    },
+    "3": {
+      "totals": {
+        "designs": 9216,
+        "sourceRows": 7776,
+        "signalChanges": 4524,
+        "signalComparisons": 49152,
+        "candidateEvaluations": 364748,
+        "directEdges": 3133440,
+        "assertions": 94968,
+        "actualBetterImmediate": 40,
+        "actualEqualImmediate": 3808,
+        "actualWorseImmediate": 5368,
+        "actualBetterBlind": 100,
+        "actualBetterWait": 8392,
+        "unionPenalty": 44,
+        "unionEqualsActual": 9172,
+        "frozenInvalid": 264,
+        "frozenUnknown": 264,
+        "frozenGateFailure": 0,
+        "frozenUnknownEdges": 2816,
+        "frozenGateEdges": 0,
+        "frozenValidWorse": 48,
+        "frozenValidEqual": 8904,
+        "frozenClaimUnderstates": 36,
+        "referenceChecks": 9,
+        "referencePolicies": 135,
+        "missingBetterBlind": 0,
+        "missingDesigns": 2304
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 8,
+          "unionPenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "invalid": 136,
+          "unknown": 136,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 8,
+          "unionPenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 44,
+          "positiveNet": 40,
+          "positiveInfo": 68,
+          "unionPenalty": 44
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "invalid": 128,
+          "unknown": 128,
+          "gateFailure": 0,
+          "validWorse": 4,
+          "positiveNet": 0,
+          "positiveInfo": 16,
+          "unionPenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        }
+      },
+      "examples": {
+        "regret": {
+          "d": 3,
+          "budget": 9,
+          "tol": 0,
+          "t": 0,
+          "b": 3,
+          "prefix": false,
+          "m": 2,
+          "kind": "joint",
+          "threshold": 1,
+          "noise": "exact",
+          "immediate": 1569,
+          "blind": 4273,
+          "wait": 4665,
+          "actual": 4273,
+          "frozen": 4164,
+          "union": 4273,
+          "frozenActual": 7935,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 1,
+                "f": 26
+              },
+              {
+                "y": 3,
+                "f": 26
+              }
+            ],
+            "worst": 4273,
+            "abs": 7638,
+            "maxCost": 9
+          },
+          "frozenPolicy": {
+            "e": 18,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 22
+              },
+              {
+                "y": 2,
+                "f": 26
+              },
+              {
+                "y": 3,
+                "f": 26
+              }
+            ],
+            "worst": 4164,
+            "abs": 7698,
+            "maxCost": 9
+          },
+          "unionPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              },
+              {
+                "y": 2,
+                "f": 26
+              },
+              {
+                "y": 3,
+                "f": 26
+              }
+            ],
+            "worst": 4273,
+            "abs": 7638,
+            "maxCost": 9
+          }
+        },
+        "union": {
+          "d": 3,
+          "budget": 7,
+          "tol": 0,
+          "t": 5,
+          "b": 3,
+          "prefix": false,
+          "m": 0,
+          "kind": "imbalance",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 4971,
+          "blind": 4971,
+          "wait": 5609,
+          "actual": 2816,
+          "frozen": 4971,
+          "union": 4971,
+          "frozenActual": 4971,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 18,
+            "branches": [
+              {
+                "y": 0,
+                "f": 22
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 2816,
+            "abs": 9403,
+            "maxCost": 7
+          },
+          "frozenPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 4971,
+            "abs": 9338,
+            "maxCost": 7
+          },
+          "unionPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 4971,
+            "abs": 9338,
+            "maxCost": 7
+          }
+        },
+        "gain": {
+          "d": 3,
+          "budget": 7,
+          "tol": 0,
+          "t": 5,
+          "b": 3,
+          "prefix": false,
+          "m": 0,
+          "kind": "imbalance",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 4971,
+          "blind": 4971,
+          "wait": 5609,
+          "actual": 2816,
+          "frozen": 4971,
+          "union": 4971,
+          "frozenActual": 4971,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 18,
+            "branches": [
+              {
+                "y": 0,
+                "f": 22
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 2816,
+            "abs": 9403,
+            "maxCost": 7
+          },
+          "frozenPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 4971,
+            "abs": 9338,
+            "maxCost": 7
+          },
+          "unionPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 4971,
+            "abs": 9338,
+            "maxCost": 7
+          }
+        },
+        "unknown": {
+          "d": 3,
+          "budget": 5,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 1,
+          "kind": "completion",
+          "threshold": 2,
+          "noise": "exact",
+          "immediate": 1983,
+          "blind": 3622,
+          "wait": 3817,
+          "actual": 3622,
+          "frozen": 3622,
+          "union": 3622,
+          "frozenActual": null,
+          "unknown": 16,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 18,
+            "branches": [
+              {
+                "y": 0,
+                "f": 18
+              },
+              {
+                "y": 1,
+                "f": 18
+              }
+            ],
+            "worst": 3622,
+            "abs": 7305,
+            "maxCost": 5
+          },
+          "frozenPolicy": {
+            "e": 18,
+            "branches": [
+              {
+                "y": 0,
+                "f": 18
+              }
+            ],
+            "worst": 3622,
+            "abs": 7305,
+            "maxCost": 5
+          },
+          "unionPolicy": {
+            "e": 18,
+            "branches": [
+              {
+                "y": 0,
+                "f": 18
+              },
+              {
+                "y": 1,
+                "f": 18
+              }
+            ],
+            "worst": 3622,
+            "abs": 7305,
+            "maxCost": 5
+          }
+        }
+      }
+    },
+    "7": {
+      "totals": {
+        "designs": 9216,
+        "sourceRows": 7776,
+        "signalChanges": 5334,
+        "signalComparisons": 49152,
+        "candidateEvaluations": 477608,
+        "directEdges": 3133440,
+        "assertions": 95232,
+        "actualBetterImmediate": 0,
+        "actualEqualImmediate": 3840,
+        "actualWorseImmediate": 5376,
+        "actualBetterBlind": 0,
+        "actualBetterWait": 8448,
+        "unionPenalty": 0,
+        "unionEqualsActual": 9216,
+        "frozenInvalid": 0,
+        "frozenUnknown": 0,
+        "frozenGateFailure": 0,
+        "frozenUnknownEdges": 0,
+        "frozenGateEdges": 0,
+        "frozenValidWorse": 0,
+        "frozenValidEqual": 9216,
+        "frozenClaimUnderstates": 0,
+        "referenceChecks": 9,
+        "referencePolicies": 147,
+        "missingBetterBlind": 0,
+        "missingDesigns": 2304
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        }
+      },
+      "examples": {
+        "regret": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 1839,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "union": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 1839,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "gain": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 1839,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        }
+      }
+    },
+    "14": {
+      "totals": {
+        "designs": 9216,
+        "sourceRows": 7776,
+        "signalChanges": 5664,
+        "signalComparisons": 49152,
+        "candidateEvaluations": 436384,
+        "directEdges": 3133440,
+        "assertions": 94880,
+        "actualBetterImmediate": 0,
+        "actualEqualImmediate": 3840,
+        "actualWorseImmediate": 5376,
+        "actualBetterBlind": 0,
+        "actualBetterWait": 8448,
+        "unionPenalty": 0,
+        "unionEqualsActual": 9216,
+        "frozenInvalid": 352,
+        "frozenUnknown": 352,
+        "frozenGateFailure": 0,
+        "frozenUnknownEdges": 2112,
+        "frozenGateEdges": 0,
+        "frozenValidWorse": 0,
+        "frozenValidEqual": 8864,
+        "frozenClaimUnderstates": 0,
+        "referenceChecks": 9,
+        "referencePolicies": 135,
+        "missingBetterBlind": 0,
+        "missingDesigns": 2304
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "invalid": 176,
+          "unknown": 176,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "invalid": 176,
+          "unknown": 176,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "invalid": 0,
+          "unknown": 0,
+          "gateFailure": 0,
+          "validWorse": 0,
+          "positiveNet": 0,
+          "positiveInfo": 0,
+          "unionPenalty": 0
+        }
+      },
+      "examples": {
+        "regret": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 3261,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "union": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 3261,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "gain": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "immediate": 1781,
+          "blind": 1781,
+          "wait": 3261,
+          "actual": 1781,
+          "frozen": 1781,
+          "union": 1781,
+          "frozenActual": 1781,
+          "unknown": 0,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "frozenPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          },
+          "unionPolicy": {
+            "e": 8,
+            "branches": [
+              {
+                "y": 1,
+                "f": 8
+              }
+            ],
+            "worst": 1781,
+            "abs": 6516,
+            "maxCost": 3
+          }
+        },
+        "unknown": {
+          "d": 14,
+          "budget": 7,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 1,
+          "noise": "exact",
+          "immediate": 2356,
+          "blind": 2356,
+          "wait": 6185,
+          "actual": 2356,
+          "frozen": 2356,
+          "union": 2356,
+          "frozenActual": null,
+          "unknown": 12,
+          "violations": 0,
+          "actualPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 2356,
+            "abs": 4362,
+            "maxCost": 7
+          },
+          "frozenPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 2356,
+            "abs": 4362,
+            "maxCost": 7
+          },
+          "unionPolicy": {
+            "e": 26,
+            "branches": [
+              {
+                "y": 0,
+                "f": 26
+              },
+              {
+                "y": 1,
+                "f": 26
+              }
+            ],
+            "worst": 2356,
+            "abs": 4362,
+            "maxCost": 7
+          }
+        }
+      }
+    }
+  }
+}

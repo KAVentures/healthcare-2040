@@ -562,3 +562,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Redundant hospital measurements and common-cause failure
 
 [Research package](research/simulations/redundant-measurement/README.md) · [Decision proofs](research/simulations/redundant-measurement/DECISION.md) · [Executed results](research/simulations/redundant-measurement/RESULTS.md) · [Fault expansion audit](research/simulations/redundant-measurement/HOLDOUT.md) · [Local protocol](research/simulations/redundant-measurement/PROTOCOL.md) · [Three audience briefs](research/simulations/redundant-measurement/AUDIENCES.md). Reuses the fictional pathway bank in two separate experiments; 8,064 architecture rows and 4,032 paired fault-expansion configurations. No clinical deployment inference.
+
+- [Action-dependent hospital measurement: expanded sensitivity grid](research/simulations/action-dependent-measurement/README.md): 36,864 matched configurations using aggregate prefix pressure, completion and imbalance indicators; frozen-policy transfer and conservative union diagnostics. Complements the existing endogenous-observation and measurement-failure studies.
