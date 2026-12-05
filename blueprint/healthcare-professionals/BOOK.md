@@ -615,6 +615,10 @@ When an assessment workflow becomes faster, verify whether downstream staffed be
 
 An early workflow change should be assessed before later additions, with appropriate clinical escalation and ordinary-care protection. Do not assume faster assessment improves downstream completion, and verify both short-term and longer-term outcomes. See [the synthetic staged investment laboratory](../../research/simulations/staged-hospital-investment/README.md), which does not establish clinical or economic effects.
 
+### When improvements change the evidence used for later decisions
+
+An earlier workflow change can alter both a measured queue and the meaning of that measurement. Verify evidence under the current workflow; an unavailable observation must not be treated as reassuring. Maintain independent clinical follow-up and escalation. See [the synthetic action-dependent observation study](../../research/simulations/endogenous-hospital-observations/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

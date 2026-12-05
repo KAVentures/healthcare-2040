@@ -3201,3 +3201,8 @@ Publisher indexed summary and PubMed indexed abstract retrieved 2026-12-05; dire
 Ben-Tal A, Goryashko A, Guslitzer E, Nemirovski A. Adjustable robust solutions of uncertain linear programs. Mathematical Programming. 2004;99:351–376. https://doi.org/10.1007/s10107-003-0454-y
 
 Primary publisher indexed abstract and bibliographic record retrieved 2026-12-05 for pre-information and adjustable decisions under uncertainty. Methodological context only; the project uses a finite discrete schedule enumeration, not a replication of the linear-programming method. Full-text appraisal pending.
+
+## E628
+Vayanos P, Georghiou A, Yu H. Robust Optimization with Decision-Dependent Information Discovery. Management Science. 2026;72(2):1509–1528. https://doi.org/10.1287/mnsc.2021.00160
+
+Primary INFORMS indexed publication record and RePEc bibliographic record consulted 2026-12-05 for robust decisions with decision-dependent information. Methodological context, not a replication or clinical-effect study. Full-text appraisal pending.

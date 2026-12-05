@@ -1,0 +1,19 @@
+# Prospective study of intervention-dependent measurement
+
+## Register the decision, not just the measurement
+
+Define the population, setting, pathway, usual care, independent clinical oversight, actual budget and workforce constraints. Identify the early investment, its activation conditions, how it might alter measured quantities and which later decisions remain reversible. The measure should inform a declared choice; it may also be necessary for clinical governance regardless of investment value. Do not equate aggregate throughput with appropriate care. Maintain ordinary care and urgent clinical remediation while studying uncertainty.
+
+Specify the observation time relative to the intervention. Record both preintervention evidence and evidence under the early intervention, with separate timestamps, denominators, eligible cases, missingness, data quality and reference methods. Collect authorized aggregate pathway measures: arrival, first assessment, disposition, transfer, ward readiness, actual discharge and downstream completion. Include patient-important outcomes, access barriers, return visits, clinical errors, review/rework, staffing and downstream workload. Distinguish capacity, demand, flow and case mix. A changed measurement might be a desirable effect, an unintended effect, a change in ascertainment, or a changing population; do not infer cause from the label alone.
+
+## Independent comparison
+
+Compare immediate usual-care improvements, measurement-only delay, staged investments with uninformative or missing measurement, staged action-dependent measurement and non-AI alternatives. Where appropriate and ethically feasible, use a prespecified randomized or staged design with independent statistical advice; otherwise address confounding, interference, secular trends, missing data and changing case mix. Avoid selecting measurement thresholds after seeing favorable outcomes. Use independent held-out evidence to assess whether the early action actually changes the relationship between latent constraints and observations. A policy fitted to preintervention associations is not automatically transportable after the intervention.
+
+Represent uncertainty about measurement conditional on earlier action. Validate plausible errors, unavailable labels, reporting delays, and subgroup-specific missingness. Register safe responses to unexpected observations. An unknown signal must not be interpreted as a negative result. Specify when human review, additional measurement, existing approved pathways or a pause is required; do not choose a fallback merely because it optimizes an invented stock score. A union uncertainty model is one option only when its constituent mechanisms are justified. Test sensitivity to mechanisms not in the union.
+
+## Clinical and economic gates
+
+Use meaningful endpoints and clinically justified safeguards independent of the model. Maintain appropriate assessment, individual follow-up, named responsibility, urgent escalation, accessible human channels, interpretation and disability accommodations. The fictional two-group gate is not a clinical or equity threshold. Assess relevant local groups with privacy protection and patient participation. A short evaluation horizon must retain unresolved episodes. Report both harms of an intervention and harms of inaction.
+
+Account for actual costs and resource use, including early commitment, staff time used to measure, ordinary-care displacement, training, review, integration, maintenance, downstream care, patient burden and non-AI alternatives. Released minutes are not automatically savings. Compare health outcomes and costs under a declared perspective and horizon, not arbitrary regret units. Obtain independent clinical, patient, implementation, statistics and economics review before a deployment decision. Publish null and adverse findings. No patient data belong in the repository.

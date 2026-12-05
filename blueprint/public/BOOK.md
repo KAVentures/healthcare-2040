@@ -564,6 +564,10 @@ A faster first step does not necessarily mean a person receives complete care so
 
 Services can sometimes start a safe improvement while evaluating what else is needed. The evaluation must protect necessary care and explain uncertainty; a favorable computer model does not guarantee better outcomes. See [the synthetic staged investment laboratory](../../research/simulations/staged-hospital-investment/README.md), which does not establish clinical or economic effects.
 
+### When improvements change the evidence used for later decisions
+
+An improvement can change what a healthcare service measures. Services should explain whether their evaluation remains valid after a change, report missing evidence honestly and preserve accessible human help. See [the synthetic action-dependent observation study](../../research/simulations/endogenous-hospital-observations/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
