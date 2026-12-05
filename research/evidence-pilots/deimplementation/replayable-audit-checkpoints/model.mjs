@@ -1,6 +1,7 @@
 // Synthetic proof-cut and atomic-publication model. No real durable storage.
 // Run node model.mjs [--csv].
 import {writeFileSync,openSync,writeSync,closeSync} from "node:fs";
+import {pathToFileURL} from "node:url";
 function choose(n,k){if(k<0||k>n)return 0n;k=Math.min(k,n-k);let c=1n;for(let i=1;i<=k;i++)c=c*BigInt(n-k+i)/BigInt(i);return c;}
 
 function cmp(a,b){const x=a[0]*b[1],y=b[0]*a[1];return x<y?-1:x>y?1:0;}
@@ -276,6 +277,8 @@ function run(emit=()=>{}){
  }
  return total;
 }
+export {prepare, initial, advance, design, verify, brute};
+if(process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href){
 let summary;
 if(process.argv.includes("--csv")){
  const fd=openSync(new URL("./fault-matrix.csv",import.meta.url),"w");
@@ -284,3 +287,5 @@ if(process.argv.includes("--csv")){
 }else summary=run();
 writeFileSync(new URL("./summary.json",import.meta.url),JSON.stringify(summary,null,2)+"\n");
 console.log(JSON.stringify(summary,null,2));
+
+}

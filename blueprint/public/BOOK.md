@@ -544,6 +544,10 @@ A healthcare service should explain when its evaluation is incomplete or uncerta
 
 Services should be transparent when an evaluation is unfinished or cannot be verified. A reliable computer record alone does not prove that care was delivered; human follow-up and correction routes should remain available. See [the synthetic replayable checkpoint study](../../research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md), which does not establish real storage durability, clinical benefit or deployment readiness.
 
+### Integrated proof verification and transaction reliability
+
+An evaluation should remain honest about incomplete or invalid results, even after a computer restart. Reliable storage alone does not establish safe care, and people should retain human follow-up and correction routes. See [the integrated synthetic SQLite experiment](../../research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md), which does not establish production durability or clinical effectiveness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

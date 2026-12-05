@@ -738,6 +738,10 @@ Require independently verified conservative bounds for interrupted audit computa
 
 Require independently checked conservative computational proofs and tested transactional recovery for interrupted audits. Uncommitted or stale results must not become assurance claims; clinical outcomes, group evidence and ordinary-care protection remain separate requirements. See [the synthetic replayable checkpoint study](../../research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md), which does not establish real storage durability, clinical benefit or deployment readiness.
 
+### Integrated proof verification and transaction reliability
+
+Require independently verified mathematical results to be published through tested, version-aware transactional mechanisms; audit the actual storage engine and relevant defects before deployment. Preserve distinct clinical, subgroup and statistical governance requirements. See [the integrated synthetic SQLite experiment](../../research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md), which does not establish production durability or clinical effectiveness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

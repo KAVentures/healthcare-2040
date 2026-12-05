@@ -595,6 +595,10 @@ An audit may be computationally inconclusive even when some candidate results ap
 
 After an interrupted evaluation, use only a verified committed result bound to the correct observation and reference version. Keep clinical follow-up and escalation independent of computation and recovery status. See [the synthetic replayable checkpoint study](../../research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md), which does not establish real storage durability, clinical benefit or deployment readiness.
 
+### Integrated proof verification and transaction reliability
+
+After an interruption, only verified committed results for the correct observation and reference version can support an audit claim. Storage or proof failures must not delay clinical escalation or follow-up. See [the integrated synthetic SQLite experiment](../../research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md), which does not establish production durability or clinical effectiveness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
