@@ -61,6 +61,14 @@ For each candidate, produce: a versioned workflow and authority map; an inventor
 
 Record actual resource cost separately from modeled scores. Keep positive and negative results, missing observations, partial completion and irreversible residuals. Use the [24-case acceptance catalogue](../../research/simulations/partial-workflow-recovery/ACCEPTANCE.md) and [prospective protocol](../../research/simulations/partial-workflow-recovery/PROTOCOL.md) as starting points. Test the actual environment separately; the finite research package is not evidence of its conformance.
 
+## Exercise 3: interrupted recovery and late forward arrivals
+
+In the fictional A→B→C pathway, suppose A is currently active, B was dispatched earlier but has not been confirmed active, and C cannot arrive in the current modeled interval. Forward authorization has been withdrawn. The static observation alone permits releasing A if B is known absent at the observation time. However, if B remains in flight and could activate afterward, a release of A followed by activation of B would violate the declared continuing prerequisite relation. The future-aware safe set therefore excludes A until the actual receiver's withdrawal gate, supported drain or other independently verified evidence rules out the conflicting arrival. This is a result under the [future-aware dependency model](../../research/simulations/interrupted-compensation/FUTURE_KERNEL.md), not a universal real-world recovery rule.
+
+If a permitted administrative compensation is attempted but its response is lost, distinguish the actual mutation from its recorded receipt, preserve the original obligation and identify the accountable receiving owner. Test whether the recovery itself can be interrupted, whether a previous intent can still create an effect, and whether closure reflects the actual residual state. Technical guidance describes application-specific compensation under concurrent changes and possible recovery failures.[^hc-e644] It does not establish that physical care can be reversed or that a medical decision should be postponed. Necessary care continues under appropriate clinical responsibility.
+
+For synthetic acceptance and silent evaluation, record the withdrawal scope and time, pending messages, actual receiving effects, compensation authorization, evidence of completed or unresolved recovery, and independent clinical outcome. See the [interrupted recovery dossier](../../research/simulations/interrupted-compensation/CONTRACT.md) and [validation protocol](../../research/simulations/interrupted-compensation/PROTOCOL.md).
+
 ## References
 
 [^hc-e633]: Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. J Gen Intern Med. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5. [Canonical E633](../../evidence/SOURCES.md#e633). Historical context only.
