@@ -622,3 +622,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Follow-up capacity and financing dossier](implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) and [synthetic planning study](research/simulations/followup-capacity-financing/README.md): cash versus resource accounting, receiving capacity, budget sensitivity and independent outcome assessment. Integrated into all three working manuscripts; not a real cost-effectiveness estimate.
 
 - [Prospective follow-up delivery and economic evaluation](research/evidence-pilots/followup-delivery-economics/README.md): proposed three-arm evaluation, independent outcome ascertainment, missingness sensitivity, resource and budget accounting and local measurement specification.
+
+- [Equitable follow-up access playbook](implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md): non-digital alternatives, qualified language support, accessible communication, independent outcome measures and 18 proposed fault scenarios; integrated into all three working manuscripts.
