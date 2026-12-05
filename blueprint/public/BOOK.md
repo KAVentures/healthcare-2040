@@ -655,6 +655,15 @@ The goal is that you can understand your options, know who is responsible for a 
 The project's [equitable access proposal](../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) describes how services might organize and evaluate this approach. It is a proposal for better healthcare design, not medical advice or a statement of particular legal rights.
 
 
+## Missing information should not make people disappear from evaluation
+
+A healthcare service should account for people whose care is still pending or whose communication needs are not recorded. It should not assume that a missing answer means that someone does not need help, or guess sensitive personal characteristics from a name or app activity.
+
+Sometimes the information available to researchers is incomplete, so several different conclusions remain possible. A statistical method called partial identification asks what can be learned under explicitly stated assumptions, instead of treating every missing value as known.[^hc-e656] The project's [fictional aggregate example](../../research/simulations/unknown-membership-bounds/README.md) illustrates this principle without using personal records. It does not show that an AI system improves equity.
+
+Services should explain what they can establish, what remains uncertain and how necessary care will continue. People should be able to express preferences through appropriate routes without being penalized for not using a digital service or for leaving an optional question unanswered.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -864,3 +873,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e654]: Language Barriers and Access to Hospital Patient Portals in the US. JAMA Netw Open. 2025;8(10):e2537864. https://doi.org/10.1001/jamanetworkopen.2025.37864. [Canonical E654](../../evidence/SOURCES.md#e654). Indexed publisher and PubMed results checked 2026-12-05; direct full text unavailable.
 
 [^hc-e460]: Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. [Canonical E460](../../evidence/SOURCES.md#e460). Official Overview and Action passages rechecked 2026-12-05.
+
+[^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../evidence/SOURCES.md#e656).
