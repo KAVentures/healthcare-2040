@@ -584,6 +584,10 @@ A service may spend resources preparing options it never uses. It should evaluat
 
 Healthcare improvements need the right people and skills as well as funding. Services should protect necessary care while preparing changes, and should not substitute unavailable specialist support with an unrelated resource. See [the synthetic resource-constrained analysis](../../research/simulations/role-constrained-readiness/README.md), which does not establish clinical or economic effects.
 
+### Calendar readiness and ordered implementation tasks
+
+Services need the right people and preparation in the right order, not only a budget and a total amount of staff time. Necessary care and accessible human support must remain available while improvements are prepared. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

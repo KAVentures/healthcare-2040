@@ -635,6 +635,10 @@ Preparing multiple later workflow options consumes time and skills even if some 
 
 An approved budget does not ensure the right staff or technical support is available. Verify residual capacity, competence and safe workflow before undertaking a discretionary improvement; maintain clinical responsibility and escalation throughout. See [the synthetic resource-constrained analysis](../../research/simulations/role-constrained-readiness/README.md), which does not establish clinical or economic effects.
 
+### Calendar readiness and ordered implementation tasks
+
+Check when the required qualified colleagues, technical support and prerequisites are available before introducing discretionary workflow changes. A total number of available hours does not establish a safe schedule; maintain ordinary care and urgent escalation. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

@@ -1,0 +1,4057 @@
+{
+  "status": "synthetic finite calculation; assertions executed",
+  "tally": {
+    "fixtures": 256,
+    "contexts": 18432,
+    "profiles": 186624,
+    "optimizations": 73728,
+    "replayEvents": 9505584,
+    "oracleCases": 64,
+    "oracleCandidates": 16768,
+    "orderingChecks": 55296,
+    "adjacentChecks": 301056,
+    "nominalTransferFailure": 8731,
+    "blindPenalty": 8721,
+    "coarseGain": 0,
+    "exactGain": 0,
+    "maxBlindPenalty": 22,
+    "maxCoarseGain": 0,
+    "maxExactGain": 0,
+    "maxFrozenOverload": 3
+  },
+  "strata": {
+    "0:0:0:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 8
+    },
+    "0:0:0:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 8
+    },
+    "0:0:0:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 1,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:0:0:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 1,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:0:0:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 1,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:0:0:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 14,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:0:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 21,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 21,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:0:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 8
+    },
+    "0:0:0:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 8
+    },
+    "0:0:0:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 1,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:0:0:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 1,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:0:0:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 1,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:0:0:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 14,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 2,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "0:0:0:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:0:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 25,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 25,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:0:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 26,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 20
+    },
+    "0:0:0:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:0:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 21,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 21,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:0:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:0:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:0:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:1:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 22
+    },
+    "0:0:1:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:1:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:1:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:1:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 22
+    },
+    "0:0:1:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 2,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "0:0:1:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:1:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:1:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:1:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 25,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 25,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:0:1:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 26,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 20
+    },
+    "0:0:1:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:0:1:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:1:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 9
+    },
+    "0:0:1:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:0:1:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 24,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:0:1:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:1:0:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 13,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:1:0:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:0:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:1:0:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 13,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "0:1:0:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 15
+    },
+    "0:1:0:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 26,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:1:0:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:0:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:0:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:1:1:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 22
+    },
+    "0:1:1:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 28,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:1:1:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "0:1:1:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 22
+    },
+    "0:1:1:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 15
+    },
+    "0:1:1:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "0:1:1:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 11,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "0:1:1:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "0:1:1:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "1:0:0:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 2,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 8
+    },
+    "1:0:0:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:0:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 2,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 8
+    },
+    "1:0:0:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 2,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "1:0:0:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "1:0:0:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 23,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 30,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:0:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:0:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:0:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 32,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:0:1:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 2,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "1:0:1:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 4,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 11
+    },
+    "1:0:1:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 23,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 12,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 6
+    },
+    "1:0:1:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:0:1:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 22,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:0:1:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 10
+    },
+    "1:1:0:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:0:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:0:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:0:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:4:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:4:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:4:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:4:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:4:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:4:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:4:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:4:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:5:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:5:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:5:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:5:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:5:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:5:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:5:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:6:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:6:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:6:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:6:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:6:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:6:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:6:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:6:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:6:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:6:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:6:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:6:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 27,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:6:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:6:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:6:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:6:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:6:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:6:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 31,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 12
+    },
+    "1:1:1:7:0:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:7:0:3:2": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:0:3:3": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:0:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:7:0:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:0:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:0:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:7:0:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:0:7:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:1:3:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:7:1:3:2": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:1:3:3": {
+      "contexts": 32,
+      "transferFailure": 9,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:1:5:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:7:1:5:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:1:5:3": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:1:7:1": {
+      "contexts": 32,
+      "transferFailure": 0,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 0
+    },
+    "1:1:1:7:1:7:2": {
+      "contexts": 32,
+      "transferFailure": 20,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    },
+    "1:1:1:7:1:7:3": {
+      "contexts": 32,
+      "transferFailure": 29,
+      "coarseGain": 0,
+      "exactGain": 0,
+      "maxBlindPenalty": 5
+    }
+  },
+  "examples": []
+}
