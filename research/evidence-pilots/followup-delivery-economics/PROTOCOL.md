@@ -187,6 +187,10 @@ A stop, correction or fallback becomes part of the observed implementation strat
 
 The dossier should contain a protocol and analysis plan, source and authority map, participant/obligation flow, arm/version record, outcomes and missingness report, resource and budget ledger, actual safety and access results, patient and staff feedback, and independent review record. Preserve negative results and uncertainties. Final author approval and independent appraisal remain separate from this AI-assisted draft.
 
+## 13. Access and communication extension
+
+Use the [equitable follow-up access playbook](../../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) to define actual supported routes, qualified language support, accessible formats, patient choice and receiving capacity. Prespecify group-level clinical outcomes and missingness without using portal uptake as eligibility or conditioning primary estimates on response. Do not withdraw clinically necessary accommodations for a study contrast. Independently assess communication quality, appropriate disposition, burden, ordinary-care displacement and unresolved needs. The playbook contains eighteen proposed isolated fault scenarios and scoped source references; it is not clinical exposure authorization.
+
 ## References
 
 [^hc-e040]: Vasey B, Nagendran M, Campbell B, et al. Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI. Nat Med. 2022;28:924–933. https://doi.org/10.1038/s41591-022-01772-9. [Canonical E040](../../../evidence/SOURCES.md#e040). Publisher indexed guideline scope rechecked 2026-12-05; reporting context only.

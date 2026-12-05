@@ -699,6 +699,19 @@ Implementation-cost methodology distinguishes planning and implementation inputs
 The [practical financing and capacity dossier](../../implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) provides proposed measures for actual staff time, receiving availability, clinical outcomes and ordinary-care displacement. Its linked fictional arithmetic demonstrates both positive and negative outcomes under different assumptions, not a local staffing recommendation. Participate in local evaluation and challenge claims based on digital throughput alone. Necessary care remains governed by current clinical responsibility and approved escalation, not a modeled budget or allocation rule.
 
 
+## Communicate so that patients can actually act
+
+An accessible AI-supported workflow should begin with the patient's current communication preferences and support needs, not a prediction based on identity or past portal use. Identify the original clinical obligation and responsible team, use an approved route, distinguish actual contact from a delivery receipt, and ensure the receiving pathway is available. If communication fails or is uncertain, preserve the unresolved need and appropriate clinical escalation.
+
+The 2026 European digital health review (C305) describes recurring social gradients in service use across 18 observational studies, with heterogeneity by setting, tool and determinant.[^hc-e653] This is a reason to check local barriers, not to infer the preferences or abilities of any individual.
+
+A fluent AI-generated translation is not evidence that a clinical explanation is accurate. An older medical interpretation study (C227) classified 1,884 errors across 57 encounters, 18% of which were judged potentially consequential; these are error-level observations, not patient-level harm rates or evidence about modern AI.[^hc-e531] Within approved practice, use appropriate qualified language support and evaluate any proposed AI-mediated communication independently for changes to negation, uncertainty, numbers, timing and instructions. Preserve the authoritative source and its revisions.
+
+Teach-back can be a respectful way to check whether the explanation was clear: invite the person to describe the plan in their own words, clarify and check again as appropriate. AHRQ's toolkit recommends this approach as a check of communication rather than a test of the patient.[^hc-e460] It is not a validated measure for every context, and the ability to repeat an explanation should never be used as an automatic gate to necessary care. Use appropriate accommodations and local clinical judgment.
+
+The [equitable follow-up playbook](../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) provides proposed practical safeguards for route changes, language and accessibility, actual receiving capacity and outcome measurement. Neither a message, acknowledgement, nor comprehension assessment alone establishes completed care.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -954,3 +967,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
 
 [^hc-e632]: Gold HT, McDermott C, Hoomans T, Wagner TH. Cost data in implementation science: categories and approaches to costing. Implement Sci. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [Canonical E632](../../evidence/SOURCES.md#e632). PMC relevant passages checked 2026-12-05.
+
+[^hc-e653]: Monasterio G, Fernández-López MJ, Valero E, Martin U, Ayala-García A. Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies. J Med Internet Res. 2026;28:e81841. https://doi.org/10.2196/81841. [Canonical E653](../../evidence/SOURCES.md#e653). Publisher methods, results and discussion checked 2026-12-05; observational heterogeneity.
+
+[^hc-e531]: Flores G et al. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012. https://pubmed.ncbi.nlm.nih.gov/22424655/. [Canonical E531](../../evidence/SOURCES.md#e531). Indexed primary abstract rechecked; not an AI evaluation.
+
+[^hc-e460]: Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. [Canonical E460](../../evidence/SOURCES.md#e460). Official Overview and Action passages rechecked 2026-12-05.
