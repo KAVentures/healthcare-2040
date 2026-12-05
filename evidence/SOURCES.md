@@ -3226,3 +3226,13 @@ Publisher indexed abstract and bibliographic record checked 2026-12-05 for discr
 Gold HT et al. Cost data in implementation science: categories and approaches to costing. Implementation Science. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6 ; https://pubmed.ncbi.nlm.nih.gov/35090508/
 
 Primary publisher indexed text and indexed bibliographic/abstract results consulted 2026-12-05 for implementation, intervention and downstream cost categories, perspective, time horizon and opportunity cost. Direct PubMed/PMC opens returned browser interstitial. No full-text appraisal, clinical effect or project parameter estimate claimed.
+
+## E633
+Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. Journal of General Internal Medicine. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5 ; https://link.springer.com/article/10.1007/s11606-011-1949-5
+
+Primary publisher HTML Methods (Study Selection), Results (19 eligible articles; patient outcome reporting) and Discussion (retrospective documentation limitations and governance principles) checked 2026-12-05. Included US ambulatory studies searched through November 2010. The review describes follow-up failures and their potential consequences and notes that undocumented actions may have occurred. Historical contextual evidence only; not a current prevalence estimate, clinical AI effectiveness study, retry recommendation, or parameter source. Independent critical appraisal pending.
+
+## E634
+National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955 ; https://www.nationalacademies.org/publications/12955
+
+Official publisher summary and suggested citation checked 2026-12-05; NCBI Bookshelf indexed result corroborates bibliographic identity but direct open returned a browser interstitial. Context: trial design to limit missing data and explicit assumptions in analysis. No full-report appraisal or operational retry protocol implied. Not a source of project parameters or clinical AI effect estimates. Independent critical appraisal pending.
