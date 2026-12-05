@@ -675,6 +675,19 @@ Check when the required qualified colleagues, technical support and prerequisite
 
 Check whether an implementation plan can adapt to disruptions using actually observed capacity and completed prerequisites. Do not assume future colleagues or technical resources will be available. Keep urgent care and named clinical responsibility independent of implementation work. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
 
+## Make the outstanding worklist clinically meaningful
+
+A useful AI-supported worklist should show the original obligation, the current result or referral, accountable clinical owner, available evidence, planned action and actual outcome. Sending a request, receiving a reply and taking appropriate clinical action should remain distinguishable. A reviewed result is not necessarily a completed care need.
+
+An EHR acknowledgement-tool evaluation (C303) measured use by 146 physicians across 13 affiliated practices and reported 78% acknowledgement of the nonurgent clinically significant results studied. Its clinician survey was separate from the acknowledgement measurement and did not independently verify every follow-up action.[^hc-e650] This historical study is not a contemporary AI failure estimate. The US CDC diagnostic-excellence guidance (C304) recommends clear responsibility and reliable communication of findings to the clinician responsible for follow-up.[^hc-e651] Local rules and professional authority determine the actual arrangements.
+
+Consider a fictional outpatient result that was communicated, but the receiving clinic cannot establish whether the next step occurred. The proposed worklist should preserve the result identity and revision, the responsible service, the original indication, the documented decision and the evidence of actual receiving action. If two records agree because they copy one upstream status, the agreement should not be treated as independent confirmation. Reassess the patient's current needs and use the approved clinical escalation route; uncertainty in software must not itself authorize a repeated procedure or delay necessary care.
+
+Start each operational cycle by reconciling new and revised results with an independently maintained eligible roster, including cases the AI did not identify. During the cycle, separate actual contact from an attempted contact, and patient understanding from portal access. At handoff, document unresolved tasks and ownership rather than merely exporting a summary. When evaluating the system, measure the necessary actions completed, missed or delayed needs, actual staff workload and impact on other care.
+
+The proposed [follow-up delivery playbook](../../implementation/portfolio/FOLLOWUP_DELIVERY_PLAYBOOK.md) includes role allocation, fictional exercises and evaluation measures. It is not a clinical guideline or authorization to change practice. Clinical indication, urgency and appropriate follow-up must be defined through existing local authority and professional assessment.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -924,3 +937,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
 
 [^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).
+
+[^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed abstract rechecked 2026-12-05; historical tool evaluation and clinician survey.
+
+[^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
