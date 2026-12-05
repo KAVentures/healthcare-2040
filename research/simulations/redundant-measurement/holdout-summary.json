@@ -1,0 +1,102 @@
+{
+  "stats": {
+    "simulations": 31104,
+    "days": 870912,
+    "pathChecks": 11321856,
+    "candidates": 3242368,
+    "candidateEdges": 33653662,
+    "rejected": 691654,
+    "selectedEdges": 543744,
+    "optimizations": 5760,
+    "designs": 576,
+    "comparisons": 4032,
+    "edges": 2202624,
+    "unknownEdges": 912384,
+    "blockedEdges": 0,
+    "gateViolations": 0,
+    "valid": 4032,
+    "invalid": 0,
+    "relationChecks": 8064,
+    "channelChecks": 224
+  },
+  "by": {
+    "single-perfect__single-erasure": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 112,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 680
+    },
+    "dual-one-erasure__dual-one-error": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 116,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 680
+    },
+    "dual-one-error__dual-selective-common": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 4,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 69
+    },
+    "dual-one-error__dual-universal-common": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 4,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 69
+    },
+    "triple-one-error__triple-two-error": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 204,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 6051
+    },
+    "triple-one-error__triple-selective-common": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 112,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 680
+    },
+    "triple-one-error__triple-universal-common": {
+      "rows": 576,
+      "unknown": 576,
+      "noFallback": 0,
+      "blocked": 0,
+      "gateViolation": 0,
+      "valid": 576,
+      "suboptimal": 112,
+      "maximumKnownGateViolations": 0,
+      "maximumValidPenalty": 680
+    }
+  },
+  "examples": {}
+}

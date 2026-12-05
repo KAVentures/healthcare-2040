@@ -3207,7 +3207,7 @@ Vayanos P, Georghiou A, Yu H. Robust Optimization with Decision-Dependent Inform
 
 Primary INFORMS indexed publication record and RePEc bibliographic record consulted 2026-12-05 for robust decisions with decision-dependent information. Methodological context, not a replication or clinical-effect study. Full-text appraisal pending.
 
-## E628
-Vayanos P, Georghiou A, Yu H. Robust Optimization with Decision-Dependent Information Discovery. Management Science. 2026;72(2):1509–1528. https://doi.org/10.1287/mnsc.2021.00160
+## E629
+Ross R, Pillitteri V, Graubart R, Bodeau D, McQuaid R. Developing Cyber-Resilient Systems: A Systems Security Engineering Approach. NIST SP 800-160 Vol. 2 Rev. 1. December 2021. https://doi.org/10.6028/NIST.SP.800-160v2r1 ; https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final
 
-Publisher indexed result and bibliographic record consulted 2026-12-05 for decision-dependent information in robust optimization. The project's action-dependent observation model is distinct; no replication, clinical effect or full-text appraisal claimed.
+Official final publication HTML bibliographic record and abstract consulted 2026-12-05 for general cyber-resiliency engineering context. No full-text appraisal, hospital trial, simulation parameter or clinical-effect claim.

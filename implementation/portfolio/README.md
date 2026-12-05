@@ -63,6 +63,8 @@ Compare a common early improvement with later evidence-guided additions; registe
 
 Register how an early intervention could change the observation used for later decisions, including ascertainment and missingness. Compare preintervention and action-dependent evidence, test every feasible observation, preserve safe human fallback and avoid interpreting a missing signal as reassurance. See [the synthetic action-dependent observation laboratory](../../research/simulations/endogenous-hospital-observations/README.md). No clinical deployment inference.
 
-## Revalidate measurement after early changes
+## Redundancy and shared failure
 
-An early intervention can change the signal used to select a later investment. Register action-dependent observation validity and missingness, test the old rule under changed conditions, and compare an appropriately conservative policy with usual care and immediate alternatives. See [the synthetic transfer laboratory](../../research/simulations/action-dependent-measurement/README.md). Never postpone necessary care for measurement.
+Compare independent reference strategies, preserve source disagreements and distinguish erasure from confidently wrong readings. Map shared dependencies and fund a feasible fallback before irreversible nonurgent investment. Evaluate the original and expanded uncertainty sets; a feasible fallback need not be economically optimal. See [the synthetic redundant-measurement laboratory](../../research/simulations/redundant-measurement/README.md) and [prospective protocol](../../research/simulations/redundant-measurement/PROTOCOL.md). Do not defer urgent safety remediation for measurement or optimization.
+
+For an expanded threshold and loss-weight sensitivity exercise, see [action-dependent measurement](../../research/simulations/action-dependent-measurement/README.md). Its frozen-policy transfer explicitly reports undefined branches rather than imputing a favorable action. All counts are synthetic.
