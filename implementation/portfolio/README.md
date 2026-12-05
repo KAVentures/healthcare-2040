@@ -104,3 +104,7 @@ Before funding multi-service coordination, distinguish actual effects from dispa
 ## Verify recovery against possible future arrivals
 
 Require evidence that withdrawal is enforced at each receiving boundary, rather than assuming a cancelled local request cannot arrive. Test interrupted compensation, lost receipts, outstanding forward messages and actual residuals. Use the [future-aware dependency theorem](../../research/simulations/interrupted-compensation/FUTURE_KERNEL.md) and [operational acceptance catalogue](../../research/simulations/interrupted-compensation/CONTRACT.md) as research tools. The theorem applies to declared digital dependencies and monotone arrivals only; it is not clinical authorization. Preserve accountable unresolved care and conventional escalation.
+
+## Integrated coordination readiness and version migration
+
+Use the [twelve-gate coordination readiness framework](COORDINATION_READINESS_FRAMEWORK.md) to review preparation, timing, full-network capacity, faults, information, admission, reconciliation, receiving effects, partial recovery, future arrivals and contract migration together. Verify actual safe transitions before activating changed dependency contracts; a valid mathematical endpoint does not establish a safe real migration. See [versioned recovery research](../../research/simulations/versioned-recovery/README.md). Preserve independent outcome ascertainment, ordinary care and accountable unresolved obligations.
