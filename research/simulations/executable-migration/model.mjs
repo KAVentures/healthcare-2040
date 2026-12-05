@@ -28,7 +28,7 @@ function reference(x,valid,target,swap){
  if(z===reached)break;reached=z;}
  return !!(reached&target);
 }
-const tally={graphPairs:0,initialInvalid:0,contexts:0,policySearches:0,atomicFeasible:0,jointFeasible:0,singleFeasible:0,swapFeasible:0,atomicNoJoint:0,jointNoSingle:0,swapRescues:0,swapStillBlocked:0,monotoneNoMixed:0,unboundedTheoremChecks:0,zeroFloorChecks:0,orderingChecks:0,witnessReplays:0,witnessSteps:0,referenceCases:0,maxSingleSteps:0,maxSwapSteps:0};
+const tally={graphPairs:0,initialInvalid:0,contexts:0,policySearches:0,atomicFeasible:0,jointFeasible:0,singleFeasible:0,swapFeasible:0,atomicNoJoint:0,jointNoSingle:0,swapRescues:0,swapStillBlocked:0,unboundedTheoremChecks:0,zeroFloorChecks:0,orderingChecks:0,witnessReplays:0,witnessSteps:0,referenceCases:0,maxSingleSteps:0,maxSwapSteps:0};
 const strata={},examples={};
 for(let rev=0;rev<2;rev++)for(let g=0;g<64;g++)for(let h=0;h<64;h++){
  const old=gs[0][g],nw=gs[rev][h],joint=old.valid&nw.valid,jreq=old.req.map((v,i)=>v|nw.req[i]);tally.graphPairs++;
