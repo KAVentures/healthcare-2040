@@ -3321,3 +3321,8 @@ PubMed bibliographic record and Abstract checked 2026-12-05. Study measured ackn
 Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/
 
 Official HTML sections Patient, Family, and Caregiver Engagement; Actions B (systems and processes); and Measurement C (identification and learning from diagnostic safety events) checked 2026-12-05, including closed-loop communication, responsibility for follow-up, patient information about pending results and reliable data sources. US guidance and examples, not a Swedish legal standard or empirical evaluation of the project's proposals. Independent appraisal pending.
+
+## E652
+Sullivan SD, Mauskopf JA, Augustovski F, et al. Budget impact analysis-principles of good practice: report of the ISPOR 2012 Budget Impact Analysis Good Practice II Task Force. Value Health. 2014;17(1):5–14. https://doi.org/10.1016/j.jval.2013.08.2291 ; https://pubmed.ncbi.nlm.nih.gov/24438712/
+
+PubMed bibliographic record and Abstract (Results and Conclusions) checked 2026-12-05 for eligible population, current and anticipated intervention mix, local budget-holder inputs, uptake, alternative scenarios and verification. Methodological guidance, not a local reimbursement requirement, AI effect estimate, or independent appraisal. Full report appraisal pending.
