@@ -2,6 +2,10 @@
 
 **An open, evidence-based blueprint for AI-native healthcare.**
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](AUTHORSHIP.md). The three manuscripts are the primary publications; research code, synthetic datasets and technical experiments are supporting material, not the blueprint itself.
+
 Healthcare can become much more accessible, effective, affordable and humane if we redesign it around the availability of increasingly capable artificial intelligence, rather than merely attaching AI to today's fragmented processes.
 
 Healthcare 2040 is a living, independent research and implementation project. Its purpose is to help policymakers, health-system leaders, healthcare professionals and the public understand what is possible, what is already supported by evidence, and how to get there.

@@ -23,4 +23,4 @@ Reviewers should document the scope they examined rather than endorse the entire
 
 ## Author and provenance
 
-The manuscripts are AI-assisted and prepared for the project's owner to review. Do not attribute independent human authorship, clinical validation, institutional endorsement or peer review that has not occurred. Retain appropriate contributor credit and third-party rights. Do not upload proprietary full texts or patient data.
+Healthcare 2040 is founded and led by Koyar Afrasyab, M.D., with AI assistance in research, drafting, modelling and editing. Credit his project authorship and direction while distinguishing them from the extent of human review of individual passages. See [authorship and AI disclosure](../../AUTHORSHIP.md). Do not attribute independent clinical validation, institutional endorsement or peer review that has not occurred. Retain appropriate contributor credit and third-party rights. Do not upload proprietary full texts or patient data.

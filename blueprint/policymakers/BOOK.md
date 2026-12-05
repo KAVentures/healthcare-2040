@@ -1,6 +1,10 @@
 # Healthcare 2040
 ## A blueprint for policymakers and health-system leaders
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](../../AUTHORSHIP.md). AI assisted research, drafting, modelling and editing; independent scientific appraisal and final author approval remain separate requirements.
+
 **Working manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is an independent, AI-assisted policy design and research project, not adopted government policy, a clinical guideline or a forecast. The empirical foundation is the project's [source register](../../evidence/SOURCES.md) and [claim ledger](../../evidence/claims.json). The material has not received independent scientific review. Quantitative scenarios are explicitly hypothetical. Country-specific legal and financial decisions require local expertise.

@@ -1,6 +1,10 @@
 # Healthcare 2040
 ## Better healthcare for everyone in the age of artificial intelligence
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](../../AUTHORSHIP.md). AI assisted research, drafting, modelling and editing; independent scientific appraisal and final author approval remain separate requirements.
+
 **Working public manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is a vision of what healthcare could become, based on a developing research project. It is not a promise of future services or advice about your own health. The same evidence supports the editions for healthcare professionals and policymakers. Independent scientific review is still needed.

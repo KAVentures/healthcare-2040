@@ -1,6 +1,10 @@
 # Healthcare 2040
 ## A guide for physicians, nurses and healthcare professionals
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](../../AUTHORSHIP.md). AI assisted research, drafting, modelling and editing; independent scientific appraisal and final author approval remain separate requirements.
+
 **Working manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is an independent, AI-assisted design and research guide, not a clinical guideline, medical advice, workforce forecast or authorization to change practice. Its evidence is shared with the policymaker and public editions. Specific clinical tools and workflows require appropriate local evaluation, authority and training.
