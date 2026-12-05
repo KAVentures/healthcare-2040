@@ -1,0 +1,7 @@
+{
+  "matrices": 2048,
+  "nonzeroEarly": 1971,
+  "checks": 16384,
+  "policies": 627048,
+  "strictInfeasible": 1343
+}

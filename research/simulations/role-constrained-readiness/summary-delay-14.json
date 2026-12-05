@@ -1,0 +1,247 @@
+{
+  "counts": {
+    "matched": 9216,
+    "feeSettings": 36864,
+    "roleSettings": 147456,
+    "decisions": 589824,
+    "pooledDecisions": 589824,
+    "edges": 50135040,
+    "capChecks": 884736,
+    "resourceChecks": 442368,
+    "feeChecks": 442368,
+    "relaxationChecks": 1179648,
+    "blindChecks": 184320,
+    "financialInformation": 0,
+    "financialTwoRetains": 36864,
+    "resourcePenalty": 26112,
+    "pooledGap": 0,
+    "pooledInvalidWitness": 0,
+    "information": 4,
+    "twoRetains": 147456,
+    "maxPenalty": 7356,
+    "maxGap": 0,
+    "partitionSteps": 6236352,
+    "uniqueFrontiers": 255648,
+    "cellScans": 2131316
+  },
+  "by": [
+    {
+      "n": 36864,
+      "penalty": 0,
+      "gap": 0,
+      "invalid": 0,
+      "info": 0,
+      "twoRetains": 36864,
+      "maxPenalty": 0,
+      "maxGap": 0
+    },
+    {
+      "n": 36864,
+      "penalty": 0,
+      "gap": 0,
+      "invalid": 0,
+      "info": 0,
+      "twoRetains": 36864,
+      "maxPenalty": 0,
+      "maxGap": 0
+    },
+    {
+      "n": 36864,
+      "penalty": 3072,
+      "gap": 0,
+      "invalid": 0,
+      "info": 0,
+      "twoRetains": 36864,
+      "maxPenalty": 1439,
+      "maxGap": 0
+    },
+    {
+      "n": 36864,
+      "penalty": 23040,
+      "gap": 0,
+      "invalid": 0,
+      "info": 4,
+      "twoRetains": 36864,
+      "maxPenalty": 7356,
+      "maxGap": 0
+    }
+  ],
+  "examples": {
+    "penalty": {
+      "d": 14,
+      "budget": 7,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "prefix": false,
+      "m": 2,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 3,
+      "roleLimit": 3,
+      "regrets": [
+        13766,
+        13766,
+        13766,
+        13766
+      ],
+      "pooled": [
+        13766,
+        13766,
+        13766,
+        13766
+      ],
+      "financial": [
+        6410,
+        6410,
+        6410,
+        6410
+      ],
+      "penalty": 7356,
+      "gap": 0,
+      "strict": {
+        "edges": 32,
+        "distinct": 1,
+        "branches": [
+          [
+            1,
+            16
+          ]
+        ],
+        "u": 16,
+        "charge": 3,
+        "totalCost": 7,
+        "early": 0,
+        "strict": true,
+        "vectors": [
+          {
+            "early": [
+              2,
+              2
+            ],
+            "late": [
+              3,
+              2
+            ]
+          }
+        ]
+      },
+      "pooledWitness": {
+        "edges": 32,
+        "distinct": 1,
+        "branches": [
+          [
+            1,
+            16
+          ]
+        ],
+        "u": 16,
+        "charge": 3,
+        "totalCost": 7,
+        "early": 0,
+        "strict": true,
+        "vectors": [
+          {
+            "early": [
+              2,
+              2
+            ],
+            "late": [
+              3,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "gap": {
+      "d": 14,
+      "budget": 3,
+      "tol": 0,
+      "t": 0,
+      "b": 1,
+      "prefix": false,
+      "m": 0,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 0,
+      "roleLimit": 0,
+      "regrets": [
+        1781,
+        1781,
+        1781,
+        1781
+      ],
+      "pooled": [
+        1781,
+        1781,
+        1781,
+        1781
+      ],
+      "financial": [
+        1781,
+        1781,
+        1781,
+        1781
+      ],
+      "penalty": 0,
+      "gap": 0,
+      "strict": {
+        "edges": 32,
+        "distinct": 1,
+        "branches": [
+          [
+            1,
+            8
+          ]
+        ],
+        "u": 8,
+        "charge": 0,
+        "totalCost": 3,
+        "early": 8,
+        "strict": true,
+        "vectors": [
+          {
+            "early": [
+              1,
+              2
+            ],
+            "late": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "pooledWitness": {
+        "edges": 32,
+        "distinct": 1,
+        "branches": [
+          [
+            1,
+            8
+          ]
+        ],
+        "u": 8,
+        "charge": 0,
+        "totalCost": 3,
+        "early": 8,
+        "strict": true,
+        "vectors": [
+          {
+            "early": [
+              1,
+              2
+            ],
+            "late": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

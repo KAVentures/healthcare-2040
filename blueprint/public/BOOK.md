@@ -580,6 +580,10 @@ Services can prepare several possible improvements in advance, but should consid
 
 A service may spend resources preparing options it never uses. It should evaluate those costs alongside actual outcomes, preserve necessary care and keep accessible human help available. See [the synthetic shared-readiness analysis](../../research/simulations/shared-readiness-budgets/README.md), which does not establish actual economic or clinical effects.
 
+### Role-specific capacity for staged improvements
+
+Healthcare improvements need the right people and skills as well as funding. Services should protect necessary care while preparing changes, and should not substitute unavailable specialist support with an unrelated resource. See [the synthetic resource-constrained analysis](../../research/simulations/role-constrained-readiness/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

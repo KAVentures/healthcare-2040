@@ -580,3 +580,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Adaptive verification with contingent costs and delays
 
 [Research package](research/simulations/adaptive-verification/README.md) · [Decision-tree proof](research/simulations/adaptive-verification/DECISION.md) · [Main results](research/simulations/adaptive-verification/RESULTS.md) · [Expanded-fault audit](research/simulations/adaptive-verification/STRESS.md) · [Local protocol](research/simulations/adaptive-verification/PROTOCOL.md) · [Three audience briefs](research/simulations/adaptive-verification/AUDIENCES.md). Two deterministic calculations using the same fictional pathway bank; 11,520 architecture-design rows and 11,520 fault-expansion rows. No empirical outcomes or deployment authorization.
+
+- [Role-constrained readiness and staged hospital investment](research/simulations/role-constrained-readiness/README.md): distinct early and later clinical/technical resource limits, pooled-capacity relaxation, and exact shared preparation optimization.
