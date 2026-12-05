@@ -1,0 +1,341 @@
+{
+  "stats": {
+    "simulations": 62208,
+    "days": 1741824,
+    "pathChecks": 22643712,
+    "candidates": 4240128,
+    "candidateEdges": 39829972,
+    "rejected": 903180,
+    "cacheHits": 10224992,
+    "thresholdPasses": 879696,
+    "optimizations": 19200,
+    "directEdges": 1152000,
+    "repairEdges": 898624,
+    "channelChecks": 192,
+    "projectionChecks": 27,
+    "designs": 1920,
+    "rows": 11520,
+    "edges": 898624,
+    "unknownEdges": 85408,
+    "blockedEdges": 0,
+    "gateViolations": 0,
+    "valid": 11520,
+    "invalid": 0,
+    "repairable": 11520,
+    "notRepairable": 0,
+    "relationChecks": 46080
+  },
+  "by": {
+    "universal-independent__universal-shared": {
+      "rows": 1920,
+      "queried": 352,
+      "unknown": 352,
+      "blocked": 0,
+      "violated": 0,
+      "valid": 1920,
+      "validSuboptimal": 260,
+      "repairable": 1920,
+      "repairSuboptimal": 260,
+      "validMaxPenalty": 1445,
+      "repairMaxPenalty": 1445,
+      "maxGateEdges": 0
+    },
+    "selective-independent__selective-shared": {
+      "rows": 1920,
+      "queried": 352,
+      "unknown": 352,
+      "blocked": 0,
+      "violated": 0,
+      "valid": 1920,
+      "validSuboptimal": 260,
+      "repairable": 1920,
+      "repairSuboptimal": 260,
+      "validMaxPenalty": 1445,
+      "repairMaxPenalty": 1445,
+      "maxGateEdges": 0
+    },
+    "universal-independent__universal-erasure-corrupt": {
+      "rows": 1920,
+      "queried": 352,
+      "unknown": 352,
+      "blocked": 0,
+      "violated": 0,
+      "valid": 1920,
+      "validSuboptimal": 352,
+      "repairable": 1920,
+      "repairSuboptimal": 260,
+      "validMaxPenalty": 6624,
+      "repairMaxPenalty": 1445,
+      "maxGateEdges": 0
+    },
+    "selective-independent__selective-erasure-corrupt": {
+      "rows": 1920,
+      "queried": 352,
+      "unknown": 352,
+      "blocked": 0,
+      "violated": 0,
+      "valid": 1920,
+      "validSuboptimal": 352,
+      "repairable": 1920,
+      "repairSuboptimal": 260,
+      "validMaxPenalty": 6624,
+      "repairMaxPenalty": 1445,
+      "maxGateEdges": 0
+    },
+    "coarse-complement__coarse-corrupt": {
+      "rows": 1920,
+      "queried": 348,
+      "unknown": 348,
+      "blocked": 0,
+      "violated": 0,
+      "valid": 1920,
+      "validSuboptimal": 348,
+      "repairable": 1920,
+      "repairSuboptimal": 284,
+      "validMaxPenalty": 3972,
+      "repairMaxPenalty": 1492,
+      "maxGateEdges": 0
+    },
+    "selective-error-independent__selective-error-corrupt": {
+      "rows": 1920,
+      "queried": 352,
+      "unknown": 352,
+      "blocked": 0,
+      "violated": 0,
+      "valid": 1920,
+      "validSuboptimal": 352,
+      "repairable": 1920,
+      "repairSuboptimal": 260,
+      "validMaxPenalty": 6624,
+      "repairMaxPenalty": 1445,
+      "maxGateEdges": 0
+    }
+  },
+  "examples": {
+    "universal-independent__universal-shared": {
+      "severity": 0,
+      "delay": 1,
+      "lag": 0,
+      "budget": 3,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": "universal-shared",
+      "baseFee": 0,
+      "queryFee": 0,
+      "oldRegret": 670,
+      "newRegret": 1920,
+      "oldModes": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "frozen": {
+        "edges": 96,
+        "unknownLabels": 1,
+        "unknownEdges": 32,
+        "blockedEdges": 0,
+        "knownGateViolations": 0,
+        "gateViolations": 0,
+        "R": 1920,
+        "A": 6977,
+        "C": 3,
+        "valid": true,
+        "repair": [
+          1920,
+          6977,
+          3
+        ]
+      }
+    },
+    "selective-independent__selective-shared": {
+      "severity": 0,
+      "delay": 1,
+      "lag": 0,
+      "budget": 3,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": "selective-shared",
+      "baseFee": 0,
+      "queryFee": 0,
+      "oldRegret": 670,
+      "newRegret": 1920,
+      "oldModes": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "frozen": {
+        "edges": 80,
+        "unknownLabels": 1,
+        "unknownEdges": 24,
+        "blockedEdges": 0,
+        "knownGateViolations": 0,
+        "gateViolations": 0,
+        "R": 1920,
+        "A": 6977,
+        "C": 3,
+        "valid": true,
+        "repair": [
+          1920,
+          6977,
+          3
+        ]
+      }
+    },
+    "universal-independent__universal-erasure-corrupt": {
+      "severity": 0,
+      "delay": 1,
+      "lag": 0,
+      "budget": 3,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": "universal-erasure-corrupt",
+      "baseFee": 0,
+      "queryFee": 0,
+      "oldRegret": 670,
+      "newRegret": 1920,
+      "oldModes": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "frozen": {
+        "edges": 192,
+        "unknownLabels": 1,
+        "unknownEdges": 32,
+        "blockedEdges": 0,
+        "knownGateViolations": 0,
+        "gateViolations": 0,
+        "R": 3820,
+        "A": 9122,
+        "C": 3,
+        "valid": true,
+        "repair": [
+          1920,
+          6977,
+          3
+        ]
+      }
+    },
+    "selective-independent__selective-erasure-corrupt": {
+      "severity": 0,
+      "delay": 1,
+      "lag": 0,
+      "budget": 3,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": "selective-erasure-corrupt",
+      "baseFee": 0,
+      "queryFee": 0,
+      "oldRegret": 670,
+      "newRegret": 1920,
+      "oldModes": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "frozen": {
+        "edges": 152,
+        "unknownLabels": 1,
+        "unknownEdges": 24,
+        "blockedEdges": 0,
+        "knownGateViolations": 0,
+        "gateViolations": 0,
+        "R": 3096,
+        "A": 9122,
+        "C": 3,
+        "valid": true,
+        "repair": [
+          1920,
+          6977,
+          3
+        ]
+      }
+    },
+    "coarse-complement__coarse-corrupt": {
+      "severity": 0,
+      "delay": 1,
+      "lag": 0,
+      "budget": 3,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": "coarse-corrupt",
+      "baseFee": 0,
+      "queryFee": 0,
+      "oldRegret": 670,
+      "newRegret": 1920,
+      "oldModes": [
+        2,
+        2
+      ],
+      "frozen": {
+        "edges": 80,
+        "unknownLabels": 2,
+        "unknownEdges": 24,
+        "blockedEdges": 0,
+        "knownGateViolations": 0,
+        "gateViolations": 0,
+        "R": 3096,
+        "A": 9122,
+        "C": 3,
+        "valid": true,
+        "repair": [
+          1920,
+          6977,
+          3
+        ]
+      }
+    },
+    "selective-error-independent__selective-error-corrupt": {
+      "severity": 0,
+      "delay": 1,
+      "lag": 0,
+      "budget": 3,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": "selective-error-corrupt",
+      "baseFee": 0,
+      "queryFee": 0,
+      "oldRegret": 670,
+      "newRegret": 1920,
+      "oldModes": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "frozen": {
+        "edges": 408,
+        "unknownLabels": 9,
+        "unknownEdges": 136,
+        "blockedEdges": 0,
+        "knownGateViolations": 0,
+        "gateViolations": 0,
+        "R": 3096,
+        "A": 9122,
+        "C": 3,
+        "valid": true,
+        "repair": [
+          1920,
+          6977,
+          3
+        ]
+      }
+    }
+  }
+}
