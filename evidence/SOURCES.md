@@ -3286,3 +3286,8 @@ Indexed ACM bibliographic record and abstract consulted 2026-12-05 for long-live
 Microsoft. Compensating Transaction pattern. Azure Architecture Center. Microsoft Learn. Updated 20 April 2026. https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction
 
 Primary HTML Solution, Problems and considerations, and When to use this pattern consulted 2026-12-05. Domain-specific compensation, irreversible steps, compensation failure and audit, and manual review context. Vendor engineering guidance, not a clinical standard, clinical efficacy study or independent appraisal.
+
+## E645
+Nishimura N. Introduction to Reconfiguration. Algorithms. 2018;11(4):52. https://doi.org/10.3390/a11040052 ; https://www.mdpi.com/1999-4893/11/4/52
+
+Publisher HTML bibliographic record, abstract, introduction, and Section 2 (feasible configurations, adjacency, reachability and shortest transformation) checked 2026-12-05. Mathematical methodology for distinguishing feasible endpoints from reachable states and single-item changes from simultaneous exchanges. Not a source of model parameters, clinical effect estimates, or deployment evidence. Independent critical appraisal pending.
