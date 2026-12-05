@@ -60,8 +60,10 @@ This repeats Experiment B with one change: a possible flipped bit in the common-
 | Truthful adaptive better than blind | 18,620 |
 | Expanded common-fault score below truthful adaptive | 18,620 |
 | Maximum expanded common-fault loss | 18 |
+| Expanded-fault optimum equals blind | 22,528 |
+| Additional counted equality assertions | 22,528 |
 
-In the first positive example, seed 0, layout 0, unrestricted support, no expiry, capacity 2, fee 1, the blind, single, redundant, adaptive, common-fault and ideal scores are 0,0,0,1,1,4 in Experiment B. Under expanded fault support the fifth score becomes 0, with other scores unchanged. In these constructed contexts the expanded fault erases the adaptive advantage over blind whenever the truthful adaptive mode improves on blind. This is a fixture-specific observation, not a general theorem that all two-round verification loses value under errors.
+In the first positive example, seed 0, layout 0, unrestricted support, no expiry, capacity 2, fee 1, the blind, single, redundant, adaptive, common-fault and ideal scores are 0,0,0,1,1,4 in Experiment B. Under expanded fault support the fifth score becomes 0, with other scores unchanged. In these constructed contexts the expanded fault erases the adaptive advantage over blind whenever the truthful adaptive mode improves on blind. The equality is established for the declared supports by the all-zero indistinguishability argument in [ADAPTIVE.md](ADAPTIVE.md); it is not a general theorem that all two-round verification loses value under errors.
 
 ## Combined scope
 
@@ -70,7 +72,7 @@ In the first positive example, seed 0, layout 0, unrestricted support, no expiry
 | Matched context evaluations across all calculations | 192,512 |
 | Policy-mode optimizations | 1,155,072 |
 | Raw replay visits | 5,768,164 |
-| Counted ordering assertions | 1,052,672 |
+| Counted ordering assertions | 1,075,200 |
 | Direct reference comparisons | 96 |
 | Reference retry candidate visits | 128,688 |
 
