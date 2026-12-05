@@ -108,3 +108,7 @@ Require evidence that withdrawal is enforced at each receiving boundary, rather 
 ## Integrated coordination readiness and version migration
 
 Use the [twelve-gate coordination readiness framework](COORDINATION_READINESS_FRAMEWORK.md) to review preparation, timing, full-network capacity, faults, information, admission, reconciliation, receiving effects, partial recovery, future arrivals and contract migration together. Verify actual safe transitions before activating changed dependency contracts; a valid mathematical endpoint does not establish a safe real migration. See [versioned recovery research](../../research/simulations/versioned-recovery/README.md). Preserve independent outcome ascertainment, ordinary care and accountable unresolved obligations.
+
+## Distinguish reachable activation from endpoint feasibility
+
+Apply the [executable migration research](../../research/simulations/executable-migration/README.md) to gate A12 of the [integrated coordination readiness framework](COORDINATION_READINESS_FRAMEWORK.md). Require actual evidence that intermediate states preserve local service commitments, authority and nonfungible capacity. If a candidate path depends on simultaneous effects, validate that actual transition and its partial-failure behavior; the mathematical comparator assumes atomicity and cannot establish it. Record blocked and unknown transitions without treating them as successful modernization.
