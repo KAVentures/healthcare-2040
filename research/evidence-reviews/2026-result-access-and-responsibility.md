@@ -14,9 +14,19 @@ Can an AI-native health system give patients timely, understandable test informa
 |---|---|---|---|
 | C294 | Four-center survey; prior portal result users and care partners | 7,520/7,859 preference respondents favored immediate release; 8,139/43,380 delivered surveys returned | Universal preference, causality, clinical outcomes |
 | C295 | Single-center interrupted time series; selected reviewed test results | Raw 24-hour messaging proportion 17.5% before versus 17.3% after (P=.22); 205,139 patients, 829,902 reviewed results | Staff minutes, message content, comprehension, AI effect, causal certainty |
-| C296 | Single-center cross-sectional survey; recent viewing verified using records | 3,881/13,898 reported at least moderate worry awaiting results; most reported reduced anxiety afterward | Causal effect of timing, preferences among nonusers, safe automation |
+| C296 | Single-center cross-sectional survey; recent viewing verified using records | 3,881/13,898 reported feeling somewhat, very or extremely worried or anxious awaiting results; most reported reduced anxiety afterward | Causal effect of timing, preferences among nonusers, safe automation |
 
 Sources: primary HTML Methods, Results and limitations/discussion checked. The 2023 and 2026 surveys share an academic center and author group; they are not independent estimates of a universal patient preference. Different question wording, eligibility and timing prohibit direct percentage pooling. The 2025 study evaluates curated education, not personalized generative AI. The studies do not establish clinical benefit from the proposed intervention. [^hc-e635][^hc-e636][^hc-e637]
+
+## Retrospective primary-source recheck: selection, distress and heterogeneous workload
+
+On 5 December 2026 the PMC versions of E635 (Methods, Results and Table 1), E636 (Abstract, Methods, Results and Tables 1–2) and E637 (Methods, Results, Figure and Discussion) were reopened. The three original numerical extractions were confirmed. The anxiety wording in C296 is now closer to the source response categories rather than implying a validated moderate-severity threshold. This is AI-assisted verification against the published reports, not independent appraisal.
+
+Additional findings materially change the interpretation. Only 829,902 of 1,012,972 released results were viewed (81.9%), so restricting measurement to viewed results excludes a substantial group. The raw messaging proportions in viewed and unviewed results were 17.4% and 6.8%, respectively (C300); these selected groups are not interchangeable. The adjusted analysis also reports opposite messaging changes in specific strata: primary-care tests −0.8 percentage points (95% CI −1.2 to −0.5), microbial/antibody/PCR tests outside primary care +2.1 points (1.0 to 3.1; C301). Do not mistake the overall null comparison for proof of uniform behavior or an absence of need. [^hc-e636]
+
+The later survey reported that 629 respondents (4.6%) felt more worried after viewing and 264 did not answer the anxiety-change question. Future preferences were 12,095 immediate, 766 waiting for a clinician, and 840 uncertain (C302). These are different question denominators; neither majority preference nor a minority experiencing distress determines a universally appropriate release policy. Nonvalidated measures and selection limit inference. [^hc-e637]
+
+**Design consequence:** report all released eligible results as the primary service denominator, including unseen or inaccessible records; measure understanding and completion separately. Record patient preferences without forcing a portal-only route. Sample patients who did not view results to establish whether alternative communication succeeded, and maintain explicit human support for sensitive results. Investigate differential workload by service and test type rather than financing on a pooled messaging assumption.
 
 ## Proposed service architecture
 

@@ -540,9 +540,12 @@
         "C231",
         "C294",
         "C295",
-        "C296"
+        "C296",
+        "C300",
+        "C301",
+        "C302"
       ],
-      "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
+      "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending. Distinguish viewed versus released result denominators, adjusted strata, self-reported distress and actual clinical disposition.",
       "review_status": "pending"
     },
     {

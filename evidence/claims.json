@@ -4762,11 +4762,11 @@
     {
       "id": "C296",
       "type": "observation",
-      "text": "In a single-center cross-sectional survey conducted September–November 2025, 3,881 of 13,898 eligible respondents with confirmed recent result review (28.0%) reported at least moderate worry or anxiety while awaiting results; the authors reported that most experienced decreased anxiety after viewing.",
+      "text": "In a single-center cross-sectional survey conducted September–November 2025, 3,881 of 13,898 eligible respondents with confirmed recent result review (28.0%) reported feeling somewhat, very or extremely worried or anxious while awaiting results; the authors reported that most experienced decreased anxiety after viewing.",
       "sources": [
         "E637"
       ],
-      "locator": "Methods; Results; Figure and Discussion",
+      "locator": "PMC Results, Figure and Discussion; wording rechecked 2026-12-05",
       "setting": "Vanderbilt outpatient experience survey, patients with verified result viewing",
       "comparator": "Self-reported change after viewing, without randomized comparison",
       "outcome": "Self-reported anxiety and preferences",
@@ -4822,6 +4822,54 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "21 excluded after randomization; single center, clinicians unblinded; no multiplicity correction; cannot isolate AI component; model development/validation not formally peer-reviewed according to authors; institutional royalty agreement disclosed. Similar rates are not proof of equivalence."
+    },
+    {
+      "id": "C300",
+      "type": "observation",
+      "text": "In the 2025 patient-friendly laboratory result study, 829,902 of 1,012,972 released results (81.9%) were viewed. Patient-initiated messaging within 24 hours was associated with 144,623 viewed results (17.4%) and 12,433 unviewed results (6.8%).",
+      "sources": [
+        "E636"
+      ],
+      "locator": "PMC Results and Table 1, reviewed versus never viewed results",
+      "setting": "Vanderbilt adult outpatients receiving selected test categories during 2024",
+      "comparator": "Descriptive comparison of viewed versus unviewed results",
+      "outcome": "Portal viewing and patient-initiated messaging",
+      "design": "observational quality improvement",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Viewed status selected; groups differ; result-level rather than person-level denominator. Lack of viewing or messaging does not establish lack of need or clinical completion. No causal inference."
+    },
+    {
+      "id": "C301",
+      "type": "observation",
+      "text": "The 2025 result-display study reported an average marginal effect on messaging of −0.8 percentage points (95% CI −1.2 to −0.5) for primary-care ordered tests, and +2.1 percentage points (95% CI 1.0 to 3.1) for microbial, antibody and PCR tests ordered outside primary care.",
+      "sources": [
+        "E636"
+      ],
+      "locator": "PMC Abstract Results; Methods segmented logistic model and average marginal effects",
+      "setting": "Single US academic center, selected outpatient lab tests in 2024",
+      "comparator": "Preintervention versus postintervention educational display",
+      "outcome": "Adjusted marginal difference in 24-hour messaging probability in stated strata",
+      "design": "observational quality improvement / interrupted time series",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Observational subgroup contrasts with residual confounding and limited transportability. Not overall effect, staff time, comprehension, clinical outcome or causal AI estimate."
+    },
+    {
+      "id": "C302",
+      "type": "observation",
+      "text": "The 2026 portal-result anxiety survey reported increased worry after viewing among 629 respondents (4.6%); 264 of 13,898 eligible respondents did not answer the anxiety-change question. Among respondents answering the future-preference question, 12,095 (88.3%) intended to view future results immediately, 766 (5.6%) intended to wait for clinician discussion, and 840 (6.1%) were uncertain.",
+      "sources": [
+        "E637"
+      ],
+      "locator": "PMC Results and Figure (change-question missingness); future preference counts",
+      "setting": "Single-center survey September–November 2025 with confirmed recent result viewing",
+      "comparator": "Descriptive retrospective self-report of change in anxiety and future intention",
+      "outcome": "Worry increase and future result-viewing preference",
+      "design": "cross-sectional survey",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-selected respondents, unvalidated anxiety questions, retrospective baseline, 19.6% overall questionnaire completion, single predominantly English-speaking insured sample; not an estimate of causal effects or all patients' preferences."
     }
   ]
 }

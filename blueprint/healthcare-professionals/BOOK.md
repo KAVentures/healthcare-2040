@@ -119,7 +119,7 @@ The project's [synthetic multi-resource model](../../research/simulations/multir
 
 ### Make result access and clinical follow-up distinct
 
-A patient may see an investigation result before the clinical team discusses it. A survey of previous portal users at four US centers found that most respondents answering the preference question wanted immediate access, but its low response rate and prior-use eligibility limit generalization (C294). A later single-center survey with verified recent result viewing found that a subset had meaningful worry while waiting (C296); it did not establish the causal effect of portal timing. [^hc-e635][^hc-e637]
+A patient may see an investigation result before the clinical team discusses it. A survey of previous portal users at four US centers found that most respondents answering the preference question wanted immediate access, but its low response rate and prior-use eligibility limit generalization (C294). A later single-center survey with verified recent result viewing found that a subset reported feeling somewhat, very or extremely worried or anxious while waiting (C296); it did not establish the causal effect of portal timing. [^hc-e635][^hc-e637]
 
 Do not assume clearer text will make the inbox disappear. A 2025 observational quality improvement study of curated explanations found no clinically meaningful overall change in messaging after release of selected test results (C295). It did not measure understanding or clinician time. [^hc-e636]
 
@@ -128,6 +128,8 @@ For a proposed local pilot, explain before ordering what the test is for, how re
 The result-review system should distinguish released, accessed, clinically assessed, communicated, action ordered, action completed and unresolved. An AI draft or a portal read receipt must not close a result obligation. Measure whether appropriate care was completed, whether patients understood the next step, which messages required a clinician, and whether work moved to nurses, interpreters or family members. Use the same definitions in the comparator pathway.
 
 The [proposed evaluation protocol](../../research/evidence-reviews/2026-result-access-and-responsibility.md) includes sample workflow and escalation tests. It is not a clinical guideline or authorization to deploy an unvalidated tool.
+
+Keep unseen results in the follow-up denominator. In the 2025 study, approximately one in five released results was not viewed, and messaging patterns differed by test and ordering context (C300–C301). A later survey found that a minority reported greater worry after viewing (C302). Do not infer low need from low messaging, or treat a majority's preference as every patient's preference. [^hc-e636][^hc-e637]
 
 ### Use decision support to clarify choices, not to choose for patients
 
