@@ -4774,6 +4774,54 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "19.6% questionnaire completion overall; inclusion required confirmed review; predominantly English-speaking respondents; recall and ad hoc measures; no causal claim or all-patient estimate."
+    },
+    {
+      "id": "C297",
+      "type": "observation",
+      "text": "A 2024 Cochrane review of 209 randomized trials (107,698 participants; searches through March 2022) reported that decision aids versus usual care probably increased informed values-congruent choices (RR 1.75, 95% CI 1.44–2.13; 21 trials, 9,377 participants; authors' moderate certainty), and increased knowledge (mean difference 11.90/100, 95% CI 10.60–13.19; 107 trials, 25,492 participants; authors' high certainty).",
+      "sources": [
+        "E641"
+      ],
+      "locator": "Cochrane HTML structured abstract, Main results and Search strategy",
+      "setting": "Adult treatment and screening decisions across heterogeneous settings",
+      "comparator": "Decision aid versus usual care, defined variably",
+      "outcome": "Informed values-congruent choice and knowledge",
+      "design": "systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review authors' outcome-specific GRADE ratings, not independent reassessment; heterogeneous decisions, reporting limitations, no causal estimate for AI-specific personalization, adherence or costs."
+    },
+    {
+      "id": "C298",
+      "type": "observation",
+      "text": "In the same review, consultation duration for decision aids used during the encounter increased by mean 1.50 minutes (95% CI 0.79–2.20; 8 studies, 2,702 participants); the estimate for use before consultation was −2.97 minutes (95% CI −7.84 to 1.90; 5 studies, 420 participants).",
+      "sources": [
+        "E641"
+      ],
+      "locator": "Cochrane HTML structured abstract, Main results",
+      "setting": "Subsets of adult decision-aid randomized trials",
+      "comparator": "Decision aid versus usual care",
+      "outcome": "Consultation duration, stratified by timing of aid",
+      "design": "systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Separate subsets, not a head-to-head randomized comparison of timing; no overall labor-cost or downstream utilization inference."
+    },
+    {
+      "id": "C299",
+      "type": "observation",
+      "text": "A 2025 single-center open-label knee osteoarthritis randomized trial reported a higher primary decision-quality score for the AI-enabled multicomponent aid versus education alone (mean 84.4, SD 25.2, versus 71.4, SD 29.8; P=.0011; analytic n=101 versus 100). The authors reported similar knee replacement rates and appointment durations.",
+      "sources": [
+        "E642"
+      ],
+      "locator": "PMC full text Summary and Discussion limitations; PubMed conflict disclosure",
+      "setting": "US university-affiliated orthopedic clinic, patients considering total knee arthroplasty, 2021–2022",
+      "comparator": "Education plus preferences and personalized predictions versus education only",
+      "outcome": "Knee OA decision quality instrument, and reported surgery rates and appointment duration",
+      "design": "open-label randomized clinical trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "21 excluded after randomization; single center, clinicians unblinded; no multiplicity correction; cannot isolate AI component; model development/validation not formally peer-reviewed according to authors; institutional royalty agreement disclosed. Similar rates are not proof of equivalence."
     }
   ]
 }

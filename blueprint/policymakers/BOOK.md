@@ -133,6 +133,18 @@ Do not count reduced patient messages as savings until time, quality and unmet n
 
 See the [implementation and evidence review](../../research/evidence-reviews/2026-result-access-and-responsibility.md) for a decision protocol, comparator, costing and independent review questions.
 
+### Make preference-sensitive decisions a public service, not a sales funnel
+
+The ability to personalize medical information could become a major public benefit of cheap intelligence. But a decision aid is not a mechanism for achieving a predetermined procedure rate. It should make the choice explicit, represent clinically reasonable alternatives fairly and help people identify their own priorities. In the 2024 Cochrane synthesis, conventional decision aids probably improved alignment between informed values and choices (review authors' moderate certainty) and improved knowledge (high certainty; C297). The review did not establish savings in downstream expenditure. [^hc-e641]
+
+The comparison with non-AI decision support is central. A single-center open-label randomized trial published in 2025 compared an AI-enabled bundle of education, preferences and person-specific predictions with education alone in knee osteoarthritis. Decision-quality scores favored the bundle (C299); surgery rates and encounter lengths were reported as similar. The design did not isolate the prediction component, and the original model-development and validation work lacked formal peer-reviewed publication according to the authors. [^hc-e642]
+
+**Proposed policy:** invest in a reusable library of decision contexts, evidence-grounded option descriptions and locally validated absolute-risk estimates, then evaluate personalization separately from access to the underlying high-quality aid. Require that payment and ranking cannot favor the provider's more lucrative option. Public reporting should include informed-choice measures, outcomes appropriate to the condition, access to the chosen option, subgroup reach and actual costs. Neither more nor fewer procedures are success in themselves. Protect the option to defer a preference-sensitive choice where clinically appropriate and to seek human support.
+
+The economic analysis must include discussion time. In the Cochrane synthesis, encounter-based aids increased consultation time by a mean 1.5 minutes; the preconsultation estimate was imprecise and compatible with either shorter or longer visits (C298). These are not a head-to-head comparison or a forecast of savings. Budget for time to deliberate, not merely more clicks. [^hc-e641]
+
+See the [shared-decision implementation companion](../../research/evidence-reviews/2026-informed-choice-and-ai-decision-support.md) for evaluation arms, service safeguards, purchasing conditions and clinical accountability.
+
 ## 4. The economics of cheap medical intelligence
 
 Lower cognitive work costs can change healthcare economics in several ways. A service may use the same workforce to provide more appropriate care, spend more time on complex patients, reduce unpaid work, improve continuity, or realize actual financial savings. These are different benefits. A budget cannot count one released hour as both additional patient capacity and a reduction in paid hours.
@@ -1277,3 +1289,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e636]: Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/ [Source record E636](../../evidence/SOURCES.md#e636).
 
 [^hc-e637]: Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/ [Source record E637](../../evidence/SOURCES.md#e637).
+
+[^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
+
+[^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).

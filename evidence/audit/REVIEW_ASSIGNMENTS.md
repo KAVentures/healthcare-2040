@@ -1,11 +1,11 @@
 # Complete claim-to-review assignment
 
-Generated from the canonical registers as of 5 December 2026. Editorial triage only. 296 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
+Generated from the canonical registers as of 5 December 2026. Editorial triage only. 299 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 56 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 117 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 120 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 48 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 42 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
@@ -308,3 +308,6 @@ Generated from the canonical registers as of 5 December 2026. Editorial triage o
 | C294 | B | first-pass | E635 | T20 | — |
 | C295 | B | first-pass | E636 | T20 | — |
 | C296 | B | first-pass | E637 | T20 | — |
+| C297 | B | first-pass | E641 | T30 | — |
+| C298 | B | first-pass | E641 | T30 | — |
+| C299 | B | first-pass | E642 | T30 | — |

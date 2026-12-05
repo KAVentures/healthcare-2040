@@ -720,6 +720,22 @@
       ],
       "qualification": "Historical linkage illustration, not clinical AI reliability; examine missing and incorrect links and selection.",
       "review_status": "pending"
+    },
+    {
+      "id": "T30",
+      "title": "Informed choice and personalized decision support",
+      "chapters": {
+        "policymakers": "Make preference-sensitive decisions a public service, not a sales funnel",
+        "healthcare-professionals": "Use decision support to clarify choices, not to choose for patients",
+        "public": "Better information should help you make your own choices"
+      },
+      "claims": [
+        "C297",
+        "C298",
+        "C299"
+      ],
+      "qualification": "Distinguish conventional decision-aid evidence from the single-center bundled AI intervention. Outcome-specific review-author GRADE; not independently reassessed. Avoid causal interpretation of treatment-specific prognostic estimates or universal cost claims.",
+      "review_status": "pending"
     }
   ]
 }

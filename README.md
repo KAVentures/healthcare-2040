@@ -62,6 +62,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [First-contact access and triage](research/evidence-pilots/access-triage/README.md) · [Prospective protocol](research/evidence-pilots/access-triage/PROTOCOL.md)
 
+[Informed choice and AI-enabled decision support](research/evidence-reviews/2026-informed-choice-and-ai-decision-support.md) · [Patient result access and clinical responsibility](research/evidence-reviews/2026-result-access-and-responsibility.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

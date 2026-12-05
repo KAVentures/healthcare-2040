@@ -134,3 +134,7 @@ The machine-readable [chapter registry](chapter-registry.json) now routes all 29
 | T20: Result access and responsibility addition | C294, C295, C296 | Selected portal-user surveys and single-center curated education study; do not infer clinical outcomes, staff-time savings or AI effects. |
 
 See the [review assignments](../../evidence/audit/REVIEW_ASSIGNMENTS.md) and [result access evidence review](../../research/evidence-reviews/2026-result-access-and-responsibility.md).
+
+## Informed choice and AI decision support (5 December 2026)
+
+T30 maps C297–C299 to the three new main-narrative sections on informed choices. These cover a broad conventional decision-aid review and one specific bundled AI-enabled orthopedic intervention, not universal AI effectiveness. See the [companion review](../../research/evidence-reviews/2026-informed-choice-and-ai-decision-support.md). Current ledger: 299 registered claims, all assigned for proposed review; no independent appraisal implied.

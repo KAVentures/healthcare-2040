@@ -197,6 +197,16 @@ Imagine that you receive a result in an app. The original report is visible, the
 
 This is a proposal for better healthcare, not a promise that every service already operates this way. An AI explanation should never be the only way to get help or be treated as proof that the responsible team has reviewed your result. The success of a new service should be judged by whether people understand what happens next and receive appropriate care, not just by how many results were sent or messages avoided.
 
+### Better information should help you make your own choices
+
+When there are several reasonable ways to treat a condition, what matters to you may be different from what matters to someone else. A good explanation should help you understand the choices, likely benefits, possible harms and what remains uncertain. It should not pressure you into a particular decision.
+
+Research on conventional decision aids is encouraging. A large Cochrane review found that people who used such aids generally understood their options better and were probably more likely to make choices matching their informed preferences. [^hc-e641] A smaller randomized study of people with knee arthritis found better decision quality when a digital tool added personal predictions and questions about preferences to educational information. It was a study of one service and does not show that all AI tools improve medical choices. [^hc-e642]
+
+Imagine a future consultation in which you can review your options in accessible language beforehand, discuss what matters most with a healthcare professional, and ask how reliable a prediction is for someone like you. A trustworthy system should make uncertainty visible and give you a way to ask questions, correct information or request human help. It should not steer you toward an option because it is cheaper for a provider or more profitable for a supplier.
+
+This is a proposal for better healthcare. Some decisions need prompt action, and not every option is appropriate in every situation. When choices are medically reasonable, your preferences should be respected; receiving an AI explanation is not the same as giving permission for treatment.
+
 ## 8. Will healthcare become cheaper?
 
 Better technology may reduce the resources required for some tasks. That could make it possible to help more people, improve care or reduce costs. But the total amount spent on healthcare does not automatically fall.
@@ -799,3 +809,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e636]: Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/ [Source record E636](../../evidence/SOURCES.md#e636).
 
 [^hc-e637]: Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/ [Source record E637](../../evidence/SOURCES.md#e637).
+
+[^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
+
+[^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).
