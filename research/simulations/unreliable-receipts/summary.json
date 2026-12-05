@@ -12,6 +12,7 @@
     "witnessLeaves": 188804,
     "referenceCases": 96,
     "persistentTheoremChecks": 7140,
+    "erasureTheoremChecks": 12495,
     "exactVsErasure": 1369,
     "exactVsFlip": 3142,
     "exactVsPersistent": 7720,
