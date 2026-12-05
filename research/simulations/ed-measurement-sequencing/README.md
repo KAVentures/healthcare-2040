@@ -8,6 +8,7 @@ Emergency crowding has interdependent input, throughput and output components.[^
 - [Robust decisions and information](DECISION.md)
 - [Synthetic assumptions and measurement signals](ASSUMPTIONS.md)
 - [Results and worked cases](RESULTS.md)
+- [Paired information-value decomposition](INFORMATION.md), [diagnostic script](information.mjs) and [summary](information-summary.json)
 - [Field study design](PROTOCOL.md)
 - [Economic and equity safeguards](SAFEGUARDS.md)
 - [Independent verification](VALIDATION.md)
