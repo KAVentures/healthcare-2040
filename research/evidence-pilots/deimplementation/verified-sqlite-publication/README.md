@@ -10,6 +10,7 @@ The prior study separated proof verification from a dummy-body SQLite transactio
 - [Version-specific WAL risk](VERSION-RISK.md)
 - [Implementation and safety boundaries](IMPLEMENTATION.md)
 - [Independent evaluation plan](VALIDATION.md)
+- [Cross-language regression corpus](EXCHANGE.md), [JavaScript generator](exchange.mjs), [Python checker](check_exchange.py), [summary](exchange-summary.json)
 - [Reproduction](REPRODUCE.md)
 - [Python prototype](probe.py) and [completed summary](summary.json)
 

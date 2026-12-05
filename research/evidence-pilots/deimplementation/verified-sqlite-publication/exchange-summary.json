@@ -1,0 +1,10 @@
+{
+  "designs": 768,
+  "certificates": 3072,
+  "exact_certificates": 2361,
+  "nontrivial_cuts": 1206,
+  "oracle_assignments": 58160,
+  "interval_checks": 3072,
+  "monotonicity": 2304,
+  "mutations": 3072
+}
