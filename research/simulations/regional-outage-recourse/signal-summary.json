@@ -1,0 +1,4251 @@
+{
+  "status": "synthetic nonnested outage and noisy public-signal experiment",
+  "tally": {
+    "contexts": 30720,
+    "solves": 184320,
+    "feasible": 170496,
+    "infeasible": 13824,
+    "rawChecks": 170496,
+    "ordering": 153600,
+    "exclusiveExactGain": 2816,
+    "commonExactGain": 0,
+    "exclusiveCoarseGain": 0,
+    "commonCoarseGain": 0,
+    "adjacentPenalty": 0,
+    "swappedPenalty": 2816,
+    "paidSignalWorseThanBlind": 12323,
+    "paidSignalInfeasibleWhileBlindFeasible": 4608,
+    "oracleCases": 10,
+    "oracleAssignments": 130,
+    "maxExactGain": 10,
+    "maxMisclassificationPenalty": 10
+  },
+  "strata": {
+    "exclusive:0:0:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:0:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:0:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:0:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:0:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:0:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:0:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:0:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:0:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:0:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:0:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:0:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:0:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:0:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:0:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:0:1:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:0:1:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:0:1:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:0:1:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:0:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:0:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:0:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:0:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:0:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:0:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 54,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 54,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 10,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 10,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 54,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 54,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 10,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 10,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:0:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 64,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:0:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:0:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:0:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:0:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:0:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:0:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:0:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "exclusive:1:1:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "exclusive:1:1:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 32,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:4:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:4:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 0,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:5:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:5:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:5:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:5:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:5:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:5:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:5:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:5:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:5:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:5:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:5:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:5:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 64
+    },
+    "common:1:1:6:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:6:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:7:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:0:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:0:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:0:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:0:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:0:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:0:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:1:3:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:1:3:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:1:5:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:1:5:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:1:7:2": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    },
+    "common:1:1:8:1:7:3": {
+      "contexts": 64,
+      "blindFeasible": 64,
+      "exactGain": 0,
+      "coarseGain": 0,
+      "paidInfeasible": 0
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 4,
+      "reserve": 0,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 4,
+      "reserve": 0,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 5,
+      "reserve": 0,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 5,
+      "reserve": 0,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        10
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 10,
+        "m": 7,
+        "witness": [
+          5,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 5,
+      "reserve": 1,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 5,
+      "reserve": 1,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 6,
+      "reserve": 0,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        10,
+        10,
+        5,
+        5,
+        10,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            1
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            8,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1,
+            1
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 6,
+      "reserve": 0,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        10,
+        10,
+        5,
+        5,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            1
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            8,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1,
+            1
+          ]
+        }
+      ],
+      "paid": {
+        "r": 10,
+        "m": 7,
+        "witness": [
+          5,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 6,
+      "reserve": 1,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 6,
+      "reserve": 1,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10,
+        15,
+        10
+      ],
+      "witnesses": [
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 10,
+          "m": 7,
+          "witness": [
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "r": 15,
+          "m": 1,
+          "witness": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "paid": {
+        "r": 10,
+        "m": 7,
+        "witness": [
+          5,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 7,
+      "reserve": 1,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        10,
+        10,
+        5,
+        5,
+        10,
+        15
+      ],
+      "witnesses": [
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            1
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            8,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1,
+            1
+          ]
+        }
+      ],
+      "paid": {
+        "r": 15,
+        "m": 1,
+        "witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "shock": 0,
+      "supportName": "exclusive",
+      "cap": 7,
+      "reserve": 1,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        10,
+        10,
+        5,
+        5,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            1
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 5,
+          "m": 7,
+          "witness": [
+            4,
+            8,
+            4,
+            8
+          ]
+        },
+        {
+          "r": 10,
+          "m": 3,
+          "witness": [
+            4,
+            1,
+            1
+          ]
+        }
+      ],
+      "paid": {
+        "r": 10,
+        "m": 7,
+        "witness": [
+          5,
+          1,
+          2
+        ]
+      }
+    }
+  ]
+}
