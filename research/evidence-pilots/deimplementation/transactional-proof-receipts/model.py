@@ -197,16 +197,19 @@ def initialize(path,d,g):
     with connect(path) as db:
         require(db.execute('PRAGMA journal_mode=DELETE').fetchone()[0]=='delete','journal mode')
         db.executescript('CREATE TABLE events(seq INTEGER PRIMARY KEY,body TEXT NOT NULL,hash TEXT NOT NULL); CREATE TABLE head(id INTEGER PRIMARY KEY CHECK(id=1),seq INTEGER NOT NULL,epoch INTEGER NOT NULL,body TEXT NOT NULL,hash TEXT NOT NULL); CREATE TABLE receipts(op TEXT PRIMARY KEY,wire TEXT NOT NULL,seq INTEGER NOT NULL REFERENCES events(seq)); BEGIN IMMEDIATE;')
-        h=digest('0'*64,encode(g)); db.execute('INSERT INTO head VALUES(1,0,1,?,?)',(encode(g),h)); db.execute('COMMIT')
+        body=encode(g); require(ascii_text(body,MAX_BYTES),'genesis bytes')
+        h=digest('0'*64,body); db.execute('INSERT INTO head VALUES(1,0,1,?,?)',(body,h)); db.execute('COMMIT')
 
 
 def replay(db,d,g,anchor=None):
     verify(d,g); require(g['revision']==0,'genesis')
     epoch=1; current=g; h=digest('0'*64,encode(g)); receipts={}; seq=0
-    if anchor and anchor[0]==0: require(anchor[1]==h,'genesis anchor')
+    if anchor is not None:
+        require(type(anchor) is tuple and len(anchor)==2 and integer(anchor[0],0,MAX_EVENTS) and type(anchor[1]) is str and len(anchor[1])==64 and all(c in '0123456789abcdef' for c in anchor[1]),'anchor format')
+        if anchor[0]==0: require(anchor[1]==h,'genesis anchor')
     for i,body,claimed in db.execute('SELECT seq,body,hash FROM events ORDER BY seq LIMIT ?', (MAX_EVENTS+1,)):
         require(i==seq+1 and i<=MAX_EVENTS,'event sequence'); seq=i
-        e=decode(body); h=digest(h,body); require(h==claimed,'event digest')
+        e=decode(body); require(type(e) is dict,'event object'); h=digest(h,body); require(h==claimed,'event digest')
         if e.get('kind')=='fence': fields(e,'kind'); epoch+=1
         else:
             fields(e,'kind wire'); require(e['kind']=='publish','event kind'); r=parse_request(d,e['wire'])
@@ -229,15 +232,16 @@ def read(path,d,g,anchor=None):
     finally: db.close()
 
 
-def submit(path,d,g,wire,point='none',limit=1_000_000):
+def submit(path,d,g,wire,point='none',limit=1_000_000,anchor=None):
+    require(point in ('none','begin','event','receipt','head','commit'),'fault point')
     r=parse_request(d,wire,limit); db=connect(path)
     try:
-        db.execute('BEGIN IMMEDIATE'); seq,epoch,current,h,receipts=replay(db,d,g)
+        db.execute('BEGIN IMMEDIATE'); seq,epoch,current,h,receipts=replay(db,d,g,anchor)
         if r['id'] in receipts:
             require(receipts[r['id']][0]==wire,'id conflict'); db.execute('ROLLBACK'); return 'historical'
         if (r['epoch'],r['revision'])!=(epoch,current['revision']): db.execute('ROLLBACK'); return 'stale'
         n=r['proof']; require(n['lower']>=current['lower'] and n['upper']<=current['upper'] and seq<MAX_EVENTS,'interval or capacity')
-        body=encode(dict(kind='publish',wire=wire)); h=digest(h,body)
+        body=encode(dict(kind='publish',wire=wire)); require(ascii_text(body,MAX_BYTES),'event bytes'); h=digest(h,body)
         if point=='begin': os._exit(73)
         db.execute('INSERT INTO events VALUES(?,?,?)',(seq+1,body,h))
         if point=='event': os._exit(73)
@@ -251,10 +255,10 @@ def submit(path,d,g,wire,point='none',limit=1_000_000):
     finally: db.close()
 
 
-def fence(path,d,g):
+def fence(path,d,g,anchor=None):
     db=connect(path)
     try:
-        db.execute('BEGIN IMMEDIATE'); seq,epoch,c,h,_=replay(db,d,g); require(seq<MAX_EVENTS,'capacity')
+        db.execute('BEGIN IMMEDIATE'); seq,epoch,c,h,_=replay(db,d,g,anchor); require(seq<MAX_EVENTS,'capacity')
         body=encode(dict(kind='fence')); h=digest(h,body)
         db.execute('INSERT INTO events VALUES(?,?,?)',(seq+1,body,h)); db.execute('UPDATE head SET seq=?,epoch=?,hash=? WHERE id=1',(seq+1,epoch+1,h)); db.execute('COMMIT')
     finally: db.close()

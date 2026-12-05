@@ -3171,3 +3171,13 @@ Official RFC Editor/IETF indexed HTML retrieved 2026-12-05 for unique object mem
 Rundgren A, Jordan B, Erdtman S. JSON Canonicalization Scheme (JCS). RFC 8785. June 2020. https://www.rfc-editor.org/rfc/rfc8785
 
 Official indexed HTML retrieved 2026-12-05 for deterministic canonicalization and unique member names. Project v2 is a restricted format, not a claim of JCS compliance. No clinical effect; independent appraisal pending.
+
+## E622
+SQLite. Using the SQLite Online Backup API. https://sqlite.org/backup.html
+
+Official indexed documentation consulted 2026-12-05 for backup snapshot semantics. Methodological context for the disposable backup probe; not production recovery validation.
+
+## E623
+Laurie B, Messeri E, Stradling R. Certificate Transparency Version 2.0. RFC 9162. December 2021. https://www.rfc-editor.org/rfc/rfc9162.html
+
+Official indexed RFC HTML consulted 2026-12-05 for append-only Merkle consistency proof context. The project implements a simple hash chain, not RFC 9162. No clinical evidence or independent security appraisal.
