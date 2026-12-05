@@ -100,7 +100,7 @@ Run in this directory:
     node model.mjs > reproduced.json
     node -e "const fs=require('fs');if(JSON.stringify(JSON.parse(fs.readFileSync('summary.json')))!==JSON.stringify(JSON.parse(fs.readFileSync('reproduced.json'))))process.exit(1)"
 
-The calculation ran in the JavaScript authoring runtime. The Node commands were not separately executed under Node and repository CI was not awaited. The reference uses the same observed count table and declared constraints; it is an algorithmic cross-check, not an independent scientific replication.
+The calculation ran in the JavaScript authoring runtime. The committed model was fetched and re-executed, reproducing the stored parsed JSON exactly. All new footnote uses across the five changed research and manuscript documents were checked against unique definitions and canonical IDs. The Node commands were not separately executed under Node and repository CI was not awaited. The reference uses the same observed count table and declared constraints; it is an algorithmic cross-check, not an independent scientific replication.
 
 Independent review should challenge group and endpoint definitions, nonempty-group conditioning, arbitrary missingness, finite-cohort assumptions, external size constraints, integer arithmetic, possible classification error, overlap or repeated people, protected disclosure, statistical inference and local data-governance rules. This tool cannot establish a clinical effect, detect every access disparity or authorize collection of sensitive data. It requires no individual-level data; do not put real small-cell counts or patient data in the public repository.
 
