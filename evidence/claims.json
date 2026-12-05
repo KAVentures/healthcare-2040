@@ -4870,6 +4870,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Self-selected respondents, unvalidated anxiety questions, retrospective baseline, 19.6% overall questionnaire completion, single predominantly English-speaking insured sample; not an estimate of causal effects or all patients' preferences."
+    },
+    {
+      "id": "C303",
+      "type": "observation",
+      "text": "A 2015 evaluation of an EHR acknowledgement tool used by 146 primary-care physicians across 13 affiliated practices reported a 78% acknowledgement rate for nonurgent clinically significant test results. Among 73 survey respondents, 72 reported taking at least one action after reviewing such a result.",
+      "sources": [
+        "E650"
+      ],
+      "locator": "PubMed PMID 25796594, Abstract, sentences 3–6",
+      "setting": "Single US network using a shared EHR; nonurgent clinically significant test results",
+      "comparator": "Descriptive tool use and clinician survey; no randomized comparison",
+      "outcome": "Recorded acknowledgement and self-reported action",
+      "design": "Observational tool evaluation and clinician survey",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Abstract rechecked 2026-12-05; no full-text or independent appraisal. Survey response and self-report do not establish independently verified completion, patient outcomes, contemporary prevalence or AI effect."
+    },
+    {
+      "id": "C304",
+      "type": "observation",
+      "text": "The CDC Core Elements of Hospital Diagnostic Excellence recommends reliable transmission of diagnostic findings to the clinician responsible for follow-up and clarification of responsibility and process for abnormal findings.",
+      "sources": [
+        "E651"
+      ],
+      "locator": "Official HTML, Actions B, Priority examples, closed-loop communication and responsibility",
+      "setting": "US hospital diagnostic-excellence programme guidance",
+      "comparator": "None",
+      "outcome": "Institutional process recommendation, not a measured clinical outcome",
+      "design": "Official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Official section rechecked 2026-12-05; not a Swedish legal standard, causal estimate, AI-specific endorsement or independent appraisal."
     }
   ]
 }
