@@ -1,0 +1,4831 @@
+{
+  "status": "exhaustive finite state graph; abstract digital effect, not clinical execution",
+  "totals": {
+    "systems": 144,
+    "states": 53268,
+    "edges": 142372,
+    "assertions": 303954
+  },
+  "full": [
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 564,
+      "edges": 1366,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 324,
+        "stale": 164,
+        "duplicate": 279
+      },
+      "terminal": {
+        "total": 68,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 48,
+        "cancelled": 68
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 observe incomplete",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 0,
+            "owner": -1,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "trace": [
+            "actor 0 observe incomplete",
+            "cancel authorization",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 0,
+            "owner": -1,
+            "cancel": 1,
+            "closed": 0,
+            "effects": 1,
+            "stale": 1,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "duplicate": {
+          "trace": [
+            "actor 0 observe incomplete",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary",
+            "actor 0 lose reply",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 0,
+            "owner": -1,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 2,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              2,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 3075
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 72,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "witnesses": {
+        "falseClose": {
+          "trace": [
+            "actor 0 observe incomplete",
+            "actor 0 dispatch"
+          ],
+          "state": {
+            "epoch": 0,
+            "owner": -1,
+            "cancel": 0,
+            "closed": 1,
+            "effects": 0,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              1,
+              0
+            ],
+            "reply": [
+              0,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "trace": [
+            "actor 0 observe incomplete",
+            "cancel authorization",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 0,
+            "owner": -1,
+            "cancel": 1,
+            "closed": 1,
+            "effects": 1,
+            "stale": 1,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 224
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 3598,
+      "edges": 10557,
+      "maxDepth": 17,
+      "counts": {
+        "unconfirmed": 2182,
+        "stale": 1044,
+        "unowned": 1620,
+        "duplicate": 2082
+      },
+      "terminal": {
+        "total": 215,
+        "unresolved": 0,
+        "unconfirmed": 48,
+        "completed": 162,
+        "cancelled": 215
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "trace": [
+            "actor 0 claim",
+            "cancel authorization",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 1,
+            "closed": 0,
+            "effects": 1,
+            "stale": 1,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "unowned": {
+          "trace": [
+            "actor 0 claim",
+            "expire lease",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": -1,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 1,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "duplicate": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary",
+            "actor 0 lose reply",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 2,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              2,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 21373
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 3750,
+      "edges": 10981,
+      "maxDepth": 17,
+      "counts": {
+        "unconfirmed": 2182,
+        "stale": 1084,
+        "unowned": 1692,
+        "duplicate": 2082
+      },
+      "terminal": {
+        "total": 215,
+        "unresolved": 0,
+        "unconfirmed": 48,
+        "completed": 162,
+        "cancelled": 215
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "trace": [
+            "actor 0 claim",
+            "cancel authorization",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 1,
+            "closed": 0,
+            "effects": 1,
+            "stale": 1,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "unowned": {
+          "trace": [
+            "actor 0 claim",
+            "expire lease",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": -1,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 1,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "duplicate": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary",
+            "actor 0 lose reply",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 2,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              2,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 22253
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 2086,
+      "edges": 7009,
+      "maxDepth": 17,
+      "counts": {
+        "unconfirmed": 1132,
+        "duplicate": 908
+      },
+      "terminal": {
+        "total": 59,
+        "unresolved": 0,
+        "unconfirmed": 12,
+        "completed": 42,
+        "cancelled": 59
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "duplicate": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary",
+            "actor 0 lose reply",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 2,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 0,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              2,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 13281
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1762,
+      "edges": 6003,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 956,
+        "duplicate": 432
+      },
+      "terminal": {
+        "total": 49,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 36,
+        "cancelled": 49
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 1,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "duplicate": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary",
+            "expire lease",
+            "actor 1 claim",
+            "actor 1 dispatch",
+            "actor 1 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 2,
+            "owner": 1,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 2,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 3,
+            "forgot": 0,
+            "token": [
+              1,
+              2
+            ],
+            "tries": [
+              1,
+              1
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "assertions": 11304
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1884,
+      "edges": 5761,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 1070,
+        "stale": 510,
+        "unowned": 786
+      },
+      "terminal": {
+        "total": 97,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 76,
+        "cancelled": 97
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 1,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "stale": {
+          "trace": [
+            "actor 0 claim",
+            "cancel authorization",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 1,
+            "closed": 0,
+            "effects": 1,
+            "stale": 1,
+            "unowned": 0,
+            "keys": 1,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "unowned": {
+          "trace": [
+            "actor 0 claim",
+            "expire lease",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": -1,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 1,
+            "keys": 1,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 11429
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1274,
+      "edges": 4431,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 592
+      },
+      "terminal": {
+        "total": 29,
+        "unresolved": 0,
+        "unconfirmed": 4,
+        "completed": 20,
+        "cancelled": 29
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 1,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 8261
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 2724,
+      "edges": 10187,
+      "maxDepth": 16,
+      "counts": {
+        "unconfirmed": 1568,
+        "duplicate": 594
+      },
+      "terminal": {
+        "total": 47,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 34,
+        "cancelled": 47
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 1,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 1,
+            "forgot": 0,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              1,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        },
+        "duplicate": {
+          "trace": [
+            "actor 0 claim",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary",
+            "forget dedup receipt",
+            "actor 0 lose reply",
+            "actor 0 dispatch",
+            "actor 0 deliver at effect boundary"
+          ],
+          "state": {
+            "epoch": 1,
+            "owner": 0,
+            "cancel": 0,
+            "closed": 0,
+            "effects": 2,
+            "stale": 0,
+            "unowned": 0,
+            "keys": 1,
+            "forgot": 1,
+            "token": [
+              1,
+              0
+            ],
+            "tries": [
+              2,
+              0
+            ],
+            "slot": [
+              0,
+              0
+            ],
+            "reply": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "assertions": 18374
+    }
+  ],
+  "systems": [
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 35,
+      "edges": 56,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 9,
+        "duplicate": 4
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 1,
+        "unconfirmed": 0,
+        "completed": 6,
+        "cancelled": 0
+      },
+      "assertions": 173
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 89,
+      "edges": 159,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 27,
+        "stale": 19,
+        "duplicate": 12
+      },
+      "terminal": {
+        "total": 16,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 12,
+        "cancelled": 16
+      },
+      "assertions": 443
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 45,
+      "edges": 80,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 19,
+        "duplicate": 7
+      },
+      "terminal": {
+        "total": 9,
+        "unresolved": 3,
+        "unconfirmed": 2,
+        "completed": 6,
+        "cancelled": 0
+      },
+      "assertions": 227
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 119,
+      "edges": 237,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 57,
+        "stale": 29,
+        "duplicate": 21
+      },
+      "terminal": {
+        "total": 24,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 12,
+        "cancelled": 24
+      },
+      "assertions": 611
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 35,
+      "edges": 56,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 9,
+        "duplicate": 4
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 1,
+        "unconfirmed": 0,
+        "completed": 6,
+        "cancelled": 0
+      },
+      "assertions": 173
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 89,
+      "edges": 159,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 27,
+        "stale": 19,
+        "duplicate": 12
+      },
+      "terminal": {
+        "total": 16,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 12,
+        "cancelled": 16
+      },
+      "assertions": 443
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 45,
+      "edges": 80,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 19,
+        "duplicate": 7
+      },
+      "terminal": {
+        "total": 9,
+        "unresolved": 3,
+        "unconfirmed": 2,
+        "completed": 6,
+        "cancelled": 0
+      },
+      "assertions": 227
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 119,
+      "edges": 237,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 57,
+        "stale": 29,
+        "duplicate": 21
+      },
+      "terminal": {
+        "total": 24,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 12,
+        "cancelled": 24
+      },
+      "assertions": 611
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 96,
+      "edges": 168,
+      "maxDepth": 12,
+      "counts": {
+        "unconfirmed": 28,
+        "duplicate": 16
+      },
+      "terminal": {
+        "total": 17,
+        "unresolved": 1,
+        "unconfirmed": 0,
+        "completed": 16,
+        "cancelled": 0
+      },
+      "assertions": 468
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 252,
+      "edges": 496,
+      "maxDepth": 13,
+      "counts": {
+        "unconfirmed": 84,
+        "stale": 60,
+        "duplicate": 48
+      },
+      "terminal": {
+        "total": 36,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 32,
+        "cancelled": 36
+      },
+      "assertions": 1269
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 200,
+      "edges": 430,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 108,
+        "duplicate": 93
+      },
+      "terminal": {
+        "total": 29,
+        "unresolved": 5,
+        "unconfirmed": 4,
+        "completed": 24,
+        "cancelled": 0
+      },
+      "assertions": 1042
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 564,
+      "edges": 1366,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 324,
+        "stale": 164,
+        "duplicate": 279
+      },
+      "terminal": {
+        "total": 68,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 48,
+        "cancelled": 68
+      },
+      "assertions": 3075
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 96,
+      "edges": 168,
+      "maxDepth": 12,
+      "counts": {
+        "unconfirmed": 28,
+        "duplicate": 16
+      },
+      "terminal": {
+        "total": 17,
+        "unresolved": 1,
+        "unconfirmed": 0,
+        "completed": 16,
+        "cancelled": 0
+      },
+      "assertions": 468
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 252,
+      "edges": 496,
+      "maxDepth": 13,
+      "counts": {
+        "unconfirmed": 84,
+        "stale": 60,
+        "duplicate": 48
+      },
+      "terminal": {
+        "total": 36,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 32,
+        "cancelled": 36
+      },
+      "assertions": 1269
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 200,
+      "edges": 430,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 108,
+        "duplicate": 93
+      },
+      "terminal": {
+        "total": 29,
+        "unresolved": 5,
+        "unconfirmed": 4,
+        "completed": 24,
+        "cancelled": 0
+      },
+      "assertions": 1042
+    },
+    {
+      "config": "snapshot",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 564,
+      "edges": 1366,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 324,
+        "stale": 164,
+        "duplicate": 279
+      },
+      "terminal": {
+        "total": 68,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 48,
+        "cancelled": 68
+      },
+      "assertions": 3075
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 20,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 83
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 60,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 212
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 24,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 87
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 72,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 224
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 20,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 83
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 60,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 212
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 24,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 87
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 72,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 224
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 20,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 83
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 60,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 212
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 24,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 87
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 72,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 224
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 20,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 83
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 60,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 212
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 20,
+      "edges": 24,
+      "maxDepth": 5,
+      "counts": {
+        "falseClose": 8
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 87
+    },
+    {
+      "config": "optimisticDispatch",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 72,
+      "maxDepth": 6,
+      "counts": {
+        "falseClose": 16,
+        "stale": 8
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 224
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 25,
+      "edges": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "unowned": 4
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 115
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 62,
+      "edges": 93,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 18,
+        "stale": 12,
+        "unowned": 12
+      },
+      "terminal": {
+        "total": 11,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 11
+      },
+      "assertions": 294
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 31,
+      "edges": 38,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 12,
+        "unowned": 6
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 141
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 80,
+      "edges": 123,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 36,
+        "stale": 18,
+        "unowned": 18
+      },
+      "terminal": {
+        "total": 19,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 8,
+        "cancelled": 19
+      },
+      "assertions": 378
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 171,
+      "edges": 324,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 56,
+        "unowned": 54,
+        "duplicate": 32
+      },
+      "terminal": {
+        "total": 22,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 20,
+        "cancelled": 0
+      },
+      "assertions": 855
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 444,
+      "edges": 969,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 156,
+        "stale": 102,
+        "unowned": 162,
+        "duplicate": 96
+      },
+      "terminal": {
+        "total": 43,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 38,
+        "cancelled": 43
+      },
+      "assertions": 2324
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 237,
+      "edges": 512,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 122,
+        "unowned": 84,
+        "duplicate": 56
+      },
+      "terminal": {
+        "total": 30,
+        "unresolved": 10,
+        "unconfirmed": 8,
+        "completed": 20,
+        "cancelled": 0
+      },
+      "assertions": 1241
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 634,
+      "edges": 1563,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 346,
+        "stale": 160,
+        "unowned": 252,
+        "duplicate": 168
+      },
+      "terminal": {
+        "total": 67,
+        "unresolved": 0,
+        "unconfirmed": 24,
+        "completed": 38,
+        "cancelled": 67
+      },
+      "assertions": 3488
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 45,
+      "edges": 56,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 12,
+        "unowned": 8
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 0
+      },
+      "assertions": 201
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 114,
+      "edges": 175,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 36,
+        "stale": 24,
+        "unowned": 24
+      },
+      "terminal": {
+        "total": 19,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 16,
+        "cancelled": 19
+      },
+      "assertions": 532
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 81,
+      "edges": 110,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 42,
+        "unowned": 20,
+        "duplicate": 18
+      },
+      "terminal": {
+        "total": 22,
+        "unresolved": 10,
+        "unconfirmed": 8,
+        "completed": 12,
+        "cancelled": 0
+      },
+      "assertions": 370
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 222,
+      "edges": 373,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 126,
+        "stale": 60,
+        "unowned": 60,
+        "duplicate": 54
+      },
+      "terminal": {
+        "total": 43,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 24,
+        "cancelled": 43
+      },
+      "assertions": 1061
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 529,
+      "edges": 1088,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 184,
+        "unowned": 184,
+        "duplicate": 128
+      },
+      "terminal": {
+        "total": 58,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 56,
+        "cancelled": 0
+      },
+      "assertions": 2693
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1402,
+      "edges": 3277,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 512,
+        "stale": 344,
+        "unowned": 552,
+        "duplicate": 384
+      },
+      "terminal": {
+        "total": 113,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 108,
+        "cancelled": 113
+      },
+      "assertions": 7506
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1277,
+      "edges": 3336,
+      "maxDepth": 16,
+      "counts": {
+        "unconfirmed": 754,
+        "unowned": 540,
+        "duplicate": 702
+      },
+      "terminal": {
+        "total": 102,
+        "unresolved": 18,
+        "unconfirmed": 16,
+        "completed": 84,
+        "cancelled": 0
+      },
+      "assertions": 7184
+    },
+    {
+      "config": "leaseOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 3598,
+      "edges": 10557,
+      "maxDepth": 17,
+      "counts": {
+        "unconfirmed": 2182,
+        "stale": 1044,
+        "unowned": 1620,
+        "duplicate": 2082
+      },
+      "terminal": {
+        "total": 215,
+        "unresolved": 0,
+        "unconfirmed": 48,
+        "completed": 162,
+        "cancelled": 215
+      },
+      "assertions": 21373
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 25,
+      "edges": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "unowned": 4
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 115
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 62,
+      "edges": 93,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 18,
+        "stale": 12,
+        "unowned": 12
+      },
+      "terminal": {
+        "total": 11,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 11
+      },
+      "assertions": 294
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 31,
+      "edges": 38,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 12,
+        "unowned": 6
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 141
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 80,
+      "edges": 123,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 36,
+        "stale": 18,
+        "unowned": 18
+      },
+      "terminal": {
+        "total": 19,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 8,
+        "cancelled": 19
+      },
+      "assertions": 378
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 185,
+      "edges": 344,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 56,
+        "unowned": 60,
+        "duplicate": 32
+      },
+      "terminal": {
+        "total": 22,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 20,
+        "cancelled": 0
+      },
+      "assertions": 917
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 482,
+      "edges": 1037,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 156,
+        "stale": 112,
+        "unowned": 180,
+        "duplicate": 96
+      },
+      "terminal": {
+        "total": 43,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 38,
+        "cancelled": 43
+      },
+      "assertions": 2506
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 251,
+      "edges": 546,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 122,
+        "unowned": 90,
+        "duplicate": 56
+      },
+      "terminal": {
+        "total": 30,
+        "unresolved": 10,
+        "unconfirmed": 8,
+        "completed": 20,
+        "cancelled": 0
+      },
+      "assertions": 1317
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 672,
+      "edges": 1669,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 346,
+        "stale": 170,
+        "unowned": 270,
+        "duplicate": 168
+      },
+      "terminal": {
+        "total": 67,
+        "unresolved": 0,
+        "unconfirmed": 24,
+        "completed": 38,
+        "cancelled": 67
+      },
+      "assertions": 3708
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 45,
+      "edges": 56,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 12,
+        "unowned": 8
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 0
+      },
+      "assertions": 201
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 114,
+      "edges": 175,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 36,
+        "stale": 24,
+        "unowned": 24
+      },
+      "terminal": {
+        "total": 19,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 16,
+        "cancelled": 19
+      },
+      "assertions": 532
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 81,
+      "edges": 110,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 42,
+        "unowned": 20,
+        "duplicate": 18
+      },
+      "terminal": {
+        "total": 22,
+        "unresolved": 10,
+        "unconfirmed": 8,
+        "completed": 12,
+        "cancelled": 0
+      },
+      "assertions": 370
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 222,
+      "edges": 373,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 126,
+        "stale": 60,
+        "unowned": 60,
+        "duplicate": 54
+      },
+      "terminal": {
+        "total": 43,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 24,
+        "cancelled": 43
+      },
+      "assertions": 1061
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 585,
+      "edges": 1168,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 184,
+        "unowned": 208,
+        "duplicate": 128
+      },
+      "terminal": {
+        "total": 58,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 56,
+        "cancelled": 0
+      },
+      "assertions": 2941
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1554,
+      "edges": 3549,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 512,
+        "stale": 384,
+        "unowned": 624,
+        "duplicate": 384
+      },
+      "terminal": {
+        "total": 113,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 108,
+        "cancelled": 113
+      },
+      "assertions": 8234
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1333,
+      "edges": 3472,
+      "maxDepth": 16,
+      "counts": {
+        "unconfirmed": 754,
+        "unowned": 564,
+        "duplicate": 702
+      },
+      "terminal": {
+        "total": 102,
+        "unresolved": 18,
+        "unconfirmed": 16,
+        "completed": 84,
+        "cancelled": 0
+      },
+      "assertions": 7488
+    },
+    {
+      "config": "ledgerOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 3750,
+      "edges": 10981,
+      "maxDepth": 17,
+      "counts": {
+        "unconfirmed": 2182,
+        "stale": 1084,
+        "unowned": 1692,
+        "duplicate": 2082
+      },
+      "terminal": {
+        "total": 215,
+        "unresolved": 0,
+        "unconfirmed": 48,
+        "completed": 162,
+        "cancelled": 215
+      },
+      "assertions": 22253
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 23,
+      "edges": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 106
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 85,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 5,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 5
+      },
+      "assertions": 236
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 27,
+      "edges": 38,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 126
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 56,
+      "edges": 107,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 7
+      },
+      "assertions": 282
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 151,
+      "edges": 308,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 38,
+        "duplicate": 16
+      },
+      "terminal": {
+        "total": 12,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 10,
+        "cancelled": 0
+      },
+      "assertions": 776
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 316,
+      "edges": 793,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 78,
+        "duplicate": 32
+      },
+      "terminal": {
+        "total": 15,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 10,
+        "cancelled": 15
+      },
+      "assertions": 1756
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 193,
+      "edges": 468,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 80,
+        "duplicate": 28
+      },
+      "terminal": {
+        "total": 16,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 10,
+        "cancelled": 0
+      },
+      "assertions": 1062
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 402,
+      "edges": 1177,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 164,
+        "duplicate": 56
+      },
+      "terminal": {
+        "total": 21,
+        "unresolved": 0,
+        "unconfirmed": 6,
+        "completed": 10,
+        "cancelled": 21
+      },
+      "assertions": 2398
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 41,
+      "edges": 56,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 186
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 86,
+      "edges": 159,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 7
+      },
+      "assertions": 424
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 67,
+      "edges": 104,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 30,
+        "duplicate": 12
+      },
+      "terminal": {
+        "total": 12,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 6,
+        "cancelled": 0
+      },
+      "assertions": 319
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 140,
+      "edges": 291,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 62,
+        "duplicate": 24
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 4,
+        "completed": 6,
+        "cancelled": 13
+      },
+      "assertions": 725
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 465,
+      "edges": 1028,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 128,
+        "duplicate": 64
+      },
+      "terminal": {
+        "total": 30,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 28,
+        "cancelled": 0
+      },
+      "assertions": 2438
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 978,
+      "edges": 2637,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 264,
+        "duplicate": 128
+      },
+      "terminal": {
+        "total": 33,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 28,
+        "cancelled": 33
+      },
+      "assertions": 5586
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 993,
+      "edges": 2818,
+      "maxDepth": 16,
+      "counts": {
+        "unconfirmed": 540,
+        "duplicate": 440
+      },
+      "terminal": {
+        "total": 52,
+        "unresolved": 10,
+        "unconfirmed": 8,
+        "completed": 42,
+        "cancelled": 0
+      },
+      "assertions": 5811
+    },
+    {
+      "config": "fenceOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 2086,
+      "edges": 7009,
+      "maxDepth": 17,
+      "counts": {
+        "unconfirmed": 1132,
+        "duplicate": 908
+      },
+      "terminal": {
+        "total": 59,
+        "unresolved": 0,
+        "unconfirmed": 12,
+        "completed": 42,
+        "cancelled": 59
+      },
+      "assertions": 13281
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 23,
+      "edges": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 106
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 85,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 5,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 5
+      },
+      "assertions": 236
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 27,
+      "edges": 38,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 126
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 56,
+      "edges": 107,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 7
+      },
+      "assertions": 282
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 155,
+      "edges": 310,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 38,
+        "duplicate": 16
+      },
+      "terminal": {
+        "total": 14,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 12,
+        "cancelled": 0
+      },
+      "assertions": 790
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 324,
+      "edges": 801,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 78,
+        "duplicate": 32
+      },
+      "terminal": {
+        "total": 17,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 12,
+        "cancelled": 17
+      },
+      "assertions": 1788
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 201,
+      "edges": 472,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 84,
+        "duplicate": 28
+      },
+      "terminal": {
+        "total": 20,
+        "unresolved": 8,
+        "unconfirmed": 6,
+        "completed": 12,
+        "cancelled": 0
+      },
+      "assertions": 1090
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 418,
+      "edges": 1193,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 172,
+        "duplicate": 56
+      },
+      "terminal": {
+        "total": 25,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 12,
+        "cancelled": 25
+      },
+      "assertions": 2462
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 41,
+      "edges": 56,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 186
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 86,
+      "edges": 159,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 7
+      },
+      "assertions": 424
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 55,
+      "edges": 90,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 22
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 262
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 116,
+      "edges": 251,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 46
+      },
+      "terminal": {
+        "total": 9,
+        "unresolved": 0,
+        "unconfirmed": 2,
+        "completed": 4,
+        "cancelled": 9
+      },
+      "assertions": 606
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 481,
+      "edges": 1036,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 128,
+        "duplicate": 64
+      },
+      "terminal": {
+        "total": 38,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 36,
+        "cancelled": 0
+      },
+      "assertions": 2494
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1010,
+      "edges": 2669,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 264,
+        "duplicate": 128
+      },
+      "terminal": {
+        "total": 41,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 36,
+        "cancelled": 41
+      },
+      "assertions": 5714
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 833,
+      "edges": 2398,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 452,
+        "duplicate": 208
+      },
+      "terminal": {
+        "total": 44,
+        "unresolved": 8,
+        "unconfirmed": 6,
+        "completed": 36,
+        "cancelled": 0
+      },
+      "assertions": 4912
+    },
+    {
+      "config": "fenceEpochKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1762,
+      "edges": 6003,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 956,
+        "duplicate": 432
+      },
+      "terminal": {
+        "total": 49,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 36,
+        "cancelled": 49
+      },
+      "assertions": 11304
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 25,
+      "edges": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "unowned": 4
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 116
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 62,
+      "edges": 93,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 18,
+        "stale": 12,
+        "unowned": 12
+      },
+      "terminal": {
+        "total": 11,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 11
+      },
+      "assertions": 295
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 31,
+      "edges": 38,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 12,
+        "unowned": 6
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 142
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 80,
+      "edges": 123,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 36,
+        "stale": 18,
+        "unowned": 18
+      },
+      "terminal": {
+        "total": 19,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 8,
+        "cancelled": 19
+      },
+      "assertions": 379
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 163,
+      "edges": 320,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 56,
+        "unowned": 50
+      },
+      "terminal": {
+        "total": 18,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 16,
+        "cancelled": 0
+      },
+      "assertions": 820
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 420,
+      "edges": 949,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 156,
+        "stale": 94,
+        "unowned": 150
+      },
+      "terminal": {
+        "total": 35,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 30,
+        "cancelled": 35
+      },
+      "assertions": 2225
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 207,
+      "edges": 470,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 100,
+        "unowned": 70
+      },
+      "terminal": {
+        "total": 22,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 16,
+        "cancelled": 0
+      },
+      "assertions": 1102
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 548,
+      "edges": 1417,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 284,
+        "stale": 134,
+        "unowned": 210
+      },
+      "terminal": {
+        "total": 51,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 30,
+        "cancelled": 51
+      },
+      "assertions": 3077
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 45,
+      "edges": 56,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 12,
+        "unowned": 8
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 0
+      },
+      "assertions": 202
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 114,
+      "edges": 175,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 36,
+        "stale": 24,
+        "unowned": 24
+      },
+      "terminal": {
+        "total": 19,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 16,
+        "cancelled": 19
+      },
+      "assertions": 533
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 63,
+      "edges": 92,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 30,
+        "unowned": 14
+      },
+      "terminal": {
+        "total": 14,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 8,
+        "cancelled": 0
+      },
+      "assertions": 292
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 168,
+      "edges": 301,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 90,
+        "stale": 42,
+        "unowned": 42
+      },
+      "terminal": {
+        "total": 27,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 16,
+        "cancelled": 27
+      },
+      "assertions": 821
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 497,
+      "edges": 1072,
+      "maxDepth": 13,
+      "counts": {
+        "unconfirmed": 184,
+        "unowned": 168
+      },
+      "terminal": {
+        "total": 42,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 40,
+        "cancelled": 0
+      },
+      "assertions": 2574
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1306,
+      "edges": 3197,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 512,
+        "stale": 312,
+        "unowned": 504
+      },
+      "terminal": {
+        "total": 81,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 76,
+        "cancelled": 81
+      },
+      "assertions": 7131
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 687,
+      "edges": 1874,
+      "maxDepth": 13,
+      "counts": {
+        "unconfirmed": 370,
+        "unowned": 262
+      },
+      "terminal": {
+        "total": 46,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 40,
+        "cancelled": 0
+      },
+      "assertions": 3946
+    },
+    {
+      "config": "stableKeyOnly",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1884,
+      "edges": 5761,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 1070,
+        "stale": 510,
+        "unowned": 786
+      },
+      "terminal": {
+        "total": 97,
+        "unresolved": 0,
+        "unconfirmed": 16,
+        "completed": 76,
+        "cancelled": 97
+      },
+      "assertions": 11429
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 23,
+      "edges": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 107
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 48,
+      "edges": 85,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 5,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 5
+      },
+      "assertions": 237
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 27,
+      "edges": 38,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 127
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 56,
+      "edges": 107,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 7
+      },
+      "assertions": 283
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 147,
+      "edges": 306,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 38
+      },
+      "terminal": {
+        "total": 10,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 0
+      },
+      "assertions": 755
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 308,
+      "edges": 785,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 78
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 8,
+        "cancelled": 13
+      },
+      "assertions": 1717
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 177,
+      "edges": 444,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 68
+      },
+      "terminal": {
+        "total": 12,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 8,
+        "cancelled": 0
+      },
+      "assertions": 983
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 370,
+      "edges": 1113,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 140
+      },
+      "terminal": {
+        "total": 17,
+        "unresolved": 0,
+        "unconfirmed": 4,
+        "completed": 8,
+        "cancelled": 17
+      },
+      "assertions": 2231
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 41,
+      "edges": 56,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 187
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 86,
+      "edges": 159,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 7
+      },
+      "assertions": 425
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 55,
+      "edges": 90,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 22
+      },
+      "terminal": {
+        "total": 8,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 263
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 116,
+      "edges": 251,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 46
+      },
+      "terminal": {
+        "total": 9,
+        "unresolved": 0,
+        "unconfirmed": 2,
+        "completed": 4,
+        "cancelled": 9
+      },
+      "assertions": 607
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 449,
+      "edges": 1020,
+      "maxDepth": 13,
+      "counts": {
+        "unconfirmed": 128
+      },
+      "terminal": {
+        "total": 22,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 20,
+        "cancelled": 0
+      },
+      "assertions": 2375
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 946,
+      "edges": 2605,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 264
+      },
+      "terminal": {
+        "total": 25,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 20,
+        "cancelled": 25
+      },
+      "assertions": 5451
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 601,
+      "edges": 1778,
+      "maxDepth": 13,
+      "counts": {
+        "unconfirmed": 280
+      },
+      "terminal": {
+        "total": 24,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 20,
+        "cancelled": 0
+      },
+      "assertions": 3589
+    },
+    {
+      "config": "fenceStableKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1274,
+      "edges": 4431,
+      "maxDepth": 14,
+      "counts": {
+        "unconfirmed": 592
+      },
+      "terminal": {
+        "total": 29,
+        "unresolved": 0,
+        "unconfirmed": 4,
+        "completed": 20,
+        "cancelled": 29
+      },
+      "assertions": 8261
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 31,
+      "edges": 46,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 8
+      },
+      "terminal": {
+        "total": 4,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 146
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 64,
+      "edges": 125,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 5,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 2,
+        "cancelled": 5
+      },
+      "assertions": 324
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 39,
+      "edges": 64,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 4,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 0
+      },
+      "assertions": 188
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 80,
+      "edges": 171,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 32
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 2,
+        "completed": 2,
+        "cancelled": 7
+      },
+      "assertions": 418
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 239,
+      "edges": 546,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 80,
+        "duplicate": 16
+      },
+      "terminal": {
+        "total": 12,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 10,
+        "cancelled": 0
+      },
+      "assertions": 1279
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 496,
+      "edges": 1369,
+      "maxDepth": 12,
+      "counts": {
+        "unconfirmed": 164,
+        "duplicate": 32
+      },
+      "terminal": {
+        "total": 15,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 10,
+        "cancelled": 15
+      },
+      "assertions": 2873
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 311,
+      "edges": 866,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 152,
+        "duplicate": 28
+      },
+      "terminal": {
+        "total": 16,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 10,
+        "cancelled": 0
+      },
+      "assertions": 1815
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 1,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 644,
+      "edges": 2115,
+      "maxDepth": 12,
+      "counts": {
+        "unconfirmed": 312,
+        "duplicate": 56
+      },
+      "terminal": {
+        "total": 21,
+        "unresolved": 0,
+        "unconfirmed": 6,
+        "completed": 10,
+        "cancelled": 21
+      },
+      "assertions": 4063
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 57,
+      "edges": 88,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 16
+      },
+      "terminal": {
+        "total": 6,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 0
+      },
+      "assertions": 266
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 118,
+      "edges": 239,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 32
+      },
+      "terminal": {
+        "total": 7,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 4,
+        "cancelled": 7
+      },
+      "assertions": 600
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 97,
+      "edges": 180,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 52,
+        "duplicate": 12
+      },
+      "terminal": {
+        "total": 12,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 6,
+        "cancelled": 0
+      },
+      "assertions": 486
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 1,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 202,
+      "edges": 481,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 108,
+        "duplicate": 24
+      },
+      "terminal": {
+        "total": 13,
+        "unresolved": 0,
+        "unconfirmed": 4,
+        "completed": 6,
+        "cancelled": 13
+      },
+      "assertions": 1102
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 769,
+      "edges": 1880,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 272,
+        "duplicate": 64
+      },
+      "terminal": {
+        "total": 30,
+        "unresolved": 2,
+        "unconfirmed": 0,
+        "completed": 28,
+        "cancelled": 0
+      },
+      "assertions": 4203
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": false,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1602,
+      "edges": 4697,
+      "maxDepth": 16,
+      "counts": {
+        "unconfirmed": 560,
+        "duplicate": 128
+      },
+      "terminal": {
+        "total": 33,
+        "unresolved": 0,
+        "unconfirmed": 0,
+        "completed": 28,
+        "cancelled": 33
+      },
+      "assertions": 9519
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": false,
+        "expire": true,
+        "drop": true
+      },
+      "states": 1295,
+      "edges": 4170,
+      "maxDepth": 15,
+      "counts": {
+        "unconfirmed": 744,
+        "duplicate": 286
+      },
+      "terminal": {
+        "total": 40,
+        "unresolved": 6,
+        "unconfirmed": 4,
+        "completed": 34,
+        "cancelled": 0
+      },
+      "assertions": 8070
+    },
+    {
+      "config": "fenceExpiringKey",
+      "bounds": {
+        "attempts": 2,
+        "epochs": 2,
+        "loss": true,
+        "cancel": true,
+        "expire": true,
+        "drop": true
+      },
+      "states": 2724,
+      "edges": 10187,
+      "maxDepth": 16,
+      "counts": {
+        "unconfirmed": 1568,
+        "duplicate": 594
+      },
+      "terminal": {
+        "total": 47,
+        "unresolved": 0,
+        "unconfirmed": 8,
+        "completed": 34,
+        "cancelled": 47
+      },
+      "assertions": 18374
+    }
+  ]
+}
