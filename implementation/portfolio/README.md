@@ -76,3 +76,7 @@ Compare full measurement-guided flexibility with a small number of preplanned op
 ## Charge for preparing unrealized alternatives
 
 Record shared and alternative-specific readiness costs before selecting a contingent portfolio. A per-realized-branch budget can omit costs already incurred for unselected options. Compare actual preparation and ordinary-care resource use, and independently evaluate clinical outcomes. See [the synthetic shared-readiness study](../../research/simulations/shared-readiness-budgets/README.md).
+
+## Protect nonfungible implementation capacity
+
+Check clinical and technical resource availability separately from financial budgets and from one another. Account for early commitments, shared preparation, actual branch activation and ordinary-care protection. A pooled resource optimum may not be executable by the required roles. See [the synthetic role-constrained study](../../research/simulations/role-constrained-readiness/README.md).

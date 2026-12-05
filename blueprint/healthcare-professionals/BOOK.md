@@ -631,6 +631,10 @@ Before later workflow changes, verify that each anticipated observation has a fe
 
 Preparing multiple later workflow options consumes time and skills even if some options are never used. Verify genuinely shared preparation, preserve ordinary-care staffing, and keep clinical escalation independent of investment selection. See [the synthetic shared-readiness analysis](../../research/simulations/shared-readiness-budgets/README.md), which does not establish actual economic or clinical effects.
 
+### Role-specific capacity for staged improvements
+
+An approved budget does not ensure the right staff or technical support is available. Verify residual capacity, competence and safe workflow before undertaking a discretionary improvement; maintain clinical responsibility and escalation throughout. See [the synthetic resource-constrained analysis](../../research/simulations/role-constrained-readiness/README.md), which does not establish clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
