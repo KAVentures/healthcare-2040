@@ -626,3 +626,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Equitable follow-up access playbook](implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md): non-digital alternatives, qualified language support, accessible communication, independent outcome measures and 18 proposed fault scenarios; integrated into all three working manuscripts.
 
 - [Unknown membership and outcome sensitivity](research/simulations/unknown-membership-bounds/README.md): sharp aggregate descriptive disparity endpoints with unknown group membership and binary outcomes, exact arithmetic and 78,732 synthetic range comparisons. Integrated into all three working manuscripts; no individual attribute inference or clinical outcome claim.
+
+- [Adjudication error assurance](research/simulations/adjudication-error-assurance/README.md): exact descriptive outcome bounds under independently justified reviewer-error caps, including incomplete reviews. Two synthetic models, 72,263 cap comparisons and proposed clinical review protocol; not a measured clinical effect or reviewer accuracy estimate.
