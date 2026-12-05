@@ -115,6 +115,26 @@ For the worked migration example above, a candidate state may satisfy the new co
 
 For future evaluations use the [fifteen proposed acceptance cases](../../research/simulations/executable-migration/CONTRACT.md) and [prospective protocol](../../research/simulations/executable-migration/PROTOCOL.md). Include conventional alternatives, actual intermediate effects and protection of necessary care. Preserve accountable unresolved obligations if a transition cannot be verified.
 
+## H. Establish nonanticipative temporal feasibility and recovery margin
+
+The migration reachability review must also address when the information used by a decision is available, how the available capacity changes, and whether a failed attempt consumes a limited implementation window. Feasible paths for individual known scenarios do not establish that one policy can act without future knowledge. Robust dynamic programming and its uncertainty assumptions supply methodological context, not a clinical validation method by themselves.[^hc-e646][^hc-e647]
+
+Use the [scenario-history model](../../research/simulations/temporal-migration/METHOD.md) and [interruption model](../../research/simulations/temporal-migration/STUTTER.md) to identify assumptions requiring local evidence.
+
+| Assessment | Required local evidence | Decision consequence if not demonstrated |
+|---|---|---|
+| Time-indexed qualified capacity | Actual existing commitments, availability windows and resource peaks | No claim that nominal path is executable |
+| Information timing | Observation arrival, accuracy, stale or absent data, current receiving authority | Do not credit future information |
+| Disruption support | Plausible repeated, concurrent and common-cause failures; evidence for exclusions | Restrict claim to explicitly supported scope |
+| Transition overlap | Actual peak demand and service continuity at intermediate points | Endpoint feasibility is insufficient |
+| Interrupted operation | Actual effect, partial or unknown outcome, recovery authority | Do not assume complete stutter or safe automatic retry |
+| Recovery margin | Evidence that permissible recovery fits the available window | Revise the candidate or use conventional care |
+| Activation and follow-up | Actual activation, pending work, independently observed outcomes | Do not equate activation with completed care |
+
+The finite scenario study found cases where every supported scenario has a clairvoyant path but no feasible nonanticipative policy. The interruption study shows that an extra modeled slot can restore feasibility lost to a bounded failure. The reported counts concern artificial fixtures; they are not rates of clinical failure, staffing recommendations or actual implementation durations. In particular, the second model assumes that an interrupted move leaves the prior state unchanged, that activation succeeds, and that actual outcomes are observed. Test partial commitment, ambiguous receipts and failed activation separately.
+
+The [eighteen acceptance cases](../../research/simulations/temporal-migration/CONTRACT.md) and [prospective validation protocol](../../research/simulations/temporal-migration/PROTOCOL.md) specify research tasks. Local clinical authority, qualified resource owners and independent reviewers must establish the actual constraints; do not postpone necessary care for a migration experiment.
+
 ## References
 
 [^hc-e633]: Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. J Gen Intern Med. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5. [Canonical E633](../../evidence/SOURCES.md#e633). Previously source-checked historical context.
@@ -124,5 +144,9 @@ For future evaluations use the [fifteen proposed acceptance cases](../../researc
 [^hc-e644]: Microsoft. Compensating Transaction pattern. Azure Architecture Center. Microsoft Learn. https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction. [Canonical E644](../../evidence/SOURCES.md#e644). Previously source-checked vendor technical guidance.
 
 [^hc-e645]: Nishimura N. Introduction to Reconfiguration. Algorithms. 2018;11(4):52. https://doi.org/10.3390/a11040052. [Canonical E645](../../evidence/SOURCES.md#e645). Publisher Sections 1–2 and bibliographic record checked 2026-12-05; mathematical context only.
+
+[^hc-e646]: Iyengar GN. Robust Dynamic Programming. Mathematics of Operations Research. 2005;30(2):257–280. https://doi.org/10.1287/moor.1040.0129. [Canonical E646](../../evidence/SOURCES.md#e646). Publisher abstract and citation record checked 2026-12-05; no full-text appraisal.
+
+[^hc-e647]: Nilim A, El Ghaoui L. Robust Control of Markov Decision Processes with Uncertain Transition Matrices. Operations Research. 2005;53(5):780–798. https://doi.org/10.1287/opre.1050.0216. [Canonical E647](../../evidence/SOURCES.md#e647). Publisher-indexed record and author-hosted abstract checked 2026-12-05; no full-text appraisal.
 
 Source retrieval and appraisal limits remain as documented in the canonical register. No new independent appraisal or clinical-effect evidence is claimed.
