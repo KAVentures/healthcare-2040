@@ -816,6 +816,19 @@ Require independently verified resource calendars and prerequisite schedules alo
 
 Require contingency readiness that is executable with information available at the time, not retrospective knowledge of staffing disruptions. Protect ordinary care and require safe deferral of discretionary changes when resources or evidence are unavailable. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
 
+## Turn follow-up into a funded service, not an alert product
+
+The next stage of AI-native care should make every necessary follow-up an accountable service obligation. Commission the complete pathway: identification of unfinished needs, clinical assessment, accessible patient communication, receiving-service capacity, appropriate action and independent outcome assessment. Do not award procurement credit merely for sending or acknowledging more messages.
+
+A concrete conventional benchmark is C197: in a cluster randomized US trial involving patients overdue for abnormal cancer screening follow-up, reminders alone yielded an adjusted 120-day completion estimate of 22.7%, versus 22.9% in usual care; reminders with outreach yielded 31.0%, and the package including navigation yielded 31.4%. The navigation package versus usual care difference was 8.5 percentage points (95% CI 4.8–12.0). These are context-specific process results, not evidence that AI works or that navigation has no additional value.[^hc-e456] Separately, a historical EHR tool evaluation (C303) measured acknowledgement and surveyed clinicians about subsequent actions; neither measure independently establishes completed care.[^hc-e650]
+
+A proposed investment should specify the existing-care comparator, an optimized non-AI coordination comparator, and the incremental contribution of AI. A national or regional commissioner should require actual evidence for qualified receiving capacity, patient-access alternatives, source provenance and clinical responsibility. The US CDC diagnostic-excellence guidance recommends reliable transmission of findings to responsible clinicians and clarification of follow-up responsibility (C304); this is contextual guidance rather than a universal legal standard.[^hc-e651]
+
+Fund the work needed after detection: clinicians who can assess findings, coordination staff who can resolve barriers, receiving services able to act and independent outcome evaluation. Measure both newly met care needs and any displacement of existing necessary work. If the intervention exposes a larger unmet need, report the corresponding capacity and cost rather than silently treating that need as resolved.
+
+The proposed [closed-loop follow-up delivery playbook](../../implementation/portfolio/FOLLOWUP_DELIVERY_PLAYBOOK.md) provides the operating routine, role allocation, ten fault scenarios, comparative design and measurement dictionary. It is an implementation proposal requiring local validation and qualified independent review. The [verification-source study](../../research/simulations/unreliable-receipts/README.md) provides a bounded mathematical illustration of why repeated evidence from one source may not resolve a persistent error. Neither establishes a clinical effect.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1295,3 +1308,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
 
 [^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).
+
+[^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed abstract rechecked 2026-12-05; historical tool evaluation and clinician survey.
+
+[^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
