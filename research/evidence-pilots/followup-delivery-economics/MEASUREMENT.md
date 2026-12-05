@@ -95,6 +95,11 @@ State the comparator, population, actual model and workflow versions, study desi
 
 Use [the equity measurement companion](EQUITY_MEASUREMENT.md) to prespecify baseline group questions, distinguish actual routes from causal comparisons, report differential missingness, and evaluate composition changes. Its logical bounds and worked examples are fictional, not confidence intervals or clinical thresholds.
 
+## Reference-assurance companion
+
+The [adjudication assurance package](../../simulations/adjudication-error-assurance/README.md) relaxes the assumption of error-free recorded binary outcomes under independently justified absolute reviewer-error caps. Its [proposed protocol](../../simulations/adjudication-error-assurance/PROTOCOL.md) specifies initial paired ratings, source provenance and shared dependencies, independent verification, review sampling, masking where appropriate, disagreement history and missing ratings. The classical diagnostic-reference literature illustrates that estimates without an error-free reference require explicit assumptions.[^hc-e658][^hc-e659] Neither reviewer agreement nor a validation sample alone establishes a deterministic error cap for every eligible record. The synthetic calculation supplies conditional descriptive bounds, not clinical or causal effect estimates. Preserve necessary care and original eligibility, and use an appropriate local statistical analysis for sampling, shared errors, missing group membership and uncertainty.
+
+
 ## References
 
 [^hc-e634]: National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955. [Canonical E634](../../../evidence/SOURCES.md#e634). Official publisher summary and indexed analysis and sensitivity chapters rechecked 2026-12-05.
@@ -103,3 +108,7 @@ Use [the equity measurement companion](EQUITY_MEASUREMENT.md) to prespecify base
 [^hc-e268]: Consolidated Health Economic Evaluation Reporting Standards for Interventions That Use Artificial Intelligence (CHEERS-AI). Value Health. 2024. https://doi.org/10.1016/j.jval.2024.05.006. [Canonical E268](../../../evidence/SOURCES.md#e268). Publisher-indexed and EQUATOR records rechecked 2026-12-05; direct PMC access blocked.
 
 Independent methodological, clinical, economic, legal and privacy review remains pending. No actual observations or clinical intervention are presented.
+
+[^hc-e658]: Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/. PubMed record and Abstract checked 2026-12-06; methodology, not actual reviewer accuracy. [Canonical E658](../../../evidence/SOURCES.md#e658).
+
+[^hc-e659]: Toft N, Jørgensen E, Højsgaard S. Diagnosing diagnostic tests: evaluating the assumptions underlying the estimation of sensitivity and specificity in the absence of a gold standard. Prev Vet Med. 2005;68(1):19–33. https://doi.org/10.1016/j.prevetmed.2005.01.006. Indexed abstract and institutional metadata checked 2026-12-06; veterinary diagnostic methodology only. [Canonical E659](../../../evidence/SOURCES.md#e659).
