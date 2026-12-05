@@ -3236,3 +3236,18 @@ Primary publisher HTML Methods (Study Selection), Results (19 eligible articles;
 National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955 ; https://www.nationalacademies.org/publications/12955
 
 Official publisher summary and suggested citation checked 2026-12-05; NCBI Bookshelf indexed result corroborates bibliographic identity but direct open returned a browser interstitial. Context: trial design to limit missing data and explicit assumptions in analysis. No full-report appraisal or operational retry protocol implied. Not a source of project parameters or clinical AI effect estimates. Independent critical appraisal pending.
+
+## E635
+Fielding R, Nottingham M, Reschke J, eds. HTTP Semantics. RFC 9110, STD 97. IETF; June 2022. https://doi.org/10.17487/RFC9110 ; https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2
+
+Official RFC HTML Section 9.2.2 (Idempotent Methods) checked 2026-12-05 for intended effect, lost responses and conditions on automatic retries of non-idempotent methods. HTTP semantics only; does not establish clinical execution idempotency, safety or completion. No independent appraisal.
+
+## E636
+Featonby M. Making retries safe with idempotent APIs. Amazon Builders' Library. https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
+
+Primary engineering article sections Reducing client complexity with idempotent API design, Late arriving requests and Responding when a customer changes request parameters checked 2026-12-05 for caller-provided intent IDs, atomic recording/mutation, retention and payload mismatch. Vendor engineering experience, not a normative clinical standard, clinical trial or independent appraisal.
+
+## E637
+Herlihy M, Wing JM. Linearizability: A Correctness Condition for Concurrent Objects. ACM Transactions on Programming Languages and Systems. 1990;12(3):463–492. https://doi.org/10.1145/78969.78972 ; https://dblp.org/rec/journals/toplas/HerlihyW90.html
+
+DBLP bibliographic record and indexed author-hosted article abstract consulted 2026-12-05; direct ACM publisher page unavailable. General concurrency correctness context only, no full-paper proof appraisal or claim that this project implements or verifies general linearizability. No clinical safety or outcome evidence.
