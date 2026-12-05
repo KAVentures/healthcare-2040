@@ -11,7 +11,7 @@ function make(seed,layout,limit,deadline){
  return {unknown,known,expired,jobs,states,W,D,V};
 }
 // One recorded reading for a selected subset: exact, or at most one flipped bit.
-// In two rounds the correlated fault allows one identical flipped bit in both rounds.
+// Expanded two-round fault support permits one flipped bit in each round, including newly queried bits.
 function readings(state,mask,err){
  const truth=state&mask;return err?[truth,...bits(mask).map(i=>truth^(1<<i))]:[truth];
 }
