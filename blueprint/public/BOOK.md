@@ -1,6 +1,10 @@
 # Healthcare 2040
 ## Better healthcare for everyone in the age of artificial intelligence
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](../../AUTHORSHIP.md). AI assisted research, drafting, modelling and editing; independent scientific appraisal and final author approval remain separate requirements.
+
 **Working public manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is a vision of what healthcare could become, based on a developing research project. It is not a promise of future services or advice about your own health. The same evidence supports the editions for healthcare professionals and policymakers. Independent scientific review is still needed.
@@ -587,6 +591,10 @@ Healthcare improvements need the right people and skills as well as funding. Ser
 ### Calendar readiness and ordered implementation tasks
 
 Services need the right people and preparation in the right order, not only a budget and a total amount of staff time. Necessary care and accessible human support must remain available while improvements are prepared. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
+
+### Adaptive readiness under implementation disruption
+
+A planned improvement should have a practical response to unexpected staffing or technical problems. Services should be able to postpone discretionary changes without compromising necessary care, human assistance or communication. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
 
 ## References
 

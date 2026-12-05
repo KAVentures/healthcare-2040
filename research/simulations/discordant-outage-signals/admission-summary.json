@@ -1,0 +1,7373 @@
+{
+  "status": "synthetic verified-admission comparison",
+  "tally": {
+    "fixtures": 768,
+    "contexts": 36864,
+    "optimizations": 147456,
+    "profiles": 4478976,
+    "witnesses": 147456,
+    "infeasible": 0,
+    "replayEvents": 1720320,
+    "ordering": 110592,
+    "referenceCases": 64,
+    "referenceCandidates": 46656,
+    "atomicGain": 1288,
+    "fixedGain": 4334,
+    "countGain": 4490,
+    "fixedBeatsAtomic": 3318,
+    "countBeatsFixed": 200,
+    "fixedBeatsCount": 0,
+    "staleStrict": 18564,
+    "staleAtomic": 19432,
+    "staleFixed": 20786,
+    "staleCount": 20790,
+    "maxFixedGain": 7,
+    "maxCountGain": 7
+  },
+  "strata": {
+    "0:0:0:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 32
+    },
+    "0:0:0:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 32
+    },
+    "0:0:0:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 32
+    },
+    "0:0:0:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 32
+    },
+    "0:0:0:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:0:0:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:0:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:0:1:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 15
+    },
+    "0:1:0:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 15
+    },
+    "0:1:0:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 15
+    },
+    "0:1:0:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 15
+    },
+    "0:1:0:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 9,
+      "fixedGain": 32,
+      "countGain": 32
+    },
+    "0:1:0:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:0:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:0:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "0:1:1:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "0:1:1:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "0:1:1:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "0:1:1:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "0:1:1:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "0:1:1:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "0:1:1:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "0:1:1:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:0:0:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 16,
+      "countGain": 16
+    },
+    "1:0:0:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:0:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:0:1:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 25,
+      "countGain": 26
+    },
+    "1:1:0:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 25,
+      "countGain": 26
+    },
+    "1:1:0:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:0:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 12,
+      "countGain": 12
+    },
+    "1:1:0:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 12,
+      "fixedGain": 19,
+      "countGain": 19
+    },
+    "1:1:0:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:0:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 20,
+      "countGain": 20
+    },
+    "1:1:0:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 25,
+      "countGain": 26
+    },
+    "1:1:0:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:0:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 25,
+      "countGain": 26
+    },
+    "1:1:0:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:0:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 11,
+      "countGain": 11
+    },
+    "1:1:0:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:0:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 7,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:0:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 7,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:0:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:0:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:0:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:0:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:0:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:0:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:0:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 7,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:0:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:0:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 7,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:0:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 9,
+      "countGain": 9
+    },
+    "1:1:1:0:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:1:0:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:1:0:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:1:0:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:1:0:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:1:0:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 13,
+      "countGain": 13
+    },
+    "1:1:1:0:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:0:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 1,
+      "fixedGain": 6,
+      "countGain": 6
+    },
+    "1:1:1:0:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:1:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:1:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:1:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:1:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:1:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:1:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:1:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:1:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:1:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:1:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:1:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:1:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:1:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:1:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:1:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:1:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:1:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 17,
+      "countGain": 17
+    },
+    "1:1:1:1:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 17,
+      "countGain": 17
+    },
+    "1:1:1:1:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:1:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:1:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:4:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:4:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:4:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:4:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:3:4:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:4:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:3:4:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:3:4:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:3:4:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:3:4:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:3:4:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:3:4:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 0,
+      "fixedGain": 0,
+      "countGain": 0
+    },
+    "1:1:1:3:5:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:5:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:5:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:5:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:3:5:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:5:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:3:5:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:5:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:5:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:5:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:3:5:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 4,
+      "countGain": 4
+    },
+    "1:1:1:3:5:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 4,
+      "fixedGain": 7,
+      "countGain": 7
+    },
+    "1:1:1:3:6:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:6:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:6:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:6:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:6:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:6:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:6:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:6:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:6:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:6:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:3:6:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 10,
+      "countGain": 10
+    },
+    "1:1:1:3:6:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 5,
+      "fixedGain": 14,
+      "countGain": 14
+    },
+    "1:1:1:3:7:0:3:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:7:0:3:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:7:0:5:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:7:0:5:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 17,
+      "countGain": 17
+    },
+    "1:1:1:3:7:0:7:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:7:0:7:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 17,
+      "countGain": 17
+    },
+    "1:1:1:3:7:1:3:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:7:1:3:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:7:1:5:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:7:1:5:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    },
+    "1:1:1:3:7:1:7:2": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 8,
+      "countGain": 8
+    },
+    "1:1:1:3:7:1:7:3": {
+      "contexts": 32,
+      "atomicGain": 3,
+      "fixedGain": 15,
+      "countGain": 15
+    }
+  },
+  "examples": [
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 4,
+      "reserve": 0,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 4,
+      "reserve": 0,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 5,
+      "reserve": 0,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 5,
+      "reserve": 0,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 5,
+      "reserve": 1,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 5,
+      "reserve": 1,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 6,
+      "reserve": 0,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        10,
+        10,
+        10,
+        5
+      ],
+      "witnesses": [
+        {
+          "id": 4,
+          "r": 10,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 4,
+          "r": 10,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 4,
+          "r": 10,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 455,
+          "r": 5,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 6,
+      "reserve": 0,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        10,
+        10,
+        10,
+        5
+      ],
+      "witnesses": [
+        {
+          "id": 4,
+          "r": 10,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 4,
+          "r": 10,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 4,
+          "r": 10,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 455,
+          "r": 5,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 6,
+      "reserve": 1,
+      "budget": 5,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "hetero": 0,
+      "gate": 0,
+      "common": 0,
+      "noise": 1,
+      "cap": 6,
+      "reserve": 1,
+      "budget": 7,
+      "menu": 3,
+      "values": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "witnesses": [
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 0,
+          "r": 15,
+          "w": 5,
+          "rejected": 0
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        },
+        {
+          "id": 44,
+          "r": 10,
+          "w": 5,
+          "rejected": 1
+        }
+      ]
+    }
+  ]
+}

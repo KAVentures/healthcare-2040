@@ -1,6 +1,10 @@
 # Healthcare 2040
 ## A guide for physicians, nurses and healthcare professionals
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](../../AUTHORSHIP.md). AI assisted research, drafting, modelling and editing; independent scientific appraisal and final author approval remain separate requirements.
+
 **Working manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is an independent, AI-assisted design and research guide, not a clinical guideline, medical advice, workforce forecast or authorization to change practice. Its evidence is shared with the policymaker and public editions. Specific clinical tools and workflows require appropriate local evaluation, authority and training.
@@ -638,6 +642,10 @@ An approved budget does not ensure the right staff or technical support is avail
 ### Calendar readiness and ordered implementation tasks
 
 Check when the required qualified colleagues, technical support and prerequisites are available before introducing discretionary workflow changes. A total number of available hours does not establish a safe schedule; maintain ordinary care and urgent escalation. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
+
+### Adaptive readiness under implementation disruption
+
+Check whether an implementation plan can adapt to disruptions using actually observed capacity and completed prerequisites. Do not assume future colleagues or technical resources will be available. Keep urgent care and named clinical responsibility independent of implementation work. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
 
 ## References
 

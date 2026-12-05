@@ -88,3 +88,7 @@ Check clinical and technical resource availability separately from financial bud
 ## Verify implementation schedules, not just totals
 
 Check prerequisite order and qualified residual staff availability in actual time windows before claiming a staged portfolio is ready. Protect ordinary care and complete shared preparation before the observation; verify each potential later activation. Equal aggregate capacity may conceal an infeasible schedule. See [the synthetic calendar study](../../research/simulations/calendar-constrained-readiness/README.md).
+
+## Verify contingent schedules without future knowledge
+
+Register realistic disruptions and what can be observed when decisions are made. Individually feasible future schedules may not share a feasible early action. Check common preparation, later activation and safe cancellation of discretionary work; preserve ordinary care. See [the synthetic recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md).

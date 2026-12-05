@@ -2,6 +2,10 @@
 
 **An open, evidence-based blueprint for AI-native healthcare.**
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](AUTHORSHIP.md). The three manuscripts are the primary publications; research code, synthetic datasets and technical experiments are supporting material, not the blueprint itself.
+
 Healthcare can become much more accessible, effective, affordable and humane if we redesign it around the availability of increasingly capable artificial intelligence, rather than merely attaching AI to today's fragmented processes.
 
 Healthcare 2040 is a living, independent research and implementation project. Its purpose is to help policymakers, health-system leaders, healthcare professionals and the public understand what is possible, what is already supported by evidence, and how to get there.
@@ -586,3 +590,7 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Regional outage recourse and public coordination information](research/simulations/regional-outage-recourse/README.md): 49,152 matched fictional contexts across two mechanisms distinguish dominating combined outages, non-dominating faults, shared preparation, ambiguous signals and charged monitoring; includes negative results, exact finite reference checks and a prospective local protocol. No clinical deployment or staffing recommendation.
 
 - [Calendar-constrained readiness and staged hospital investment](research/simulations/calendar-constrained-readiness/README.md): exact task precedence and role calendars, aggregate-capacity false feasibility, and contingent portfolio sensitivity.
+
+- [Discordant regional outage signals and verified admission](research/simulations/discordant-outage-signals/README.md): 159,744 matched fictional contexts and 884,736 policy-mode optimizations examine independent site signals, shared admission, rejected proposals and stale capacity. Includes finite proofs, prospective research protocol and three audience briefs; no clinical deployment or staffing recommendation.
+
+- [Nonanticipative calendar recovery](research/simulations/nonanticipative-calendar-recovery/README.md): disruption-sensitive implementation schedules, history-dependent recovery, exact feasibility comparisons and an independently checked counterexample.

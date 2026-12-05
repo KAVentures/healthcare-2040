@@ -373,7 +373,12 @@ function run(rows,d,tables){
 }
 
 const pre=precompute();
-if(process.argv[2]==="reference")console.log(JSON.stringify({counts:pre.counts,examples:pre.examples},null,2));
+if(process.argv[2]==="reference"){
+ const tasks=[[0,0],[0,1]],C=[[[1,0],[2,0],[0,1]],[[1,0],[1,1],[1,0]]];
+ const counter={tasks,C,clairvoyant:C.every(c=>sched(tasks,c)),online:online(tasks,C,0),reference:reference(tasks,C,0)};
+ need(counter.clairvoyant&&!counter.online&&!counter.reference.ok,"nonanticipativity counterexample");
+ console.log(JSON.stringify({counts:pre.counts,examples:pre.examples,counter},null,2));
+}
 else {
  const d=Number(process.argv[2]);need([1,3,7,14].includes(d),"delay");
  const rows=parse(readFileSync(new URL("../staged-hospital-investment/pathway-delay-"+d+".csv",import.meta.url),"utf8"),d);

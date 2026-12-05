@@ -1,6 +1,10 @@
 # Healthcare 2040
 ## A blueprint for policymakers and health-system leaders
 
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+[Authorship and AI disclosure](../../AUTHORSHIP.md). AI assisted research, drafting, modelling and editing; independent scientific appraisal and final author approval remain separate requirements.
+
 **Working manuscript, 30 November 2026 | Editorial version 0.3-draft.2**
 
 This is an independent, AI-assisted policy design and research project, not adopted government policy, a clinical guideline or a forecast. The empirical foundation is the project's [source register](../../evidence/SOURCES.md) and [claim ledger](../../evidence/claims.json). The material has not received independent scientific review. Quantitative scenarios are explicitly hypothetical. Country-specific legal and financial decisions require local expertise.
@@ -781,6 +785,10 @@ Require role-specific implementation resource plans in addition to financial app
 ### Calendar readiness and ordered implementation tasks
 
 Require independently verified resource calendars and prerequisite schedules alongside financial and aggregate staffing approval. A funded portfolio may still be impossible to activate on time. Protect ordinary-care capacity and evaluate actual outcomes. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
+
+### Adaptive readiness under implementation disruption
+
+Require contingency readiness that is executable with information available at the time, not retrospective knowledge of staffing disruptions. Protect ordinary care and require safe deferral of discretionary changes when resources or evidence are unavailable. See [the synthetic calendar-recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md), which does not establish actual clinical or economic effects.
 
 ## References
 
