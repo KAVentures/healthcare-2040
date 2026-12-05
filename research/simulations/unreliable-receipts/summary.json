@@ -1,0 +1,337 @@
+{
+  "status": "synthetic finite classification of required actual digital effects under transient and persistent observation faults",
+  "tally": {
+    "supports": 1785,
+    "contexts": 12495,
+    "decisions": 74970,
+    "memoCells": 194890,
+    "actionVisits": 307520,
+    "ordering": 87465,
+    "positivePolicies": 48443,
+    "witnessNodes": 373374,
+    "witnessLeaves": 188804,
+    "referenceCases": 96,
+    "persistentTheoremChecks": 7140,
+    "erasureTheoremChecks": 12495,
+    "exactVsErasure": 1369,
+    "exactVsFlip": 3142,
+    "exactVsPersistent": 7720,
+    "dualRescue": 5933,
+    "dualVsTrusted": 0
+  },
+  "modes": [
+    "exact",
+    "erasure",
+    "flip",
+    "persistent",
+    "dualSource",
+    "trustedOnly"
+  ],
+  "results": {
+    "exact": [
+      416,
+      1383,
+      1769,
+      1785,
+      1785,
+      1785,
+      1785
+    ],
+    "erasure": [
+      416,
+      416,
+      1383,
+      1769,
+      1785,
+      1785,
+      1785
+    ],
+    "flip": [
+      416,
+      416,
+      416,
+      1383,
+      1397,
+      1769,
+      1769
+    ],
+    "persistent": [
+      416,
+      416,
+      416,
+      435,
+      435,
+      435,
+      435
+    ],
+    "dualSource": [
+      416,
+      416,
+      1383,
+      1383,
+      1769,
+      1769,
+      1785
+    ],
+    "trustedOnly": [
+      416,
+      416,
+      1383,
+      1383,
+      1769,
+      1769,
+      1785
+    ]
+  },
+  "examples": {
+    "exactVsErasure": {
+      "target": 1,
+      "S": 3,
+      "actual": [
+        0,
+        1
+      ],
+      "budget": 1,
+      "feasible": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        {
+          "a": 0,
+          "ch": [
+            {
+              "y": 0,
+              "B": 1,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 2,
+              "w": {
+                "y": 1
+              }
+            }
+          ]
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "exactVsFlip": {
+      "target": 1,
+      "S": 3,
+      "actual": [
+        0,
+        1
+      ],
+      "budget": 1,
+      "feasible": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        {
+          "a": 0,
+          "ch": [
+            {
+              "y": 0,
+              "B": 1,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 2,
+              "w": {
+                "y": 1
+              }
+            }
+          ]
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "exactVsPersistent": {
+      "target": 1,
+      "S": 3,
+      "actual": [
+        0,
+        1
+      ],
+      "budget": 1,
+      "feasible": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        {
+          "a": 0,
+          "ch": [
+            {
+              "y": 0,
+              "B": 1,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 2,
+              "w": {
+                "y": 1
+              }
+            }
+          ]
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "dualRescue": {
+      "target": 1,
+      "S": 3,
+      "actual": [
+        0,
+        1
+      ],
+      "budget": 2,
+      "feasible": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "witnesses": [
+        {
+          "a": 0,
+          "ch": [
+            {
+              "y": 0,
+              "B": 1,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 2,
+              "w": {
+                "y": 1
+              }
+            }
+          ]
+        },
+        {
+          "a": 0,
+          "ch": [
+            {
+              "y": 0,
+              "B": 256,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 512,
+              "w": {
+                "y": 1
+              }
+            },
+            {
+              "y": 2,
+              "B": 3,
+              "w": {
+                "a": 0,
+                "ch": [
+                  {
+                    "y": 0,
+                    "B": 1,
+                    "w": {
+                      "y": 0
+                    }
+                  },
+                  {
+                    "y": 1,
+                    "B": 2,
+                    "w": {
+                      "y": 1
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        null,
+        null,
+        {
+          "a": 3,
+          "ch": [
+            {
+              "y": 0,
+              "B": 16843009,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 33686018,
+              "w": {
+                "y": 1
+              }
+            }
+          ]
+        },
+        {
+          "a": 3,
+          "ch": [
+            {
+              "y": 0,
+              "B": 1,
+              "w": {
+                "y": 0
+              }
+            },
+            {
+              "y": 1,
+              "B": 2,
+              "w": {
+                "y": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

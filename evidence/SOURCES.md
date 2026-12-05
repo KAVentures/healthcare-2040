@@ -3306,3 +3306,18 @@ Publisher-indexed bibliographic record and author-hosted HTML Abstract and Bibte
 Chatterjee K, Doyen L, Henzinger TA, Raskin JF. Algorithms for Omega-Regular Games with Imperfect Information. Logical Methods in Computer Science. 2007;3(3):4. https://doi.org/10.2168/LMCS-3(3:4)2007 ; https://lmcs.episciences.org/1094
 
 Official journal HTML bibliographic record and abstract, and UC Berkeley technical report abstract (UCB/EECS-2006-89), checked 2026-12-05 for observation-based strategies and fixed-point algorithms over sets of states. Methodological context only. The project uses a finite-horizon deterministic sure-winning game, not a replication of the omega-regular or probabilistic algorithms. Full text and independent appraisal pending; no clinical effect or model parameter implied.
+
+## E649
+Sampath M, Sengupta R, Lafortune S, Sinnamohideen K, Teneketzis D. Diagnosability of discrete-event systems. IEEE Transactions on Automatic Control. 1995;40(9):1555–1575. https://doi.org/10.1109/9.412626 ; https://its.berkeley.edu/node/6240
+
+Publisher-indexed bibliographic record and University of California Berkeley institutional abstract, including author list and September 1995 date, checked 2026-12-05 for fault isolation and diagnosability using observable system behavior. Direct IEEE full-text page was blocked; the Berkeley page's separate citation field refers to another work, so it was not used for bibliographic metadata. The project's static finite query model is not a replication of the discrete-event algorithms. No full-text or independent appraisal, clinical effects or parameters implied.
+
+## E650
+Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. Journal of the American Medical Informatics Association. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007 ; https://pubmed.ncbi.nlm.nih.gov/25796594/
+
+PubMed bibliographic record and Abstract checked 2026-12-05. Study measured acknowledgement-tool use among 146 primary-care physicians in 13 affiliated practices and surveyed clinicians; 78% acknowledgement reported in that setting and survey respondents described desired links to routine actions. Acknowledgement and self-reported follow-up activity are distinct from independently verified patient outcomes. Historical single-network tool evaluation, not a modern AI intervention or universal failure estimate. Direct PMC open returned a browser challenge; no full-text or independent appraisal.
+
+## E651
+Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/
+
+Official HTML sections Patient, Family, and Caregiver Engagement; Actions B (systems and processes); and Measurement C (identification and learning from diagnostic safety events) checked 2026-12-05, including closed-loop communication, responsibility for follow-up, patient information about pending results and reliable data sources. US guidance and examples, not a Swedish legal standard or empirical evaluation of the project's proposals. Independent appraisal pending.
