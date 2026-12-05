@@ -3,7 +3,7 @@ function experiment(){
 const check=(v,m)=>{if(!v)throw Error(m)};
 const N=[800,200],ordinary=[1800,1200,240],rates=[1,1,12]; // fictional units, 2 staff minute resources + receiving slots
 const modes=[{name:"conventional",base:[12,8],extra:[6,10],fixed:0},{name:"ai",base:[7,8],extra:[6,12],fixed:1800}];
-const summary={contexts:0,armPlans:0,feasible:0,capacityChecks:0,costChecks:0,aiMoreCompleted:0,aiLessCompleted:0,aiLowerResourceCost:0,aiHigherCash:0,aiLessCompletedDespiteLowerReview:0,nominalOverstatesAI:0,equalOutputLowerResource:0,equalOutputHigherCash:0,referenceChecks:0},rows=[],examples={};
+const summary={contexts:0,armPlans:0,feasible:0,capacityChecks:0,costChecks:0,aiMoreCompleted:0,aiLessCompleted:0,aiLowerResourceCost:0,aiHigherCash:0,aiLessCompletedDespiteLowerReview:0,nominalOverstatesAI:0,equalOutputLowerResource:0,equalOutputHigherCash:0,referenceChecks:0},strata={},examples={};
 function plan(m,u,load,reviewExtra,receiveExtra,cap,budget){
  // Follow-up opportunity count is independent of AI flagging and bounded by eligible roster.
  const intended=N.map((n,g)=>Math.floor(n*u[g]/100));
@@ -56,9 +56,9 @@ for(const reviewCap of [13000,13800,15000,17000])for(const aiFee of [0,900,1800]
  }
  const flags={equalOutputLowerResource:A===B&&b.resource<a.resource,equalOutputHigherCash:A===B&&b.cash>a.cash,aiMoreCompleted:B>A,aiLessCompleted:B<A,aiLowerResourceCost:b.resource<a.resource,aiHigherCash:b.cash>a.cash,aiLessCompletedDespiteLowerReview:B<A&&b.baseline[0]<a.baseline[0],nominalOverstatesAI:B<b.candidates[0]+b.candidates[1]};
  for(const [k,v] of Object.entries(flags)){summary[k]+=Number(v);if(v&&!examples[k])examples[k]={u,load,cap,budget,aiFee,a,b};}
- rows.push({reviewCap,aiFee,u,readiness,coord,receive,budget,conventional:A,ai:B,delta:B-A,deltaCash:b.cash-a.cash,deltaResource:b.resource-a.resource});
+ const k=reviewCap+":"+aiFee,z=strata[k]??={contexts:0,aiMore:0,aiLess:0,equal:0,conventionalCompletions:0,aiCompletions:0,deltaCash:0,deltaResource:0};z.contexts++;z.aiMore+=Number(B>A);z.aiLess+=Number(B<A);z.equal+=Number(A===B);z.conventionalCompletions+=A;z.aiCompletions+=B;z.deltaCash+=b.cash-a.cash;z.deltaResource+=b.resource-a.resource;
 }
 
-return {note:"Synthetic planning arithmetic; all inputs invented; equal opportunity support across arms; not clinical effectiveness or an economic estimate.",summary,examples,rows};
+return {note:"Synthetic planning arithmetic; all inputs invented; equal opportunity support across arms; not clinical effectiveness or an economic estimate.",summary,examples,strata};
 }
 console.log(JSON.stringify(experiment(),null,2));
