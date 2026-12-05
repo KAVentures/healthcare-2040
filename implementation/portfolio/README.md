@@ -92,3 +92,7 @@ Check prerequisite order and qualified residual staff availability in actual tim
 ## Verify contingent schedules without future knowledge
 
 Register realistic disruptions and what can be observed when decisions are made. Individually feasible future schedules may not share a feasible early action. Check common preparation, later activation and safe cancellation of discretionary work; preserve ordinary care. See [the synthetic recovery study](../../research/simulations/nonanticipative-calendar-recovery/README.md).
+
+## Reconcile obligations at the receiving effect boundary
+
+For coordinated healthcare investments, separately verify authorization at execution, stable intent identity across ownership transfer, the receiving service's effect and receipt contract, and independent confirmation of completed care. Test concurrent actors, lost replies, receipt retention, cancellation and non-atomic failure windows before claiming automated retries are reliable. Preserve unresolved obligations and conventional clinical escalation. See [the concurrent reconciliation laboratory](../../research/simulations/concurrent-reconciliation/README.md), [implementation dossier](../../research/simulations/concurrent-reconciliation/CONTRACT.md), [acceptance catalogue](../../research/simulations/concurrent-reconciliation/ACCEPTANCE.md), and [prospective protocol](../../research/simulations/concurrent-reconciliation/PROTOCOL.md). These are proposed implementation research controls, not clinical authorization, production conformance or proof of patient benefit.
