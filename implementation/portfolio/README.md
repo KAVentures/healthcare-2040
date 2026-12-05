@@ -136,3 +136,7 @@ Use the [capacity and financing dossier](FOLLOWUP_CAPACITY_FINANCING.md) with th
 ## Evaluate actual follow-up value before scale
 
 Use the [prospective clinical and economic protocol](../../research/evidence-pilots/followup-delivery-economics/PROTOCOL.md) and [local measurement specification](../../research/evidence-pilots/followup-delivery-economics/MEASUREMENT.md) with the existing follow-up delivery and financing dossiers. These are unapproved research proposals, not clinical exposure authorization.
+
+## Protect equitable access throughout follow-up
+
+Use the [equitable follow-up access playbook](EQUITABLE_FOLLOWUP_ACCESS.md) with the clinical delivery, financing and evaluation dossiers. Fund actual qualified support, preserve appropriate conventional routes and patient choice, maintain one independently established eligible roster, and measure completed appropriate care and unresolved needs across routes. Digital uptake alone does not demonstrate benefit.
