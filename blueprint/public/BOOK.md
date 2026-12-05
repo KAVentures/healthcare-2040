@@ -576,6 +576,10 @@ An improvement can change how a service measures its workload. Services should c
 
 Services can prepare several possible improvements in advance, but should consider the work needed to make each option ready and keep human help available regardless of which option is selected. See [the synthetic limited-menu research](../../research/simulations/limited-investment-playbooks/README.md), which does not establish clinical or economic effects.
 
+### Shared preparation costs across alternative improvements
+
+A service may spend resources preparing options it never uses. It should evaluate those costs alongside actual outcomes, preserve necessary care and keep accessible human help available. See [the synthetic shared-readiness analysis](../../research/simulations/shared-readiness-budgets/README.md), which does not establish actual economic or clinical effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

@@ -566,3 +566,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Action-dependent hospital measurement: expanded sensitivity grid](research/simulations/action-dependent-measurement/README.md): 36,864 matched configurations using aggregate prefix pressure, completion and imbalance indicators; frozen-policy transfer and conservative union diagnostics. Complements the existing endogenous-observation and measurement-failure studies.
 
 - [Limited hospital investment playbooks](research/simulations/limited-investment-playbooks/README.md): exact menu-constrained recourse, 147,456 cap-specific synthetic decisions and independent enumeration checks.
+
+- [Shared readiness budgets for contingent hospital investment](research/simulations/shared-readiness-budgets/README.md): common capability preparation costs, exact coupled menu optimization, and branch-only relaxation diagnostics.

@@ -3216,3 +3216,8 @@ Official final publication HTML bibliographic record and abstract consulted 2026
 Hanasusanto GA, Kuhn D, Wiesemann W. K-Adaptability in Two-Stage Robust Binary Programming. Operations Research. 2015;63(4):877–891. https://doi.org/10.1287/opre.2015.1392
 
 Publisher indexed abstract and bibliographic record consulted 2026-12-05 for finite preselected recourse alternatives. The project uses a discrete partial-observation label partition; no replication, clinical effect or full-text appraisal claimed.
+
+## E631
+Gold HT et al. Cost data in implementation science: categories and approaches to costing. Implementation Science. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6 ; https://pubmed.ncbi.nlm.nih.gov/35090508/
+
+Primary publisher indexed text and indexed bibliographic/abstract results consulted 2026-12-05 for implementation, intervention and downstream cost categories, perspective, time horizon and opportunity cost. Direct PubMed/PMC opens returned browser interstitial. No full-text appraisal, clinical effect or project parameter estimate claimed.

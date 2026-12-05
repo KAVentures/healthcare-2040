@@ -627,6 +627,10 @@ An early workflow change can change the operational signals used to assess later
 
 Before later workflow changes, verify that each anticipated observation has a feasible response and that staff have the training and capacity to implement it. A missing observation must not compromise ordinary care or urgent escalation. See [the synthetic limited-menu research](../../research/simulations/limited-investment-playbooks/README.md), which does not establish clinical or economic effects.
 
+### Shared preparation costs across alternative improvements
+
+Preparing multiple later workflow options consumes time and skills even if some options are never used. Verify genuinely shared preparation, preserve ordinary-care staffing, and keep clinical escalation independent of investment selection. See [the synthetic shared-readiness analysis](../../research/simulations/shared-readiness-budgets/README.md), which does not establish actual economic or clinical effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
