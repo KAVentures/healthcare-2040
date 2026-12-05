@@ -3151,3 +3151,13 @@ Official indexed documentation retrieved 2026-12-05 for transaction atomicity an
 SQLite. Isolation In SQLite. https://www.sqlite.org/isolation.html
 
 Official indexed documentation retrieved 2026-12-05 for isolation and committed snapshot visibility. Methodological context only; no project implementation or clinical validation. Independent appraisal pending.
+
+## E618
+SQLite. Transaction. https://www.sqlite.org/lang_transaction.html
+
+Official HTML inspected 2026-12-05, sections 2–2.3, for read snapshots, single writer, immediate transactions and commit/rollback. Methodological context, not deployment validation.
+
+## E619
+SQLite. Write-Ahead Logging. https://www.sqlite.org/wal.html
+
+Official HTML inspected 2026-12-05, including sections 1, 2.2, 4 and 11. Documents same-host requirements, WAL snapshot behavior and WAL-reset defect discovered March 2026, affected version range and fixed versions/backports. The local research engine 3.46.1 falls in the documented affected range; no vendor patch confirmed. No clinical effect or deployment validation.

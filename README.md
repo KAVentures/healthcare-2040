@@ -542,3 +542,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Budget-limited conservative audit projections](research/evidence-pilots/deimplementation/budgeted-outer-projection/README.md): certified rounded objectives, interruptible branch-and-bound, computational uncertainty and fail-closed decisions.
 
 - [Replayable audit checkpoint proofs](research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md): independently checked proof cuts, simulated atomic publication, stale-writer fencing and fail-closed recovery.
+
+- [Integrated verified SQLite audit publication](research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md): second-language mathematical verifier, real proof-body transactions, process exits, competing writers, malformed-proof rejection and version-specific WAL risk.

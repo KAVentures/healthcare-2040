@@ -1,0 +1,9 @@
+# Reproduce the bounded integrated experiment
+
+Run `python probe.py` using Python with the standard-library sqlite3 module. It runs in disposable temporary directories, invokes its own child mode to simulate abrupt termination and competing writers, and prints JSON counts. No external dependencies or network. The file is a research probe, not a service. Do not point it at real clinical data.
+
+The committed script uses seeds 1 through 4, two or three synthetic groups with population sizes three through five, two observed labels per group, integer weights, local radius one, shared cap seed mod three, risk denominator 20, and deterministic mixture and coverage settings. Fixtures enumerate feasible raw assignments and derive a root and fully expanded certificate. Journal modes are DELETE and WAL. Four subprocess exits per mode and seed produce 32 crash checks. Each design also exercises nine mathematical mutations; each journal mode exercises stale epoch, duplicate publication, malformed proposal, corrupted committed body, wrong design and two-process publication. The WAL mode additionally tests a reader snapshot.
+
+The summary records the final completed run only. The twelve-design initial attempt timed out; do not aggregate it with completed runs. The earlier smaller preliminary run is also excluded. See VERSION-RISK.md for the known engine-version limitation. Do not treat repeat counts as independent clinical evidence or estimates of failure probability.
+
+Evidence record, 5 December 2026: opened the official SQLite Transaction and Write-Ahead Logging documentation; inspected transaction control, read snapshots, immediate write transactions, WAL deployment constraints and section 11's version-specific WAL-reset defect. Added E618 and E619 for methodological and version-risk context. Existing E616/E617 cover prior atomicity/isolation research. No clinical empirical search conducted; independent appraisal remains pending.

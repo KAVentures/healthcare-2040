@@ -1,0 +1,11 @@
+# Boundaries for future implementation
+
+The proof producer, checker and publication store are distinct trust roles. The proposed proof must not directly change a clinical status. Bind the trusted design to a versioned immutable observation snapshot and reference method. Independently validate the proof before publication and after recovery. Keep clinical decision authorization outside the optimization and storage service. Never accept a partially checked proof as valid.
+
+A future service requires immutable proof identifiers, cryptographic content identity, authenticated writers, monotonic epoch authority outside rollback-prone local state where needed, access controls, retention and audit logging, bounded parsing, validated resource limits, explicit status codes and a defined retry policy. The toy schema is a singleton with integer revisions; it is not a multitenant service. A caller with raw database access can bypass application validation. Never publish identifiable clinical records in research fixtures.
+
+A real transaction should keep body and pointer atomic; verify current and proposed proof against the same trusted design; require a compare-and-swap on epoch, head and version; handle busy and transaction errors as unavailable or explicit retry, never as success; and reconcile ambiguous commit acknowledgments by rereading the authoritative head. The current script does not implement retries, network failures, a durable outbox, lease ownership, recovery across replica failover or checkpoint retention.
+
+Clinical staff need an explicit distinction between mathematically verified count bounds, statistical coverage conditional on valid evidence, and separate clinical authorization. An unavailable computation must not delay appropriate patient care, follow-up, or serious-incident escalation. Preserve staffed routes for human help, interpretation and accessibility, and named ownership of unresolved clinical obligations. A favorable overall proof does not establish protected-group assurance or individual care completion.
+
+Before any actual adoption, independently evaluate clinical outcomes, reference completeness, ordinary-care staffing protection, workload and cost against usual care and non-AI improvements. Statistical and storage reliability do not establish a causal patient benefit.

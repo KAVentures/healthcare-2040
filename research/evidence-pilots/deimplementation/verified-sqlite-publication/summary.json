@@ -1,0 +1,16 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "designs": 4,
+  "proofs": 8,
+  "crashes": 32,
+  "integrity": 32,
+  "stale": 8,
+  "duplicate": 8,
+  "corrupt": 8,
+  "wrong_design": 8,
+  "mutations": 36,
+  "reader": 4,
+  "publication_rejections": 8,
+  "writer_races": 8
+}
