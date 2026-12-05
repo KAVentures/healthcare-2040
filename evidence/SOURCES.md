@@ -3218,6 +3218,11 @@ Hanasusanto GA, Kuhn D, Wiesemann W. K-Adaptability in Two-Stage Robust Binary P
 Publisher indexed abstract and bibliographic record consulted 2026-12-05 for finite preselected recourse alternatives. The project uses a discrete partial-observation label partition; no replication, clinical effect or full-text appraisal claimed.
 
 ## E631
+Aissi H, Bazgan C, Vanderpooten D. Min–max and min–max regret versions of combinatorial optimization problems: A survey. European Journal of Operational Research. 2009;197(2):427–438. https://doi.org/10.1016/j.ejor.2008.09.012
+
+Publisher indexed abstract and bibliographic record checked 2026-12-05 for discrete-scenario minimax regret and combinatorial optimization context. Methodological orientation only; no full-text or independent appraisal, clinical outcome, parameter estimate, or novelty claim.
+
+## E632
 Gold HT et al. Cost data in implementation science: categories and approaches to costing. Implementation Science. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6 ; https://pubmed.ncbi.nlm.nih.gov/35090508/
 
 Primary publisher indexed text and indexed bibliographic/abstract results consulted 2026-12-05 for implementation, intervention and downstream cost categories, perspective, time horizon and opportunity cost. Direct PubMed/PMC opens returned browser interstitial. No full-text appraisal, clinical effect or project parameter estimate claimed.

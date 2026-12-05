@@ -4,7 +4,7 @@
 
 Define the affected service, baseline, early commitments, later alternatives, authority and decision horizon. Document who would prepare each alternative, required skills, protected staff time, physical infrastructure, software integration, procurement, information governance, training and receiving-service arrangements. Establish which capabilities can genuinely be reused across alternatives. Shared names do not prove interchangeability. Identify distinct dependencies and contractual or clinical constraints that prevent reuse.
 
-Use an activity-based inventory: activity identifier, responsible role, quantities of time and resources, price or opportunity-cost source, alternative identifiers using the activity, timing, whether committed before observation, whether recoverable, whether repeated after selection, and whether it displaces ordinary care. Record evidence quality and ranges. Distinguish implementation strategy costs, intervention delivery costs and downstream consequences. State perspective and time horizon, and avoid double counting.[^hc-e631] Include costs for preparing unused alternatives and separate contingency reservation from actual utilization. No synthetic fee represents a recommended procurement cost.
+Use an activity-based inventory: activity identifier, responsible role, quantities of time and resources, price or opportunity-cost source, alternative identifiers using the activity, timing, whether committed before observation, whether recoverable, whether repeated after selection, and whether it displaces ordinary care. Record evidence quality and ranges. Distinguish implementation strategy costs, intervention delivery costs and downstream consequences. State perspective and time horizon, and avoid double counting.[^hc-e632] Include costs for preparing unused alternatives and separate contingency reservation from actual utilization. No synthetic fee represents a recommended procurement cost.
 
 ## Compare strategies
 
@@ -22,4 +22,4 @@ A field evaluation must separately justify clinical stop rules, human escalation
 
 [^hc-e630]: Hanasusanto GA, Kuhn D, Wiesemann W. K-Adaptability in Two-Stage Robust Binary Programming. Operations Research. 2015;63(4):877–891. https://doi.org/10.1287/opre.2015.1392. [E630](../../../evidence/SOURCES.md#e630).
 
-[^hc-e631]: Gold HT et al. Cost data in implementation science: categories and approaches to costing. Implementation Science. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [E631](../../../evidence/SOURCES.md#e631).
+[^hc-e632]: Gold HT et al. Cost data in implementation science: categories and approaches to costing. Implementation Science. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [E632](../../../evidence/SOURCES.md#e632).
