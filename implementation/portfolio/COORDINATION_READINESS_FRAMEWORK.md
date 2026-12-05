@@ -153,6 +153,26 @@ The matched synthetic study found cases where partial commitment invalidates a s
 
 Use the [20 proposed acceptance scenarios](../../research/simulations/partial-outcome-migration/CONTRACT.md) and [prospective validation protocol](../../research/simulations/partial-outcome-migration/PROTOCOL.md) as research aids. Maintain clinical responsibility, independent outcome ascertainment and necessary care throughout. Do not postpone necessary care for technical recovery.
 
+## J. Verify completed care independently of digital acknowledgement
+
+Gates A6 and A8 require the actual meaning, provenance, scope and reliability of every observation used to close an obligation. The [unreliable-receipts study](../../research/simulations/unreliable-receipts/README.md) isolates the verification problem: different actual states can produce the same observed signature under a persistent source error, so repeated observations from that source need not resolve uncertainty. Fault diagnosability provides methodological context.[^hc-e649] The finite proof concerns a fixed synthetic digital state, not clinical outcomes or the entire migration process.
+
+Historical research on an EHR acknowledgement tool in 13 affiliated primary-care practices describes acknowledgement and clinician-reported activities separately and suggests linking acknowledgement with routine actions.[^hc-e650] This evidence does not establish a modern AI failure rate or independently measured completion of all clinical follow-up. US CDC diagnostic-excellence guidance emphasizes reliable communication, defined follow-up responsibility, information about pending results and reliable sources of measurement.[^hc-e651] These are contextual guidance and research examples, not a local legal standard or validation of this blueprint.
+
+| Assessment | Required local evidence | Decision consequence if not demonstrated |
+|---|---|---|
+| Obligation identity | Stable eligible roster, current indication, actual responsibility and outcome cutoff | No closure credit for an ambiguously linked record |
+| Receipt and review | Distinct evidence of dispatch, receipt and accountable clinical review | Do not infer action from acknowledgement |
+| Actual action | Independently supported action, scope, timestamp and resulting care needs | Retain unresolved status |
+| Source independence | Shared upstream records, identity links, availability, error mechanisms and actual observation contract | Repeated same-source messages are not proof of independent corroboration |
+| Verification burden | Actual time, cost, staff capacity, reliability and accessibility | No assumption of free or perfect evidence |
+| Continuing care | Conventional escalation and responsible clinical decision under current circumstances | Do not postpone clinically necessary care for technical certainty |
+| Clinical outcome | Independently ascertained necessary completed care, delays, patient experience, harms and unresolved needs | No benefit claim based solely on digital classification |
+
+The static model exhaustively distinguishes a detectable erasure from a transient silent error and a persistent fixed error. Its independent truthful source is a stipulated capability, not a demonstrated feature of actual systems. Its artificial query costs do not measure clinical verification workload. The study does not simulate dynamic migration, false-receipt generation, new external actions or changing clinical indication. Those require separate validation.
+
+Use the [16 proposed acceptance scenarios](../../research/simulations/unreliable-receipts/CLINICAL_TRANSLATION.md) and [prospective validation protocol](../../research/simulations/unreliable-receipts/PROTOCOL.md). Establish accountable follow-up and protect necessary care; a technical inability to establish a binary classification is not authority to repeat, withhold or cancel clinical actions.
+
 ## References
 
 [^hc-e633]: Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. J Gen Intern Med. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5. [Canonical E633](../../evidence/SOURCES.md#e633). Previously source-checked historical context.
@@ -168,5 +188,11 @@ Use the [20 proposed acceptance scenarios](../../research/simulations/partial-ou
 [^hc-e647]: Nilim A, El Ghaoui L. Robust Control of Markov Decision Processes with Uncertain Transition Matrices. Operations Research. 2005;53(5):780–798. https://doi.org/10.1287/opre.1050.0216. [Canonical E647](../../evidence/SOURCES.md#e647). Publisher-indexed record and author-hosted abstract checked 2026-12-05; no full-text appraisal.
 
 [^hc-e648]: Chatterjee K, Doyen L, Henzinger TA, Raskin JF. Algorithms for Omega-Regular Games with Imperfect Information. Logical Methods in Computer Science. 2007;3(3):4. https://doi.org/10.2168/LMCS-3(3:4)2007. [Canonical E648](../../evidence/SOURCES.md#e648). Official journal bibliographic record and abstract and Berkeley technical report abstract checked 2026-12-05; no full-text or independent appraisal.
+
+[^hc-e649]: Sampath M, Sengupta R, Lafortune S, Sinnamohideen K, Teneketzis D. Diagnosability of discrete-event systems. IEEE Transactions on Automatic Control. 1995;40(9):1555–1575. https://doi.org/10.1109/9.412626. [Canonical E649](../../evidence/SOURCES.md#e649). Institutional abstract and publisher-indexed metadata checked 2026-12-05; no full-text appraisal.
+
+[^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed record and abstract checked 2026-12-05; historical single-network study only.
+
+[^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Official guidance sections checked 2026-12-05; US guidance, not a local legal standard.
 
 Source retrieval and appraisal limits remain as documented in the canonical register. No new independent appraisal or clinical-effect evidence is claimed.
