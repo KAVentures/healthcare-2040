@@ -43,6 +43,12 @@ Blind is reproducible in every mode by using empty queries. Adaptive with a trut
 
 The expanded fault support is applied to every selected second query; it cannot be bypassed merely by changing whether the first query is empty. The two common-fault supports have different assumptions, not different measured probabilities. A verification architecture's value depends on which possible erroneous histories actually remain compatible, the cost of checking and the available clinical escalation. No result validates a real information channel.
 
+## All-zero history indistinguishability under the expanded support
+
+For the specific supports used here, the no-prior-completion state and every singleton completion of an unknown item are admissible. Consider any deterministic adaptive policy. Along the branch receiving all-zero readings in both rounds, each such singleton is compatible: a query either omits that item (truthful zero) or includes it (one flipped bit suffices). This remains true for the second query selected after the first all-zero result, even if it is disjoint from the first query. Therefore the final retry on this branch cannot include any uncertain item under the hard duplicate gate. When the actual history is the empty state, completion weight on this branch is no greater than the blind optimum, since the retry only uses known-incomplete items and query costs are nonnegative. Every blind policy is reproducible with empty queries, so the expanded-fault optimum equals blind in this model. The implementation explicitly asserts equality in all 22,528 contexts.
+
+This proof depends on the stated support containing the empty state and every uncertain singleton, on the all-zero history remaining possible, on the universal duplicate gate, and on nonnegative query costs. It is not a theorem about actual clinical verification or about systems with different error budgets, independently validated evidence, additional clinical indications or richer observations.
+
 ## Interpretation
 
 An exact second verifier is not justified by the first reader's uncertainty. Its evidence source, dependency, applicability, time boundary and error modes require separate local validation. Two messages, two user interfaces or two copies of one record are not by themselves independent observations.
