@@ -599,6 +599,10 @@ After an interrupted evaluation, use only a verified committed result bound to t
 
 After an interruption, only verified committed results for the correct observation and reference version can support an audit claim. Storage or proof failures must not delay clinical escalation or follow-up. See [the integrated synthetic SQLite experiment](../../research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md), which does not establish production durability or clinical effectiveness.
 
+### Strict audit interchange and ambiguous publication
+
+An audit publication acknowledgment can be lost even after a result is committed. Verify the current authoritative result and reference version rather than treating an earlier receipt as current assurance. Continue necessary care and escalation independently. See [the synthetic wire and receipt study](../../research/evidence-pilots/deimplementation/strict-audit-wire-receipts/README.md), which does not establish storage durability, clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

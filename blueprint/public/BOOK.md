@@ -548,6 +548,10 @@ Services should be transparent when an evaluation is unfinished or cannot be ver
 
 An evaluation should remain honest about incomplete or invalid results, even after a computer restart. Reliable storage alone does not establish safe care, and people should retain human follow-up and correction routes. See [the integrated synthetic SQLite experiment](../../research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md), which does not establish production durability or clinical effectiveness.
 
+### Strict audit interchange and ambiguous publication
+
+A service should distinguish earlier evaluation results from current findings, including when a computer system cannot verify a result. People should retain accessible human follow-up and correction routes. See [the synthetic wire and receipt study](../../research/evidence-pilots/deimplementation/strict-audit-wire-receipts/README.md), which does not establish storage durability, clinical benefit or deployment readiness.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

@@ -1,0 +1,7 @@
+# Reproduce
+
+Run `node model.mjs` with ES modules and BigInt support. The program performs the full deterministic grid, writes summary.json and prints counts. No external dependencies or network. The summary contains a small set of synthetic examples, not the complete assignment tree. The authoring runtime executed the calculation functions; the Node file-writing wrapper was not independently run.
+
+The grid uses seeds 1–96, group counts 2–4, population sizes 2–6, nonnegative weights 0–3, local uncertainty radii 0–1, shared requested caps 0,1,2 (clipped to the local sum), two mixture choices and two coverage modes, reciprocal risk 20. The oracle enumerates complete budget-feasible raw assignments, selects an exact retained maximum and constructs root and full-cut certificates. The experiment checks work-limit boundaries, wire mutations, mathematical mutations, simulated publication before/after atomic replacement, identical and conflicting retries, historical receipts, stale epochs and rollback against an independent minimum snapshot. None of these scenarios are clinical data or actual database crash trials.
+
+Evidence record, 5 December 2026: targeted search of RFC 8259 and RFC 8785 via official RFC Editor/IETF indexed HTML. Confirmed unique-member-name interoperability guidance and deterministic canonicalization requirements. E620 and E621 are methodological references, not clinical evidence or verification of full JCS compliance. No new clinical empirical search; independent source and scientific appraisal pending.

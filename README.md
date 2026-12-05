@@ -544,3 +544,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Replayable audit checkpoint proofs](research/evidence-pilots/deimplementation/replayable-audit-checkpoints/README.md): independently checked proof cuts, simulated atomic publication, stale-writer fencing and fail-closed recovery.
 
 - [Integrated verified SQLite audit publication](research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md): second-language mathematical verifier, real proof-body transactions, process exits, competing writers, malformed-proof rejection and version-specific WAL risk.
+
+- [Strict audit wire and idempotent receipts](research/evidence-pilots/deimplementation/strict-audit-wire-receipts/README.md): restricted canonical proof exchange, work-metered verification, ambiguous commit handling and rollback-anchor limitations.

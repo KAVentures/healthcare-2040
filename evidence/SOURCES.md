@@ -3161,3 +3161,13 @@ Official HTML inspected 2026-12-05, sections 2–2.3, for read snapshots, single
 SQLite. Write-Ahead Logging. https://www.sqlite.org/wal.html
 
 Official HTML inspected 2026-12-05, including sections 1, 2.2, 4 and 11. Documents same-host requirements, WAL snapshot behavior and WAL-reset defect discovered March 2026, affected version range and fixed versions/backports. The local research engine 3.46.1 falls in the documented affected range; no vendor patch confirmed. No clinical effect or deployment validation.
+
+## E620
+Bray T (ed). The JavaScript Object Notation (JSON) Data Interchange Format. RFC 8259. December 2017. https://www.rfc-editor.org/rfc/rfc8259
+
+Official RFC Editor/IETF indexed HTML retrieved 2026-12-05 for unique object member names and interoperability. Methodological context only.
+
+## E621
+Rundgren A, Jordan B, Erdtman S. JSON Canonicalization Scheme (JCS). RFC 8785. June 2020. https://www.rfc-editor.org/rfc/rfc8785
+
+Official indexed HTML retrieved 2026-12-05 for deterministic canonicalization and unique member names. Project v2 is a restricted format, not a claim of JCS compliance. No clinical effect; independent appraisal pending.

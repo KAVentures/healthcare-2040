@@ -1,0 +1,9 @@
+# Threat boundaries and rollback anchor
+
+A separate trusted minimum snapshot carries the design identity, epoch, state sequence and complete head string. A reader rejects a local state with an earlier sequence or epoch; at equal sequence it rejects a mismatched head or epoch. This detects a limited class of whole-store rollback and same-sequence equivocation **if** the anchor was independently retained and cannot be rolled back with the database.
+
+It does not prove append-only history at a higher sequence. A malicious store could invent a larger sequence, erase receipts, substitute a mathematically valid but stale or incomparable proof, or corrupt the anchor itself. The prototype does not check receipt completeness, authenticate the writer, bind a receipt to an independently signed commit, detect arbitrary higher-sequence forks, or implement an external anchor service. The anchor contains full canonical content rather than a cryptographic digest. It is not a consensus protocol, transparency log or security proof. An adversarial higher-sequence fork needs stronger authenticated lineage or independently verifiable monotonic authority.
+
+The mathematical proof verifier checks count-region containment, not provenance truth. A forged reference version, false roster, compromised trusted design, or dishonest human reference can invalidate the assurance despite a valid wire representation. Authentication, authorization, privacy, integrity of clinical sources and actual deployment controls are separate.
+
+A production threat model must address malformed bytes, parser resource exhaustion, duplicate names, encoding differences, cross-tenant access, stale identity, malicious privileged writes, backup rollback, lost receipts, replay, fork detection, lock contention, disk errors, power loss and disaster recovery. No real patient or secret data should enter this research fixture. Test attacks only in authorized disposable environments.
