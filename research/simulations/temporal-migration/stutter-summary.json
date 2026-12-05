@@ -1,0 +1,1625 @@
+{
+  "status": "synthetic bounded transition stutter and activation timing model",
+  "tally": {
+    "fixtures": 512,
+    "initials": 1633,
+    "contexts": 78384,
+    "policySearches": 548688,
+    "dpCells": 9592944,
+    "actionVisits": 14290268,
+    "orderingChecks": 548688,
+    "witnessReplays": 268048,
+    "witnessSteps": 2134781,
+    "witnessLeaves": 578451,
+    "referenceCases": 98,
+    "nominalFeasible": 42432,
+    "oneFeasible": 39590,
+    "twoFeasible": 35432,
+    "terminalOneFeasible": 39590,
+    "terminalTwoFeasible": 35432,
+    "overlapFeasible": 34510,
+    "extendedFeasible": 41062,
+    "oneLoss": 2842,
+    "twoLoss": 4158,
+    "earlyGain": 0,
+    "earlyTwoGain": 0,
+    "overlapLoss": 5080,
+    "extensionGain": 1472
+  },
+  "strata": {
+    "0:1:0:1": {
+      "contexts": 2612,
+      "nominal": 484,
+      "one": 467,
+      "two": 368,
+      "terminal": 467,
+      "overlap": 467,
+      "extended": 484
+    },
+    "0:1:0:2": {
+      "contexts": 2612,
+      "nominal": 1315,
+      "one": 1315,
+      "two": 1284,
+      "terminal": 1315,
+      "overlap": 484,
+      "extended": 1315
+    },
+    "0:1:2:1": {
+      "contexts": 2612,
+      "nominal": 288,
+      "one": 176,
+      "two": 0,
+      "terminal": 176,
+      "overlap": 0,
+      "extended": 198
+    },
+    "0:1:2:2": {
+      "contexts": 2612,
+      "nominal": 473,
+      "one": 379,
+      "two": 0,
+      "terminal": 379,
+      "overlap": 0,
+      "extended": 407
+    },
+    "0:2:0:1": {
+      "contexts": 2612,
+      "nominal": 1577,
+      "one": 1513,
+      "two": 1178,
+      "terminal": 1513,
+      "overlap": 1513,
+      "extended": 1577
+    },
+    "0:2:0:2": {
+      "contexts": 2612,
+      "nominal": 1974,
+      "one": 1974,
+      "two": 1954,
+      "terminal": 1974,
+      "overlap": 1578,
+      "extended": 1974
+    },
+    "0:2:2:1": {
+      "contexts": 2612,
+      "nominal": 1252,
+      "one": 814,
+      "two": 710,
+      "terminal": 814,
+      "overlap": 814,
+      "extended": 901
+    },
+    "0:2:2:2": {
+      "contexts": 2612,
+      "nominal": 1617,
+      "one": 1362,
+      "two": 1271,
+      "terminal": 1362,
+      "overlap": 859,
+      "extended": 1583
+    },
+    "0:3:0:1": {
+      "contexts": 2612,
+      "nominal": 2319,
+      "one": 2305,
+      "two": 2243,
+      "terminal": 2305,
+      "overlap": 2305,
+      "extended": 2319
+    },
+    "0:3:0:2": {
+      "contexts": 2612,
+      "nominal": 2319,
+      "one": 2319,
+      "two": 2305,
+      "terminal": 2319,
+      "overlap": 2319,
+      "extended": 2319
+    },
+    "0:3:2:1": {
+      "contexts": 2612,
+      "nominal": 2108,
+      "one": 1987,
+      "two": 1722,
+      "terminal": 1987,
+      "overlap": 1987,
+      "extended": 2096
+    },
+    "0:3:2:2": {
+      "contexts": 2612,
+      "nominal": 2110,
+      "one": 2023,
+      "two": 1987,
+      "terminal": 2023,
+      "overlap": 2006,
+      "extended": 2105
+    },
+    "1:1:0:1": {
+      "contexts": 3920,
+      "nominal": 673,
+      "one": 635,
+      "two": 434,
+      "terminal": 635,
+      "overlap": 635,
+      "extended": 673
+    },
+    "1:1:0:2": {
+      "contexts": 3920,
+      "nominal": 1683,
+      "one": 1682,
+      "two": 1632,
+      "terminal": 1682,
+      "overlap": 677,
+      "extended": 1683
+    },
+    "1:1:2:1": {
+      "contexts": 3920,
+      "nominal": 436,
+      "one": 272,
+      "two": 0,
+      "terminal": 272,
+      "overlap": 0,
+      "extended": 297
+    },
+    "1:1:2:2": {
+      "contexts": 3920,
+      "nominal": 700,
+      "one": 584,
+      "two": 0,
+      "terminal": 584,
+      "overlap": 0,
+      "extended": 609
+    },
+    "1:2:0:1": {
+      "contexts": 3920,
+      "nominal": 2313,
+      "one": 2219,
+      "two": 1811,
+      "terminal": 2219,
+      "overlap": 2219,
+      "extended": 2313
+    },
+    "1:2:0:2": {
+      "contexts": 3920,
+      "nominal": 2626,
+      "one": 2626,
+      "two": 2545,
+      "terminal": 2626,
+      "overlap": 2327,
+      "extended": 2626
+    },
+    "1:2:2:1": {
+      "contexts": 3920,
+      "nominal": 1726,
+      "one": 1216,
+      "two": 1064,
+      "terminal": 1216,
+      "overlap": 1216,
+      "extended": 1286
+    },
+    "1:2:2:2": {
+      "contexts": 3920,
+      "nominal": 2095,
+      "one": 1861,
+      "two": 1756,
+      "terminal": 1861,
+      "overlap": 1260,
+      "extended": 2039
+    },
+    "1:3:0:1": {
+      "contexts": 3920,
+      "nominal": 3282,
+      "one": 3233,
+      "two": 3101,
+      "terminal": 3233,
+      "overlap": 3233,
+      "extended": 3282
+    },
+    "1:3:0:2": {
+      "contexts": 3920,
+      "nominal": 3283,
+      "one": 3283,
+      "two": 3233,
+      "terminal": 3283,
+      "overlap": 3283,
+      "extended": 3283
+    },
+    "1:3:2:1": {
+      "contexts": 3920,
+      "nominal": 2877,
+      "one": 2630,
+      "two": 2204,
+      "terminal": 2630,
+      "overlap": 2630,
+      "extended": 2839
+    },
+    "1:3:2:2": {
+      "contexts": 3920,
+      "nominal": 2902,
+      "one": 2715,
+      "two": 2630,
+      "terminal": 2715,
+      "overlap": 2698,
+      "extended": 2854
+    }
+  },
+  "examples": {
+    "oneLoss": {
+      "seed": 0,
+      "rev": false,
+      "x": 4,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 2,
+      "shock": 2,
+      "arity": 1,
+      "old": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "new": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "demands": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "caps": [
+        [
+          5,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "floors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        {
+          "act": {
+            "kind": "move",
+            "a": 5,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          },
+          "failed": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "overlapLoss": {
+      "seed": 0,
+      "rev": false,
+      "x": 4,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 2,
+      "shock": 2,
+      "arity": 2,
+      "old": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "new": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "demands": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "caps": [
+        [
+          5,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "floors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "witnesses": [
+        {
+          "act": {
+            "kind": "hold",
+            "a": 4,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "hold",
+              "a": 4,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          },
+          "failed": null
+        },
+        {
+          "act": {
+            "kind": "hold",
+            "a": 4,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": null
+        },
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "hold",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          },
+          "failed": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          }
+        },
+        {
+          "act": {
+            "kind": "hold",
+            "a": 4,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": null
+        },
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "hold",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          },
+          "failed": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 1,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 1
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          }
+        },
+        null,
+        {
+          "act": {
+            "kind": "hold",
+            "a": 4,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "hold",
+              "a": 4,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 1,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "hold",
+                  "a": 1,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 1,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 1
+                  },
+                  "failed": null
+                },
+                "failed": null
+              },
+              "failed": {
+                "act": {
+                  "kind": "move",
+                  "a": 1,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 1,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 1
+                  },
+                  "failed": null
+                },
+                "failed": null
+              }
+            },
+            "failed": null
+          },
+          "failed": null
+        }
+      ]
+    },
+    "extensionGain": {
+      "seed": 0,
+      "rev": true,
+      "x": 3,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 3,
+      "shock": 2,
+      "arity": 1,
+      "old": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "new": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "demands": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "caps": [
+        [
+          8,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "floors": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "outcomes": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 5,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          },
+          "failed": null
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 5,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "hold",
+                  "a": 4,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 4,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 4
+                  },
+                  "failed": null
+                },
+                "failed": null
+              },
+              "failed": {
+                "act": {
+                  "kind": "move",
+                  "a": 4,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 4,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 4
+                  },
+                  "failed": null
+                },
+                "failed": null
+              }
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 3,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "move",
+                  "a": 7,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 7,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 7
+                  },
+                  "failed": null
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": {
+            "act": {
+              "kind": "hold",
+              "a": 3,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 3,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "move",
+                  "a": 7,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 7,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 7
+                  },
+                  "failed": null
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          }
+        }
+      ]
+    },
+    "twoLoss": {
+      "seed": 0,
+      "rev": true,
+      "x": 3,
+      "lock": 0,
+      "forbid": 0,
+      "slack": 3,
+      "shock": 2,
+      "arity": 2,
+      "old": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "new": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "demands": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coverage": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "caps": [
+        [
+          8,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "floors": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "outcomes": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "witnesses": [
+        {
+          "act": {
+            "kind": "hold",
+            "a": 3,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          },
+          "failed": null
+        },
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 4,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          }
+        },
+        null,
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 4,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          }
+        },
+        null,
+        {
+          "act": {
+            "kind": "move",
+            "a": 1,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 4,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "hold",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "switch",
+                  "a": 4,
+                  "phase": 1
+                },
+                "good": {
+                  "end": 4
+                },
+                "failed": null
+              },
+              "failed": null
+            },
+            "failed": null
+          }
+        },
+        {
+          "act": {
+            "kind": "hold",
+            "a": 3,
+            "phase": 0
+          },
+          "good": {
+            "act": {
+              "kind": "move",
+              "a": 1,
+              "phase": 0
+            },
+            "good": {
+              "act": {
+                "kind": "move",
+                "a": 4,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "hold",
+                  "a": 4,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 4,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 4
+                  },
+                  "failed": null
+                },
+                "failed": null
+              },
+              "failed": {
+                "act": {
+                  "kind": "move",
+                  "a": 4,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 4,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 4
+                  },
+                  "failed": null
+                },
+                "failed": null
+              }
+            },
+            "failed": {
+              "act": {
+                "kind": "hold",
+                "a": 3,
+                "phase": 0
+              },
+              "good": {
+                "act": {
+                  "kind": "move",
+                  "a": 7,
+                  "phase": 0
+                },
+                "good": {
+                  "act": {
+                    "kind": "switch",
+                    "a": 7,
+                    "phase": 1
+                  },
+                  "good": {
+                    "end": 7
+                  },
+                  "failed": null
+                },
+                "failed": null
+              },
+              "failed": null
+            }
+          },
+          "failed": null
+        }
+      ]
+    }
+  }
+}
