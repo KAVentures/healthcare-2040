@@ -570,3 +570,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Prepared hospital investment menus and shared resources
 
 [Research package](research/simulations/prepared-menu-resources/README.md) · [Exact method](research/simulations/prepared-menu-resources/METHOD.md) · [Executed results](research/simulations/prepared-menu-resources/RESULTS.md) · [Prospective protocol](research/simulations/prepared-menu-resources/PROTOCOL.md) · [Audience briefs](research/simulations/prepared-menu-resources/AUDIENCES.md). 13,824 matched fictional contexts and 41,472 policy evaluations distinguish count-only limits, shared setup costs and duplicated preparation; no actual clinical outcome, staffing or procurement recommendation.
+
+- [Concurrent prepared menus and ordinary-service protection](research/simulations/concurrent-prepared-menus/README.md): 4,608 matched fictional contexts and 13,824 exact policy optimizations comparing isolated resource accounting, simultaneous shared capacity and protected ordinary-care reserves. No actual clinical or staffing conclusions.
