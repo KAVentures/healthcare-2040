@@ -4,7 +4,7 @@
     "contexts": 22528,
     "optimizations": 135168,
     "replayEvents": 725288,
-    "ordering": 157696,
+    "ordering": 180224,
     "referenceCases": 32,
     "referenceCandidates": 62592,
     "singleGain": 0,
@@ -14,7 +14,8 @@
     "adaptiveBeatsRedundant": 12042,
     "idealGap": 13872,
     "maxAdaptiveGain": 18,
-    "maxCommonFaultLoss": 18
+    "maxCommonFaultLoss": 18,
+    "expandedBlindEqual": 22528
   },
   "strata": {
     "0:0:0:2:1": {
