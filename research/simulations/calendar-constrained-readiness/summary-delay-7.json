@@ -1,0 +1,221 @@
+{
+  "counts": {
+    "matched": 9216,
+    "calendarSettings": 589824,
+    "decisions": 2359296,
+    "aggregateDecisions": 589824,
+    "uniqueOptimizations": 218880,
+    "reusedOptimizations": 518400,
+    "auditedWitnesses": 589824,
+    "edges": 40108032,
+    "objectiveChecks": 4276224,
+    "strictPenalty": 196032,
+    "aggregateWitnessInvalid": 196032,
+    "tiedButInvalid": 0,
+    "information": 112,
+    "twoRetains": 589824,
+    "maxPenalty": 12052,
+    "partitionSteps": 6866188,
+    "cellScans": 2233620
+  },
+  "by": [
+    [
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      }
+    ],
+    [
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      }
+    ],
+    [
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 12288,
+        "invalid": 12288,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 4507
+      }
+    ],
+    [
+      {
+        "n": 36864,
+        "penalty": 21504,
+        "invalid": 21504,
+        "tiedInvalid": 0,
+        "info": 40,
+        "two": 36864,
+        "maxPenalty": 3887
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 10916
+      },
+      {
+        "n": 36864,
+        "penalty": 5568,
+        "invalid": 5568,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 3371
+      },
+      {
+        "n": 36864,
+        "penalty": 21504,
+        "invalid": 21504,
+        "tiedInvalid": 0,
+        "info": 72,
+        "two": 36864,
+        "maxPenalty": 3887
+      }
+    ]
+  ],
+  "examples": {
+    "max": {
+      "d": 7,
+      "budget": 9,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "prefix": false,
+      "m": 0,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 0,
+      "level": 0,
+      "layout": 1,
+      "aggregate": [
+        2204,
+        2204,
+        2204,
+        2204
+      ],
+      "calendar": [
+        14256,
+        14256,
+        14256,
+        14256
+      ],
+      "gap": 12052,
+      "aggregateWitness": {
+        "edges": 32,
+        "e": 28,
+        "u": 28,
+        "actions": [
+          28
+        ]
+      },
+      "calendarWitness": {
+        "edges": 32,
+        "e": 0,
+        "u": 0,
+        "actions": [
+          0
+        ]
+      }
+    }
+  }
+}

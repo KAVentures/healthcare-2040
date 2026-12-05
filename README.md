@@ -584,3 +584,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Role-constrained readiness and staged hospital investment](research/simulations/role-constrained-readiness/README.md): distinct early and later clinical/technical resource limits, pooled-capacity relaxation, and exact shared preparation optimization.
 
 - [Regional outage recourse and public coordination information](research/simulations/regional-outage-recourse/README.md): 49,152 matched fictional contexts across two mechanisms distinguish dominating combined outages, non-dominating faults, shared preparation, ambiguous signals and charged monitoring; includes negative results, exact finite reference checks and a prospective local protocol. No clinical deployment or staffing recommendation.
+
+- [Calendar-constrained readiness and staged hospital investment](research/simulations/calendar-constrained-readiness/README.md): exact task precedence and role calendars, aggregate-capacity false feasibility, and contingent portfolio sensitivity.

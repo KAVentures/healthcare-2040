@@ -84,3 +84,7 @@ For nonurgent investments, compare acting now, deferring without acquiring infor
 ## Protect nonfungible implementation capacity
 
 Check clinical and technical resource availability separately from financial budgets and from one another. Account for early commitments, shared preparation, actual branch activation and ordinary-care protection. A pooled resource optimum may not be executable by the required roles. See [the synthetic role-constrained study](../../research/simulations/role-constrained-readiness/README.md).
+
+## Verify implementation schedules, not just totals
+
+Check prerequisite order and qualified residual staff availability in actual time windows before claiming a staged portfolio is ready. Protect ordinary care and complete shared preparation before the observation; verify each potential later activation. Equal aggregate capacity may conceal an infeasible schedule. See [the synthetic calendar study](../../research/simulations/calendar-constrained-readiness/README.md).

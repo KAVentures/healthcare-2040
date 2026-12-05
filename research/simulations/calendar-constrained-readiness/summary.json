@@ -1,0 +1,261 @@
+{
+  "ref": {
+    "scheduleChecks": 4608,
+    "calendarFeasible": 1989,
+    "aggregateFeasible": 3504,
+    "falseAggregate": 1515,
+    "referenceChecks": 2304,
+    "referenceWork": 32883
+  },
+  "totals": {
+    "matched": 36864,
+    "calendarSettings": 2359296,
+    "decisions": 9437184,
+    "aggregateDecisions": 2359296,
+    "uniqueOptimizations": 875520,
+    "reusedOptimizations": 2073600,
+    "auditedWitnesses": 2359296,
+    "edges": 160432128,
+    "objectiveChecks": 17104896,
+    "strictPenalty": 769396,
+    "aggregateWitnessInvalid": 853516,
+    "tiedButInvalid": 84120,
+    "information": 428,
+    "twoRetains": 2359296,
+    "maxPenalty": 12052,
+    "partitionSteps": 25932592,
+    "cellScans": 7073068
+  },
+  "by": [
+    [
+      {
+        "n": 147456,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 132,
+        "two": 147456,
+        "maxPenalty": 0
+      },
+      {
+        "n": 147456,
+        "penalty": 135168,
+        "invalid": 135168,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 147456,
+        "penalty": 132,
+        "invalid": 13084,
+        "tiedInvalid": 12952,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 2155
+      },
+      {
+        "n": 147456,
+        "penalty": 132,
+        "invalid": 10476,
+        "tiedInvalid": 10344,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 2155
+      }
+    ],
+    [
+      {
+        "n": 147456,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 132,
+        "two": 147456,
+        "maxPenalty": 0
+      },
+      {
+        "n": 147456,
+        "penalty": 135168,
+        "invalid": 135168,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 147456,
+        "penalty": 132,
+        "invalid": 13084,
+        "tiedInvalid": 12952,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 2155
+      },
+      {
+        "n": 147456,
+        "penalty": 132,
+        "invalid": 10476,
+        "tiedInvalid": 10344,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 2155
+      }
+    ],
+    [
+      {
+        "n": 147456,
+        "penalty": 80,
+        "invalid": 1616,
+        "tiedInvalid": 1536,
+        "info": 52,
+        "two": 147456,
+        "maxPenalty": 639
+      },
+      {
+        "n": 147456,
+        "penalty": 135168,
+        "invalid": 135168,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 147456,
+        "penalty": 132,
+        "invalid": 13084,
+        "tiedInvalid": 12952,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 2155
+      },
+      {
+        "n": 147456,
+        "penalty": 45392,
+        "invalid": 53456,
+        "tiedInvalid": 8064,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 4507
+      }
+    ],
+    [
+      {
+        "n": 147456,
+        "penalty": 78720,
+        "invalid": 80256,
+        "tiedInvalid": 1536,
+        "info": 40,
+        "two": 147456,
+        "maxPenalty": 4513
+      },
+      {
+        "n": 147456,
+        "penalty": 135168,
+        "invalid": 135168,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 147456,
+        "penalty": 22464,
+        "invalid": 32448,
+        "tiedInvalid": 9984,
+        "info": 0,
+        "two": 147456,
+        "maxPenalty": 4507
+      },
+      {
+        "n": 147456,
+        "penalty": 81408,
+        "invalid": 84864,
+        "tiedInvalid": 3456,
+        "info": 72,
+        "two": 147456,
+        "maxPenalty": 4569
+      }
+    ]
+  ],
+  "byDelay": {
+    "1": {
+      "matched": 9216,
+      "calendarSettings": 589824,
+      "decisions": 2359296,
+      "aggregateDecisions": 589824,
+      "uniqueOptimizations": 218880,
+      "reusedOptimizations": 518400,
+      "auditedWitnesses": 589824,
+      "edges": 40108032,
+      "objectiveChecks": 4276224,
+      "strictPenalty": 180648,
+      "aggregateWitnessInvalid": 252384,
+      "tiedButInvalid": 71736,
+      "information": 48,
+      "twoRetains": 589824,
+      "maxPenalty": 12052,
+      "partitionSteps": 4962484,
+      "cellScans": 769556
+    },
+    "3": {
+      "matched": 9216,
+      "calendarSettings": 589824,
+      "decisions": 2359296,
+      "aggregateDecisions": 589824,
+      "uniqueOptimizations": 218880,
+      "reusedOptimizations": 518400,
+      "auditedWitnesses": 589824,
+      "edges": 40108032,
+      "objectiveChecks": 4276224,
+      "strictPenalty": 196876,
+      "aggregateWitnessInvalid": 209260,
+      "tiedButInvalid": 12384,
+      "information": 268,
+      "twoRetains": 589824,
+      "maxPenalty": 12052,
+      "partitionSteps": 7347608,
+      "cellScans": 1938576
+    },
+    "7": {
+      "matched": 9216,
+      "calendarSettings": 589824,
+      "decisions": 2359296,
+      "aggregateDecisions": 589824,
+      "uniqueOptimizations": 218880,
+      "reusedOptimizations": 518400,
+      "auditedWitnesses": 589824,
+      "edges": 40108032,
+      "objectiveChecks": 4276224,
+      "strictPenalty": 196032,
+      "aggregateWitnessInvalid": 196032,
+      "tiedButInvalid": 0,
+      "information": 112,
+      "twoRetains": 589824,
+      "maxPenalty": 12052,
+      "partitionSteps": 6866188,
+      "cellScans": 2233620
+    },
+    "14": {
+      "matched": 9216,
+      "calendarSettings": 589824,
+      "decisions": 2359296,
+      "aggregateDecisions": 589824,
+      "uniqueOptimizations": 218880,
+      "reusedOptimizations": 518400,
+      "auditedWitnesses": 589824,
+      "edges": 40108032,
+      "objectiveChecks": 4276224,
+      "strictPenalty": 195840,
+      "aggregateWitnessInvalid": 195840,
+      "tiedButInvalid": 0,
+      "information": 0,
+      "twoRetains": 589824,
+      "maxPenalty": 12052,
+      "partitionSteps": 6756312,
+      "cellScans": 2131316
+    }
+  }
+}

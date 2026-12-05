@@ -778,6 +778,10 @@ Include preparation and reservation costs across all contingent operating plans,
 
 Require role-specific implementation resource plans in addition to financial approval. Shared preparation, later activation, required credentials and protection of ordinary-care capacity must be independently verified; pooled workload cannot establish feasibility. See [the synthetic resource-constrained analysis](../../research/simulations/role-constrained-readiness/README.md), which does not establish clinical or economic effects.
 
+### Calendar readiness and ordered implementation tasks
+
+Require independently verified resource calendars and prerequisite schedules alongside financial and aggregate staffing approval. A funded portfolio may still be impossible to activate on time. Protect ordinary-care capacity and evaluate actual outcomes. See [the synthetic calendar-constrained analysis](../../research/simulations/calendar-constrained-readiness/README.md), which does not establish actual clinical or economic effects.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
