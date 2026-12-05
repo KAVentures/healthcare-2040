@@ -546,3 +546,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Integrated verified SQLite audit publication](research/evidence-pilots/deimplementation/verified-sqlite-publication/README.md): second-language mathematical verifier, real proof-body transactions, process exits, competing writers, malformed-proof rejection and version-specific WAL risk.
 
 - [Strict audit wire and idempotent receipts](research/evidence-pilots/deimplementation/strict-audit-wire-receipts/README.md): restricted canonical proof exchange, work-metered verification, ambiguous commit handling and rollback-anchor limitations.
+
+- [Transactional proof receipts and anchored recovery](research/evidence-pilots/deimplementation/transactional-proof-receipts/README.md): actual SQLite proof/receipt/history transactions, abrupt exits, idempotency, backup rollback and anchored fork rejection.

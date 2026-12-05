@@ -1,0 +1,16 @@
+{
+  "histories": 8,
+  "events": 40,
+  "prefix_checks": 48,
+  "backup_reads": 8,
+  "rollback_reads": 8,
+  "rollback_writes": 8,
+  "rollback_fences": 8,
+  "fork_reads": 8,
+  "fork_writes": 8,
+  "fork_fences": 8,
+  "receipt_replays": 20,
+  "integrity": 8,
+  "malformed_anchors": 12,
+  "mutations": 12
+}

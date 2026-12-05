@@ -1,0 +1,18 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "journal": "DELETE",
+  "designs": 4,
+  "proofs": 8,
+  "wire_rejections": 28,
+  "limit_checks": 16,
+  "crashes": 20,
+  "retries": 20,
+  "integrity": 20,
+  "conflicts": 4,
+  "stale": 4,
+  "history": 8,
+  "rollback": 8,
+  "tamper": 4,
+  "races": 4
+}
