@@ -132,6 +132,10 @@ The local dossier should contain: an original eligible roster; clinical scope an
 
 Economic reporting should state which costs and perspectives were included, why, and how the analysis can be reproduced. CHEERS-AI is relevant reporting context, not a validated economic model for this service.[^hc-e268] No clinical efficacy, safety threshold, reimbursement recommendation or independent appraisal is claimed.
 
+## 10. Prospective evaluation companion
+
+Use the [proposed prospective protocol](../../research/evidence-pilots/followup-delivery-economics/PROTOCOL.md) and [local measurement specification](../../research/evidence-pilots/followup-delivery-economics/MEASUREMENT.md) to define the clinical comparison, independent reference, missingness analysis, and resource/cash evidence before evaluation. No fictional planning parameter is a clinical or economic estimate; the protocol requires local design, review and authorization.
+
 ## References
 
 [^hc-e652]: Sullivan SD, Mauskopf JA, Augustovski F, et al. Budget impact analysis-principles of good practice: report of the ISPOR 2012 Budget Impact Analysis Good Practice II Task Force. Value Health. 2014;17(1):5–14. https://doi.org/10.1016/j.jval.2013.08.2291. [Canonical E652](../../evidence/SOURCES.md#e652). PubMed record and Abstract Results/Conclusions checked 2026-12-05; full report appraisal pending.
