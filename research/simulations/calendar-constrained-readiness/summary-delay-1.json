@@ -1,0 +1,221 @@
+{
+  "counts": {
+    "matched": 9216,
+    "calendarSettings": 589824,
+    "decisions": 2359296,
+    "aggregateDecisions": 589824,
+    "uniqueOptimizations": 218880,
+    "reusedOptimizations": 518400,
+    "auditedWitnesses": 589824,
+    "edges": 40108032,
+    "objectiveChecks": 4276224,
+    "strictPenalty": 180648,
+    "aggregateWitnessInvalid": 252384,
+    "tiedButInvalid": 71736,
+    "information": 48,
+    "twoRetains": 589824,
+    "maxPenalty": 12052,
+    "partitionSteps": 4962484,
+    "cellScans": 769556
+  },
+  "by": [
+    [
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 24,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 24,
+        "invalid": 10368,
+        "tiedInvalid": 10344,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 639
+      },
+      {
+        "n": 36864,
+        "penalty": 24,
+        "invalid": 8088,
+        "tiedInvalid": 8064,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 639
+      }
+    ],
+    [
+      {
+        "n": 36864,
+        "penalty": 0,
+        "invalid": 0,
+        "tiedInvalid": 0,
+        "info": 24,
+        "two": 36864,
+        "maxPenalty": 0
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 24,
+        "invalid": 10368,
+        "tiedInvalid": 10344,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 639
+      },
+      {
+        "n": 36864,
+        "penalty": 24,
+        "invalid": 8088,
+        "tiedInvalid": 8064,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 639
+      }
+    ],
+    [
+      {
+        "n": 36864,
+        "penalty": 24,
+        "invalid": 1560,
+        "tiedInvalid": 1536,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 639
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 24,
+        "invalid": 10368,
+        "tiedInvalid": 10344,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 639
+      },
+      {
+        "n": 36864,
+        "penalty": 8472,
+        "invalid": 16536,
+        "tiedInvalid": 8064,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 4507
+      }
+    ],
+    [
+      {
+        "n": 36864,
+        "penalty": 14208,
+        "invalid": 15744,
+        "tiedInvalid": 1536,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 4507
+      },
+      {
+        "n": 36864,
+        "penalty": 33792,
+        "invalid": 33792,
+        "tiedInvalid": 0,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 12052
+      },
+      {
+        "n": 36864,
+        "penalty": 5760,
+        "invalid": 15744,
+        "tiedInvalid": 9984,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 4507
+      },
+      {
+        "n": 36864,
+        "penalty": 16896,
+        "invalid": 20352,
+        "tiedInvalid": 3456,
+        "info": 0,
+        "two": 36864,
+        "maxPenalty": 4507
+      }
+    ]
+  ],
+  "examples": {
+    "max": {
+      "d": 1,
+      "budget": 9,
+      "tol": 0,
+      "t": 5,
+      "b": 3,
+      "prefix": false,
+      "m": 0,
+      "kind": "stock",
+      "threshold": 0,
+      "noise": "exact",
+      "fee": 0,
+      "level": 0,
+      "layout": 1,
+      "aggregate": [
+        2204,
+        2204,
+        2204,
+        2204
+      ],
+      "calendar": [
+        14256,
+        14256,
+        14256,
+        14256
+      ],
+      "gap": 12052,
+      "aggregateWitness": {
+        "edges": 32,
+        "e": 0,
+        "u": 28,
+        "actions": [
+          28
+        ]
+      },
+      "calendarWitness": {
+        "edges": 32,
+        "e": 0,
+        "u": 0,
+        "actions": [
+          0
+        ]
+      }
+    }
+  }
+}
