@@ -1,0 +1,599 @@
+{
+  "stats": {
+    "simulations": 31104,
+    "days": 870912,
+    "pathChecks": 11321856,
+    "candidates": 3798584,
+    "candidateEdges": 40607246,
+    "rejected": 816336,
+    "selectedEdges": 677632,
+    "optimizations": 8680,
+    "designs": 576,
+    "architectureRows": 8064,
+    "relationChecks": 16128,
+    "decoderChecks": 515,
+    "bruteChecks": 32,
+    "brutePolicies": 8398976,
+    "rawCompressionChecks": 40
+  },
+  "by": {
+    "blind": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "single-perfect": {
+      "betterPaid": 196,
+      "equalPaid": 380,
+      "worsePaid": 0,
+      "betterUnpaid": 136,
+      "equalUnpaid": 184,
+      "worseUnpaid": 256,
+      "maximumInformation": 4337,
+      "maximumNetLoss": 5427
+    },
+    "single-erasure": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "dual-one-erasure": {
+      "betterPaid": 196,
+      "equalPaid": 380,
+      "worsePaid": 0,
+      "betterUnpaid": 136,
+      "equalUnpaid": 184,
+      "worseUnpaid": 256,
+      "maximumInformation": 4337,
+      "maximumNetLoss": 5427
+    },
+    "dual-one-error": {
+      "betterPaid": 8,
+      "equalPaid": 568,
+      "worsePaid": 0,
+      "betterUnpaid": 8,
+      "equalUnpaid": 280,
+      "worseUnpaid": 288,
+      "maximumInformation": 334,
+      "maximumNetLoss": 5427
+    },
+    "dual-consensus": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "dual-selective-common": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "dual-universal-common": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "triple-one-error": {
+      "betterPaid": 196,
+      "equalPaid": 380,
+      "worsePaid": 0,
+      "betterUnpaid": 136,
+      "equalUnpaid": 184,
+      "worseUnpaid": 256,
+      "maximumInformation": 4337,
+      "maximumNetLoss": 5427
+    },
+    "triple-two-erasure": {
+      "betterPaid": 196,
+      "equalPaid": 380,
+      "worsePaid": 0,
+      "betterUnpaid": 136,
+      "equalUnpaid": 184,
+      "worseUnpaid": 256,
+      "maximumInformation": 4337,
+      "maximumNetLoss": 5427
+    },
+    "triple-two-error": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "triple-majority-two-error": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "triple-selective-common": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    },
+    "triple-universal-common": {
+      "betterPaid": 0,
+      "equalPaid": 576,
+      "worsePaid": 0,
+      "betterUnpaid": 0,
+      "equalUnpaid": 288,
+      "worseUnpaid": 288,
+      "maximumInformation": 0,
+      "maximumNetLoss": 5427
+    }
+  },
+  "examples": {
+    "blind": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16
+      ]
+    },
+    "single-perfect": {
+      "delay": 1,
+      "budget": 7,
+      "tol": 0,
+      "prefix": false,
+      "t": 5,
+      "b": 3,
+      "m": 0,
+      "unpaid": 4971,
+      "paid": 4971,
+      "regret": 634,
+      "information": 4337,
+      "key": [
+        634,
+        9338,
+        7,
+        2,
+        26,
+        26,
+        22,
+        26
+      ]
+    },
+    "single-erasure": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        2,
+        2,
+        16,
+        16
+      ]
+    },
+    "dual-one-erasure": {
+      "delay": 1,
+      "budget": 7,
+      "tol": 0,
+      "prefix": false,
+      "t": 5,
+      "b": 3,
+      "m": 0,
+      "unpaid": 4971,
+      "paid": 4971,
+      "regret": 634,
+      "information": 4337,
+      "key": [
+        634,
+        9338,
+        7,
+        2,
+        26,
+        26,
+        22,
+        26
+      ]
+    },
+    "dual-one-error": {
+      "delay": 1,
+      "budget": 5,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 2062,
+      "paid": 2062,
+      "regret": 1728,
+      "information": 334,
+      "key": [
+        1728,
+        6295,
+        5,
+        0,
+        18,
+        24,
+        18,
+        24,
+        10,
+        10,
+        10,
+        2,
+        10,
+        10
+      ]
+    },
+    "dual-consensus": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        2,
+        2,
+        16,
+        16
+      ]
+    },
+    "dual-selective-common": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        16,
+        16,
+        16,
+        2,
+        2,
+        16,
+        2,
+        16,
+        16,
+        16
+      ]
+    },
+    "dual-universal-common": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        16,
+        16,
+        16,
+        2,
+        2,
+        16,
+        2,
+        16,
+        16,
+        16
+      ]
+    },
+    "triple-one-error": {
+      "delay": 1,
+      "budget": 7,
+      "tol": 0,
+      "prefix": false,
+      "t": 5,
+      "b": 3,
+      "m": 0,
+      "unpaid": 4971,
+      "paid": 4971,
+      "regret": 634,
+      "information": 4337,
+      "key": [
+        634,
+        9338,
+        7,
+        2,
+        26,
+        26,
+        22,
+        26
+      ]
+    },
+    "triple-two-erasure": {
+      "delay": 1,
+      "budget": 7,
+      "tol": 0,
+      "prefix": false,
+      "t": 5,
+      "b": 3,
+      "m": 0,
+      "unpaid": 4971,
+      "paid": 4971,
+      "regret": 634,
+      "information": 4337,
+      "key": [
+        634,
+        9338,
+        7,
+        2,
+        26,
+        26,
+        22,
+        26
+      ]
+    },
+    "triple-two-error": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        2,
+        2,
+        16,
+        16,
+        2,
+        16,
+        16
+      ]
+    },
+    "triple-majority-two-error": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16
+      ]
+    },
+    "triple-selective-common": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        2,
+        2,
+        16,
+        16
+      ]
+    },
+    "triple-universal-common": {
+      "delay": 1,
+      "budget": 2,
+      "tol": 0,
+      "prefix": false,
+      "t": 1,
+      "b": 1,
+      "m": 0,
+      "unpaid": 1145,
+      "paid": 1145,
+      "regret": 1145,
+      "information": 0,
+      "key": [
+        1145,
+        9031,
+        2,
+        0,
+        16,
+        2,
+        2,
+        16,
+        16
+      ]
+    }
+  },
+  "pricing": {
+    "blind": {
+      "better": 0,
+      "equal": 104,
+      "worse": 88,
+      "notAffordable": 0
+    },
+    "single-perfect": {
+      "better": 0,
+      "equal": 192,
+      "worse": 0,
+      "notAffordable": 0
+    },
+    "single-erasure": {
+      "better": 0,
+      "equal": 104,
+      "worse": 88,
+      "notAffordable": 0
+    },
+    "dual-one-erasure": {
+      "better": 0,
+      "equal": 64,
+      "worse": 128,
+      "notAffordable": 0
+    },
+    "dual-one-error": {
+      "better": 0,
+      "equal": 48,
+      "worse": 144,
+      "notAffordable": 0
+    },
+    "dual-consensus": {
+      "better": 0,
+      "equal": 48,
+      "worse": 144,
+      "notAffordable": 0
+    },
+    "dual-selective-common": {
+      "better": 0,
+      "equal": 48,
+      "worse": 144,
+      "notAffordable": 0
+    },
+    "dual-universal-common": {
+      "better": 0,
+      "equal": 48,
+      "worse": 144,
+      "notAffordable": 0
+    },
+    "triple-one-error": {
+      "better": 0,
+      "equal": 32,
+      "worse": 160,
+      "notAffordable": 0
+    },
+    "triple-two-erasure": {
+      "better": 0,
+      "equal": 32,
+      "worse": 160,
+      "notAffordable": 0
+    },
+    "triple-two-error": {
+      "better": 0,
+      "equal": 32,
+      "worse": 160,
+      "notAffordable": 0
+    },
+    "triple-majority-two-error": {
+      "better": 0,
+      "equal": 32,
+      "worse": 160,
+      "notAffordable": 0
+    },
+    "triple-selective-common": {
+      "better": 0,
+      "equal": 32,
+      "worse": 160,
+      "notAffordable": 0
+    },
+    "triple-universal-common": {
+      "better": 0,
+      "equal": 32,
+      "worse": 160,
+      "notAffordable": 0
+    }
+  }
+}
