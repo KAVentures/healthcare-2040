@@ -4,11 +4,12 @@ function need(v,m){if(!v)throw Error(m)}
 
 function int(v,lo,hi){return Number.isSafeInteger(v)&&!Object.is(v,-0)&&v>=lo&&v<=hi}
 
-function ascii(v,max){return typeof v==="string"&&v.length>0&&v.length<=max&&/^[\x20-\x7e]+$/.test(v)}
+function ascii(v,max){return typeof v==="string"&&v.length>0&&v.length<=max&&!/[^\x20-\x7e]/.test(v)}
 
 function fields(v,keys){
  need(v!==null&&typeof v==="object"&&!Array.isArray(v),"object");
- need(Object.keys(v).sort().join("|")===keys.slice().sort().join("|"),"fields");
+ const actual=Object.keys(v).sort(),expected=keys.slice().sort();
+ need(actual.length===expected.length&&actual.every((k,i)=>k===expected[i]),"fields");
 }
 
 function encode(v,depth=0){

@@ -1,0 +1,17 @@
+{
+  "edges": {
+    "asciiChecks": 1033,
+    "fieldChecks": 19
+  },
+  "history": {
+    "histories": 768,
+    "anchoredPrefixes": 5376,
+    "eventsReplayed": 52992,
+    "rollbackRejected": 4608,
+    "claimedMutationRejected": 3060,
+    "receiptMutationRejected": 756,
+    "forkRejected": 768,
+    "limitRejected": 1536,
+    "duplicateRejected": 756
+  }
+}

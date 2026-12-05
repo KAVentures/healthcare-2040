@@ -11,6 +11,7 @@ The prior experiments bound proofs to insertion-order JSON and modeled retries a
 - [Clinical implementation and safety](IMPLEMENTATION.md)
 - [Validation protocol](VALIDATION.md)
 - [Executed results](RESULTS.md)
+- [Full-history replay and anchor experiments](HISTORY.md), [model](history.mjs) and [summary](history-summary.json)
 - [Reproduction](REPRODUCE.md)
 - [Executable model](model.mjs) and [summary](summary.json)
 
