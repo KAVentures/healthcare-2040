@@ -3211,3 +3211,8 @@ Primary INFORMS indexed publication record and RePEc bibliographic record consul
 Ross R, Pillitteri V, Graubart R, Bodeau D, McQuaid R. Developing Cyber-Resilient Systems: A Systems Security Engineering Approach. NIST SP 800-160 Vol. 2 Rev. 1. December 2021. https://doi.org/10.6028/NIST.SP.800-160v2r1 ; https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final
 
 Official final publication HTML bibliographic record and abstract consulted 2026-12-05 for general cyber-resiliency engineering context. No full-text appraisal, hospital trial, simulation parameter or clinical-effect claim.
+
+## E630
+Hanasusanto GA, Kuhn D, Wiesemann W. K-Adaptability in Two-Stage Robust Binary Programming. Operations Research. 2015;63(4):877–891. https://doi.org/10.1287/opre.2015.1392
+
+Publisher indexed abstract and bibliographic record consulted 2026-12-05 for finite preselected recourse alternatives. The project uses a discrete partial-observation label partition; no replication, clinical effect or full-text appraisal claimed.

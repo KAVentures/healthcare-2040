@@ -1,0 +1,1402 @@
+{
+  "ref": {
+    "matrices": 512,
+    "checks": 2048,
+    "policies": 141236,
+    "partitions": 20509
+  },
+  "totals": {
+    "matched": 36864,
+    "capEvaluations": 147456,
+    "directEdges": 10027008,
+    "monotonicityChecks": 110592,
+    "blindChecks": 46080,
+    "unrestrictedInformation": 124,
+    "twoRetains": 36864,
+    "threeRetains": 36864,
+    "twoImprovesOne": 124,
+    "threeImprovesTwo": 0,
+    "fiveImprovesThree": 0,
+    "infoRetainedTwo": 124,
+    "infoRetainedThree": 124,
+    "maxTwoPenalty": 0,
+    "maxThreePenalty": 0,
+    "candidateEvaluations": 1202688,
+    "partitionSteps": 5745284,
+    "distinctOne": 36864,
+    "distinctTwo": 36988,
+    "distinctThree": 36988,
+    "distinctFive": 36988,
+    "sourceRows": 31104
+  },
+  "byDelay": {
+    "1": {
+      "counts": {
+        "matched": 9216,
+        "capEvaluations": 36864,
+        "directEdges": 2506752,
+        "monotonicityChecks": 27648,
+        "blindChecks": 11520,
+        "unrestrictedInformation": 24,
+        "twoRetains": 9216,
+        "threeRetains": 9216,
+        "twoImprovesOne": 24,
+        "threeImprovesTwo": 0,
+        "fiveImprovesThree": 0,
+        "infoRetainedTwo": 24,
+        "infoRetainedThree": 24,
+        "maxTwoPenalty": 0,
+        "maxThreePenalty": 0,
+        "candidateEvaluations": 133328,
+        "partitionSteps": 1227072,
+        "distinctOne": 9216,
+        "distinctTwo": 9240,
+        "distinctThree": 9240,
+        "distinctFive": 9240,
+        "sourceRows": 7776
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "positive": 8,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "positive": 8,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "positive": 8,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        }
+      },
+      "examples": {
+        "bestInformation": {
+          "d": 1,
+          "budget": 5,
+          "tol": 0,
+          "t": 5,
+          "b": 1,
+          "prefix": false,
+          "m": 1,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            5377,
+            4738,
+            4738,
+            4738
+          ],
+          "early": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "menus": [
+            [
+              [
+                0,
+                18
+              ],
+              [
+                1,
+                18
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                18
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                18
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                18
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "maxTwoPenalty": {
+          "d": 1,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "menus": [
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "maxThreePenalty": {
+          "d": 1,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "menus": [
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "3": {
+      "counts": {
+        "matched": 9216,
+        "capEvaluations": 36864,
+        "directEdges": 2506752,
+        "monotonicityChecks": 27648,
+        "blindChecks": 11520,
+        "unrestrictedInformation": 100,
+        "twoRetains": 9216,
+        "threeRetains": 9216,
+        "twoImprovesOne": 100,
+        "threeImprovesTwo": 0,
+        "fiveImprovesThree": 0,
+        "infoRetainedTwo": 100,
+        "infoRetainedThree": 100,
+        "maxTwoPenalty": 0,
+        "maxThreePenalty": 0,
+        "candidateEvaluations": 332912,
+        "partitionSteps": 1631412,
+        "distinctOne": 9216,
+        "distinctTwo": 9316,
+        "distinctThree": 9316,
+        "distinctFive": 9316,
+        "sourceRows": 7776
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "positive": 8,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "positive": 8,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "positive": 68,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "positive": 16,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        }
+      },
+      "examples": {
+        "bestInformation": {
+          "d": 3,
+          "budget": 7,
+          "tol": 0,
+          "t": 5,
+          "b": 3,
+          "prefix": false,
+          "m": 0,
+          "kind": "imbalance",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            4971,
+            2816,
+            2816,
+            2816
+          ],
+          "early": [
+            26,
+            18,
+            18,
+            18
+          ],
+          "menus": [
+            [
+              [
+                0,
+                26
+              ],
+              [
+                1,
+                26
+              ]
+            ],
+            [
+              [
+                0,
+                22
+              ],
+              [
+                1,
+                26
+              ]
+            ],
+            [
+              [
+                0,
+                22
+              ],
+              [
+                1,
+                26
+              ]
+            ],
+            [
+              [
+                0,
+                22
+              ],
+              [
+                1,
+                26
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "maxTwoPenalty": {
+          "d": 3,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "maxThreePenalty": {
+          "d": 3,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "7": {
+      "counts": {
+        "matched": 9216,
+        "capEvaluations": 36864,
+        "directEdges": 2506752,
+        "monotonicityChecks": 27648,
+        "blindChecks": 11520,
+        "unrestrictedInformation": 0,
+        "twoRetains": 9216,
+        "threeRetains": 9216,
+        "twoImprovesOne": 0,
+        "threeImprovesTwo": 0,
+        "fiveImprovesThree": 0,
+        "infoRetainedTwo": 0,
+        "infoRetainedThree": 0,
+        "maxTwoPenalty": 0,
+        "maxThreePenalty": 0,
+        "candidateEvaluations": 382976,
+        "partitionSteps": 1453376,
+        "distinctOne": 9216,
+        "distinctTwo": 9216,
+        "distinctThree": 9216,
+        "distinctFive": 9216,
+        "sourceRows": 7776
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        }
+      },
+      "examples": {
+        "bestInformation": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "maxTwoPenalty": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "maxThreePenalty": {
+          "d": 7,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "14": {
+      "counts": {
+        "matched": 9216,
+        "capEvaluations": 36864,
+        "directEdges": 2506752,
+        "monotonicityChecks": 27648,
+        "blindChecks": 11520,
+        "unrestrictedInformation": 0,
+        "twoRetains": 9216,
+        "threeRetains": 9216,
+        "twoImprovesOne": 0,
+        "threeImprovesTwo": 0,
+        "fiveImprovesThree": 0,
+        "infoRetainedTwo": 0,
+        "infoRetainedThree": 0,
+        "maxTwoPenalty": 0,
+        "maxThreePenalty": 0,
+        "candidateEvaluations": 353472,
+        "partitionSteps": 1433424,
+        "distinctOne": 9216,
+        "distinctTwo": 9216,
+        "distinctThree": 9216,
+        "distinctFive": 9216,
+        "sourceRows": 7776
+      },
+      "by": {
+        "stock:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "stock:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "completion:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "imbalance:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:exact": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:flip": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:missing": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        },
+        "joint:blind": {
+          "n": 576,
+          "positive": 0,
+          "twoRetains": 576,
+          "threeRetains": 576,
+          "twoPenalty": 0,
+          "threePenalty": 0
+        }
+      },
+      "examples": {
+        "bestInformation": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "maxTwoPenalty": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "maxThreePenalty": {
+          "d": 14,
+          "budget": 3,
+          "tol": 0,
+          "t": 0,
+          "b": 1,
+          "prefix": false,
+          "m": 0,
+          "kind": "stock",
+          "threshold": 0,
+          "noise": "exact",
+          "regrets": [
+            1781,
+            1781,
+            1781,
+            1781
+          ],
+          "early": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "menus": [
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ]
+            ]
+          ],
+          "distinct": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}
