@@ -76,3 +76,7 @@ Compare full measurement-guided flexibility with a small number of preplanned op
 ## Charge for preparing unrealized alternatives
 
 Record shared and alternative-specific readiness costs before selecting a contingent portfolio. A per-realized-branch budget can omit costs already incurred for unselected options. Compare actual preparation and ordinary-care resource use, and independently evaluate clinical outcomes. See [the synthetic shared-readiness study](../../research/simulations/shared-readiness-budgets/README.md).
+
+## Conditional verification rather than mandatory measurement
+
+For nonurgent investments, compare acting now, deferring without acquiring information, and requesting a secondary observation with an explicit contingent fee and delay. Evaluate common-cause failures and confidently wrong familiar labels. Preserve each feasible path budget, ordinary-care protection, and authority to revise terminal decisions and acquisition choices separately. See [the synthetic adaptive verification laboratory](../../research/simulations/adaptive-verification/README.md) and [prospective protocol](../../research/simulations/adaptive-verification/PROTOCOL.md). Do not defer urgent safety remediation for the study.
