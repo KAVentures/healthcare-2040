@@ -135,6 +135,24 @@ The finite scenario study found cases where every supported scenario has a clair
 
 The [eighteen acceptance cases](../../research/simulations/temporal-migration/CONTRACT.md) and [prospective validation protocol](../../research/simulations/temporal-migration/PROTOCOL.md) specify research tasks. Local clinical authority, qualified resource owners and independent reviewers must establish the actual constraints; do not postpone necessary care for a migration experiment.
 
+## I. Validate partial effects and uncertain observations during migration
+
+An interrupted operation may leave the original state unchanged, apply a proper subset of intended effects, or have an unknown outcome. A controller that cannot observe the actual state must account for all still-compatible states, rather than choosing an action using hidden information. Observation-based game methods provide a mathematical antecedent for this distinction.[^hc-e648] The [partial-outcome migration study](../../research/simulations/partial-outcome-migration/README.md) uses finite synthetic games; it does not demonstrate that actual clinical or administrative effects can be reversed.
+
+| Assessment | Required local evidence | Decision consequence if not demonstrated |
+|---|---|---|
+| Effect decomposition | Individual receiving effects, order, partial outcomes, intermediate constraints | Do not assume failure is an unchanged state |
+| Receipt meaning | Distinct success, rejection, interruption and unknown outcomes, actual evidence | Retain unresolved state instead of claiming nonexecution |
+| Current-state precondition | Actual receiver enforcement, operation identity and mismatch handling | A stale client-side check is insufficient |
+| Compatible-state support | Independent evidence, timestamps, omitted outcomes and uncertainty | No unverified inference of a singleton actual state |
+| Verification | Time, qualified staff cost, reliability and availability | Do not assume immediate or perfect observation |
+| Recovery | Permissible actions across compatible states, actual capacity and clinical scope | Preserve accountable escalation and conventional care |
+| Clinical completion | Independently observed necessary completed care and unresolved needs | No benefit claim based solely on digital receipts |
+
+The matched synthetic study found cases where partial commitment invalidates a stutter-only plan, and where ambiguous outcomes prevent a feasible guarded policy. Verification restored some, but not all, of the latter cases. The absolute-target comparator is a strong convergence assumption; the guarded comparator assumes truthful rejection and no mutation on mismatch. The query comparator assumes exact information and consumes one modeled slot. None establishes actual receiving guarantees, clinical timing requirements or necessary staffing. Evaluate false success, stale information, external mutations and uncertain authority separately.
+
+Use the [20 proposed acceptance scenarios](../../research/simulations/partial-outcome-migration/CONTRACT.md) and [prospective validation protocol](../../research/simulations/partial-outcome-migration/PROTOCOL.md) as research aids. Maintain clinical responsibility, independent outcome ascertainment and necessary care throughout. Do not postpone necessary care for technical recovery.
+
 ## References
 
 [^hc-e633]: Callen JL, Westbrook JI, Georgiou A, Li J. Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review. J Gen Intern Med. 2012;27:1334–1348. https://doi.org/10.1007/s11606-011-1949-5. [Canonical E633](../../evidence/SOURCES.md#e633). Previously source-checked historical context.
@@ -148,5 +166,7 @@ The [eighteen acceptance cases](../../research/simulations/temporal-migration/CO
 [^hc-e646]: Iyengar GN. Robust Dynamic Programming. Mathematics of Operations Research. 2005;30(2):257–280. https://doi.org/10.1287/moor.1040.0129. [Canonical E646](../../evidence/SOURCES.md#e646). Publisher abstract and citation record checked 2026-12-05; no full-text appraisal.
 
 [^hc-e647]: Nilim A, El Ghaoui L. Robust Control of Markov Decision Processes with Uncertain Transition Matrices. Operations Research. 2005;53(5):780–798. https://doi.org/10.1287/opre.1050.0216. [Canonical E647](../../evidence/SOURCES.md#e647). Publisher-indexed record and author-hosted abstract checked 2026-12-05; no full-text appraisal.
+
+[^hc-e648]: Chatterjee K, Doyen L, Henzinger TA, Raskin JF. Algorithms for Omega-Regular Games with Imperfect Information. Logical Methods in Computer Science. 2007;3(3):4. https://doi.org/10.2168/LMCS-3(3:4)2007. [Canonical E648](../../evidence/SOURCES.md#e648). Official journal bibliographic record and abstract and Berkeley technical report abstract checked 2026-12-05; no full-text or independent appraisal.
 
 Source retrieval and appraisal limits remain as documented in the canonical register. No new independent appraisal or clinical-effect evidence is claimed.

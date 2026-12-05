@@ -116,3 +116,7 @@ Apply the [executable migration research](../../research/simulations/executable-
 ## Establish a feasible temporal policy and recovery margin
 
 Extend gate A12 with [temporal migration research](../../research/simulations/temporal-migration/README.md): document actual time-indexed qualified capacity, information availability, supported joint and repeated disruptions, peak overlap demand, interruption semantics and recovery windows. Individually feasible scenario paths do not demonstrate one nonanticipative policy. A nominal schedule or a successful technical activation is not evidence that necessary care remains protected. Preserve ordinary care, independent outcome ascertainment and accountable escalation.
+
+## Validate partial effects and uncertain receiving outcomes
+
+Use [partial-outcome migration research](../../research/simulations/partial-outcome-migration/README.md) to extend gate A12. An interruption may leave some effects applied; an expected-state guard may reject without identifying actual state. Establish actual receiving semantics, observation reliability, compatible states, recovery margin and independent clinical outcomes. Do not equate an electronic failure report with nonperformance or a successful retry with care completion.
