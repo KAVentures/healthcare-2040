@@ -642,6 +642,19 @@ Researchers studying implementation costs recommend considering the resources ne
 The project's [proposed financing and capacity framework](../../implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) shows how a health service could evaluate these questions using local evidence. It is not a forecast or medical advice. The objective remains better access, safe and appropriate care, understandable information and a healthcare workforce with time to do what matters.
 
 
+## Digital care should be an option, not an obstacle
+
+A good future healthcare service should make it easier for you to receive the care you need in a way that works for you. Some people prefer an app or portal; others need a phone call, an accessible format, language support or an in-person conversation. These routes should lead to accountable care, not separate systems that lose track of patients.
+
+Research has found differences in the use of digital health services across social groups in European public healthcare (C305). The studies differ and cannot tell us why any individual chooses a particular route or whether digital use leads to better health.[^hc-e653] A separate US study of selected hospitals (C306) found that relatively few supported their local area's most common language other than English or Spanish on the portal. This was a measure of available portal languages, not a measure of whether people received necessary care.[^hc-e654]
+
+When information is important, it should be explained understandably. A US health-literacy toolkit describes checking an explanation by inviting the person to explain the plan in their own words, then clarifying if needed.[^hc-e460] This is meant to check the quality of the explanation, not to test or blame the patient. People should have appropriate help with communication and should be able to ask questions.
+
+The goal is that you can understand your options, know who is responsible for a pending step, and obtain appropriate help when a digital route is not usable. A notification alone is not proof of understanding or completed care. AI could help make these services easier to use, but its actual contribution must be tested, including for people who do not use digital tools.
+
+The project's [equitable access proposal](../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) describes how services might organize and evaluate this approach. It is a proposal for better healthcare design, not medical advice or a statement of particular legal rights.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -845,3 +858,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
 
 [^hc-e632]: Gold HT, McDermott C, Hoomans T, Wagner TH. Cost data in implementation science: categories and approaches to costing. Implement Sci. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [Canonical E632](../../evidence/SOURCES.md#e632). PMC relevant passages checked 2026-12-05.
+
+[^hc-e653]: Monasterio G, Fernández-López MJ, Valero E, Martin U, Ayala-García A. Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies. J Med Internet Res. 2026;28:e81841. https://doi.org/10.2196/81841. [Canonical E653](../../evidence/SOURCES.md#e653). Publisher methods, results and discussion checked 2026-12-05; observational heterogeneity.
+
+[^hc-e654]: Language Barriers and Access to Hospital Patient Portals in the US. JAMA Netw Open. 2025;8(10):e2537864. https://doi.org/10.1001/jamanetworkopen.2025.37864. [Canonical E654](../../evidence/SOURCES.md#e654). Indexed publisher and PubMed results checked 2026-12-05; direct full text unavailable.
+
+[^hc-e460]: Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. [Canonical E460](../../evidence/SOURCES.md#e460). Official Overview and Action passages rechecked 2026-12-05.
