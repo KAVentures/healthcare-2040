@@ -3236,3 +3236,18 @@ Primary publisher HTML Methods (Study Selection), Results (19 eligible articles;
 National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955 ; https://www.nationalacademies.org/publications/12955
 
 Official publisher summary and suggested citation checked 2026-12-05; NCBI Bookshelf indexed result corroborates bibliographic identity but direct open returned a browser interstitial. Context: trial design to limit missing data and explicit assumptions in analysis. No full-report appraisal or operational retry protocol implied. Not a source of project parameters or clinical AI effect estimates. Independent critical appraisal pending.
+
+## E635
+Steitz BD, Turer RW, Lin CT, et al. Perspectives of Patients About Immediate Access to Test Results Through an Online Patient Portal. JAMA Network Open. 2023;6(3):e233572. https://doi.org/10.1001/jamanetworkopen.2023.3572 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10028486/
+
+Primary HTML abstract, Methods, Results, Table 1 and Limitations checked 2026-12-05. Survey of prior portal users at four US academic centers; response and selection limitations. Preference and self-reported worry, not clinical outcomes or causal estimates. Independent appraisal pending.
+
+## E636
+Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/
+
+Primary HTML abstract, Methods, Results, Discussion and Limitations checked 2026-12-05. Single-center interrupted time series; overall raw messaging comparison not statistically significant. No causal certainty, evidence of comprehension, AI intervention, or staff-time estimate. Independent appraisal pending.
+
+## E637
+Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/
+
+Primary HTML Methods, Results and Discussion checked 2026-12-05. Single-center cross-sectional survey with confirmed recent portal result review; selected respondents and ad hoc self-report. Study conducted September–November 2025. No randomized contrast or generative AI intervention; independent appraisal pending.

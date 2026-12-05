@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -4726,6 +4726,54 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Reference subset and uncertain links excluded; not all healthcare obligations or current AI performance; no clinical effect; independent appraisal pending."
+    },
+    {
+      "id": "C294",
+      "type": "observation",
+      "text": "In a survey of prior portal result users at four US academic medical centers, 7,520 of 7,859 respondents answering the preference question (95.7%) preferred immediate access even before practitioner review; 8,139 of 43,380 delivered surveys were returned (18.8%).",
+      "sources": [
+        "E635"
+      ],
+      "locator": "Abstract Results; Table 1; Methods; Limitations",
+      "setting": "Four US academic medical centers; adult portal users and care partners surveyed in May 2022",
+      "comparator": "Descriptive survey; no randomized comparator",
+      "outcome": "Stated result-release preference among respondents",
+      "design": "cross-sectional survey",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Prior portal use, modest response, English-speaking eligibility and selection limit representativeness; preference is not proof of clinical benefit or universal consent."
+    },
+    {
+      "id": "C295",
+      "type": "observation",
+      "text": "In a 2024 single-center quality improvement study of curated patient-friendly laboratory result displays, 87,038 of 497,651 reviewed results (17.5%) before and 57,585 of 332,251 (17.3%) after implementation were followed by a patient message within 24 hours of release (P=.22). The authors found no clinically meaningful overall change.",
+      "sources": [
+        "E636"
+      ],
+      "locator": "Abstract Results; Methods Outcome Measures; Discussion and Limitations",
+      "setting": "Vanderbilt University Medical Center adult outpatients, selected laboratory tests in 2024",
+      "comparator": "Before versus after curated education implementation; interrupted time-series analysis also performed",
+      "outcome": "Patient-initiated message within 24 hours of result availability",
+      "design": "observational quality improvement / interrupted time series",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Unmeasured confounding, single center, selected test types, message content not assessed; no measure of comprehension, clinical safety, workload minutes, or generative AI benefit."
+    },
+    {
+      "id": "C296",
+      "type": "observation",
+      "text": "In a single-center cross-sectional survey conducted September–November 2025, 3,881 of 13,898 eligible respondents with confirmed recent result review (28.0%) reported at least moderate worry or anxiety while awaiting results; the authors reported that most experienced decreased anxiety after viewing.",
+      "sources": [
+        "E637"
+      ],
+      "locator": "Methods; Results; Figure and Discussion",
+      "setting": "Vanderbilt outpatient experience survey, patients with verified result viewing",
+      "comparator": "Self-reported change after viewing, without randomized comparison",
+      "outcome": "Self-reported anxiety and preferences",
+      "design": "cross-sectional survey",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "19.6% questionnaire completion overall; inclusion required confirmed review; predominantly English-speaking respondents; recall and ad hoc measures; no causal claim or all-patient estimate."
     }
   ]
 }

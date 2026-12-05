@@ -121,6 +121,18 @@ Existing simpler digital services are important comparators. TASMINH4 reported l
 
 The institutional objective is to fund actual longitudinal services, with meaningful alternatives, accessible participation, explicit clinical scope, reliable response and follow-up. Compare existing evidence-supported programmes, ordinary access improvement and the strongest feasible AI-enabled configurations. The [first-year prevention programme](../../implementation/prevention/POLICY_PROGRAMME.md) proposes three candidate portfolios and a readiness-gated plan. The [cohort laboratory](../../research/simulations/longitudinal-prevention/README.md) shows with fictional assumptions how reach, retention, waning and competing events affect modeled disease-free time and expenditure. It is not a clinical forecast or evidence that preventive AI will pay for itself. An ambitious future requires investment in enduring benefit, not just faster generation of recommendations.
 
+### Make results accessible without transferring responsibility to the patient
+
+An accessible result and a completed clinical obligation are distinct services. In a 2022 survey of previous portal users at four US academic centers, 7,520 of 7,859 respondents who answered the preference question favored immediate access even before practitioner review (C294). Only 18.8% of delivered surveys were returned; the sample excludes people without prior portal result use. The finding supports investigating accessible services, not presuming universal preferences. A separate 2025 survey, published in 2026, found that 28.0% of selected respondents reported at least moderate worry while awaiting results; most reported lower anxiety after viewing (C296). Neither survey establishes the effect of release timing or clinical outcomes. [^hc-e635][^hc-e637]
+
+The financial case must not assume that educational interfaces remove the need for clinical conversation. A single-center interrupted time-series quality improvement study of curated explanations for selected tests reported an overall raw 24-hour messaging proportion of 17.5% before versus 17.3% after (P=.22); the investigators did not find a clinically meaningful overall change (C295). Messaging is not equivalent to clinician time, patient comprehension or harm. [^hc-e636]
+
+**Proposed commissioning model:** fund access, interpretation and appropriate follow-up as separate deliverables with a named clinical owner. Compare an adequately staffed conventional pathway with improved structured education and with a bounded AI explanation layer. Hold clinical follow-up responsibility and non-digital access constant across groups. Require an independent check of delayed or missed action, patient understanding, escalation demand, false reassurance and total workload across roles. Use patient representatives to define acceptable communication and distress endpoints. Publish the absolute differences and subgroup coverage, including people who never opened a portal.
+
+Do not count reduced patient messages as savings until time, quality and unmet need are measured. Fund interpreter support, alternative channels and the receiving team's capacity before assuming more information creates more care. Procurement should require source-linked, versioned explanations; an AI-generated explanation must not alter the underlying result or close the obligation. Local legal review must govern release and notification settings; the proposal is not a universal rule.
+
+See the [implementation and evidence review](../../research/evidence-reviews/2026-result-access-and-responsibility.md) for a decision protocol, comparator, costing and independent review questions.
+
 ## 4. The economics of cheap medical intelligence
 
 Lower cognitive work costs can change healthcare economics in several ways. A service may use the same workforce to provide more appropriate care, spend more time on complex patients, reduce unpaid work, improve continuity, or realize actual financial savings. These are different benefits. A budget cannot count one released hour as both additional patient capacity and a reduction in paid hours.
@@ -1259,3 +1271,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e609]: Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/ [Source record E609](../../evidence/SOURCES.md#e609).
 
 [^hc-e612]: Moreau L, Missier P (eds). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-dm-20130430/ [Source record E612](../../evidence/SOURCES.md#e612).
+
+[^hc-e635]: Steitz BD, Turer RW, Lin CT, et al. Perspectives of Patients About Immediate Access to Test Results Through an Online Patient Portal. JAMA Network Open. 2023;6(3):e233572. https://doi.org/10.1001/jamanetworkopen.2023.3572 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10028486/ [Source record E635](../../evidence/SOURCES.md#e635).
+
+[^hc-e636]: Steitz BD, Guide A, Rodriguez K, et al. Patient-Friendly Test Results and Patient-Initiated Messaging Among Adult Outpatients. JAMA Network Open. 2025;8(11):e2543879. https://doi.org/10.1001/jamanetworkopen.2025.43879 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12625389/ [Source record E636](../../evidence/SOURCES.md#e636).
+
+[^hc-e637]: Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/ [Source record E637](../../evidence/SOURCES.md#e637).
