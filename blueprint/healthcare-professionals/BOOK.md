@@ -688,6 +688,17 @@ Start each operational cycle by reconciling new and revised results with an inde
 The proposed [follow-up delivery playbook](../../implementation/portfolio/FOLLOWUP_DELIVERY_PLAYBOOK.md) includes role allocation, fictional exercises and evaluation measures. It is not a clinical guideline or authorization to change practice. Clinical indication, urgency and appropriate follow-up must be defined through existing local authority and professional assessment.
 
 
+## Turn released minutes into real opportunities for care
+
+A proposed AI assistant may reduce the time required to assemble a record, prepare a draft or identify unresolved tasks. The useful question is what happens to the time actually released. If it creates uninterrupted time with patients, allows more necessary follow-up, improves recovery between shifts or reduces overtime, these outcomes should be measured separately. Do not assume one of them simply because the software reports a faster task.
+
+For a new follow-up pathway, work with the responsible clinical and receiving teams to measure review, patient communication, interpretation, coordination, corrections and escalation. Record which work is genuinely removed and which moves to a different role. A service may identify more appropriate care needs than the receiving team can deliver immediately. Keep those needs visible rather than marking them complete or blaming staff for a capacity mismatch.
+
+Implementation-cost methodology distinguishes planning and implementation inputs, intervention delivery and downstream effects.[^hc-e632] This distinction matters to clinicians: funded staff time is a resource even when payroll does not change, and training or verification may compete with existing clinical work. It also matters that a different qualified role or service may be the bottleneck.
+
+The [practical financing and capacity dossier](../../implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) provides proposed measures for actual staff time, receiving availability, clinical outcomes and ordinary-care displacement. Its linked fictional arithmetic demonstrates both positive and negative outcomes under different assumptions, not a local staffing recommendation. Participate in local evaluation and challenge claims based on digital throughput alone. Necessary care remains governed by current clinical responsibility and approved escalation, not a modeled budget or allocation rule.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -941,3 +952,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed abstract rechecked 2026-12-05; historical tool evaluation and clinician survey.
 
 [^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
+
+[^hc-e632]: Gold HT, McDermott C, Hoomans T, Wagner TH. Cost data in implementation science: categories and approaches to costing. Implement Sci. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [Canonical E632](../../evidence/SOURCES.md#e632). PMC relevant passages checked 2026-12-05.

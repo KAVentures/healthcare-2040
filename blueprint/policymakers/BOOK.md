@@ -829,6 +829,19 @@ Fund the work needed after detection: clinicians who can assess findings, coordi
 The proposed [closed-loop follow-up delivery playbook](../../implementation/portfolio/FOLLOWUP_DELIVERY_PLAYBOOK.md) provides the operating routine, role allocation, ten fault scenarios, comparative design and measurement dictionary. It is an implementation proposal requiring local validation and qualified independent review. The [verification-source study](../../research/simulations/unreliable-receipts/README.md) provides a bounded mathematical illustration of why repeated evidence from one source may not resolve a persistent error. Neither establishes a clinical effect.
 
 
+## Finance the completed pathway, not just the AI component
+
+A central economic proposition of Healthcare 2040 is that increasingly capable AI could release scarce professional time. The question for a health system is whether that time can become additional appropriate care, improved working conditions, or lower actual expenditure. These are different outcomes. A procurement case must state which it seeks and measure the result rather than infer one from another.
+
+Budget-impact methodology asks decision makers to account for the local eligible population, expected uptake, current and prospective treatment mix, costs and alternative scenarios.[^hc-e652] Implementation-cost methodology also distinguishes implementation, service delivery and downstream consequences, with explicit perspectives and horizons.[^hc-e632] For a proposed follow-up service, maintain both a cash ledger and a resource ledger. A reduction in salaried review minutes may release capacity without reducing immediate payroll. Conversely, an additional follow-up appointment may be worthwhile even if it increases expenditure. Do not equate affordability with cost-effectiveness or cost reduction with improved care.
+
+Require separate capacity evidence for each relevant qualified role and receiving service. Protect ordinary work and estimate the resources consumed by the new service, including verification, corrections, accessible outreach, support, training and exit. A saved minute in one role or location is not automatically an available appointment in another. Make the actual operating budget and the receiving pathway part of the same investment decision.
+
+The [synthetic follow-up capacity study](../../research/simulations/followup-capacity-financing/README.md) provides a counterexample to assuming that released time always buys more care. Under its invented constraints, a fixed AI fee can consume cash needed to complete otherwise feasible follow-up, even when review takes fewer minutes. Under other invented constraints, releasing a binding review bottleneck permits more completed actions. Neither result predicts the performance of a real AI service. A proposed [financing and capacity dossier](../../implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) provides a practical way to replace invented inputs with local evidence.
+
+Commission comparative measurement of optimized conventional practice and the same practice plus AI, rather than relying on vendor-generated savings. Report the independently observed clinical outcome difference, uncertainty, costs by perspective, resource use, actual redeployment, patient experience and ordinary-care displacement. The CHEERS-AI reporting guidance can help make economic evaluations transparent; it does not demonstrate that an intervention is cost-effective.[^hc-e268]
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1312,3 +1325,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed abstract rechecked 2026-12-05; historical tool evaluation and clinician survey.
 
 [^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
+
+[^hc-e652]: Sullivan SD, Mauskopf JA, Augustovski F, et al. Budget impact analysis-principles of good practice: report of the ISPOR 2012 Budget Impact Analysis Good Practice II Task Force. Value Health. 2014;17(1):5–14. https://doi.org/10.1016/j.jval.2013.08.2291. [Canonical E652](../../evidence/SOURCES.md#e652). PubMed record and Abstract checked 2026-12-05; methodological context.
+
+[^hc-e632]: Gold HT, McDermott C, Hoomans T, Wagner TH. Cost data in implementation science: categories and approaches to costing. Implement Sci. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [Canonical E632](../../evidence/SOURCES.md#e632). PMC relevant passages checked 2026-12-05.
+
+[^hc-e268]: Consolidated Health Economic Evaluation Reporting Standards for Interventions That Use Artificial Intelligence (CHEERS-AI). Value Health. 2024. https://doi.org/10.1016/j.jval.2024.05.006. [Canonical E268](../../evidence/SOURCES.md#e268). Reporting guidance only.

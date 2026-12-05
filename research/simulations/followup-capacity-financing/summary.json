@@ -1,0 +1,775 @@
+{
+  "note": "Synthetic planning arithmetic; all inputs invented; equal opportunity support across arms; not clinical effectiveness or an economic estimate.",
+  "summary": {
+    "contexts": 8748,
+    "armPlans": 17496,
+    "feasible": 17496,
+    "capacityChecks": 17496,
+    "costChecks": 17496,
+    "aiMoreCompleted": 3339,
+    "aiLessCompleted": 846,
+    "aiLowerResourceCost": 6267,
+    "aiHigherCash": 6777,
+    "aiLessCompletedDespiteLowerReview": 846,
+    "nominalOverstatesAI": 8688,
+    "equalOutputLowerResource": 4563,
+    "equalOutputHigherCash": 2808,
+    "referenceChecks": 24
+  },
+  "examples": {
+    "aiMoreCompleted": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13000,
+        4100,
+        320
+      ],
+      "budget": 3500,
+      "aiFee": 0,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          0,
+          2900,
+          80
+        ],
+        "a": 0,
+        "b": 0,
+        "use": [
+          0,
+          0,
+          0
+        ],
+        "cash": 0,
+        "resource": 17080,
+        "visits": 1
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4000,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          600,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 17140,
+        "visits": 41
+      }
+    },
+    "aiHigherCash": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13000,
+        4100,
+        320
+      ],
+      "budget": 3500,
+      "aiFee": 0,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          0,
+          2900,
+          80
+        ],
+        "a": 0,
+        "b": 0,
+        "use": [
+          0,
+          0,
+          0
+        ],
+        "cash": 0,
+        "resource": 17080,
+        "visits": 1
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4000,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          600,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 17140,
+        "visits": 41
+      }
+    },
+    "nominalOverstatesAI": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13000,
+        4100,
+        320
+      ],
+      "budget": 3500,
+      "aiFee": 0,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          0,
+          2900,
+          80
+        ],
+        "a": 0,
+        "b": 0,
+        "use": [
+          0,
+          0,
+          0
+        ],
+        "cash": 0,
+        "resource": 17080,
+        "visits": 1
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4000,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          600,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 17140,
+        "visits": 41
+      }
+    },
+    "equalOutputLowerResource": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13800,
+        4100,
+        320
+      ],
+      "budget": 3500,
+      "aiFee": 0,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          800,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          560,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 21100,
+        "visits": 41
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4800,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          600,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 17140,
+        "visits": 41
+      }
+    },
+    "aiLowerResourceCost": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13800,
+        4100,
+        320
+      ],
+      "budget": 3500,
+      "aiFee": 0,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          800,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          560,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 21100,
+        "visits": 41
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4800,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          600,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 17140,
+        "visits": 41
+      }
+    },
+    "equalOutputHigherCash": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13800,
+        4100,
+        320
+      ],
+      "budget": 3500,
+      "aiFee": 900,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          800,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          560,
+          900,
+          80
+        ],
+        "cash": 1600,
+        "resource": 21100,
+        "visits": 41
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4800,
+          2900,
+          80
+        ],
+        "a": 60,
+        "b": 20,
+        "use": [
+          600,
+          900,
+          80
+        ],
+        "cash": 2500,
+        "resource": 18040,
+        "visits": 41
+      }
+    },
+    "aiLessCompleted": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13800,
+        4100,
+        380
+      ],
+      "budget": 3500,
+      "aiFee": 1800,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          800,
+          2900,
+          140
+        ],
+        "a": 80,
+        "b": 20,
+        "use": [
+          680,
+          1100,
+          100
+        ],
+        "cash": 2000,
+        "resource": 22060,
+        "visits": 45
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4800,
+          2900,
+          140
+        ],
+        "a": 65,
+        "b": 20,
+        "use": [
+          630,
+          950,
+          85
+        ],
+        "cash": 3500,
+        "resource": 19180,
+        "visits": 42
+      }
+    },
+    "aiLessCompletedDespiteLowerReview": {
+      "u": [
+        20,
+        20
+      ],
+      "load": [
+        60,
+        60
+      ],
+      "cap": [
+        13800,
+        4100,
+        380
+      ],
+      "budget": 3500,
+      "aiFee": 1800,
+      "a": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          13000,
+          1200,
+          240
+        ],
+        "available": [
+          800,
+          2900,
+          140
+        ],
+        "a": 80,
+        "b": 20,
+        "use": [
+          680,
+          1100,
+          100
+        ],
+        "cash": 2000,
+        "resource": 22060,
+        "visits": 45
+      },
+      "b": {
+        "possible": true,
+        "intended": [
+          160,
+          40
+        ],
+        "candidates": [
+          96,
+          24
+        ],
+        "baseline": [
+          9000,
+          1200,
+          240
+        ],
+        "available": [
+          4800,
+          2900,
+          140
+        ],
+        "a": 65,
+        "b": 20,
+        "use": [
+          630,
+          950,
+          85
+        ],
+        "cash": 3500,
+        "resource": 19180,
+        "visits": 42
+      }
+    }
+  },
+  "strata": {
+    "13000:0": {
+      "contexts": 729,
+      "aiMore": 729,
+      "aiLess": 0,
+      "equal": 0,
+      "conventionalCompletions": 0,
+      "aiCompletions": 93570,
+      "deltaCash": 1871400,
+      "deltaResource": 1805040
+    },
+    "13000:900": {
+      "contexts": 729,
+      "aiMore": 729,
+      "aiLess": 0,
+      "equal": 0,
+      "conventionalCompletions": 0,
+      "aiCompletions": 90120,
+      "deltaCash": 2458500,
+      "deltaResource": 2290920
+    },
+    "13000:1800": {
+      "contexts": 729,
+      "aiMore": 729,
+      "aiLess": 0,
+      "equal": 0,
+      "conventionalCompletions": 0,
+      "aiCompletions": 82740,
+      "deltaCash": 2967000,
+      "deltaResource": 2576280
+    },
+    "13800:0": {
+      "contexts": 729,
+      "aiMore": 432,
+      "aiLess": 0,
+      "equal": 297,
+      "conventionalCompletions": 74520,
+      "aiCompletions": 93570,
+      "deltaCash": 381000,
+      "deltaResource": -1922580
+    },
+    "13800:900": {
+      "contexts": 729,
+      "aiMore": 432,
+      "aiLess": 0,
+      "equal": 297,
+      "conventionalCompletions": 74520,
+      "aiCompletions": 90120,
+      "deltaCash": 968100,
+      "deltaResource": -1436700
+    },
+    "13800:1800": {
+      "contexts": 729,
+      "aiMore": 288,
+      "aiLess": 162,
+      "equal": 279,
+      "conventionalCompletions": 74520,
+      "aiCompletions": 82740,
+      "deltaCash": 1476600,
+      "deltaResource": -1151340
+    },
+    "15000:0": {
+      "contexts": 729,
+      "aiMore": 0,
+      "aiLess": 0,
+      "equal": 729,
+      "conventionalCompletions": 93570,
+      "aiCompletions": 93570,
+      "deltaCash": 0,
+      "deltaResource": -2874240
+    },
+    "15000:900": {
+      "contexts": 729,
+      "aiMore": 0,
+      "aiLess": 138,
+      "equal": 591,
+      "conventionalCompletions": 93570,
+      "aiCompletions": 90120,
+      "deltaCash": 587100,
+      "deltaResource": -2388360
+    },
+    "15000:1800": {
+      "contexts": 729,
+      "aiMore": 0,
+      "aiLess": 204,
+      "equal": 525,
+      "conventionalCompletions": 93570,
+      "aiCompletions": 82740,
+      "deltaCash": 1095600,
+      "deltaResource": -2103000
+    },
+    "17000:0": {
+      "contexts": 729,
+      "aiMore": 0,
+      "aiLess": 0,
+      "equal": 729,
+      "conventionalCompletions": 93570,
+      "aiCompletions": 93570,
+      "deltaCash": 0,
+      "deltaResource": -2874240
+    },
+    "17000:900": {
+      "contexts": 729,
+      "aiMore": 0,
+      "aiLess": 138,
+      "equal": 591,
+      "conventionalCompletions": 93570,
+      "aiCompletions": 90120,
+      "deltaCash": 587100,
+      "deltaResource": -2388360
+    },
+    "17000:1800": {
+      "contexts": 729,
+      "aiMore": 0,
+      "aiLess": 204,
+      "equal": 525,
+      "conventionalCompletions": 93570,
+      "aiCompletions": 82740,
+      "deltaCash": 1095600,
+      "deltaResource": -2103000
+    }
+  }
+}

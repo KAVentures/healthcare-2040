@@ -631,6 +631,17 @@ When evaluating new AI services, ask whether people actually received appropriat
 The [proposed service playbook](../../implementation/portfolio/FOLLOWUP_DELIVERY_PLAYBOOK.md) explains how teams might organize and evaluate this approach. It remains a research proposal, not medical advice about any individual's test results.
 
 
+## Better technology should make room for better care
+
+Imagine that a healthcare team spends less time searching records because an AI assistant helps organize them. The benefit might be more time to listen, more time for follow-up, or a less stressful working day. But saved computer time does not automatically create an available appointment with another specialist. The healthcare service needs a plan for what happens next.
+
+When services invest in technology, they should look at what patients actually receive, how staff work changes, and whether other patients can still obtain appropriate care. Spending less money is not the only worthwhile outcome; additional necessary care can be a good use of resources. Equally, a new product should not be judged successful just because it reduces recorded activity.
+
+Researchers studying implementation costs recommend considering the resources needed to introduce an intervention, deliver it and address later consequences.[^hc-e632] This is a useful principle for healthcare modernization. It does not tell us how much any particular AI tool will save.
+
+The project's [proposed financing and capacity framework](../../implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) shows how a health service could evaluate these questions using local evidence. It is not a forecast or medical advice. The objective remains better access, safe and appropriate care, understandable information and a healthcare workforce with time to do what matters.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -832,3 +843,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e650]: Dalal AK, Pesterev BM, Eibensteiner K, Newmark LP, Samal L, Rothschild JM. Linking acknowledgement to action: closing the loop on non-urgent, clinically significant test results in the electronic health record. J Am Med Inform Assoc. 2015;22(4):905–908. https://doi.org/10.1093/jamia/ocv007. [Canonical E650](../../evidence/SOURCES.md#e650). PubMed abstract rechecked 2026-12-05; historical tool evaluation and clinician survey.
 
 [^hc-e651]: Centers for Disease Control and Prevention. Core Elements of Hospital Diagnostic Excellence (DxEx). https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/. [Canonical E651](../../evidence/SOURCES.md#e651). Actions B, Priority examples rechecked 2026-12-05; US guidance, not local law or efficacy evidence.
+
+[^hc-e632]: Gold HT, McDermott C, Hoomans T, Wagner TH. Cost data in implementation science: categories and approaches to costing. Implement Sci. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [Canonical E632](../../evidence/SOURCES.md#e632). PMC relevant passages checked 2026-12-05.
