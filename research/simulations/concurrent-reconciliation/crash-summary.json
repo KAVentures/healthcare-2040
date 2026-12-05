@@ -1,0 +1,5185 @@
+{
+  "status": "finite crash-window model of an abstract digital effect",
+  "totals": {
+    "systems": 180,
+    "states": 2858,
+    "edges": 2898,
+    "assertions": 8968,
+    "referenceSystems": 80,
+    "referenceTraceVisits": 1020
+  },
+  "full": [
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 46,
+      "edges": 57,
+      "assertions": 138,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 13,
+        "unconfirmed": 20,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 11,
+        "closed": 7,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 4
+      },
+      "witnesses": {
+        "reservedWithoutEffect": {
+          "path": [
+            "send",
+            "persist reservation"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 2,
+            "marker": 1,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "unconfirmed": {
+          "path": [
+            "send",
+            "persist reservation",
+            "perform reserved effect"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 3,
+            "marker": 1,
+            "effects": 1,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "falseClose": {
+          "path": [
+            "send",
+            "persist reservation",
+            "crash before reply",
+            "send",
+            "return existing reservation",
+            "receive response"
+          ],
+          "state": {
+            "attempts": 2,
+            "phase": 0,
+            "marker": 1,
+            "effects": 0,
+            "reply": 0,
+            "closed": 1,
+            "escalated": 0,
+            "crashes": 1
+          }
+        },
+        "escalatedWithoutEffect": {
+          "path": [
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "escalate unresolved"
+          ],
+          "state": {
+            "attempts": 3,
+            "phase": 0,
+            "marker": 0,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 1,
+            "crashes": 0
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 44,
+      "edges": 57,
+      "assertions": 129,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 12,
+        "unconfirmed": 21,
+        "escalatedWithoutEffect": 3
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 3,
+        "unresolved": 6,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 3
+      },
+      "witnesses": {
+        "reservedWithoutEffect": {
+          "path": [
+            "send",
+            "persist reservation"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 2,
+            "marker": 1,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "unconfirmed": {
+          "path": [
+            "send",
+            "persist reservation",
+            "perform reserved effect"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 3,
+            "marker": 1,
+            "effects": 1,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "escalatedWithoutEffect": {
+          "path": [
+            "send",
+            "persist reservation",
+            "crash before reply",
+            "send",
+            "return existing reservation",
+            "receive response"
+          ],
+          "state": {
+            "attempts": 2,
+            "phase": 0,
+            "marker": 1,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 1,
+            "crashes": 1
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 48,
+      "edges": 56,
+      "assertions": 146,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 34,
+        "duplicate": 19,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 12,
+        "closed": 6,
+        "unresolved": 6,
+        "effectWithoutClosure": 5,
+        "zeroEffect": 1
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "path": [
+            "send",
+            "perform external effect"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 3,
+            "marker": 0,
+            "effects": 1,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "duplicate": {
+          "path": [
+            "send",
+            "perform external effect",
+            "crash before reply",
+            "send",
+            "perform external effect"
+          ],
+          "state": {
+            "attempts": 2,
+            "phase": 3,
+            "marker": 0,
+            "effects": 2,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 1
+          }
+        },
+        "escalatedWithoutEffect": {
+          "path": [
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "escalate unresolved"
+          ],
+          "state": {
+            "attempts": 3,
+            "phase": 0,
+            "marker": 0,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 1,
+            "crashes": 0
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 20,
+      "edges": 23,
+      "assertions": 68,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "path": [
+            "send",
+            "commit effect and receipt atomically"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 0,
+            "marker": 2,
+            "effects": 1,
+            "reply": 1,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "escalatedWithoutEffect": {
+          "path": [
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "escalate unresolved"
+          ],
+          "state": {
+            "attempts": 3,
+            "phase": 0,
+            "marker": 0,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 1,
+            "crashes": 0
+          }
+        }
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 37,
+      "edges": 44,
+      "assertions": 114,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 24,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 5,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "witnesses": {
+        "unconfirmed": {
+          "path": [
+            "send",
+            "perform external effect"
+          ],
+          "state": {
+            "attempts": 1,
+            "phase": 3,
+            "marker": 0,
+            "effects": 1,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 0,
+            "crashes": 0
+          }
+        },
+        "escalatedWithoutEffect": {
+          "path": [
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "send",
+            "drop request",
+            "escalate unresolved"
+          ],
+          "state": {
+            "attempts": 3,
+            "phase": 0,
+            "marker": 0,
+            "effects": 0,
+            "reply": 0,
+            "closed": 0,
+            "escalated": 1,
+            "crashes": 0
+          }
+        }
+      },
+      "reference": null
+    }
+  ],
+  "systems": [
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 22,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 28,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 8,
+        "states": 8
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 30,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "escalatedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 8,
+        "states": 8
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 36,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "escalatedWithoutEffect": 1,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 35,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 41,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 38,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 1,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 14,
+        "states": 14
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 34,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 40,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 37,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 43,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 1,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 22,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 40,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 7
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 46,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 2,
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 14,
+        "states": 14
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 18,
+      "edges": 19,
+      "assertions": 60,
+      "maxDepth": 8,
+      "counts": {
+        "reservedWithoutEffect": 2,
+        "unconfirmed": 8,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 24,
+        "states": 18
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 45,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 5,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 3,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 14,
+        "states": 14
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 24,
+      "edges": 23,
+      "assertions": 79,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 7,
+        "unconfirmed": 12,
+        "falseClose": 1,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 4,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 24,
+        "states": 24
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 26,
+      "edges": 27,
+      "assertions": 79,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 8,
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 2,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 4,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 3
+      },
+      "reference": {
+        "visits": 30,
+        "states": 26
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 30,
+      "edges": 35,
+      "assertions": 95,
+      "maxDepth": 8,
+      "counts": {
+        "reservedWithoutEffect": 8,
+        "unconfirmed": 13,
+        "escalatedWithoutEffect": 2,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 4,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 3
+      },
+      "reference": {
+        "visits": 44,
+        "states": 30
+      }
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 5,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 3,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 24,
+      "edges": 23,
+      "assertions": 78,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 7,
+        "unconfirmed": 12,
+        "falseClose": 1,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 4,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 26,
+      "edges": 27,
+      "assertions": 78,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 8,
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 2,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 4,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 30,
+      "edges": 35,
+      "assertions": 94,
+      "maxDepth": 8,
+      "counts": {
+        "reservedWithoutEffect": 8,
+        "unconfirmed": 13,
+        "escalatedWithoutEffect": 2,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 4,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 21,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 16,
+      "edges": 15,
+      "assertions": 51,
+      "maxDepth": 12,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 10
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 20,
+      "edges": 19,
+      "assertions": 61,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 26,
+      "edges": 29,
+      "assertions": 83,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 5,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 3,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 36,
+      "edges": 35,
+      "assertions": 109,
+      "maxDepth": 12,
+      "counts": {
+        "reservedWithoutEffect": 11,
+        "unconfirmed": 18,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 10,
+        "closed": 7,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 40,
+      "edges": 43,
+      "assertions": 112,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 13,
+        "unconfirmed": 14,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 10,
+        "closed": 7,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 46,
+      "edges": 57,
+      "assertions": 138,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 13,
+        "unconfirmed": 20,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 11,
+        "closed": 7,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 5,
+        "falseClose": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 3,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 36,
+      "edges": 35,
+      "assertions": 109,
+      "maxDepth": 12,
+      "counts": {
+        "reservedWithoutEffect": 11,
+        "unconfirmed": 18,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 10,
+        "closed": 7,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 40,
+      "edges": 43,
+      "assertions": 112,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 13,
+        "unconfirmed": 14,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 10,
+        "closed": 7,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteSuccess",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 46,
+      "edges": 57,
+      "assertions": 138,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 13,
+        "unconfirmed": 20,
+        "falseClose": 2,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 11,
+        "closed": 7,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 4
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 23,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 29,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 8,
+        "states": 8
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 31,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "escalatedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 8,
+        "states": 8
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 37,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "escalatedWithoutEffect": 1,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 36,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 42,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 39,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 45,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 1,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 14,
+        "states": 14
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 35,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 41,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 38,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 6,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "escalatedWithoutEffect": 2,
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 1,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 23,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 41,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 7
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 47,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 2,
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 14,
+        "states": 14
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 18,
+      "edges": 19,
+      "assertions": 61,
+      "maxDepth": 8,
+      "counts": {
+        "reservedWithoutEffect": 2,
+        "unconfirmed": 8,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 24,
+        "states": 18
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 46,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 14,
+        "states": 14
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 22,
+      "edges": 23,
+      "assertions": 70,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 6,
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 2,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 24,
+        "states": 22
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 24,
+      "edges": 27,
+      "assertions": 71,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 7,
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 2,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 30,
+        "states": 24
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 28,
+      "edges": 35,
+      "assertions": 87,
+      "maxDepth": 8,
+      "counts": {
+        "reservedWithoutEffect": 7,
+        "unconfirmed": 13,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 6,
+        "closed": 2,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": {
+        "visits": 44,
+        "states": 28
+      }
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 45,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 22,
+      "edges": 23,
+      "assertions": 69,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 6,
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 2,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 24,
+      "edges": 27,
+      "assertions": 70,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 7,
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 2,
+        "unresolved": 3,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 28,
+      "edges": 35,
+      "assertions": 86,
+      "maxDepth": 8,
+      "counts": {
+        "reservedWithoutEffect": 7,
+        "unconfirmed": 13,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 6,
+        "closed": 2,
+        "unresolved": 4,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 22,
+      "maxDepth": 5,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 16,
+      "edges": 15,
+      "assertions": 52,
+      "maxDepth": 12,
+      "counts": {
+        "reservedWithoutEffect": 1,
+        "unconfirmed": 10
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 20,
+      "edges": 19,
+      "assertions": 62,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 26,
+      "edges": 29,
+      "assertions": 84,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 3,
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 45,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 34,
+      "edges": 35,
+      "assertions": 97,
+      "maxDepth": 12,
+      "counts": {
+        "reservedWithoutEffect": 10,
+        "unconfirmed": 19,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 3,
+        "unresolved": 5,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 38,
+      "edges": 43,
+      "assertions": 103,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 12,
+        "unconfirmed": 15,
+        "escalatedWithoutEffect": 3
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 3,
+        "unresolved": 5,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 44,
+      "edges": 57,
+      "assertions": 129,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 12,
+        "unconfirmed": 21,
+        "escalatedWithoutEffect": 3
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 3,
+        "unresolved": 6,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 45,
+      "maxDepth": 7,
+      "counts": {
+        "reservedWithoutEffect": 5,
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 34,
+      "edges": 35,
+      "assertions": 97,
+      "maxDepth": 12,
+      "counts": {
+        "reservedWithoutEffect": 10,
+        "unconfirmed": 19,
+        "escalatedWithoutEffect": 2
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 3,
+        "unresolved": 5,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 2
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 38,
+      "edges": 43,
+      "assertions": 103,
+      "maxDepth": 9,
+      "counts": {
+        "reservedWithoutEffect": 12,
+        "unconfirmed": 15,
+        "escalatedWithoutEffect": 3
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 3,
+        "unresolved": 5,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "prewriteUnknown",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 44,
+      "edges": 57,
+      "assertions": 129,
+      "maxDepth": 10,
+      "counts": {
+        "reservedWithoutEffect": 12,
+        "unconfirmed": 21,
+        "escalatedWithoutEffect": 3
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 3,
+        "unresolved": 6,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 3
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 5,
+      "edges": 4,
+      "assertions": 16,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 5,
+        "states": 5
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 22,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 7,
+        "states": 7
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 24,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 7,
+        "states": 7
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 30,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 20,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 7,
+        "states": 7
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 26,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 28,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 34,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 11,
+        "states": 11
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 19,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 25,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 27,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 33,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 5,
+      "edges": 4,
+      "assertions": 16,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 5,
+        "states": 5
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 34,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 7
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 11,
+        "states": 11
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 38,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 16,
+      "edges": 17,
+      "assertions": 52,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 8,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 22,
+        "states": 16
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 34,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 6,
+        "duplicate": 3
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 2,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 18,
+      "edges": 17,
+      "assertions": 58,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 13,
+        "duplicate": 5
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 18,
+        "states": 18
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 19,
+      "edges": 19,
+      "assertions": 61,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 10,
+        "escalatedWithoutEffect": 1,
+        "duplicate": 3
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 21,
+        "states": 19
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 25,
+      "edges": 27,
+      "assertions": 81,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 16,
+        "escalatedWithoutEffect": 1,
+        "duplicate": 5
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 3,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 33,
+        "states": 25
+      }
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 37,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 8,
+        "duplicate": 5
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 20,
+      "edges": 19,
+      "assertions": 61,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 15,
+        "duplicate": 7
+      },
+      "terminal": {
+        "total": 6,
+        "closed": 3,
+        "unresolved": 3,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 21,
+      "edges": 21,
+      "assertions": 64,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1,
+        "duplicate": 5
+      },
+      "terminal": {
+        "total": 6,
+        "closed": 3,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 27,
+      "edges": 29,
+      "assertions": 84,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 18,
+        "escalatedWithoutEffect": 1,
+        "duplicate": 7
+      },
+      "terminal": {
+        "total": 8,
+        "closed": 3,
+        "unresolved": 5,
+        "effectWithoutClosure": 4,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 5,
+      "edges": 4,
+      "assertions": 15,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 15,
+      "edges": 14,
+      "assertions": 45,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 10
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 51,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 23,
+      "edges": 26,
+      "assertions": 73,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 33,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 6,
+        "duplicate": 3
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 2,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 26,
+      "edges": 25,
+      "assertions": 81,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 19,
+        "duplicate": 9
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 5,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 29,
+      "edges": 30,
+      "assertions": 87,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 16,
+        "duplicate": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 5,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 39,
+      "edges": 46,
+      "assertions": 123,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 26,
+        "duplicate": 10,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 5,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 15,
+      "edges": 14,
+      "assertions": 45,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 10,
+        "duplicate": 8
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 3,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 33,
+      "edges": 32,
+      "assertions": 99,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 25,
+        "duplicate": 16
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 6,
+        "unresolved": 3,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 36,
+      "edges": 38,
+      "assertions": 104,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 22,
+        "duplicate": 13,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 6,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "postwrite",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 48,
+      "edges": 56,
+      "assertions": 146,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 34,
+        "duplicate": 19,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 12,
+        "closed": 6,
+        "unresolved": 6,
+        "effectWithoutClosure": 5,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 15,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 4,
+        "states": 4
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 21,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 3
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 23,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 29,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 3,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 8,
+        "states": 8
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 15,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 4,
+        "states": 4
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 21,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 3
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 23,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 6,
+        "states": 6
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 29,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 3,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 8,
+        "states": 8
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 14,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 20,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 3
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 6,
+      "edges": 5,
+      "assertions": 22,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 8,
+      "edges": 7,
+      "assertions": 28,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 3,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 15,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 4,
+        "states": 4
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 33,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 35,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 15,
+      "assertions": 49,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 20,
+        "states": 14
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 15,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 4,
+        "states": 4
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 33,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 35,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 10,
+        "states": 10
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 15,
+      "assertions": 49,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 20,
+        "states": 14
+      }
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 14,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 32,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 10,
+      "edges": 9,
+      "assertions": 34,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 15,
+      "assertions": 48,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 14,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 9
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 46,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 3,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 20,
+      "edges": 23,
+      "assertions": 68,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 14,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 9
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 46,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 3,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 20,
+      "edges": 23,
+      "assertions": 68,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 4,
+      "edges": 3,
+      "assertions": 14,
+      "maxDepth": 3,
+      "counts": {
+        "unconfirmed": 1
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 44,
+      "maxDepth": 10,
+      "counts": {
+        "unconfirmed": 9
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 14,
+      "edges": 13,
+      "assertions": 46,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 3,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "atomic",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 20,
+      "edges": 23,
+      "assertions": 68,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 5,
+      "edges": 4,
+      "assertions": 17,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 5,
+        "states": 5
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 23,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 7,
+        "states": 7
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 25,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 7,
+        "states": 7
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 31,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 21,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 7,
+        "states": 7
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 27,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 29,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 35,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 11,
+        "states": 11
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 7,
+      "edges": 6,
+      "assertions": 20,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 1,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 26,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 28,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 1,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 1,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 34,
+      "maxDepth": 5,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 1,
+        "unresolved": 3,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 5,
+      "edges": 4,
+      "assertions": 17,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 5,
+        "states": 5
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 11,
+      "edges": 10,
+      "assertions": 35,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 7
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 11,
+        "states": 11
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 12,
+      "edges": 11,
+      "assertions": 39,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 4,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 3,
+        "closed": 2,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 12,
+        "states": 12
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 16,
+      "edges": 17,
+      "assertions": 53,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 8,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 2,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 22,
+        "states": 16
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 27,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 5
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 2,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 9,
+        "states": 9
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 51,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 12
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": {
+        "visits": 17,
+        "states": 17
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 18,
+      "edges": 18,
+      "assertions": 54,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 20,
+        "states": 18
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 24,
+      "edges": 26,
+      "assertions": 74,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 15,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 3,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "reference": {
+        "visits": 32,
+        "states": 24
+      }
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 26,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 5
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 2,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 50,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 12
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 18,
+      "edges": 18,
+      "assertions": 53,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 9,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 2,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 24,
+      "edges": 26,
+      "assertions": 73,
+      "maxDepth": 7,
+      "counts": {
+        "unconfirmed": 15,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 3,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": false
+      },
+      "states": 5,
+      "edges": 4,
+      "assertions": 16,
+      "maxDepth": 4,
+      "counts": {
+        "unconfirmed": 2
+      },
+      "terminal": {
+        "total": 1,
+        "closed": 1,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": false,
+        "loss": true
+      },
+      "states": 15,
+      "edges": 14,
+      "assertions": 46,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 10
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": false
+      },
+      "states": 17,
+      "edges": 16,
+      "assertions": 52,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 6,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 4,
+        "closed": 3,
+        "unresolved": 1,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 0,
+        "drop": true,
+        "loss": true
+      },
+      "states": 23,
+      "edges": 26,
+      "assertions": 74,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 12,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 5,
+        "closed": 3,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 26,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 5
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 2,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": false,
+        "loss": true
+      },
+      "states": 25,
+      "edges": 24,
+      "assertions": 74,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 18
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 5,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": false
+      },
+      "states": 27,
+      "edges": 28,
+      "assertions": 78,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 14,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 5,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 1,
+        "drop": true,
+        "loss": true
+      },
+      "states": 37,
+      "edges": 44,
+      "assertions": 114,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 24,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 5,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": false
+      },
+      "states": 9,
+      "edges": 8,
+      "assertions": 26,
+      "maxDepth": 6,
+      "counts": {
+        "unconfirmed": 5
+      },
+      "terminal": {
+        "total": 2,
+        "closed": 2,
+        "unresolved": 0,
+        "effectWithoutClosure": 0,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": false,
+        "loss": true
+      },
+      "states": 25,
+      "edges": 24,
+      "assertions": 74,
+      "maxDepth": 11,
+      "counts": {
+        "unconfirmed": 18
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 5,
+        "unresolved": 2,
+        "effectWithoutClosure": 2,
+        "zeroEffect": 0
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": false
+      },
+      "states": 27,
+      "edges": 28,
+      "assertions": 78,
+      "maxDepth": 8,
+      "counts": {
+        "unconfirmed": 14,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 7,
+        "closed": 5,
+        "unresolved": 2,
+        "effectWithoutClosure": 1,
+        "zeroEffect": 1
+      },
+      "reference": null
+    },
+    {
+      "mode": "authoritativeStatus",
+      "b": {
+        "attempts": 3,
+        "crashes": 2,
+        "drop": true,
+        "loss": true
+      },
+      "states": 37,
+      "edges": 44,
+      "assertions": 114,
+      "maxDepth": 9,
+      "counts": {
+        "unconfirmed": 24,
+        "escalatedWithoutEffect": 1
+      },
+      "terminal": {
+        "total": 9,
+        "closed": 5,
+        "unresolved": 4,
+        "effectWithoutClosure": 3,
+        "zeroEffect": 1
+      },
+      "reference": null
+    }
+  ]
+}
