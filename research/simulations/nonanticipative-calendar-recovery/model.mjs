@@ -329,7 +329,7 @@ function precompute(){
 function run(rows,d,tables){
  const sets=[];
  for(const kind of ["stock","completion","imbalance","joint"])for(let threshold=0;threshold<3;threshold++)for(const noise of ["exact","flip","missing","blind"])sets.push({kind,threshold,noise,C:cells(rows,d,kind,threshold,noise)});
- const counts={matched:0,disruptionSettings:0,onlineDecisions:0,comparisonDecisions:0,uniqueCalls:0,cacheHits:0,auditedWitnesses:0,edges:0,nestingChecks:0,nominalGap:0,clairvoyantGap:0,staticGap:0,onlineInformation:0,maxNominalGap:0,maxClairvoyantGap:0,maxStaticGap:0,partitionSteps:0,cellScans:0},by=Array.from({length:4},()=>({n:0,nominalGap:0,clairvoyantGap:0,staticGap:0,onlineInformation:0})),examples={};
+ const counts={matched:0,disruptionSettings:0,onlineDecisions:0,comparisonDecisions:0,uniqueCalls:0,cacheHits:0,auditedWitnesses:0,edges:0,nestingChecks:0,nominalGap:0,clairvoyantGap:0,staticGap:0,onlineInformation:0,nominalInfeasible:0,clairvoyantInfeasible:0,onlineInfeasible:0,staticInfeasible:0,maxNominalGap:0,maxClairvoyantGap:0,maxStaticGap:0,partitionSteps:0,cellScans:0},by=Array.from({length:4},()=>({n:0,nominalGap:0,clairvoyantGap:0,staticGap:0,onlineInformation:0})),examples={};
  for(const budget of [3,5,7,9])for(const tol of [0,2])for(const t of [0,5])for(const b of [1,3])for(const prefix of [false,true]){
   const P=setup(rows,d,budget,tol,t,b,prefix);
   for(const m of [0,1,2]){
@@ -338,7 +338,7 @@ function run(rows,d,tables){
     counts.matched++;const memo=new Map(),audited=new Set();
     function opt(z,p){
      if(!memo.has(z.key)){counts.uniqueCalls++;memo.set(z.key,best(P,C,z.bank));}else counts.cacheHits++;
-     const R=memo.get(z.key);need(R.every(x=>Number.isFinite(x.r)),"baseline");
+     const R=memo.get(z.key);need(R.every(x=>Number.isFinite(x.r))||R.every(x=>x.r===Infinity),"all caps feasibility");
      return R;
     }
     for(let i=0;i<4;i++)for(let l=0;l<4;l++)for(let j=0;j<4;j++)for(let f=0;f<4;f++){
@@ -350,17 +350,19 @@ function run(rows,d,tables){
      // Recheck actual schedule tables for each distinct witness and table context;
      // avoid counting repeated equivalent scenario-edge traversals as new checks.
      const onlineR=R[2][3],key=i+":"+z[2].key+":"+onlineR.e+":"+JSON.stringify(onlineR.parts);
-     if(!audited.has(key)){const w=witness(P,C,m,profiles[i],z[2].T,onlineR,5);counts.auditedWitnesses++;counts.edges+=w.edges;audited.add(key);}
+     if(!Number.isFinite(onlineR.r)){}else if(!audited.has(key)){const w=witness(P,C,m,profiles[i],z[2].T,onlineR,5);counts.auditedWitnesses++;counts.edges+=w.edges;audited.add(key);}
      else {
       let u=onlineR.e,maxCost=0;const actions=onlineR.parts.map(x=>x[1]);
       for(const a of actions){u|=a;maxCost=Math.max(maxCost,cost(a));}
       const T=z[2].T;need(T[0][m][onlineR.e]&&T[1][m][u&~onlineR.e]&&actions.every(a=>T[2][m][a&~onlineR.e])&&maxCost+m+fee(u&~onlineR.e,profiles[i])<=P.budget,"reused schedule");
      }
-     const a=r[2][3]-r[0][3],g=r[2][3]-r[1][3],s=r[3][3]-r[2][3],info=r[2][0]>r[2][3];
+     const finiteGap=(a,b)=>Number.isFinite(a)&&Number.isFinite(b)?a-b:0;
+     const a=finiteGap(r[2][3],r[0][3]),g=finiteGap(r[2][3],r[1][3]),s=finiteGap(r[3][3],r[2][3]),info=r[2][0]>r[2][3];
+     for(let k=0;k<4;k++)counts[modes[k]+"Infeasible"]+=Number(!Number.isFinite(r[k][3]));
      counts.disruptionSettings++;counts.onlineDecisions+=4;counts.comparisonDecisions+=12;
-     counts.nominalGap+=Number(a>0);counts.clairvoyantGap+=Number(g>0);counts.staticGap+=Number(s>0);counts.onlineInformation+=Number(info);
+     counts.nominalGap+=Number(r[2][3]>r[0][3]);counts.clairvoyantGap+=Number(r[2][3]>r[1][3]);counts.staticGap+=Number(r[3][3]>r[2][3]);counts.onlineInformation+=Number(info);
      counts.maxNominalGap=Math.max(counts.maxNominalGap,a);counts.maxClairvoyantGap=Math.max(counts.maxClairvoyantGap,g);counts.maxStaticGap=Math.max(counts.maxStaticGap,s);
-     const v=by[f];v.n++;v.nominalGap+=Number(a>0);v.clairvoyantGap+=Number(g>0);v.staticGap+=Number(s>0);v.onlineInformation+=Number(info);
+     const v=by[f];v.n++;v.nominalGap+=Number(r[2][3]>r[0][3]);v.clairvoyantGap+=Number(r[2][3]>r[1][3]);v.staticGap+=Number(r[3][3]>r[2][3]);v.onlineInformation+=Number(info);
      for(const [name,value] of [["nominal",a],["clairvoyant",g],["static",s]])if(!examples[name]||value>examples[name].gap)examples[name]={gap:value,d,budget,tol,t,b,prefix,m,kind,threshold,noise,fee:i,level:l,layout:j,family:f,regrets:r};
     }
    }
