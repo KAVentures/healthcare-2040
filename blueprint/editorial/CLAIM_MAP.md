@@ -115,3 +115,22 @@ C186–C193 register season-specific forecast evaluations, provisional European 
 ## Representative public-health observation and intervention evaluation
 
 C194–C196 (E373–E376) concern surveillance evaluation attributes, ethical oversight and interrupted time-series methods. These are normative or methodological sources, not evidence that an AI programme improves population outcomes. WP039 and its laboratories are synthetic finite-population and contrast accounting. Independent appraisal pending.
+
+## 5 December 2026: recent evidence routing reconciliation
+
+The machine-readable [chapter registry](chapter-registry.json) now routes all 296 registered claims to themes. This is an editorial routing repair, not a statement that all facts appear in each manuscript or have received independent verification. New themes use exact existing headings in each BOOK.md.
+
+| Theme | Claim anchors | Qualification |
+|---|---|---|
+| T21: Causal evaluation of phased implementation | C235, C236, C237, C238, C239 | Trial-design methods and non-AI QI trial; distinguish exposure time and calendar time; no clinical AI effect. |
+| T22: Safe removal of low-value care | C240, C241, C242, C243, C244 | Different de-implementation interventions and endpoints; retain rebound, heterogeneity and balancing harms; no universal reduction target. |
+| T23: Clinical attention and alert capacity | C245, C246, C247, C248, C249 | Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. |
+| T24: Closed-loop clinical handoffs | C250, C251, C252, C253, C254, C255, C256, C257, C258 | Separate pre/post and randomized bundle evidence from note similarity, expert judgments and activation scores; none alone establishes completed care. |
+| T25: Multisource patient safety surveillance | C259, C260, C261, C262, C263, C264, C265, C266, C267, C292 | Detection methods identify overlapping but distinct events; reporting is not incidence, engagement is not improved outcomes, classification accuracy is not clinical benefit. |
+| T26: Lifecycle monitoring and subgroup validity | C268, C269, C270, C271, C272, C273, C274 | Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. |
+| T27: Medication continuity and appropriate optimization | C275, C276, C277, C278, C279, C280, C281, C282, C283 | Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. |
+| T28: First-contact routing and completed care | C284, C285, C286, C287, C288, C289, C290, C291 | Vignette, clinical comparison and service utilization evidence have different denominators; do not infer safety from agreement or transfer results to all models. |
+| T29: Identity and denominator integrity in recovery | C293 | Historical linkage illustration, not clinical AI reliability; examine missing and incorrect links and selection. |
+| T20: Result access and responsibility addition | C294, C295, C296 | Selected portal-user surveys and single-center curated education study; do not infer clinical outcomes, staff-time savings or AI effects. |
+
+See the [review assignments](../../evidence/audit/REVIEW_ASSIGNMENTS.md) and [result access evidence review](../../research/evidence-reviews/2026-result-access-and-responsibility.md).
