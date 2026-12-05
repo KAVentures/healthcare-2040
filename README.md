@@ -624,3 +624,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Prospective follow-up delivery and economic evaluation](research/evidence-pilots/followup-delivery-economics/README.md): proposed three-arm evaluation, independent outcome ascertainment, missingness sensitivity, resource and budget accounting and local measurement specification.
 
 - [Equitable follow-up access playbook](implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md): non-digital alternatives, qualified language support, accessible communication, independent outcome measures and 18 proposed fault scenarios; integrated into all three working manuscripts.
+
+- [Unknown membership and outcome sensitivity](research/simulations/unknown-membership-bounds/README.md): sharp aggregate descriptive disparity endpoints with unknown group membership and binary outcomes, exact arithmetic and 78,732 synthetic range comparisons. Integrated into all three working manuscripts; no individual attribute inference or clinical outcome claim.

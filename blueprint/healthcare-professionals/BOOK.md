@@ -712,6 +712,13 @@ Teach-back can be a respectful way to check whether the explanation was clear: i
 The [equitable follow-up playbook](../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) provides proposed practical safeguards for route changes, language and accessibility, actual receiving capacity and outcome measurement. Neither a message, acknowledgement, nor comprehension assessment alone establishes completed care.
 
 
+## Keep missing access information distinct from a clinical outcome
+
+When evaluating a new care pathway, distinguish a missing communication preference or support requirement from an independently established absence of that need. Similarly, an unknown outcome is not evidence that the patient has or has not received care. Preserve the original eligible worklist and the accountable clinical route even when these fields are incomplete. Do not assign demographic labels using names, model guesses or digital behaviour.
+
+The [aggregate membership-bound study](../../research/simulations/unknown-membership-bounds/README.md) is a fictional example of partial identification: it checks how missing group and outcome information can change the range of defensible descriptive conclusions.[^hc-e656] The method is a research tool for evaluating aggregate evidence, not a way to predict an individual's identity, clinical risk or priority. For a patient in your care, reassess actual needs through appropriate communication, current indication and authorized clinical responsibility.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -973,3 +980,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e531]: Flores G et al. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012. https://pubmed.ncbi.nlm.nih.gov/22424655/. [Canonical E531](../../evidence/SOURCES.md#e531). Indexed primary abstract rechecked; not an AI evaluation.
 
 [^hc-e460]: Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition: Use the Teach-Back Method (Tool 5). https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. [Canonical E460](../../evidence/SOURCES.md#e460). Official Overview and Action passages rechecked 2026-12-05.
+
+[^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../evidence/SOURCES.md#e656).

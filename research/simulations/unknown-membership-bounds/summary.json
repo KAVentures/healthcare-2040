@@ -1,0 +1,191 @@
+{
+  "status": "synthetic finite cohort identification, not observed clinical outcomes",
+  "tally": {
+    "tables": 19683,
+    "rangeChecks": 78732,
+    "defined": 78274,
+    "undefined": 458,
+    "referenceVisits": 788384,
+    "fullOutcomeChecks": 2048,
+    "zeroMembershipChecks": 2704,
+    "swapChecks": 78274,
+    "rangeNestingChecks": 78274,
+    "strictSignLost": 4634,
+    "examples": {
+      "signLost": {
+        "A": [
+          1,
+          1,
+          0
+        ],
+        "B": [
+          0,
+          1,
+          0
+        ],
+        "M": [
+          1,
+          0,
+          0
+        ],
+        "known": {
+          "lower": {
+            "num": 1,
+            "den": 2,
+            "k": 0,
+            "split": [
+              0,
+              0,
+              0
+            ],
+            "successA": 1,
+            "successB": 0,
+            "nA": 2,
+            "nB": 1
+          },
+          "upper": {
+            "num": 1,
+            "den": 2,
+            "k": 0,
+            "split": [
+              0,
+              0,
+              0
+            ],
+            "successA": 1,
+            "successB": 0,
+            "nA": 2,
+            "nB": 1
+          },
+          "feasibleK": [
+            0,
+            0
+          ],
+          "conditionalOnNonempty": false
+        },
+        "unrestricted": {
+          "lower": {
+            "num": 0,
+            "den": 4,
+            "k": 0,
+            "split": [
+              0,
+              0,
+              0
+            ],
+            "successA": 1,
+            "successB": 1,
+            "nA": 2,
+            "nB": 2
+          },
+          "upper": {
+            "num": 2,
+            "den": 3,
+            "k": 1,
+            "split": [
+              1,
+              0,
+              0
+            ],
+            "successA": 2,
+            "successB": 0,
+            "nA": 3,
+            "nB": 1
+          },
+          "feasibleK": [
+            0,
+            1
+          ],
+          "conditionalOnNonempty": false
+        }
+      }
+    }
+  },
+  "worked": {
+    "A": [
+      72,
+      18,
+      10
+    ],
+    "B": [
+      35,
+      50,
+      15
+    ],
+    "M": [
+      20,
+      20,
+      10
+    ],
+    "unrestricted": {
+      "lower": {
+        "num": -460,
+        "den": 15600,
+        "k": 30,
+        "split": [
+          0,
+          20,
+          10
+        ],
+        "successA": 72,
+        "successB": 70,
+        "nA": 130,
+        "nB": 120
+      },
+      "upper": {
+        "num": 9060,
+        "den": 15600,
+        "k": 20,
+        "split": [
+          20,
+          0,
+          0
+        ],
+        "successA": 102,
+        "successB": 35,
+        "nA": 120,
+        "nB": 130
+      },
+      "feasibleK": [
+        0,
+        50
+      ],
+      "conditionalOnNonempty": false
+    },
+    "restricted": {
+      "lower": {
+        "num": -460,
+        "den": 15600,
+        "k": 30,
+        "split": [
+          0,
+          20,
+          10
+        ],
+        "successA": 72,
+        "successB": 70,
+        "nA": 130,
+        "nB": 120
+      },
+      "upper": {
+        "num": 9060,
+        "den": 15600,
+        "k": 20,
+        "split": [
+          20,
+          0,
+          0
+        ],
+        "successA": 102,
+        "successB": 35,
+        "nA": 120,
+        "nB": 130
+      },
+      "feasibleK": [
+        20,
+        30
+      ],
+      "conditionalOnNonempty": false
+    }
+  }
+}

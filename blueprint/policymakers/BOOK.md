@@ -855,6 +855,13 @@ Existing conventional interventions deserve serious attention. A 2025 patient na
 The [equitable follow-up playbook](../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) specifies route transitions, language support, qualified resources, outcome measures and eighteen proposed fault scenarios. It is an implementation proposal requiring local evidence and review, not a finding that AI improves access or a legal standard.
 
 
+## Make equity claims robust to incomplete evidence
+
+When a health service reports improvement, require evidence about patients whose outcomes or access-related characteristics are missing. A group-specific measure calculated only from people with recorded group membership can describe that subset accurately and still fail to identify the full-cohort disparity. Research using Oregon Medicaid data illustrates that the source and completeness of demographic information can affect measured disparities; an imputed label is not independently verified identity.[^hc-e657]
+
+A proposed alternative is to show the range of aggregate outcomes consistent with the available information before adding identifying assumptions.[^hc-e656] The project's [aggregate membership-bound study](../../research/simulations/unknown-membership-bounds/README.md) demonstrates this for two mutually exclusive, exhaustive groups, using purely fictional counts. In its worked example the known-membership descriptive gap is strictly positive, while the full-cohort interval includes both signs. The example is not an observed healthcare disparity. Commission independent eligibility and outcome ascertainment, lawful data minimization, patient-partner review and transparent sensitivity analysis; do not require new sensitive attributes simply to satisfy a dashboard. A narrowed gap, by itself, is not proof of better care if the better-performing group has deteriorated.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1348,3 +1355,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e653]: Monasterio G, Fernández-López MJ, Valero E, Martin U, Ayala-García A. Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies. J Med Internet Res. 2026;28:e81841. https://doi.org/10.2196/81841. [Canonical E653](../../evidence/SOURCES.md#e653). Publisher methods, results and discussion checked 2026-12-05; observational heterogeneity.
 
 [^hc-e654]: Language Barriers and Access to Hospital Patient Portals in the US. JAMA Netw Open. 2025;8(10):e2537864. https://doi.org/10.1001/jamanetworkopen.2025.37864. [Canonical E654](../../evidence/SOURCES.md#e654). Indexed publisher and PubMed results checked 2026-12-05; direct full text unavailable.
+
+[^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../evidence/SOURCES.md#e656).
+
+[^hc-e657]: Yee K, Hoopes M, Giebultowicz S, Elliott MN, McConnell KJ. Implications of missingness in self-reported data for estimating racial and ethnic disparities in Medicaid quality measures. Health Serv Res. 2022;57(6):1370–1378. https://doi.org/10.1111/1475-6773.14025. Indexed abstract/results checked 2026-12-05; observational measurement study, not individual inference guidance. [Canonical E657](../../evidence/SOURCES.md#e657).

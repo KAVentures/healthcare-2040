@@ -12,3 +12,5 @@
 The protocol and measurement companion contain inline citations and bibliographies. Independent scientific review, local clinical and statistical design, ethics and data-governance approvals, and author approval are required before exposure. Do not upload identifiable patient information.
 
 - [Equity measurement companion](EQUITY_MEASUREMENT.md): group-specific complete-cohort bounds, differential missingness, composition effects and prespecified equity reporting.
+
+- [Aggregate sensitivity with unknown group membership](../../simulations/unknown-membership-bounds/README.md): extends the equity measurement specification to unknown membership and outcomes with explicit finite-cohort assumptions, exact endpoint witnesses and no individual attribute inference.
