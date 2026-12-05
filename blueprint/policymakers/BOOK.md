@@ -842,6 +842,19 @@ The [synthetic follow-up capacity study](../../research/simulations/followup-cap
 Commission comparative measurement of optimized conventional practice and the same practice plus AI, rather than relying on vendor-generated savings. Report the independently observed clinical outcome difference, uncertainty, costs by perspective, resource use, actual redeployment, patient experience and ordinary-care displacement. The CHEERS-AI reporting guidance can help make economic evaluations transparent; it does not demonstrate that an intervention is cost-effective.[^hc-e268]
 
 
+## Make equitable access a condition of healthcare modernization
+
+The value of AI in healthcare should be measured by the quality and accessibility of care, not by digital uptake alone. A 2026 systematic review of European public health systems (C305) synthesized 18 observational studies and found recurring differences in digital health use across social determinants, with variation by tool and determinant. Its heterogeneous evidence does not establish a causal effect on clinical outcomes.[^hc-e653] In a selected US sample (C306), just 24 of 511 hospitals with portals supported the most common language in their county other than English or Spanish; this measures platform language availability, not actual patient understanding or US national prevalence.[^hc-e654]
+
+Commission interoperable clinical pathways with appropriate digital and conventional routes. A patient who cannot or does not wish to use a portal should not disappear from the original eligible cohort. Fund qualified language and accessibility support, clinical assessment, receiving capacity and alternative communication. A portal in several languages does not establish clinically safe interpretation or appropriate follow-up.
+
+Require an independently enumerated eligible roster and measure contact, comprehension, appropriate disposition, delays, patient experience, unknown outcomes and staff or patient burden separately. Report lawful, prespecified group-specific outcomes with uncertainty and missingness, including the outcomes of people who do not use digital services. Digital uptake alone does not demonstrate a clinical benefit. An improved overall average must not conceal a clinically important loss of access.
+
+Existing conventional interventions deserve serious attention. A 2025 patient navigation review (C201) found low-strength follow-up evidence in the abnormal breast and cervical screening subsets; evidence of screening uptake must not be conflated with follow-up and unreported harms are not proof of no harms.[^hc-e465] Compare a proposed AI capability against an appropriately supported conventional service, not a deliberately inadequate comparator.
+
+The [equitable follow-up playbook](../../implementation/portfolio/EQUITABLE_FOLLOWUP_ACCESS.md) specifies route transitions, language support, qualified resources, outcome measures and eighteen proposed fault scenarios. It is an implementation proposal requiring local evidence and review, not a finding that AI improves access or a legal standard.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1331,3 +1344,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e632]: Gold HT, McDermott C, Hoomans T, Wagner TH. Cost data in implementation science: categories and approaches to costing. Implement Sci. 2022;17:11. https://doi.org/10.1186/s13012-021-01172-6. [Canonical E632](../../evidence/SOURCES.md#e632). PMC relevant passages checked 2026-12-05.
 
 [^hc-e268]: Consolidated Health Economic Evaluation Reporting Standards for Interventions That Use Artificial Intelligence (CHEERS-AI). Value Health. 2024. https://doi.org/10.1016/j.jval.2024.05.006. [Canonical E268](../../evidence/SOURCES.md#e268). Reporting guidance only.
+
+[^hc-e653]: Monasterio G, Fernández-López MJ, Valero E, Martin U, Ayala-García A. Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies. J Med Internet Res. 2026;28:e81841. https://doi.org/10.2196/81841. [Canonical E653](../../evidence/SOURCES.md#e653). Publisher methods, results and discussion checked 2026-12-05; observational heterogeneity.
+
+[^hc-e654]: Language Barriers and Access to Hospital Patient Portals in the US. JAMA Netw Open. 2025;8(10):e2537864. https://doi.org/10.1001/jamanetworkopen.2025.37864. [Canonical E654](../../evidence/SOURCES.md#e654). Indexed publisher and PubMed results checked 2026-12-05; direct full text unavailable.
