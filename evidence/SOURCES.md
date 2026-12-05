@@ -3336,3 +3336,8 @@ Publisher HTML bibliographic record, Abstract, Methods, Results (Figure 4 contex
 Language Barriers and Access to Hospital Patient Portals in the US. JAMA Netw Open. 2025;8(10):e2537864. https://doi.org/10.1001/jamanetworkopen.2025.37864 ; https://pubmed.ncbi.nlm.nih.gov/41100083/
 
 Publisher-indexed results and PubMed indexed Abstract checked 2026-12-05: 511 portal-bearing hospitals among 514 eligible hospitals in a selected 51-county US sample; 24/511 supported the county's most common language other than English or Spanish. Hospital platform language availability, not patient-level portal use, interpreter quality, clinical outcomes or US national prevalence. Direct publisher and PubMed opens failed; full-text and independent appraisal pending.
+
+## E655
+Welch VA, Norheim OF, Jull J, Cookson R, Sommerfelt H, Tugwell P; CONSORT-Equity and Boston Equity Symposium. CONSORT-Equity 2017 extension and elaboration for better reporting of health equity in randomised trials. BMJ. 2017;359:j5085. https://doi.org/10.1136/bmj.j5085 ; https://www.bmj.com/content/359/bmj.j5085
+
+Publisher-indexed article passages on prespecified equity questions, subgroup analysis and additive versus multiplicative effect modification, and EQUATOR bibliographic record checked 2026-12-05. Reporting guidance for equity-relevant randomized trials; does not determine the project's estimand, sample size, equity threshold or clinical effectiveness. Independent appraisal pending.
