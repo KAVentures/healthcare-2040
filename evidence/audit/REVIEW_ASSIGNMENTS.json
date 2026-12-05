@@ -4405,6 +4405,48 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess decision quality instruments, outcome-specific certainty, eligibility, comparators, intervention components, attrition, conflicts and applicability; no independent review claimed."
+    },
+    {
+      "claim": "C300",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E636"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check denominator, unit, missingness, subgroup contrasts and limitations against primary HTML; no clinical AI effect or independent appraisal."
+    },
+    {
+      "claim": "C301",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E636"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check denominator, unit, missingness, subgroup contrasts and limitations against primary HTML; no clinical AI effect or independent appraisal."
+    },
+    {
+      "claim": "C302",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E637"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check denominator, unit, missingness, subgroup contrasts and limitations against primary HTML; no clinical AI effect or independent appraisal."
     }
   ]
 }

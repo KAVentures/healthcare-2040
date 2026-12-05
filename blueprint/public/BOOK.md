@@ -197,6 +197,8 @@ Imagine that you receive a result in an app. The original report is visible, the
 
 This is a proposal for better healthcare, not a promise that every service already operates this way. An AI explanation should never be the only way to get help or be treated as proof that the responsible team has reviewed your result. The success of a new service should be judged by whether people understand what happens next and receive appropriate care, not just by how many results were sent or messages avoided.
 
+Not everyone opens an online result. In one study about one in five released results was not viewed, and in another survey some people said they felt more worried after viewing. A good service should offer help when you need it and follow up even if you have not used the online system. [^hc-e636][^hc-e637]
+
 ### Better information should help you make your own choices
 
 When there are several reasonable ways to treat a condition, what matters to you may be different from what matters to someone else. A good explanation should help you understand the choices, likely benefits, possible harms and what remains uncertain. It should not pressure you into a particular decision.

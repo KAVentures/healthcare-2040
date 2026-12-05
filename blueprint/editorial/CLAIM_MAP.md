@@ -138,3 +138,7 @@ See the [review assignments](../../evidence/audit/REVIEW_ASSIGNMENTS.md) and [re
 ## Informed choice and AI decision support (5 December 2026)
 
 T30 maps C297–C299 to the three new main-narrative sections on informed choices. These cover a broad conventional decision-aid review and one specific bundled AI-enabled orthopedic intervention, not universal AI effectiveness. See the [companion review](../../research/evidence-reviews/2026-informed-choice-and-ai-decision-support.md). Current ledger: 299 registered claims, all assigned for proposed review; no independent appraisal implied.
+
+### Result-access follow-up recheck
+
+T20 additionally routes C300–C302: viewed versus released denominator, adjusted messaging strata and increased anxiety / future preference. C296 now uses source response categories rather than an implied severity scale. The full primary-source recheck and design implications are in the [result access companion](../../research/evidence-reviews/2026-result-access-and-responsibility.md). No independent appraisal or clinical AI effect inferred.
