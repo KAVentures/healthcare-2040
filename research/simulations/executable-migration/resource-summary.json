@@ -1,0 +1,460 @@
+{
+  "status": "synthetic resource and service-coverage constrained migration, not clinical outcomes",
+  "tally": {
+    "fixtures": 1024,
+    "initialInvalid": 7387,
+    "contexts": 118192,
+    "policySearches": 472768,
+    "atomicFeasible": 64059,
+    "jointFeasible": 50723,
+    "singleFeasible": 34803,
+    "twoFeasible": 49995,
+    "threeFeasible": 50518,
+    "allFeasible": 50723,
+    "atomicNoJoint": 13336,
+    "twoRescue": 15192,
+    "threeRescue": 523,
+    "largerRescue": 205,
+    "jointNoSingle": 15920,
+    "jointNoTwo": 728,
+    "jointNoThree": 205,
+    "orderingChecks": 590960,
+    "witnessReplays": 186039,
+    "witnessSteps": 199027,
+    "referenceCases": 1872,
+    "maxSingleSteps": 8,
+    "maxTwoSteps": 3
+  },
+  "strata": {
+    "0:tight": {
+      "contexts": 11176,
+      "atomic": 2286,
+      "joint": 1797,
+      "single": 0,
+      "two": 1634,
+      "three": 1724,
+      "all": 1797
+    },
+    "0:one": {
+      "contexts": 11176,
+      "atomic": 5202,
+      "joint": 4459,
+      "single": 1087,
+      "two": 4311,
+      "three": 4421,
+      "all": 4459
+    },
+    "0:two": {
+      "contexts": 11176,
+      "atomic": 7497,
+      "joint": 6952,
+      "single": 4381,
+      "two": 6899,
+      "three": 6944,
+      "all": 6952
+    },
+    "0:four": {
+      "contexts": 11176,
+      "atomic": 9794,
+      "joint": 9599,
+      "single": 9593,
+      "two": 9599,
+      "three": 9599,
+      "all": 9599
+    },
+    "1:tight": {
+      "contexts": 18372,
+      "atomic": 3547,
+      "joint": 1784,
+      "single": 0,
+      "two": 1588,
+      "three": 1727,
+      "all": 1784
+    },
+    "1:one": {
+      "contexts": 18372,
+      "atomic": 8363,
+      "joint": 4743,
+      "single": 1206,
+      "two": 4614,
+      "three": 4720,
+      "all": 4743
+    },
+    "1:two": {
+      "contexts": 18372,
+      "atomic": 11931,
+      "joint": 7990,
+      "single": 5149,
+      "two": 7951,
+      "three": 7984,
+      "all": 7990
+    },
+    "1:four": {
+      "contexts": 18372,
+      "atomic": 15439,
+      "joint": 13399,
+      "single": 13387,
+      "two": 13399,
+      "three": 13399,
+      "all": 13399
+    }
+  },
+  "examples": {
+    "twoRescue": {
+      "seed": 0,
+      "rev": false,
+      "x": 2,
+      "l": 0,
+      "f": 9,
+      "cap": [
+        5,
+        5
+      ],
+      "floor": [
+        0,
+        2
+      ],
+      "old": [
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "new": [
+        0,
+        1,
+        0,
+        6,
+        11
+      ],
+      "demands": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "paths": [
+        null,
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "jointMasks": [
+        4
+      ],
+      "atomicMasks": [
+        4
+      ]
+    },
+    "atomicNoJoint": {
+      "seed": 0,
+      "rev": true,
+      "x": 1,
+      "l": 0,
+      "f": 0,
+      "cap": [
+        4,
+        4
+      ],
+      "floor": [
+        1,
+        0
+      ],
+      "old": [
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "new": [
+        18,
+        24,
+        8,
+        16,
+        0
+      ],
+      "demands": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "paths": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "jointMasks": [],
+      "atomicMasks": [
+        16
+      ]
+    },
+    "threeRescue": {
+      "seed": 1,
+      "rev": false,
+      "x": 18,
+      "l": 0,
+      "f": 4,
+      "cap": [
+        6,
+        7
+      ],
+      "floor": [
+        4,
+        3
+      ],
+      "old": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        2,
+        8
+      ],
+      "demands": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "coverage": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "paths": [
+        null,
+        null,
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          11
+        ]
+      ],
+      "jointMasks": [
+        11
+      ],
+      "atomicMasks": [
+        11
+      ]
+    },
+    "largerRescue": {
+      "seed": 3,
+      "rev": true,
+      "x": 19,
+      "l": 0,
+      "f": 0,
+      "cap": [
+        6,
+        9
+      ],
+      "floor": [
+        6,
+        10
+      ],
+      "old": [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "new": [
+        14,
+        16,
+        16,
+        0,
+        0
+      ],
+      "demands": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "coverage": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "paths": [
+        null,
+        null,
+        null,
+        [
+          19,
+          28
+        ]
+      ],
+      "jointMasks": [
+        28
+      ],
+      "atomicMasks": [
+        28
+      ]
+    }
+  }
+}
