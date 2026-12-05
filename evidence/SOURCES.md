@@ -3351,3 +3351,13 @@ Publisher-indexed bibliographic record and abstract checked 2026-12-05 for ident
 Yee K, Hoopes M, Giebultowicz S, Elliott MN, McConnell KJ. Implications of missingness in self-reported data for estimating racial and ethnic disparities in Medicaid quality measures. Health Serv Res. 2022;57(6):1370–1378. https://doi.org/10.1111/1475-6773.14025 ; https://pubmed.ncbi.nlm.nih.gov/35802064/
 
 Indexed PubMed abstract, publisher-indexed results and institutional bibliographic record checked 2026-12-05. Cross-sectional comparison of self-reported and algorithmically imputed demographic data for 22 measures using 2017 Oregon Medicaid claims and EHR data. Missingness and ascertainment affected disparity estimates in that setting; imputation is not ground truth and the study is not a recommendation to infer individual attributes, nor a legal standard, causal effect or AI trial. Direct PMC access blocked; independent appraisal pending.
+
+## E658
+Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/
+
+PubMed bibliographic record and Abstract opened 2026-12-06. Methodological example of estimating diagnostic test error rates without an error-free reference under a two-population, differing-prevalence and conditional-independence design. Not a clinical workflow study, source of reviewer error budgets, or validation of the project's bounded-error method. Full-text and independent appraisal pending.
+
+## E659
+Toft N, Jørgensen E, Højsgaard S. Diagnosing diagnostic tests: evaluating the assumptions underlying the estimation of sensitivity and specificity in the absence of a gold standard. Prev Vet Med. 2005;68(1):19–33. https://doi.org/10.1016/j.prevetmed.2005.01.006 ; https://pubmed.ncbi.nlm.nih.gov/15795013/
+
+Indexed PubMed and publisher Abstract and Danish university bibliographic records checked 2026-12-06. Veterinary diagnostic-methodology analysis of assumptions, including conditional independence and constancy of test accuracy across populations; simulation illustrates potential bias under assumption violations. PubMed direct open returned browser challenge. Methodological analogy only, not a human clinical AI effect estimate, reviewer accuracy estimate or local safety standard. Full-text and independent appraisal pending.

@@ -1,0 +1,99 @@
+{
+  "status": "synthetic incomplete paired review with bounded errors among recorded ratings",
+  "tally": {
+    "tables": 511,
+    "capPairs": 16639,
+    "feasible": 15999,
+    "infeasible": 640,
+    "referenceWorlds": 19682,
+    "completePairChecks": 139,
+    "reviewerSwapChecks": 15999,
+    "fullyMissingExpansionChecks": 30
+  },
+  "examples": [
+    {
+      "c": [
+        20,
+        0,
+        0,
+        0,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "caps": [
+        10,
+        10
+      ],
+      "result": {
+        "N": 100,
+        "lower": 70,
+        "upper": 90
+      }
+    },
+    {
+      "c": [
+        20,
+        0,
+        0,
+        0,
+        80,
+        0,
+        0,
+        0,
+        20
+      ],
+      "caps": [
+        10,
+        10
+      ],
+      "result": {
+        "N": 120,
+        "lower": 70,
+        "upper": 110
+      }
+    },
+    {
+      "c": [
+        20,
+        3,
+        7,
+        5,
+        50,
+        5,
+        4,
+        3,
+        3
+      ],
+      "caps": [
+        8,
+        10
+      ],
+      "result": {
+        "N": 100,
+        "lower": 52,
+        "upper": 78
+      }
+    },
+    {
+      "c": [
+        20,
+        3,
+        7,
+        5,
+        50,
+        5,
+        4,
+        3,
+        3
+      ],
+      "caps": [
+        0,
+        0
+      ],
+      "result": null
+    }
+  ]
+}

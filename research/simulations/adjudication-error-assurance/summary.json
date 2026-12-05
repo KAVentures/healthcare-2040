@@ -1,0 +1,126 @@
+{
+  "status": "synthetic aggregate latent-outcome sensitivity; no actual reviewer accuracy or clinical outcomes",
+  "tally": {
+    "tables": 624,
+    "capPairs": 55624,
+    "feasible": 48124,
+    "infeasible": 7500,
+    "referenceWorlds": 50624,
+    "witnesses": 96248,
+    "symmetry": 48124,
+    "monotone": 85000,
+    "perfectAgreementAmbiguous": 500,
+    "disagreementForcesInfeasibility": 7500,
+    "pointIdentified": 6524
+  },
+  "scenarios": [
+    {
+      "name": "identical positive ratings but common errors remain possible",
+      "c": [
+        20,
+        0,
+        0,
+        80
+      ],
+      "e1": 10,
+      "e2": 10,
+      "result": {
+        "N": 100,
+        "lower": {
+          "success": 70,
+          "truthPos": [
+            0,
+            0,
+            0,
+            70
+          ]
+        },
+        "upper": {
+          "success": 90,
+          "truthPos": [
+            10,
+            0,
+            0,
+            80
+          ]
+        }
+      }
+    },
+    {
+      "name": "different reviewer budgets and disagreement",
+      "c": [
+        18,
+        7,
+        5,
+        70
+      ],
+      "e1": 8,
+      "e2": 10,
+      "result": {
+        "N": 100,
+        "lower": {
+          "success": 67,
+          "truthPos": [
+            0,
+            0,
+            0,
+            67
+          ]
+        },
+        "upper": {
+          "success": 83,
+          "truthPos": [
+            3,
+            5,
+            5,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "name": "incompatible cap assumptions",
+      "c": [
+        18,
+        7,
+        5,
+        70
+      ],
+      "e1": 4,
+      "e2": 5,
+      "result": null
+    },
+    {
+      "name": "agreement with no external error constraint",
+      "c": [
+        20,
+        0,
+        0,
+        80
+      ],
+      "e1": 100,
+      "e2": 100,
+      "result": {
+        "N": 100,
+        "lower": {
+          "success": 0,
+          "truthPos": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "upper": {
+          "success": 100,
+          "truthPos": [
+            20,
+            0,
+            0,
+            80
+          ]
+        }
+      }
+    }
+  ]
+}
