@@ -162,6 +162,11 @@ Require a defined clinical obligation roster, accessible conventional routes, ac
 
 Begin with synthetic fault testing and patient-partner usability review, then authorized time-pinned retrospective replay and prospective silent assessment where relevant. Any live evaluation requires separate approvals, safeguards and local stop authority. Use the existing [prospective follow-up protocol](../../research/evidence-pilots/followup-delivery-economics/PROTOCOL.md) and its [measurement specification](../../research/evidence-pilots/followup-delivery-economics/MEASUREMENT.md) for the shared design. Do not post patient data or personally identifiable preferences to the public repository.
 
+
+## Measurement companion
+
+The [equity measurement specification](../../research/evidence-pilots/followup-delivery-economics/EQUITY_MEASUREMENT.md) supplies group-specific denominator definitions, logical missing-outcome bounds and examples of composition reversal. It is an unapproved evaluation aid; no clinical equity claim follows from the fictional arithmetic.
+
 ## References
 
 [^hc-e653]: Monasterio G, Fernández-López MJ, Valero E, Martin U, Ayala-García A. Digital Inequalities in the Use of eHealth Services in European Public Health Care Systems: Systematic Review of Observational Studies. J Med Internet Res. 2026;28:e81841. https://doi.org/10.2196/81841. [Canonical E653](../../evidence/SOURCES.md#e653). Publisher abstract, methods, results and discussion checked 2026-12-05; observational heterogeneity limits causal claims.
