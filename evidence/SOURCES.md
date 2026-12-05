@@ -3251,3 +3251,18 @@ Primary HTML abstract, Methods, Results, Discussion and Limitations checked 2026
 Suresh U et al. Patient Anxiety About Immediately Released Laboratory Test Results. JAMA Network Open. 2026;9(10):e2640246. https://doi.org/10.1001/jamanetworkopen.2026.40246 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13684481/
 
 Primary HTML Methods, Results and Discussion checked 2026-12-05. Single-center cross-sectional survey with confirmed recent portal result review; selected respondents and ad hoc self-report. Study conducted September–November 2025. No randomized contrast or generative AI intervention; independent appraisal pending.
+
+## E638
+Fielding R, Nottingham M, Reschke J, eds. HTTP Semantics. RFC 9110, STD 97. IETF; June 2022. https://doi.org/10.17487/RFC9110 ; https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2
+
+Official RFC HTML Section 9.2.2 (Idempotent Methods) checked 2026-12-05 for intended effect, lost responses and conditions on automatic retries of non-idempotent methods. HTTP semantics only; does not establish clinical execution idempotency, safety or completion. No independent appraisal.
+
+## E639
+Featonby M. Making retries safe with idempotent APIs. Amazon Builders' Library. https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
+
+Primary engineering article sections Reducing client complexity with idempotent API design, Late arriving requests and Responding when a customer changes request parameters checked 2026-12-05 for caller-provided intent IDs, atomic recording/mutation, retention and payload mismatch. Vendor engineering experience, not a normative clinical standard, clinical trial or independent appraisal.
+
+## E640
+Herlihy M, Wing JM. Linearizability: A Correctness Condition for Concurrent Objects. ACM Transactions on Programming Languages and Systems. 1990;12(3):463–492. https://doi.org/10.1145/78969.78972 ; https://dblp.org/rec/journals/toplas/HerlihyW90.html
+
+DBLP bibliographic record and indexed author-hosted article abstract consulted 2026-12-05; direct ACM publisher page unavailable. General concurrency correctness context only, no full-paper proof appraisal or claim that this project implements or verifies general linearizability. No clinical safety or outcome evidence.
