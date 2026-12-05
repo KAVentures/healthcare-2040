@@ -90,6 +90,11 @@ Report committed expenditure, incremental cash payments and savings, resource qu
 
 State the comparator, population, actual model and workflow versions, study design, primary estimand, outcome effect and uncertainty, safety results, missingness and sensitivity, resource and budget impact, access and distribution, actual implementation limitations and unresolved independent review. Use the relevant reporting guidance for the actual study design and economic analysis.[^hc-e268] Describe what the evidence supports and what it cannot establish. No pilot result automatically authorizes broader deployment.
 
+
+## Equity measurement companion
+
+Use [the equity measurement companion](EQUITY_MEASUREMENT.md) to prespecify baseline group questions, distinguish actual routes from causal comparisons, report differential missingness, and evaluate composition changes. Its logical bounds and worked examples are fictional, not confidence intervals or clinical thresholds.
+
 ## References
 
 [^hc-e634]: National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955. [Canonical E634](../../../evidence/SOURCES.md#e634). Official publisher summary and indexed analysis and sensitivity chapters rechecked 2026-12-05.
