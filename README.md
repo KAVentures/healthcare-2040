@@ -558,3 +558,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 ## Staged hospital investment under measurement failure
 
 [Research package](research/simulations/staged-measurement-failure/README.md) · [Decision proof](research/simulations/staged-measurement-failure/DECISION.md) · [Executed results](research/simulations/staged-measurement-failure/RESULTS.md) · [Prospective protocol](research/simulations/staged-measurement-failure/PROTOCOL.md) · [Three audience briefs](research/simulations/staged-measurement-failure/AUDIENCES.md). Recomputes the 31,104 fictional pathway simulations of the staged-investment bank; 576 new matched measurement-reliability designs and 4,032 exact policy optimizations. No actual hospital outcomes, procurement or clinical authorization.
+
+- [Action-dependent hospital measurement](research/simulations/action-dependent-measurement/README.md): observation drift after early investment, frozen-policy transfer failures and robust union comparisons.

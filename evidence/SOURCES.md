@@ -3206,3 +3206,8 @@ Primary publisher indexed abstract and bibliographic record retrieved 2026-12-05
 Vayanos P, Georghiou A, Yu H. Robust Optimization with Decision-Dependent Information Discovery. Management Science. 2026;72(2):1509–1528. https://doi.org/10.1287/mnsc.2021.00160
 
 Primary INFORMS indexed publication record and RePEc bibliographic record consulted 2026-12-05 for robust decisions with decision-dependent information. Methodological context, not a replication or clinical-effect study. Full-text appraisal pending.
+
+## E628
+Vayanos P, Georghiou A, Yu H. Robust Optimization with Decision-Dependent Information Discovery. Management Science. 2026;72(2):1509–1528. https://doi.org/10.1287/mnsc.2021.00160
+
+Publisher indexed result and bibliographic record consulted 2026-12-05 for decision-dependent information in robust optimization. The project's action-dependent observation model is distinct; no replication, clinical effect or full-text appraisal claimed.
