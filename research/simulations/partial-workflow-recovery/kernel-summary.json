@@ -1,0 +1,2008 @@
+{
+  "status": "exhaustive four-step topologically ordered dependency graph and history-support kernel verification",
+  "totals": {
+    "graphs": 64,
+    "supports": 106688,
+    "supportIrreversibilityPairs": 1707008,
+    "candidateChecks": 1707008,
+    "maximalSetChecks": 1707008,
+    "orderChecks": 27605,
+    "strictInformationBlock": 42156
+  },
+  "results": [
+    {
+      "graph": 0,
+      "req": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "supports": 65535,
+      "pairs": 1048560,
+      "candidates": 1048560,
+      "strictInformationBlock": 0
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "children": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        15
+      ],
+      "supports": 4095,
+      "pairs": 65520,
+      "candidates": 65520,
+      "strictInformationBlock": 1860
+    },
+    {
+      "graph": 2,
+      "req": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "children": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "supports": 4095,
+      "pairs": 65520,
+      "candidates": 65520,
+      "strictInformationBlock": 1860
+    },
+    {
+      "graph": 3,
+      "req": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "children": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        11,
+        13,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 1986
+    },
+    {
+      "graph": 4,
+      "req": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "children": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "supports": 4095,
+      "pairs": 65520,
+      "candidates": 65520,
+      "strictInformationBlock": 1860
+    },
+    {
+      "graph": 5,
+      "req": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "children": [
+        10,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 1986
+    },
+    {
+      "graph": 6,
+      "req": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "children": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 1986
+    },
+    {
+      "graph": 7,
+      "req": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "children": [
+        14,
+        0,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "supports": 511,
+      "pairs": 8176,
+      "candidates": 8176,
+      "strictInformationBlock": 2013
+    },
+    {
+      "graph": 8,
+      "req": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "children": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15
+      ],
+      "supports": 4095,
+      "pairs": 65520,
+      "candidates": 65520,
+      "strictInformationBlock": 1860
+    },
+    {
+      "graph": 9,
+      "req": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "children": [
+        2,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 10,
+      "req": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "children": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 702
+    },
+    {
+      "graph": 11,
+      "req": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "children": [
+        6,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 12,
+      "req": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "children": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        9,
+        11,
+        15
+      ],
+      "supports": 511,
+      "pairs": 8176,
+      "candidates": 8176,
+      "strictInformationBlock": 807
+    },
+    {
+      "graph": 13,
+      "req": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "children": [
+        10,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        9,
+        11,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 525
+    },
+    {
+      "graph": 14,
+      "req": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "children": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        9,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 600
+    },
+    {
+      "graph": 15,
+      "req": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "children": [
+        14,
+        4,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        9,
+        11,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 525
+    },
+    {
+      "graph": 16,
+      "req": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "children": [
+        0,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "supports": 4095,
+      "pairs": 65520,
+      "candidates": 65520,
+      "strictInformationBlock": 1860
+    },
+    {
+      "graph": 17,
+      "req": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "children": [
+        2,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 18,
+      "req": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "children": [
+        4,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        10,
+        11,
+        15
+      ],
+      "supports": 511,
+      "pairs": 8176,
+      "candidates": 8176,
+      "strictInformationBlock": 807
+    },
+    {
+      "graph": 19,
+      "req": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "children": [
+        6,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        11,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 525
+    },
+    {
+      "graph": 20,
+      "req": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "children": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 702
+    },
+    {
+      "graph": 21,
+      "req": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "children": [
+        10,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 22,
+      "req": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "children": [
+        12,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 600
+    },
+    {
+      "graph": 23,
+      "req": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "children": [
+        14,
+        8,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        11,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 525
+    },
+    {
+      "graph": 24,
+      "req": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "children": [
+        0,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 1986
+    },
+    {
+      "graph": 25,
+      "req": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "children": [
+        2,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        11,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 282
+    },
+    {
+      "graph": 26,
+      "req": [
+        0,
+        0,
+        3,
+        2
+      ],
+      "children": [
+        4,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        10,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 600
+    },
+    {
+      "graph": 27,
+      "req": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "children": [
+        6,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        11,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 282
+    },
+    {
+      "graph": 28,
+      "req": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "children": [
+        8,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        11,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 600
+    },
+    {
+      "graph": 29,
+      "req": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "children": [
+        10,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        11,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 282
+    },
+    {
+      "graph": 30,
+      "req": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "children": [
+        12,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        11,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 377
+    },
+    {
+      "graph": 31,
+      "req": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "children": [
+        14,
+        12,
+        0,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        11,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 282
+    },
+    {
+      "graph": 32,
+      "req": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "children": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15
+      ],
+      "supports": 4095,
+      "pairs": 65520,
+      "candidates": 65520,
+      "strictInformationBlock": 1860
+    },
+    {
+      "graph": 33,
+      "req": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "children": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        12,
+        13,
+        15
+      ],
+      "supports": 511,
+      "pairs": 8176,
+      "candidates": 8176,
+      "strictInformationBlock": 807
+    },
+    {
+      "graph": 34,
+      "req": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "children": [
+        4,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        13,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 35,
+      "req": [
+        0,
+        1,
+        1,
+        4
+      ],
+      "children": [
+        6,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        13,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 525
+    },
+    {
+      "graph": 36,
+      "req": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "children": [
+        8,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        13,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 702
+    },
+    {
+      "graph": 37,
+      "req": [
+        0,
+        1,
+        0,
+        5
+      ],
+      "children": [
+        10,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        13,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 600
+    },
+    {
+      "graph": 38,
+      "req": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "children": [
+        12,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        13,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 39,
+      "req": [
+        0,
+        1,
+        1,
+        5
+      ],
+      "children": [
+        14,
+        0,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        13,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 525
+    },
+    {
+      "graph": 40,
+      "req": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "children": [
+        0,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        14,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 41,
+      "req": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "children": [
+        2,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 42,
+      "req": [
+        0,
+        0,
+        3,
+        4
+      ],
+      "children": [
+        4,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 162
+    },
+    {
+      "graph": 43,
+      "req": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "children": [
+        6,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 44,
+      "req": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "children": [
+        8,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 267
+    },
+    {
+      "graph": 45,
+      "req": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "children": [
+        10,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 46,
+      "req": [
+        0,
+        0,
+        3,
+        5
+      ],
+      "children": [
+        12,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 162
+    },
+    {
+      "graph": 47,
+      "req": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "children": [
+        14,
+        4,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 48,
+      "req": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "children": [
+        0,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        14,
+        15
+      ],
+      "supports": 1023,
+      "pairs": 16368,
+      "candidates": 16368,
+      "strictInformationBlock": 702
+    },
+    {
+      "graph": 49,
+      "req": [
+        0,
+        1,
+        0,
+        6
+      ],
+      "children": [
+        2,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 267
+    },
+    {
+      "graph": 50,
+      "req": [
+        0,
+        0,
+        1,
+        6
+      ],
+      "children": [
+        4,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 267
+    },
+    {
+      "graph": 51,
+      "req": [
+        0,
+        1,
+        1,
+        6
+      ],
+      "children": [
+        6,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 254
+    },
+    {
+      "graph": 52,
+      "req": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "children": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        15
+      ],
+      "supports": 511,
+      "pairs": 8176,
+      "candidates": 8176,
+      "strictInformationBlock": 333
+    },
+    {
+      "graph": 53,
+      "req": [
+        0,
+        1,
+        0,
+        7
+      ],
+      "children": [
+        10,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 267
+    },
+    {
+      "graph": 54,
+      "req": [
+        0,
+        0,
+        1,
+        7
+      ],
+      "children": [
+        12,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 267
+    },
+    {
+      "graph": 55,
+      "req": [
+        0,
+        1,
+        1,
+        7
+      ],
+      "children": [
+        14,
+        8,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 254
+    },
+    {
+      "graph": 56,
+      "req": [
+        0,
+        0,
+        2,
+        6
+      ],
+      "children": [
+        0,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        14,
+        15
+      ],
+      "supports": 255,
+      "pairs": 4080,
+      "candidates": 4080,
+      "strictInformationBlock": 504
+    },
+    {
+      "graph": 57,
+      "req": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "children": [
+        2,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 58,
+      "req": [
+        0,
+        0,
+        3,
+        6
+      ],
+      "children": [
+        4,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 162
+    },
+    {
+      "graph": 59,
+      "req": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "children": [
+        6,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 60,
+      "req": [
+        0,
+        0,
+        2,
+        7
+      ],
+      "children": [
+        8,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        15
+      ],
+      "supports": 127,
+      "pairs": 2032,
+      "candidates": 2032,
+      "strictInformationBlock": 267
+    },
+    {
+      "graph": 61,
+      "req": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "children": [
+        10,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    },
+    {
+      "graph": 62,
+      "req": [
+        0,
+        0,
+        3,
+        7
+      ],
+      "children": [
+        12,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        15
+      ],
+      "supports": 63,
+      "pairs": 1008,
+      "candidates": 1008,
+      "strictInformationBlock": 162
+    },
+    {
+      "graph": 63,
+      "req": [
+        0,
+        1,
+        3,
+        7
+      ],
+      "children": [
+        14,
+        12,
+        8,
+        0
+      ],
+      "validHistories": [
+        0,
+        1,
+        3,
+        7,
+        15
+      ],
+      "supports": 31,
+      "pairs": 496,
+      "candidates": 496,
+      "strictInformationBlock": 129
+    }
+  ],
+  "examples": [
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        3
+      ],
+      "irreversible": 2,
+      "union": 3,
+      "intersection": 3,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        3
+      ],
+      "irreversible": 6,
+      "union": 3,
+      "intersection": 3,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        3
+      ],
+      "irreversible": 10,
+      "union": 3,
+      "intersection": 3,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        3
+      ],
+      "irreversible": 14,
+      "union": 3,
+      "intersection": 3,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        1,
+        3
+      ],
+      "irreversible": 0,
+      "union": 3,
+      "intersection": 1,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        1,
+        3
+      ],
+      "irreversible": 2,
+      "union": 3,
+      "intersection": 1,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        1,
+        3
+      ],
+      "irreversible": 4,
+      "union": 3,
+      "intersection": 1,
+      "maximal": 0,
+      "blocked": 1
+    },
+    {
+      "graph": 1,
+      "req": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "possibleHistories": [
+        1,
+        3
+      ],
+      "irreversible": 6,
+      "union": 3,
+      "intersection": 1,
+      "maximal": 0,
+      "blocked": 1
+    }
+  ]
+}
