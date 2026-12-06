@@ -1,14 +1,14 @@
 {
-  "source_records": 531,
-  "claim_records": 234,
+  "source_records": 670,
+  "claim_records": 317,
   "recommendation_records": 12,
-  "theme_records": 20,
+  "theme_records": 33,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 233
+    "extracted": 316
   },
   "claim_certainty": {
-    "not assessed": 234
+    "not assessed": 317
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -16,6 +16,13 @@
   "duplicate_theme_ids": [],
   "sources_without_primary_locator": [],
   "duplicate_primary_locator_strings": [
+    {
+      "locator": "https://doi.org/10.1093/jamia/ocx057",
+      "source_ids": [
+        "E516",
+        "E600"
+      ]
+    },
     {
       "locator": "https://doi.org/10.1186/s13012-025-01482-z",
       "source_ids": [
@@ -63,6 +70,13 @@
       "source_ids": [
         "E171",
         "E277"
+      ]
+    },
+    {
+      "locator": "https://www.who.int/publications/i/item/9789240070066",
+      "source_ids": [
+        "E226",
+        "E577"
       ]
     }
   ],
@@ -129,6 +143,46 @@
       ],
       "locator": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html",
       "reason": "Same OECD/European Commission digital implementation gap chapter, exact primary locator; preserve chapter-specific extraction notes."
+    },
+    {
+      "canonical": "E577",
+      "source_ids": [
+        "E226",
+        "E577"
+      ],
+      "locator": "https://www.who.int/publications/i/item/9789240070066",
+      "reason": "Same WHO 2023 second-edition WISN manual, exact WHO publication URL and ISBN 9789240070066."
+    },
+    {
+      "canonical": "E600",
+      "source_ids": [
+        "E516",
+        "E600"
+      ],
+      "locator": "https://doi.org/10.1093/jamia/ocx057",
+      "reason": "Same Larsen et al. 2018 downtime article, exact DOI; retain abstract and full-HTML extraction histories."
+    },
+    {
+      "canonical": "E248",
+      "source_ids": [
+        "E093",
+        "E248"
+      ],
+      "locator": "https://doi.org/10.1126/science.aeh7930",
+      "reason": "Same published Science sequential diagnosis article; PubMed identifier explicitly registered on both bibliographic lines.",
+      "basis": "publication_key",
+      "publication_key": "pmid:42912144"
+    },
+    {
+      "canonical": "E241",
+      "source_ids": [
+        "E241",
+        "E305"
+      ],
+      "locator": "https://doi.org/10.1016/j.jchf.2026.103422",
+      "reason": "Same final LINK-HF2 publication; common DOI explicitly registered on both bibliographic lines.",
+      "basis": "publication_key",
+      "publication_key": "doi:10.1016/j.jchf.2026.103422"
     }
   ],
   "unreconciled_primary_locator_groups": [],
@@ -138,7 +192,7 @@
   "unknown_recommendation_claim_links": [],
   "unknown_theme_claim_links": [],
   "claims_not_in_theme_registry": [],
-  "review_assignment_records": 234,
+  "review_assignment_records": 317,
   "review_package_count": 5,
   "unassigned_review_claims": [],
   "duplicate_review_claims": [],

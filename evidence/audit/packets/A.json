@@ -1138,6 +1138,431 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C245",
+      "priority": "first-pass",
+      "proposition": "Among 112 primary-care clinicians, median within-clinician repeat proportions were 26.2% (IQR 16.5–35.1) for best-practice advisories and 31.8% (25.6–38.2) for drug interaction/allergy alerts.",
+      "design": "retrospective cohort",
+      "setting": "Ambulatory primary care EHR data, 2010–2013",
+      "comparator": "Descriptive",
+      "outcome": "Within-clinician proportion of alerts repeated for same patient within year",
+      "existing_locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary main-text Results and Discussion",
+      "existing_limitations": "Main-text Results and Table 1 context; abstract reverses the approximate alert categories. Repeats may be relevant; not measured false positives.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E548",
+          "locator": "https://doi.org/10.1186/s12911-017-0430-8",
+          "preferred_source_id": "E548"
+        }
+      ],
+      "themes": [
+        "T23"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C246",
+      "priority": "first-pass",
+      "proposition": "Acceptance of best-practice reminders was associated with lower acceptance as reminders per encounter and repeat proportion increased; the reported relative decreases were about 30% per additional reminder and 10% per five percentage point increase in repeat proportion.",
+      "design": "retrospective cohort",
+      "setting": "112 ambulatory clinicians",
+      "comparator": "Variation in reminder load and repetition",
+      "outcome": "Reminder acceptance",
+      "existing_locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary main-text Results and Discussion",
+      "existing_limitations": "Discussion and Results; association not causation or effect of generalized workload. Drug-alert floor effects; no demonstrated desensitization pattern.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E548",
+          "locator": "https://doi.org/10.1186/s12911-017-0430-8",
+          "preferred_source_id": "E548"
+        }
+      ],
+      "themes": [
+        "T23"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C247",
+      "priority": "first-pass",
+      "proposition": "The desired order-response endpoint occurred after 111/194 intervention alerts and 20/148 control alerts. The trial ended early after four treatment-delay events in the intervention arm.",
+      "design": "randomized controlled trial",
+      "setting": "Two US academic medical centers",
+      "comparator": "Nearly hard-stop versus control",
+      "outcome": "No reordering within ten minutes; treatment delays",
+      "existing_locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "Primary abstract Results; alerts rather than unique patients, no comparative harm rate inferred. Adjusted odds ratio coding not resolved here.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E549",
+          "locator": "https://doi.org/10.1001/archinternmed.2010.324",
+          "preferred_source_id": "E549"
+        }
+      ],
+      "themes": [
+        "T23"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C248",
+      "priority": "first-pass",
+      "proposition": "In the systematic review of 32 studies, 16 reported process outcomes alone and 11 described adverse events or unintended consequences.",
+      "design": "systematic review",
+      "setting": "Heterogeneous EHR settings",
+      "comparator": "Hard-stop alert implementations, varied comparators",
+      "outcome": "Reporting of process outcomes and unintended effects",
+      "existing_locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results and PMC excerpts",
+      "existing_limitations": "Counts of studies, not patient risk; overlaps primary reports and reporting bias possible.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E550",
+          "locator": "https://doi.org/10.1093/jamia/ocy112",
+          "preferred_source_id": "E550"
+        }
+      ],
+      "themes": [
+        "T23"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C249",
+      "priority": "first-pass",
+      "proposition": "In nine Dutch ICUs, a tailored decision-support intervention reduced the adjusted high-risk drug-combination administration endpoint by 12% (95% CI 5–18%); unadjusted per-patient means per 1,000 administrations were 26.2 (SD 53.4; n=5,534) versus 35.6 (65.0; n=4,353).",
+      "design": "cluster randomized stepped-wedge trial",
+      "setting": "9 ICUs; 9,887 adults included, 2018–2019",
+      "comparator": "ICU-tailored high-risk alerts versus baseline",
+      "outcome": "Administered high-risk combinations per 1,000 drug administrations per patient",
+      "existing_locator": "research/evidence-pilots/attention-budget/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "Primary indexed abstract Findings; adjusted relative decrease distinct from crude means. No patient harm or AI effect established.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E551",
+          "locator": "https://doi.org/10.1016/S0140-6736(23)02465-0",
+          "preferred_source_id": "E551"
+        }
+      ],
+      "themes": [
+        "T23"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C268",
+      "priority": "first-pass",
+      "proposition": "Seven AKI prediction models developed using 2003 VA hospital admissions were evaluated across nine subsequent years. Discrimination was maintained, while calibration declined with increasing risk overprediction.",
+      "design": "retrospective longitudinal validation",
+      "setting": "US Veterans Affairs hospital admissions",
+      "comparator": "Seven regression and ML methods across time",
+      "outcome": "Discrimination and calibration",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "existing_limitations": "Indexed abstract; predictive performance not clinical effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E570",
+          "locator": "https://doi.org/10.1093/jamia/ocx030",
+          "preferred_source_id": "E570"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C269",
+      "priority": "first-pass",
+      "proposition": "The authors evaluated an adaptive sliding-window calibration-drift detection method in simulated data and clinical case studies; the method identified drift and returned data windows intended to inform updating.",
+      "design": "methodological evaluation",
+      "setting": "Simulation and clinical case studies",
+      "comparator": "Adaptive monitoring method",
+      "outcome": "Detection and returned update data window",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "existing_limitations": "No numerical effect extracted; no prospective patient outcome or automatic update authorization.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E571",
+          "locator": "https://doi.org/10.1016/j.jbi.2020.103611",
+          "preferred_source_id": "E571"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C270",
+      "priority": "first-pass",
+      "proposition": "Among 26,864 prospectively evaluated encounters, AUROC was 0.767 (95% CI 0.737–0.801) and Brier score 0.189 (0.186–0.191), versus retrospective AUROC 0.778 (0.744–0.815) and Brier 0.163 (0.161–0.165). The authors attributed the gap primarily to infrastructure rather than temporal shift.",
+      "design": "prospective validation with retrospective comparisons",
+      "setting": "Healthcare-associated infection risk prediction, retrospective 2019–2020 and prospective July 2020–June 2021",
+      "comparator": "Retrospective versus prospective pipeline/period",
+      "outcome": "AUROC and Brier score",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; PMLR HTML abstract",
+      "existing_limitations": "Not randomized; decomposition relies on study design and assumptions; no clinical outcome.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E572",
+          "locator": "https://proceedings.mlr.press/v149/otles21a.html",
+          "preferred_source_id": "E572"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C271",
+      "priority": "first-pass",
+      "proposition": "In 3,035 unique adult ED visits with blood cultures, mean monthly AUROC, AUPRC and Brier scores were 0.78, 0.41 and 0.10. No metric points outside the reported statistical control ranges were detected over the year.",
+      "design": "real-time longitudinal observational evaluation",
+      "setting": "Amsterdam UMC; October 2021–September 2022",
+      "comparator": "Monthly monitored model performance",
+      "outcome": "Discrimination, precision-recall and Brier score",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; PubMed Findings and figure captions",
+      "existing_limitations": "No detected signal does not rule out clinically important drift, subgroup harm or future deterioration.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E573",
+          "locator": "https://doi.org/10.1016/j.ebiom.2023.104823",
+          "preferred_source_id": "E573"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C272",
+      "priority": "first-pass",
+      "proposition": "A systematic review included 15 of 4,457 identified publications; calibration deterioration was reported in 11 and discrimination deterioration in three. The authors found mitigation more consistently preserved calibration than discrimination.",
+      "design": "systematic review",
+      "setting": "Clinical ML temporal-shift studies",
+      "comparator": "Various mitigation methods",
+      "outcome": "Reported calibration and discrimination change",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "existing_limitations": "Counts of studies, not patient risks or pooled intervention effects; overlap with primary studies unresolved.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E574",
+          "locator": "https://doi.org/10.1055/s-0041-1735184",
+          "preferred_source_id": "E574"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C273",
+      "priority": "first-pass",
+      "proposition": "In a retrospective CXR-14 model audit, pneumothorax AUROC was 0.87 overall, 0.94 for the chest-drain subgroup and 0.77 without drains; 80% of test pneumothoraces had a drain.",
+      "design": "retrospective error audit",
+      "setting": "CXR-14 test dataset; one pretrained model",
+      "comparator": "Image subgroups with versus without chest drains",
+      "outcome": "AUROC by clinically meaningful subgroup",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; PMC Results section 4.2",
+      "existing_limitations": "Dataset/model specific; not clinical deployment or incidence; no subgroup CI extracted.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E575",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7665161/",
+          "preferred_source_id": "E575"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C274",
+      "priority": "first-pass",
+      "proposition": "A prognostic study used records from general internal medicine wards of seven Toronto hospitals between January 2010 and August 2020 to evaluate label-agnostic shift detection and transfer or continual learning for mortality prediction.",
+      "design": "retrospective prognostic study",
+      "setting": "Seven Toronto hospitals, historical EHR records",
+      "comparator": "Monitoring and adaptation strategies",
+      "outcome": "Predictive performance and shift detection",
+      "existing_locator": "research/evidence-pilots/lifecycle-assurance/EVIDENCE.md; primary abstract",
+      "existing_limitations": "Primary indexed record only; no numerical performance claim extracted; not prospective outcome evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E576",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.13685",
+          "preferred_source_id": "E576"
+        }
+      ],
+      "themes": [
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C307",
+      "priority": "first-pass",
+      "proposition": "Among 2,428 reviewed records of hospitalized adults who died or were transferred to ICU in 29 hospitals, 550 had an adjudicated diagnostic error (reported estimate 23.0%, 95% CI 20.9–25.3%).",
+      "design": "Multicenter retrospective cohort",
+      "setting": "US medical inpatients with selected deterioration/death triggers, 2019",
+      "comparator": "Descriptive retrospective adjudication",
+      "outcome": "Adjudicated diagnostic error in selected records",
+      "existing_locator": "Publisher-indexed Abstract Results; indexed PMC Methods and Results",
+      "existing_limitations": "Not prevalence among all inpatients or a causal estimate of preventability; indexed passages only; independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E661",
+          "locator": "https://doi.org/10.1001/jamainternmed.2023.7347",
+          "preferred_source_id": "E661"
+        }
+      ],
+      "themes": [
+        "T31"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C308",
+      "priority": "first-pass",
+      "proposition": "The DDX-BRO randomized cluster crossover trial reported the composite diagnostic quality risk outcome in 100/559 intervention and 119/645 control patients (adjusted OR 0.96, 95% CI 0.71–1.3, as displayed in the publisher summary).",
+      "design": "Multicenter multiple-period cluster randomized crossover superiority trial",
+      "setting": "Four Swiss emergency departments, selected symptoms, 2022–2023",
+      "comparator": "Computerized diagnostic support versus ordinary diagnostic process",
+      "outcome": "Composite of unscheduled care, changed diagnosis, unexpected ICU admission or death within defined windows",
+      "existing_locator": "Publisher-indexed Summary Findings and Methods",
+      "existing_limitations": "No demonstrated superiority; composite is not adjudicated harm or pure diagnostic accuracy; not equivalence, all ED presentations, or a modern LLM trial; full-text appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E662",
+          "locator": "https://doi.org/10.1016/S2589-7500(24)00250-4",
+          "preferred_source_id": "E662"
+        }
+      ],
+      "themes": [
+        "T31"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C309",
+      "priority": "first-pass",
+      "proposition": "A secondary analysis of 1,204 DDx-BRO participants found 101 physician-rated diagnostic label discrepancies. ICD-10 similarity algorithms yielded AUCs 0.94–0.95 against that rating; at a two-step cutoff the simplest method identified all rated discrepancies and incorrectly flagged 162 non-discrepant cases.",
+      "design": "Secondary diagnostic-method validation analysis",
+      "setting": "Same four Swiss EDs and selected DDx-BRO cohort",
+      "comparator": "Automated ICD-10 hierarchy-based discrepancy screen versus clinician label rating",
+      "outcome": "Detection of diagnostic label discrepancy",
+      "existing_locator": "Publisher HTML Results, Tables 1–2 and Discussion",
+      "existing_limitations": "Not an independent cohort, definitive diagnostic error or harm measure. No documented follow-up assumed no changed diagnosis; imperfect reference and threshold selection; no prospective external validation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E663",
+          "locator": "https://doi.org/10.1186/s13049-026-01572-x",
+          "preferred_source_id": "E663"
+        }
+      ],
+      "themes": [
+        "T31"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C310",
+      "priority": "first-pass",
+      "proposition": "The same secondary analysis reported 303/1,204 patients discharged without subsequent hospitalization or documented follow-up with a GP or clinic; no documented follow-up care was treated as no change in diagnosis. Reported rater agreement was approximately kappa 0.4.",
+      "design": "Secondary methodological analysis",
+      "setting": "Same DDx-BRO cohort",
+      "comparator": "Descriptive follow-up availability and reviewer agreement",
+      "outcome": "Documentation-based outcome ascertainment and rating agreement",
+      "existing_locator": "Publisher HTML Methods Reference standard, Results and Discussion",
+      "existing_limitations": "Absence of documented care is not verified absence of error. No inference that all 303 were uncontactable. Kappa is not individual reviewer accuracy.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E663",
+          "locator": "https://doi.org/10.1186/s13049-026-01572-x",
+          "preferred_source_id": "E663"
+        }
+      ],
+      "themes": [
+        "T31"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C311",
+      "priority": "first-pass",
+      "proposition": "A 2026 mixed-methods analysis accompanying DDx-BRO reported fewer senior-physician consultations during intervention periods; users rated the computerized system supportive in 23% of cases when asked.",
+      "design": "Mixed-methods exploratory analysis and preplanned substudy",
+      "setting": "Same DDx-BRO trial and accompanying workflow observations across four Swiss EDs",
+      "comparator": "Intervention versus control periods and user reports",
+      "outcome": "Advice-seeking and perceived support",
+      "existing_locator": "PubMed opened Abstract Results and Methods",
+      "existing_limitations": "Abstract only; no effect-size extraction for senior consultations; no evidence of clinical mediation, harm or safety of reducing supervision; shared trial cohort.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E664",
+          "locator": "https://doi.org/10.1515/dx-2026-0025",
+          "preferred_source_id": "E664"
+        }
+      ],
+      "themes": [
+        "T31"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

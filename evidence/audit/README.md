@@ -121,3 +121,7 @@ The [reference-resolution supplement](reference-resolution/README.md) adds seven
 ## Publication identity recheck — 6 December 2026
 
 The [bounded identity review](PUBLICATION_IDENTITY_RECHECK_20261206.md) records four verified duplicate-publication pairs across eight source records and the directly dependent claim sets. Stable source IDs and primary locator lines remain unchanged. Formal alias registration and regenerated reviewer artifacts remain pending; do not interpret source counts as independent evidence.
+
+## 6 December 2026: validated publication-identity integration
+
+The four identity pairs in the [dated review](PUBLICATION_IDENTITY_RECHECK_20261206.md) are now formally declared. Exact primary-locator matching remains the default. Cross-locator groups require an explicit shared DOI or PubMed identifier on every member's first bibliographic line; a matching identifier only in a contextual note does not suffice. The original primary locators and stable IDs are preserved. Executed the exact pure release model against pinned registers at `7aff19b5138ce3090da601b2bbeb8207b5181bb6`: 1430 structural assertions passed, zero compile errors/warnings, 670 source records, 317 claims, 11 declared identity groups, and 661 distinct primary locator strings. All nine generated outputs were regenerated. Counts are not independent publications or clinical effects. Native checkout CLI, external scientific appraisal and rendered-book review remain pending.

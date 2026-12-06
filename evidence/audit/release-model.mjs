@@ -6,7 +6,8 @@ export function compile(input){
  function register(kind,id,pattern,record,deps){if(typeof id!=="string"||!pattern.test(id)){errors.push(`invalid ${kind} id`);return}if(nodes.has(id)){errors.push(`duplicate ${id}`);return}nodes.set(id,{kind,record});edges.set(id,uniq(deps));}
  const pieces=sourceText.split(/^## (E\d+)[ \t]*\r?$/m);
  const locators=new Map(),sourceList=[];
- for(let i=1;i<pieces.length;i+=2){const id=pieces[i],body=pieces[i+1].split(/^## /m)[0].trim();const match=body.match(/https?:\/\/[^\s<>"\]]+/);const locator=match?match[0].replace(/[.,;)]$/,""):null;assert(!!locator,`${id}: missing primary locator`);sourceList.push({id,locator});register("source",id,/^E\d+$/, {id,locator},[]);if(locator){if(!locators.has(locator))locators.set(locator,[]);locators.get(locator).push(id);}}
+ const publicationKeys=line=>{const out=new Set();for(const m of line.matchAll(/https?:\/\/[^\s<>"\]]+/g)){const u=m[0].replace(/[.,;)]$/,""),doi=u.match(/^https:\/\/doi\.org\/(10\.\d{4,9}\/[A-Za-z0-9._;()/:+-]+)$/i),pmid=u.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/?$/);if(doi)out.add("doi:"+doi[1].toLowerCase());if(pmid)out.add("pmid:"+pmid[1]);}return [...out].sort();};
+ for(let i=1;i<pieces.length;i+=2){const id=pieces[i],body=pieces[i+1].split(/^## /m)[0].trim();const match=body.match(/https?:\/\/[^\s<>"\]]+/);const locator=match?match[0].replace(/[.,;)]$/,""):null;assert(!!locator,`${id}: missing primary locator`);sourceList.push({id,locator,publicationKeys:publicationKeys(body.split(/\r?\n/,1)[0])});register("source",id,/^E\d+$/, {id,locator},[]);if(locator){if(!locators.has(locator))locators.set(locator,[]);locators.get(locator).push(id);}}
  assert(sourceList.length>0,"empty source register");
  function links(row,key,pattern,required=false){const v=row[key];assert(Array.isArray(v),`${row.id}: ${key} not array`);const arr=list(v);assert(!required||arr.length>0,`${row.id}: missing ${key}`);assert(arr.every(x=>typeof x==="string"&&pattern.test(x)),`${row.id}: invalid ${key}`);assert(new Set(arr).size===arr.length,`${row.id}: duplicate ${key}`);return arr.filter(x=>typeof x==="string");}
  for(const c of claims){for(const k of ["text","type","design","status","certainty","limitations","locator"])assert(typeof c[k]==="string"&&c[k].trim().length>0,`${c.id}: missing ${k}`);register("claim",c.id,/^C\d+$/,c,links(c,"sources",/^E\d+$/,true));}
@@ -31,13 +32,16 @@ export function compile(input){
   assert(valid,`invalid source alias group: ${group.canonical}`);
   if(!valid)continue;
   const locator=sourceById.get(group.canonical).locator;
-  const same=!!locator&&members.every(id=>sourceById.get(id).locator===locator);
+  const basis=group.basis??"primary_locator";
+  const samePrimary=!!locator&&members.every(id=>sourceById.get(id).locator===locator);
+  const samePublication=basis==="publication_key"&&typeof group.publication_key==="string"&&members.every(id=>sourceById.get(id).publicationKeys.includes(group.publication_key));
+  const same=basis==="primary_locator"?samePrimary&&group.publication_key===undefined:samePublication;
   assert(same,`source alias locator mismatch: ${group.canonical}`);
   const disjoint=members.every(id=>!aliasMembership.has(id));
   assert(disjoint,`overlapping source alias group: ${group.canonical}`);
   if(!same||!disjoint)continue;
   for(const id of members)aliasMembership.set(id,group.canonical);
-  identityGroups.push({canonical:group.canonical,source_ids:members.slice().sort(),locator,reason:group.reason});
+  identityGroups.push({canonical:group.canonical,source_ids:members.slice().sort(),locator,reason:group.reason,...(basis==="publication_key"?{basis,publication_key:group.publication_key}:{} )});
  }
  const identityImpact=identityGroups.map(g=>{
   const affected=new Set(g.source_ids.flatMap(id=>impact(id).map(x=>x.id)));
@@ -105,6 +109,13 @@ export function verify(compile,outputs,input){
    x=>x.sourceAliases.groups[0].aliases.push(x.sourceAliases.groups[1].canonical),
    x=>x.sourceAliases.groups[0].reason=""
   ]){const x=clone(input);mutate(x);check(compile(x).errors.length>0,"invalid alias group rejected");}
+ }
+ for(const g of (input.sourceAliases?.groups??[]).filter(g=>g.basis==="publication_key")){
+  const corrupt=(mutate,message)=>{const x=clone(input);const target=x.sourceAliases.groups.find(z=>z.canonical===g.canonical);mutate(x,target);const r=compile(x);check(r.errors.some(e=>e.includes("source alias locator mismatch: "+g.canonical)),message);let rejected=false;try{outputs(r)}catch{rejected=true;}check(rejected,message+" publication gate");};
+  corrupt((x,t)=>{t.publication_key="pmid:9999999999"},"unshared publication key");
+  corrupt((x,t)=>{t.basis="unrecognized"},"unrecognized alias basis");
+  corrupt((x,t)=>{t.basis="primary_locator";delete t.publication_key},"cross-locator group cannot bypass publication key");
+  corrupt((x,t)=>{const id=t.aliases[0],parts=x.sourceText.split(new RegExp("(^## "+id+"[ \\t]*\\r?$)","m"));const lines=parts[2].split("\n"),idx=lines.findIndex(l=>l.trim());const original=lines[idx];lines[idx]="Bibliographic test https://example.invalid/"+id;lines.push(original);parts[2]=lines.join("\n");x.sourceText=parts.join("");},"identifier in notes alone is insufficient");
  }
  const x=clone(input);x.claims[0].text+=" (synthetic mutation)";const next=outputs(compile(x)),before=outputs(a);check(Object.keys(next).some(k=>next[k]!==before[k]),"claim text changes packet");
  return n;
