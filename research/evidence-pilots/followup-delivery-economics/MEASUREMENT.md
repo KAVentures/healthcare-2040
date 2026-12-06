@@ -107,6 +107,13 @@ The [random audit package](../../simulations/audit-uncertain-observations/README
 The guarantee requires a valid binary endpoint for every eligible record, a correct roster, uniform fixed-size selection within each fixed stratum and independently justified error constraints. A cap inferred probabilistically is not a deterministic guarantee; account for its own uncertainty. A shared error cap must be enforced across the stated scope. Neither unknown-as-negative nor complete-case shortcuts preserve the guarantee under arbitrary observation faults. No outcome-adaptive sample size, optional stopping, causal effect or subgroup disparity inference is established by the package. Protect necessary care and obtain qualified independent review of the actual design.
 
 
+## Versioned monitoring and registered repeated looks
+
+The [versioned monitoring study](../../simulations/versioned-monitoring-assurance/README.md) extends fixed-size probability audits to prespecified multiple prefix looks on a frozen finite roster. Its simultaneous confidence sets retain candidate true totals compatible with unknown and fallible recorded outcomes, under explicit justified error caps. It also illustrates why pooled old/new-version outcome rates cannot establish current-version outcomes. Confidence-sequence methods provide established context for sequential sampling without replacement.[^hc-e611]
+
+The [operational monitoring playbook](../../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) specifies exposure identity, release changes, independent outcome verification, risk-ledger scope, incident response and ongoing clinical continuity. Do not attach late outcomes to the latest version merely because they are observed later. Record assigned strategy and actual exposure separately, including mixed or unknown exposures. A fixed cohort confidence guarantee does not apply to a changing outcome definition, unregistered sampling procedure or moving patient population. Qualified independent clinical and statistical review is required for actual repeated-release and comparative evaluation.
+
+
 ## References
 
 [^hc-e634]: National Research Council. The Prevention and Treatment of Missing Data in Clinical Trials. Washington, DC: The National Academies Press; 2010. https://doi.org/10.17226/12955. [Canonical E634](../../../evidence/SOURCES.md#e634). Official publisher summary and indexed analysis and sensitivity chapters rechecked 2026-12-05.
@@ -123,3 +130,5 @@ Independent methodological, clinical, economic, legal and privacy review remains
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../../evidence/SOURCES.md#e660).
 
 [^hc-e560]: Wang W. Exact Optimal Confidence Intervals for Hypergeometric Parameters. J Am Stat Assoc. 2015;110(512):1491–1499. https://doi.org/10.1080/01621459.2014.966191. Author institutional repository abstract and metadata checked 2026-12-06; methodological context only. [Canonical E560](../../../evidence/SOURCES.md#e560).
+
+[^hc-e611]: Waudby-Smith I, Ramdas A. Confidence sequences for sampling without replacement. Advances in Neural Information Processing Systems 33 (2020). https://proceedings.neurips.cc/paper/2020/hash/e96c7de8f6390b1e6c71556e4e0a4959-Abstract.html. Official proceedings abstract rechecked 2026-12-06; methodological context. [Canonical E611](../../../evidence/SOURCES.md#e611).
