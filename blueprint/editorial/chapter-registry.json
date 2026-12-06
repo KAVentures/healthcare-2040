@@ -984,6 +984,26 @@
       ],
       "qualification": "Separate global burden estimate, randomized reader performance, proposed treatment intensity, overlapping review and newer reader study. Explicitly flag inconsistent specificity interval and unvalidated review screening; no patient outcome or automatic treatment claim.",
       "review_status": "pending"
+    },
+    {
+      "id": "T44",
+      "title": "Kidney care, actionable decision support and longitudinal outcomes",
+      "chapters": {
+        "policymakers": "Kidney care: invest in outcomes rather than alert volume",
+        "healthcare-professionals": "Kidney care: detection, clinical decisions and longitudinal follow-up",
+        "public": "Kidney care: a warning is not the same as better health"
+      },
+      "claims": [
+        "C376",
+        "C377",
+        "C378",
+        "C379",
+        "C380",
+        "C381",
+        "C382"
+      ],
+      "qualification": "Separate acute inpatient injury, chronic disease primary care, and transplant follow-up. Conventional alerts, human recommendations, and AI risk prediction are distinct interventions; process and clinical outcomes must not be conflated.",
+      "review_status": "pending"
     }
   ]
 }

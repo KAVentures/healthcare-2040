@@ -3974,6 +3974,186 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C376",
+      "priority": "first-pass",
+      "proposition": "In a multicenter randomized trial of 6,030 inpatients with acute kidney injury, an electronic alert did not significantly improve the composite of AKI progression, dialysis or death: 653/3,059 (21.3%) vs 622/2,971 (20.9%), RR 1.02 (95% CI 0.93–1.13).",
+      "design": "Multicenter randomized trial",
+      "setting": "Six hospitals, hospitalized patients with AKI",
+      "comparator": "Electronic AKI alert versus usual care",
+      "outcome": "Composite patient outcome",
+      "existing_locator": "Abstract, Results",
+      "existing_limitations": "Conventional alert; confidence interval does not establish equivalence or exclude clinically relevant effects in either direction.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E707",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/33461986/",
+          "preferred_source_id": "E707"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C377",
+      "priority": "first-pass",
+      "proposition": "The same trial reported a higher composite-event risk in a subgroup at two nonteaching hospitals (n=765; RR 1.49, 95% CI 1.12–1.98).",
+      "design": "Randomized trial subgroup analysis",
+      "setting": "Two nonteaching hospitals in the six-hospital trial",
+      "comparator": "Alert versus usual care",
+      "outcome": "Composite patient outcome, subgroup",
+      "existing_locator": "Abstract, Results",
+      "existing_limitations": "Site subgroup is not independent replication or proof of universal harm; important signal for context-specific monitoring.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E707",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/33461986/",
+          "preferred_source_id": "E707"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C378",
+      "priority": "first-pass",
+      "proposition": "In a randomized trial of 4,003 hospitalized patients with AKI, a physician/pharmacist action team delivered individualized EHR recommendations; the 14-day composite occurred in 395/1,999 (19.8%) versus 369/2,004 (18.4%), absolute difference +1.4 percentage points (95% CI −1.1 to +3.8).",
+      "design": "Multicenter randomized trial",
+      "setting": "Seven hospitals, two health systems",
+      "comparator": "Human-team recommendations versus usual care",
+      "outcome": "AKI progression, dialysis or death",
+      "existing_locator": "Indexed abstract and Table 2",
+      "existing_limitations": "No significant primary patient-outcome benefit; direct full text unavailable; human specialist service, not an AI efficacy trial.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E708",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11669049/",
+          "preferred_source_id": "E708"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C379",
+      "priority": "first-pass",
+      "proposition": "In the action-team trial, 2,459/7,270 (33.8%) recommendations were implemented within 24 hours in the intervention arm versus 1,766/7,269 (24.3%) corresponding recommendations in controls, +9.5 percentage points (95% CI 8.1–11.0).",
+      "design": "Randomized trial process outcome",
+      "setting": "Same AKI randomized trial",
+      "comparator": "Delivered versus undelivered recommendations",
+      "outcome": "Recommendation-level documented implementation",
+      "existing_locator": "Indexed Table 2",
+      "existing_limitations": "Denominator is recommendations, not patients; cannot infer clinical benefit or causal mediation from this contrast.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E708",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11669049/",
+          "preferred_source_id": "E708"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C380",
+      "priority": "first-pass",
+      "proposition": "In the six-month phase 1 report of a cluster randomized CKD trial (30 centers, 3,390 participants), both arms received nephrologist training; adding decision support did not significantly improve CKD diagnosis relative to control (adjusted OR 0.91, 95% CI 0.72–1.14). Follow-up was available for 3,055 participants.",
+      "design": "Cluster randomized trial",
+      "setting": "Chinese primary care centers",
+      "comparator": "Training plus CDSS versus training",
+      "outcome": "Diagnosis; six-month phase 1",
+      "existing_locator": "Abstract, Methods and Results",
+      "existing_limitations": "No untreated or no-training comparison; within-arm improvements cannot be attributed causally to training. Long-term kidney/cardiovascular hospitalization endpoint not reported in this publication.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E709",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42101841/",
+          "preferred_source_id": "E709"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C381",
+      "priority": "first-pass",
+      "proposition": "A randomized AI risk prediction trial in kidney transplant recipients with impaired graft function (n=76) reported patient-reported discussion of treatment options after graft loss in 14/36 (39%) versus 16/40 (40%) at 12 months (P=1). Secondary outcomes were not significantly different.",
+      "design": "Randomized trial",
+      "setting": "Kidney transplant follow-up",
+      "comparator": "EHR-embedded AI risk prediction versus control",
+      "outcome": "Patient-reported treatment-option conversations",
+      "existing_locator": "Abstract, Results",
+      "existing_limitations": "Small sample; reported low or variable tool use; no evidence here of clinical equivalence, improved graft survival or replacement of clinician counseling.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E710",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42135463/",
+          "preferred_source_id": "E710"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C382",
+      "priority": "first-pass",
+      "proposition": "The transplant trial protocol planned 122 participants, while the result publication randomized 76. The result abstract lists a shortened trial identifier (NCT0605651); indexed Methods and protocol use NCT06056518.",
+      "design": "Source-integrity observation",
+      "setting": "Same transplant study",
+      "comparator": "Protocol versus trial report",
+      "outcome": "Enrollment and registration concordance",
+      "existing_locator": "Protocol planned sample; results abstract and indexed Methods",
+      "existing_limitations": "Same underlying trial; do not count as two efficacy studies. Reason for enrollment shortfall not established by this extraction.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E710",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42135463/",
+          "preferred_source_id": "E710"
+        },
+        {
+          "id": "E711",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38557315/",
+          "preferred_source_id": "E711"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

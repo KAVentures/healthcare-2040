@@ -5472,6 +5472,105 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
+    },
+    {
+      "claim": "C376",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E707"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C377",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E707"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C378",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E708"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C379",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E708"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C380",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E709"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C381",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E710"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C382",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E710",
+        "E711"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
     }
   ]
 }
