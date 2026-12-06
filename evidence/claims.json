@@ -6207,14 +6207,14 @@
       "sources": [
         "E714"
       ],
-      "locator": "Indexed primary abstract Results",
+      "locator": "Indexed primary abstract Results and final publisher HTML per-protocol Results paragraph",
       "setting": "Two Australian tertiary hospitals; stable COPD",
       "comparator": "Structured home rehabilitation versus centre-based programme",
       "outcome": "Six-minute walk distance at eight weeks",
       "design": "Randomized equivalence trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not unsupervised AI; long-term functional noninferiority not established. Conflicting indexed 12-month numerical excerpt requires full-text check; no long-term point estimate used here."
+      "limitations": "Not unsupervised AI; long-term functional noninferiority not established. At 12 months, ITT and programme-completer per-protocol estimates differ by analysis population, not contradictory reporting; neither excludes inferiority. Indexed source reconciliation only; independent full-text appraisal outstanding."
     },
     {
       "id": "C387",
