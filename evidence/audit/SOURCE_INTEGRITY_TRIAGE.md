@@ -83,3 +83,14 @@ Pinned at [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/7366
 ## 6 December 2026 — atrial fibrillation review extraction discrepancy
 
 E752 reports two pooled prescription estimates (abstract/Results versus GRADE Table 3) and sparse secondary event counts requiring reconciliation against E751 and other underlying trials. C440–C441 retain the reported discrepancy rather than claiming a corrected value or confirmed clinical benefit. Review exact endpoint, eligible subsets, event extraction, cluster adjustment, confidence intervals and original forest plots; independent appraisal remains pending. [Targeted review and audit](../../research/evidence-reviews/2026-af-treatment-selection.md). E753 is the BRAIN-AF report; E754 corrects duplicated consortium names only, not a separate trial.
+
+## 6 December 2026 — E757 identity reconciled (editorial extraction; not independent appraisal)
+
+A search snippet concatenated an adjacent editorial's citation with the meta-analysis. Exact title/DOI searches, institutional records and the editorial's own PubMed entry identify distinct publications:
+
+| Record | DOI | PMID | Pages | Type |
+|---|---|---|---|---|
+| McIntyre et al., E757 | [067512](https://doi.org/10.1161/CIRCULATIONAHA.123.067512) | [37952187](https://pubmed.ncbi.nlm.nih.gov/37952187/) | 981–988 | Two-trial synthesis |
+| Patel and Ruff | [067919](https://doi.org/10.1161/CIRCULATIONAHA.123.067919) | [38527139](https://pubmed.ncbi.nlm.nih.gov/38527139/) | 989–992 | Accompanying editorial |
+
+Source metadata corroboration: [McMaster](https://experts.mcmaster.ca/scholarly-works/3309118), [Duke](https://scholars.duke.edu/publication/1608754). PMID restored to E757 and copied footnotes; no numeric claim changes. The editorial is not primary efficacy evidence. Full methods appraisal and correction surveillance remain open.
