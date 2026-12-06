@@ -5220,6 +5220,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C358",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E202"
+      ],
+      "theme_ids": [
+        "T41"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, intervention content, noninferiority margin and analysis populations, missingness, functional outcomes, harms, adherence, transferability and cost."
+    },
+    {
+      "claim": "C359",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E696"
+      ],
+      "theme_ids": [
+        "T41"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, intervention content, noninferiority margin and analysis populations, missingness, functional outcomes, harms, adherence, transferability and cost."
+    },
+    {
+      "claim": "C360",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E205"
+      ],
+      "theme_ids": [
+        "T41"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, intervention content, noninferiority margin and analysis populations, missingness, functional outcomes, harms, adherence, transferability and cost."
+    },
+    {
+      "claim": "C361",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E697"
+      ],
+      "theme_ids": [
+        "T41"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, intervention content, noninferiority margin and analysis populations, missingness, functional outcomes, harms, adherence, transferability and cost."
+    },
+    {
+      "claim": "C362",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E697"
+      ],
+      "theme_ids": [
+        "T41"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, intervention content, noninferiority margin and analysis populations, missingness, functional outcomes, harms, adherence, transferability and cost."
     }
   ]
 }

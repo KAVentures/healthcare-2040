@@ -927,6 +927,24 @@
       ],
       "qualification": "Official population estimate, distinct conventional monitoring trials, cluster/time confounding, beneficial bundle and linked economic analysis. Separate maternal/infant denominators, process, clinical outcomes and AI increment.",
       "review_status": "pending"
+    },
+    {
+      "id": "T41",
+      "title": "Rehabilitation delivery, functional outcomes and accessible hybrid support",
+      "chapters": {
+        "policymakers": "Fund rehabilitation access and functional recovery, not device adoption",
+        "healthcare-professionals": "Design hybrid rehabilitation around individual function and safe support",
+        "public": "Rehabilitation that fits your life and supports real recovery"
+      },
+      "claims": [
+        "C358",
+        "C359",
+        "C360",
+        "C361",
+        "C362"
+      ],
+      "qualification": "Separate AI-driven cognitive trial, conventional dose-matched motor trial included in review, and multimodal monitoring bundle. Noninferiority is specific to tested margins and populations; no general superiority, therapist substitution or staffing claim.",
+      "review_status": "pending"
     }
   ]
 }

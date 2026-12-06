@@ -3824,6 +3824,156 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C357",
+      "priority": "first-pass",
+      "proposition": "WHO's 2025 fact sheet reports an estimated 260,000 maternal deaths worldwide in 2023 and an approximately 40% decline in the global maternal mortality ratio from 2000 to 2023.",
+      "design": "Official population estimates",
+      "setting": "Global interagency modelled estimates",
+      "comparator": "Calendar-year comparison",
+      "outcome": "Maternal deaths and maternal mortality ratio",
+      "existing_locator": "Official WHO fact-sheet indexed key facts and report landing page",
+      "existing_limitations": "Modelled estimates not direct enumeration, not current 2026 count, attributable fraction or AI-preventable deaths. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E695",
+          "locator": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
+          "preferred_source_id": "E695"
+        }
+      ],
+      "themes": [
+        "T40"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C358",
+      "priority": "first-pass",
+      "proposition": "In a selected subacute stroke population with cognitive impairment, 63 participants were randomized to self-guided AI-driven or therapist-supervised cognitive telerehabilitation using the same platform. The reported difference in K-MMSE2 change was −0.55 points (95% CI −2.13 to 1.03), meeting the prespecified noninferiority margin of −4 points; 55 completed.",
+      "design": "Randomized noninferiority trial",
+      "setting": "Multicenter subacute stroke trial, 24 planned sessions over six weeks",
+      "comparator": "Self-guided AI-driven versus therapist-supervised on same mobile platform",
+      "outcome": "Global cognition score change",
+      "existing_locator": "Direct abstract and indexed primary Methods and section 3.3",
+      "existing_limitations": "Final analysis required at least 16 sessions; sensory and digital-literacy exclusions; noninferiority is endpoint-, margin- and population-specific. Not full functional equivalence or evidence for broad replacement.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E202",
+          "locator": "https://doi.org/10.3389/fneur.2025.1636017",
+          "preferred_source_id": "E202"
+        }
+      ],
+      "themes": [
+        "T41"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C359",
+      "priority": "first-pass",
+      "proposition": "A dose-matched US trial randomized 124 adults with arm motor deficits after stroke across 11 sites. Adjusted home telerehabilitation minus clinic change in arm Fugl-Meyer score was +0.06 points (95% CI −2.14 to 2.26), meeting the 2.47-point noninferiority margin.",
+      "design": "Assessor-blinded randomized noninferiority trial",
+      "setting": "Adults four to 36 weeks after stroke",
+      "comparator": "Home telerehabilitation versus in-clinic, 36 matched 70-minute sessions",
+      "outcome": "Arm motor function approximately 30 days after therapy",
+      "existing_locator": "PubMed Abstract Results and Methods",
+      "existing_limitations": "Conventional therapist-involved remote delivery; limited population and endpoint. Disclosed patents/licensing; no AI or economic effect estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E696",
+          "locator": "https://doi.org/10.1001/jamaneurol.2019.1604",
+          "preferred_source_id": "E696"
+        }
+      ],
+      "themes": [
+        "T41"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C360",
+      "priority": "first-pass",
+      "proposition": "A November 2026 systematic review included four trials (226 randomized participants), including Cramer. Authors rated evidence for motor and daily-living outcomes very low certainty; the studies varied in matched therapy dose, outcome and findings.",
+      "design": "Systematic review",
+      "setting": "Stroke telerehabilitation randomized trials",
+      "comparator": "Remote versus conventional physiotherapy",
+      "outcome": "Motor and daily-living outcomes",
+      "existing_locator": "PubMed Abstract Results and Conclusions",
+      "existing_limitations": "GRADE-like certainty is authors' rating, not independently reassessed; Cramer is included, not independent evidence; no general superiority.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E205",
+          "locator": "https://doi.org/10.1177/10538135261478641",
+          "preferred_source_id": "E205"
+        }
+      ],
+      "themes": [
+        "T41"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C361",
+      "priority": "first-pass",
+      "proposition": "In an October 2026 accepted-article randomized trial of home rehabilitation, 120 participants were randomized and 110 included in the primary analysis. Adding multimodal monitoring and weekly clinician feedback to standardized education improved 6-minute walking distance by 23.15 m (95% CI 6.70–39.60) at six weeks.",
+      "design": "Assessor-blinded randomized clinical trial",
+      "setting": "Single-center community-dwelling stroke survivors",
+      "comparator": "Education plus wearables, self-report and clinician feedback versus education alone",
+      "outcome": "6-minute walking distance change",
+      "existing_locator": "Direct publisher abstract Methods and Results",
+      "existing_limitations": "Bundled extra support, not AI-specific or dose-matched; some randomized participants excluded from analysis, postintervention missingness imputed; no long-term independence inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E697",
+          "locator": "https://doi.org/10.1186/s12984-026-02197-y",
+          "preferred_source_id": "E697"
+        }
+      ],
+      "themes": [
+        "T41"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C362",
+      "priority": "first-pass",
+      "proposition": "The same trial reported approximately 60% integrated monitoring adherence, declining concurrent use over time, and no significant differences in gait parameters or isokinetic knee strength.",
+      "design": "Secondary outcomes of randomized trial",
+      "setting": "Same home rehabilitation trial",
+      "comparator": "Multimodal support versus standardized home exercise education",
+      "outcome": "Adherence and secondary functional outcomes",
+      "existing_locator": "Direct publisher abstract Results and Conclusions",
+      "existing_limitations": "Not all functional measures improved; limited adherence and six-week follow-up. One author disclosed stock options; final version and supplementary appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E697",
+          "locator": "https://doi.org/10.1186/s12984-026-02197-y",
+          "preferred_source_id": "E697"
+        }
+      ],
+      "themes": [
+        "T41"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
