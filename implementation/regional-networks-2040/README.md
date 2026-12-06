@@ -15,3 +15,7 @@ Proposed regional architecture: shared medical intelligence and knowledge infras
 ## Rural and resource-constrained companion
 
 The [resource-constrained service programme](../resource-constrained-2040/README.md) complements the static regional access model with a dynamic service network under connectivity interruption and limited staffing, transport and supplies. No actual regional prediction or allocation policy.
+
+## Measure the entire referral pathway over time
+
+The [whole-pathway access package](../portfolio/whole-pathway-access/README.md) extends the regional capacity discussion with a fictional dynamic two-stage queue and an uncertainty analysis of completion times. Use the [measurement specification](../portfolio/whole-pathway-access/MEASUREMENT.md) to preserve original eligibility, time origin, actual receiving actions, unresolved need and appropriate alternative routes across sites. Static route assignments and transfers do not establish clinical completion.
