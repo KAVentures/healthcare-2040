@@ -845,9 +845,17 @@
         "C329",
         "C330",
         "C331",
-        "C053"
+        "C053",
+        "C461",
+        "C462",
+        "C463",
+        "C464",
+        "C465",
+        "C466",
+        "C467",
+        "C468"
       ],
-      "qualification": "Selected older-patient systematic review; urban trial nested in review and rural trial separate. Cost scope, selection and outcomes differ. No universal savings, equivalence or AI effect.",
+      "qualification": "Selected older-patient systematic review; urban trial nested in review and rural trial separate. Cost scope, selection and outcomes differ. No universal savings, equivalence or AI effect. Added remote-physician and hybrid-service trials; physical fallback retained. Noninferiority is endpoint and margin specific; activity is not a safety endpoint. Satisfaction estimate requires reconciliation.",
       "review_status": "pending"
     },
     {

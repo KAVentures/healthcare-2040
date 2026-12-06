@@ -6674,6 +6674,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C461",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E761"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C462",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E761"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C463",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E761"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C464",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E762"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C465",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E762"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C466",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E763"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C467",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E763"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C468",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E763"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
     }
   ]
 }
