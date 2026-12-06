@@ -677,3 +677,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Diabetes bounded automation and continuity](implementation/workforce/DIABETES_BOUNDED_AUTOMATION.md): four randomized trial reports, FDA safety communication, device-specific service assurance, patient choice, persistence and 20 proposed stress cases; three-edition integration. 1542 structural release assertions passed; no clinical deployment claim.
 
 - [Perioperative active comparators](implementation/workforce/PERIOPERATIVE_ACTIVE_COMPARATORS.md): four randomized studies including December 2026 direct comparator trials, physiological versus postoperative outcomes, noninferiority boundaries, economics and 20 proposed stress cases; three-edition integration. 1550 structural release assertions passed; no clinical deployment claim.
+
+- [Marginal investment and displaced-care assurance](implementation/portfolio/marginal-investment-assurance/README.md): actual budget-holder and cash timing constraints, donor-service protection, transparent trade-offs, worked cases and decision record. Fictional calculations, not a real financial forecast.
