@@ -92,3 +92,7 @@ Added E661, E662, E663, E664 and C307, C308, C309, C310, C311; the source family
 ## 6 December 2026: multimorbidity and integrated care
 
 Added E665, E666, E667, E668, E669 and C312, C313, C314, C315, C316, C317; updated the three manuscripts and cross-edition registry. The 3D null quality-of-life result, two differing nonrandomized priorities-care reports, updated review and NICE recommendations are separated from the proposed AI service. Source access in this pass was indexed primary publication text and official recommendations, not full-text independent appraisal. 317 claims across 33 themes retain complete proposed assignment coverage. Release gates unchanged.
+
+## 6 December 2026: additional editorial and implementation checkpoint
+
+Three audience-specific supplier continuity and comparative diagnostic reasoning additions, and the ten-chapter reader navigation, have been merged. The [targeted endpoint recheck](ENDPOINT_RECHECK_2026_12_06.md) records explicit access limitations; the [publication identity review](../../evidence/audit/PUBLICATION_IDENTITY_RECHECK_20261206.md) identifies four same-publication pairs without deleting stable IDs. These are source-support and identity checks, not independent scientific appraisal. Generated release snapshots and formal alias reconciliation require a complete checkout and validated regeneration before a new release candidate.
