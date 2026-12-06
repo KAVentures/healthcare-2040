@@ -150,6 +150,10 @@ Report release/exposure flow, cohort eligibility, selected and reviewed counts, 
 
 For policymakers, this is a proposed procurement and commissioning requirement: fund the ongoing service and evidence infrastructure, not merely an initial model license. For healthcare professionals, preserve clinical authority and the conventional route when evidence or technology fails. For the public, explain in understandable terms how changes are evaluated, what remains uncertain and how a person can obtain appropriate care. None of these proposals establishes clinical performance or a particular legal right.
 
+## 10. Demonstrated fallback and retirement readiness
+
+Use the [fallback drill assurance playbook](FALLBACK_DRILL_ASSURANCE.md) to define exact exercise claims, actual represented faults, qualified alternative resources, independently observed fictional receiving effects, and unresolved evidence before reliance increases. An illustrative [structural exercise ledger](fallback-drill-assurance/README.md) retains failures and does not infer generalization across releases, shifts or combined faults. The checker cannot authenticate evidence, establish clinical continuity or authorize use. Maintain necessary care and obtain independent local review.
+
 ## References
 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. [Canonical E289](../../evidence/SOURCES.md#e289). FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06; indexed monitoring principle checked, not a full-text appraisal.
