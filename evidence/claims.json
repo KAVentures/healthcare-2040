@@ -5014,6 +5014,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Abstract only; no effect-size extraction for senior consultations; no evidence of clinical mediation, harm or safety of reducing supervision; shared trial cohort."
+    },
+    {
+      "id": "C312",
+      "type": "observation",
+      "text": "The 3D pragmatic cluster randomized trial included 1,546 participants from 33 UK general practices; at 15 months the adjusted difference in EQ-5D-5L was 0.00 (95% CI −0.02 to 0.02; P=.93). Measures of patient-centered care improved, but quality of life, illness burden and treatment burden did not show improvement.",
+      "sources": [
+        "E665"
+      ],
+      "locator": "Primary indexed Abstract Findings and PMC-indexed Discussion; linked trial report indexed results",
+      "setting": "UK primary care, adults with multimorbidity",
+      "comparator": "3D patient-centered review model versus usual care",
+      "outcome": "Quality of life, illness/treatment burden and patient-centered care",
+      "design": "Pragmatic cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No AI intervention; no demonstrated quality-of-life benefit, not proof of equivalence or absence of other benefits. Full-text and independent appraisal pending."
+    },
+    {
+      "id": "C313",
+      "type": "observation",
+      "text": "A 2019 nonrandomized comparison of 366 adults aged 65 or older with multiple chronic conditions reported greater reduction in treatment burden with patient priorities care than usual care, with more medications stopped and fewer self-management tasks and diagnostic tests added.",
+      "sources": [
+        "E666"
+      ],
+      "locator": "Primary publisher-indexed Key Points and Results",
+      "setting": "Older adults with multiple chronic conditions, US ambulatory care",
+      "comparator": "Patient priorities care versus usual care",
+      "outcome": "Patient-reported treatment burden and documented care changes",
+      "design": "Nonrandomized clinical trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection, confounding, self-reported outcomes and recorded process measures; no causal certainty, benefit from stopping medications in every patient, or AI effect."
+    },
+    {
+      "id": "C314",
+      "type": "observation",
+      "text": "A 2024 nonrandomized controlled trial of 264 older adults reported no statistically significant differences between patient priorities care and usual care in treatment burden, shared medication decision-making and nonhealthy days.",
+      "sources": [
+        "E667"
+      ],
+      "locator": "Primary publisher-indexed Key Points and PubMed abstract",
+      "setting": "Older adults with multiple conditions, US",
+      "comparator": "Patient priorities-aligned care versus usual care",
+      "outcome": "Treatment burden, shared prescribing decisions and nonhealthy days",
+      "design": "Nonrandomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Exploratory nonrandomized comparison; nonsignificance is not equivalence; numerical intervals not extracted due to ambiguity in indexed text. No AI-specific effect."
+    },
+    {
+      "id": "C315",
+      "type": "observation",
+      "text": "A 2025 updated systematic review identified 33 eligible studies (12,569 participants), of which 26 with 9,449 participants contributed to meta-analysis. The authors reported little statistically significant evidence of benefit for most primary outcomes; healthcare-cost evidence was sparse.",
+      "sources": [
+        "E668"
+      ],
+      "locator": "Publisher-indexed Abstract Results and study characteristics; PubMed bibliographic record",
+      "setting": "Primary and community care multimorbidity interventions, studies through 30 September 2024",
+      "comparator": "Medicines management, self-management support, or care coordination plus self-management support versus usual care",
+      "outcome": "Quality of life, utilization and costs",
+      "design": "Systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous interventions, populations and designs; overlaps previous review; limited cost evidence; no AI-specific effect or independent appraisal."
+    },
+    {
+      "id": "C316",
+      "type": "observation",
+      "text": "For care coordination plus self-management support, the 2025 review reported fewer patients experiencing hospitalization (OR 0.56, 95% CI 0.39–0.81; two RCTs, 497 participants, review authors' moderate certainty), alongside more outpatient visits (mean difference 0.38/year, 95% CI 0.17–0.59; review authors' moderate certainty).",
+      "sources": [
+        "E668"
+      ],
+      "locator": "Publisher-indexed Results: care coordination plus self-management support and summary-of-findings tables",
+      "setting": "Subsets of primary/community care multimorbidity studies",
+      "comparator": "Care coordination plus self-management support versus usual care",
+      "outcome": "Hospitalization occurrence and outpatient visit frequency",
+      "design": "Systematic review pooled outcome-specific comparisons",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Distinct subsets and endpoints; no direct proof of substitution, savings or causal effect of AI; review-author GRADE not independently reassessed."
+    },
+    {
+      "id": "C317",
+      "type": "observation",
+      "text": "NICE NG56 recommends considering disease and treatment burden, discussing individual goals, values and priorities, and agreeing an individualized management plan including coordination responsibility.",
+      "sources": [
+        "E669"
+      ],
+      "locator": "Official indexed NICE NG56 recommendation text, section 1.6",
+      "setting": "Clinical guidance for adults with multimorbidity in its intended jurisdiction",
+      "comparator": "None",
+      "outcome": "Institutional/clinical practice recommendation",
+      "design": "Official guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not causal evidence, legal advice, universal deployment authority or independent appraisal."
     }
   ]
 }

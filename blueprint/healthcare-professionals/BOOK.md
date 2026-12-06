@@ -239,6 +239,16 @@ The evidence includes a favorable randomized community worker intervention (C151
 
 If reliable technology releases time, the team can use it for complex assessment, continuity, appropriate access or reduced burden. Protect necessary independent competence and measure the actual work transferred to other roles. See the [primary-care programme](../../implementation/primary-community-2040/README.md).
 
+### Reconcile competing treatment goals across conditions
+
+When a person has several conditions, a good care plan needs to consider the interactions between recommendations, the applicability of evidence, the person's priorities and practical treatment burden. NICE NG56 provides a conventional framework for individualized planning (C317). It is not a universal algorithm or a prescription to stop specific treatments. [^hc-e669]
+
+The evidence for coordination deserves careful interpretation. The 3D randomized trial improved measures of patient-centered care without demonstrating better quality of life (C312). Two nonrandomized studies of priorities-aligned care reached different conclusions on treatment burden (C313–C314). A 2025 systematic review found limited evidence across most outcomes and different utilization effects depending on intervention and endpoint (C315–C316). None of these establishes the incremental value of AI. [^hc-e665][^hc-e666][^hc-e667][^hc-e668]
+
+A proposed workflow is to verify the current diagnoses, therapies, monitoring requirements and actual treatment experience; ask which outcomes matter to the person; surface competing recommendations with source, population and time horizon; and assign each unresolved conflict to a qualified clinician or team. A proposed change must identify why it is appropriate, what benefit or harm is uncertain, which monitoring is required and who follows up. Do not let an algorithm silently discontinue, initiate or adjust treatment, or infer preferences from past compliance.
+
+Use a medication reconciliation and shared-decision process where appropriate. Preserve the difference between a patient choosing to defer an option and a service failing to deliver it. Reconcile plan changes at transfers of care and maintain an accessible human route. Measure actual clinical outcomes, treatment burden, safety, and whether the plan can be implemented. The proposed [evaluation and service companion](../../research/evidence-reviews/2026-multimorbidity-and-integrated-care.md) describes practical safeguards and research design.
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.
@@ -1059,5 +1069,15 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).
 
 [^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
+
+[^hc-e665]: Salisbury C, Man MS, Bower P, et al. Management of multimorbidity using a patient-centred care model: a pragmatic cluster-randomised trial of the 3D approach. Lancet. 2018;392(10141):41–50. https://doi.org/10.1016/S0140-6736(18)31308-4 ; https://pubmed.ncbi.nlm.nih.gov/29961638/ [Source record E665](../../evidence/SOURCES.md#e665).
+
+[^hc-e666]: Tinetti ME, Naik AD, Dindo L, et al. Association of Patient Priorities–Aligned Decision-Making With Patient Outcomes and Ambulatory Health Care Burden Among Older Adults With Multiple Chronic Conditions: A Nonrandomized Clinical Trial. JAMA Intern Med. 2019;179(12):1688–1697. https://doi.org/10.1001/jamainternmed.2019.4235 ; https://pubmed.ncbi.nlm.nih.gov/31589281/ [Source record E666](../../evidence/SOURCES.md#e666).
+
+[^hc-e667]: Tinetti ME, Hashmi A, Ng H, et al. Patient Priorities–Aligned Care for Older Adults With Multiple Conditions: A Nonrandomized Controlled Trial. JAMA Netw Open. 2024;7(1):e2352666. https://doi.org/10.1001/jamanetworkopen.2023.52666 ; https://pubmed.ncbi.nlm.nih.gov/38261319/ [Source record E667](../../evidence/SOURCES.md#e667).
+
+[^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).
+
+[^hc-e669]: National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations [Source record E669](../../evidence/SOURCES.md#e669).
 
 [^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).

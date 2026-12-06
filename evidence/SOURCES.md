@@ -3389,3 +3389,28 @@ Primary publisher HTML Methods, Results, Discussion and Limitations opened and c
 Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/
 
 PubMed primary structured Abstract and bibliographic record opened and checked 2026-12-06. Exploratory and preplanned mixed-methods substudy of the SAME DDx-BRO trial; observed advice-seeking changes and perceived support, not causal mediation or proof of patient benefit/harm. Full-text and independent appraisal pending.
+
+## E665
+Salisbury C, Man MS, Bower P, et al. Management of multimorbidity using a patient-centred care model: a pragmatic cluster-randomised trial of the 3D approach. Lancet. 2018;392(10141):41–50. https://doi.org/10.1016/S0140-6736(18)31308-4 ; https://pubmed.ncbi.nlm.nih.gov/29961638/
+
+Primary PubMed and publisher indexed Abstract Findings, PMC-indexed Discussion and linked trial report indexed statistical results checked 2026-12-06. Cluster randomized UK general practice trial, EQ-5D-5L at 15 months; patient experience and quality-of-life outcomes differ. No separate independent cohort for trial report. No clinical AI intervention or independent appraisal.
+
+## E666
+Tinetti ME, Naik AD, Dindo L, et al. Association of Patient Priorities–Aligned Decision-Making With Patient Outcomes and Ambulatory Health Care Burden Among Older Adults With Multiple Chronic Conditions: A Nonrandomized Clinical Trial. JAMA Intern Med. 2019;179(12):1688–1697. https://doi.org/10.1001/jamainternmed.2019.4235 ; https://pubmed.ncbi.nlm.nih.gov/31589281/
+
+Publisher-indexed primary Results/Key Points and PubMed-indexed abstract checked 2026-12-06; direct PMC open challenged. Nonrandomized comparison; residual confounding and limited transport. No AI intervention, causal certainty or independent appraisal.
+
+## E667
+Tinetti ME, Hashmi A, Ng H, et al. Patient Priorities–Aligned Care for Older Adults With Multiple Conditions: A Nonrandomized Controlled Trial. JAMA Netw Open. 2024;7(1):e2352666. https://doi.org/10.1001/jamanetworkopen.2023.52666 ; https://pubmed.ncbi.nlm.nih.gov/38261319/
+
+Publisher-indexed primary Key Points/Results and PubMed abstract checked 2026-12-06. Nonrandomized controlled trial; source snippets report nonsignificant differences in primary outcomes. Numerical interval not extracted due to ambiguity in indexed abstract. No equivalence or AI-effect inference; independent appraisal pending.
+
+## E668
+Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/
+
+Primary publisher-indexed Methods, Abstract, Results and summary-of-findings tables, and PubMed-indexed bibliographic record checked 2026-12-06; direct opens blocked. Updated review through 30 September 2024, includes 33 studies (26 pooled). Outcome-specific ratings are review authors' GRADE assessments, not independently reassessed. Different intervention categories and endpoints, mixed RCT and nonrandomized designs; few cost studies. Not an AI-specific review.
+
+## E669
+National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations
+
+Official NICE indexed recommendation text and overview checked 2026-12-06; direct open unavailable. Context: treatment burden, individual goals, coordination and agreed management plan. Guidance for its applicable setting, not a causal effect estimate or universal legal rule. Independent review pending.
