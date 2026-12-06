@@ -1,0 +1,169 @@
+{
+  "status": "synthetic elapsed-to-completion partial identification, not observed care",
+  "H": 4,
+  "types": [
+    {
+      "id": "verified-early",
+      "times": [
+        1
+      ],
+      "reported": null
+    },
+    {
+      "id": "verified-late",
+      "times": [
+        4
+      ],
+      "reported": null
+    },
+    {
+      "id": "unresolved-through-cutoff",
+      "times": [
+        5
+      ],
+      "reported": null
+    },
+    {
+      "id": "unknown",
+      "times": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reported": null
+    },
+    {
+      "id": "known-pending-at-2",
+      "times": [
+        3,
+        4,
+        5
+      ],
+      "reported": null
+    },
+    {
+      "id": "reported-early",
+      "times": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reported": 1
+    },
+    {
+      "id": "reported-late",
+      "times": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reported": 4
+    },
+    {
+      "id": "reported-early-but-verified-pending-at-2",
+      "times": [
+        3,
+        4,
+        5
+      ],
+      "reported": 1
+    }
+  ],
+  "tally": {
+    "tables": 330,
+    "capChecks": 1650,
+    "feasible": 1485,
+    "incompatible": 165,
+    "referenceWorlds": 164828,
+    "componentChecks": 17820,
+    "nestingChecks": 1155,
+    "areaEnvelopeChecks": 1485,
+    "areaEnvelopeStrict": 0
+  },
+  "worked": {
+    "records": [
+      "verified-early",
+      "known-pending-at-2",
+      "reported-early",
+      "reported-early-but-verified-pending-at-2"
+    ],
+    "caps": [
+      {
+        "E": 0,
+        "result": null
+      },
+      {
+        "E": 1,
+        "result": {
+          "lo": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            8
+          ],
+          "hi": [
+            0,
+            2,
+            2,
+            4,
+            4,
+            10
+          ]
+        }
+      },
+      {
+        "E": 2,
+        "result": {
+          "lo": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            7
+          ],
+          "hi": [
+            1,
+            2,
+            2,
+            4,
+            4,
+            13
+          ]
+        }
+      },
+      {
+        "E": 4,
+        "result": {
+          "lo": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            7
+          ],
+          "hi": [
+            1,
+            2,
+            2,
+            4,
+            4,
+            13
+          ]
+        }
+      }
+    ]
+  }
+}
