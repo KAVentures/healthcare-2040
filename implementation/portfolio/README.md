@@ -154,3 +154,7 @@ Use the [fallback drill assurance playbook](FALLBACK_DRILL_ASSURANCE.md) and its
 ## Measure whole-pathway access
 
 Use the [whole-pathway access dossier](whole-pathway-access/README.md) and [commissioning record](whole-pathway-access/REVIEW_RECORD.md) to link released resources to actual qualified receiving capacity, original-cohort outcomes, elapsed-time uncertainty and ordinary-care protection. Do not equate faster upstream work, administrative closure or completed-only average waits with improved access.
+
+## Accountable marginal investment
+
+Use the [marginal investment assurance package](marginal-investment-assurance/README.md), [resource ledgers](marginal-investment-assurance/LEDGERS.md) and [decision record](marginal-investment-assurance/RECORD.md) to compare genuine alternative uses of resources, independently assess donor-service losses, verify actual budget authority and cash availability, and preserve transparent reasons and review. Do not treat projected savings as committed funding.

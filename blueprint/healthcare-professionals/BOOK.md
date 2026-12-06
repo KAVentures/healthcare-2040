@@ -562,6 +562,13 @@ A customer-support workplace study reported productivity improvement with genera
 
 Practical proposal: when a service changes, monitor eligible patient arrivals, appropriate completed episodes, ordinary-care delay, work by role and adverse outcomes. Separate a task-time result from a staffing decision and report workload moved to other services.
 
+
+### Distinguish released resources from additional care
+
+A model can shorten one task without reducing expenditure or increasing the capacity of the actual receiving team. Measure net workload after review, correction, coordination, learning and maintenance. Identify how released resources are actually used, and whether an existing service loses capacity when a new one expands. Health-economic priority-setting methodology emphasizes the benefit forgone through alternative resource use and the incremental consequences of changing services.[^hc-e731] It does not authorize withholding clinically necessary care.
+
+The [marginal resource ledger](../../implementation/portfolio/marginal-investment-assurance/LEDGERS.md) separates qualified resource, budget authority, cash and clinical outcomes. If a financial commitment relies on uncertain future savings, review the actual funding and contingency before clinical exposure. Preserve current responsibilities and necessary care. The fictional models do not establish clinical effectiveness, safe staffing or financial savings.
+
 ## Ask which assumptions a proposed service depends on
 
 When a proposed network service appears to free resources, ask whether the evaluation included the work that continues after a transfer: review, coordination, follow-up, exceptional cases and responsibility for unresolved obligations. A plan that protects ordinary work from new requests may still use ordinary-care resources to support already accepted work.
@@ -1326,3 +1333,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e729]: Wu TT, Chen PJ, Tu YK, et al. Hypotension Prediction Index versus High Mean Arterial Pressure Target for Preventing Intraoperative Hypotension: A Randomized Controlled Trial. Anesthesiology. 2026;145(6):1375–1386. https://doi.org/10.1097/ALN.0000000000006335 ; https://pubmed.ncbi.nlm.nih.gov/42606079/. [Canonical E729](../../evidence/SOURCES.md#e729). Direct PubMed metadata and abstract opened 2026-12-06. Two-centre open-label superiority trial, both groups received same predefined management protocol; not a noninferiority trial. December issue, PubMed online date August 17. Full-text appraisal pending.
 
 [^hc-e730]: Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial. Anesthesiology. December 1, 2026. https://doi.org/10.1097/ALN.0000000000006338 ; https://pubmed.ncbi.nlm.nih.gov/42617035/. [Canonical E730](../../evidence/SOURCES.md#e730). Indexed complete primary PubMed abstract and DOI-indexed publisher passages checked 2026-12-06; direct PubMed blocked. Single-centre blinded noninferiority design, 143 in final analysis. Margin on log-transformed physiological outcome; no separate economic evaluation established in abstract. Full protocol, population and analysis appraisal pending.
+
+[^hc-e731]: Mitton C, Donaldson C. Health care priority setting: principles, practice and challenges. Cost Eff Resour Alloc. 2004;2:3. https://doi.org/10.1186/1478-7547-2-3. [Canonical E731](../../evidence/SOURCES.md#e731). Publisher HTML checked 2026-12-06; methodology, not AI efficacy.

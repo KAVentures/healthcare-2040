@@ -510,6 +510,13 @@ A workplace study found that AI assistance increased average productivity in cus
 
 The proposed goal is to use better technology to make meaningful care available to more people, not merely to reduce a budget or count more appointments. If extra work is moved onto patients, family members or another service, that should be visible when judging the improvement.
 
+
+### Ask what is gained and what might be lost when services change
+
+Health services must decide how best to use their staff, time, buildings and money. A new AI tool may help one clinic work more effectively, but if the change requires taking resources away from another clinic, the effects on those patients matter too. Health-economic priority-setting methods consider what other benefits could have been obtained with the same resources.[^hc-e731]
+
+The project's [investment decision proposal](../../implementation/portfolio/marginal-investment-assurance/README.md) illustrates how health organizations could compare alternatives, check actual savings, and measure care across affected services. Decisions should have understandable reasons, consider relevant evidence and values, and be open to appropriate review and correction.[^hc-e732] These are ethical and organizational proposals, not a statement of legal rights or proof that a particular service change is beneficial.
+
 ## Why a promising plan still needs a real-world test
 
 Imagine a hospital can ask another service to help with a backlog. A plan may look good if it counts the receiving team's available time, but it might overlook the work needed to coordinate, review and follow up on patients already accepted. If those duties use resources needed by other patients, the overall service may not improve as expected.
@@ -1201,3 +1208,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e729]: Wu TT, Chen PJ, Tu YK, et al. Hypotension Prediction Index versus High Mean Arterial Pressure Target for Preventing Intraoperative Hypotension: A Randomized Controlled Trial. Anesthesiology. 2026;145(6):1375–1386. https://doi.org/10.1097/ALN.0000000000006335 ; https://pubmed.ncbi.nlm.nih.gov/42606079/. [Canonical E729](../../evidence/SOURCES.md#e729). Direct PubMed metadata and abstract opened 2026-12-06. Two-centre open-label superiority trial, both groups received same predefined management protocol; not a noninferiority trial. December issue, PubMed online date August 17. Full-text appraisal pending.
 
 [^hc-e730]: Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial. Anesthesiology. December 1, 2026. https://doi.org/10.1097/ALN.0000000000006338 ; https://pubmed.ncbi.nlm.nih.gov/42617035/. [Canonical E730](../../evidence/SOURCES.md#e730). Indexed complete primary PubMed abstract and DOI-indexed publisher passages checked 2026-12-06; direct PubMed blocked. Single-centre blinded noninferiority design, 143 in final analysis. Margin on log-transformed physiological outcome; no separate economic evaluation established in abstract. Full protocol, population and analysis appraisal pending.
+
+[^hc-e731]: Mitton C, Donaldson C. Health care priority setting: principles, practice and challenges. Cost Eff Resour Alloc. 2004;2:3. https://doi.org/10.1186/1478-7547-2-3. [Canonical E731](../../evidence/SOURCES.md#e731). Publisher HTML checked 2026-12-06; methodology, not AI efficacy.
+
+[^hc-e732]: Daniels N, Sabin JE. Accountability for reasonableness: an update. BMJ. 2008;337:a1850. https://doi.org/10.1136/bmj.a1850. [Canonical E732](../../evidence/SOURCES.md#e732). Publisher-indexed text and bibliographic record checked 2026-12-06; direct publisher retrieval failed; ethical framework, not law.
