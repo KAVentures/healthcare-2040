@@ -1,0 +1,162 @@
+{
+  "status": "synthetic fixed-size stratified random audit, simultaneous tail inversion, shared deterministic recorded-error cap",
+  "tally": {
+    "tables": 1700,
+    "capChecks": 5100,
+    "referenceVisits": 40165,
+    "endpointWitnessChecks": 10200,
+    "monotonicityChecks": 3400,
+    "separateCapContainsChecks": 5100,
+    "sharedCapTightens": 1625,
+    "censusChecks": 1098
+  },
+  "worked": [
+    {
+      "strata": [
+        {
+          "N": 100,
+          "y": 12,
+          "f": 6,
+          "u": 2
+        },
+        {
+          "N": 60,
+          "y": 4,
+          "f": 6,
+          "u": 2
+        }
+      ],
+      "E": 2,
+      "shared": {
+        "lower": 34,
+        "upper": 141,
+        "lowPath": [
+          {
+            "k": 10,
+            "K": 27,
+            "cost": 2
+          },
+          {
+            "k": 4,
+            "K": 7,
+            "cost": 0
+          }
+        ],
+        "highPath": [
+          {
+            "k": 16,
+            "K": 94,
+            "cost": 2
+          },
+          {
+            "k": 6,
+            "K": 47,
+            "cost": 0
+          }
+        ]
+      },
+      "separate": [
+        29,
+        147
+      ]
+    },
+    {
+      "strata": [
+        {
+          "N": 100,
+          "y": 12,
+          "f": 6,
+          "u": 2
+        },
+        {
+          "N": 60,
+          "y": 4,
+          "f": 6,
+          "u": 2
+        }
+      ],
+      "E": 0,
+      "shared": {
+        "lower": 43,
+        "upper": 135,
+        "lowPath": [
+          {
+            "k": 12,
+            "K": 36,
+            "cost": 0
+          },
+          {
+            "k": 4,
+            "K": 7,
+            "cost": 0
+          }
+        ],
+        "highPath": [
+          {
+            "k": 14,
+            "K": 88,
+            "cost": 0
+          },
+          {
+            "k": 6,
+            "K": 47,
+            "cost": 0
+          }
+        ]
+      },
+      "separate": [
+        43,
+        135
+      ]
+    },
+    {
+      "strata": [
+        {
+          "N": 100,
+          "y": 12,
+          "f": 6,
+          "u": 2
+        },
+        {
+          "N": 60,
+          "y": 0,
+          "f": 0,
+          "u": 0
+        }
+      ],
+      "E": 2,
+      "shared": {
+        "lower": 27,
+        "upper": 154,
+        "lowPath": [
+          {
+            "k": 10,
+            "K": 27,
+            "cost": 2
+          },
+          {
+            "k": 0,
+            "K": 0,
+            "cost": 0
+          }
+        ],
+        "highPath": [
+          {
+            "k": 16,
+            "K": 94,
+            "cost": 2
+          },
+          {
+            "k": 0,
+            "K": 60,
+            "cost": 0
+          }
+        ]
+      },
+      "separate": [
+        27,
+        154
+      ]
+    }
+  ]
+}

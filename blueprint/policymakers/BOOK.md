@@ -871,6 +871,15 @@ Commission a complete original eligibility roster, clinically meaningful outcome
 The [paired adjudication study](../../research/simulations/adjudication-error-assurance/README.md) provides a fictional exact sensitivity analysis under independently stipulated reviewer-error caps. Even complete agreement can leave a wide range of possible actual outcomes, and excluding unreviewed obligations changes the target population. Do not treat these fictional caps as measured error rates. Fund outcome verification and review time, protect ordinary clinical capacity, and retain unresolved evidence in scale decisions. A positive service evaluation must not rely on the AI system or its vendor to define its own ground truth.
 
 
+## Commission audits that include the difficult-to-verify cases
+
+An outcome audit must distinguish the original eligible population from those selected for review and those for whom a reviewer can establish the outcome. A service may appear successful because its easiest-to-verify cases receive scrutiny. Verification-selection bias is a recognized methodological problem in diagnostic evaluation.[^hc-e660] That literature does not measure bias in this proposed service, but it motivates explicit sampling and independent ascertainment.
+
+Commission a fixed, independently enumerated sampling frame, clinically meaningful endpoint and qualified reference process. Where probability sampling is appropriate, specify selection probabilities, strata and sample sizes before outcomes are examined. Retain every selected case, including records that cannot be reviewed; report unknowns rather than silently replacing them. Keep targeted investigations of concerning cases separate from probability samples intended to describe the entire eligible cohort. Fund verification and protect ordinary care.
+
+The [random audit research package](../../research/simulations/audit-uncertain-observations/README.md) provides conservative exact finite-population confidence bounds with unknown or fallible reviews and a stratified extension for a shared error cap. It draws on hypergeometric inference but is not a replication of optimal interval methods.[^hc-e560] Its coverage guarantee depends on the specified random sampling design, a valid endpoint and justified error assumptions. It is not a guarantee of clinical accuracy, generalizability or causal benefit. Do not select error caps after seeing favorable results, or treat a fixed-size interval as valid under optional stopping. Require independent clinical and statistical review before relying on audit results for procurement or scale.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1374,3 +1383,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e659]: Toft N, Jørgensen E, Højsgaard S. Diagnosing diagnostic tests: evaluating the assumptions underlying the estimation of sensitivity and specificity in the absence of a gold standard. Prev Vet Med. 2005;68(1):19–33. https://doi.org/10.1016/j.prevetmed.2005.01.006. Indexed abstract and institutional metadata checked 2026-12-06; veterinary diagnostic methodology only. [Canonical E659](../../evidence/SOURCES.md#e659).
 
 [^hc-e561]: Cohen JF, Korevaar DA, Altman DG et al. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. BMJ Open. 2016;6:e012799. https://doi.org/10.1136/bmjopen-2016-012799. Diagnostic-accuracy reporting guidance; indexed passages rechecked 2026-12-06. [Canonical E561](../../evidence/SOURCES.md#e561).
+
+[^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
+
+[^hc-e560]: Wang W. Exact Optimal Confidence Intervals for Hypergeometric Parameters. J Am Stat Assoc. 2015;110(512):1491–1499. https://doi.org/10.1080/01621459.2014.966191. Author institutional repository abstract and metadata checked 2026-12-06; methodological context only. [Canonical E560](../../evidence/SOURCES.md#e560).

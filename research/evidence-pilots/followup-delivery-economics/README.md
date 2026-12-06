@@ -16,3 +16,5 @@ The protocol and measurement companion contain inline citations and bibliographi
 - [Aggregate sensitivity with unknown group membership](../../simulations/unknown-membership-bounds/README.md): extends the equity measurement specification to unknown membership and outcomes with explicit finite-cohort assumptions, exact endpoint witnesses and no individual attribute inference.
 
 - [Adjudication assurance](../../simulations/adjudication-error-assurance/README.md): fallible and incomplete reference ratings, sensitivity to independently justified error constraints, and review-quality protocol. No actual reviewer-error estimate or clinical outcome claim.
+
+- [Random audit assurance](../../simulations/audit-uncertain-observations/README.md): probability sampling, incomplete reference reviews, explicit error-cap sensitivity, and shared constraints across strata. Requires actual design and independently justified assumptions.

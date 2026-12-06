@@ -671,6 +671,13 @@ Imagine that two reviewers look at the same hospital record and agree that a fol
 The problem of assessing medical tests without a perfectly accurate reference has been studied in medical statistics.[^hc-e658] The project's [fictional research example](../../research/simulations/adjudication-error-assurance/README.md) shows why even agreement between reviewers may leave uncertainty. It does not show that a particular hospital or AI system made errors. People whose records are incomplete should not simply disappear from a service evaluation. The goal is to learn whether care improved while protecting access, privacy and the ability to get help from the responsible team.
 
 
+## Ask how the service selected the cases it checked
+
+When a new healthcare technology is evaluated, checking only people whose records are easy to find can give an incomplete picture. Researchers have studied the problem of selective verification in medical testing.[^hc-e660] A service evaluation should explain who was eligible, how cases were selected, and what happened when a record could not be checked. It should not simply leave those people out or pretend their outcomes are known.
+
+The project's [fictional audit examples](../../research/simulations/audit-uncertain-observations/README.md) demonstrate how incomplete reviews can change the range of defensible conclusions. They do not describe an actual hospital or establish AI effectiveness. A fair evaluation should preserve privacy, account for uncertainty and protect access to necessary care for everyone, including people who are not part of a research sample.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -884,3 +891,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e656]: Manski CF. Partial identification with missing data: concepts and findings. Int J Approx Reason. 2005;39(2–3):151–165. https://doi.org/10.1016/j.ijar.2004.10.006. Indexed publisher record and abstract checked 2026-12-05; methodological context, full-text appraisal pending. [Canonical E656](../../evidence/SOURCES.md#e656).
 
 [^hc-e658]: Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/. PubMed record and Abstract checked 2026-12-06; methodology, not actual reviewer accuracy. [Canonical E658](../../evidence/SOURCES.md#e658).
+
+[^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
