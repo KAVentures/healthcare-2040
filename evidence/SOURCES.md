@@ -3704,3 +3704,13 @@ Direct PubMed metadata, Methods and Results abstract, author disclosures opened 
 National Institute for Health and Care Excellence. Artificial intelligence (AI) technologies for assessing and triaging skin lesions referred to the urgent suspected skin cancer pathway: early value assessment. HTG746 (formerly HTE24), 2025, updated 2026. https://www.nice.org.uk/guidance/htg746
 
 Indexed official NICE recommendation and evidence-generation HTML sections checked 2026-12-06, direct recommendation opening blocked. Scope: DERM specifically in NHS teledermatology during conditional evidence generation; not DermDx, universal AI authorization or general clinical rule. Evidence-generation plan updated March 2026; local applicability and full text review required.
+
+## E722
+Mitton C, Donaldson C. Health care priority setting: principles, practice and challenges. Cost Eff Resour Alloc. 2004;2:3. https://doi.org/10.1186/1478-7547-2-3
+
+Publisher full HTML (economic principles, PBMA process, ethical context and practical challenges) opened 2026-12-06. Methodological guide informed by experience and literature; opportunity cost, marginal service changes and explicit priority-setting process. Not an empirical clinical AI intervention study or validation of the proposed project models. Independent appraisal pending.
+
+## E723
+Daniels N, Sabin JE. Accountability for reasonableness: an update. BMJ. 2008;337:a1850. https://doi.org/10.1136/bmj.a1850 ; https://pubmed.ncbi.nlm.nih.gov/18845595/
+
+Publisher-indexed text describing procedural conditions and PubMed-indexed bibliographic record checked 2026-12-06. Direct publisher retrieval failed. Ethical framework concerning transparency, relevant reasons, revision and institutional assurance; not a legal rule, empirical effect or guarantee of fair allocation. Full-text and independent appraisal pending.
