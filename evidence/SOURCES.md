@@ -911,7 +911,9 @@ AI-based triage and decision support in mammography and digital tomosynthesis fo
 Indexed publisher record; direct full text blocked. Paired study, workload, detection and recall outcomes; not universal reader replacement.
 
 ## E187
-AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial (2024). https://pubmed.ncbi.nlm.nih.gov/38684860/
+Lin CS, Liu WT, Tsai DJ, et al. AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial. Nat Med. 2024;30(5):1461–1470. https://pubmed.ncbi.nlm.nih.gov/38684860/ ; https://doi.org/10.1038/s41591-024-02961-4
+
+Direct PubMed metadata and primary abstract checked 2026-12-06. Multisite randomized intervention combining AI report and clinician warnings, 39 physicians and 15,965 patients. Primary 90-day all-cause mortality; response mechanism incompletely established. Linked economic report, not independent efficacy evidence.
 
 Indexed primary abstract, 39 physicians and 15,965 patients; alert plus clinical response, not an autonomous treatment trial.
 
@@ -1176,7 +1178,9 @@ Artificial Intelligence-Assisted Lung Nodule Evaluation on Low-Dose Chest CT in 
 Indexed primary abstract; single-centre health-check population, detection and follow-up recommendations. Not mortality evidence.
 
 ## E236
-Svendsen et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial (2021). https://pubmed.ncbi.nlm.nih.gov/34469766/
+Svendsen JH, Diederichsen SZ, Højberg S, et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial. Lancet. 2021;398(10310):1507–1516. https://pubmed.ncbi.nlm.nih.gov/34469766/ ; https://doi.org/10.1016/S0140-6736(21)01698-6
+
+Direct PubMed metadata, Methods/Findings and disclosures opened 2026-12-06. Four Danish centers, selected age/risk population, conventional implantable monitoring. Medtronic among funders and author disclosures; erratum listed and not separately appraised. Null primary superiority endpoint not equivalence or generalized screening conclusion.
 
 Indexed primary abstract; direct retrieval restricted. Continuous monitoring, not a generative AI trial.
 
@@ -3668,3 +3672,18 @@ Indexed primary abstract, publisher HTML text and institutional bibliographic re
 World Health Organization. Chronic obstructive pulmonary disease (COPD). Fact sheet, 10 June 2026. https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%2528copd%2529
 
 Direct official HTML Key facts, Overview, Treatment and WHO response opened 2026-12-06. WHO cites GBD 2023 for estimated 2023 deaths; underlying statistical model not appraised. Burden is not a forecast or AI-preventable fraction.
+
+## E716
+Yao X, Rushlow DR, Inselman JW, et al. Artificial intelligence–enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial. Nat Med. 2021;27:815–819. https://doi.org/10.1038/s41591-021-01335-4 ; https://pubmed.ncbi.nlm.nih.gov/33958795/
+
+Indexed primary PubMed abstract and publisher metadata checked 2026-12-06. Direct PubMed/publisher opens blocked. Pragmatic cluster trial; diagnosis of low EF, not patient-outcome evidence. Included in the 2026 review below; do not count twice.
+
+## E717
+Ahmed AAO, Ahmed OAO, Ahmed RAO, et al. Artificial Intelligence-Enabled Electrocardiogram Screening for Detection of Low Ejection Fraction in Routine Care: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Ann Noninvasive Electrocardiol. 2026;31(6):e70248. https://doi.org/10.1111/anec.70248 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13716939/
+
+Direct PMC HTML metadata, Abstract, Results sections 3.2–3.3, Table 2 and Discussion inspected 2026-12-06. Three constituent trials, includes the Yao trial and the Nigerian study; different thresholds, follow-up, and combined devices. Abstract/results/summary estimates and GRADE table/narrative are inconsistent; preserve explicit locators, no independent certainty assessment or invented correction.
+
+## E718
+Hsieh PH, Lin C, Lin CS, et al. Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial. npj Digit Med. 2025;8:348. https://doi.org/10.1038/s41746-025-01735-7 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12152136/
+
+Direct PMC metadata, Table 1, cost analysis, sensitivity analyses and limitations opened 2026-12-06. Economic analysis of SAME trial as E187 (NCT05118035). 90-day payer perspective, excludes development/training/maintenance/admin, patient/family and future healthcare costs; incremental cost per death averted not a measured QALY estimate. Wide uncertainty; independent appraisal pending.

@@ -6231,6 +6231,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not observed complete death registration, 2026 deaths, causal intervention effect or AI-preventable share."
+    },
+    {
+      "id": "C388",
+      "type": "observation",
+      "text": "In the pragmatic EAGLE trial of 22,641 adults without prior heart failure, low ejection fraction was newly diagnosed in 2.1% with AI-ECG clinical support versus 1.6% with usual care.",
+      "sources": [
+        "E716"
+      ],
+      "locator": "Indexed primary abstract",
+      "setting": "Routine-care ECG, cluster-randomized clinical teams",
+      "comparator": "Access to AI result versus usual care",
+      "outcome": "New low EF diagnosis",
+      "design": "Pragmatic cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Rounded proportions; diagnosis is not patient benefit; cluster analysis and missingness require full report."
+    },
+    {
+      "id": "C389",
+      "type": "observation",
+      "text": "An October 2026 systematic review of three randomized trials (37,467 total reported participants) gives cluster-adjusted pooled RR 1.36 (95% CI 1.12–1.64) for new low EF diagnoses in Results 3.3.1.",
+      "sources": [
+        "E717"
+      ],
+      "locator": "PMC Results 3.2–3.3.1",
+      "setting": "US, Taiwan and Nigerian trial settings",
+      "comparator": "AI-enabled screening versus usual care",
+      "outcome": "New low EF diagnosis",
+      "design": "Systematic review of RCTs",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Includes EAGLE and related registered trials; intervention and threshold heterogeneity; other estimates and participant totals in same review differ. Not mortality evidence."
+    },
+    {
+      "id": "C390",
+      "type": "observation",
+      "text": "The same review describes high certainty for new low EF diagnoses and moderate certainty for echo referrals in narrative prose, but Table 2 rates both Low. The abstract/results and summary/table also report differing pooled point estimates or intervals.",
+      "sources": [
+        "E717"
+      ],
+      "locator": "PMC Results 3.3, Table 2 and Summary",
+      "setting": "Same review",
+      "comparator": "Narrative versus table",
+      "outcome": "Internal reporting consistency",
+      "design": "Source-integrity observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Do not select a favorable certainty rating or invent reconciliation. Independent appraisal and supplementary analysis required."
+    },
+    {
+      "id": "C391",
+      "type": "observation",
+      "text": "A 15,965-patient pragmatic AI-ECG alert trial reported 90-day all-cause mortality of 3.6% versus 4.3% with usual care (HR 0.83, 95% CI 0.70–0.99).",
+      "sources": [
+        "E187"
+      ],
+      "locator": "Direct primary abstract",
+      "setting": "Hospital services in Taiwan, 39 physicians",
+      "comparator": "AI report plus warning to physicians versus usual care",
+      "outcome": "90-day all-cause mortality",
+      "design": "Pragmatic randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Bundled clinical response, not autonomous intervention or universal mortality reduction; exact mechanism unclear; independent appraisal pending."
+    },
+    {
+      "id": "C392",
+      "type": "observation",
+      "text": "In the economic analysis of the same AI-ECG mortality trial, mean 90-day medical costs were $6,204 versus $5,803, with incremental cost $402 (95% CI 61–735) and reported $59,500 per death averted (95% CI −4,657 to 385,950).",
+      "sources": [
+        "E718"
+      ],
+      "locator": "PMC Table 1, Cost analysis and limitations",
+      "setting": "Same Taiwan trial, payer perspective",
+      "comparator": "AI-ECG alert versus usual care",
+      "outcome": "Cost and incremental cost per death averted",
+      "design": "Trial-based economic analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same clinical cohort as E187, not replication. Excludes key implementation and patient/family costs; short horizon, wide ratio uncertainty; not a QALY result."
+    },
+    {
+      "id": "C393",
+      "type": "observation",
+      "text": "LOOP randomized 6,004 adults aged 70–90 with additional stroke risk factors. Despite more AF diagnoses and anticoagulation, stroke/systemic embolism occurred in 67/1,501 versus 251/4,503 (HR 0.80, 95% CI 0.61–1.05); major bleeding HR 1.26 (0.95–1.69).",
+      "sources": [
+        "E236"
+      ],
+      "locator": "Direct primary abstract Findings",
+      "setting": "Selected Danish older high-risk population",
+      "comparator": "Implantable loop recorder monitoring versus usual care",
+      "outcome": "Stroke/systemic embolism and major bleeding",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Non-AI comparator; null superiority does not establish equivalence or individual treatment guidance; funding/disclosures and erratum require appraisal."
     }
   ]
 }
