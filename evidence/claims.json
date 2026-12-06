@@ -6151,6 +6151,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Same underlying trial; do not count as two efficacy studies. Reason for enrollment shortfall not established by this extraction."
+    },
+    {
+      "id": "C383",
+      "type": "observation",
+      "text": "In a randomized online assessment of primary-care clinicians interpreting 50 real-world spirometry records, AI assistance improved agreement of the preferred diagnosis with expert reference by a mean 9.0 percentage points (95% CI 4.5–13.3); in COPD cases the difference was 15.9 points (9.0–22.7).",
+      "sources": [
+        "E712"
+      ],
+      "locator": "Abstract Methods and Results",
+      "setting": "UK primary-care clinician assessment",
+      "comparator": "AI-assisted versus unassisted interpretation",
+      "outcome": "Preferred diagnosis agreement",
+      "design": "Clinician-randomized controlled assessment",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "133/234 randomized clinicians completed; historical cases, not prospective patient care, and multiple manufacturer-affiliated authors; full missingness and analysis appraisal pending."
+    },
+    {
+      "id": "C384",
+      "type": "observation",
+      "text": "Only 133 of 234 randomized clinicians (57%) completed the assessment, with 67 intervention and 66 control completers. Technical quality and differential diagnosis assessment improved, but pattern interpretation and clinician confidence did not.",
+      "sources": [
+        "E712"
+      ],
+      "locator": "Abstract Results",
+      "setting": "Same clinician assessment",
+      "comparator": "AI support versus control",
+      "outcome": "Completion and secondary assessment domains",
+      "design": "Randomized assessment",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Completer proportion not patient reach or outcome; secondary endpoint multiplicity and missingness require full report."
+    },
+    {
+      "id": "C385",
+      "type": "observation",
+      "text": "In a 256-participant COPD telemonitoring randomized trial with access to the same clinical services in both arms, the adjusted hazard ratio for first COPD hospital admission was 0.98 (95% CI 0.66–1.44).",
+      "sources": [
+        "E713"
+      ],
+      "locator": "Indexed abstract and primary Results",
+      "setting": "UK primary care, prior COPD admission",
+      "comparator": "Telemonitoring versus usual care",
+      "outcome": "Time to first COPD admission over one year",
+      "design": "Randomized controlled trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No demonstrated improvement; interval does not establish equivalence. Intervention was conventional telemonitoring, not AI."
+    },
+    {
+      "id": "C386",
+      "type": "observation",
+      "text": "In a 166-participant trial of stable COPD, home-based pulmonary rehabilitation with a home visit and weekly physiotherapist telephone calls was noninferior for six-minute walk distance at programme end; mean difference favoring home 18.6 m (95% CI −3.3 to 40.7).",
+      "sources": [
+        "E714"
+      ],
+      "locator": "Indexed primary abstract Results",
+      "setting": "Two Australian tertiary hospitals; stable COPD",
+      "comparator": "Structured home rehabilitation versus centre-based programme",
+      "outcome": "Six-minute walk distance at eight weeks",
+      "design": "Randomized equivalence trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not unsupervised AI; long-term functional noninferiority not established. Conflicting indexed 12-month numerical excerpt requires full-text check; no long-term point estimate used here."
+    },
+    {
+      "id": "C387",
+      "type": "observation",
+      "text": "WHO's June 2026 fact sheet attributes an estimated 3.4 million worldwide deaths in 2023 to COPD, approximately 6% of all deaths, citing GBD 2023.",
+      "sources": [
+        "E715"
+      ],
+      "locator": "Official fact sheet Key facts and reference 1",
+      "setting": "Global estimated 2023 burden",
+      "comparator": "None",
+      "outcome": "Estimated deaths attributable to COPD",
+      "design": "Official summary of modeled burden",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not observed complete death registration, 2026 deaths, causal intervention effect or AI-preventable share."
     }
   ]
 }

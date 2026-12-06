@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 382 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 387 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 79 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 161 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 81 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 163 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 64 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 45 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 46 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -394,5 +394,10 @@ Generated from the current canonical registers. Editorial triage only. 382 claim
 | C380 | B | first-pass | E709 | T44 | — |
 | C381 | B | first-pass | E710 | T44 | — |
 | C382 | B | first-pass | E710, E711 | T44 | — |
+| C383 | A | first-pass | E712 | T45 | — |
+| C384 | A | first-pass | E712 | T45 | — |
+| C385 | B | first-pass | E713 | T45 | — |
+| C386 | B | first-pass | E714 | T45 | — |
+| C387 | D | first-pass | E715 | T45 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

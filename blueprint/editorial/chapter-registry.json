@@ -1004,6 +1004,24 @@
       ],
       "qualification": "Separate acute inpatient injury, chronic disease primary care, and transplant follow-up. Conventional alerts, human recommendations, and AI risk prediction are distinct interventions; process and clinical outcomes must not be conflated.",
       "review_status": "pending"
+    },
+    {
+      "id": "T45",
+      "title": "Respiratory diagnosis, pulmonary rehabilitation and monitored response",
+      "chapters": {
+        "policymakers": "Invest in complete respiratory pathways, not isolated interpretation",
+        "healthcare-professionals": "Connect respiratory intelligence to examination and rehabilitation",
+        "public": "Better breathing care needs more than a computer reading a test"
+      },
+      "claims": [
+        "C383",
+        "C384",
+        "C385",
+        "C386",
+        "C387"
+      ],
+      "qualification": "Separate clinician interpretation, completion/attrition, actual admissions, short-term physical function and global modeled burden. No autonomous diagnosis or treatment; rehabilitation remains a qualified service.",
+      "review_status": "pending"
     }
   ]
 }

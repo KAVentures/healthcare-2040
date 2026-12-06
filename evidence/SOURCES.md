@@ -3648,3 +3648,23 @@ Accessed 2026-12-06. Direct PubMed metadata and abstract plus indexed publisher 
 Study protocol for the kidney transplant AI risk prediction trial. JMIR Research Protocols. 2024. doi:10.2196/54857. https://pubmed.ncbi.nlm.nih.gov/38557315/
 
 Accessed 2026-12-06. Indexed protocol primary publication inspected; same study as E710, not independent efficacy evidence. Protocol registration NCT06056518, planned enrollment 122; report randomized 76.
+
+## E712
+Doe G, Banya W, Edwards G, et al. AI-Assisted Spirometry Interpretation in Primary Care: A Randomized Controlled Trial. NEJM AI. 2025;2(8):AIoa2400804. https://doi.org/10.1056/AIoa2400804 ; https://pubmed.ncbi.nlm.nih.gov/42932578/
+
+Direct PubMed metadata, affiliations, Methods and Results abstract opened 2026-12-06. Randomized clinicians interpreting 50 historical records; 133/234 randomized clinicians completed assessments. Some authors affiliated with ArtiQ. No patient-level intervention or clinical outcome estimate; attrition and full analysis require independent appraisal.
+
+## E713
+Pinnock H, Hanley J, McCloughan L, et al. Effectiveness of telemonitoring integrated into existing clinical services on hospital admission for exacerbation of chronic obstructive pulmonary disease: researcher blind, multicentre, randomised controlled trial. BMJ. 2013;347:f6070. https://doi.org/10.1136/bmj.f6070 ; https://pubmed.ncbi.nlm.nih.gov/24136634/
+
+Indexed primary PubMed abstract and BMJ primary article Results/Discussion plus university bibliographic record checked 2026-12-06; direct PubMed and publisher opening blocked. Same clinical care available to both groups. Wide interval; null superiority finding is not equivalence. Not AI-specific evidence.
+
+## E714
+Holland AE, Mahal A, Hill CJ, et al. Home-based rehabilitation for COPD using minimal resources: a randomised, controlled equivalence trial. Thorax. 2017;72(1):57–65. https://doi.org/10.1136/thoraxjnl-2016-208514 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5329049/
+
+Indexed primary abstract, publisher HTML text and institutional bibliographic record checked 2026-12-06; direct PubMed/PMC/publisher opens blocked. Primary final-publication abstract and institutional record report 12-month 6MWD difference −5.1 m (95% CI −29.2 to 18.9); a DOI-indexed excerpt reports a discordant number, so full-text analysis reconciliation is pending. Not an AI trial.
+
+## E715
+World Health Organization. Chronic obstructive pulmonary disease (COPD). Fact sheet, 10 June 2026. https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%2528copd%2529
+
+Direct official HTML Key facts, Overview, Treatment and WHO response opened 2026-12-06. WHO cites GBD 2023 for estimated 2023 deaths; underlying statistical model not appraised. Burden is not a forecast or AI-preventable fraction.
