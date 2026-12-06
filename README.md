@@ -628,3 +628,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Unknown membership and outcome sensitivity](research/simulations/unknown-membership-bounds/README.md): sharp aggregate descriptive disparity endpoints with unknown group membership and binary outcomes, exact arithmetic and 78,732 synthetic range comparisons. Integrated into all three working manuscripts; no individual attribute inference or clinical outcome claim.
 
 - [Adjudication error assurance](research/simulations/adjudication-error-assurance/README.md): exact descriptive outcome bounds under independently justified reviewer-error caps, including incomplete reviews. Two synthetic models, 72,263 cap comparisons and proposed clinical review protocol; not a measured clinical effect or reviewer accuracy estimate.
+
+- [Random outcome audits under incomplete and fallible verification](research/simulations/audit-uncertain-observations/README.md): fixed-size finite-population confidence bounds with unknown reviews and stipulated error caps, shared-cap stratified optimization, and proposed audit protocol. Synthetic research, not a clinical outcome estimate.
