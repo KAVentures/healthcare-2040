@@ -4724,6 +4724,181 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C445",
+      "priority": "first-pass",
+      "proposition": "ARTESiA included 4,012 patients, mean age 76.8, with device-detected subclinical AF; intention-to-treat stroke or systemic embolism occurred at 0.78 versus 1.24 per 100 patient-years (HR 0.63, 95% CI 0.45–0.88).",
+      "design": "Randomized double-blind trial",
+      "setting": "Selected patients with implanted-device-detected subclinical AF",
+      "comparator": "Apixaban versus aspirin",
+      "outcome": "Stroke or systemic embolism",
+      "existing_locator": "Primary PubMed metadata and abstract",
+      "existing_limitations": "Different from established clinical AF or unverified wearable alerts; treatment changed according to protocol.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E755",
+          "locator": "https://doi.org/10.1056/NEJMoa2310234",
+          "preferred_source_id": "E755"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C446",
+      "priority": "first-pass",
+      "proposition": "ARTESiA major bleeding in the on-treatment population was 1.71 versus 0.94 per 100 patient-years (HR 1.80, 95% CI 1.26–2.57).",
+      "design": "Randomized double-blind trial",
+      "setting": "Same trial, on-treatment population",
+      "comparator": "Apixaban versus aspirin",
+      "outcome": "Major bleeding",
+      "existing_locator": "Primary PubMed metadata and abstract",
+      "existing_limitations": "Follow-up censored five days after permanent discontinuation; cannot subtract from C445 as a common-population net effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E755",
+          "locator": "https://doi.org/10.1056/NEJMoa2310234",
+          "preferred_source_id": "E755"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C447",
+      "priority": "first-pass",
+      "proposition": "NOAH-AFNET 6 modified intention-to-treat population comprised 2,536 patients; its efficacy composite was 3.2 versus 4.0 per 100 patient-years (HR 0.81, 95% CI 0.60–1.08).",
+      "design": "Randomized double-blind trial",
+      "setting": "Selected patients with implanted-device atrial high-rate episodes",
+      "comparator": "Edoxaban versus placebo-based control",
+      "outcome": "Cardiovascular death, stroke or systemic embolism",
+      "existing_locator": "Primary publication indexed Methods/Results",
+      "existing_limitations": "Early stopping; composite differs from ARTESiA; null superiority result is not equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E756",
+          "locator": "https://doi.org/10.1056/NEJMoa2303062",
+          "preferred_source_id": "E756"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C448",
+      "priority": "first-pass",
+      "proposition": "NOAH-AFNET 6 reported the safety composite at 5.9 versus 4.5 per 100 patient-years (HR 1.31, 95% CI 1.02–1.67); trial stopped early at median 21 months for safety concerns and informal futility assessment.",
+      "design": "Randomized double-blind trial",
+      "setting": "Same trial",
+      "comparator": "Edoxaban versus placebo-based control",
+      "outcome": "Death or major bleeding composite",
+      "existing_locator": "Primary publication indexed Methods/Results",
+      "existing_limitations": "Do not mislabel composite as bleeding alone; primary report indexed text, full methods not checked.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E756",
+          "locator": "https://doi.org/10.1056/NEJMoa2303062",
+          "preferred_source_id": "E756"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C449",
+      "priority": "first-pass",
+      "proposition": "ECG-diagnosed AF developed in 462 of 2,536 patients (18.2%) during NOAH-AFNET 6.",
+      "design": "Randomized double-blind trial",
+      "setting": "Same trial population",
+      "comparator": "Descriptive across groups",
+      "outcome": "New ECG-diagnosed AF",
+      "existing_locator": "Primary publication indexed Methods/Results",
+      "existing_limitations": "Does not establish effect of reassessment or AI.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E756",
+          "locator": "https://doi.org/10.1056/NEJMoa2303062",
+          "preferred_source_id": "E756"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C450",
+      "priority": "first-pass",
+      "proposition": "A study-level synthesis of ARTESiA and NOAH-AFNET 6, totaling 6,548 participants, reported ischemic stroke RR 0.68 (95% CI 0.50–0.92; I² 0%) and major bleeding RR 1.62 (1.05–2.50; I² 61%).",
+      "design": "Study-level systematic review and meta-analysis",
+      "setting": "Two device-detected AF trials",
+      "comparator": "Oral anticoagulation versus antiplatelet or no anticoagulation",
+      "outcome": "Ischemic stroke and major bleeding",
+      "existing_locator": "McMaster institutional reproduced primary abstract, Results",
+      "existing_limitations": "Two trials only; different comparator, estimands and follow-up; no new participants or AI intervention. Authors assessed both outcomes as high-quality evidence; no independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E757",
+          "locator": "https://doi.org/10.1161/CIRCULATIONAHA.123.067512",
+          "preferred_source_id": "E757"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C451",
+      "priority": "first-pass",
+      "proposition": "The same synthesis reported cardiovascular death RR 0.95 (95% CI 0.76–1.17) and all-cause mortality RR 1.08 (0.96–1.21).",
+      "design": "Study-level systematic review and meta-analysis",
+      "setting": "Same two trials",
+      "comparator": "Oral anticoagulation versus comparator",
+      "outcome": "Mortality",
+      "existing_locator": "McMaster institutional reproduced primary abstract, Results",
+      "existing_limitations": "Both intervals span unity; not equivalence, not proof of no harm or benefit; same participants as C450.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E757",
+          "locator": "https://doi.org/10.1161/CIRCULATIONAHA.123.067512",
+          "preferred_source_id": "E757"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
