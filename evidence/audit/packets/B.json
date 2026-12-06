@@ -406,7 +406,8 @@
         }
       ],
       "themes": [
-        "T02"
+        "T02",
+        "T35"
       ],
       "recommendations": [
         "R008"
@@ -1897,7 +1898,8 @@
       ],
       "themes": [
         "T02",
-        "T18"
+        "T18",
+        "T35"
       ],
       "recommendations": [
         "R008"
@@ -3444,6 +3446,181 @@
       ],
       "themes": [
         "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C324",
+      "priority": "first-pass",
+      "proposition": "Tele-HF randomized 1,653 patients; 180-day all-cause readmission or death occurred in 52.3% versus 51.5% (difference 0.8 percentage points, 95% CI −4.0 to 5.6; P=.75).",
+      "design": "Multicenter randomized trial",
+      "setting": "US recently hospitalized heart-failure patients",
+      "comparator": "Telephone-based telemonitoring versus usual care",
+      "outcome": "180-day all-cause readmission or death",
+      "existing_locator": "Primary NEJM indexed Results; PubMed indexed Abstract",
+      "existing_limitations": "No demonstrated primary effect or equivalence; not all monitoring models. Direct HTML access blocked. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E673",
+          "locator": "https://doi.org/10.1056/NEJMoa1010029",
+          "preferred_source_id": "E673"
+        }
+      ],
+      "themes": [
+        "T35"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C325",
+      "priority": "first-pass",
+      "proposition": "BEAT-HF randomized 1,437 patients; 180-day all-cause readmission occurred in 363/715 (50.8%) versus 355/722 (49.2%), adjusted HR 1.03 (95% CI 0.88–1.20; P=.74).",
+      "design": "Multicenter randomized trial",
+      "setting": "Six California academic medical centers, hospitalized heart-failure patients aged ≥50",
+      "comparator": "Telephone coaching plus nurse-reviewed monitoring versus usual care",
+      "outcome": "180-day all-cause readmission",
+      "existing_locator": "Opened PMC HTML Abstract, Results and Table 3",
+      "existing_limitations": "Null primary endpoint, not equivalence or a generative-AI effect. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E674",
+          "locator": "https://doi.org/10.1001/jamainternmed.2015.7712",
+          "preferred_source_id": "E674"
+        }
+      ],
+      "themes": [
+        "T35"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C326",
+      "priority": "first-pass",
+      "proposition": "A 2026 meta-analysis of 79 randomized trials and 31,669 patients reported total heart-failure hospitalization IRR 0.81 (95% CI 0.72–0.91), first heart-failure hospitalization RR 0.82 (0.76–0.88), and all-cause mortality RR 0.90 (0.84–0.95) across remote monitoring modalities versus standard care.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Adult heart failure, heterogeneous trials 1999–2025",
+      "comparator": "Combined remote monitoring modalities versus standard care",
+      "outcome": "Total HF hospitalizations, first HF hospitalization, all-cause mortality",
+      "existing_locator": "Publisher-indexed Abstract and conventional meta-analysis Results",
+      "existing_limitations": "Heterogeneous modalities and endpoints; 20% high risk of bias; potential publication bias for first HF hospitalization; not a local absolute estimate or AI effect. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E675",
+          "locator": "https://doi.org/10.1038/s41746-026-02415-w",
+          "preferred_source_id": "E675"
+        }
+      ],
+      "themes": [
+        "T35"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C327",
+      "priority": "first-pass",
+      "proposition": "The same review found that available patient and study characteristics did not identify specific subgroups deriving the greatest benefit from particular remote monitoring strategies; few trials directly compared modalities.",
+      "design": "Systematic review and network meta-analysis",
+      "setting": "Same review and trial family",
+      "comparator": "Subgroup/meta-regression and network comparisons",
+      "outcome": "Evidence of treatment-effect modifiers and directness",
+      "existing_locator": "Publisher-indexed Abstract, Results and Discussion",
+      "existing_limitations": "No significant interaction does not establish uniform benefit; sparse head-to-head evidence and limited reporting of clinical response processes. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E675",
+          "locator": "https://doi.org/10.1038/s41746-026-02415-w",
+          "preferred_source_id": "E675"
+        }
+      ],
+      "themes": [
+        "T35"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C328",
+      "priority": "first-pass",
+      "proposition": "The 2024 Cochrane review included 20 trials (3,100 participants). For selected older populations it reported readmission RR 1.14 (95% CI 0.97–1.34; eight trials, 1,757 participants, 3–12 months) and six-month residential-care residence RR 0.53 (0.41–0.69; four trials, 1,271 participants), both moderate certainty according to the review authors.",
+      "design": "Systematic review",
+      "setting": "Admission avoidance hospital at home, selected older patients",
+      "comparator": "Home hospital versus inpatient care",
+      "outcome": "Readmission and residential care",
+      "existing_locator": "Publisher-indexed Main results and included-study list; institutional bibliographic record",
+      "existing_limitations": "Distinct study subsets and outcome windows; no equivalence, universal transfer, local cost saving or AI effect. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E177",
+          "locator": "https://www.cochrane.org/evidence/CD007491_hospital-home-services-avoid-admission-hospital",
+          "preferred_source_id": "E177"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C331",
+      "priority": "first-pass",
+      "proposition": "The same rural trial reported a lower sedentary proportion (mean difference −8.0 percentage points, 95% CI −12.8 to −3.3) and better exploratory patient experience with home hospitalization.",
+      "design": "Randomized trial",
+      "setting": "Same 161-person rural randomized trial",
+      "comparator": "Home hospital versus brick-and-mortar hospital",
+      "outcome": "Physical activity and exploratory experience",
+      "existing_locator": "Opened publisher HTML Abstract Results and Methods",
+      "existing_limitations": "Related outcomes in same cohort, not replication. Activity not surrogate for every health outcome; experience exploratory. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E677",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.45712",
+          "preferred_source_id": "E677"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C336",
+      "priority": "first-pass",
+      "proposition": "In a nonrandom Queensland hospital staffing-policy evaluation, one fewer patient per nurse in the staffing-linked analysis was associated with mortality OR 0.93 (95% CI 0.86–0.99), 7-day readmission OR 0.93 (0.89–0.97) and length-of-stay IRR 0.97 (0.94–0.99).",
+      "design": "Quasi-experimental prospective panel",
+      "setting": "36 hospitals with reliable staffing measures within 55-hospital prospective panel",
+      "comparator": "Changes in nurse staffing over time with model adjustment",
+      "outcome": "Patient outcomes",
+      "existing_locator": "Table 4 and Methods",
+      "existing_limitations": "Staffing not randomized; nurse surveys and residual confounding; odds/rate ratios not absolute risks. Not evidence of AI substitution or a universal staffing rule.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E680",
+          "locator": "https://doi.org/10.1016/S0140-6736(21)00768-6",
+          "preferred_source_id": "E680"
+        }
+      ],
+      "themes": [
+        "T37"
       ],
       "recommendations": [],
       "review_status": "pending"

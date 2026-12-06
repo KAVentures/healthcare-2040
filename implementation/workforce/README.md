@@ -46,3 +46,7 @@ See the [24 proposed competencies](../education-2040/role-matrices/MATRIX.md) ac
 ## Retention and service continuity measurement
 
 The [retained-competence pilot](../../research/evidence-pilots/retained-competence/README.md) separates immediate assisted task performance, delayed independent ability and recovery. The matched fictional resource exercise accounts for practice and ordinary work slots, while the protocol requires actual independent educational and service outcomes. It does not determine staffing, credentialing or replacement of professionals.
+
+## Nursing handover and bedside capacity — 6 December 2026
+
+The [nursing implementation guide](NURSING_HANDOVER_AND_CAPACITY.md) rechecks full-text handover documentation and conventional staffing evidence, distinguishes a published trial protocol from results, identifies an aggregate staffing-equivalent discrepancy, and proposes source-to-action workflow and protected bedside capacity evaluation. No staffing reduction or clinical authorization follows.

@@ -490,7 +490,8 @@
         }
       ],
       "themes": [
-        "T06"
+        "T06",
+        "T36"
       ],
       "recommendations": [],
       "review_status": "pending"
@@ -1356,6 +1357,156 @@
       ],
       "themes": [
         "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C329",
+      "priority": "first-pass",
+      "proposition": "In a two-site randomized trial of 91 selected acute-care patients, adjusted mean direct episode cost was 38% lower at home (95% CI 24%–49% lower); 63% of potentially eligible patients refused participation.",
+      "design": "Randomized trial",
+      "setting": "Two US hospitals, selected ED admissions",
+      "comparator": "Hospital-level care at home versus ordinary hospitalization",
+      "outcome": "Defined direct acute-care episode cost",
+      "existing_locator": "Opened PubMed Abstract Results, Measurements and Limitation",
+      "existing_limitations": "Small, selected sample; specified direct cost, not societal expenditure. Included in E177. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E676",
+          "locator": "https://doi.org/10.7326/M19-0600",
+          "preferred_source_id": "E676"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C330",
+      "priority": "first-pass",
+      "proposition": "A 2025 three-site rural trial randomized 161 patients (79 home, 82 inpatient); adjusted mean direct acute-episode cost was 14% greater at home (95% CI −6% to +39%; P=.19); 30-day readmission was 8/79 versus 14/82, without a significant difference.",
+      "design": "Randomized trial",
+      "setting": "Three rural US/Canadian sites, selected acute conditions, 2022–2023",
+      "comparator": "Home hospital versus brick-and-mortar hospital",
+      "outcome": "Direct cost and 30-day readmission",
+      "existing_locator": "Opened publisher HTML Abstract Results and Methods",
+      "existing_limitations": "No demonstrated cost reduction or readmission effect; not equivalence. Mean transfer to home on day 4.2 of 6.7; logistics and timing limit transport. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E677",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.45712",
+          "preferred_source_id": "E677"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C332",
+      "priority": "first-pass",
+      "proposition": "Across three Taiwanese hospitals, a pre/post nursing handover documentation study reported shorter logged completion times after LLM integration; the pre-versus-post coefficient in Table 8 was 63.48 seconds (95% CI 53.81–73.16).",
+      "design": "Uncontrolled pre/post implementation",
+      "setting": "Three hospitals in one health system; nursing handover logs",
+      "comparator": "One preintegration month versus three postintegration months",
+      "outcome": "Per-patient document completion time",
+      "existing_locator": "Table 8, Results",
+      "existing_limitations": "Limited baseline, unavailable nurse identifiers, incomplete reliability and acuity metrics; no patient outcome or causal guarantee.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E678",
+          "locator": "https://doi.org/10.2196/81604",
+          "preferred_source_id": "E678"
+        }
+      ],
+      "themes": [
+        "T37"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C333",
+      "priority": "first-pass",
+      "proposition": "Table 10 modeled aggregate monthly savings of 474–981 hours across the three hospitals; its monthly total FTE range spans 2.96–6.13 at 160 hours per FTE-month. The discussion's 0.7–1.8 FTE aggregate wording is inconsistent with Table 10.",
+      "design": "Modeled economic analysis within implementation study",
+      "setting": "Three Taiwanese hospitals",
+      "comparator": "Modeled time from observed pre/post ranges",
+      "outcome": "Estimated hours and FTE-equivalent opportunity",
+      "existing_locator": "Table 10 and Discussion",
+      "existing_limitations": "Range is an extrema-based scenario, not confidence interval; FTE arithmetic is not roster capacity, actual cost saving or causal estimate. Do not silently reconcile contradictory discussion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E678",
+          "locator": "https://doi.org/10.2196/81604",
+          "preferred_source_id": "E678"
+        }
+      ],
+      "themes": [
+        "T37"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C334",
+      "priority": "first-pass",
+      "proposition": "The same study reports stopping LLM-based structured vital-sign extraction after occasional hallucinations, including an undocumented temperature value, and replacing it with direct vital-sign display.",
+      "design": "Implementation report",
+      "setting": "Nursing information system development",
+      "comparator": "Generated structured values versus direct display",
+      "outcome": "Observed development failure and architecture response",
+      "existing_locator": "Safety Considerations and Hallucination Mitigation; Limitations",
+      "existing_limitations": "No formal error rate, gold-standard fidelity evaluation or independent safety validation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E678",
+          "locator": "https://doi.org/10.2196/81604",
+          "preferred_source_id": "E678"
+        }
+      ],
+      "themes": [
+        "T37"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C335",
+      "priority": "first-pass",
+      "proposition": "A November 2026 publication describes a three-unit, unit-randomized stepped-wedge trial of ambient nursing documentation AI with primary outcome documentation time per shift hour.",
+      "design": "Trial protocol",
+      "setting": "Three inpatient medical/surgical units",
+      "comparator": "Staged unit-randomized implementation",
+      "outcome": "Planned primary endpoint from audit logs",
+      "existing_locator": "Abstract, Methods and trial identifier",
+      "existing_limitations": "No comparative efficacy result reported; differential exposure and training require assessment.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E679",
+          "locator": "https://doi.org/10.1016/j.cct.2026.108534",
+          "preferred_source_id": "E679"
+        }
+      ],
+      "themes": [
+        "T37"
       ],
       "recommendations": [],
       "review_status": "pending"

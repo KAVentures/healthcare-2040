@@ -4856,6 +4856,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C332",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E678"
+      ],
+      "theme_ids": [
+        "T37"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check design, denominator, timing, confounding, outcome definitions, source-to-output fidelity, economic assumptions and transferability."
+    },
+    {
+      "claim": "C333",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E678"
+      ],
+      "theme_ids": [
+        "T37"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check design, denominator, timing, confounding, outcome definitions, source-to-output fidelity, economic assumptions and transferability."
+    },
+    {
+      "claim": "C334",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E678"
+      ],
+      "theme_ids": [
+        "T37"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check design, denominator, timing, confounding, outcome definitions, source-to-output fidelity, economic assumptions and transferability."
+    },
+    {
+      "claim": "C335",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E679"
+      ],
+      "theme_ids": [
+        "T37"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check design, denominator, timing, confounding, outcome definitions, source-to-output fidelity, economic assumptions and transferability."
+    },
+    {
+      "claim": "C336",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E680"
+      ],
+      "theme_ids": [
+        "T37"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check design, denominator, timing, confounding, outcome definitions, source-to-output fidelity, economic assumptions and transferability."
     }
   ]
 }
