@@ -1,0 +1,61 @@
+# Source-integrity and correction triage register
+
+Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. **Open editorial queue, not an independent appraisal or allegation of misconduct.**
+
+This selected queue consolidates previously documented extraction limitations, listed corrections and discrepancies at pinned commit [92566a577b5e](https://github.com/KAVentures/healthcare-2040/tree/92566a577b5e47a730a4f097ce65f250be7f0fcb). It is not a new comprehensive correction search. Entries below are unresolved for formal appraisal; some earlier extraction work has established bibliographic identity or a correction's stated scope, but none is independently signed off here.
+
+## Triage and publication boundary
+
+Treat a malformed interval, inconsistent reported effect, unknown correction content, uncertain study identity or unresolved denominator as a specific evidence limitation, not a reason to invent a replacement. Preserve the original value and exact locator in the evidence record where appropriate. Exclude an unusable number from decision calculations until reconciled. A distinct, appropriately qualified outcome may remain in a working draft. No source is automatically discredited merely because a correction exists.
+
+| ID | Source family | Issue | Restriction pending review | Next verification task |
+|---|---|---|---|---|
+| SI-001 | [E242](../SOURCES.md#e242), [E525](../SOURCES.md#e525) | numeric inconsistency / version relationship: Historical prescribing row reports 6.1 with interval 2.2–4.5; later Cochrane review version is related. | Do not use the historical prescribing-specific estimate. Main overall estimate has its own separate evidence boundary. | Compare version-of-record tables and any correction, reconcile outcome definitions and version changes. |
+| SI-002 | [E390](../SOURCES.md#e390), [E520](../SOURCES.md#e520), [E523](../SOURCES.md#e523) | corrected supplement and related synthesis: E520 restores omitted covariate in the E390 supplementary analysis; corrected appendix not retrieved. E523 evaluates assisted performance, not subsequent unaided retention. | Do not infer causal deskilling or corrected coefficients; do not treat review as independent primary evidence. | Retrieve corrected appendix, inspect changed models and ascertain what related studies actually evaluated. |
+| SI-003 | [E539](../SOURCES.md#e539), [E540](../SOURCES.md#e540) | unread correction: Correction identity confirmed but corrected passage unavailable. | Mark extraction provisional; no corrected effect or adverse-event estimate inferred. | Retrieve correction and version-of-record tables; record exact affected outcome and downstream text. |
+| SI-004 | [E581](../SOURCES.md#e581), [E582](../SOURCES.md#e582) | known coding correction: OPERAM correction identifies Morisky adherence score calculation error and revises Tables 1, 5 and supplementary eTable 7. | Do not use unverified original adherence values or infer changes to unrelated endpoints. | Retrieve corrected values and compare original/corrected tables; confirm authors' statement about conclusions with independent appraisal. |
+| SI-005 | [E438](../SOURCES.md#e438) | unread erratum / linked cohort: Updated CUPISCO efficacy/safety report is same randomized cohort; registered note identifies erratum PMID 42753197. | No new endpoint extraction based on uninspected correction and no independent-cohort count. | Retrieve erratum, compare earlier and updated reports and establish which estimates change. |
+| SI-006 | [E468](../SOURCES.md#e468), [E026](../SOURCES.md#e026), [E467](../SOURCES.md#e467) | withdrawn erroneous correction locator: Previously associated correction DOI belongs to unrelated publication; correction status remains unresolved. Same MASAI trial family. | Do not cite withdrawn DOI as correction or pool related reports as independent trials. | Recheck official article change history and correct report identity before formal appraisal. |
+| SI-007 | [E559](../SOURCES.md#e559) | ambiguous interval: Indexed handover trial abstract labels a percentile interval inconsistently. | Retain only separately verified medians and p-value; do not interpret ambiguous interval. | Retrieve full primary table and clarify percentile definition and analysis population. |
+| SI-008 | [E678](../SOURCES.md#e678) | economic arithmetic/reporting discrepancy: Nursing study Table 10 gives aggregate 474–981 hours and 2.96–6.13 FTE-equivalent at 160 hours/month, whereas discussion reports 0.7–1.8. | Use explicitly labeled table-derived arithmetic only; no staffing reduction or actual saving inferred. | Compare study authors' aggregate and site-specific denominators and costing assumptions. |
+| SI-009 | [E706](../SOURCES.md#e706) | invalid printed interval: Standalone specificity 98.4% is outside its printed 76.0–82.4% interval, which repeats the sensitivity interval. | Do not use this specificity interval or guess its replacement. | Retrieve full table, supplementary analysis and corrections; check numerator, denominator and interval. |
+| SI-010 | [E710](../SOURCES.md#e710), [E711](../SOURCES.md#e711) | protocol/report reconciliation: Trial protocol planned 122 participants; result randomized 76 and abstract registration identifier appears truncated. | Do not invent recruitment-shortfall reason or count protocol as efficacy evidence. | Compare protocol, registry history, actual accrual, amendments and analysis plan. |
+| SI-011 | [E714](../SOURCES.md#e714) | discordant indexed estimate: Primary final abstract/institutional record and another indexed excerpt give differing 12-month walking-distance estimates. | Do not use disputed numerical long-term effect in decisions; short-term noninferiority not durable proof. | Read final article table, analysis populations and confidence interval, and identify which contrast each excerpt reports. |
+| SI-012 | [E717](../SOURCES.md#e717) | review certainty and pooled estimate inconsistency: Narrative rates diagnostic evidence high and referral evidence moderate, while Table 2 rates both low; pooled values and participant totals also differ. | Do not assign a definitive certainty grade, select a favorable estimate without locator, or count constituent trials twice. | Reconstruct the pooled analyses, clustering adjustment, participant denominators and GRADE judgments from primary reports and supplement. |
+| SI-013 | [E236](../SOURCES.md#e236) | listed erratum: LOOP PubMed record lists erratum, not separately inspected. | Keep current abstract extraction provisional; no correction content inferred. | Retrieve erratum and corrected report before formal review of clinical endpoints. |
+| SI-014 | [E302](../SOURCES.md#e302) | listed erratum / extended follow-up: Long-term diabetes prevention report has erratum and post-trial changes in intervention exposure. | Do not treat extended follow-up as separate randomized replication. | Retrieve correction and distinguish randomized assignment, subsequent exposure and follow-up. |
+| SI-015 | [E689](../SOURCES.md#e689) | listed erratum: PINCER corrected abstract inspected; listed erratum and full cost-effectiveness analysis not separately appraised. | Do not infer direct AI or patient harm effect or universal clinical rules. | Retrieve correction and full report; verify process indicator definitions and economic analysis. |
+| SI-016 | [E607](../SOURCES.md#e607), [E608](../SOURCES.md#e608) | unread methodological corrigendum: Correction identity confirmed; content not retrieved. | No substantive correction content or clinical effect inferred. | Obtain full correction before relying on affected methodological detail. |
+
+## Direct downstream review routing
+
+The following lists direct canonical claim dependencies, derived theme links and manuscript footnote uses at the pinned revision. A source may appear only in research material; a missing direct claim link does not prove that a source is unused. A footnote use does not prove that the disputed numerical value is quoted. The review route is deliberately conservative; inspect actual affected sentences, recommendations and calculations before changing the manuscript.
+
+| Issue | Direct claim IDs | Themes | Policy footnote sources | Professional footnote sources | Public footnote sources |
+|---|---|---|---|---|---|
+| SI-001 | C087, C136, C221 | T10 | E242, E525 | E525 | E525 |
+| SI-002 | C214, C217 | T02, T06 | E390, E520, E523 | E390, E520, E523 | E390, E523 |
+| SI-003 | C242 | T22 | E539, E540 | E539, E540 | E539, E540 |
+| SI-004 | C277, C278 | T27 | E581, E582 | None found | None found |
+| SI-005 | None registered | None registered | None found | None found | None found |
+| SI-006 | C007 | T02 | None found | None found | None found |
+| SI-007 | C258 | T24 | None found | E559 | None found |
+| SI-008 | C332, C333, C334 | T37 | E678 | E678 | E678 |
+| SI-009 | C374, C375 | T43 | E706 | E706 | E706 |
+| SI-010 | C381, C382 | T44 | E710 | E710, E711 | E710 |
+| SI-011 | C386 | T45 | E714 | E714 | E714 |
+| SI-012 | C389, C390 | T46 | E717 | E717 | E717 |
+| SI-013 | C083, C393 | T02, T46 | E236 | E236 | E236 |
+| SI-014 | C128 | T02 | E302 | None found | E302 |
+| SI-015 | C349 | T39 | E689 | E689 | E689 |
+| SI-016 | None registered | None registered | E607 | E607 | E607 |
+
+## Resolution record
+
+For each item, create a dated review record containing: source version and persistent locator; retrieval level; original and corrected or competing values; precise outcome, population, numerator and denominator; explanation of discrepancy if supported; whether it affects a claim, recommendation, computation or publication; all affected locations; changes made; reviewer independence and conflicts; remaining uncertainty. Preserve the earlier version and link its correction. Do not mark an issue resolved solely because an AI system agrees with the extraction or another source repeats the same value.
+
+Classify final disposition as: confirmed correction incorporated; no material change after review; narrowed claim; withdrawn claim; source inaccessible; or unresolved discrepancy. Only an authorized editorial decision with documented evidence may close an item. Independently appraise substantive clinical conclusions before final publication. No contact with authors or external reviewer recruitment is claimed.
+
+## Related project records
+
+[Evidence policy](../../EVIDENCE_POLICY.md) · [Canonical source register](../SOURCES.md) · [Complete proposed review assignments](REVIEW_ASSIGNMENTS.md) · [Review map](../../blueprint/editorial/READING_AND_REVIEW_MAP.md) · [External review protocol](../../blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md).

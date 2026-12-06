@@ -125,3 +125,7 @@ The [bounded identity review](PUBLICATION_IDENTITY_RECHECK_20261206.md) records 
 ## 6 December 2026: validated publication-identity integration
 
 The four identity pairs in the [dated review](PUBLICATION_IDENTITY_RECHECK_20261206.md) are now formally declared. Exact primary-locator matching remains the default. Cross-locator groups require an explicit shared DOI or PubMed identifier on every member's first bibliographic line; a matching identifier only in a contextual note does not suffice. The original primary locators and stable IDs are preserved. Executed the exact pure release model against pinned registers at `7aff19b5138ce3090da601b2bbeb8207b5181bb6`: 1430 structural assertions passed, zero compile errors/warnings, 670 source records, 317 claims, 11 declared identity groups, and 661 distinct primary locator strings. All nine generated outputs were regenerated. Counts are not independent publications or clinical effects. Native checkout CLI, external scientific appraisal and rendered-book review remain pending.
+
+## Source-integrity triage — 6 December 2026
+
+The [source-integrity queue](SOURCE_INTEGRITY_TRIAGE.md) consolidates 16 selected previously documented corrections, source discrepancies and protocol/report limitations. Direct claim and theme dependencies and manuscript footnote uses were resolved at a pinned revision. The queue retains explicit restrictions and required next verification steps; it does not assert independent appraisal, misconduct or final correction resolution.
