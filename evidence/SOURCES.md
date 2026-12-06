@@ -3472,3 +3472,8 @@ Primary PubMed Abstract and bibliographic record opened 2026-12-06. Small select
 Levine DM, Desai MP, Findeisen SM, et al. Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial. JAMA Netw Open. 2025;8(12):e2545712. https://doi.org/10.1001/jamanetworkopen.2025.45712 ; https://pubmed.ncbi.nlm.nih.gov/41324962/
 
 Primary publisher HTML Abstract and Methods opened 2026-12-06. Three rural sites; late home transfer, clinical and cost endpoints differ. Not proof of equivalence or AI benefit. Independent appraisal pending.
+
+## E678
+Laurant M, van der Biezen M, Wijers N, Watananirun K, Kontopantelis E, van Vught AJAH. Nurses as substitutes for doctors in primary care. Cochrane Database Syst Rev. 2018;(7):CD001271. https://doi.org/10.1002/14651858.CD001271.pub3 ; https://pubmed.ncbi.nlm.nih.gov/30011347/
+
+Official Cochrane review summary and full abstract (selection, main results, conclusions) opened 2026-12-06. Eighteen randomized trials, predominantly high-income settings, search through March 2017; varied nursing preparation and physician support. Low/moderate-certainty clinical findings for studied settings, longer consultations and more attended return visits, very-low-certainty cost findings. Conventional workforce comparator, not AI efficacy, a universal professional-scope authorization or a staffing ratio. Full-text critical appraisal pending.
