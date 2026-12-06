@@ -1,11 +1,11 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 451 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 460 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 115 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 190 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 199 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 65 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 48 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
@@ -463,5 +463,14 @@ Generated from the current canonical registers. Editorial triage only. 451 claim
 | C449 | B | first-pass | E756 | T55 | — |
 | C450 | B | first-pass | E757 | T55 | — |
 | C451 | B | first-pass | E757 | T55 | — |
+| C452 | B | first-pass | E758 | T56 | — |
+| C453 | B | first-pass | E758 | T56 | — |
+| C454 | B | first-pass | E758 | T56 | — |
+| C455 | B | first-pass | E759, E760 | T56 | — |
+| C456 | B | first-pass | E759, E760 | T56 | — |
+| C457 | B | first-pass | E759, E760 | T56 | — |
+| C458 | B | first-pass | E759, E760 | T56 | — |
+| C459 | B | first-pass | E759, E760 | T56 | — |
+| C460 | B | first-pass | E759, E760 | T56 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

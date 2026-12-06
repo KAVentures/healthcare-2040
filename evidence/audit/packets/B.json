@@ -4899,6 +4899,261 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C452",
+      "priority": "first-pass",
+      "proposition": "ENCOMPASS enrolled 3,548 patients at seven US hospitals; 90-day mortality or all-cause readmission was 1,023/2,122 (48.2%) with STAR versus 684/1,426 (48.0%) with usual care, adjusted OR 1.05 (95% CI 0.90–1.24).",
+      "design": "Stepped-wedge cluster randomized trial",
+      "setting": "Seven hospitals in one North Carolina system",
+      "comparator": "Navigator-led telehealth transition and recovery versus usual care",
+      "outcome": "90-day composite",
+      "existing_locator": "Primary PMC HTML abstract, Methods and Results",
+      "existing_limitations": "Primary superiority result null, not equivalence; one health system, pandemic period, time and clustering adjustment.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E758",
+          "locator": "https://doi.org/10.1001/jamainternmed.2025.3699",
+          "preferred_source_id": "E758"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C453",
+      "priority": "first-pass",
+      "proposition": "ENCOMPASS secondary mortality was 367/2,122 (17.3%) versus 292/1,426 (20.5%), adjusted OR 0.88 (0.77–0.99); readmission was 763/2,122 (35.9%) versus 478/1,426 (33.5%), adjusted OR 1.13 (0.92–1.38).",
+      "design": "Stepped-wedge cluster randomized trial",
+      "setting": "Seven hospitals in one North Carolina system",
+      "comparator": "STAR versus usual care",
+      "outcome": "90-day mortality and readmission components",
+      "existing_locator": "Primary PMC HTML abstract, Methods and Results",
+      "existing_limitations": "Secondary exploratory comparisons after null primary endpoint; do not claim confirmed mortality benefit or equate readmission with poor care.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E758",
+          "locator": "https://doi.org/10.1001/jamainternmed.2025.3699",
+          "preferred_source_id": "E758"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C454",
+      "priority": "first-pass",
+      "proposition": "Of 2,122 patients assigned to STAR, 1,393 (66%) engaged at least once after discharge.",
+      "design": "Stepped-wedge cluster randomized trial",
+      "setting": "Seven hospitals in one North Carolina system",
+      "comparator": "STAR assignment",
+      "outcome": "Engagement",
+      "existing_locator": "Primary PMC HTML abstract, Methods and Results",
+      "existing_limitations": "Assignment and actual engagement differ; no causal estimate for engaged subgroup.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E758",
+          "locator": "https://doi.org/10.1001/jamainternmed.2025.3699",
+          "preferred_source_id": "E758"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C455",
+      "priority": "first-pass",
+      "proposition": "The 2026 remote therapeutic monitoring trial analyzed 1,286 adults after serious infection; 529 of 887 assigned to monitoring (59.6%) enrolled in the programme.",
+      "design": "Response-adaptive randomized trial",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four symptom-monitoring strategies versus usual care",
+      "outcome": "Enrollment and uptake",
+      "existing_locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "existing_limitations": "Eligibility required connected device and no cognitive impairment; symptom monitoring not physiological monitoring or hospital-at-home. Corrected source.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E759",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+          "preferred_source_id": "E759"
+        },
+        {
+          "id": "E760",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396",
+          "preferred_source_id": "E760"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C456",
+      "priority": "first-pass",
+      "proposition": "Compared with usual care, 90-day home-days cumulative odds ratios for low/standard, high/standard, low/enhanced and high/enhanced monitoring were 0.96 (95% CrI 0.70–1.32), 0.86 (0.60–1.23), 1.01 (0.76–1.33) and 0.96 (0.69–1.36), respectively; all superiority probabilities were below 55%.",
+      "design": "Response-adaptive randomized trial",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four monitoring strategies versus usual care including structured telephone support",
+      "outcome": "Postdischarge home days with death assigned -1",
+      "existing_locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "existing_limitations": "Bayesian ordinal outcome; medians at ceiling, not conventional mean days difference or equivalence. No isolated AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E759",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+          "preferred_source_id": "E759"
+        },
+        {
+          "id": "E760",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396",
+          "preferred_source_id": "E760"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C457",
+      "priority": "first-pass",
+      "proposition": "At least one readmission was observed in 151/399 usual care participants, 81/204 low/standard, 57/129 high/standard, 143/383 low/enhanced and 62/171 high/enhanced.",
+      "design": "Response-adaptive randomized trial",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four monitoring strategies versus usual care",
+      "outcome": "Readmission",
+      "existing_locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "existing_limitations": "Descriptive counts by assigned arm; not adjusted causal estimates; death competes with readmission.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E759",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+          "preferred_source_id": "E759"
+        },
+        {
+          "id": "E760",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396",
+          "preferred_source_id": "E760"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C458",
+      "priority": "first-pass",
+      "proposition": "In the prespecified subgroup aged at least 65, standard and enhanced response strategies had home-days cumulative ORs of 0.56 (95% CrI 0.36–0.85) and 0.67 (0.45–0.98) versus usual care; inferiority probabilities 99.6% and 97.9%.",
+      "design": "Response-adaptive randomized trial subgroup analysis",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Grouped response-team strategies versus usual care",
+      "outcome": "Home days in age subgroup",
+      "existing_locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "existing_limitations": "Subgroup heterogeneity warrants safety follow-up, not a universal age exclusion. Figure 3 labels corrected in October 2026; supplementary subgroup results require independent verification.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E759",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+          "preferred_source_id": "E759"
+        },
+        {
+          "id": "E760",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396",
+          "preferred_source_id": "E760"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C459",
+      "priority": "first-pass",
+      "proposition": "Among monitoring arms, 10,561 questionnaires generated 5,922 responses (56.1%), 3,166 yellow alerts and 425 red alerts.",
+      "design": "Response-adaptive randomized trial, descriptive process data",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four monitoring arms",
+      "outcome": "Workflow load",
+      "existing_locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "existing_limitations": "Counts are not unique people or completed clinical responses. Do not equate alert color with independent adjudicated severity.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E759",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+          "preferred_source_id": "E759"
+        },
+        {
+          "id": "E760",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396",
+          "preferred_source_id": "E760"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C460",
+      "priority": "first-pass",
+      "proposition": "Trial authors reported 717 otherwise potentially eligible people excluded for lack of an appropriate internet-connected device; the 2026 correction also changes the first exclusion box of the flow diagram.",
+      "design": "Randomized trial screening observation",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Trial screening and recruitment",
+      "outcome": "Digital access",
+      "existing_locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "existing_limitations": "Corrected HTML discussion; reconcile flow diagram and screening denominator before calculating exclusion fractions. No inference about all potential patients.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E759",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.16641",
+          "preferred_source_id": "E759"
+        },
+        {
+          "id": "E760",
+          "locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396",
+          "preferred_source_id": "E760"
+        }
+      ],
+      "themes": [
+        "T56"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

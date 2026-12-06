@@ -6542,6 +6542,138 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify source identity, complete methods, population, estimand, comparator, endpoints, follow-up, missingness, uncertainty, disclosure and transportability; distinguish drug efficacy from AI service effects."
+    },
+    {
+      "claim": "C452",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E758"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C453",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E758"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C454",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E758"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C455",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C456",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C457",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C458",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C459",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
+    },
+    {
+      "claim": "C460",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "theme_ids": [
+        "T56"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, intervention delivery, comparator intensity, endpoint definitions, estimands, clustering/adaptive design, missingness, subgroup multiplicity and correction scope; no AI efficacy claim."
     }
   ]
 }

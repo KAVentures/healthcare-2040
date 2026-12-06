@@ -3884,3 +3884,18 @@ Primary publisher and PubMed indexed text checked 2026-12-06; direct page retrie
 McIntyre WF, Benz AP, Becher N, et al. Direct Oral Anticoagulants for Stroke Prevention in Patients With Device-Detected Atrial Fibrillation: A Study-Level Meta-Analysis of the NOAH-AFNET 6 and ARTESiA Trials. Circulation. 2024;149(13):981–988. https://doi.org/10.1161/CIRCULATIONAHA.123.067512 ; https://pubmed.ncbi.nlm.nih.gov/37952187/ ; https://experts.mcmaster.ca/scholarly-works/3309118
 
 Direct McMaster institutional bibliographic record and reproduced abstract checked 2026-12-06; publisher-indexed DOI corroboration. Follow-up exact DOI, title and PMID searches resolved the search-snippet ambiguity: PMID 37952187 identifies the 981–988 meta-analysis (067512); DOI 067919 and pages 989–992 identify a distinct accompanying editorial, PMID 38527139, not an outcome correction or another trial. Includes E755/E756 only, not additional participants; author GRADE ratings not independent project appraisal. Full text and disclosure review outstanding.
+
+## E758
+Taylor SP, Eaton T, Rios A, et al. Proactive Telehealth-Based Sepsis Transition and Recovery Support, Hospital Readmission, and Mortality: A Randomized Clinical Trial. JAMA Intern Med. 2025;185(10):1238–1246. https://doi.org/10.1001/jamainternmed.2025.3699 ; https://pubmed.ncbi.nlm.nih.gov/40788609/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12340679/
+
+Primary PMC HTML abstract, methods, results and discussion directly inspected 2026-12-06. ENCOMPASS stepped-wedge cluster randomized trial; seven hospitals, one US system, pandemic-era implementation, 90-day composite primary outcome. Individual mortality result secondary and exploratory; adjustment for implementation step and hospital clustering. Independent appraisal and supplementary material review pending.
+
+## E759
+Yende S, Talisa VB, Mayes K, et al. Remote Monitoring Approaches to Reduce Readmissions After Infection and Sepsis: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(6):e2616641. https://doi.org/10.1001/jamanetworkopen.2026.16641 ; https://pubmed.ncbi.nlm.nih.gov/42275060/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13261490/
+
+Corrected PMC primary HTML abstract, methods, results and discussion inspected 2026-12-06. Response-adaptive randomized trial in western Pennsylvania; selected patients with internet-connected devices, no cognitive impairment, and moderate/high predicted readmission risk. Active usual care included structured phone support. Symptom questionnaires, not physiological monitoring or inpatient home hospital. October correction E760 affects flow/baseline and subgroup labels; separate record. Independent review and supplement verification pending.
+
+## E760
+Errors in Figures, Table, and Supplement. JAMA Network Open. Published October 16, 2026. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13675822/
+
+Publisher-indexed correction text and correction notice in E759 directly checked 2026-12-06. Corrects exclusion count in Figure 1, age and comorbidity headings in Figure 3, ICU percentages in Table 1, final five data columns in supplement eTable 8 and footnote consolidation. Not an independent trial; use corrected version and verify affected tables and figures in independent review. Correction DOI not established in this pass.
