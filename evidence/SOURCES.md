@@ -3789,3 +3789,23 @@ Direct JAMA correction HTML and PubMed indexed metadata checked 2026-12-06. Corr
 Improving Empiric Antibiotic Selection for Patients With Cancer Hospitalized With Infection: Secondary Analysis of the INSPIRE Cluster Randomized Trials. JAMA Netw Open. 2026. https://doi.org/10.1001/jamanetworkopen.2026.16611 ; https://pubmed.ncbi.nlm.nih.gov/42268612/
 
 Direct PubMed primary abstract, figure description, trial registrations and disclosures checked 2026-12-06. Secondary analysis of the four preceding trial populations, not independent replication. Selected noncritically ill adults with cancer; cannot generalize to critical illness, neutropenia or all immunocompromised patients.
+
+## E739
+Zhang X, Ding L, Jing J, et al.; GOLDEN BRIDGE II Investigators. Effect of a clinical decision support system on stroke care quality and outcomes in patients with acute ischaemic stroke (GOLDEN BRIDGE II): cluster randomised clinical trial. BMJ. 2026;392:e085810. https://doi.org/10.1136/bmj-2025-085810 ; https://pubmed.ncbi.nlm.nih.gov/41862204/
+
+Direct PubMed metadata, primary abstract, registration and disclosures opened 2026-12-06. Indexed BMJ Methods and Results inspected; publisher direct open blocked. 77 hospitals in analysis, 21,603 patients; multi-component imaging, etiologic classification and evidence-based decision support. Clinical primary outcome distinct from performance-measure opportunities; no isolation of AI component or independent full-text appraisal.
+
+## E740
+Martinez-Gutierrez JC, Kim Y, Salazar-Marioni S, et al. Automated Large Vessel Occlusion Detection Software and Thrombectomy Treatment Times: A Cluster Randomized Clinical Trial. JAMA Neurol. 2023;80(11):1182–1190. https://doi.org/10.1001/jamaneurol.2023.3206 ; https://pubmed.ncbi.nlm.nih.gov/37721738/
+
+Direct PubMed primary metadata, abstract and disclosures opened 2026-12-06. Four-center stepped-wedge cluster randomized study; 243 of 443 EVT-treated patients included after exclusions. Manufacturer grants and personal fees disclosed by one author. Primary workflow outcome, exploratory functional outcome; not all suspected stroke patients. Independent appraisal pending.
+
+## E741
+Grotta JC, Yamal JM, Parker SA, et al. Prospective, Multicenter, Controlled Trial of Mobile Stroke Units. N Engl J Med. 2021;385(11):971–981. https://doi.org/10.1056/NEJMoa2103879 ; https://pubmed.ncbi.nlm.nih.gov/34496173/
+
+Indexed primary bibliographic record and institutional reproduction checked 2026-12-06; direct PubMed access challenged. Final report describes prospective observational alternating-week design, not truly randomized assignment. Correction E742 supersedes earlier abstract estimates; use the corrected abstract rather than stale versions. Non-AI physical service comparator; independent full-text appraisal pending.
+
+## E742
+Prospective, Multicenter, Controlled Trial of Mobile Stroke Units. Correction to N Engl J Med 2021;385:971–981. N Engl J Med. 2023. https://doi.org/10.1056/NEJMx230002 ; https://pubmed.ncbi.nlm.nih.gov/37379155/
+
+Publisher-indexed correction text and PubMed correction identity checked 2026-12-06; direct publisher opening blocked. Corrected abstract reports mean 90-day utility-weighted mRS 0.73 versus 0.67 and adjusted OR 2.12 (95% CI 1.54–2.93) without inverse-probability weighting, 2.14 (1.55–2.95) with weighting. Same BEST-MSU cohort as E741; not independent efficacy evidence. Full corrected report appraisal pending.

@@ -681,3 +681,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Marginal investment and displaced-care assurance](implementation/portfolio/marginal-investment-assurance/README.md): actual budget-holder and cash timing constraints, donor-service protection, transparent trade-offs, worked cases and decision record. Fictional calculations, not a real financial forecast.
 
 - [Antimicrobial stewardship](implementation/workforce/ANTIMICROBIAL_STEWARDSHIP.md): four related cluster trials, linked correction and secondary analysis, endpoint-specific safety uncertainty, clinical follow-through, economics and 20 proposed stress cases; three-edition integration. 1566 structural release assertions passed; no clinical deployment claim.
+
+- [Stroke networks and meaningful outcomes](implementation/workforce/STROKE_NETWORKS_AND_OUTCOMES.md): large 2026 cluster randomized trial, selected thrombectomy workflow trial, corrected conventional mobile stroke unit evidence, regional capacity, critical path and 20 proposed stress cases; three-edition integration. 1574 structural release assertions passed; no clinical deployment claim.
