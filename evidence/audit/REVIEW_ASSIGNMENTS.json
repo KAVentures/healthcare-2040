@@ -6343,6 +6343,107 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Nephrology and systematic-review methods: search completeness, risk of bias, overlapping E749 cohort, rate versus time-to-first-event sensitivity, cohort dominance, certainty and transportability."
+    },
+    {
+      "claim": "C438",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E751"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify cluster-randomized methods, historical eligibility, adjusted effect and secondary-event definitions; transportability and patient choice."
+    },
+    {
+      "claim": "C439",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E751"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify cluster-randomized methods, historical eligibility, adjusted effect and secondary-event definitions; transportability and patient choice."
+    },
+    {
+      "claim": "C440",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E752"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Resolve Results/Table 3 inconsistency and sparse-event extraction against primary trials; verify cluster-adjustment, overlapping cohorts, certainty, denominator and effect model."
+    },
+    {
+      "claim": "C441",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E752"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Resolve Results/Table 3 inconsistency and sparse-event extraction against primary trials; verify cluster-adjustment, overlapping cohorts, certainty, denominator and effect model."
+    },
+    {
+      "claim": "C442",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E753",
+        "E754"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, early futility, interval-censoring, primary/safety denominators, treatment changes and competing interests; confirm author-list correction only."
+    },
+    {
+      "claim": "C443",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E753",
+        "E754"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, early futility, interval-censoring, primary/safety denominators, treatment changes and competing interests; confirm author-list correction only."
+    },
+    {
+      "claim": "C444",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E753",
+        "E754"
+      ],
+      "theme_ids": [
+        "T55"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, early futility, interval-censoring, primary/safety denominators, treatment changes and competing interests; confirm author-list correction only."
     }
   ]
 }

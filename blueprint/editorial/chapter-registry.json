@@ -1189,6 +1189,26 @@
       ],
       "qualification": "Preserve both primary composites, secondary death component, study overlap, design-stratified review estimates and endpoint-specific uncertainty. No isolated AI effect, autonomous treatment authority, equivalence, or universal modality recommendation.",
       "review_status": "pending"
+    },
+    {
+      "id": "T55",
+      "title": "Atrial fibrillation, accountable treatment selection and changing eligibility",
+      "chapters": {
+        "policymakers": "Fund appropriate cardiovascular prevention, not prescription volume",
+        "healthcare-professionals": "Separate rhythm detection, treatment eligibility and clinical outcomes",
+        "public": "Better heart monitoring should lead to informed choices"
+      },
+      "claims": [
+        "C438",
+        "C439",
+        "C440",
+        "C441",
+        "C442",
+        "C443",
+        "C444"
+      ],
+      "qualification": "Differentiate historical adherence, uncertain clinical effects of decision support, drug trial evidence in selected low-risk adults, evolving clinical eligibility and correction status. Do not prescribe, infer clinical equivalence or extrapolate to all detected arrhythmias.",
+      "review_status": "pending"
     }
   ]
 }

@@ -1,0 +1,51 @@
+# Atrial fibrillation: decision-support evidence, treatment eligibility and endpoint integrity
+
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with the assistance of AI.**
+
+6 December 2026. Targeted extraction, methodological critique and research proposal. Not a systematic review, formal GRADE appraisal, guideline or recommendation for any individual. All C438–C444 have independent appraisal pending.
+
+## Search and inclusion
+
+Targeted web-indexed searches: “randomized trial electronic clinical decision support anticoagulation atrial fibrillation”; “clinical decision support anticoagulation atrial fibrillation randomized systematic review”; “BRAIN-AF randomized clinical trial futility”; title and DOI correction searches for the three chosen reports. Direct primary PubMed/PMC access to CDS-AF; direct PMC HTML of Amin et al. and corrected Nature Medicine HTML plus PMC correction for BRAIN-AF. This purposive sample investigates process versus clinical outcomes and dynamic eligibility, not the overall treatment evidence. ARTESiA and NOAH-AFNET 6 were identified but primary direct access was blocked in this pass; they remain candidates for a dedicated synthesis and are not used to derive numerical claims here. No exhaustive database screening, pooled reanalysis, supplement verification or independent appraisal.
+
+## Extraction matrix
+
+| Claim | Observation | Boundary |
+|---|---|---|
+| C438 | 43 Swedish clinics; adherence 73.0% vs 71.2%; adjusted effect 0.016 (0.003–0.028).[^hc-e751] | Historical process measure and dynamic patient denominators; no AI effect. |
+| C439 | Secondary thromboembolic events 49 vs 47/1,000 (P=.64); significant bleeding 12 vs 16/1,000 (P=.04).[^hc-e751] | Secondary outcomes; verify clustering, definitions, ascertainment and multiplicity; not equivalence. |
+| C440 | Review Results RR 1.06 (0.98–1.14) for prescription; Table 3 RR 1.04 (0.96–1.12).[^hc-e752] | Unresolved discrepancy, both intervals cross one. |
+| C441 | Review reports secondary embolic-event RR 0.11 (0.01–0.83); Table 3 grades evidence very low and lists eight vs zero events.[^hc-e752] | Do not promote clinical benefit without primary-study extraction reconciliation. |
+| C442 | BRAIN-AF primary HR 1.10 (0.86–1.40), 130/610 vs 126/623, futility stop.[^hc-e753][^hc-e754] | Selected low-risk AF; medication trial, not AI; interval-censored composite. |
+| C443 | 234/256 primary events were cognitive decline; safety analysis reported two vs five major bleeds.[^hc-e753][^hc-e754] | Sparse events and distinct analysis populations; no safety equivalence. |
+| C444 | New clinical indication during follow-up in 75/611 vs 78/624.[^hc-e753][^hc-e754] | Descriptive within trial, not intervention efficacy. |
+
+## Source-integrity investigation
+
+### CDS-AF
+
+The 2018 trial randomized clinics, not individuals. Baseline groups were 7,370 and 6,009 patients with AF; final groups were 8,292 and 6,508. The adjusted treatment-effect estimate is not necessarily the simple difference between displayed percentages. Preserve the final denominator and clinic-level adjustment. Secondary clinical rates refer to patients with AF, not merely those who received a prescription. The investigators disclosed no competing interests. This historical intervention should not be used as current guidance, and transportability to other services with differing baseline adherence remains uncertain.[^hc-e751]
+
+### Review: two discrepancies warrant explicit independent resolution
+
+The 2024 review includes CDS-AF, so its pooled result is not independent replication. The primary prescription estimate differs between abstract/Results and Table 3. The Results indicate substantial heterogeneity (I² 87%); Table 3 assigns very low certainty. Both estimates have intervals spanning one. Do not select the larger estimate, average the two estimates or silently overwrite either. Retrieve the protocol, forest plot, extraction sheets and model specifications, check cluster-trial treatment, and request a correction or clarification through the appropriate scientific process if necessary.[^hc-e752]
+
+A further issue is that the secondary embolic outcome table lists eight total usual-care events and none in CDS across three trials with 16,056 participants, while CDS-AF itself reports much larger nonzero incidence rates in both arms. Different endpoint definitions, time windows, eligible subsets, or transcription could explain the discrepancy; no particular explanation is established. Review the primary event tables and source-to-pool eligibility before trusting the pooled clinical estimate. The apparent statistical significance cannot overcome uncertain event provenance. The source record explicitly keeps this claim out of recommendations.[^hc-e751][^hc-e752]
+
+### BRAIN-AF
+
+The report describes 1,238 enrolled and three exclusions before the final randomized population of 1,235; primary evaluable denominators sum to 1,233. The trial stopped at 256 of 410 planned primary events under a predefined futility rule. The outcome combines a cognitive score change with stroke or specified TIA; 234 of the 256 events were cognitive changes. Separate efficacy from safety populations, and do not infer that the drug reduced bleeding because the rare-event count was lower. The study involved adults aged 30–60 with a low baseline thromboembolic risk and no established indication at entry; clinical eligibility changed for some during follow-up.[^hc-e753] Its February 2026 correction addresses duplicate investigator names in the authorship lists, not an outcome change.[^hc-e754]
+
+## Research implications
+
+A proposed AI-enabled service should optimize appropriately adjudicated decisions rather than volume. Define false treatment, missed treatment, justified non-treatment, deferral, unavailable care and clinical uncertainty separately. Protect patient choice. Test conventional support as an active comparator, then the incremental AI effect. Preserve reassessment responsibility and the original source evidence. See [implementation and evaluation framework](../../implementation/workforce/AF_TREATMENT_SELECTION.md).
+
+## References
+
+[^hc-e751]: Karlsson LO, Nilsson S, Bång M, Nilsson L, Charitakis E, Janzon M. A clinical decision support tool for improving adherence to guidelines on anticoagulant therapy in patients with atrial fibrillation at risk of stroke: A cluster-randomized trial in a Swedish primary care setting (the CDS-AF study). PLoS Med. 2018;15(3):e1002528. https://doi.org/10.1371/journal.pmed.1002528 ; https://pubmed.ncbi.nlm.nih.gov/29534063/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5849292/ [Canonical E751](../../evidence/SOURCES.md#e751). Direct PubMed metadata, abstract, disclosures and primary PMC HTML inspected 2026-12-06. Cluster randomized in 43 clinics in Östergötland, historical guideline-adherence process endpoint, changing patient counts, high baseline adherence. Secondary clinical events not a separately powered equivalence result. Included in E752. Independent appraisal pending.
+
+[^hc-e752]: Amin AM, Ghaly R, Abuelazm MT, et al. Clinical decision support systems to optimize adherence to anticoagulant guidelines in patients with atrial fibrillation: a systematic review and meta-analysis of randomized controlled trials. Thromb J. 2024;22:45. https://doi.org/10.1186/s12959-024-00614-7 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11134712/ ; https://pubmed.ncbi.nlm.nih.gov/38807186/ [Canonical E752](../../evidence/SOURCES.md#e752). Direct PMC primary review HTML, Methods, Results, GRADE Table 3 and discussion inspected 2026-12-06. Search through August 2023; includes E751, not independent replication. Results and Table 3 report inconsistent pooled prescription RR (1.06 versus 1.04), both intervals cross 1. Table also reports very low certainty for rare clinical events; cluster-adjustment and component data require reconciliation. No correction surfaced in targeted DOI/title search; not exhaustive. Independent appraisal pending.
+
+[^hc-e753]: Rivard L, Khairy P, Talajic M, et al.; BRAIN-AF investigators. Anticoagulation to prevent ischemic stroke and neurocognitive impairment in atrial fibrillation: the BRAIN-AF randomized clinical trial. Nat Med. 2026;32:297–305. https://doi.org/10.1038/s41591-025-04101-y ; https://pubmed.ncbi.nlm.nih.gov/41501492/ [Canonical E753](../../evidence/SOURCES.md#e753). Direct corrected publisher HTML abstract, Results, primary and safety populations, early stopping and figures inspected 2026-12-06. 1,235 randomized after enrollment exclusions; selected age 30–60 and low baseline thromboembolic risk without established indication for thromboprophylaxis. Primary composite predominantly cognitive decline; interval-censored analysis. Few major bleeds, not safety equivalence. Publisher correction E754 is author-list only. Disclosed industry relationships; independent appraisal pending.
+
+[^hc-e754]: Rivard L, Khairy P, Talajic M, et al. Publisher Correction: Anticoagulation to prevent ischemic stroke and neurocognitive impairment in atrial fibrillation: the BRAIN-AF randomized clinical trial. Nat Med. 2026;32(2):767. https://doi.org/10.1038/s41591-026-04245-5 ; https://pubmed.ncbi.nlm.nih.gov/41639380/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12920110/ [Canonical E754](../../evidence/SOURCES.md#e754). Direct PMC correction HTML, date and identity inspected 2026-12-06. Corrects duplicated investigator names across author and consortium lists; no numerical endpoint correction described. Same report E753, not a second efficacy study.

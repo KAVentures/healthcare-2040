@@ -3849,3 +3849,23 @@ Direct primary PubMed metadata, abstract, figure descriptions and disclosures ch
 Radimaher F, Ghafourifard M, Maghalian M. Digital health interventions for hospitalization, serum albumin, and peritonitis in patients undergoing peritoneal dialysis: a systematic review and meta-analysis. Ren Fail. 2026;48(1):2763887. Epub November 24, 2026. https://doi.org/10.1080/0886022X.2026.2763887 ; https://pubmed.ncbi.nlm.nih.gov/43074690/
 
 Direct primary PubMed metadata, abstract, figure descriptions and disclosures checked 2026-12-06. Search through June 21, 2026; randomized and nonrandomized studies analyzed separately, with rate/time-to-first-event sensitivity involving E749. Author-assessed low or very uncertain evidence for key outcomes; project certainty not independently assessed. Figure 3 identifies an inverted cluster-level hospitalization HR added only to sensitivity analysis. No isolated AI effect. Full review, included-study overlap and methods appraisal pending. Targeted DOI/title correction searches did not identify a correction; not exhaustive.
+
+## E751
+Karlsson LO, Nilsson S, Bång M, Nilsson L, Charitakis E, Janzon M. A clinical decision support tool for improving adherence to guidelines on anticoagulant therapy in patients with atrial fibrillation at risk of stroke: A cluster-randomized trial in a Swedish primary care setting (the CDS-AF study). PLoS Med. 2018;15(3):e1002528. https://doi.org/10.1371/journal.pmed.1002528 ; https://pubmed.ncbi.nlm.nih.gov/29534063/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5849292/
+
+Direct PubMed metadata, abstract, disclosures and primary PMC HTML inspected 2026-12-06. Cluster randomized in 43 clinics in Östergötland, historical guideline-adherence process endpoint, changing patient counts, high baseline adherence. Secondary clinical events not a separately powered equivalence result. Included in E752. Independent appraisal pending.
+
+## E752
+Amin AM, Ghaly R, Abuelazm MT, et al. Clinical decision support systems to optimize adherence to anticoagulant guidelines in patients with atrial fibrillation: a systematic review and meta-analysis of randomized controlled trials. Thromb J. 2024;22:45. https://doi.org/10.1186/s12959-024-00614-7 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11134712/ ; https://pubmed.ncbi.nlm.nih.gov/38807186/
+
+Direct PMC primary review HTML, Methods, Results, GRADE Table 3 and discussion inspected 2026-12-06. Search through August 2023; includes E751, not independent replication. Results and Table 3 report inconsistent pooled prescription RR (1.06 versus 1.04), both intervals cross 1. Table also reports very low certainty for rare clinical events; cluster-adjustment and component data require reconciliation. No correction surfaced in targeted DOI/title search; not exhaustive. Independent appraisal pending.
+
+## E753
+Rivard L, Khairy P, Talajic M, et al.; BRAIN-AF investigators. Anticoagulation to prevent ischemic stroke and neurocognitive impairment in atrial fibrillation: the BRAIN-AF randomized clinical trial. Nat Med. 2026;32:297–305. https://doi.org/10.1038/s41591-025-04101-y ; https://pubmed.ncbi.nlm.nih.gov/41501492/
+
+Direct corrected publisher HTML abstract, Results, primary and safety populations, early stopping and figures inspected 2026-12-06. 1,235 randomized after enrollment exclusions; selected age 30–60 and low baseline thromboembolic risk without established indication for thromboprophylaxis. Primary composite predominantly cognitive decline; interval-censored analysis. Few major bleeds, not safety equivalence. Publisher correction E754 is author-list only. Disclosed industry relationships; independent appraisal pending.
+
+## E754
+Rivard L, Khairy P, Talajic M, et al. Publisher Correction: Anticoagulation to prevent ischemic stroke and neurocognitive impairment in atrial fibrillation: the BRAIN-AF randomized clinical trial. Nat Med. 2026;32(2):767. https://doi.org/10.1038/s41591-026-04245-5 ; https://pubmed.ncbi.nlm.nih.gov/41639380/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12920110/
+
+Direct PMC correction HTML, date and identity inspected 2026-12-06. Corrects duplicated investigator names across author and consortium lists; no numerical endpoint correction described. Same report E753, not a second efficacy study.
