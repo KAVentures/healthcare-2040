@@ -693,6 +693,12 @@ Healthcare services should be able to choose improved technology without losing 
 
 In the EU, the European Health Data Space Regulation addresses health data access and portability and certain electronic health record requirements, with phased implementation; individual entitlements depend on applicable rules.[^hc-e381] The project's proposal is broader than any particular law: a person should not have to start their care journey again just because software changes. Services should check whether care actually continued, including for people who need telephone, in-person or accessible alternatives.
 
+## Care should have a workable alternative when technology fails
+
+A healthcare service should prepare for the possibility that its computer systems or AI tools are unavailable. A backup copy alone is not enough: staff need a way to obtain the correct information, communicate appropriately, continue necessary care and keep track of unfinished work. US guidance on electronic health record safety includes contingency planning and testing for downtime.[^hc-e517] It does not establish that a specific service is prepared or define your legal rights.
+
+The project's [fallback exercise proposal](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) describes fictional practice exercises and how to record what worked or remained uncertain. The purpose is to protect continuity, including for people who need a conventional communication route or additional support. Actual arrangements require local clinical and operational approval.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -914,3 +920,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
 
 [^hc-e381]: European Parliament and Council. Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space. OJ L, 2025/327, 5 March 2025. https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng. Article 7, Chapter III and Annex II context rechecked 2026-12-06; applicability and phased dates require local legal review. [Canonical E381](../../evidence/SOURCES.md#e381).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
