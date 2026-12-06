@@ -116,3 +116,7 @@ Added E681, E682, E683, E684, E685, E686 and C337, C338, C339, C340, C341, C342,
 ## 6 December 2026: maternity and neonatal outcomes
 
 Added E690, E691, E692, E693, E694, E695 and C350, C351, C352, C353, C354, C355, C356, C357. All three primary manuscripts now include dedicated evidence-linked maternity passages and an implementation companion; specialty module linked. E-MOTIVE clinical and economic reports are one trial family. Full source access limitations recorded. 357 claims across 40 themes have proposed review coverage. No independent review, clinical authorization or publication approval claimed.
+
+## 6 December 2026: pediatric service design
+
+Added E699, E700, E701, E702 and C363, C364, C365, C366, C367, C368, C369. All three primary manuscripts now include child-specific safety sections and an implementation companion; specialty module linked. Direct primary HTML access for EPOCH and NICUSeq, indexed primary and institutional abstract evidence for other sources; source limitations recorded. 369 claims across 42 themes have proposed review coverage. No independent review, individual clinical guidance, deployment permission or publication approval claimed.

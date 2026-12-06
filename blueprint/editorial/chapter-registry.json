@@ -945,6 +945,26 @@
       ],
       "qualification": "Separate AI-driven cognitive trial, conventional dose-matched motor trial included in review, and multimodal monitoring bundle. Noninferiority is specific to tested margins and populations; no general superiority, therapist substitution or staffing claim.",
       "review_status": "pending"
+    },
+    {
+      "id": "T42",
+      "title": "Pediatric safety, age-specific context and meaningful clinical outcomes",
+      "chapters": {
+        "policymakers": "Make child-specific safety and development first-class requirements",
+        "healthcare-professionals": "Build pediatric assistance around the child, not an adult template",
+        "public": "Better technology should work for children and families"
+      },
+      "claims": [
+        "C363",
+        "C364",
+        "C365",
+        "C366",
+        "C367",
+        "C368",
+        "C369"
+      ],
+      "qualification": "Distinguish null primary mortality, secondary composite, simulation, observational route-specific prescribing errors and time-delayed genomic results. No extrapolation to all ages or AI-specific outcome effect.",
+      "review_status": "pending"
     }
   ]
 }

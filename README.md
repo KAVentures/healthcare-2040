@@ -76,6 +76,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Maternity care and neonatal safety: complete pathways](research/evidence-reviews/2026-maternity-complete-pathway.md)
 
+[Pediatric safety, development and meaningful clinical outcomes](research/evidence-reviews/2026-pediatric-safety-and-development.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

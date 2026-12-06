@@ -162,3 +162,7 @@ T38 routes C337, C338, C339, C340, C341, C342, C343 to dedicated passages in all
 ## 6 December 2026: maternity care and complete response pathways
 
 T40 routes C350, C351, C352, C353, C354, C355, C356, C357 to dedicated passages in all three books. The [companion](../../research/evidence-reviews/2026-maternity-complete-pathway.md) preserves maternal versus infant denominators, null and inconclusive monitoring findings, beneficial bundled care and the linked economic analysis. Current ledger: 357 registered claims, all assigned for proposed review, not independently appraised.
+
+## 6 December 2026: child-specific safety and development
+
+T42 routes C363, C364, C365, C366, C367, C368, C369 to dedicated passages in all three books. The [companion](../../research/evidence-reviews/2026-pediatric-safety-and-development.md) separates mortality, deterioration, simulated preparation errors, real-world prescribing errors, genetic diagnoses and management changes. Current ledger: 369 registered claims, all assigned for proposed review, not independently appraised.

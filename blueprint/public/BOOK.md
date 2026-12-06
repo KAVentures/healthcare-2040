@@ -205,6 +205,16 @@ Large studies of computerized fetal monitoring and home blood-pressure monitorin
 
 A future AI-supported maternity service should help professionals recognize important information and coordinate appropriate care, while respecting your privacy, choices and need for personal support. You should know who to contact and have a route to urgent assessment even if your device or internet connection fails. A reassuring computer reading should never be the only route to help. The purpose is healthier parents and babies, not more measurements.
 
+### Better technology should work for children and families
+
+Children need healthcare that fits their age, development and individual needs. Better technology could help professionals spot important information and avoid some mistakes, but it needs to be tested specifically for children.
+
+A large study of a hospital early warning system did not find improved survival, although one measure of clinical deterioration improved. A separate study found that a medication preparation app reduced mistakes in a simulated emergency, not in treatment of actual children. Studies of electronic prescribing also show that a digital system can introduce new problems. [^hc-e699][^hc-e700][^hc-e701]
+
+New diagnostic methods offer other possibilities. One trial found that earlier genetic test results helped specialists identify more diagnoses and change care plans for seriously ill infants. The study did not demonstrate a survival benefit. [^hc-e702]
+
+A better future should help families understand what is happening, enable children to participate according to their needs and maturity, and protect confidential communication where appropriate. People should be able to ask for human help without going through a computer first. A child's concerns should not be dismissed because a digital tool appears reassuring. The goal is safer and more appropriate care, not more technology.
+
 ## 7. What should patients be able to expect?
 
 ### Information in a form you can understand
@@ -1093,5 +1103,13 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e205]: Shehzadi K, Tătaru T. Effectiveness of Telerehabilitation Versus Conventional Rehabilitation on Motor Function and Activities of Daily Living After Stroke: A Systematic Review of Randomized Controlled Trials. NeuroRehabilitation. 2026;59(3):473–484. https://doi.org/10.1177/10538135261478641 ; https://pubmed.ncbi.nlm.nih.gov/42610950/. [Canonical E205](../../evidence/SOURCES.md#e205). Direct PubMed metadata and abstract opened 2026-12-06. Four randomized trials, 226 randomized, heterogeneous content/dose, very low certainty for motor and daily-living outcomes as rated by review authors. Includes the Cramer trial; do not treat it and review as independent primary studies. Full review and independent appraisal pending.
 
 [^hc-e697]: Choi SI, Lee W, Yang HW, et al. A mobile-based multimodal monitoring system with clinician feedback for home rehabilitation after stroke: a randomized clinical trial. J Neuroeng Rehabil. Published 23 October 2026. https://doi.org/10.1186/s12984-026-02197-y. [Canonical E697](../../evidence/SOURCES.md#e697). Direct publisher accepted-article HTML abstract, metadata and conflict disclosure opened 2026-12-06. Early citable version subject to final editing. 120 randomized; 110 with available data included in primary analysis, remaining missing postintervention outcomes imputed as described. Bundled wearables, self-report and weekly clinician feedback, not AI-specific benefit; one author disclosed stock options. Full methods, supplement, final-version and independent appraisal pending.
+
+[^hc-e699]: Parshuram CS, Dryden-Palmer K, Farrell C, et al. Effect of a Pediatric Early Warning System on All-Cause Mortality in Hospitalized Pediatric Patients: The EPOCH Randomized Clinical Trial. JAMA. 2018;319(10):1002–1012. https://doi.org/10.1001/jama.2018.0948 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5885881/ [Source record E699](../../evidence/SOURCES.md#e699).
+
+[^hc-e700]: Siebert JN, Bloudeau L, Combescure C, et al. Effect of a Mobile App on Prehospital Medication Errors During Simulated Pediatric Resuscitation: A Randomized Clinical Trial. JAMA Netw Open. 2021;4(8):e2123007. https://doi.org/10.1001/jamanetworkopen.2021.23007 ; https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2783613 [Source record E700](../../evidence/SOURCES.md#e700).
+
+[^hc-e701]: Komargodski R, Youngster I, Ticho I, et al. Computerized Physician Order Entry and Pediatric Prescribing Errors: A Multicenter Database Study. Drug Healthc Patient Saf. 2026;18:618381. https://doi.org/10.2147/DHPS.S618381 ; https://scholars.duke.edu/publication/1914517 [Source record E701](../../evidence/SOURCES.md#e701).
+
+[^hc-e702]: The NICUSeq Study Group. Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. JAMA Pediatr. 2021;175(12):1218–1226. https://doi.org/10.1001/jamapediatrics.2021.3496 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8477301/ [Source record E702](../../evidence/SOURCES.md#e702).
 
 [^hc-e161]: OECD. Health at a Glance 2025: Waiting times. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html. [Canonical E161](../../evidence/SOURCES.md#e161). Official chapter and indexed definition/comparability text checked 2026-12-06; descriptive context.

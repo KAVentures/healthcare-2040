@@ -3583,3 +3583,23 @@ Direct publisher accepted-article HTML abstract, metadata and conflict disclosur
 Ballini L, Negro A, Maltoni S, Vignatelli L, Flodgren G, Simera I, Holmes J, Grilli R. Interventions to reduce waiting times for elective procedures. Cochrane Database Syst Rev. 2015;(2):CD005610. https://doi.org/10.1002/14651858.CD005610.pub2 ; https://pubmed.ncbi.nlm.nih.gov/25706039/
 
 Official Cochrane plain-language summary and full abstract (main results and conclusions), and PubMed abstract opened 2026-12-06. Eight studies (three randomized, five interrupted time series), search through November 2013, heterogeneous interventions and endpoints, low to very low certainty, no pooled effect or firm conclusion. Some direct-access approaches showed promise; no general or AI-specific efficacy claim. Independent full-text appraisal pending.
+
+## E699
+Parshuram CS, Dryden-Palmer K, Farrell C, et al. Effect of a Pediatric Early Warning System on All-Cause Mortality in Hospitalized Pediatric Patients: The EPOCH Randomized Clinical Trial. JAMA. 2018;319(10):1002–1012. https://doi.org/10.1001/jama.2018.0948 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5885881/
+
+Opened primary PMC HTML Abstract, Methods, Results, Tables 2–3, Discussion and conflict disclosures on 2026-12-06. Cluster randomized 21 hospitals; intervention-period discharges, not necessarily distinct children; adjusted primary and secondary effect measures differ. One author reports ownership in a company commercializing the score. Independent appraisal pending.
+
+## E700
+Siebert JN, Bloudeau L, Combescure C, et al. Effect of a Mobile App on Prehospital Medication Errors During Simulated Pediatric Resuscitation: A Randomized Clinical Trial. JAMA Netw Open. 2021;4(8):e2123007. https://doi.org/10.1001/jamanetworkopen.2021.23007 ; https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2783613
+
+Indexed primary publisher HTML, PubMed record and publication abstract reproduced in ScienceOpen checked 2026-12-06. Direct JAMA/PMC/PubMed opens blocked. Simulation-based randomized evaluation; not patient events, mortality or generative AI. Independent appraisal pending.
+
+## E701
+Komargodski R, Youngster I, Ticho I, et al. Computerized Physician Order Entry and Pediatric Prescribing Errors: A Multicenter Database Study. Drug Healthc Patient Saf. 2026;18:618381. https://doi.org/10.2147/DHPS.S618381 ; https://scholars.duke.edu/publication/1914517
+
+Opened Duke institutional primary abstract reproduction and metadata; publisher-indexed primary Results checked 2026-12-06. Direct publisher open blocked. Observational four-hospital comparison; selected ten medicines and screen-confirmation procedure, not comprehensive medication errors or causal effect. Independent appraisal pending.
+
+## E702
+The NICUSeq Study Group. Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. JAMA Pediatr. 2021;175(12):1218–1226. https://doi.org/10.1001/jamapediatrics.2021.3496 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8477301/
+
+Opened primary PMC HTML Abstract, Methods and Table 2, checked PubMed indexed bibliographic identity on 2026-12-06. Time-delayed randomized WGS result return; different denominators for diagnosis and management, sponsor Illumina as described in primary report. Not an AI effect, proof of improved survival or equivalence. Independent appraisal pending.
