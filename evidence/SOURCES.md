@@ -3430,3 +3430,8 @@ Primary publisher-indexed Methods, Abstract, Results and summary-of-findings tab
 National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations
 
 Official NICE indexed recommendation text and overview checked 2026-12-06; direct open unavailable. Context: treatment burden, individual goals, coordination and agreed management plan. Guidance for its applicable setting, not a causal effect estimate or universal legal rule. Independent review pending.
+
+## E670
+Proctor E, Silmere H, Raghavan R, Hovmand P, Aarons G, Bunger A, Griffey R, Hensley M. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. Adm Policy Ment Health. 2011;38(2):65–76. https://doi.org/10.1007/s10488-010-0319-7 ; https://pubmed.ncbi.nlm.nih.gov/20957426/
+
+Publisher HTML Table 1 and sections on referent, unit of analysis and measurement opened 2026-12-06; PubMed indexed bibliographic record checked. Conceptual implementation-outcome taxonomy distinguishing implementation, service and clinical outcomes, not a validated clinical AI evaluation instrument or an effect estimate. Independent appraisal pending.
