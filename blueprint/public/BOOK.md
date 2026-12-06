@@ -717,6 +717,10 @@ A healthcare service should prepare for the possibility that its computer system
 
 The project's [fallback exercise proposal](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) describes fictional practice exercises and how to record what worked or remained uncertain. The purpose is to protect continuity, including for people who need a conventional communication route or additional support. Actual arrangements require local clinical and operational approval.
 
+## Better reasoning should not create unnecessary worry or care
+
+A study of AI reasoning using existing clinical records found that stronger reasoning modes could improve the main diagnosis while also producing more incorrect additional diagnoses. This was controlled research, not a study of actual harm to patients.[^hc-e096] Healthcare should evaluate whether improved tools help people receive appropriate care, without causing unnecessary testing or worry. The project's [evaluation proposal](../../implementation/safety-frontier/DIAGNOSTIC_REASONING_COMPARATORS.md) asks services to measure both benefits and problems, including what happens when the computer and healthcare professional disagree.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -944,3 +948,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
 
 [^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
+
+[^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).
