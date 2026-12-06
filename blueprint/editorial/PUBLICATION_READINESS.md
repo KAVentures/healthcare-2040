@@ -88,3 +88,7 @@ The ledger now contains 302 registered claims and 30 themes, all with proposed p
 ## 6 December 2026: diagnostic safety and claim routing
 
 Added E661, E662, E663, E664 and C307, C308, C309, C310, C311; the source family includes a selected retrospective cohort, a null randomized clinical support trial and two secondary reports of the same randomized cohort. Four existing unassigned claims (C303–C306) were routed to review and exact chapter headings. The canonical ledger contains 311 claims across 32 themes with complete proposed assignment coverage. New source access levels are explicit: two indexed primary reports, one publisher full HTML, one opened bibliographic abstract. No independent appraisal or clinical authorization. Final publication still requires independent expert review and author approval.
+
+## 6 December 2026: multimorbidity and integrated care
+
+Added E665, E666, E667, E668, E669 and C312, C313, C314, C315, C316, C317; updated the three manuscripts and cross-edition registry. The 3D null quality-of-life result, two differing nonrandomized priorities-care reports, updated review and NICE recommendations are separated from the proposed AI service. Source access in this pass was indexed primary publication text and official recommendations, not full-text independent appraisal. 317 claims across 33 themes retain complete proposed assignment coverage. Release gates unchanged.

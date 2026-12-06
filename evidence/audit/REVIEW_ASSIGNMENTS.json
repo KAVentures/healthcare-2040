@@ -4573,6 +4573,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C312",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E665"
+      ],
+      "theme_ids": [
+        "T33"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
+    },
+    {
+      "claim": "C313",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E666"
+      ],
+      "theme_ids": [
+        "T33"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
+    },
+    {
+      "claim": "C314",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E667"
+      ],
+      "theme_ids": [
+        "T33"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
+    },
+    {
+      "claim": "C315",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E668"
+      ],
+      "theme_ids": [
+        "T33"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
+    },
+    {
+      "claim": "C316",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E668"
+      ],
+      "theme_ids": [
+        "T33"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
+    },
+    {
+      "claim": "C317",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E669"
+      ],
+      "theme_ids": [
+        "T33"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
     }
   ]
 }

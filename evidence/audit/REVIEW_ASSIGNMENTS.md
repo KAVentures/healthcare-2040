@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-Generated from the canonical registers as of 6 December 2026. Editorial triage only. 311 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
+Generated from the canonical registers as of 6 December 2026. Editorial triage only. 317 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 61 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 126 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 131 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 48 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 43 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 44 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -323,3 +323,9 @@ Generated from the canonical registers as of 6 December 2026. Editorial triage o
 | C309 | A | first-pass | E663 | T31 | — |
 | C310 | A | first-pass | E663 | T31 | — |
 | C311 | A | first-pass | E664 | T31 | — |
+| C312 | B | first-pass | E665 | T33 | — |
+| C313 | B | first-pass | E666 | T33 | — |
+| C314 | B | first-pass | E667 | T33 | — |
+| C315 | B | first-pass | E668 | T33 | — |
+| C316 | B | first-pass | E668 | T33 | — |
+| C317 | D | first-pass | E669 | T33 | — |

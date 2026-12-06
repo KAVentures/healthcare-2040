@@ -173,6 +173,16 @@ The system should not assume that everyone needs continuous monitoring or wants 
 
 Better healthcare means meaningful health and access, not just more messages, appointments or alerts. Researchers need to compare new services with ordinary improvements and include people who cannot use technology. These are future design proposals, not promises about available healthcare today.
 
+### One plan for your health, not a separate plan for every condition
+
+Imagine living with several health conditions and having appointments, tests, medicines and advice from different teams. A better service could help those teams make one understandable plan with you, rather than expecting you to put everything together yourself.
+
+Research on conventional coordinated care gives reasons for hope and caution. One large randomized study found that people experienced more patient-centered care, but their measured quality of life did not improve. A later review found some encouraging outcomes alongside many uncertain results. [^hc-e665][^hc-e668] Better organization is valuable, but we need to find out whether particular services actually improve people's lives.
+
+In a future service, AI could help healthcare professionals bring information together, identify conflicting advice and prepare explanations. Your team would still need to discuss what matters to you and make sure any proposed changes are suitable and safe. You should be able to see who is responsible, what is being followed up and how to ask questions. The aim is not automatically fewer medicines or appointments; it is appropriate care with less avoidable burden. Do not change treatment on the basis of an automated explanation alone.
+
+A good healthcare system should learn whether this approach improves people's health, everyday function and ability to manage care. It should include people who need interpreters, non-digital access or help from a trusted person. This is a proposed future service, not a guarantee of how care is currently delivered.
+
 ## 7. What should patients be able to expect?
 
 ### Information in a form you can understand
@@ -944,3 +954,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
 
 [^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
+
+[^hc-e665]: Salisbury C, Man MS, Bower P, et al. Management of multimorbidity using a patient-centred care model: a pragmatic cluster-randomised trial of the 3D approach. Lancet. 2018;392(10141):41–50. https://doi.org/10.1016/S0140-6736(18)31308-4 ; https://pubmed.ncbi.nlm.nih.gov/29961638/ [Source record E665](../../evidence/SOURCES.md#e665).
+
+[^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).

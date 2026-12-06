@@ -66,6 +66,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Diagnostic assistance, real-world outcomes and safe clinical learning](research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md)
 
+[Integrated multimorbidity care and treatment burden](research/evidence-reviews/2026-multimorbidity-and-integrated-care.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

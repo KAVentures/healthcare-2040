@@ -774,6 +774,25 @@
       ],
       "qualification": "Observational digital-use review and selected US hospital portal language assessment. Neither measures completed care or a causal AI effect. Local applicability and independent review pending.",
       "review_status": "pending"
+    },
+    {
+      "id": "T33",
+      "title": "Integrated multimorbidity care and treatment burden",
+      "chapters": {
+        "policymakers": "Organize care around the person, not a collection of disease targets",
+        "healthcare-professionals": "Reconcile competing treatment goals across conditions",
+        "public": "One plan for your health, not a separate plan for every condition"
+      },
+      "claims": [
+        "C312",
+        "C313",
+        "C314",
+        "C315",
+        "C316",
+        "C317"
+      ],
+      "qualification": "Conventional service interventions and guidance, not AI-effect evidence. Preserve null randomized quality-of-life outcome, contrasting nonrandomized studies, heterogeneous pooled endpoints and sparse costing. No automatic medication changes or universal reduction targets.",
+      "review_status": "pending"
     }
   ]
 }

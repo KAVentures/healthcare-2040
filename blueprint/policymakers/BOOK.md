@@ -295,6 +295,18 @@ The [primary and community care blueprint](../../implementation/primary-communit
 
 The appropriate outcome is health, access and reliable completion for the whole eligible population, including people who never reach a digital service. Measure work transferred to families, community services and specialists. A country can pursue this vision using its existing institutional arrangements and local evidence; no universal financing or clinical delegation model is imposed.
 
+### Organize care around the person, not a collection of disease targets
+
+A future longitudinal service should use abundant medical intelligence to help reconcile care across conditions, rather than automatically maximizing compliance with every disease-specific target. The person’s goals, medication burden, functional status and ability to obtain treatment must be visible to the responsible team. NICE guidance on multimorbidity already recommends considering burden and priorities and agreeing an individualized management plan (C317). The AI-native proposal extends this principle; the guidance does not establish a clinical AI benefit. [^hc-e669]
+
+Real-world conventional interventions are a demanding comparator. The 3D cluster randomized trial in 33 UK practices enrolled 1,546 participants and did not improve its 15-month quality-of-life endpoint, despite improvements in measures of patient-centered care (C312). A 2019 nonrandomized priorities-care study reported a greater reduction in treatment burden, whereas a 2024 nonrandomized study did not demonstrate significant differences in its measured outcomes (C313–C314). These findings caution against assuming a more coordinated plan automatically improves health. [^hc-e665][^hc-e666][^hc-e667]
+
+A 2025 systematic review included 33 studies and found limited evidence of benefit across most primary outcomes, with particularly sparse cost evidence (C315). In subsets of trials, coordination plus self-management support was associated with fewer people hospitalized but more outpatient visits (C316). These are different outcomes and study subsets, not proof of a universal shift in activity or a cash saving. [^hc-e668]
+
+**Proposed institutional reform:** make a named longitudinal team responsible for integrating plans, resolving conflicts and arranging needed follow-up. Pay for clinically appropriate completion, function and patient experience, not simply the number of disease-specific reviews completed. Preserve condition-specific expertise and rapid access for urgent problems. A common clinical context layer should distinguish evidence, goals, competing recommendations, authorized decisions, changes and unresolved obligations; no supplier should own the patient's only accessible plan.
+
+Evaluate new AI-assisted coordination against a properly staffed conventional service. Count patient and caregiver time, clinical review capacity, medication changes, adverse events and quality of life. Report outcomes separately from utilization and costs. Do not penalize clinically necessary specialist care or assume fewer prescriptions are better. See the [implementation companion](../../research/evidence-reviews/2026-multimorbidity-and-integrated-care.md).
+
 ## 7. Infrastructure, procurement and national governance
 
 The useful life of healthcare integration infrastructure should exceed the useful life of an individual AI model. Procuring a separate closed application for every workflow makes model replacement, independent evaluation and cross-service coordination more difficult. Require portable data and configurations where feasible, defined interfaces, version identifiers, lawful access, monitoring and exit arrangements.
@@ -1450,3 +1462,13 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).
 
 [^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
+
+[^hc-e665]: Salisbury C, Man MS, Bower P, et al. Management of multimorbidity using a patient-centred care model: a pragmatic cluster-randomised trial of the 3D approach. Lancet. 2018;392(10141):41–50. https://doi.org/10.1016/S0140-6736(18)31308-4 ; https://pubmed.ncbi.nlm.nih.gov/29961638/ [Source record E665](../../evidence/SOURCES.md#e665).
+
+[^hc-e666]: Tinetti ME, Naik AD, Dindo L, et al. Association of Patient Priorities–Aligned Decision-Making With Patient Outcomes and Ambulatory Health Care Burden Among Older Adults With Multiple Chronic Conditions: A Nonrandomized Clinical Trial. JAMA Intern Med. 2019;179(12):1688–1697. https://doi.org/10.1001/jamainternmed.2019.4235 ; https://pubmed.ncbi.nlm.nih.gov/31589281/ [Source record E666](../../evidence/SOURCES.md#e666).
+
+[^hc-e667]: Tinetti ME, Hashmi A, Ng H, et al. Patient Priorities–Aligned Care for Older Adults With Multiple Conditions: A Nonrandomized Controlled Trial. JAMA Netw Open. 2024;7(1):e2352666. https://doi.org/10.1001/jamanetworkopen.2023.52666 ; https://pubmed.ncbi.nlm.nih.gov/38261319/ [Source record E667](../../evidence/SOURCES.md#e667).
+
+[^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).
+
+[^hc-e669]: National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations [Source record E669](../../evidence/SOURCES.md#e669).

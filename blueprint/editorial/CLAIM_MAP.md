@@ -146,3 +146,7 @@ T20 additionally routes C300–C302: viewed versus released denominator, adjuste
 ## 6 December 2026: diagnostic assistance and equitable access
 
 T31 routes C307, C308, C309, C310, C311 to the new diagnostic-quality passages across the three books. The main DDx-BRO trial and two secondary reports are one study family. T32 routes C305–C306 to the existing equitable-access chapters; C303–C304 are routed to T20. See the [diagnostic assistance companion](../../research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md). All 311 registered claims have proposed primary assignments; this is editorial coverage, not scientific appraisal.
+
+## 6 December 2026: integrated care for multimorbidity
+
+T33 maps C312, C313, C314, C315, C316, C317 to new passages in all three primary manuscripts. The [companion review](../../research/evidence-reviews/2026-multimorbidity-and-integrated-care.md) distinguishes randomized and nonrandomized evidence, outcome-specific pooled results, resource-use trade-offs and official guidance. Current ledger: 317 registered claims, all assigned for proposed review, not independently appraised.
