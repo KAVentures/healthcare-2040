@@ -748,6 +748,12 @@ A new AI product or record interface does not close an outstanding referral, res
 
 Historical EHR downtime research describes testing delays and incomplete paper records; it does not quantify the clinical effect of AI migration.[^hc-e515] Protect the capacity needed for conventional care, record unresolved discrepancies, and use approved escalation and fallback routes when safe continuity cannot be established. Do not treat successful import, message delivery or software restart as verified clinical resolution.
 
+## Practise the alternative pathway before depending on it
+
+An approved backup system is useful only when the relevant team can actually access current clinical information, maintain correct identity, communicate with the responsible receiver and preserve unfinished work. The SAFER contingency-planning guide discusses EHR downtime preparedness and testing.[^hc-e517] It is not a substitute for the local approved clinical downtime procedure. Participate in appropriately authorized isolated exercises with fictional records; check the actual alternative workflow rather than a demonstration of a login screen. Preserve uncertainty when a result, receipt or receiving action cannot be verified.
+
+The [fallback drill playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) distinguishes attempted, observed and independently verified fictional test actions, including shift transfer and restoration. Record scope limits, inaccessible evidence and ordinary-care burden. Never delay necessary care for a research exercise, or use a fictional test result as authorization for a clinical action.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1021,3 +1027,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e377]: HL7 International. FHIR R4 (4.0.1): CapabilityStatement. https://hl7.org/fhir/R4/capabilitystatement.html. Version-specific specification and scope limitations rechecked 2026-12-06. [Canonical E377](../../evidence/SOURCES.md#e377).
 
 [^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
