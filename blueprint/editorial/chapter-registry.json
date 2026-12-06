@@ -812,6 +812,43 @@
       ],
       "qualification": "Separate quality-checked patient-facing summaries, documentation access and actual use. Distinguish randomized communication outcomes, modeled workload estimates, financial productivity and observational ED returns. No clinical deployment or staffing recommendation.",
       "review_status": "pending"
+    },
+    {
+      "id": "T35",
+      "title": "Remote monitoring and accountable clinical response",
+      "chapters": {
+        "policymakers": "Commission remote monitoring as an accountable clinical service",
+        "healthcare-professionals": "Know who responds when monitoring detects deterioration",
+        "public": "Monitoring at home should come with real help"
+      },
+      "claims": [
+        "C324",
+        "C325",
+        "C326",
+        "C327",
+        "C084",
+        "C233"
+      ],
+      "qualification": "Heterogeneous conventional monitoring interventions and endpoints; no AI increment or universal modality effect. Preserve null trials, pooled findings and linked extension.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T36",
+      "title": "Hospital-level care at home, physical capacity and patient choice",
+      "chapters": {
+        "policymakers": "Make hospital-level care at home a complete alternative",
+        "healthcare-professionals": "Transfer to home only when the receiving service is ready",
+        "public": "Hospital care at home should be a choice with real support"
+      },
+      "claims": [
+        "C328",
+        "C329",
+        "C330",
+        "C331",
+        "C053"
+      ],
+      "qualification": "Selected older-patient systematic review; urban trial nested in review and rural trial separate. Cost scope, selection and outcomes differ. No universal savings, equivalence or AI effect.",
+      "review_status": "pending"
     }
   ]
 }

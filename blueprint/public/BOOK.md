@@ -183,6 +183,12 @@ In a future service, AI could help healthcare professionals bring information to
 
 A good healthcare system should learn whether this approach improves people's health, everyday function and ability to manage care. It should include people who need interpreters, non-digital access or help from a trusted person. This is a proposed future service, not a guarantee of how care is currently delivered.
 
+### Monitoring at home should come with real help
+
+Some people may benefit from care that follows their condition between appointments. Studies in heart failure have shown mixed results: some organized remote care services have improved important outcomes, while others have not shown fewer hospital admissions or deaths. A recent review is encouraging overall, but does not show that every monitoring tool works for everyone. [^hc-e673][^hc-e674][^hc-e675]
+
+A good service should tell you what is monitored, who looks at it, when they can respond, and how you can obtain help independently of an app or device. You should be able to discuss whether monitoring fits your life. If you cannot send a measurement, the service should not assume everything is fine. The aim is support and appropriate care, not constant surveillance or more work for patients.
+
 ## 7. What should patients be able to expect?
 
 ### Information in a form you can understand
@@ -236,6 +242,12 @@ Research on conventional decision aids is encouraging. A large Cochrane review f
 Imagine a future consultation in which you can review your options in accessible language beforehand, discuss what matters most with a healthcare professional, and ask how reliable a prediction is for someone like you. A trustworthy system should make uncertainty visible and give you a way to ask questions, correct information or request human help. It should not steer you toward an option because it is cheaper for a provider or more profitable for a supplier.
 
 This is a proposal for better healthcare. Some decisions need prompt action, and not every option is appropriate in every situation. When choices are medically reasonable, your preferences should be respected; receiving an AI explanation is not the same as giving permission for treatment.
+
+### Hospital care at home should be a choice with real support
+
+For some illnesses, hospital-level treatment might be delivered safely at home by an organized healthcare team. This is different from receiving a video call or being sent home with an app. Studies have found advantages, but benefits and costs depend on how the service works. A rural trial found that patients receiving home hospital care were more active and reported better experiences, without showing a clear cost or readmission advantage. [^hc-e177][^hc-e677]
+
+A future service should offer an appropriate choice rather than pressure people to leave hospital. People need access to qualified staff, treatment, necessary equipment and a way to return to hospital if the home arrangement is no longer suitable. No one should lose needed care because their housing, internet or family support is inadequate. The goal is good care in more places, not shifting the hospital's responsibilities to the patient.
 
 ## 8. Will healthcare become cheaper?
 
@@ -985,3 +997,13 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e671]: Waken RJ, Lou SS, Hofford M et al. Longitudinal effects of ambient artificial intelligence scribe use on documentation burden and financial productivity in primary care: a quasi-experimental study. J Am Med Inform Assoc. 2026;33(12):2207–2214. https://doi.org/10.1093/jamia/ocag151 ; https://pubmed.ncbi.nlm.nih.gov/42893542/. [Canonical E671](../../evidence/SOURCES.md#e671). Indexed primary PubMed metadata and complete abstract rechecked 2026-12-06; direct PubMed and publisher opening blocked. Interrupted time-series of initial access, 220 clinicians, 36 clinics, 314,845 encounters. Published final abstract used, not earlier preprint. Model-based credible intervals, financial productivity not cash saving, nonrandom exposure; independent appraisal pending.
 
 [^hc-e672]: Martini WA, Heaton H, Walker L, Urumov A, Rappaport D, Hodgson N. Ambient Artificial Intelligence Scribe Use and Objective Documentation Effort Among Emergency Physicians. Ann Emerg Med. Published online 27 October 2026. https://doi.org/10.1016/j.annemergmed.2026.08.737 ; https://pubmed.ncbi.nlm.nih.gov/42949694/. [Canonical E672](../../evidence/SOURCES.md#e672). Indexed primary PubMed metadata and complete abstract plus indexed publisher conflict disclosure checked 2026-12-06; direct PubMed and publisher opening blocked. Within-physician observational comparison across 20 EDs, 275 attending physicians; teaching/attestation encounters excluded. Exposure inferred from consent statement in note, not independent confirmation of every use. Corresponding author disclosed rollout champion role; no causal claim or independent appraisal.
+
+[^hc-e673]: Chaudhry SI, Mattera JA, Curtis JP, et al. Telemonitoring in Patients with Heart Failure. N Engl J Med. 2010;363:2301–2309. https://doi.org/10.1056/NEJMoa1010029 ; https://pubmed.ncbi.nlm.nih.gov/21080835/ [Source record E673](../../evidence/SOURCES.md#e673).
+
+[^hc-e674]: Ong MK, Romano PS, Edgington S, et al. Effectiveness of Remote Patient Monitoring After Discharge of Hospitalized Patients With Heart Failure: The Better Effectiveness After Transition–Heart Failure (BEAT-HF) Randomized Clinical Trial. JAMA Intern Med. 2016;176(3):310–318. https://doi.org/10.1001/jamainternmed.2015.7712 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4827701/ [Source record E674](../../evidence/SOURCES.md#e674).
+
+[^hc-e675]: Scholte NTB, Clephas PRD, Boersma E, et al. Telemonitoring modalities in heart failure: comparative effectiveness across the heart failure population—a meta-analysis. npj Digit Med. 2026;9:234. https://doi.org/10.1038/s41746-026-02415-w ; https://pubmed.ncbi.nlm.nih.gov/41667841/ [Source record E675](../../evidence/SOURCES.md#e675).
+
+[^hc-e677]: Levine DM, Desai MP, Findeisen SM, et al. Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial. JAMA Netw Open. 2025;8(12):e2545712. https://doi.org/10.1001/jamanetworkopen.2025.45712 ; https://pubmed.ncbi.nlm.nih.gov/41324962/ [Source record E677](../../evidence/SOURCES.md#e677).
+
+[^hc-e177]: Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev. 2024;3:CD007491. https://doi.org/10.1002/14651858.CD007491.pub3 [Source record E177](../../evidence/SOURCES.md#e177).

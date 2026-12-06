@@ -802,7 +802,8 @@
         "E177"
       ],
       "theme_ids": [
-        "T06"
+        "T06",
+        "T36"
       ],
       "recommendations": [],
       "status": "independent review pending",
@@ -1255,7 +1256,8 @@
         "E237"
       ],
       "theme_ids": [
-        "T02"
+        "T02",
+        "T35"
       ],
       "recommendations": [
         "R008"
@@ -3467,7 +3469,8 @@
       ],
       "theme_ids": [
         "T02",
-        "T18"
+        "T18",
+        "T35"
       ],
       "recommendations": [
         "R008"
@@ -4741,6 +4744,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
+    },
+    {
+      "claim": "C324",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E673"
+      ],
+      "theme_ids": [
+        "T35"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C325",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E674"
+      ],
+      "theme_ids": [
+        "T35"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C326",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E675"
+      ],
+      "theme_ids": [
+        "T35"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C327",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E675"
+      ],
+      "theme_ids": [
+        "T35"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C328",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E177"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C329",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E676"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C330",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E677"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
+    },
+    {
+      "claim": "C331",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E677"
+      ],
+      "theme_ids": [
+        "T36"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, comparator, endpoint, denominator, timing, uncertainty, source overlap and applicability."
     }
   ]
 }

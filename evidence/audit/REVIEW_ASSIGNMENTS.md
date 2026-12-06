@@ -1,12 +1,12 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 323 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the canonical registers as of 6 December 2026. Editorial triage only. 331 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 61 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 133 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 52 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 139 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 54 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 44 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
@@ -64,7 +64,7 @@ Generated from the current canonical registers. Editorial triage only. 323 claim
 | C050 | B | standard | E162, E163 | T08 | — |
 | C051 | E | standard | E169, E171 | T06 | — |
 | C052 | C | standard | E173 | T03 | — |
-| C053 | C | standard | E177 | T06 | — |
+| C053 | C | standard | E177 | T06, T36 | — |
 | C054 | C | standard | E178 | T06 | — |
 | C055 | C | standard | E183 | T06 | — |
 | C056 | C | standard | E184 | T06 | — |
@@ -95,7 +95,7 @@ Generated from the current canonical registers. Editorial triage only. 323 claim
 | C081 | B | standard | E234 | T02 | R008 |
 | C082 | B | standard | E235 | T02 | — |
 | C083 | B | standard | E236 | T02 | R008 |
-| C084 | B | standard | E237 | T02 | R008 |
+| C084 | B | standard | E237 | T02, T35 | R008 |
 | C085 | B | first-pass | E239 | T02 | — |
 | C086 | B | standard | E239, E240 | T02 | — |
 | C087 | E | standard | E242 | T10 | — |
@@ -230,7 +230,7 @@ Generated from the current canonical registers. Editorial triage only. 323 claim
 | C216 | B | first-pass | E522 | T02, T06 | — |
 | C217 | B | first-pass | E523 | T02, T06 | R011 |
 | C218 | B | first-pass | E353 | T02, T03 | R010 |
-| C219 | B | first-pass | E353 | T03, T05 | R010 |
+| C219 | B | first-pass | E353 | T05, T03 | R010 |
 | C220 | B | first-pass | E524 | T02, T03 | R008 |
 | C221 | E | first-pass | E242, E525 | T10 | R004 |
 | C222 | B | first-pass | E526 | T05, T08 | — |
@@ -244,7 +244,7 @@ Generated from the current canonical registers. Editorial triage only. 323 claim
 | C230 | A | first-pass | E241 | T02, T18 | R008 |
 | C231 | B | first-pass | E241 | T03, T05, T20 | R010 |
 | C232 | A | first-pass | E241 | T02, T18 | — |
-| C233 | B | first-pass | E237, E238 | T02, T18 | R008 |
+| C233 | B | first-pass | E237, E238 | T02, T18, T35 | R008 |
 | C234 | B | first-pass | E247 | T03, T08, T18 | R005 |
 | C235 | E | first-pass | E532 | T21 | — |
 | C236 | E | first-pass | E533 | T21 | — |
@@ -335,5 +335,11 @@ Generated from the current canonical registers. Editorial triage only. 323 claim
 | C321 | C | first-pass | E671 | T34 | — |
 | C322 | C | first-pass | E672 | T34 | — |
 | C323 | C | first-pass | E672 | T34 | — |
-
-[Review packets](packets/README.md). Assignment is not completed review.
+| C324 | B | first-pass | E673 | T35 | — |
+| C325 | B | first-pass | E674 | T35 | — |
+| C326 | B | first-pass | E675 | T35 | — |
+| C327 | B | first-pass | E675 | T35 | — |
+| C328 | B | first-pass | E177 | T36 | — |
+| C329 | C | first-pass | E676 | T36 | — |
+| C330 | C | first-pass | E677 | T36 | — |
+| C331 | B | first-pass | E677 | T36 | — |
