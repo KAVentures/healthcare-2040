@@ -3366,3 +3366,23 @@ Indexed PubMed and publisher Abstract and Danish university bibliographic record
 Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820 ; https://pubmed.ncbi.nlm.nih.gov/6871349/
 
 PubMed-indexed abstract passage and institutional bibliographic record checked 2026-12-06. Methodological context for verification-selection bias when definitive disease verification is available for only selected participants. Direct PubMed open returned a browser challenge; no full-text or independent appraisal. Does not establish applicability of the project's specific audit bounds, reviewer error caps, clinical AI effectiveness or the validity of any actual outcome reference.
+
+## E661
+Auerbach AD, Lee TM, Hubbard CC, et al. Diagnostic Errors in Hospitalized Adults Who Died or Were Transferred to Intensive Care. JAMA Intern Med. 2024;184(2):164–173. https://doi.org/10.1001/jamainternmed.2023.7347 ; https://pubmed.ncbi.nlm.nih.gov/38190122/
+
+Publisher-indexed primary Results and Methods and PMC-indexed abstract checked 2026-12-06; direct publisher and PMC HTML opens unavailable. Retrospective selected inpatient cohort of patients dying or undergoing ICU transfer, not all hospital admissions. Reported adjudicated errors and association with harm, not a prospective causal effect. Independent appraisal pending.
+
+## E662
+Hautz WE, Marcin T, Hautz SC, et al. Diagnoses supported by a computerised diagnostic decision support system versus conventional diagnoses in emergency patients (DDX-BRO): a multicentre, multiple-period, double-blind, cluster-randomised, crossover superiority trial. Lancet Digit Health. 2025;7(2):e136–e144. https://doi.org/10.1016/S2589-7500(24)00250-4 ; https://pubmed.ncbi.nlm.nih.gov/39890244/
+
+Primary publisher-indexed Summary, Methods, Findings and trial bibliographic records checked 2026-12-06; direct publisher/PubMed opens blocked. Swiss multicenter cluster crossover superiority trial; composite outcome, selected complaints, treating clinicians not masked. Not a generative LLM trial or equivalence result. Independent full-text appraisal pending.
+
+## E663
+Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x
+
+Primary publisher HTML Methods, Results, Discussion and Limitations opened and checked 2026-12-06. Secondary analysis of the SAME DDx-BRO cohort as preceding source; evaluates an ICD-10 label-discrepancy screening method against clinician rating, not a definitive harm reference. No subsequent documented care assumed no diagnosis change; selected case mix, imperfect rater agreement. No independent appraisal.
+
+## E664
+Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/
+
+PubMed primary structured Abstract and bibliographic record opened and checked 2026-12-06. Exploratory and preplanned mixed-methods substudy of the SAME DDx-BRO trial; observed advice-seeking changes and perceived support, not causal mediation or proof of patient benefit/harm. Full-text and independent appraisal pending.

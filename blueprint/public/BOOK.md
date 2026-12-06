@@ -51,6 +51,16 @@ This is not a reason to dismiss better detection. It is a reason to focus on wha
 
 There are also promising studies that measure symptoms directly. A trial of one carefully developed mental-health chatbot reported greater improvement in certain symptoms over a short period than waiting for access. It does not show that general chatbots replace therapists or provide safe crisis care. A future service might offer more people appropriate support, while preserving access to human professionals and testing longer-term results. [^hc-e189]
 
+### Better diagnosis means more than a longer list of possibilities
+
+Imagine a healthcare professional using an assistant to notice information that might otherwise be missed. This could help improve diagnosis, but simply suggesting more possible illnesses does not prove that people receive better care.
+
+In a randomized study in four Swiss emergency departments, a particular computerized tool did not improve the study's main measure of diagnostic quality risk. That does not mean every future tool will fail. It means new systems must demonstrate their value in real healthcare, not only on written medical questions. [^hc-e662]
+
+Researchers later used information from the same study to identify cases where an earlier and a later diagnosis differed. This could help hospitals decide which cases to examine more carefully. But a new diagnosis may be appropriate when new information appears, and records do not always tell the whole story. [^hc-e663]
+
+A better future should give people a clear explanation of what is known, what remains uncertain and what happens next. If symptoms change, the service should make it possible to seek further assessment. A computer should not stand between a patient and clinically necessary help. The purpose of diagnostic AI is appropriate care, not just producing a confident answer.
+
 ## 3. Why better information can change healthcare
 
 A lot of healthcare work involves information. Professionals need to understand a patient's history, decide what information is missing, interpret findings, read current research, communicate and follow up. A more capable computer can potentially help with many of these activities.
@@ -914,3 +924,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
 
 [^hc-e381]: European Parliament and Council. Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space. OJ L, 2025/327, 5 March 2025. https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng. Article 7, Chapter III and Annex II context rechecked 2026-12-06; applicability and phased dates require local legal review. [Canonical E381](../../evidence/SOURCES.md#e381).
+
+[^hc-e662]: Hautz WE, Marcin T, Hautz SC, et al. Diagnoses supported by a computerised diagnostic decision support system versus conventional diagnoses in emergency patients (DDX-BRO): a multicentre, multiple-period, double-blind, cluster-randomised, crossover superiority trial. Lancet Digit Health. 2025;7(2):e136–e144. https://doi.org/10.1016/S2589-7500(24)00250-4 ; https://pubmed.ncbi.nlm.nih.gov/39890244/ [Source record E662](../../evidence/SOURCES.md#e662).
+
+[^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).

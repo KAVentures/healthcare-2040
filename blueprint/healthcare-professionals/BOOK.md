@@ -61,6 +61,18 @@ A 2026 published benchmark of sequential diagnosis reports strong performance fr
 
 In future workflows, distinguish a recommendation from an actual action. An order described in a note is not necessarily an order placed; an acknowledged referral is not necessarily care completed. Review systems should be tested for errors they correct and errors they introduce. A second opinion is not independent simply because it comes from another model. The [clinical-agent programme](../../implementation/clinical-agents/README.md) proposes comparative evaluations and accountable recovery. It does not change professional authority or clinical protocols.
 
+### Use diagnostic assistance without losing independent reasoning
+
+An assistant can propose alternatives, organize evidence and reveal inconsistencies, but the useful clinical question is whether it improves a specific decision with the information available at that time. In a four-ED Swiss randomized cluster crossover trial, a computerized diagnostic decision-support system did not improve the prespecified composite diagnostic-quality-risk endpoint (C308). The confidence interval does not establish equivalence; the finding is not a verdict on all forms of medical AI. [^hc-e662]
+
+A secondary study from that same trial identified diagnostic-label discrepancies with high discrimination against physician ratings (C309). Cases lacking documented subsequent care were assumed unchanged, and reviewer agreement was imperfect (C310). A diagnosis may appropriately change as disease evolves; an unchanged label can still be wrong. Treat the screen as a reason to examine a case, never a definitive verdict on a patient or colleague. [^hc-e663]
+
+A further report from the same trial found fewer consultations with senior physicians during intervention periods (C311). This does not establish whether those consultations were unnecessary or whether removing them was safe. Preserve the clinical consultation route and evaluate actual substitution, not just tool usage. [^hc-e664]
+
+A proposed bounded workflow is to capture a source-linked problem representation, document relevant information gaps, compare clinically important alternatives, record the decision and uncertainty, and establish the next reassessment obligation. For uncertain or high-risk presentations, retain clinically indicated senior review, examination and immediate care. Do not delay urgent treatment to complete a software checklist. A negative AI output is not proof of absence of disease; a suggestion is not an order. Distinguish the working diagnosis from confirmed disease, and record later information separately from what was available when the decision was made.
+
+Measure missed opportunities for diagnosis, avoidable delay and actual consequences alongside overtesting, incidental findings, workload, escalation and patient experience. Use clinical review that considers the original decision context and samples unflagged cases. See the [diagnostic safety companion](../../research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md).
+
 ## 4. What greater delegation could mean
 
 The ultimate opportunity is not limited to drafting. As capability and assurance improve, some defined tasks may become suitable for more extensive delegation. A service might no longer require a professional to manually duplicate every routine action if a validated alternative produces better outcomes. This should be evaluated rather than assumed.
@@ -1021,3 +1033,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e377]: HL7 International. FHIR R4 (4.0.1): CapabilityStatement. https://hl7.org/fhir/R4/capabilitystatement.html. Version-specific specification and scope limitations rechecked 2026-12-06. [Canonical E377](../../evidence/SOURCES.md#e377).
 
 [^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
+
+[^hc-e662]: Hautz WE, Marcin T, Hautz SC, et al. Diagnoses supported by a computerised diagnostic decision support system versus conventional diagnoses in emergency patients (DDX-BRO): a multicentre, multiple-period, double-blind, cluster-randomised, crossover superiority trial. Lancet Digit Health. 2025;7(2):e136–e144. https://doi.org/10.1016/S2589-7500(24)00250-4 ; https://pubmed.ncbi.nlm.nih.gov/39890244/ [Source record E662](../../evidence/SOURCES.md#e662).
+
+[^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
+
+[^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).

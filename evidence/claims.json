@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -4934,6 +4934,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Indexed abstract and publisher results checked 2026-12-05; direct opens blocked. No national prevalence estimate, local legal conclusion or AI-effect claim; independent appraisal pending."
+    },
+    {
+      "id": "C307",
+      "type": "observation",
+      "text": "Among 2,428 reviewed records of hospitalized adults who died or were transferred to ICU in 29 hospitals, 550 had an adjudicated diagnostic error (reported estimate 23.0%, 95% CI 20.9–25.3%).",
+      "sources": [
+        "E661"
+      ],
+      "locator": "Publisher-indexed Abstract Results; indexed PMC Methods and Results",
+      "setting": "US medical inpatients with selected deterioration/death triggers, 2019",
+      "comparator": "Descriptive retrospective adjudication",
+      "outcome": "Adjudicated diagnostic error in selected records",
+      "design": "Multicenter retrospective cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not prevalence among all inpatients or a causal estimate of preventability; indexed passages only; independent appraisal pending."
+    },
+    {
+      "id": "C308",
+      "type": "observation",
+      "text": "The DDX-BRO randomized cluster crossover trial reported the composite diagnostic quality risk outcome in 100/559 intervention and 119/645 control patients (adjusted OR 0.96, 95% CI 0.71–1.3, as displayed in the publisher summary).",
+      "sources": [
+        "E662"
+      ],
+      "locator": "Publisher-indexed Summary Findings and Methods",
+      "setting": "Four Swiss emergency departments, selected symptoms, 2022–2023",
+      "comparator": "Computerized diagnostic support versus ordinary diagnostic process",
+      "outcome": "Composite of unscheduled care, changed diagnosis, unexpected ICU admission or death within defined windows",
+      "design": "Multicenter multiple-period cluster randomized crossover superiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No demonstrated superiority; composite is not adjudicated harm or pure diagnostic accuracy; not equivalence, all ED presentations, or a modern LLM trial; full-text appraisal pending."
+    },
+    {
+      "id": "C309",
+      "type": "observation",
+      "text": "A secondary analysis of 1,204 DDx-BRO participants found 101 physician-rated diagnostic label discrepancies. ICD-10 similarity algorithms yielded AUCs 0.94–0.95 against that rating; at a two-step cutoff the simplest method identified all rated discrepancies and incorrectly flagged 162 non-discrepant cases.",
+      "sources": [
+        "E663"
+      ],
+      "locator": "Publisher HTML Results, Tables 1–2 and Discussion",
+      "setting": "Same four Swiss EDs and selected DDx-BRO cohort",
+      "comparator": "Automated ICD-10 hierarchy-based discrepancy screen versus clinician label rating",
+      "outcome": "Detection of diagnostic label discrepancy",
+      "design": "Secondary diagnostic-method validation analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not an independent cohort, definitive diagnostic error or harm measure. No documented follow-up assumed no changed diagnosis; imperfect reference and threshold selection; no prospective external validation."
+    },
+    {
+      "id": "C310",
+      "type": "observation",
+      "text": "The same secondary analysis reported 303/1,204 patients discharged without subsequent hospitalization or documented follow-up with a GP or clinic; no documented follow-up care was treated as no change in diagnosis. Reported rater agreement was approximately kappa 0.4.",
+      "sources": [
+        "E663"
+      ],
+      "locator": "Publisher HTML Methods Reference standard, Results and Discussion",
+      "setting": "Same DDx-BRO cohort",
+      "comparator": "Descriptive follow-up availability and reviewer agreement",
+      "outcome": "Documentation-based outcome ascertainment and rating agreement",
+      "design": "Secondary methodological analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Absence of documented care is not verified absence of error. No inference that all 303 were uncontactable. Kappa is not individual reviewer accuracy."
+    },
+    {
+      "id": "C311",
+      "type": "observation",
+      "text": "A 2026 mixed-methods analysis accompanying DDx-BRO reported fewer senior-physician consultations during intervention periods; users rated the computerized system supportive in 23% of cases when asked.",
+      "sources": [
+        "E664"
+      ],
+      "locator": "PubMed opened Abstract Results and Methods",
+      "setting": "Same DDx-BRO trial and accompanying workflow observations across four Swiss EDs",
+      "comparator": "Intervention versus control periods and user reports",
+      "outcome": "Advice-seeking and perceived support",
+      "design": "Mixed-methods exploratory analysis and preplanned substudy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Abstract only; no effect-size extraction for senior consultations; no evidence of clinical mediation, harm or safety of reducing supervision; shared trial cohort."
     }
   ]
 }

@@ -89,6 +89,18 @@ A radiology programme may require diagnostic confirmation and treatment. A prima
 
 The [specialty decision playbook](../../implementation/specialties/DECISION_PLAYBOOK.md) contains twelve candidate pathways and four worked implementation cases. Each is a research or management proposal; no row independently establishes a clinical indication or delegated scope.
 
+### Diagnose better, not simply generate more diagnoses
+
+Diagnostic quality is an important target for an AI-native health system. In a retrospective study of selected US inpatients who died or underwent ICU transfer, reviewers identified a diagnostic error in 550 of 2,428 records (C307). This is a deliberately high-risk population, not an estimate for all hospital admissions or evidence of errors that an AI could prevent. [^hc-e661]
+
+The baseline for purchasing must include serious contrary evidence. In the 2025 Swiss DDX-BRO cluster randomized crossover trial, computerized diagnostic support did not demonstrate superiority over usual care on its composite diagnostic-quality-risk endpoint: 100/559 versus 119/645 patients, adjusted odds ratio 0.96 (95% CI 0.71–1.3; C308). This was a particular support system in a selected emergency population, not a test of every current or future AI model. The endpoint includes clinical events that can occur without diagnostic error. [^hc-e662]
+
+A 2026 secondary study from the same trial found that an automated comparison of diagnostic codes could flag cases resembling physician-rated label discrepancies (C309). It was not a definitive classifier of error or harm, and absence of documented follow-up was treated as no diagnostic change (C310). An additional mixed-methods report from the same trial described a reduction in senior-physician consultations during intervention periods (C311). These publications inform different questions, not three independent demonstrations of effectiveness. [^hc-e663][^hc-e664]
+
+**Proposed policy:** procure a diagnostic service rather than a list generator. Compare new systems against staffed clinical care and a credible non-generative decision-support alternative; evaluate diagnostic reasoning assistance, workflow, timely treatment and actual harm separately. Preserve access to senior advice, examination, diagnostics, follow-up and reassessment. Audit a probability sample of unflagged records as well as flagged ones; preserve unresolved outcomes and reviewer disagreement. Fund receiving capacity and diagnostic workup rather than treating additional tests or faster consultations as intrinsically beneficial.
+
+The opportunity is to make reliable medical expertise available where it is most needed. The condition for realizing it is prospective evidence of benefit in the complete diagnostic pathway. See the [diagnostic safety implementation companion](../../research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md).
+
 ## 3. Design around the patient pathway
 
 The patient is the connecting element of the health system. Today a person may pass through a practice, imaging service, specialist clinic and community provider. Each has its own information, responsibilities and constraints. A better system would retain appropriate context and clearly identify ownership of the next action. It need not centralize all clinical records or decisions.
@@ -1414,3 +1426,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e381]: European Parliament and Council. Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space. OJ L, 2025/327, 5 March 2025. https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng. Article 7, Chapter III and Annex II context rechecked 2026-12-06; applicability and phased dates require local legal review. [Canonical E381](../../evidence/SOURCES.md#e381).
 
 [^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
+
+[^hc-e661]: Auerbach AD, Lee TM, Hubbard CC, et al. Diagnostic Errors in Hospitalized Adults Who Died or Were Transferred to Intensive Care. JAMA Intern Med. 2024;184(2):164–173. https://doi.org/10.1001/jamainternmed.2023.7347 ; https://pubmed.ncbi.nlm.nih.gov/38190122/ [Source record E661](../../evidence/SOURCES.md#e661).
+
+[^hc-e662]: Hautz WE, Marcin T, Hautz SC, et al. Diagnoses supported by a computerised diagnostic decision support system versus conventional diagnoses in emergency patients (DDX-BRO): a multicentre, multiple-period, double-blind, cluster-randomised, crossover superiority trial. Lancet Digit Health. 2025;7(2):e136–e144. https://doi.org/10.1016/S2589-7500(24)00250-4 ; https://pubmed.ncbi.nlm.nih.gov/39890244/ [Source record E662](../../evidence/SOURCES.md#e662).
+
+[^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
+
+[^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).
