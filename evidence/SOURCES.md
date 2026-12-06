@@ -986,7 +986,9 @@ Comparison of the performance of ChatGPT Plus, Gemini Pro, and experienced nurse
 Indexed primary abstract, single-center observational assessment, not autonomous pediatric triage evidence.
 
 ## E202
-AI-driven cognitive telerehabilitation for stroke: a randomized controlled trial (2025). https://pubmed.ncbi.nlm.nih.gov/40895105/
+Kim S, Park SW, Jeong T, Kang MS, Kim DY. AI-driven cognitive telerehabilitation for stroke: a randomized controlled trial. Front Neurol. 2025;16:1636017. https://doi.org/10.3389/fneur.2025.1636017 ; https://pubmed.ncbi.nlm.nih.gov/40895105/
+
+Direct PubMed abstract and bibliographic record plus indexed primary full-text passages (Methods, eligibility, sample size and noninferiority results) inspected 2026-12-06. Direct PMC blocked. 63 randomized, 55 completed, participants with major sensory/digital barriers excluded; final analysis required at least 16/24 sessions. Four-point K-MMSE2 margin; selected short-term cognition endpoint only. Independent methods and missing-data appraisal pending.
 
 Indexed primary abstract, 63 participants, noninferiority design. Full margin, adherence and outcome extraction pending.
 
@@ -1003,7 +1005,9 @@ Use of Synchronous, Interruptive Electronic Health Record–Embedded Medication 
 Indexed article, published 19 November 2026; evaluates alert workflow, not necessarily AI. Pharmacy referral uptake low in the studied arm.
 
 ## E205
-Effectiveness of Telerehabilitation Versus Conventional Rehabilitation on Motor Function and Activities of Daily Living After Stroke: A Systematic Review of Randomized Controlled Trials (2026). https://pubmed.ncbi.nlm.nih.gov/42610950/
+Shehzadi K, Tătaru T. Effectiveness of Telerehabilitation Versus Conventional Rehabilitation on Motor Function and Activities of Daily Living After Stroke: A Systematic Review of Randomized Controlled Trials. NeuroRehabilitation. 2026;59(3):473–484. https://doi.org/10.1177/10538135261478641 ; https://pubmed.ncbi.nlm.nih.gov/42610950/
+
+Direct PubMed metadata and abstract opened 2026-12-06. Four randomized trials, 226 randomized, heterogeneous content/dose, very low certainty for motor and daily-living outcomes as rated by review authors. Includes the Cramer trial; do not treat it and review as independent primary studies. Full review and independent appraisal pending.
 
 Indexed abstract: four trials, 226 randomized, very low certainty for motor and ADL outcomes. Not a review exclusively of AI.
 
@@ -3564,3 +3568,13 @@ Opened PubMed bibliographic record and Abstract on 2026-12-06; indexed primary T
 World Health Organization. Maternal mortality. Fact sheet, 7 April 2025. https://www.who.int/news-room/fact-sheets/detail/maternal-mortality ; underlying interagency estimates: Trends in maternal mortality 2000 to 2023. https://www.who.int/publications/i/item/9789240108462
 
 Official WHO fact sheet and interagency report landing-page search records checked on 2026-12-06; estimated maternal deaths in 2023, not 2026 count or AI-preventable fraction. Full report not appraised. Independent appraisal pending.
+
+## E696
+Cramer SC et al. Efficacy of Home-Based Telerehabilitation vs In-Clinic Therapy for Adults After Stroke: A Randomized Clinical Trial. JAMA Neurol. 2019;76(9):1079–1087. https://doi.org/10.1001/jamaneurol.2019.1604 ; https://pubmed.ncbi.nlm.nih.gov/31233135/
+
+Direct PubMed metadata, abstract and disclosures checked 2026-12-06; direct PMC blocked. 124 participants at 11 US sites; matched-dose arm-motor therapy, adjusted noninferiority analysis with primary ITT population. Patent/licensing and related interests disclosed by several authors. Conventional therapist-involved telerehabilitation, not isolated AI effect or general superiority. Full independent appraisal pending.
+
+## E697
+Choi SI, Lee W, Yang HW, et al. A mobile-based multimodal monitoring system with clinician feedback for home rehabilitation after stroke: a randomized clinical trial. J Neuroeng Rehabil. Published 23 October 2026. https://doi.org/10.1186/s12984-026-02197-y
+
+Direct publisher accepted-article HTML abstract, metadata and conflict disclosure opened 2026-12-06. Early citable version subject to final editing. 120 randomized; 110 with available data included in primary analysis, remaining missing postintervention outcomes imputed as described. Bundled wearables, self-report and weekly clinician feedback, not AI-specific benefit; one author disclosed stock options. Full methods, supplement, final-version and independent appraisal pending.
