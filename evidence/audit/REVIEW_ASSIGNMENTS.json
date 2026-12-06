@@ -5963,6 +5963,105 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess randomization, comparator fidelity, eligibility, protocol, analysis population, endpoint and margin, adverse events, uncertainty and applicability."
+    },
+    {
+      "claim": "C411",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E733"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C412",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E734"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C413",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E735"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C414",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E735",
+        "E737"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C415",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E736"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C416",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E736"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C417",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E738"
+      ],
+      "theme_ids": [
+        "T50"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
     }
   ]
 }

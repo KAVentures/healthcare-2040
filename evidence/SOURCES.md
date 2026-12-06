@@ -3759,3 +3759,33 @@ Publisher full HTML (economic principles, PBMA process, ethical context and prac
 Daniels N, Sabin JE. Accountability for reasonableness: an update. BMJ. 2008;337:a1850. https://doi.org/10.1136/bmj.a1850 ; https://pubmed.ncbi.nlm.nih.gov/18845595/
 
 Publisher-indexed text describing procedural conditions and PubMed-indexed bibliographic record checked 2026-12-06. Direct publisher retrieval failed. Ethical framework concerning transparency, relevant reasons, revision and institutional assurance; not a legal rule, empirical effect or guarantee of fair allocation. Full-text and independent appraisal pending.
+
+## E733
+Gohil SK, Septimus E, Kleinman K, et al. Stewardship Prompts to Improve Antibiotic Selection for Pneumonia: The INSPIRE Randomized Clinical Trial. JAMA. 2024;331(23):2007–2017. https://doi.org/10.1001/jama.2024.6248 ; https://pubmed.ncbi.nlm.nih.gov/38639729/
+
+Direct PubMed primary abstract, figures and disclosures checked 2026-12-06. Cluster-randomized 59 hospitals, non-ICU adult population, bundle of order-entry risk prompts, education and feedback, distinct baseline and intervention periods. Contemporaneous UTI trial used same hospital network and periods. Process outcome, not resistance or clinical safety equivalence.
+
+## E734
+Gohil SK, Septimus E, Kleinman K, et al. Stewardship Prompts to Improve Antibiotic Selection for Urinary Tract Infection: The INSPIRE Randomized Clinical Trial. JAMA. 2024;331(23):2018–2028. https://doi.org/10.1001/jama.2024.6259 ; https://pubmed.ncbi.nlm.nih.gov/38639723/
+
+Direct PubMed abstract, figure descriptions and disclosures checked 2026-12-06. Contemporaneous pneumonia trial in same 59 hospitals; no simple pooling or independent-cluster assumption. Bundled risk-based decision support, not general-purpose LLM or autonomous antibiotic selection.
+
+## E735
+Gohil SK, Septimus E, Kleinman K, et al. Improving Empiric Antibiotic Selection for Patients Hospitalized With Skin and Soft Tissue Infection: The INSPIRE 3 Skin and Soft Tissue Randomized Clinical Trial. JAMA Intern Med. 2025;185(6):680–691. https://doi.org/10.1001/jamainternmed.2025.0887 ; https://pubmed.ncbi.nlm.nih.gov/40208610/
+
+Indexed primary PubMed abstract, PMC and publisher text plus direct correction notice checked 2026-12-06; direct primary PubMed/publisher blocked. Correction E737 changes monitoring numerator and figure P values. Noncritically ill adults, same 92-hospital programme and periods as abdominal report. Exact corrected full article not independently appraised.
+
+## E736
+Gohil SK, Septimus E, Kleinman K, et al. Improving Empiric Antibiotic Selection for Patients Hospitalized With Abdominal Infection: The INSPIRE 4 Cluster Randomized Clinical Trial. JAMA Surg. 2025;160(7):733–743. https://doi.org/10.1001/jamasurg.2025.1108 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11986832/
+
+Direct primary PMC HTML, abstract, Methods, Results, Table notes and Discussion checked 2026-12-06. Same 92-hospital programme and periods as SSTI report. Length-of-stay noninferiority reported, ICU-transfer timing indeterminate in abstract Results despite broader wording elsewhere. No proof of overall safety or resistance reduction.
+
+## E737
+Errors in Text and Figure 3. JAMA Intern Med. Published online November 9, 2026. https://doi.org/10.1001/jamainternmed.2026.6272 ; https://pubmed.ncbi.nlm.nih.gov/43002410/
+
+Direct JAMA correction HTML and PubMed indexed metadata checked 2026-12-06. Correction to E735 only: corrected monitoring numerator to 9219 for 31.4%, and added P values to Figure 3 panels. Not independent efficacy evidence. Full corrected report review pending.
+
+## E738
+Improving Empiric Antibiotic Selection for Patients With Cancer Hospitalized With Infection: Secondary Analysis of the INSPIRE Cluster Randomized Trials. JAMA Netw Open. 2026. https://doi.org/10.1001/jamanetworkopen.2026.16611 ; https://pubmed.ncbi.nlm.nih.gov/42268612/
+
+Direct PubMed primary abstract, figure description, trial registrations and disclosures checked 2026-12-06. Secondary analysis of the four preceding trial populations, not independent replication. Selected noncritically ill adults with cancer; cannot generalize to critical illness, neutropenia or all immunocompromised patients.
