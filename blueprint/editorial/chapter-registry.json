@@ -1153,6 +1153,24 @@
       ],
       "qualification": "Separate true referable and AI-positive cohorts, referral proportions and specificity, silent validation and actual service outcomes. Do not equate specialist attendance with visual benefit or hypothetical referral reductions with actual cost savings.",
       "review_status": "pending"
+    },
+    {
+      "id": "T53",
+      "title": "Digital mental health, active comparators, help-seeking and protected choice",
+      "chapters": {
+        "policymakers": "Commission digital mental health by outcomes, not engagement",
+        "healthcare-professionals": "Evaluate AI mental health support against real active alternatives",
+        "public": "Mental health support should increase choice, not create dependence"
+      },
+      "claims": [
+        "C428",
+        "C429",
+        "C430",
+        "C431",
+        "C432"
+      ],
+      "qualification": "Separate symptom scales, active comparator scope, engagement, help-seeking intention, missing outcomes and rare adverse events. No general equivalence to therapists or crisis care; no substitution solely on engagement.",
+      "review_status": "pending"
     }
   ]
 }

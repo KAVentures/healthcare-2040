@@ -6203,6 +6203,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check enrollment, selection, masked ascertainment, randomization, numerator/denominator, interval method, treatment outcomes, cost and transferability."
+    },
+    {
+      "claim": "C428",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E746"
+      ],
+      "theme_ids": [
+        "T53"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check allocation, active comparator exposure, outcome multiplicity, missingness and imputation, clinical relevance, adverse-event ascertainment, conflicts, excluded populations and implementation safety."
+    },
+    {
+      "claim": "C429",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E746"
+      ],
+      "theme_ids": [
+        "T53"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check allocation, active comparator exposure, outcome multiplicity, missingness and imputation, clinical relevance, adverse-event ascertainment, conflicts, excluded populations and implementation safety."
+    },
+    {
+      "claim": "C430",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E746"
+      ],
+      "theme_ids": [
+        "T53"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check allocation, active comparator exposure, outcome multiplicity, missingness and imputation, clinical relevance, adverse-event ascertainment, conflicts, excluded populations and implementation safety."
+    },
+    {
+      "claim": "C431",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E747"
+      ],
+      "theme_ids": [
+        "T53"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check allocation, active comparator exposure, outcome multiplicity, missingness and imputation, clinical relevance, adverse-event ascertainment, conflicts, excluded populations and implementation safety."
+    },
+    {
+      "claim": "C432",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E748"
+      ],
+      "theme_ids": [
+        "T53"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check allocation, active comparator exposure, outcome multiplicity, missingness and imputation, clinical relevance, adverse-event ascertainment, conflicts, excluded populations and implementation safety."
     }
   ]
 }

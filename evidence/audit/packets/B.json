@@ -4284,6 +4284,131 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C428",
+      "priority": "first-pass",
+      "proposition": "A 995-participant three-arm randomized study of distressed Israeli university students reported postintervention anxiety score differences of −2.17 (95% CI −2.67 to −1.67) versus face-to-face group therapy and −2.15 (−2.65 to −1.65) versus waitlist after 12 weeks of conversational AI support.",
+      "design": "Randomized clinical trial",
+      "setting": "University students, ages 18–35, selected for distress",
+      "comparator": "AI platform versus specified group therapy or waitlist",
+      "outcome": "Self-reported GAD-7 score",
+      "existing_locator": "Direct PMC Results and PubMed primary abstract",
+      "existing_limitations": "Not all clinical psychiatric patients or all human therapies; exclusion of acute risk/current treatment/history of severe disorders; unmasked interventions and company disclosures.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E746",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.6713",
+          "preferred_source_id": "E746"
+        }
+      ],
+      "themes": [
+        "T53"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C429",
+      "priority": "first-pass",
+      "proposition": "In the same trial, depression improved versus waitlist, but the AI versus group therapy depression contrast was not significant after multiplicity adjustment; PTSD symptoms did not differ significantly.",
+      "design": "Outcome-specific randomized analyses",
+      "setting": "Same randomized cohort",
+      "comparator": "AI versus group therapy and waitlist",
+      "outcome": "PHQ-9 and PTSD symptom scores",
+      "existing_locator": "Direct PMC Results pairwise contrasts",
+      "existing_limitations": "Do not generalize positive anxiety results to other outcomes or populations; self-report and substantial follow-up attrition.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E746",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.6713",
+          "preferred_source_id": "E746"
+        }
+      ],
+      "themes": [
+        "T53"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C430",
+      "priority": "first-pass",
+      "proposition": "Intention to seek therapy in the AI arm declined from 100/336 (29.8%) to 79/336 (23.5%); 119/336 (35.4%) had three-month follow-up attrition. No serious adverse events were reported; four AI and five group-therapy participants reported transient increased distress.",
+      "design": "Secondary and safety outcomes",
+      "setting": "Same selected noncrisis student population",
+      "comparator": "Three randomized service configurations",
+      "outcome": "Therapy intention, missing follow-up, and reported adverse events",
+      "existing_locator": "Direct PMC Results, Follow-Up and Safety sections",
+      "existing_limitations": "Intention not actual treatment receipt or appropriate reduced need. Rare-event safety not established, particularly in excluded populations; attrition and imputation assumptions require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E746",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.6713",
+          "preferred_source_id": "E746"
+        }
+      ],
+      "themes": [
+        "T53"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C431",
+      "priority": "first-pass",
+      "proposition": "In a three-arm trial of 1,187 adults comparing otherwise identical self-guided iCBT with and without AI feedback and a waitlist, no significant mean PHQ-9 differences were found in intention-to-treat analyses at week 7 or month 3. Weekly participation was higher with AI-iCBT (OR 1.23, 95% CI 1.09–1.39).",
+      "design": "Three-arm randomized trial",
+      "setting": "Online-recruited adults aged 20–60",
+      "comparator": "AI feedback plus iCBT, same iCBT without feedback, waitlist",
+      "outcome": "Primary depression score and separate participation outcome",
+      "existing_locator": "Direct PubMed abstract Methods/Results and figure captions",
+      "existing_limitations": "Primary symptom endpoint null; exploratory efficacy-set findings not ITT; NLP feedback not general-purpose LLM; engagement not clinical efficacy.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E747",
+          "locator": "https://doi.org/10.2196/76902",
+          "preferred_source_id": "E747"
+        }
+      ],
+      "themes": [
+        "T53"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C432",
+      "priority": "first-pass",
+      "proposition": "A 2026 feasibility trial randomized 185 adults, with 147 eligible baseline assessments. Both structured chatbot and general chatbot groups had lower PHQ-9 scores than assessment-only control, but no measured outcome significantly favored structured versus general chatbot (PHQ-9 contrast d=0.03, P=0.87).",
+      "design": "Feasibility randomized trial",
+      "setting": "Online-recruited adults, three weeks, current psychiatric treatment excluded",
+      "comparator": "Structured chatbot, GPT-4o-based general chatbot, assessment-only",
+      "outcome": "Self-reported depression, anxiety and well-being",
+      "existing_locator": "Direct publisher abstract and Methods/Results",
+      "existing_limitations": "Small, selected, short-duration sample; postrandomization exclusions; no evidence of equivalence or validation for clinical treatment or crisis care.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E748",
+          "locator": "https://doi.org/10.2196/82642",
+          "preferred_source_id": "E748"
+        }
+      ],
+      "themes": [
+        "T53"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
