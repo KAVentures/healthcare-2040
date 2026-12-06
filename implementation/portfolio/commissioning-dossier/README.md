@@ -19,6 +19,8 @@ This dossier specifies an original proposed decision process. It does not reprod
 
 Use the most capable appropriate AI configurations, not the least ambitious configuration by default. But compare the same clinical permissions, receiving resources and outcome definitions, and account for costs of necessary assurance. An accelerated implementation process should shorten avoidable administrative delays and reuse evidence where justified, rather than remove clinical review or conceal limitations.
 
+[Preventive pathway assurance](PREVENTIVE_PATHWAY_ASSURANCE.md): population denominators, distinct benefit–harm estimands, source identity checks, procurement gates, synthetic worked example and thirty proposed tabletop scenarios.
+
 ## How to use this packet
 
 1. Select the affected pathway based on independently measured need.

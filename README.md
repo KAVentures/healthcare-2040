@@ -16,6 +16,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Service commissioning and evaluation dossier](implementation/portfolio/commissioning-dossier/README.md): staged decisions, implementation and clinical outcome measures, specialty examples and a reusable decision record.
 
+[Preventive pathway assurance protocol](implementation/portfolio/commissioning-dossier/PREVENTIVE_PATHWAY_ASSURANCE.md): evaluate detection, decision, delivery, patient benefit, harm and displaced care separately.
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |
