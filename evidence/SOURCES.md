@@ -3668,7 +3668,7 @@ Indexed primary PubMed abstract and BMJ primary article Results/Discussion plus 
 ## E714
 Holland AE, Mahal A, Hill CJ, et al. Home-based rehabilitation for COPD using minimal resources: a randomised, controlled equivalence trial. Thorax. 2017;72(1):57–65. https://doi.org/10.1136/thoraxjnl-2016-208514 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5329049/
 
-Indexed primary abstract, publisher HTML text and institutional bibliographic record checked 2026-12-06; direct PubMed/PMC/publisher opens blocked. Primary final-publication abstract and institutional record report 12-month 6MWD difference −5.1 m (95% CI −29.2 to 18.9); a DOI-indexed excerpt reports a discordant number, so full-text analysis reconciliation is pending. Not an AI trial.
+Rechecked 2026-12-06 using indexed final publisher HTML (abstract and per-protocol Results paragraph; https://thorax.bmj.com/content/72/1/57.full) and indexed PubMed abstract. The 12-month 6MWD estimates are from different analysis populations: intention-to-treat −5.1 m (95% CI −29.2 to 18.9); programme-completer per-protocol −29 m (95% CI −54 to 4), home minus centre. Both fail to exclude inferiority; no contradiction in the reported contrasts. Direct full-text access and independent appraisal remain outstanding. Not an AI trial.
 
 ## E715
 World Health Organization. Chronic obstructive pulmonary disease (COPD). Fact sheet, 10 June 2026. https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%2528copd%2529
