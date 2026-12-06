@@ -4204,6 +4204,36 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C423",
+      "priority": "first-pass",
+      "proposition": "The 2023 correction to BEST-MSU reports mean 90-day utility-weighted modified Rankin scores 0.73 with mobile stroke units and 0.67 with standard emergency medical services among thrombolysis-eligible patients; adjusted OR for score at least 0.91 was 2.12 (95% CI 1.54–2.93) without inverse probability weighting.",
+      "design": "Prospective controlled observational comparison",
+      "setting": "Prospective multicenter alternating-week service comparison",
+      "comparator": "Mobile stroke unit versus standard EMS",
+      "outcome": "90-day functional outcome",
+      "existing_locator": "Indexed publisher correction abstract and correction metadata",
+      "existing_limitations": "Not truly randomized in final report; corrected numbers replace older abstract values. Not an AI effect; same study across correction and original report; full appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E741",
+          "locator": "https://doi.org/10.1056/NEJMoa2103879",
+          "preferred_source_id": "E741"
+        },
+        {
+          "id": "E742",
+          "locator": "https://doi.org/10.1056/NEJMx230002",
+          "preferred_source_id": "E742"
+        }
+      ],
+      "themes": [
+        "T51"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

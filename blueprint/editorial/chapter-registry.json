@@ -1118,6 +1118,24 @@
       ],
       "qualification": "Separate related hospital programmes, prescribing process, actual patient outcomes, indeterminate safety noninferiority, correction and secondary analysis. No universal prescribing threshold, clinical instruction or treatment denial.",
       "review_status": "pending"
+    },
+    {
+      "id": "T51",
+      "title": "Stroke networks, time-sensitive coordination and functional outcomes",
+      "chapters": {
+        "policymakers": "Build stroke networks around time-sensitive care and functional outcomes",
+        "healthcare-professionals": "Separate stroke detection, coordination and meaningful outcomes",
+        "public": "Faster stroke care must also improve people's lives"
+      },
+      "claims": [
+        "C419",
+        "C420",
+        "C421",
+        "C422",
+        "C423"
+      ],
+      "qualification": "Separate a multifaceted stroke CDSS trial, workflow trial, exploratory functional results and corrected conventional service evidence. No autonomous acute stroke pathway or universal routing rule.",
+      "review_status": "pending"
     }
   ]
 }

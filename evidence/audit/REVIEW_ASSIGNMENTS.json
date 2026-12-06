@@ -6076,6 +6076,77 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check version-of-record tables, crossover estimands, missingness, adverse events and abstract sign discrepancy."
+    },
+    {
+      "claim": "C419",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E739"
+      ],
+      "theme_ids": [
+        "T51"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster/time effects, eligibility and exclusions, correction history, outcome ascertainment, component attribution, safety, transportability and real resource use."
+    },
+    {
+      "claim": "C420",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E739"
+      ],
+      "theme_ids": [
+        "T51"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster/time effects, eligibility and exclusions, correction history, outcome ascertainment, component attribution, safety, transportability and real resource use."
+    },
+    {
+      "claim": "C421",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E740"
+      ],
+      "theme_ids": [
+        "T51"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster/time effects, eligibility and exclusions, correction history, outcome ascertainment, component attribution, safety, transportability and real resource use."
+    },
+    {
+      "claim": "C422",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E740"
+      ],
+      "theme_ids": [
+        "T51"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster/time effects, eligibility and exclusions, correction history, outcome ascertainment, component attribution, safety, transportability and real resource use."
+    },
+    {
+      "claim": "C423",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E741",
+        "E742"
+      ],
+      "theme_ids": [
+        "T51"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check cluster/time effects, eligibility and exclusions, correction history, outcome ascertainment, component attribution, safety, transportability and real resource use."
     }
   ]
 }

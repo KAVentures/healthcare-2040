@@ -2768,6 +2768,106 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C419",
+      "priority": "first-pass",
+      "proposition": "GOLDEN BRIDGE II enrolled 21,603 patients at 77 Chinese hospitals; new vascular events within three months occurred in 320/11,054 (2.9%) intervention versus 416/10,549 (3.9%) usual-care patients, adjusted HR 0.74 (95% CI 0.58–0.93).",
+      "design": "Cluster randomized trial",
+      "setting": "Hospitalized patients with acute ischemic stroke within seven days of onset",
+      "comparator": "Multicomponent stroke decision support versus usual care",
+      "outcome": "Three-month composite vascular events",
+      "existing_locator": "Direct PubMed abstract Methods and Results",
+      "existing_limitations": "Composite of ischemic/hemorrhagic stroke, myocardial infarction and vascular death. AI imaging cannot be isolated from the intervention; full-text and missingness appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E739",
+          "locator": "https://doi.org/10.1136/bmj-2025-085810",
+          "preferred_source_id": "E739"
+        }
+      ],
+      "themes": [
+        "T51"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C420",
+      "priority": "first-pass",
+      "proposition": "In the same trial, evidence-based performance measure opportunities met were 77,049/84,276 versus 70,794/78,834 (91.4% versus 89.8%), adjusted OR 1.21 (95% CI 1.17–1.26); 12-month new vascular events adjusted HR 0.73 (0.56–0.95).",
+      "design": "Secondary outcomes of cluster randomized trial",
+      "setting": "Same cluster trial",
+      "comparator": "Stroke decision support versus usual care",
+      "outcome": "Care measure opportunities and 12-month vascular events",
+      "existing_locator": "Direct PubMed abstract Results",
+      "existing_limitations": "Opportunity denominator differs from patient denominator. No significant differences reported for disability, mortality or bleeding; no proof of equivalence or independent replication.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E739",
+          "locator": "https://doi.org/10.1136/bmj-2025-085810",
+          "preferred_source_id": "E739"
+        }
+      ],
+      "themes": [
+        "T51"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C421",
+      "priority": "first-pass",
+      "proposition": "In a four-center stepped-wedge cluster trial with 243 selected thrombectomy-treated patients, automated LVO detection plus secure communication reduced door-to-groin time by 11.2 minutes (95% CI 4.2–18.22 minutes reduction).",
+      "design": "Stepped-wedge cluster randomized trial",
+      "setting": "Four comprehensive stroke centers, Houston",
+      "comparator": "Pre-activation versus post-activation",
+      "outcome": "Door-to-groin time",
+      "existing_locator": "Direct PubMed abstract",
+      "existing_limitations": "Excludes outside transfers, in-hospital stroke and large-core trial patients; combined intervention; no outcome effect established by time alone.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E740",
+          "locator": "https://doi.org/10.1001/jamaneurol.2023.3206",
+          "preferred_source_id": "E740"
+        }
+      ],
+      "themes": [
+        "T51"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C422",
+      "priority": "first-pass",
+      "proposition": "In the same trial exploratory functional independence OR was 1.3 (95% CI 0.42–4.0); IV thrombolysis timing and hospital length of stay did not differ significantly.",
+      "design": "Exploratory and secondary trial analyses",
+      "setting": "Same selected EVT cohort",
+      "comparator": "AI-enabled workflow versus pre-activation",
+      "outcome": "Exploratory 90-day functional independence and secondary outcomes",
+      "existing_locator": "Direct PubMed abstract",
+      "existing_limitations": "Wide interval; no evidence of functional equivalence or demonstrated patient benefit; not an all-suspected-stroke diagnostic study.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E740",
+          "locator": "https://doi.org/10.1001/jamaneurol.2023.3206",
+          "preferred_source_id": "E740"
+        }
+      ],
+      "themes": [
+        "T51"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
