@@ -651,3 +651,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 
 - [Nursing handover and bedside capacity](implementation/workforce/NURSING_HANDOVER_AND_CAPACITY.md): nursing-specific handover architecture, protected staffing, a full-text economic discrepancy recheck, and 20 proposed stress cases. Integrated into all three editions; no clinical deployment or staffing recommendation.
 - [Cross-edition reading and review map](blueprint/editorial/READING_AND_REVIEW_MAP.md): exact theme-to-heading navigation and pinned structural reference audit; independent review pending.
+
+- [Role- and shift-specific workforce transition assurance](implementation/workforce/team-capacity-assurance/README.md): conventional redistribution versus AI support, qualified workload, protected learning, independent clinical evaluation and exact fictional capacity counterexamples. No staffing forecast or clinical authorization.
