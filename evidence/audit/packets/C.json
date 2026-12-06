@@ -1510,6 +1510,131 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C344",
+      "priority": "first-pass",
+      "proposition": "In a retrospective two-period crossover of 213 outpatient prescriptions, collaborative review classified 207/213 correctly versus 176/213 unaided; sensitivity was 61/62 versus 34/62. The paired accuracy discordances were 33 favoring collaboration and 2 favoring unaided review.",
+      "design": "Retrospective crossover",
+      "setting": "Single Chinese tertiary hospital, two junior pharmacists",
+      "comparator": "Unaided versus locally hosted knowledge-augmented AI-assisted review",
+      "outcome": "Prescription-level accuracy and sensitivity",
+      "existing_locator": "Methods; Table 2 and Results",
+      "existing_limitations": "Different pharmacist for the two conditions within each prescription; no effect on care; high error prevalence (62/213), narrow validated error types; no universal deployment or outcome inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E688",
+          "locator": "https://doi.org/10.2196/97520",
+          "preferred_source_id": "E688"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C345",
+      "priority": "first-pass",
+      "proposition": "Knowledge augmentation lowered adjudicated per-prescription hallucinations from 42/213 to 10/213 on the same set; 33 occurred in plain mode alone, 1 in augmented alone, and 9 in both.",
+      "design": "Paired retrospective technical evaluation",
+      "setting": "Same 213-prescription sample",
+      "comparator": "Unaugmented versus exact-match package-insert augmented local model",
+      "outcome": "Prescriptions with adjudicated explicit hallucinations",
+      "existing_locator": "Methods, Results: comparison of AI review modes",
+      "existing_limitations": "Only explicit problem statements adjudicated, severity not graded; unvalidated interactions and incompatibilities; not a patient harm or general hallucination rate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E688",
+          "locator": "https://doi.org/10.2196/97520",
+          "preferred_source_id": "E688"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C346",
+      "priority": "first-pass",
+      "proposition": "Mean pharmacist review time fell from 2.33 to 1.12 minutes per prescription; inference was performed beforehand and excluded from measured time, with reported inference taking 15–30 seconds per prescription.",
+      "design": "Retrospective crossover",
+      "setting": "Same retrospective single-center sample",
+      "comparator": "Unaided versus assisted review with offline precomputation",
+      "outcome": "Opening-to-submission review time",
+      "existing_locator": "Methods, Review Efficiency and Limitations",
+      "existing_limitations": "Not total service turnaround, staff reduction, or cost-effectiveness; recurring maintenance and knowledge-base costs not quantified.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E688",
+          "locator": "https://doi.org/10.2196/97520",
+          "preferred_source_id": "E688"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C347",
+      "priority": "first-pass",
+      "proposition": "A randomized medication-verification simulation involving 77 pharmacists and trainees reported adjusted OR 1.58 (95% CI 1.16–2.15) for correct responses with GPT-4o assistance versus no assistance.",
+      "design": "Randomized simulation",
+      "setting": "77 mixed-experience participants, 10 scenarios each",
+      "comparator": "Scenario-level unassisted versus assisted review",
+      "outcome": "Correct scenario response",
+      "existing_locator": "Indexed primary abstract Methods and Results",
+      "existing_limitations": "Not clinical orders, patient outcomes, or general effect across pharmacy roles; full statistical model and clustering appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E203",
+          "locator": "https://doi.org/10.1093/ajhp/zxag259",
+          "preferred_source_id": "E203"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C348",
+      "priority": "first-pass",
+      "proposition": "In the same simulation, accuracy with correct versus incorrect AI recommendations was 80.2% versus 26.1%; participants accepted 73.9% of incorrect recommendations.",
+      "design": "Conditional analysis of randomized simulation",
+      "setting": "Same simulated scenario cohort",
+      "comparator": "Conditional on model recommendation correctness",
+      "outcome": "Accuracy and concordance",
+      "existing_locator": "Indexed primary abstract Results",
+      "existing_limitations": "Model correctness is not randomized; conditional percentages not independent causal estimates; wrong recommendations in simulations not actual medication harm.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E203",
+          "locator": "https://doi.org/10.1093/ajhp/zxag259",
+          "preferred_source_id": "E203"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

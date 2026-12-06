@@ -653,3 +653,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Cross-edition reading and review map](blueprint/editorial/READING_AND_REVIEW_MAP.md): exact theme-to-heading navigation and pinned structural reference audit; independent review pending.
 
 - [Role- and shift-specific workforce transition assurance](implementation/workforce/team-capacity-assurance/README.md): conventional redistribution versus AI support, qualified workload, protected learning, independent clinical evaluation and exact fictional capacity counterexamples. No staffing forecast or clinical authorization.
+
+- [Pharmacy verification and medication safety](implementation/workforce/PHARMACY_VERIFICATION.md): source-grounded local-model evidence, randomized simulation and conventional pharmacist-led comparator, paired arithmetic, 22 proposed stress cases, comparative implementation and all three audience editions. 1468 structural release assertions passed; no clinical authorization.

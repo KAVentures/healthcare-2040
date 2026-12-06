@@ -3624,6 +3624,206 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C337",
+      "priority": "first-pass",
+      "proposition": "A randomized trial of 151 patients with newly diagnosed metastatic non-small-cell lung cancer reported 12-week FACT-L quality-of-life scores of 98.0 versus 91.5 (P=.03); 27 patients died before week 12 and 107 of the remaining 124 completed assessments.",
+      "design": "Randomized trial",
+      "setting": "Selected patients with metastatic NSCLC",
+      "comparator": "Early specialist palliative care plus standard oncology versus standard oncology",
+      "outcome": "Quality of life at 12 weeks; assessment availability",
+      "existing_locator": "Primary NEJM-indexed and PubMed-indexed Abstract Results",
+      "existing_limitations": "Historical single-center study; selection and outcome missingness; no universal survival or AI effect. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E681",
+          "locator": "https://doi.org/10.1056/NEJMoa1000678",
+          "preferred_source_id": "E681"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C338",
+      "priority": "first-pass",
+      "proposition": "A 2020 Cochrane review of 42 RCTs (7,779 participants, 6,678 patients and 1,101 caregivers/family members) reported health-related quality-of-life SMD 0.26 (95% CI 0.15–0.37; 10 studies, 1,344 participants, low certainty) and symptom burden SMD −0.26 (−0.41 to −0.12; six studies, 761 participants, very low certainty).",
+      "design": "Systematic review of randomized trials",
+      "setting": "Adults with advanced cancer, non-cancer or mixed diagnoses and caregivers",
+      "comparator": "Hospital-based specialist palliative care versus usual care",
+      "outcome": "Quality of life and symptom burden",
+      "existing_locator": "Official Cochrane HTML Main results and conclusion",
+      "existing_limitations": "Different outcome-specific subsets; 40 studies high risk in ≥1 domain. Review-author certainty; economic and caregiver evidence limited. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E682",
+          "locator": "https://doi.org/10.1002/14651858.CD012780.pub2",
+          "preferred_source_id": "E682"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C339",
+      "priority": "first-pass",
+      "proposition": "In a cluster randomized serious illness communication trial involving 278 patients and 91 oncology clinicians, the coprimary goal-concordant care and peacefulness outcomes were null; fewer patients than expected had evaluable primary outcomes.",
+      "design": "Cluster randomized trial",
+      "setting": "Outpatient advanced cancer, US",
+      "comparator": "Serious Illness Care Program tools, training and system changes versus usual care",
+      "outcome": "Goal-concordant care and peacefulness at end of life",
+      "existing_locator": "Opened PMC Key Points, Abstract, Methods and conclusion",
+      "existing_limitations": "Primary measurement and power limitations; not proof of equivalence or that communication is unimportant. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E683",
+          "locator": "https://doi.org/10.1001/jamainternmed.2019.0077",
+          "preferred_source_id": "E683"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C340",
+      "priority": "first-pass",
+      "proposition": "In a 2024 randomized trial across 22 US cancer centers (1,250 patients), early specialist palliative care via video after an initial in-person visit was equivalent to in-person care for week-24 FACT-L quality of life: means 99.7 vs 97.7; difference 2.0 (90% CI 0.1–3.9) within the prespecified ±4-point margin. Caregiver visit participation was 36.6% vs 49.7% (P<.001).",
+      "design": "Randomized equivalence trial",
+      "setting": "Advanced NSCLC, 22 US centers",
+      "comparator": "Hybrid initial in-person/video specialist care versus in-person specialist care",
+      "outcome": "Week-24 quality-of-life equivalence and caregiver participation",
+      "existing_locator": "Opened PMC Abstract Results and Main outcomes",
+      "existing_limitations": "Endpoint- and population-specific equivalence; not video-only, AI replacement or equivalence on all outcomes. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E684",
+          "locator": "https://doi.org/10.1001/jama.2024.13964",
+          "preferred_source_id": "E684"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C341",
+      "priority": "first-pass",
+      "proposition": "An initial report of a stepped-wedge oncology trial involving 14,607 patients found documented serious illness conversations at 59/1,732 (3.4%) versus 246/1,820 (13.5%) high-risk encounters; reported adjusted difference 10.1 percentage points (95% CI 6.9–13.8).",
+      "design": "Stepped-wedge cluster randomized trial",
+      "setting": "Nine clinics in one US academic health system",
+      "comparator": "ML mortality prediction plus clinician feedback, lists and reminders versus control",
+      "outcome": "Documented conversation per eligible high-risk encounter",
+      "existing_locator": "Primary publisher-indexed Results table and Key Points",
+      "existing_limitations": "Encounter-level, multicomponent intervention; initial report of the same family as subsequent 40-week report; no model-only effect or treatment limitation authorization. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E685",
+          "locator": "https://doi.org/10.1001/jamaoncol.2020.4759",
+          "preferred_source_id": "E685"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C342",
+      "priority": "first-pass",
+      "proposition": "The prespecified 40-week report of the same trial included 20,506 patients and 41,021 encounters. High-risk encounter conversation rates were 59/1,754 (3.4%) versus 510/3,765 (13.5%), adjusted OR 2.62 (95% CI 1.84–3.72).",
+      "design": "Longer report of stepped-wedge cluster randomized trial",
+      "setting": "Same oncology trial family as initial report",
+      "comparator": "ML-triggered clinician prompts plus feedback versus control",
+      "outcome": "Documented serious illness conversation per encounter",
+      "existing_locator": "Opened PMC Results and Table; Methods",
+      "existing_limitations": "Not independent replication or preference-concordance measure; no attribution to isolated predictive algorithm. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E686",
+          "locator": "https://doi.org/10.1001/jamaoncol.2022.6303",
+          "preferred_source_id": "E686"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C343",
+      "priority": "first-pass",
+      "proposition": "In the same 40-week report, systemic therapy within 14 days of death was recorded in 72/957 (7.5%) intervention versus 24/231 (10.4%) control decedents with available end-of-life outcomes (adjusted OR 0.25, 95% CI 0.11–0.57); no significant differences reported for hospice enrollment/stay, inpatient death or end-of-life ICU use.",
+      "design": "Secondary outcomes of stepped-wedge trial",
+      "setting": "Same selected decedent subset of oncology trial",
+      "comparator": "ML-triggered clinician prompts plus feedback versus control",
+      "outcome": "Recorded systemic therapy close to death and other end-of-life outcomes",
+      "existing_locator": "Opened PMC Methods end-of-life outcome definitions, Results and Table",
+      "existing_limitations": "Decedent subset, not all participants; no proof that every avoided therapy was inappropriate or that care matched preferences. No treatment denial rule. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E686",
+          "locator": "https://doi.org/10.1001/jamaoncol.2022.6303",
+          "preferred_source_id": "E686"
+        }
+      ],
+      "themes": [
+        "T38"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C349",
+      "priority": "first-pass",
+      "proposition": "PINCER randomized 72 UK practices to a pharmacist-led IT and educational support intervention or computerized feedback alone. At six months, adjusted odds ratios for three prespecified hazardous prescribing/monitoring indicators were 0.58 (95% CI 0.38–0.89), 0.73 (0.58–0.91) and 0.51 (0.34–0.78).",
+      "design": "Practice-cluster randomized trial",
+      "setting": "72 UK practices; combined list size 480,942",
+      "comparator": "Computerized simple feedback",
+      "outcome": "Three distinct process indicators",
+      "existing_locator": "Corrected PubMed abstract Methods and Findings",
+      "existing_limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E689",
+          "locator": "https://doi.org/10.1016/S0140-6736(11)61817-5",
+          "preferred_source_id": "E689"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

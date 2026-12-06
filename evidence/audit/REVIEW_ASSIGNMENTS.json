@@ -5024,6 +5024,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C344",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E688"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+    },
+    {
+      "claim": "C345",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E688"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+    },
+    {
+      "claim": "C346",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E688"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+    },
+    {
+      "claim": "C347",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E203"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+    },
+    {
+      "claim": "C348",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E203"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+    },
+    {
+      "claim": "C349",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E689"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
     }
   ]
 }
