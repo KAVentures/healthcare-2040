@@ -538,6 +538,15 @@ An apparent regional surplus can coexist with inaccessible care for a specific c
 
 [Regional implementation programme](../../implementation/regional-networks-2040/README.md).
 
+
+### Convert upstream capacity into timely appropriate care
+
+A healthcare service can process referrals faster while leaving people waiting for the same receiving team. Commission the complete pathway rather than a single stage. A historical Cochrane review of eight heterogeneous studies of elective waiting-time interventions found low to very low certainty and could not establish firm effects, although some access and referral redesign approaches showed promise.[^hc-e698] This is conventional service evidence, not evidence that AI reduces waiting times. NHS England's core demand-and-capacity model explicitly addresses relatively simple elective pathways; more complex pathways require additional analysis.[^hc-e035]
+
+Require actual receiving capacity by role, location and time, and measure completed appropriate care from the original eligible cohort. OECD reporting distinguishes waits among people still waiting from measures tied to treatment, with different recorded start points limiting comparisons.[^hc-e161] Preserve original clocks across administrative transfer and distinguish performed care, appropriate revised disposition, withdrawal, unresolved need and unknown outcome. A shorter recorded list or lower wait among completed cases is not sufficient evidence of improved access.
+
+The [whole-pathway access package](../../implementation/portfolio/whole-pathway-access/README.md) contains a proposed commissioning playbook, comparative measurement protocol, fictional two-stage model and uncertain completion-time bounds. It illustrates how a receiving bottleneck and selection into completed cases can obscure actual access. Fund and evaluate the actual incremental AI capability and any additional conventional capacity separately where feasible; maintain clinical priority, appropriate reassessment, ordinary-care protection and accessible alternatives. Its examples are not waiting-time forecasts or clinical rules.
+
 ## Closing the longitudinal follow-up gap
 
 An increasingly capable intelligence layer could help services identify outstanding work, prepare context and make it easier for a responsible team to act. A conventional randomized study of 11,980 people with overdue abnormal screening results reported adjusted 120-day follow-up of 22.9% in usual care, 22.7% with reminders alone, and about 31% with outreach-containing interventions. A separate quality-improvement collaborative did not demonstrate improvement. These registered sources are linked in the [panel programme](../../implementation/primary-community-2040/panel-audit/README.md), pending independent review. They do not establish an AI effect. [^hc-e456][^hc-e457]
@@ -1644,3 +1653,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e701]: Komargodski R, Youngster I, Ticho I, et al. Computerized Physician Order Entry and Pediatric Prescribing Errors: A Multicenter Database Study. Drug Healthc Patient Saf. 2026;18:618381. https://doi.org/10.2147/DHPS.S618381 ; https://scholars.duke.edu/publication/1914517 [Source record E701](../../evidence/SOURCES.md#e701).
 
 [^hc-e702]: The NICUSeq Study Group. Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. JAMA Pediatr. 2021;175(12):1218–1226. https://doi.org/10.1001/jamapediatrics.2021.3496 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8477301/ [Source record E702](../../evidence/SOURCES.md#e702).
+
+[^hc-e698]: Ballini L et al. Interventions to reduce waiting times for elective procedures. Cochrane Database Syst Rev. 2015;(2):CD005610. https://doi.org/10.1002/14651858.CD005610.pub2. [Canonical E698](../../evidence/SOURCES.md#e698). Official Cochrane full abstract and PubMed abstract checked 2026-12-06; low/very low certainty historical evidence, not AI efficacy.
+
+[^hc-e035]: NHS England. Demand and capacity models; demand and capacity core model. https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/models/demand-and-capacity-core-model/. [Canonical E035](../../evidence/SOURCES.md#e035). Official core-model description checked 2026-12-06; planning methodology for simple elective pathways.
+
+[^hc-e161]: OECD. Health at a Glance 2025: Waiting times. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html. [Canonical E161](../../evidence/SOURCES.md#e161). Official chapter and indexed definition/comparability text checked 2026-12-06; descriptive context.

@@ -459,6 +459,13 @@ Different countries organize healthcare differently. A useful technology may nee
 
 Governments and healthcare organizations can learn from each other while checking whether an approach actually works locally. They should measure whether people receive appropriate care, whether access is fair and affordable, and whether existing services remain available. Future milestones are opportunities for careful evaluation, not promises that particular technologies will be ready on a fixed date.
 
+
+### Shorter queues should mean better access to actual care
+
+A service might review a referral more quickly but still lack a clinician or appointment for the next step. Technology should help people obtain appropriate care rather than move their waiting time into another part of the system. Waiting-time reports may describe people still waiting or people already treated, and can begin counting at different points.[^hc-e161] These are different measures.
+
+The project's [whole-pathway access proposal](../../implementation/portfolio/whole-pathway-access/README.md) uses fictional examples to show why a smaller list or faster average among people already treated does not necessarily mean everyone is getting care sooner. A credible evaluation should account for unfinished care, people who cannot use a digital route, uncertainty and appropriate patient choices. It should also preserve a responsible team and a way to seek clinical reassessment. The proposal does not establish a particular service's performance or define legal waiting-time rights.
+
 ## Medical information that can follow people safely
 
 Future healthcare could use compatible systems that share the necessary information with appropriate permission, even when clinics use different software or AI tools. The information should remain linked to its source and corrections. A missing or unavailable record should not be mistaken for a confirmed finding.
@@ -1104,3 +1111,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e701]: Komargodski R, Youngster I, Ticho I, et al. Computerized Physician Order Entry and Pediatric Prescribing Errors: A Multicenter Database Study. Drug Healthc Patient Saf. 2026;18:618381. https://doi.org/10.2147/DHPS.S618381 ; https://scholars.duke.edu/publication/1914517 [Source record E701](../../evidence/SOURCES.md#e701).
 
 [^hc-e702]: The NICUSeq Study Group. Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. JAMA Pediatr. 2021;175(12):1218–1226. https://doi.org/10.1001/jamapediatrics.2021.3496 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8477301/ [Source record E702](../../evidence/SOURCES.md#e702).
+
+[^hc-e161]: OECD. Health at a Glance 2025: Waiting times. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html. [Canonical E161](../../evidence/SOURCES.md#e161). Official chapter and indexed definition/comparability text checked 2026-12-06; descriptive context.

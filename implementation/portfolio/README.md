@@ -150,3 +150,7 @@ Use the [versioned monitoring and change-control playbook](VERSIONED_MONITORING_
 ## Demonstrate actual fallback capability
 
 Use the [fallback drill assurance playbook](FALLBACK_DRILL_ASSURANCE.md) and its [illustrative evidence checker](fallback-drill-assurance/README.md) to record actual represented fault conditions, exact release/site/role/shift scope, qualified staffing, receiving effects and unresolved evidence. A backup or successful isolated exercise is not clinical approval.
+
+## Measure whole-pathway access
+
+Use the [whole-pathway access dossier](whole-pathway-access/README.md) and [commissioning record](whole-pathway-access/REVIEW_RECORD.md) to link released resources to actual qualified receiving capacity, original-cohort outcomes, elapsed-time uncertainty and ordinary-care protection. Do not equate faster upstream work, administrative closure or completed-only average waits with improved access.

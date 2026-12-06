@@ -794,6 +794,13 @@ When evaluating a new care pathway, distinguish a missing communication preferen
 The [aggregate membership-bound study](../../research/simulations/unknown-membership-bounds/README.md) is a fictional example of partial identification: it checks how missing group and outcome information can change the range of defensible descriptive conclusions.[^hc-e656] The method is a research tool for evaluating aggregate evidence, not a way to predict an individual's identity, clinical risk or priority. For a patient in your care, reassess actual needs through appropriate communication, current indication and authorized clinical responsibility.
 
 
+
+### Preserve the original need across service transitions
+
+An AI-supported intake workflow may save time without increasing the number of people receiving necessary care. The historical waiting-time intervention literature includes heterogeneous referral and intake changes with low or very low certainty, not a general demonstrated AI effect.[^hc-e698] Measure actual appropriate receiving action, not just requests, appointments or closed records. Keep the original eligible obligation, clinically meaningful time origin, current indication, receiving responsibility and unresolved evidence visible across transitions.
+
+The [whole-pathway access playbook](../../implementation/portfolio/whole-pathway-access/PLAYBOOK.md) proposes practical checks for qualified capacity, clinical reassessment, accessible routes, and independent verification. Its linked fictional model demonstrates that the completed-only average waiting time can improve while unresolved time worsens for the original cohort. A missed contact or uncertain completion is not automatically refusal or resolution. Necessary care and locally approved escalation remain independent of research participation, a dashboard or a queue model.
+
 ## Preserve the distinction between review consensus and clinical evidence
 
 Two qualified reviewers can independently reach the same conclusion from the same incomplete source. This does not demonstrate that a clinical action occurred, that an obligation is finished, or that a diagnosis is correct. Keep original evidence, provenance, uncertainty, initial ratings, resolution and subsequent corrections distinguishable. Use an appropriately qualified and genuinely independent evidence source where available, and maintain the responsible clinician's authority and current assessment.
@@ -1227,3 +1234,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e701]: Komargodski R, Youngster I, Ticho I, et al. Computerized Physician Order Entry and Pediatric Prescribing Errors: A Multicenter Database Study. Drug Healthc Patient Saf. 2026;18:618381. https://doi.org/10.2147/DHPS.S618381 ; https://scholars.duke.edu/publication/1914517 [Source record E701](../../evidence/SOURCES.md#e701).
 
 [^hc-e702]: The NICUSeq Study Group. Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. JAMA Pediatr. 2021;175(12):1218–1226. https://doi.org/10.1001/jamapediatrics.2021.3496 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8477301/ [Source record E702](../../evidence/SOURCES.md#e702).
+
+[^hc-e698]: Ballini L et al. Interventions to reduce waiting times for elective procedures. Cochrane Database Syst Rev. 2015;(2):CD005610. https://doi.org/10.1002/14651858.CD005610.pub2. [Canonical E698](../../evidence/SOURCES.md#e698). Official Cochrane full abstract and PubMed abstract checked 2026-12-06; low/very low certainty historical evidence, not AI efficacy.

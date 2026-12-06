@@ -27,6 +27,10 @@ For each candidate selected through the programme, use the [decision dossier](..
 
 Each candidate service should attach the [team capacity review packet](../workforce/team-capacity-assurance/REVIEW_PACKET.md), actual role/shift workload, authorized responsibilities, protected practice, receiving-service commitments, and contingency resources. Compare conventional redesign with incremental AI support and assess clinical and staff outcomes separately. No staffing target or deployment deadline substitutes for qualified local evidence.
 
+## Whole-pathway access and receiving capacity
+
+Require the [access measurement specification](../portfolio/whole-pathway-access/MEASUREMENT.md) and [commissioning record](../portfolio/whole-pathway-access/REVIEW_RECORD.md) for candidates promising shorter waits. Track original eligibility and time origin, actual stage and receiving capacity, appropriate disposition, unresolved need and unknown outcome, and independently measured ordinary-service effects. Keep resource and cash accounting separate; no fixed deployment or waiting-time quota substitutes for clinical evidence.
+
 ## First 100 days
 
 ### Days 1–30: discover and choose
