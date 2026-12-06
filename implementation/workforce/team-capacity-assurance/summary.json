@@ -1,0 +1,160 @@
+{
+  "status": "synthetic mandatory workload, no actual clinical task authority or staffing estimate",
+  "tally": {
+    "shiftContexts": 1458,
+    "configChecks": 5832,
+    "candidateVisits": 18318,
+    "referenceChecks": 5832,
+    "aggregateFalsePass": 1809,
+    "conventionalPass": 384,
+    "aiOnlyPass": 540,
+    "redistributionPass": 443,
+    "combinedPass": 574,
+    "combinedOnly": 25,
+    "combinedFailsAfterLoss": 131,
+    "protectedPracticeBinds": 62,
+    "aiOnlyPassCombinedFail": 0,
+    "dayNightContexts": 729,
+    "pooledFalsePass": 404
+  },
+  "examples": {
+    "loss": {
+      "d": {
+        "a": 2,
+        "b": 2,
+        "cap": [
+          20,
+          16,
+          8
+        ],
+        "qualified": 0,
+        "practice": 4
+      },
+      "result": {
+        "conventional": false,
+        "ai-only": true,
+        "redistribution-only": false,
+        "combined": true
+      },
+      "witness": {
+        "k": 0,
+        "v": [
+          18,
+          16,
+          7
+        ]
+      }
+    },
+    "practice": {
+      "d": {
+        "a": 2,
+        "b": 2,
+        "cap": [
+          20,
+          16,
+          8
+        ],
+        "qualified": 0,
+        "practice": 8
+      },
+      "result": {
+        "conventional": false,
+        "ai-only": false,
+        "redistribution-only": false,
+        "combined": false
+      },
+      "withoutPractice": {
+        "k": 0,
+        "v": [
+          14,
+          16,
+          7
+        ]
+      }
+    },
+    "aggregate": {
+      "d": {
+        "a": 2,
+        "b": 2,
+        "cap": [
+          20,
+          16,
+          12
+        ],
+        "qualified": 0,
+        "practice": 4
+      },
+      "name": "conventional",
+      "aggregateWitness": {
+        "k": 0,
+        "v": [
+          22,
+          16,
+          7
+        ]
+      }
+    },
+    "synergy": {
+      "d": {
+        "a": 2,
+        "b": 2,
+        "cap": [
+          20,
+          24,
+          8
+        ],
+        "qualified": 2,
+        "practice": 8
+      },
+      "result": {
+        "conventional": false,
+        "ai-only": false,
+        "redistribution-only": false,
+        "combined": true
+      },
+      "witness": {
+        "k": 1,
+        "v": [
+          20,
+          19,
+          8
+        ]
+      }
+    },
+    "pooled": {
+      "day": {
+        "a": 4,
+        "b": 2,
+        "cap": [
+          20,
+          16,
+          8
+        ],
+        "qualified": 2,
+        "practice": 4
+      },
+      "night": {
+        "a": 4,
+        "b": 2,
+        "cap": [
+          20,
+          32,
+          16
+        ],
+        "qualified": 2,
+        "practice": 4
+      },
+      "dayPass": false,
+      "nightPass": true,
+      "pooledWitness": {
+        "i": 2,
+        "j": 2,
+        "v": [
+          40,
+          48,
+          22
+        ]
+      }
+    }
+  }
+}

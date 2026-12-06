@@ -3517,3 +3517,8 @@ Primary publisher-indexed Abstract and high-risk encounter results, and PubMed-i
 Manz CR, Zhang Y, Chen K, et al. Long-term Effect of Machine Learning–Triggered Behavioral Nudges on Serious Illness Conversations and End-of-Life Outcomes Among Patients With Cancer: A Randomized Clinical Trial. JAMA Oncol. 2023;9(3):414–418. https://doi.org/10.1001/jamaoncol.2022.6303 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/
 
 Primary PMC HTML Abstract, Methods, Results and Table opened 2026-12-06. Prespecified longer analysis of the SAME trial family as the preceding source; not an independent replication. Different encounter and decedent denominators; intervention combines ML risk estimates and clinician nudges. No direct measure of preference concordance inferred. Independent appraisal pending.
+
+## E687
+Laurant M, van der Biezen M, Wijers N, Watananirun K, Kontopantelis E, van Vught AJAH. Nurses as substitutes for doctors in primary care. Cochrane Database Syst Rev. 2018;(7):CD001271. https://doi.org/10.1002/14651858.CD001271.pub3 ; https://pubmed.ncbi.nlm.nih.gov/30011347/
+
+Official Cochrane review summary and full abstract (selection, main results, conclusions) opened 2026-12-06. Eighteen randomized trials, predominantly high-income settings, search through March 2017; varied nursing preparation and physician support. Low/moderate-certainty clinical findings for studied settings, longer consultations and more attended return visits, very-low-certainty cost findings. Conventional workforce comparator, not AI efficacy, a universal professional-scope authorization or a staffing ratio. Full-text critical appraisal pending.
