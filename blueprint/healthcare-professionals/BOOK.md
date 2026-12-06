@@ -9,6 +9,14 @@
 
 This is an independent, AI-assisted design and research guide, not a clinical guideline, medical advice, workforce forecast or authorization to change practice. Its evidence is shared with the policymaker and public editions. Specific clinical tools and workflows require appropriate local evaluation, authority and training.
 
+## How to read this draft
+
+Read the core ten chapters for clinical work and team redesign. Use the subsequent topic chapters as optional implementation material; they are not clinical instructions.
+
+[1. A better day at work](#1-a-better-day-at-work) · [2. What AI is already showing us](#2-what-ai-is-already-showing-us) · [3. Work effectively with a capable assistant](#3-work-effectively-with-a-capable-assistant) · [4. What greater delegation could mean](#4-what-greater-delegation-could-mean) · [5. The patient journey is your unit of improvement](#5-the-patient-journey-is-your-unit-of-improvement) · [6. Your specialty may change differently from another](#6-your-specialty-may-change-differently-from-another) · [7. Make safety useful rather than burdensome](#7-make-safety-useful-rather-than-burdensome) · [8. Learn and maintain independent competence](#8-learn-and-maintain-independent-competence) · [9. Participate in redesign](#9-participate-in-redesign) · [10. What to hope for by 2040](#10-what-to-hope-for-by-2040)
+
+[Evidence interpretation and targeted source recheck](../editorial/ENDPOINT_RECHECK_2026_12_06.md). The draft contains empirical research, proposed designs and fictional quantitative scenarios; these are not interchangeable. The references remain at the end of the manuscript.
+
 ## 1. A better day at work
 
 Imagine beginning a clinical shift with the relevant records already assembled, source-linked and organized. Missing or contradictory information is visible instead of hidden in a fluent summary. During an encounter, the approved system helps prepare documentation while you concentrate on the patient. Afterward, the outstanding decisions, referrals and tests have clear owners. At the end of the shift, a colleague can see what has actually been completed and what still needs attention.
@@ -23,9 +31,9 @@ Start by asking what gets in the way of good care in your service. Is it repeate
 
 The technology is developing across several different classes. Some systems identify a particular feature in an image. Some prepare information from authorized records. Others retrieve evidence and offer reasoning assistance. Increasingly capable models may combine these functions. A device, a general-purpose chatbot and an integrated clinical workflow are not interchangeable.
 
-A good illustration is diabetic eye screening. In a randomized study at a pediatric diabetes centre, point-of-care autonomous testing greatly increased completion compared with conventional referral and education (C029; [trial](https://pubmed.ncbi.nlm.nih.gov/38212308/)). It did not establish the long-term vision benefit or validate all screening systems. It shows why the organization of a service can matter as much as the detector itself. [^hc-e107]
+A good illustration is diabetic eye screening. In a randomized study at an academic pediatric diabetes centre, participants aged 8–21 with diabetes were offered point-of-care autonomous testing or conventional referral and education; completion was 100% (81 assigned) versus 22% (83 assigned) (C029; [trial](https://pubmed.ncbi.nlm.nih.gov/38212308/)). It did not establish the long-term vision benefit or validate all screening systems. It shows why the organization of a service can matter as much as the detector itself. [^hc-e107]
 
-A diagnostic-vignette randomized study involving physicians found that access to an LLM did not significantly improve their scores, even though the LLM alone performed better than both physician groups on the study tasks (C013). Other controlled studies report beneficial reasoning assistance. The combination of clinician and AI should not be assumed automatically better than either alone. Workflow, access to information, anchoring and verification all matter. [^hc-e038]
+A randomized diagnostic-vignette study of 50 physicians found an adjusted +2 percentage-point difference in the primary reasoning score with LLM access (95% CI −4 to +8), which was not statistically significant. A separate exploratory comparison found higher standalone-model scores than conventional resources alone; it did not test independent clinical care (C013). Other controlled studies report beneficial reasoning assistance. The combination of clinician and AI should not be assumed automatically better than either alone. Workflow, access to information, anchoring and verification all matter. [^hc-e038]
 
 A large pragmatic primary-care trial in Kenya did not demonstrate improvement in its prespecified 14-day treatment-failure endpoint (C006). This matters because a clinically useful tool must do more than improve answers to simulated cases. A different configuration might perform better, but that is a question for evaluation rather than an assumption. [^hc-e006]
 

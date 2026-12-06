@@ -9,6 +9,14 @@
 
 This is a vision of what healthcare could become, based on a developing research project. It is not a promise of future services or advice about your own health. The same evidence supports the editions for healthcare professionals and policymakers. Independent scientific review is still needed.
 
+## How to read this draft
+
+You can read the first ten chapters as a complete introduction. The later chapters explore individual services, evidence methods and detailed implementation questions; they are optional for understanding the main vision.
+
+[1. Imagine a better healthcare experience](#1-imagine-a-better-healthcare-experience) · [2. What is changing already?](#2-what-is-changing-already) · [3. Why better information can change healthcare](#3-why-better-information-can-change-healthcare) · [4. What happens to healthcare workers?](#4-what-happens-to-healthcare-workers) · [5. Could AI become safe enough to do more?](#5-could-ai-become-safe-enough-to-do-more) · [6. Make useful expertise available to more people](#6-make-useful-expertise-available-to-more-people) · [7. What should patients be able to expect?](#7-what-should-patients-be-able-to-expect) · [8. Will healthcare become cheaper?](#8-will-healthcare-become-cheaper) · [9. How we could get there](#9-how-we-could-get-there) · [10. How will we know whether the future is better?](#10-how-will-we-know-whether-the-future-is-better)
+
+[Evidence interpretation and targeted source recheck](../editorial/ENDPOINT_RECHECK_2026_12_06.md). The draft contains empirical research, proposed designs and fictional quantitative scenarios; these are not interchangeable. The references remain at the end of the manuscript.
+
 ## 1. Imagine a better healthcare experience
 
 Imagine being able to explain your situation once rather than repeating the same information at several appointments. Imagine knowing who is responsible for a test result, whether a referral has been received and what happens next. Imagine a healthcare worker having more time to listen because less of the appointment is spent typing and looking for records.
@@ -35,7 +43,7 @@ The goal is to make the benefits of improving technology reach people promptly w
 
 ## 2. What is changing already?
 
-One example comes from a study of eye examinations for young people with diabetes. In that study, an AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people assigned to that service completed the exam, compared with about 22% of the 83 offered the usual referral and education. This is a remarkable difference in access in one study. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029). [^hc-e107]
+One example comes from a study of eye examinations for young people with diabetes. The study included people aged 8–21 with diabetes. An AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people assigned to that service completed the exam, compared with about 22% of the 83 offered the usual referral and education. This is a remarkable difference in access in one study. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029). [^hc-e107]
 
 The lesson is bigger than eye screening. If a useful service can be delivered where people already go for healthcare, fewer separate journeys and appointments may be necessary. That may be particularly important where expertise is difficult to reach.
 
