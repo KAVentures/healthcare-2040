@@ -742,6 +742,13 @@ Medical-device life-cycle guidance emphasizes ongoing monitoring and managing re
 The [versioned monitoring playbook](../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) proposes practical records for actual exposure, review, change assessment, clinical continuity, pause and restart. Its linked mathematical research uses fictional finite cohorts and explicit sampling assumptions. It is not a clinical guideline or authorization to change patient care.
 
 
+## Practise the alternative pathway before depending on it
+
+An approved backup system is useful only when the relevant team can actually access current clinical information, maintain correct identity, communicate with the responsible receiver and preserve unfinished work. The SAFER contingency-planning guide discusses EHR downtime preparedness and testing.[^hc-e517] It is not a substitute for the local approved clinical downtime procedure. Participate in appropriately authorized isolated exercises with fictional records; check the actual alternative workflow rather than a demonstration of a login screen. Preserve uncertainty when a result, receipt or receiving action cannot be verified.
+
+The [fallback drill playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) distinguishes attempted, observed and independently verified fictional test actions, including shift transfer and restoration. Record scope limits, inaccessible evidence and ordinary-care burden. Never delay necessary care for a research exercise, or use a fictional test result as authorization for a clinical action.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1011,3 +1018,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
