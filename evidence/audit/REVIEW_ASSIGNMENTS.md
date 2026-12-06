@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 393 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 398 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 86 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 90 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 163 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 65 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 46 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 47 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -405,5 +405,10 @@ Generated from the current canonical registers. Editorial triage only. 393 claim
 | C391 | A | first-pass | E187 | T46 | — |
 | C392 | C | first-pass | E718 | T46 | — |
 | C393 | A | first-pass | E236 | T46 | — |
+| C394 | A | first-pass | E719 | T47 | — |
+| C395 | A | first-pass | E719 | T47 | — |
+| C396 | A | first-pass | E720 | T47 | — |
+| C397 | A | first-pass | E195 | T47 | — |
+| C398 | D | first-pass | E721 | T47 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

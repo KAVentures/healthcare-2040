@@ -2188,6 +2188,106 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C394",
+      "priority": "first-pass",
+      "proposition": "AI-SCSS included 1,024 selected referred lesions (298 malignant, 271 premalignant, 455 benign); retrospectively blinded DermDx classified 558/569 malignant or premalignant lesions high risk (98.1%, 95% CI 96.5–99.0) and 262/455 benign lesions low risk (57.6%, 53.0–62.0).",
+      "design": "Blinded observational study",
+      "setting": "Single UK secondary-care pathway, prospectively referred lesions and retrospective AI assessment",
+      "comparator": "Algorithm compared with final clinical or histological diagnosis",
+      "outcome": "Lesion-level sensitivity and specificity for combined target",
+      "existing_locator": "PubMed Methods and Results",
+      "existing_limitations": "Excludes selected sites and inadequate images; not randomized intervention or patient outcome; manufacturer disclosures and full text appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E719",
+          "locator": "https://doi.org/10.1093/skinhd/vzag122",
+          "preferred_source_id": "E719"
+        }
+      ],
+      "themes": [
+        "T47"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C395",
+      "priority": "first-pass",
+      "proposition": "DermDx classified 273/1,024 lesions low risk; these comprised 262 benign and 11 malignant or premalignant lesions. The report states two of 298 skin cancers were missed by AI versus five by dermatologists (P=0.25), and a hypothetical 26.7% face-to-face consultation reduction.",
+      "design": "Observational counterfactual classification",
+      "setting": "Same selected referral cohort",
+      "comparator": "Retrospective alternative triage versus existing clinical assessment",
+      "outcome": "Low-risk classification and missed cancers",
+      "existing_locator": "PubMed Results and arithmetic from reported counts",
+      "existing_limitations": "No actual consultation saving; low-risk is not safe discharge. Null difference is not equivalence; lesion versus patient denominators distinct.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E719",
+          "locator": "https://doi.org/10.1093/skinhd/vzag122",
+          "preferred_source_id": "E719"
+        }
+      ],
+      "themes": [
+        "T47"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C396",
+      "priority": "first-pass",
+      "proposition": "In a prospective study at 36 Swedish primary-care centres, 253 selected lesions in 228 patients included 21 melanomas; reported AUROC was 0.960 (95% CI 0.928–0.980), with reported maximum sensitivity 95.2% and specificity 84.5%.",
+      "design": "Prospective multicentre diagnostic study",
+      "setting": "Swedish primary care, lesions of melanoma concern",
+      "comparator": "Smartphone dermoscopic advisory output compared with final diagnosis",
+      "outcome": "Lesion-level melanoma diagnostic accuracy",
+      "existing_locator": "PubMed Methods and Results",
+      "existing_limitations": "All lesions underwent conventional investigations regardless of app; small melanoma sample, no evidence of safe omission or improved patient outcomes; tool cofounder disclosure.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E720",
+          "locator": "https://doi.org/10.1093/bjd/ljae021",
+          "preferred_source_id": "E720"
+        }
+      ],
+      "themes": [
+        "T47"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C397",
+      "priority": "first-pass",
+      "proposition": "A 2026 review of 11 prospective dermoscopy studies with more than 2,500 patients reports pooled sensitivity/specificity 80.9%/75.6% for AI alone and 78.6%/75.2% for dermatologists; confidence intervals were wide and only one included study reported assisted dermatologist performance.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Selected prospective dermoscopy studies of adults with suspected melanoma",
+      "comparator": "AI and dermatologist diagnostic performance",
+      "outcome": "Pooled diagnostic accuracy",
+      "existing_locator": "PMC Abstract and Methods",
+      "existing_limitations": "Heterogeneous and often high-risk selection/index test designs; not proof of equivalence, autonomous care, patient outcomes or independent replication of constituent trials.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E195",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/41879756/",
+          "preferred_source_id": "E195"
+        }
+      ],
+      "themes": [
+        "T47"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

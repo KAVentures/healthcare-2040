@@ -1041,6 +1041,24 @@
       ],
       "qualification": "Separate diagnostic yield, patient-level mortality, linked economic report, conventional monitoring counterevidence and review reporting discrepancies. No universal screening or treatment rule.",
       "review_status": "pending"
+    },
+    {
+      "id": "T47",
+      "title": "Dermatology triage, diagnostic follow-through and equitable access",
+      "chapters": {
+        "policymakers": "Commission skin lesion triage with measured equity and safety",
+        "healthcare-professionals": "Keep dermatology triage distinct from diagnosis and discharge",
+        "public": "A skin photograph should lead to appropriate care"
+      },
+      "claims": [
+        "C394",
+        "C395",
+        "C396",
+        "C397",
+        "C398"
+      ],
+      "qualification": "Distinguish selected diagnostic performance, counterfactual triage workload, actual outcomes and product-specific conditional policy; no autonomous discharge authorization.",
+      "review_status": "pending"
     }
   ]
 }

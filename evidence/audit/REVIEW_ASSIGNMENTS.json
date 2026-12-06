@@ -5725,6 +5725,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+    },
+    {
+      "claim": "C394",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E719"
+      ],
+      "theme_ids": [
+        "T47"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, lesion and patient denominators, reference ascertainment, clustering, exclusions, uncertainty, conflicts, subgroup coverage, missed diagnoses, actual pathway outcomes and applicability."
+    },
+    {
+      "claim": "C395",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E719"
+      ],
+      "theme_ids": [
+        "T47"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, lesion and patient denominators, reference ascertainment, clustering, exclusions, uncertainty, conflicts, subgroup coverage, missed diagnoses, actual pathway outcomes and applicability."
+    },
+    {
+      "claim": "C396",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E720"
+      ],
+      "theme_ids": [
+        "T47"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, lesion and patient denominators, reference ascertainment, clustering, exclusions, uncertainty, conflicts, subgroup coverage, missed diagnoses, actual pathway outcomes and applicability."
+    },
+    {
+      "claim": "C397",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E195"
+      ],
+      "theme_ids": [
+        "T47"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, lesion and patient denominators, reference ascertainment, clustering, exclusions, uncertainty, conflicts, subgroup coverage, missed diagnoses, actual pathway outcomes and applicability."
+    },
+    {
+      "claim": "C398",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E721"
+      ],
+      "theme_ids": [
+        "T47"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, lesion and patient denominators, reference ascertainment, clustering, exclusions, uncertainty, conflicts, subgroup coverage, missed diagnoses, actual pathway outcomes and applicability."
     }
   ]
 }

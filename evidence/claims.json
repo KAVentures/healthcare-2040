@@ -6327,6 +6327,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Non-AI comparator; null superiority does not establish equivalence or individual treatment guidance; funding/disclosures and erratum require appraisal."
+    },
+    {
+      "id": "C394",
+      "type": "observation",
+      "text": "AI-SCSS included 1,024 selected referred lesions (298 malignant, 271 premalignant, 455 benign); retrospectively blinded DermDx classified 558/569 malignant or premalignant lesions high risk (98.1%, 95% CI 96.5–99.0) and 262/455 benign lesions low risk (57.6%, 53.0–62.0).",
+      "sources": [
+        "E719"
+      ],
+      "locator": "PubMed Methods and Results",
+      "setting": "Single UK secondary-care pathway, prospectively referred lesions and retrospective AI assessment",
+      "comparator": "Algorithm compared with final clinical or histological diagnosis",
+      "outcome": "Lesion-level sensitivity and specificity for combined target",
+      "design": "Blinded observational study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Excludes selected sites and inadequate images; not randomized intervention or patient outcome; manufacturer disclosures and full text appraisal pending."
+    },
+    {
+      "id": "C395",
+      "type": "observation",
+      "text": "DermDx classified 273/1,024 lesions low risk; these comprised 262 benign and 11 malignant or premalignant lesions. The report states two of 298 skin cancers were missed by AI versus five by dermatologists (P=0.25), and a hypothetical 26.7% face-to-face consultation reduction.",
+      "sources": [
+        "E719"
+      ],
+      "locator": "PubMed Results and arithmetic from reported counts",
+      "setting": "Same selected referral cohort",
+      "comparator": "Retrospective alternative triage versus existing clinical assessment",
+      "outcome": "Low-risk classification and missed cancers",
+      "design": "Observational counterfactual classification",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No actual consultation saving; low-risk is not safe discharge. Null difference is not equivalence; lesion versus patient denominators distinct."
+    },
+    {
+      "id": "C396",
+      "type": "observation",
+      "text": "In a prospective study at 36 Swedish primary-care centres, 253 selected lesions in 228 patients included 21 melanomas; reported AUROC was 0.960 (95% CI 0.928–0.980), with reported maximum sensitivity 95.2% and specificity 84.5%.",
+      "sources": [
+        "E720"
+      ],
+      "locator": "PubMed Methods and Results",
+      "setting": "Swedish primary care, lesions of melanoma concern",
+      "comparator": "Smartphone dermoscopic advisory output compared with final diagnosis",
+      "outcome": "Lesion-level melanoma diagnostic accuracy",
+      "design": "Prospective multicentre diagnostic study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "All lesions underwent conventional investigations regardless of app; small melanoma sample, no evidence of safe omission or improved patient outcomes; tool cofounder disclosure."
+    },
+    {
+      "id": "C397",
+      "type": "observation",
+      "text": "A 2026 review of 11 prospective dermoscopy studies with more than 2,500 patients reports pooled sensitivity/specificity 80.9%/75.6% for AI alone and 78.6%/75.2% for dermatologists; confidence intervals were wide and only one included study reported assisted dermatologist performance.",
+      "sources": [
+        "E195"
+      ],
+      "locator": "PMC Abstract and Methods",
+      "setting": "Selected prospective dermoscopy studies of adults with suspected melanoma",
+      "comparator": "AI and dermatologist diagnostic performance",
+      "outcome": "Pooled diagnostic accuracy",
+      "design": "Systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous and often high-risk selection/index test designs; not proof of equivalence, autonomous care, patient outcomes or independent replication of constituent trials."
+    },
+    {
+      "id": "C398",
+      "type": "observation",
+      "text": "NICE HTG746 permits DERM in the specified NHS adult urgent suspected skin cancer teledermatology pathway during a three-year evidence-generation period subject to conditions, including professional review for people with black or brown skin and performance monitoring.",
+      "sources": [
+        "E721"
+      ],
+      "locator": "Indexed official recommendations and evidence generation implementation section",
+      "setting": "NHS teledermatology in specified guidance scope",
+      "comparator": "Conditional use with evidence generation",
+      "outcome": "Policy conditions and monitoring requirements",
+      "design": "Official technology guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Specific product and jurisdiction; not DermDx or universal authority; full guidance applicability and local governance require review."
     }
   ]
 }

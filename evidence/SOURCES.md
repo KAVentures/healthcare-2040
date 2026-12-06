@@ -953,7 +953,9 @@ Prospective Clinical Implementation of Paige Prostate Detect Artificial Intellig
 Indexed primary record; immunohistochemistry use and diagnostic safety assessment. Full appraisal pending.
 
 ## E195
-Prospective Evidence on Artificial Intelligence-Assisted Melanoma Diagnostics: A Systematic Review and Meta-Analysis (2026). https://pubmed.ncbi.nlm.nih.gov/41879756/
+Laiouar-Pedari S, Kühn A, et al. Prospective Evidence on Artificial Intelligence–Assisted Melanoma Diagnostics: A Systematic Review and Meta-Analysis. JAMA Dermatol. 2026;162(5):478–487. https://pubmed.ncbi.nlm.nih.gov/41879756/ ; https://doi.org/10.1001/jamadermatol.2026.0217 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13019344/
+
+Direct PMC metadata, Abstract and Methods/Results inspected 2026-12-06. Eleven prospective studies, >2,500 patients; selected dermoscopic lesions, heterogeneous designs, many high risk of bias in patient selection/index test. Only one study reported AI-assisted dermatologist performance. Pooled point estimates not proof of equivalence or clinical outcomes. Includes related primary studies; do not sum overlapping evidence. Independent appraisal pending.
 
 Indexed primary abstract; prospective diagnostic studies, not melanoma morbidity or mortality outcomes.
 
@@ -3687,3 +3689,18 @@ Direct PMC HTML metadata, Abstract, Results sections 3.2–3.3, Table 2 and Disc
 Hsieh PH, Lin C, Lin CS, et al. Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial. npj Digit Med. 2025;8:348. https://doi.org/10.1038/s41746-025-01735-7 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12152136/
 
 Direct PMC metadata, Table 1, cost analysis, sensitivity analyses and limitations opened 2026-12-06. Economic analysis of SAME trial as E187 (NCT05118035). 90-day payer perspective, excludes development/training/maintenance/admin, patient/family and future healthcare costs; incremental cost per death averted not a measured QALY estimate. Wide uncertainty; independent appraisal pending.
+
+## E719
+Anderson ADG, Morgan H, Kasaravalli N, et al. Performance of the ‘DermDx’ algorithm in triaging suspected skin cancers: results of the AI-SCSS study. Skin Health Dis. 2026;6(6):963–971. https://doi.org/10.1093/skinhd/vzag122 ; https://pubmed.ncbi.nlm.nih.gov/43095093/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13796745/
+
+Direct PubMed metadata, abstract and disclosures opened 2026-12-06; PMC article identity opened, subsequent full-text passage blocked. December 2026 issue, first published August 27, 2026. Single-centre observational study using retrospectively blinded AI assessment of referred lesion images; excluded inadequate image quality and selected anatomical sites. Model-derived consultation reduction hypothetical, not observed service outcome. Manufacturer cofounder disclosures; independent full-text appraisal pending.
+
+## E720
+Papachristou P, Söderholm M, Pallon J, et al. Evaluation of an artificial intelligence-based decision support for the detection of cutaneous melanoma in primary care: a prospective real-life clinical trial. Br J Dermatol. 2024;191(1):125–133. https://doi.org/10.1093/bjd/ljae021 ; https://pubmed.ncbi.nlm.nih.gov/38234043/
+
+Direct PubMed metadata, Methods and Results abstract, author disclosures opened 2026-12-06. Prospective 36 Swedish primary-care centres; all lesions proceeded through conventional diagnostic pathway regardless of app outcome. Small melanoma denominator, reported maximum sensitivity and specificity, not validated universal threshold or effect on patient outcomes. One author is cofounder of evaluated tool. Independent appraisal pending.
+
+## E721
+National Institute for Health and Care Excellence. Artificial intelligence (AI) technologies for assessing and triaging skin lesions referred to the urgent suspected skin cancer pathway: early value assessment. HTG746 (formerly HTE24), 2025, updated 2026. https://www.nice.org.uk/guidance/htg746
+
+Indexed official NICE recommendation and evidence-generation HTML sections checked 2026-12-06, direct recommendation opening blocked. Scope: DERM specifically in NHS teledermatology during conditional evidence generation; not DermDx, universal AI authorization or general clinical rule. Evidence-generation plan updated March 2026; local applicability and full text review required.

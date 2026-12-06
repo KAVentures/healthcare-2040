@@ -1225,6 +1225,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C398",
+      "priority": "first-pass",
+      "proposition": "NICE HTG746 permits DERM in the specified NHS adult urgent suspected skin cancer teledermatology pathway during a three-year evidence-generation period subject to conditions, including professional review for people with black or brown skin and performance monitoring.",
+      "design": "Official technology guidance",
+      "setting": "NHS teledermatology in specified guidance scope",
+      "comparator": "Conditional use with evidence generation",
+      "outcome": "Policy conditions and monitoring requirements",
+      "existing_locator": "Indexed official recommendations and evidence generation implementation section",
+      "existing_limitations": "Specific product and jurisdiction; not DermDx or universal authority; full guidance applicability and local governance require review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E721",
+          "locator": "https://www.nice.org.uk/guidance/htg746",
+          "preferred_source_id": "E721"
+        }
+      ],
+      "themes": [
+        "T47"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
