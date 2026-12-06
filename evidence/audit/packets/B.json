@@ -4409,6 +4409,131 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C433",
+      "priority": "first-pass",
+      "proposition": "In a hospital-cluster randomized open-label APD study (21 hospitals; 403 adults assigned to remote monitoring and 398 to conventional APD; median follow-up 9.5 months), the authors reported no difference in time to first event of Composite Index 1 (all-cause mortality, adverse event or all-cause hospitalization).",
+      "design": "Cluster randomized trial",
+      "setting": "Adult patients initiating APD at 21 Mexican hospitals",
+      "comparator": "Remote-monitored versus conventional APD",
+      "outcome": "Time to first event, all-cause primary composite",
+      "existing_locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "existing_limitations": "Primary composite result does not establish equivalence; no isolated AI effect; full cluster analysis, attrition and protocol appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E749",
+          "locator": "https://doi.org/10.1093/ndt/gfae188",
+          "preferred_source_id": "E749"
+        }
+      ],
+      "themes": [
+        "T54"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C434",
+      "priority": "first-pass",
+      "proposition": "In the same trial, the authors reported earlier occurrence of the second primary composite in the conventional APD group (reported restricted mean survival time difference −0.86 months, P=.02), comprising cardiovascular death and selected cardiovascular, fluid-overload or dialysis-efficiency events.",
+      "design": "Cluster randomized trial",
+      "setting": "Same 801-participant hospital-cluster APD trial",
+      "comparator": "Conventional versus remote-monitored APD",
+      "outcome": "Time to first event of second primary composite",
+      "existing_locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "existing_limitations": "Different composite from C433; effect direction as reported in the abstract. Review exact RMST horizon, model assumptions, cluster adjustment, component contribution and multiplicity before appraisal. Not overall survival effect or independent replication.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E749",
+          "locator": "https://doi.org/10.1093/ndt/gfae188",
+          "preferred_source_id": "E749"
+        }
+      ],
+      "themes": [
+        "T54"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C435",
+      "priority": "first-pass",
+      "proposition": "In the same trial, the all-cause death component had 55 events in conventional APD versus 33 in remote-monitored APD; abstract-reported subdistribution HR 1.69 (95% CI 1.39–2.05) for conventional versus remote-monitored care.",
+      "design": "Cluster randomized trial",
+      "setting": "Same 801-participant hospital-cluster APD trial",
+      "comparator": "Conventional versus remote-monitored APD",
+      "outcome": "All-cause mortality, component outcome",
+      "existing_locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "existing_limitations": "Secondary component, not primary all-cause composite result. Cluster-level precision, competing events, follow-up, unequal dropout, disclosed supplier relationships and protocol require appraisal. No generative AI efficacy or modality recommendation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E749",
+          "locator": "https://doi.org/10.1093/ndt/gfae188",
+          "preferred_source_id": "E749"
+        }
+      ],
+      "themes": [
+        "T54"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C436",
+      "priority": "first-pass",
+      "proposition": "A 2026 systematic review of digital interventions in peritoneal dialysis included 18 studies (9 randomized and 9 nonrandomized; 16,929 participants). Four nonrandomized studies gave an all-cause hospitalization incidence rate ratio of 0.73 (95% CI 0.58–0.92); authors described discordant randomized evidence as very uncertain and overall certainty as low.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Peritoneal dialysis digital-health comparative literature through June 21, 2026",
+      "comparator": "Digital health versus usual care or study-specific comparator",
+      "outcome": "All-cause hospitalization",
+      "existing_locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "existing_limitations": "Nonrandomized pooled association is not a causal trial estimate; randomized sensitivity incorporates E749, not independent replication. Rates and time-to-first admission differ; review authors' certainty, not an independent project appraisal. No isolated AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E750",
+          "locator": "https://doi.org/10.1080/0886022X.2026.2763887",
+          "preferred_source_id": "E750"
+        }
+      ],
+      "themes": [
+        "T54"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C437",
+      "priority": "first-pass",
+      "proposition": "The same review reported randomized technique-failure OR 1.07 (modified 95% CI 0.37–3.08) and nonrandomized transfer OR 0.69 (95% CI 0.52–0.92), noting dominance of one user-versus-non-user cohort and low certainty.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Peritoneal dialysis digital-health comparative literature",
+      "comparator": "Digital health versus comparison care",
+      "outcome": "Technique failure or transfer to hemodialysis",
+      "existing_locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "existing_limitations": "Different study-design strata; broad randomized interval is not equivalence. Cohort dominance and selection may affect the observational estimate; no direct AI or modality-choice conclusion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E750",
+          "locator": "https://doi.org/10.1080/0886022X.2026.2763887",
+          "preferred_source_id": "E750"
+        }
+      ],
+      "themes": [
+        "T54"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

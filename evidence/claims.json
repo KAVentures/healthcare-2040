@@ -6953,6 +6953,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Small, selected, short-duration sample; postrandomization exclusions; no evidence of equivalence or validation for clinical treatment or crisis care."
+    },
+    {
+      "id": "C433",
+      "type": "observation",
+      "text": "In a hospital-cluster randomized open-label APD study (21 hospitals; 403 adults assigned to remote monitoring and 398 to conventional APD; median follow-up 9.5 months), the authors reported no difference in time to first event of Composite Index 1 (all-cause mortality, adverse event or all-cause hospitalization).",
+      "sources": [
+        "E749"
+      ],
+      "locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "setting": "Adult patients initiating APD at 21 Mexican hospitals",
+      "comparator": "Remote-monitored versus conventional APD",
+      "outcome": "Time to first event, all-cause primary composite",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary composite result does not establish equivalence; no isolated AI effect; full cluster analysis, attrition and protocol appraisal pending."
+    },
+    {
+      "id": "C434",
+      "type": "observation",
+      "text": "In the same trial, the authors reported earlier occurrence of the second primary composite in the conventional APD group (reported restricted mean survival time difference −0.86 months, P=.02), comprising cardiovascular death and selected cardiovascular, fluid-overload or dialysis-efficiency events.",
+      "sources": [
+        "E749"
+      ],
+      "locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "setting": "Same 801-participant hospital-cluster APD trial",
+      "comparator": "Conventional versus remote-monitored APD",
+      "outcome": "Time to first event of second primary composite",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different composite from C433; effect direction as reported in the abstract. Review exact RMST horizon, model assumptions, cluster adjustment, component contribution and multiplicity before appraisal. Not overall survival effect or independent replication."
+    },
+    {
+      "id": "C435",
+      "type": "observation",
+      "text": "In the same trial, the all-cause death component had 55 events in conventional APD versus 33 in remote-monitored APD; abstract-reported subdistribution HR 1.69 (95% CI 1.39–2.05) for conventional versus remote-monitored care.",
+      "sources": [
+        "E749"
+      ],
+      "locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "setting": "Same 801-participant hospital-cluster APD trial",
+      "comparator": "Conventional versus remote-monitored APD",
+      "outcome": "All-cause mortality, component outcome",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Secondary component, not primary all-cause composite result. Cluster-level precision, competing events, follow-up, unequal dropout, disclosed supplier relationships and protocol require appraisal. No generative AI efficacy or modality recommendation."
+    },
+    {
+      "id": "C436",
+      "type": "observation",
+      "text": "A 2026 systematic review of digital interventions in peritoneal dialysis included 18 studies (9 randomized and 9 nonrandomized; 16,929 participants). Four nonrandomized studies gave an all-cause hospitalization incidence rate ratio of 0.73 (95% CI 0.58–0.92); authors described discordant randomized evidence as very uncertain and overall certainty as low.",
+      "sources": [
+        "E750"
+      ],
+      "locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "setting": "Peritoneal dialysis digital-health comparative literature through June 21, 2026",
+      "comparator": "Digital health versus usual care or study-specific comparator",
+      "outcome": "All-cause hospitalization",
+      "design": "Systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Nonrandomized pooled association is not a causal trial estimate; randomized sensitivity incorporates E749, not independent replication. Rates and time-to-first admission differ; review authors' certainty, not an independent project appraisal. No isolated AI effect."
+    },
+    {
+      "id": "C437",
+      "type": "observation",
+      "text": "The same review reported randomized technique-failure OR 1.07 (modified 95% CI 0.37–3.08) and nonrandomized transfer OR 0.69 (95% CI 0.52–0.92), noting dominance of one user-versus-non-user cohort and low certainty.",
+      "sources": [
+        "E750"
+      ],
+      "locator": "Direct primary PubMed abstract Results and figure descriptions",
+      "setting": "Peritoneal dialysis digital-health comparative literature",
+      "comparator": "Digital health versus comparison care",
+      "outcome": "Technique failure or transfer to hemodialysis",
+      "design": "Systematic review and meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different study-design strata; broad randomized interval is not equivalence. Cohort dominance and selection may affect the observational estimate; no direct AI or modality-choice conclusion."
     }
   ]
 }

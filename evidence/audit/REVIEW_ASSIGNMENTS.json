@@ -6273,6 +6273,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check allocation, active comparator exposure, outcome multiplicity, missingness and imputation, clinical relevance, adverse-event ascertainment, conflicts, excluded populations and implementation safety."
+    },
+    {
+      "claim": "C433",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E749"
+      ],
+      "theme_ids": [
+        "T54"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Nephrology and cluster-trial methods review: prespecification, cluster-adjusted inference, competing events, RMST horizon, attrition, component and multiplicity interpretation, conflicts and transferability."
+    },
+    {
+      "claim": "C434",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E749"
+      ],
+      "theme_ids": [
+        "T54"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Nephrology and cluster-trial methods review: prespecification, cluster-adjusted inference, competing events, RMST horizon, attrition, component and multiplicity interpretation, conflicts and transferability."
+    },
+    {
+      "claim": "C435",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E749"
+      ],
+      "theme_ids": [
+        "T54"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Nephrology and cluster-trial methods review: prespecification, cluster-adjusted inference, competing events, RMST horizon, attrition, component and multiplicity interpretation, conflicts and transferability."
+    },
+    {
+      "claim": "C436",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E750"
+      ],
+      "theme_ids": [
+        "T54"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Nephrology and systematic-review methods: search completeness, risk of bias, overlapping E749 cohort, rate versus time-to-first-event sensitivity, cohort dominance, certainty and transportability."
+    },
+    {
+      "claim": "C437",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E750"
+      ],
+      "theme_ids": [
+        "T54"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Nephrology and systematic-review methods: search completeness, risk of bias, overlapping E749 cohort, rate versus time-to-first-event sensitivity, cohort dominance, certainty and transportability."
     }
   ]
 }
