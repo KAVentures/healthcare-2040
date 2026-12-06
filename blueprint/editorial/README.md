@@ -59,3 +59,15 @@ The three manuscripts now link their ten core chapters separately from the exten
 ## Pinned cross-edition reading and review map
 
 The [reading and review map](READING_AND_REVIEW_MAP.md) expands chapter ranges and resolves legacy chapter references to actual manuscript headings, with a pinned lexical footnote audit. It makes the growing research library navigable without implying that review is complete.
+
+## Reproducible review-map checks
+
+Run from the repository root with Node.js:
+
+```sh
+node blueprint/editorial/review-map-cli.mjs check
+node blueprint/editorial/review-map-cli.mjs verify
+node blueprint/editorial/review-map-cli.mjs rows
+```
+
+The read-only checker validates the actual theme references, canonical manuscript footnote links and current generated map rows and counts. The `rows` mode prints regenerated rows and statistics for an editorial update; it does not overwrite the historical revision or narrative. The pure model passed 48 assertions on pinned revision `ae10f292ad0c849eea9da18ef6db077c3735d0c4`, including negative cases. Native checkout CLI execution and rendered GitHub anchor testing remain outstanding. This is a restricted Markdown structural audit, not a scientific citation-support or publication-readiness assessment.
