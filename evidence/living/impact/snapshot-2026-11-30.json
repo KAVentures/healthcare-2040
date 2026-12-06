@@ -1,15 +1,15 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 1065,
-    "edges": 859,
-    "sources": 680,
-    "distinct_registered_primary_locators": 671,
+    "nodes": 1089,
+    "edges": 885,
+    "sources": 689,
+    "distinct_registered_primary_locators": 680,
     "declared_source_alias_groups": 11,
     "declared_alias_source_records": 11,
-    "claims": 336,
+    "claims": 349,
     "recommendations": 12,
-    "themes": 37,
+    "themes": 39,
     "sources_without_registered_dependents": 353,
     "claims_without_registered_downstream": 0
   },
@@ -1693,10 +1693,14 @@
     },
     {
       "source": "E203",
-      "claims": 0,
+      "claims": 2,
       "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
+      "themes": 1,
+      "affected_ids": [
+        "C347",
+        "C348",
+        "T39"
+      ]
     },
     {
       "source": "E204",
@@ -5918,6 +5922,96 @@
       "affected_ids": [
         "C336",
         "T37"
+      ]
+    },
+    {
+      "source": "E681",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C337",
+        "T38"
+      ]
+    },
+    {
+      "source": "E682",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C338",
+        "T38"
+      ]
+    },
+    {
+      "source": "E683",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C339",
+        "T38"
+      ]
+    },
+    {
+      "source": "E684",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C340",
+        "T38"
+      ]
+    },
+    {
+      "source": "E685",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C341",
+        "T38"
+      ]
+    },
+    {
+      "source": "E686",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C342",
+        "C343",
+        "T38"
+      ]
+    },
+    {
+      "source": "E687",
+      "claims": 0,
+      "recommendations": 0,
+      "themes": 0,
+      "affected_ids": []
+    },
+    {
+      "source": "E688",
+      "claims": 3,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C344",
+        "C345",
+        "C346",
+        "T39"
+      ]
+    },
+    {
+      "source": "E689",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C349",
+        "T39"
       ]
     }
   ],

@@ -991,7 +991,9 @@ AI-driven cognitive telerehabilitation for stroke: a randomized controlled trial
 Indexed primary abstract, 63 participants, noninferiority design. Full margin, adherence and outcome extraction pending.
 
 ## E203
-Impact of AI assistance on pharmacist and pharmacy trainee accuracy and automation bias during medication order verification: A randomized simulation trial (2026). https://doi.org/10.1093/ajhp/zxag259
+Impact of AI assistance on pharmacist and pharmacy trainee accuracy and automation bias during medication order verification: A randomized simulation trial. Am J Health Syst Pharm. Published online 25 September 2026. https://doi.org/10.1093/ajhp/zxag259 ; https://pubmed.ncbi.nlm.nih.gov/42788619/
+
+Indexed primary PubMed and publisher abstracts rechecked 2026-12-06; direct PubMed opening blocked. Scenario-level randomized assistance, 77 participants including trainees; ten scenarios per participant. Conditional performance depends on model correctness and is not a clinical incidence estimate. Full-text and independent appraisal pending.
 
 Indexed primary record; simulation, not observed medication harm or evidence for autonomous verification.
 
@@ -3522,3 +3524,13 @@ Primary PMC HTML Abstract, Methods, Results and Table opened 2026-12-06. Prespec
 Laurant M, van der Biezen M, Wijers N, Watananirun K, Kontopantelis E, van Vught AJAH. Nurses as substitutes for doctors in primary care. Cochrane Database Syst Rev. 2018;(7):CD001271. https://doi.org/10.1002/14651858.CD001271.pub3 ; https://pubmed.ncbi.nlm.nih.gov/30011347/
 
 Official Cochrane review summary and full abstract (selection, main results, conclusions) opened 2026-12-06. Eighteen randomized trials, predominantly high-income settings, search through March 2017; varied nursing preparation and physician support. Low/moderate-certainty clinical findings for studied settings, longer consultations and more attended return visits, very-low-certainty cost findings. Conventional workforce comparator, not AI efficacy, a universal professional-scope authorization or a staffing ratio. Full-text critical appraisal pending.
+
+## E688
+Liu Z, Ding Y, Chen J, Yan Z, Cheng X, Zhou W, Fu P, Wang Z. Locally Deployed Large Language Models for AI-Assisted Outpatient Prescription Review: Crossover Study. JMIR Med Inform. 2026;14:e97520. https://doi.org/10.2196/97520 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13620432/
+
+Direct PMC HTML bibliographic record, Methods, Results, Tables 2–3 and Discussion/Limitations checked 2026-12-06. Retrospective noninterventional single-hospital crossover, two junior pharmacists, different pharmacist within each prescription pair; 213 prescriptions, no patients affected. All test drugs covered by knowledge base; no confirmed interactions or incompatibilities. Measured review time excludes offline inference. Full supplementary and independent methods appraisal pending.
+
+## E689
+Avery AJ, Rodgers S, Cantrill JA, et al. A pharmacist-led information technology intervention for medication errors (PINCER): a multicentre, cluster randomised, controlled trial and cost-effectiveness analysis. Lancet. 2012;379(9823):1310–1319. https://doi.org/10.1016/S0140-6736(11)61817-5 ; https://pubmed.ncbi.nlm.nih.gov/22357106/
+
+Direct PubMed metadata and corrected abstract opened 2026-12-06. Pragmatic practice-cluster randomized bundled pharmacist/IT intervention versus simple computerized feedback; 72 practices. Prescribing and monitoring process endpoints; no direct AI or patient-harm effect inference. Erratum listed; full report, correction and economic methods appraisal pending.

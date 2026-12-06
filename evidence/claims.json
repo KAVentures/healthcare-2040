@@ -5526,6 +5526,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Decedent subset, not all participants; no proof that every avoided therapy was inappropriate or that care matched preferences. No treatment denial rule. Independent appraisal pending."
+    },
+    {
+      "id": "C344",
+      "type": "observation",
+      "text": "In a retrospective two-period crossover of 213 outpatient prescriptions, collaborative review classified 207/213 correctly versus 176/213 unaided; sensitivity was 61/62 versus 34/62. The paired accuracy discordances were 33 favoring collaboration and 2 favoring unaided review.",
+      "sources": [
+        "E688"
+      ],
+      "locator": "Methods; Table 2 and Results",
+      "setting": "Single Chinese tertiary hospital, two junior pharmacists",
+      "comparator": "Unaided versus locally hosted knowledge-augmented AI-assisted review",
+      "outcome": "Prescription-level accuracy and sensitivity",
+      "design": "Retrospective crossover",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different pharmacist for the two conditions within each prescription; no effect on care; high error prevalence (62/213), narrow validated error types; no universal deployment or outcome inference."
+    },
+    {
+      "id": "C345",
+      "type": "observation",
+      "text": "Knowledge augmentation lowered adjudicated per-prescription hallucinations from 42/213 to 10/213 on the same set; 33 occurred in plain mode alone, 1 in augmented alone, and 9 in both.",
+      "sources": [
+        "E688"
+      ],
+      "locator": "Methods, Results: comparison of AI review modes",
+      "setting": "Same 213-prescription sample",
+      "comparator": "Unaugmented versus exact-match package-insert augmented local model",
+      "outcome": "Prescriptions with adjudicated explicit hallucinations",
+      "design": "Paired retrospective technical evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Only explicit problem statements adjudicated, severity not graded; unvalidated interactions and incompatibilities; not a patient harm or general hallucination rate."
+    },
+    {
+      "id": "C346",
+      "type": "observation",
+      "text": "Mean pharmacist review time fell from 2.33 to 1.12 minutes per prescription; inference was performed beforehand and excluded from measured time, with reported inference taking 15–30 seconds per prescription.",
+      "sources": [
+        "E688"
+      ],
+      "locator": "Methods, Review Efficiency and Limitations",
+      "setting": "Same retrospective single-center sample",
+      "comparator": "Unaided versus assisted review with offline precomputation",
+      "outcome": "Opening-to-submission review time",
+      "design": "Retrospective crossover",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not total service turnaround, staff reduction, or cost-effectiveness; recurring maintenance and knowledge-base costs not quantified."
+    },
+    {
+      "id": "C347",
+      "type": "observation",
+      "text": "A randomized medication-verification simulation involving 77 pharmacists and trainees reported adjusted OR 1.58 (95% CI 1.16–2.15) for correct responses with GPT-4o assistance versus no assistance.",
+      "sources": [
+        "E203"
+      ],
+      "locator": "Indexed primary abstract Methods and Results",
+      "setting": "77 mixed-experience participants, 10 scenarios each",
+      "comparator": "Scenario-level unassisted versus assisted review",
+      "outcome": "Correct scenario response",
+      "design": "Randomized simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical orders, patient outcomes, or general effect across pharmacy roles; full statistical model and clustering appraisal pending."
+    },
+    {
+      "id": "C348",
+      "type": "observation",
+      "text": "In the same simulation, accuracy with correct versus incorrect AI recommendations was 80.2% versus 26.1%; participants accepted 73.9% of incorrect recommendations.",
+      "sources": [
+        "E203"
+      ],
+      "locator": "Indexed primary abstract Results",
+      "setting": "Same simulated scenario cohort",
+      "comparator": "Conditional on model recommendation correctness",
+      "outcome": "Accuracy and concordance",
+      "design": "Conditional analysis of randomized simulation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Model correctness is not randomized; conditional percentages not independent causal estimates; wrong recommendations in simulations not actual medication harm."
+    },
+    {
+      "id": "C349",
+      "type": "observation",
+      "text": "PINCER randomized 72 UK practices to a pharmacist-led IT and educational support intervention or computerized feedback alone. At six months, adjusted odds ratios for three prespecified hazardous prescribing/monitoring indicators were 0.58 (95% CI 0.38–0.89), 0.73 (0.58–0.91) and 0.51 (0.34–0.78).",
+      "sources": [
+        "E689"
+      ],
+      "locator": "Corrected PubMed abstract Methods and Findings",
+      "setting": "72 UK practices; combined list size 480,942",
+      "comparator": "Computerized simple feedback",
+      "outcome": "Three distinct process indicators",
+      "design": "Practice-cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending."
     }
   ]
 }
