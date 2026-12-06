@@ -1,12 +1,12 @@
 # Cross-edition reading and review map
 
-Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. Structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
+Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. Pinned structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 50 registered themes to actual headings in all three working manuscripts, based on [8ba2d7585909](https://github.com/KAVentures/healthcare-2040/tree/8ba2d758590989b5812d24017ed1e2058f181ac0) with the older-adult diabetes evidence correction applied in this increment. Links point to the working manuscripts. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 53 registered themes to actual headings in all three manuscripts at commit [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
-A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md).
+A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
 | Theme | Registered claims | Policymakers | Healthcare professionals | Public |
 |---|---:|---|---|---|
@@ -60,16 +60,19 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T48: Diabetes technology, bounded automated treatment and device continuity | 8 | [Bounded automation in diabetes: fund outcomes and continuity](../policymakers/BOOK.md#bounded-automation-in-diabetes-fund-outcomes-and-continuity) | [Evaluate automated diabetes treatment as a complete device and care system](../healthcare-professionals/BOOK.md#evaluate-automated-diabetes-treatment-as-a-complete-device-and-care-system) | [Diabetes technology should reduce burden without taking away support](../public/BOOK.md#diabetes-technology-should-reduce-burden-without-taking-away-support) |
 | T49: Perioperative prediction, active comparators and clinical outcomes | 5 | [Perioperative modernization: compare prediction against the best simpler service](../policymakers/BOOK.md#perioperative-modernization-compare-prediction-against-the-best-simpler-service) | [Intraoperative intelligence must improve care, not just prediction](../healthcare-professionals/BOOK.md#intraoperative-intelligence-must-improve-care-not-just-prediction) | [Safer surgery depends on the whole team and service](../public/BOOK.md#safer-surgery-depends-on-the-whole-team-and-service) |
 | T50: Antimicrobial stewardship, clinical appropriateness and resistance-aware care | 7 | [Antimicrobial stewardship: improve appropriateness without rationing care](../policymakers/BOOK.md#antimicrobial-stewardship-improve-appropriateness-without-rationing-care) | [Make stewardship a closed clinical and microbiology loop](../healthcare-professionals/BOOK.md#make-stewardship-a-closed-clinical-and-microbiology-loop) | [Use antibiotics appropriately while preserving access to needed treatment](../public/BOOK.md#use-antibiotics-appropriately-while-preserving-access-to-needed-treatment) |
+| T51: Stroke networks, time-sensitive coordination and functional outcomes | 5 | [Build stroke networks around time-sensitive care and functional outcomes](../policymakers/BOOK.md#build-stroke-networks-around-time-sensitive-care-and-functional-outcomes) | [Separate stroke detection, coordination and meaningful outcomes](../healthcare-professionals/BOOK.md#separate-stroke-detection-coordination-and-meaningful-outcomes) | [Faster stroke care must also improve people's lives](../public/BOOK.md#faster-stroke-care-must-also-improve-peoples-lives) |
+| T52: Eye screening, conditional referral, equitable attendance and visual outcomes | 4 | [Fund eye screening through confirmed care, not just detection](../policymakers/BOOK.md#fund-eye-screening-through-confirmed-care-not-just-detection) | [Separate eye image assessment, referral and actual treatment](../healthcare-professionals/BOOK.md#separate-eye-image-assessment-referral-and-actual-treatment) | [An eye screening result is only the beginning of care](../public/BOOK.md#an-eye-screening-result-is-only-the-beginning-of-care) |
+| T53: Digital mental health, active comparators, help-seeking and protected choice | 5 | [Commission digital mental health by outcomes, not engagement](../policymakers/BOOK.md#commission-digital-mental-health-by-outcomes-not-engagement) | [Evaluate AI mental health support against real active alternatives](../healthcare-professionals/BOOK.md#evaluate-ai-mental-health-support-against-real-active-alternatives) | [Mental health support should increase choice, not create dependence](../public/BOOK.md#mental-health-support-should-increase-choice-not-create-dependence) |
 
 ## Structural validation
 
-All 150 theme-to-edition entries resolved to 172 exact heading references. All 418 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At the pinned revision all 159 theme-to-edition entries resolved to 181 exact heading references, including expanded numeric ranges. All 432 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 37595 | 348 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 27261 | 218 | 0 | 0 | 0 | 0 | 0 |
-| public | 24633 | 185 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 38767 | 358 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 28411 | 228 | 0 | 0 | 0 | 0 | 0 |
+| public | 25790 | 195 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

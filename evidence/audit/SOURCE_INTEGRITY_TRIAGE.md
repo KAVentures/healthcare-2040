@@ -69,3 +69,13 @@ Classify final disposition as: confirmed correction incorporated; no material ch
 | SI-019 | [E736](../SOURCES.md#e736) | INSPIRE 4 abstract Results classify days-to-ICU-transfer noninferiority as indeterminate, despite more reassuring summary wording. C415/C416, T50; all editions. | Verify estimand, event population and margin; do not generalize to overall safety. |
 
 These editorial reconciliations and restrictions do not constitute independent review closure.
+
+## Additional source-integrity checks — stroke, eye care and mental health
+
+Pinned at [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3). These are specific source restrictions and review tasks, not new independent appraisals or allegations of misconduct.
+
+| ID | Source family | Finding | Use restriction | Direct review route | Next task |
+|---|---|---|---|---|---|
+| SI-020 | [E741](../SOURCES.md#e741), [E742](../SOURCES.md#e742) | BEST-MSU correction updates the reported utility-weighted 90-day functional outcomes; stale original abstract estimates still appear in some reproductions. | Use corrected values 0.73 vs 0.67 and adjusted OR 2.12 (1.54–2.93) without inverse probability weighting; do not count correction as independent efficacy evidence. Final report was observational alternating-week, not truly randomized. | C423; T51; policymakers, healthcare-professionals, public | Obtain full corrected version and audit prespecified versus adjusted analyses. |
+| SI-021 | [E745](../SOURCES.md#e745) | Hong Kong AI-OCT trial prints 100% sample sensitivity with a 100–100% confidence interval. Primary outcome is false-positive referral proportion among referred participants, not 1-specificity. | Do not infer perfect population safety or actual avoided specialist visits; all trial participants received specialist examination. | C426, C427; T52; policymakers, healthcare-professionals, public | Retrieve full primary article and supplementary interval method and reference ascertainment. |
+| SI-022 | [E746](../SOURCES.md#e746) | Multiple primary self-reported psychiatric symptom domains, material follow-up attrition, and a secondary reduction in intention to seek therapy. | Depression contrast with group therapy does not survive multiplicity adjustment; intention is not actual service use or met need. No generalization to excluded acute-risk or severe psychiatric populations. | C428, C429, C430; T53; policymakers, healthcare-professionals, public | Independently review protocol, imputation, multiplicity, adverse event ascertainment, conflicts and actual service outcomes. |
