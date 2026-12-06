@@ -108,3 +108,7 @@ Added E673, E674, E675, E676, E677 and C324, C325, C326, C327, C328, C329, C330,
 ## 6 December 2026: encounter, nursing and cross-edition review checkpoint
 
 The encounter redesign and nursing handover increments added source-checked communication, documentation, staffing and capacity evidence and prospective service designs. The [cross-edition reading and review map](READING_AND_REVIEW_MAP.md) resolves all 37 themes to 133 exact heading references at a pinned commit, with 336 claims represented and 569 manuscript footnote definitions checked for structural integrity. The map provides a reviewer route, not a substitute for independent scientific appraisal, full prose-level citation support or actual reader testing.
+
+## 6 December 2026: serious-illness communication and protected choice
+
+Added E681, E682, E683, E684, E685, E686 and C337, C338, C339, C340, C341, C342, C343. The three manuscripts now have dedicated sections, with positive, null and limited-certainty evidence and a practical implementation companion. No independent review, individualized prognosis or authorization to limit treatment is claimed. 343 claims across 38 themes have proposed review coverage. Source access limits and related reports are recorded. Publication and clinical approval gates remain unchanged.

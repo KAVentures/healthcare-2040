@@ -4926,6 +4926,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check design, denominator, timing, confounding, outcome definitions, source-to-output fidelity, economic assumptions and transferability."
+    },
+    {
+      "claim": "C337",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E681"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C338",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E682"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C339",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E683"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C340",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E684"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C341",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E685"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C342",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E686"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
+    },
+    {
+      "claim": "C343",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E686"
+      ],
+      "theme_ids": [
+        "T38"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess primary endpoints, selection, missing outcomes, study-family overlap, certainty, communication quality, patient choice and clinical applicability."
     }
   ]
 }

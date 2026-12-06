@@ -154,3 +154,7 @@ T33 maps C312, C313, C314, C315, C316, C317 to new passages in all three primary
 ## 6 December 2026: care beyond hospital walls
 
 T35 routes C324, C325, C326, C327 and existing C084/C233 to remote-monitoring passages. T36 routes C328, C329, C330, C331 and C053 to hospital-at-home passages. The [companion review](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md) distinguishes individual trials and pooled reviews, conventional services from proposed AI extensions, and receiving capacity from nominal digital activity. The ledger contains 331 claims; assignments are editorial, not independent appraisal.
+
+## 6 December 2026: serious-illness and palliative care
+
+T38 routes C337, C338, C339, C340, C341, C342, C343 to dedicated passages in all three books. The [companion](../../research/evidence-reviews/2026-serious-illness-palliative-care.md) separates specialist care, hybrid telehealth, structured communication, ML-triggered reminders and treatment decisions. The two Manz reports are one trial family. Current ledger: 343 registered claims, all assigned for proposed review, not independently appraised.
