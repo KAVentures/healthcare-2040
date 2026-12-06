@@ -1,0 +1,300 @@
+{
+  "status": "synthetic institutional budget and donor-service resource accounting, not clinical or economic estimates",
+  "options": [
+    {
+      "id": "A",
+      "cash": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "staff": [
+        2,
+        1
+      ],
+      "gain": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "B",
+      "cash": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "staff": [
+        1,
+        2
+      ],
+      "gain": [
+        1,
+        4
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "id": "none",
+      "cash": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "staff": [
+        0,
+        0
+      ],
+      "loss": [
+        0,
+        0
+      ],
+      "donor": 0
+    },
+    {
+      "id": "efficiency",
+      "cash": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "staff": [
+        1,
+        1
+      ],
+      "loss": [
+        0,
+        0
+      ],
+      "donor": 0
+    },
+    {
+      "id": "reduction",
+      "cash": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "staff": [
+        2,
+        1
+      ],
+      "loss": [
+        2,
+        1
+      ],
+      "donor": 2
+    }
+  ],
+  "tally": {
+    "contexts": 1458,
+    "policyChecks": 52488,
+    "exactFeasible": 4917,
+    "pooledCashFalseFeasible": 2918,
+    "pooledAllFalseFeasible": 4434,
+    "contextsCashFalse": 1038,
+    "contextsAllFalse": 1228,
+    "frontierChecks": 4917,
+    "nontrivialTradeoffContexts": 184,
+    "pooledFrontierUnsupported": 1228,
+    "donorFloorRejects": 2916,
+    "referenceChecks": 17496
+  },
+  "examples": {
+    "cash": {
+      "d": {
+        "cash": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "staff": [
+          0,
+          0
+        ],
+        "donorSlack": 2
+      },
+      "policy": {
+        "mask": 1,
+        "release": "reduction",
+        "gain": [
+          2,
+          0
+        ],
+        "cash": [
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "staff": [
+          2,
+          1
+        ]
+      }
+    },
+    "all": {
+      "d": {
+        "cash": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "staff": [
+          0,
+          0
+        ],
+        "donorSlack": 2
+      },
+      "policy": {
+        "mask": 1,
+        "release": "reduction",
+        "gain": [
+          2,
+          0
+        ],
+        "cash": [
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "staff": [
+          2,
+          1
+        ]
+      }
+    },
+    "tradeoff": {
+      "d": {
+        "cash": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "staff": [
+          0,
+          2
+        ],
+        "donorSlack": 2
+      },
+      "frontier": [
+        {
+          "mask": 0,
+          "release": "none",
+          "gain": [
+            0,
+            0
+          ],
+          "cash": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "staff": [
+            0,
+            0
+          ]
+        },
+        {
+          "mask": 0,
+          "release": "efficiency",
+          "gain": [
+            0,
+            0
+          ],
+          "cash": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "staff": [
+            0,
+            0
+          ]
+        },
+        {
+          "mask": 2,
+          "release": "reduction",
+          "gain": [
+            -1,
+            3
+          ],
+          "cash": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "staff": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  }
+}

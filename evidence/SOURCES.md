@@ -3749,3 +3749,13 @@ Direct PubMed metadata and abstract opened 2026-12-06. Two-centre open-label sup
 Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial. Anesthesiology. December 1, 2026. https://doi.org/10.1097/ALN.0000000000006338 ; https://pubmed.ncbi.nlm.nih.gov/42617035/
 
 Indexed complete primary PubMed abstract and DOI-indexed publisher passages checked 2026-12-06; direct PubMed blocked. Single-centre blinded noninferiority design, 143 in final analysis. Margin on log-transformed physiological outcome; no separate economic evaluation established in abstract. Full protocol, population and analysis appraisal pending.
+
+## E731
+Mitton C, Donaldson C. Health care priority setting: principles, practice and challenges. Cost Eff Resour Alloc. 2004;2:3. https://doi.org/10.1186/1478-7547-2-3
+
+Publisher full HTML (economic principles, PBMA process, ethical context and practical challenges) opened 2026-12-06. Methodological guide informed by experience and literature; opportunity cost, marginal service changes and explicit priority-setting process. Not an empirical clinical AI intervention study or validation of the proposed project models. Independent appraisal pending.
+
+## E732
+Daniels N, Sabin JE. Accountability for reasonableness: an update. BMJ. 2008;337:a1850. https://doi.org/10.1136/bmj.a1850 ; https://pubmed.ncbi.nlm.nih.gov/18845595/
+
+Publisher-indexed text describing procedural conditions and PubMed-indexed bibliographic record checked 2026-12-06. Direct publisher retrieval failed. Ethical framework concerning transparency, relevant reasons, revision and institutional assurance; not a legal rule, empirical effect or guarantee of fair allocation. Full-text and independent appraisal pending.
