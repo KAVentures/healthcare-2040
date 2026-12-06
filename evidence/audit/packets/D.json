@@ -1100,6 +1100,81 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C293",
+      "priority": "first-pass",
+      "proposition": "In a historical mother–baby linkage illustration, a reference cohort of 72,817 babies contained 71,884 true matches among 72,520 linked records; the authors reported 99.1% positive predictive value and 98.7% sensitivity, with differences in characteristics of records affected by linkage error.",
+      "design": "methodological illustration with retrospective reference comparison",
+      "setting": "Historical English hospital maternity records and reference subset",
+      "comparator": "Indirect-identifier linkage compared with reference linkage using direct identifiers",
+      "outcome": "Linkage precision, recall and differential linkage errors",
+      "existing_locator": "Primary full text, Evaluating linkage using the gold standard dataset, and Table 1; research/evidence-pilots/deimplementation/joint-linkage/ACCESS.md",
+      "existing_limitations": "Reference subset and uncertain links excluded; not all healthcare obligations or current AI performance; no clinical effect; independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E605",
+          "locator": "https://doi.org/10.1093/ije/dyx177",
+          "preferred_source_id": "E605"
+        }
+      ],
+      "themes": [
+        "T29"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C304",
+      "priority": "first-pass",
+      "proposition": "The CDC Core Elements of Hospital Diagnostic Excellence recommends reliable transmission of diagnostic findings to the clinician responsible for follow-up and clarification of responsibility and process for abnormal findings.",
+      "design": "Official guidance",
+      "setting": "US hospital diagnostic-excellence programme guidance",
+      "comparator": "None",
+      "outcome": "Institutional process recommendation, not a measured clinical outcome",
+      "existing_locator": "Official HTML, Actions B, Priority examples, closed-loop communication and responsibility",
+      "existing_limitations": "Official section rechecked 2026-12-05; not a Swedish legal standard, causal estimate, AI-specific endorsement or independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E651",
+          "locator": "https://www.cdc.gov/patient-safety/hcp/hospital-dx-excellence/",
+          "preferred_source_id": "E651"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C317",
+      "priority": "first-pass",
+      "proposition": "NICE NG56 recommends considering disease and treatment burden, discussing individual goals, values and priorities, and agreeing an individualized management plan including coordination responsibility.",
+      "design": "Official guidance",
+      "setting": "Clinical guidance for adults with multimorbidity in its intended jurisdiction",
+      "comparator": "None",
+      "outcome": "Institutional/clinical practice recommendation",
+      "existing_locator": "Official indexed NICE NG56 recommendation text, section 1.6",
+      "existing_limitations": "Not causal evidence, legal advice, universal deployment authority or independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E669",
+          "locator": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+          "preferred_source_id": "E669"
+        }
+      ],
+      "themes": [
+        "T33"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

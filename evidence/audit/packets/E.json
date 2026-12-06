@@ -756,6 +756,131 @@
         "R004"
       ],
       "review_status": "pending"
+    },
+    {
+      "claim": "C235",
+      "priority": "first-pass",
+      "proposition": "Randomized phased implementation requires consideration of calendar trends and clustering.",
+      "design": "methodological article",
+      "setting": "Service delivery studies",
+      "comparator": "Alternative rollout designs",
+      "outcome": "Calendar-time and cluster-aware comparison",
+      "existing_locator": "Design and analysis; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "existing_limitations": "Not evidence of clinical AI efficacy.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E532",
+          "locator": "https://doi.org/10.1136/bmj.h391",
+          "preferred_source_id": "E532"
+        }
+      ],
+      "themes": [
+        "T21"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C236",
+      "priority": "first-pass",
+      "proposition": "The 2018 CONSORT extension supplies reporting guidance specific to stepped-wedge trials.",
+      "design": "methodological guidance",
+      "setting": "Cluster randomized implementation research",
+      "comparator": "General reporting",
+      "outcome": "Reporting completeness",
+      "existing_locator": "Reporting checklist and explanation; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "existing_limitations": "Reporting completeness alone does not establish low risk of bias.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E533",
+          "locator": "https://doi.org/10.1136/bmj.k1614",
+          "preferred_source_id": "E533"
+        }
+      ],
+      "themes": [
+        "T21"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C237",
+      "priority": "first-pass",
+      "proposition": "Under the framework of Kenny et al., a constant immediate-effect estimator can assign negative weights to exposure-specific effects and reverse the sign of a targeted time-averaged or long-term effect.",
+      "design": "mathematical and simulation methodology",
+      "setting": "Stepped-wedge methodology",
+      "comparator": "Immediate versus exposure-time model",
+      "outcome": "Estimator expectation",
+      "existing_locator": "Primary abstract; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "existing_limitations": "Conditional on model and design assumptions.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E534",
+          "locator": "https://doi.org/10.1002/sim.9511",
+          "preferred_source_id": "E534"
+        }
+      ],
+      "themes": [
+        "T21"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C238",
+      "priority": "first-pass",
+      "proposition": "In the common designs examined by Kenny et al., retaining 90% power for an exposure-time indicator model targeting the study-wide average often required 1.5–3 times the sample size or more than an immediate-effect model.",
+      "design": "power calculations and simulation",
+      "setting": "Specified methodological power scenarios",
+      "comparator": "Immediate versus exposure-time indicator model",
+      "outcome": "Design-specific sample size",
+      "existing_locator": "Publisher abstract, Results; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "existing_limitations": "Not a universal trial multiplier.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E535",
+          "locator": "https://doi.org/10.1186/s13063-026-09558-x",
+          "preferred_source_id": "E535"
+        }
+      ],
+      "themes": [
+        "T21"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C239",
+      "priority": "first-pass",
+      "proposition": "In the EPOCH non-AI quality-improvement trial, 90-day deaths occurred in 1210 of 7374 analyzed intervention and 1393 of 8482 usual-care patients; reported HR 1.11 (95% CI 0.96–1.28).",
+      "design": "stepped-wedge cluster randomized trial",
+      "setting": "93 UK NHS hospitals; 15 geographical clusters",
+      "comparator": "QI programme versus usual care",
+      "outcome": "90-day mortality",
+      "existing_locator": "Primary PubMed abstract, Findings; research/evidence-pilots/phased-rollout/EVIDENCE.md",
+      "existing_limitations": "No survival benefit demonstrated; crude proportions differ from adjusted hazard ratio; full appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E536",
+          "locator": "https://doi.org/10.1016/S0140-6736(18)32521-2",
+          "preferred_source_id": "E536"
+        }
+      ],
+      "themes": [
+        "T21"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -559,7 +559,7 @@
         {
           "id": "E305",
           "locator": "https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422",
-          "preferred_source_id": "E305"
+          "preferred_source_id": "E241"
         }
       ],
       "themes": [
@@ -584,7 +584,7 @@
         {
           "id": "E305",
           "locator": "https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422",
-          "preferred_source_id": "E305"
+          "preferred_source_id": "E241"
         }
       ],
       "themes": [
@@ -1440,7 +1440,7 @@
         {
           "id": "E516",
           "locator": "https://doi.org/10.1093/jamia/ocx057",
-          "preferred_source_id": "E516"
+          "preferred_source_id": "E600"
         }
       ],
       "themes": [
@@ -1931,6 +1931,1471 @@
       "recommendations": [
         "R005"
       ],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C240",
+      "priority": "first-pass",
+      "proposition": "Accountable justification and peer comparison were associated with adjusted differences versus control of −7.0 percentage points (95% CI −9.1 to −2.9) and −5.2 points (−6.9 to −1.6), respectively.",
+      "design": "cluster randomized factorial trial",
+      "setting": "47 US primary care practices",
+      "comparator": "Behavioral interventions plus education vs education",
+      "outcome": "Inappropriate antibiotic prescription at selected adult respiratory visits",
+      "existing_locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Process outcome; control decline, exclusions and no direct AI comparison.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E537",
+          "locator": "https://doi.org/10.1001/jama.2016.0275",
+          "preferred_source_id": "E537"
+        }
+      ],
+      "themes": [
+        "T22"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C241",
+      "priority": "first-pass",
+      "proposition": "After withdrawal, adjusted relative changes versus control were +6.5 percentage points (95% CI 4.2–8.8) for accountable justification and +3.9 (1.1–6.7) for peer comparison.",
+      "design": "prespecified postintervention follow-up",
+      "setting": "7,489 postintervention visits; follow-up of E537",
+      "comparator": "Post-withdrawal trajectory versus control",
+      "outcome": "Inappropriate prescribing",
+      "existing_locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary PMC Results",
+      "existing_limitations": "Five clinicians excluded; not an independent trial.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E538",
+          "locator": "https://doi.org/10.1001/jama.2017.11152",
+          "preferred_source_id": "E538"
+        }
+      ],
+      "themes": [
+        "T22"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C242",
+      "priority": "first-pass",
+      "proposition": "The published abstract reports an adjusted reduction of 8.7 PSA tests per 100 patients (95% CI 7.1–10.2 reduction) and an increase of 0.47 per 100 (95% CI 0.04–1.20) in HbA1c above 9% among previously overtreated patients.",
+      "design": "cluster randomized trial",
+      "setting": "60 clinics in one US health system",
+      "comparator": "Behavioral CDS and education versus education",
+      "outcome": "Utilization and glycemic balancing outcomes",
+      "existing_locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Linked correction E540 requires reconciliation; provisional abstract extraction.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E539",
+          "locator": "https://doi.org/10.7326/M23-2183",
+          "preferred_source_id": "E539"
+        },
+        {
+          "id": "E540",
+          "locator": "https://doi.org/10.7326/L24-0117",
+          "preferred_source_id": "E540"
+        }
+      ],
+      "themes": [
+        "T22"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C243",
+      "priority": "first-pass",
+      "proposition": "The combined low-value care outcome occurred in 7,627/37,116 control and 7,416/46,381 intervention patient-months (adjusted OR 0.79, 95% CI 0.65–0.97); no significant individual-condition contrasts.",
+      "design": "stepped-wedge cluster randomized trial",
+      "setting": "Eight clinics; 8,030 older adults",
+      "comparator": "Commitment and education package vs control period",
+      "outcome": "Patient-month with targeted low-value service",
+      "existing_locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Repeated observations; composite not component-specific.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E541",
+          "locator": "https://doi.org/10.1001/jamainternmed.2023.7703",
+          "preferred_source_id": "E541"
+        }
+      ],
+      "themes": [
+        "T22"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C244",
+      "priority": "first-pass",
+      "proposition": "The 20-trial pooled OR for provider education plus audit and feedback vs no intervention was 0.73 (95% CI 0.63–0.84), prediction interval 0.41–1.30, I² 86%.",
+      "design": "systematic review of randomized trials",
+      "setting": "Primary care systematic review",
+      "comparator": "Education and audit/feedback vs no intervention",
+      "outcome": "Targeted low-value care",
+      "existing_locator": "research/evidence-pilots/deimplementation/EVIDENCE.md; publisher Results, education with audit and feedback",
+      "existing_limitations": "Review-rated moderate certainty; heterogeneity and prediction interval limit transfer; not an AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E542",
+          "locator": "https://doi.org/10.1136/bmjmed-2025-001343",
+          "preferred_source_id": "E542"
+        }
+      ],
+      "themes": [
+        "T22"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C250",
+      "priority": "first-pass",
+      "proposition": "Across 10,740 pediatric inpatient admissions in nine hospitals, medical-error rates were 24.5 before and 18.8 after the handoff bundle per 100 admissions; preventable adverse-event rates were 4.7 and 3.3 per 100 admissions, respectively (both P<0.001).",
+      "design": "prospective before-after intervention",
+      "setting": "Nine pediatric hospitals",
+      "comparator": "Before versus after I-PASS bundle",
+      "outcome": "Medical errors and preventable adverse events per admission",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "Nonrandomized, bundled intervention; secular change and multiple events per admission; no causal model-specific effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E554",
+          "locator": "https://doi.org/10.1056/NEJMsa1405556",
+          "preferred_source_id": "E554"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C251",
+      "priority": "first-pass",
+      "proposition": "The same study reported no significant difference in oral handoff duration (2.4 vs 2.5 minutes per patient, P=0.55), and significant medical-error reductions at six of nine sites.",
+      "design": "prospective before-after intervention",
+      "setting": "Same cohort as C250",
+      "comparator": "Before versus after bundle",
+      "outcome": "Handoff time; site-level error changes",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "Same study family as C250, no independent replication; nonsignificance is not equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E554",
+          "locator": "https://doi.org/10.1056/NEJMsa1405556",
+          "preferred_source_id": "E554"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C252",
+      "priority": "first-pass",
+      "proposition": "In an 18-team cluster randomized trial, handoffs increased from 46.86 to 62.90 per 1,000 person-nights (P=0.002), and resource utilization increased from 17.57 to 26.35 per 1,000 person-days (P=0.01).",
+      "design": "cluster randomized trial",
+      "setting": "Canadian academic internal medicine wards; 1,168 patients",
+      "comparator": "Multifaceted structured handoff versus usual practice",
+      "outcome": "Handoff frequency and resource utilization",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Methods and Results",
+      "existing_limitations": "Primary outcome powered for handoff frequency, not rare clinical outcomes; resource utilization does not distinguish necessary and unnecessary.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E555",
+          "locator": "https://doi.org/10.1371/journal.pone.0195216",
+          "preferred_source_id": "E555"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C253",
+      "priority": "first-pass",
+      "proposition": "Medical-error proportions were 4.8% and 4.1%, without a significant difference; charts were available for 446 of 473 handed-off patients. No significant differences were detected in escalation or in-hospital mortality.",
+      "design": "cluster randomized trial",
+      "setting": "Same 18-team trial",
+      "comparator": "Structured versus usual handoff",
+      "outcome": "Medical errors; escalation; mortality",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Methods and Results",
+      "existing_limitations": "Medical-error review conditioned on being handed off, a postallocation event; low event count, incomplete chart availability, possible contamination and late registration.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E555",
+          "locator": "https://doi.org/10.1371/journal.pone.0195216",
+          "preferred_source_id": "E555"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C254",
+      "priority": "first-pass",
+      "proposition": "The 30-day composite of death, readmission or serious postoperative complication occurred in 268/891 handover patients and 284/881 no-handover patients, with reported absolute risk difference −2.5 percentage points (95% CI −6.8 to 1.9).",
+      "design": "parallel randomized trial",
+      "setting": "12 German centres; 1,817 randomized ASA 3/4 adults undergoing extended surgery",
+      "comparator": "Complete anesthesia handover versus no handover",
+      "outcome": "30-day composite",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "1,772 completed; most ASA 3; no structured protocol at sites; trial tests presence of handover, not AI or handoff quality. No equivalence conclusion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E556",
+          "locator": "https://doi.org/10.1001/jama.2022.9451",
+          "preferred_source_id": "E556"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C255",
+      "priority": "first-pass",
+      "proposition": "A 1,600-record ED-to-inpatient note study reported higher automated ROUGE-2 (0.322 vs 0.088), BERT precision (0.859 vs 0.796), and SCALE (0.691 vs 0.456) for generated versus physician-written notes.",
+      "design": "retrospective record cohort",
+      "setting": "One US hospital; 2023 records",
+      "comparator": "Customized LLM pipeline versus physician notes",
+      "outcome": "Automated text similarity and source consistency metrics",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Results, Tables 2–4 and disclosures",
+      "existing_limitations": "Metrics are not clinical safety, receiver comprehension or patient outcome; source data may omit clinician knowledge.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E557",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2024.48723",
+          "preferred_source_id": "E557"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C256",
+      "priority": "first-pass",
+      "proposition": "For 50 matched note pairs scored by three physicians, mean usefulness was 4.04 versus 4.36 and mean potential safety was 4.06 versus 4.50 on five-point scales for generated versus clinician notes. The study reported no identified critical risk among generated summaries.",
+      "design": "retrospective clinical annotation",
+      "setting": "Manual assessment subset of same 1,600-record study",
+      "comparator": "LLM versus physician notes",
+      "outcome": "Reviewer-rated usefulness and potential safety",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; publisher Results, Tables 2–4 and disclosures",
+      "existing_limitations": "Three ratings per note, not 150 independent patients; potential rather than realized harm; industry equity/patent disclosure; no equivalence or prospective benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E557",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2024.48723",
+          "preferred_source_id": "E557"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C257",
+      "priority": "first-pass",
+      "proposition": "In a 128-person randomized study, physician-reviewed GPT-4o discharge summaries improved discharge-time PAM-13 score versus standard summaries: Hodges–Lehmann median difference 9.6 points (95% CI 4.3–15.1; P=0.0009).",
+      "design": "single-centre single-blind randomized trial",
+      "setting": "Single German internal medicine centre; 64 assigned per arm",
+      "comparator": "Patient-oriented LLM summary with physician review versus standard summary",
+      "outcome": "Patient activation at discharge",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "Indexed primary abstracts only; activation not comprehension, adherence, readmission or health outcome; no isolated unreviewed AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E558",
+          "locator": "https://doi.org/10.1016/j.landig.2026.100991",
+          "preferred_source_id": "E558"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C258",
+      "priority": "first-pass",
+      "proposition": "In 121 randomized OR-to-ICU handovers, median proportion of required information items transmitted was 87.1% with checklist and 75.0% with nonstandardized handover (P<0.01).",
+      "design": "randomized trial",
+      "setting": "Single university hospital, OR-to-ICU handovers",
+      "comparator": "Checklist versus nonstandardized process",
+      "outcome": "Required information transmitted",
+      "existing_locator": "research/evidence-pilots/closed-loop-handoffs/EVIDENCE.md; primary abstract Results/Findings",
+      "existing_limitations": "Information transmission, not receiver understanding, action or patient outcome; interval label in indexed abstract unclear.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E559",
+          "locator": "https://doi.org/10.1016/j.jcrc.2015.12.016",
+          "preferred_source_id": "E559"
+        }
+      ],
+      "themes": [
+        "T24"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C259",
+      "priority": "first-pass",
+      "proposition": "Among 998 hospitalized adults who could be interviewed, physician-reviewed interviews identified at least one adverse event in 23% of patients, compared with 11% by medical record review; agreement for any event was κ=0.20 (95% CI 0.03–0.27).",
+      "design": "comparative random-sample survey",
+      "setting": "Massachusetts hospitals, 2003",
+      "comparator": "Postdischarge interviews versus record review in same patients",
+      "outcome": "Patient-level occurrence and agreement",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Selection and 6–12 month interview delay; neither source a gold standard; rounded patient proportions.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E562",
+          "locator": "https://doi.org/10.7326/0003-4819-149-2-200807150-00006",
+          "preferred_source_id": "E562"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C260",
+      "priority": "first-pass",
+      "proposition": "Record review identified 11 serious preventable events, and interviews identified 21 additional serious preventable events not in the medical record (12 before discharge and nine after discharge).",
+      "design": "comparative random-sample survey",
+      "setting": "Same 998-patient cohort as C259",
+      "comparator": "Parallel physician-reviewed sources",
+      "outcome": "Additional serious preventable event counts",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Events not necessarily unique patients; additional detections do not establish completeness.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E562",
+          "locator": "https://doi.org/10.7326/0003-4819-149-2-200807150-00006",
+          "preferred_source_id": "E562"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C261",
+      "priority": "first-pass",
+      "proposition": "Among 960 sampled records, 271 adverse events were found by the Global Trigger Tool (33.2 per 1,000 patient-days); 20.5% of patients had an event, and 6.3% of the detected events appeared in voluntary reporting.",
+      "design": "retrospective record review",
+      "setting": "650-bed Swedish university hospital, 2009–2012",
+      "comparator": "Retrospective trigger-tool review versus voluntary reporting",
+      "outcome": "Event rates, patient proportion and directional overlap",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Different denominators; single historical site; overlap conditional on trigger-tool detection; not a current Swedish national rate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E563",
+          "locator": "https://doi.org/10.1136/bmjopen-2014-004879",
+          "preferred_source_id": "E563"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C262",
+      "priority": "first-pass",
+      "proposition": "Across 14 comparative studies and 22,589 reviewed records, 7,166 events were found using the Global Trigger Tool. The mean study-level proportion also captured by incident reporting was 7.0% (range 0–37.4%; median 3.9%); 12 of 14 studies had overlap below 10%.",
+      "design": "systematic review",
+      "setting": "107 hospital institutions in six countries; reports 2006–2022",
+      "comparator": "Trigger-tool versus incident reporting",
+      "outcome": "Directional event overlap",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Study-average not patient-weighted pooled sensitivity; overlap with E563 unresolved; reference method incomplete.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E564",
+          "locator": "https://doi.org/10.1093/intqhc/mzad056",
+          "preferred_source_id": "E564"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C263",
+      "priority": "first-pass",
+      "proposition": "In the PRASE trial, 33 wards across five hospitals were randomized; the adjusted ward-level harm-free-care difference at 12 months was −0.03 percentage points (95% CI −3.59 to 3.53; P=0.99).",
+      "design": "cluster randomized trial",
+      "setting": "UK hospital wards",
+      "comparator": "Patient feedback and action planning versus control",
+      "outcome": "Harm-free care at 12 months",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; publisher Results and abstract",
+      "existing_limitations": "Poor action-plan implementation; no significant primary effect; not proof of equivalence or AI effectiveness.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E565",
+          "locator": "https://doi.org/10.1136/bmjqs-2016-005570",
+          "preferred_source_id": "E565"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C264",
+      "priority": "first-pass",
+      "proposition": "Patient participation in PRASE was 86%, and ward uptake and retention were 100%; no significant intervention effect on measured outcomes was reported at six or 12 months.",
+      "design": "cluster randomized trial",
+      "setting": "Same PRASE cohort as C263",
+      "comparator": "Patient feedback and action planning versus control",
+      "outcome": "Participation and outcome results",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; publisher Results and abstract",
+      "existing_limitations": "Participation does not prove prevention; adherence and endpoint sensitivity limitations; same trial family.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E565",
+          "locator": "https://doi.org/10.1136/bmjqs-2016-005570",
+          "preferred_source_id": "E565"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C265",
+      "priority": "first-pass",
+      "proposition": "A review of 11 automated trigger-tool studies found median reported trigger positive predictive value of 40%, with range 0–100%; only two studies evaluated diagnostic test accuracy.",
+      "design": "systematic review",
+      "setting": "Acute-care observational studies",
+      "comparator": "Automated trigger tools with varying reference methods",
+      "outcome": "Trigger positive predictive value and study design",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Heterogeneity and incomplete reporting; trigger-level PPV is not patient-level sensitivity; no LLM-specific inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E566",
+          "locator": "https://doi.org/10.2196/jmir.9901",
+          "preferred_source_id": "E566"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C266",
+      "priority": "first-pass",
+      "proposition": "A 2025 review included 100 studies in 37 countries, 34 reporting predictive values; for the Global Trigger Tool the reported arithmetic averages included sensitivity 86.6% and specificity 68.2%.",
+      "design": "systematic review",
+      "setting": "Hospital trigger-tool literature through October 2024",
+      "comparator": "Multiple tools and medical-record-review designs",
+      "outcome": "Arithmetic averages of reported test characteristics",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Unweighted study averages; different samples, outcome definitions and reference methods; no local predictive values or direct AI effects.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E567",
+          "locator": "https://doi.org/10.1093/intqhc/mzaf119",
+          "preferred_source_id": "E567"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C267",
+      "priority": "first-pass",
+      "proposition": "In the 300-chart pediatric EMS evaluation, the SAFE-AI framework achieved reported accuracy of 97.9% for epinephrine overdose detection and 91.6% for administration-delay detection against expert labels.",
+      "design": "retrospective validation",
+      "setting": "Pediatric out-of-hospital cardiac arrest EMS records; 2014–2019 source charts",
+      "comparator": "Ontology and LLM extraction with deterministic logic versus expert reference",
+      "outcome": "Event-specific classification accuracy",
+      "existing_locator": "research/evidence-pilots/multisource-safety-surveillance/EVIDENCE.md; publisher Abstract, Methods and Discussion",
+      "existing_limitations": "Specialized two-event evaluation; accuracy not sensitivity, PPV, prevention or general safety; no prospective outcomes; preprint related.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E568",
+          "locator": "https://doi.org/10.1371/journal.pdig.0001174",
+          "preferred_source_id": "E568"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C275",
+      "priority": "first-pass",
+      "proposition": "MedSafer reported 30-day adverse drug events in 138/2742 controls (5.0%) and 111/2247 intervention participants (4.9%); adjusted risk difference −0.8 percentage points (95% CI −2.9 to 1.3).",
+      "design": "cluster randomized trial",
+      "setting": "11 Canadian hospitals, 5,698 participants in three clusters",
+      "comparator": "Electronic deprescribing report versus usual reconciliation",
+      "outcome": "30-day adverse drug events",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "4,989 completed ADE interview; small cluster count and baseline imbalance; no equivalence claim; developer commercial interest disclosed.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E580",
+          "locator": "https://doi.org/10.1001/jamainternmed.2021.7429",
+          "preferred_source_id": "E580"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C276",
+      "priority": "first-pass",
+      "proposition": "At least one potentially inappropriate medication was deprescribed in 795/2667 controls (29.8%) versus 1249/2256 intervention participants (55.4%); adjusted risk difference 22.2 points (95% CI 16.9–27.4).",
+      "design": "cluster randomized trial",
+      "setting": "Same MedSafer trial as C275",
+      "comparator": "Electronic report versus usual reconciliation",
+      "outcome": "Deprescribing process endpoint",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Different endpoint denominator; process improvement not proof of harm reduction; not an independent trial.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E580",
+          "locator": "https://doi.org/10.1001/jamainternmed.2021.7429",
+          "preferred_source_id": "E580"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C277",
+      "priority": "first-pass",
+      "proposition": "OPERAM enrolled 2,008 older adults in 110 clusters; first drug-related admission occurred in 211/963 intervention versus 234/1045 control participants; reported hazard ratio 0.95 (95% CI 0.77–1.17).",
+      "design": "cluster randomized trial",
+      "setting": "Four European countries, older adults with multimorbidity and polypharmacy",
+      "comparator": "Joint physician/pharmacist software-assisted optimization versus usual care",
+      "outcome": "First drug-related hospital admission within 12 months",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Death treated as competing event in reported primary analysis; correction concerns adherence scores, not a new trial; no equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E581",
+          "locator": "https://doi.org/10.1136/bmj.n1585",
+          "preferred_source_id": "E581"
+        },
+        {
+          "id": "E582",
+          "locator": "https://doi.org/10.1136/bmj.o2859",
+          "preferred_source_id": "E582"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C278",
+      "priority": "first-pass",
+      "proposition": "The linked OPERAM correction identifies a coding error in adherence-score computation and revisions to two tables and one supplementary table; authors state conclusions unchanged.",
+      "design": "published erratum",
+      "setting": "Same OPERAM study family",
+      "comparator": "Correction versus original report",
+      "outcome": "Corrected reporting",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; PMC correction body",
+      "existing_limitations": "No corrected adherence values extracted; not independent evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E581",
+          "locator": "https://doi.org/10.1136/bmj.n1585",
+          "preferred_source_id": "E581"
+        },
+        {
+          "id": "E582",
+          "locator": "https://doi.org/10.1136/bmj.o2859",
+          "preferred_source_id": "E582"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C279",
+      "priority": "first-pass",
+      "proposition": "In SENATOR, primary adverse drug reaction endpoint occurred in 189/772 intervention participants (24.5%) and 190/765 controls (24.8%); odds ratio 0.98 (95% CI 0.77–1.24).",
+      "design": "randomized controlled trial",
+      "setting": "1,537 hospitalized older adults with multimorbidity/polypharmacy",
+      "comparator": "Software-guided medication advice plus standard care versus standard care",
+      "outcome": "In-hospital adverse drug reactions",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Low uptake of recommendations; indexed publisher text; no demonstrated clinical effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E583",
+          "locator": "https://doi.org/10.1093/ageing/afaa072",
+          "preferred_source_id": "E583"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C280",
+      "priority": "first-pass",
+      "proposition": "RightRx reported medication discrepancies in 437/1655 intervention patients (26.4%) versus 1029/1836 controls (56.0%); adjusted odds ratio 0.24 (95% CI 0.12–0.57).",
+      "design": "cluster randomized trial",
+      "setting": "3,491 analyzed discharged patients, four units at one Canadian hospital",
+      "comparator": "Electronic reconciliation versus usual care",
+      "outcome": "Any medication discrepancy",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary Table 2/Results",
+      "existing_limitations": "Four units; process endpoint, not medication-related harm.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E584",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2019.10756",
+          "preferred_source_id": "E584"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C281",
+      "priority": "first-pass",
+      "proposition": "In the same RightRx trial, 30-day ADEs occurred in 76/1655 (4.6%) intervention versus 73/1836 (4.0%) controls; reported adjusted odds ratio 0.97 (95% CI 0.33–1.48).",
+      "design": "cluster randomized trial",
+      "setting": "Same RightRx trial as C280",
+      "comparator": "Electronic reconciliation versus usual care",
+      "outcome": "Adverse drug events within 30 days",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary Table 2/Results",
+      "existing_limitations": "Adjusted estimate not crude odds ratio; wide interval and limited clusters; no evidence of equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E584",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2019.10756",
+          "preferred_source_id": "E584"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C282",
+      "priority": "first-pass",
+      "proposition": "A 48-unit cluster crossover trial enrolled 1,092 patients; reported drug-related problems at seven days were 44.0% versus 50.6%, odds ratio 0.77 (95% CI 0.61–0.98); severe iatrogenic problems 5.2% versus 8.7%, OR 0.57 (0.35–0.93).",
+      "design": "cluster randomized crossover trial",
+      "setting": "22 French hospitals",
+      "comparator": "Pharmacist reconciliation and community communication versus usual care",
+      "outcome": "Drug-related problems and severe iatrogenic problems",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Three exclusions; composite includes process/availability problems; no significant difference in unplanned hospitalization at day 35; no AI.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E585",
+          "locator": "https://doi.org/10.1111/bcp.14349",
+          "preferred_source_id": "E585"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C283",
+      "priority": "first-pass",
+      "proposition": "In a randomized trial with 851 participants, the pharmacist-led bundle did not significantly reduce clinically important medication errors (incidence rate ratio 0.92, 95% CI 0.77–1.10) or adverse drug events (1.09, 0.86–1.39).",
+      "design": "randomized trial",
+      "setting": "Hospital discharge cardiovascular disease study",
+      "comparator": "Pharmacist reconciliation, counseling, adherence aids and telephone follow-up versus usual care",
+      "outcome": "30-day clinically important errors and ADEs",
+      "existing_locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Site and population limit generalizability; bundle effect, not component effects.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E586",
+          "locator": "https://doi.org/10.7326/0003-4819-157-1-201207030-00003",
+          "preferred_source_id": "E586"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C284",
+      "priority": "first-pass",
+      "proposition": "Across 532 vignette-tool triage evaluations, appropriate triage advice was reported in 57% (95% CI 52–61%); the reported proportions for emergent, non-emergent and self-care cases were 80%, 55% and 33%.",
+      "design": "vignette audit",
+      "setting": "45 standardized vignettes, 23 identified historical symptom checkers",
+      "comparator": "Tool advice versus vignette reference",
+      "outcome": "Triage agreement by urgency",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; BMJ Results",
+      "existing_limitations": "Evaluations are not unique patients; vignette distribution artificial; no clinical outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E591",
+          "locator": "https://doi.org/10.1136/bmj.h3480",
+          "preferred_source_id": "E591"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C285",
+      "priority": "first-pass",
+      "proposition": "Using the same 45 vignettes, 22 tools evaluated in 2020 had median triage accuracy 55.8% (IQR 15.1%) compared with the 2015 index study's median 59.1% (IQR 15.5%).",
+      "design": "follow-up vignette audit",
+      "setting": "Historical 2015 and 2020 symptom-checker samples",
+      "comparator": "Repeated index vignette set",
+      "outcome": "Median tool-level accuracy",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Median across tools differs from E591 pooled evaluation percentage; tool composition and versions changed; related vignette family.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E592",
+          "locator": "https://doi.org/10.2196/31810",
+          "preferred_source_id": "E592"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C286",
+      "priority": "first-pass",
+      "proposition": "A systematic review included 14 studies; nine of 13 studies assessing triage were described as suboptimal overall, and every included study had at least one unclear risk-of-bias domain.",
+      "design": "systematic review",
+      "setting": "Literature January 2010–February 2022",
+      "comparator": "Varied symptom checkers and reference methods",
+      "outcome": "Narrative synthesis and QUADAS-2 assessment",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Study counts, not patient risks or pooled accuracy; heterogeneous reference standards and overlapping reports.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E593",
+          "locator": "https://doi.org/10.2196/43803",
+          "preferred_source_id": "E593"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C287",
+      "priority": "first-pass",
+      "proposition": "In 877 Finnish walk-in primary-care assessments, exact agreement with nurse triage was 471/877 (53.7%); the study-defined safe category included 856/877 (97.6%). Exact agreement among nurse-urgent cases was 244/344 (70.9%).",
+      "design": "real-world instrument validation",
+      "setting": "Finnish walk-in primary care, selected chief symptoms",
+      "comparator": "Omaolo electronic assessment versus nurse triage",
+      "outcome": "Exact match and study-defined safety",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; PMC Methods and Results",
+      "existing_limitations": "Safe definition permits up to one urgency level below nurse assessment; not an observed no-harm rate; already presenting patients, not home self-triage.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E594",
+          "locator": "https://doi.org/10.2196/55099",
+          "preferred_source_id": "E594"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C288",
+      "priority": "first-pass",
+      "proposition": "The Omaolo study identified 21 critical assessments for further review; its authors reported no indication of compromised patient safety on that review.",
+      "design": "instrument validation",
+      "setting": "Same 877-case cohort",
+      "comparator": "Review of critical assessments",
+      "outcome": "Expert assessment of potential safety",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; PMC Methods and Results",
+      "existing_limitations": "Review group included tool developers; no age/sex data collected; no independent prospective patient-harm comparison.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E594",
+          "locator": "https://doi.org/10.2196/55099",
+          "preferred_source_id": "E594"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C289",
+      "priority": "first-pass",
+      "proposition": "On 37 reused ED patient-input cases, triage agreement with at least two of three physician reviewers was 23/37 Ada, 22/37 ChatGPT 3.5, 28/37 ChatGPT 4.0, and 26/37 WebMD; ratings of unsafe triage were respectively 5, 15, 8 and 7.",
+      "design": "retrospective clinical data analysis",
+      "setting": "Small historical ED patient-input dataset",
+      "comparator": "Four tools against physician reference",
+      "outcome": "Agreement and unsafe triage ratings",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; PMC Results Table 2",
+      "existing_limitations": "Not actual care outcomes, independent sample or current model performance; 37 selected cases.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E595",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582809/",
+          "preferred_source_id": "E595"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C290",
+      "priority": "first-pass",
+      "proposition": "In the ESTEEM cluster trial, 42 practices enrolled 20,990 patients and 16,211 provided primary outcome data. GP telephone triage increased 28-day contacts versus usual care (rate ratio 1.33, 95% CI 1.30–1.36), as did nurse triage (1.48, 1.44–1.52).",
+      "design": "cluster randomized trial",
+      "setting": "English primary care, same-day requests",
+      "comparator": "GP/nurse telephone triage versus usual care",
+      "outcome": "28-day patient contacts",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; primary abstract Results",
+      "existing_limitations": "Non-AI intervention; contacts are not total minutes or clinical harm; 23% missing primary data.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E596",
+          "locator": "https://doi.org/10.1016/S0140-6736(14)61058-8",
+          "preferred_source_id": "E596"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C291",
+      "priority": "first-pass",
+      "proposition": "Ten studies met inclusion criteria; six assessed triage accuracy and reported a range of approximately 49–90% across study estimates.",
+      "design": "systematic review",
+      "setting": "Heterogeneous digital symptom-checker research",
+      "comparator": "Varied tools and reference methods",
+      "outcome": "Study-level triage accuracy range",
+      "existing_locator": "research/evidence-pilots/access-triage/EVIDENCE.md; publisher Results",
+      "existing_limitations": "Not pooled estimate or current performance; half of included studies used real patients; overlap with E593 unresolved.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E597",
+          "locator": "https://doi.org/10.1038/s41746-022-00667-w",
+          "preferred_source_id": "E597"
+        }
+      ],
+      "themes": [
+        "T28"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C292",
+      "priority": "first-pass",
+      "proposition": "A retrospective Dutch study reviewed 5,375 records in 14 hospitals, identifying 498 adverse events; 18 (3.6%) matched at least one of four reporting systems.",
+      "design": "retrospective record linkage",
+      "setting": "Historical Dutch hospital record review",
+      "comparator": "Record-reviewed adverse events versus informal/formal complaints, claims and professional incident reports",
+      "outcome": "Event overlap with reporting sources",
+      "existing_locator": "research/evidence-pilots/deimplementation/affected-roster/EVIDENCE.md; PubMed abstract Methods and Results",
+      "existing_limitations": "Overlap relative to record review, not absolute sensitivity or clinical AI effect; historical setting and linkage uncertainty; independent full-text appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E602",
+          "locator": "https://doi.org/10.1186/1472-6963-11-49",
+          "preferred_source_id": "E602"
+        }
+      ],
+      "themes": [
+        "T25"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C294",
+      "priority": "first-pass",
+      "proposition": "In a survey of prior portal result users at four US academic medical centers, 7,520 of 7,859 respondents answering the preference question (95.7%) preferred immediate access even before practitioner review; 8,139 of 43,380 delivered surveys were returned (18.8%).",
+      "design": "cross-sectional survey",
+      "setting": "Four US academic medical centers; adult portal users and care partners surveyed in May 2022",
+      "comparator": "Descriptive survey; no randomized comparator",
+      "outcome": "Stated result-release preference among respondents",
+      "existing_locator": "Abstract Results; Table 1; Methods; Limitations",
+      "existing_limitations": "Prior portal use, modest response, English-speaking eligibility and selection limit representativeness; preference is not proof of clinical benefit or universal consent.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E635",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2023.3572",
+          "preferred_source_id": "E635"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C295",
+      "priority": "first-pass",
+      "proposition": "In a 2024 single-center quality improvement study of curated patient-friendly laboratory result displays, 87,038 of 497,651 reviewed results (17.5%) before and 57,585 of 332,251 (17.3%) after implementation were followed by a patient message within 24 hours of release (P=.22). The authors found no clinically meaningful overall change.",
+      "design": "observational quality improvement / interrupted time series",
+      "setting": "Vanderbilt University Medical Center adult outpatients, selected laboratory tests in 2024",
+      "comparator": "Before versus after curated education implementation; interrupted time-series analysis also performed",
+      "outcome": "Patient-initiated message within 24 hours of result availability",
+      "existing_locator": "Abstract Results; Methods Outcome Measures; Discussion and Limitations",
+      "existing_limitations": "Unmeasured confounding, single center, selected test types, message content not assessed; no measure of comprehension, clinical safety, workload minutes, or generative AI benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E636",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.43879",
+          "preferred_source_id": "E636"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C296",
+      "priority": "first-pass",
+      "proposition": "In a single-center cross-sectional survey conducted September–November 2025, 3,881 of 13,898 eligible respondents with confirmed recent result review (28.0%) reported feeling somewhat, very or extremely worried or anxious while awaiting results; the authors reported that most experienced decreased anxiety after viewing.",
+      "design": "cross-sectional survey",
+      "setting": "Vanderbilt outpatient experience survey, patients with verified result viewing",
+      "comparator": "Self-reported change after viewing, without randomized comparison",
+      "outcome": "Self-reported anxiety and preferences",
+      "existing_locator": "PMC Results, Figure and Discussion; wording rechecked 2026-12-05",
+      "existing_limitations": "19.6% questionnaire completion overall; inclusion required confirmed review; predominantly English-speaking respondents; recall and ad hoc measures; no causal claim or all-patient estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E637",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.40246",
+          "preferred_source_id": "E637"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C297",
+      "priority": "first-pass",
+      "proposition": "A 2024 Cochrane review of 209 randomized trials (107,698 participants; searches through March 2022) reported that decision aids versus usual care probably increased informed values-congruent choices (RR 1.75, 95% CI 1.44–2.13; 21 trials, 9,377 participants; authors' moderate certainty), and increased knowledge (mean difference 11.90/100, 95% CI 10.60–13.19; 107 trials, 25,492 participants; authors' high certainty).",
+      "design": "systematic review of randomized trials",
+      "setting": "Adult treatment and screening decisions across heterogeneous settings",
+      "comparator": "Decision aid versus usual care, defined variably",
+      "outcome": "Informed values-congruent choice and knowledge",
+      "existing_locator": "Cochrane HTML structured abstract, Main results and Search strategy",
+      "existing_limitations": "Review authors' outcome-specific GRADE ratings, not independent reassessment; heterogeneous decisions, reporting limitations, no causal estimate for AI-specific personalization, adherence or costs.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E641",
+          "locator": "https://doi.org/10.1002/14651858.CD001431.pub6",
+          "preferred_source_id": "E641"
+        }
+      ],
+      "themes": [
+        "T30"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C298",
+      "priority": "first-pass",
+      "proposition": "In the same review, consultation duration for decision aids used during the encounter increased by mean 1.50 minutes (95% CI 0.79–2.20; 8 studies, 2,702 participants); the estimate for use before consultation was −2.97 minutes (95% CI −7.84 to 1.90; 5 studies, 420 participants).",
+      "design": "systematic review of randomized trials",
+      "setting": "Subsets of adult decision-aid randomized trials",
+      "comparator": "Decision aid versus usual care",
+      "outcome": "Consultation duration, stratified by timing of aid",
+      "existing_locator": "Cochrane HTML structured abstract, Main results",
+      "existing_limitations": "Separate subsets, not a head-to-head randomized comparison of timing; no overall labor-cost or downstream utilization inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E641",
+          "locator": "https://doi.org/10.1002/14651858.CD001431.pub6",
+          "preferred_source_id": "E641"
+        }
+      ],
+      "themes": [
+        "T30"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C299",
+      "priority": "first-pass",
+      "proposition": "A 2025 single-center open-label knee osteoarthritis randomized trial reported a higher primary decision-quality score for the AI-enabled multicomponent aid versus education alone (mean 84.4, SD 25.2, versus 71.4, SD 29.8; P=.0011; analytic n=101 versus 100). The authors reported similar knee replacement rates and appointment durations.",
+      "design": "open-label randomized clinical trial",
+      "setting": "US university-affiliated orthopedic clinic, patients considering total knee arthroplasty, 2021–2022",
+      "comparator": "Education plus preferences and personalized predictions versus education only",
+      "outcome": "Knee OA decision quality instrument, and reported surgery rates and appointment duration",
+      "existing_locator": "PMC full text Summary and Discussion limitations; PubMed conflict disclosure",
+      "existing_limitations": "21 excluded after randomization; single center, clinicians unblinded; no multiplicity correction; cannot isolate AI component; model development/validation not formally peer-reviewed according to authors; institutional royalty agreement disclosed. Similar rates are not proof of equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E642",
+          "locator": "https://doi.org/10.1016/j.eclinm.2025.103545",
+          "preferred_source_id": "E642"
+        }
+      ],
+      "themes": [
+        "T30"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C300",
+      "priority": "first-pass",
+      "proposition": "In the 2025 patient-friendly laboratory result study, 829,902 of 1,012,972 released results (81.9%) were viewed. Patient-initiated messaging within 24 hours was associated with 144,623 viewed results (17.4%) and 12,433 unviewed results (6.8%).",
+      "design": "observational quality improvement",
+      "setting": "Vanderbilt adult outpatients receiving selected test categories during 2024",
+      "comparator": "Descriptive comparison of viewed versus unviewed results",
+      "outcome": "Portal viewing and patient-initiated messaging",
+      "existing_locator": "PMC Results and Table 1, reviewed versus never viewed results",
+      "existing_limitations": "Viewed status selected; groups differ; result-level rather than person-level denominator. Lack of viewing or messaging does not establish lack of need or clinical completion. No causal inference.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E636",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.43879",
+          "preferred_source_id": "E636"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C301",
+      "priority": "first-pass",
+      "proposition": "The 2025 result-display study reported an average marginal effect on messaging of −0.8 percentage points (95% CI −1.2 to −0.5) for primary-care ordered tests, and +2.1 percentage points (95% CI 1.0 to 3.1) for microbial, antibody and PCR tests ordered outside primary care.",
+      "design": "observational quality improvement / interrupted time series",
+      "setting": "Single US academic center, selected outpatient lab tests in 2024",
+      "comparator": "Preintervention versus postintervention educational display",
+      "outcome": "Adjusted marginal difference in 24-hour messaging probability in stated strata",
+      "existing_locator": "PMC Abstract Results; Methods segmented logistic model and average marginal effects",
+      "existing_limitations": "Observational subgroup contrasts with residual confounding and limited transportability. Not overall effect, staff time, comprehension, clinical outcome or causal AI estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E636",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.43879",
+          "preferred_source_id": "E636"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C302",
+      "priority": "first-pass",
+      "proposition": "The 2026 portal-result anxiety survey reported increased worry after viewing among 629 respondents (4.6%); 264 of 13,898 eligible respondents did not answer the anxiety-change question. Among respondents answering the future-preference question, 12,095 (88.3%) intended to view future results immediately, 766 (5.6%) intended to wait for clinician discussion, and 840 (6.1%) were uncertain.",
+      "design": "cross-sectional survey",
+      "setting": "Single-center survey September–November 2025 with confirmed recent result viewing",
+      "comparator": "Descriptive retrospective self-report of change in anxiety and future intention",
+      "outcome": "Worry increase and future result-viewing preference",
+      "existing_locator": "PMC Results and Figure (change-question missingness); future preference counts",
+      "existing_limitations": "Self-selected respondents, unvalidated anxiety questions, retrospective baseline, 19.6% overall questionnaire completion, single predominantly English-speaking insured sample; not an estimate of causal effects or all patients' preferences.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E637",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.40246",
+          "preferred_source_id": "E637"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C303",
+      "priority": "first-pass",
+      "proposition": "A 2015 evaluation of an EHR acknowledgement tool used by 146 primary-care physicians across 13 affiliated practices reported a 78% acknowledgement rate for nonurgent clinically significant test results. Among 73 survey respondents, 72 reported taking at least one action after reviewing such a result.",
+      "design": "Observational tool evaluation and clinician survey",
+      "setting": "Single US network using a shared EHR; nonurgent clinically significant test results",
+      "comparator": "Descriptive tool use and clinician survey; no randomized comparison",
+      "outcome": "Recorded acknowledgement and self-reported action",
+      "existing_locator": "PubMed PMID 25796594, Abstract, sentences 3–6",
+      "existing_limitations": "Abstract rechecked 2026-12-05; no full-text or independent appraisal. Survey response and self-report do not establish independently verified completion, patient outcomes, contemporary prevalence or AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E650",
+          "locator": "https://doi.org/10.1093/jamia/ocv007",
+          "preferred_source_id": "E650"
+        }
+      ],
+      "themes": [
+        "T20"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C305",
+      "priority": "first-pass",
+      "proposition": "A 2026 systematic review of European public health systems included 18 observational studies and described social gradients in use of digital health services, including lower use among older adults and people with less education, fewer socioeconomic resources or limited digital skills. Portal-specific findings were mixed for some determinants.",
+      "design": "Systematic review with narrative synthesis of observational studies",
+      "setting": "European public health systems, heterogeneous digital services and populations",
+      "comparator": "Observational comparisons across social determinants",
+      "outcome": "Access to or use of digital health tools, not completed care",
+      "existing_locator": "Publisher HTML Abstract Results/Conclusions; Results paragraph preceding Figure 4; Discussion",
+      "existing_limitations": "Publisher passages checked 2026-12-05. Heterogeneity, cross-sectional predominance and risk of bias limit causal inference, transfer and clinical-outcome claims; no independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E653",
+          "locator": "https://doi.org/10.2196/81841",
+          "preferred_source_id": "E653"
+        }
+      ],
+      "themes": [
+        "T32"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C306",
+      "priority": "first-pass",
+      "proposition": "In a 2025 cross-sectional study of 511 US hospitals with patient portals within a selected 51-county sample, 24 (4.7%) offered portal access in their county's most common language other than English or Spanish.",
+      "design": "Cross-sectional hospital platform assessment",
+      "setting": "Selected 51 US counties in 17 states; 511 hospitals with portals among 514 eligible hospitals",
+      "comparator": "Descriptive platform availability",
+      "outcome": "Portal language availability, not patient-level access, use or clinical outcomes",
+      "existing_locator": "PubMed indexed Abstract Results; publisher-indexed Results, Language Accessibility of Hospital Patient Portals",
+      "existing_limitations": "Indexed abstract and publisher results checked 2026-12-05; direct opens blocked. No national prevalence estimate, local legal conclusion or AI-effect claim; independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E654",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.37864",
+          "preferred_source_id": "E654"
+        }
+      ],
+      "themes": [
+        "T32"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C312",
+      "priority": "first-pass",
+      "proposition": "The 3D pragmatic cluster randomized trial included 1,546 participants from 33 UK general practices; at 15 months the adjusted difference in EQ-5D-5L was 0.00 (95% CI −0.02 to 0.02; P=.93). Measures of patient-centered care improved, but quality of life, illness burden and treatment burden did not show improvement.",
+      "design": "Pragmatic cluster randomized trial",
+      "setting": "UK primary care, adults with multimorbidity",
+      "comparator": "3D patient-centered review model versus usual care",
+      "outcome": "Quality of life, illness/treatment burden and patient-centered care",
+      "existing_locator": "Primary indexed Abstract Findings and PMC-indexed Discussion; linked trial report indexed results",
+      "existing_limitations": "No AI intervention; no demonstrated quality-of-life benefit, not proof of equivalence or absence of other benefits. Full-text and independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E665",
+          "locator": "https://doi.org/10.1016/S0140-6736(18)31308-4",
+          "preferred_source_id": "E665"
+        }
+      ],
+      "themes": [
+        "T33"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C313",
+      "priority": "first-pass",
+      "proposition": "A 2019 nonrandomized comparison of 366 adults aged 65 or older with multiple chronic conditions reported greater reduction in treatment burden with patient priorities care than usual care, with more medications stopped and fewer self-management tasks and diagnostic tests added.",
+      "design": "Nonrandomized clinical trial",
+      "setting": "Older adults with multiple chronic conditions, US ambulatory care",
+      "comparator": "Patient priorities care versus usual care",
+      "outcome": "Patient-reported treatment burden and documented care changes",
+      "existing_locator": "Primary publisher-indexed Key Points and Results",
+      "existing_limitations": "Selection, confounding, self-reported outcomes and recorded process measures; no causal certainty, benefit from stopping medications in every patient, or AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E666",
+          "locator": "https://doi.org/10.1001/jamainternmed.2019.4235",
+          "preferred_source_id": "E666"
+        }
+      ],
+      "themes": [
+        "T33"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C314",
+      "priority": "first-pass",
+      "proposition": "A 2024 nonrandomized controlled trial of 264 older adults reported no statistically significant differences between patient priorities care and usual care in treatment burden, shared medication decision-making and nonhealthy days.",
+      "design": "Nonrandomized controlled trial",
+      "setting": "Older adults with multiple conditions, US",
+      "comparator": "Patient priorities-aligned care versus usual care",
+      "outcome": "Treatment burden, shared prescribing decisions and nonhealthy days",
+      "existing_locator": "Primary publisher-indexed Key Points and PubMed abstract",
+      "existing_limitations": "Exploratory nonrandomized comparison; nonsignificance is not equivalence; numerical intervals not extracted due to ambiguity in indexed text. No AI-specific effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E667",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2023.52666",
+          "preferred_source_id": "E667"
+        }
+      ],
+      "themes": [
+        "T33"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C315",
+      "priority": "first-pass",
+      "proposition": "A 2025 updated systematic review identified 33 eligible studies (12,569 participants), of which 26 with 9,449 participants contributed to meta-analysis. The authors reported little statistically significant evidence of benefit for most primary outcomes; healthcare-cost evidence was sparse.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Primary and community care multimorbidity interventions, studies through 30 September 2024",
+      "comparator": "Medicines management, self-management support, or care coordination plus self-management support versus usual care",
+      "outcome": "Quality of life, utilization and costs",
+      "existing_locator": "Publisher-indexed Abstract Results and study characteristics; PubMed bibliographic record",
+      "existing_limitations": "Heterogeneous interventions, populations and designs; overlaps previous review; limited cost evidence; no AI-specific effect or independent appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E668",
+          "locator": "https://doi.org/10.1093/fampra/cmaf085",
+          "preferred_source_id": "E668"
+        }
+      ],
+      "themes": [
+        "T33"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C316",
+      "priority": "first-pass",
+      "proposition": "For care coordination plus self-management support, the 2025 review reported fewer patients experiencing hospitalization (OR 0.56, 95% CI 0.39–0.81; two RCTs, 497 participants, review authors' moderate certainty), alongside more outpatient visits (mean difference 0.38/year, 95% CI 0.17–0.59; review authors' moderate certainty).",
+      "design": "Systematic review pooled outcome-specific comparisons",
+      "setting": "Subsets of primary/community care multimorbidity studies",
+      "comparator": "Care coordination plus self-management support versus usual care",
+      "outcome": "Hospitalization occurrence and outpatient visit frequency",
+      "existing_locator": "Publisher-indexed Results: care coordination plus self-management support and summary-of-findings tables",
+      "existing_limitations": "Distinct subsets and endpoints; no direct proof of substitution, savings or causal effect of AI; review-author GRADE not independently reassessed.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E668",
+          "locator": "https://doi.org/10.1093/fampra/cmaf085",
+          "preferred_source_id": "E668"
+        }
+      ],
+      "themes": [
+        "T33"
+      ],
+      "recommendations": [],
       "review_status": "pending"
     }
   ]

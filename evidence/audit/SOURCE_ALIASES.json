@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "notice": "Editorial identity reconciliation based on exact primary locators and matching registered identities. Stable legacy source IDs remain valid. Does not establish independent trials, duplicate study families across different URLs, claim support, or scientific appraisal.",
+  "schema_version": 2,
+  "notice": "Editorial identity reconciliation based on exact primary locators or explicitly shared authoritative DOI/PubMed keys on bibliographic identity lines. Stable legacy source IDs remain valid. Identity is not independent study count, claim support or scientific appraisal.",
   "groups": [
     {
       "canonical": "E005",
@@ -50,6 +50,38 @@
         "E291"
       ],
       "reason": "Same OECD/European Commission digital implementation gap chapter, exact primary locator; preserve chapter-specific extraction notes."
+    },
+    {
+      "canonical": "E577",
+      "aliases": [
+        "E226"
+      ],
+      "reason": "Same WHO 2023 second-edition WISN manual, exact WHO publication URL and ISBN 9789240070066."
+    },
+    {
+      "canonical": "E600",
+      "aliases": [
+        "E516"
+      ],
+      "reason": "Same Larsen et al. 2018 downtime article, exact DOI; retain abstract and full-HTML extraction histories."
+    },
+    {
+      "canonical": "E248",
+      "aliases": [
+        "E093"
+      ],
+      "basis": "publication_key",
+      "publication_key": "pmid:42912144",
+      "reason": "Same published Science sequential diagnosis article; PubMed identifier explicitly registered on both bibliographic lines."
+    },
+    {
+      "canonical": "E241",
+      "aliases": [
+        "E305"
+      ],
+      "basis": "publication_key",
+      "publication_key": "doi:10.1016/j.jchf.2026.103422",
+      "reason": "Same final LINK-HF2 publication; common DOI explicitly registered on both bibliographic lines."
     }
   ]
 }

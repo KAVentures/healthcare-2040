@@ -96,3 +96,7 @@ Added E665, E666, E667, E668, E669 and C312, C313, C314, C315, C316, C317; updat
 ## 6 December 2026: additional editorial and implementation checkpoint
 
 Three audience-specific supplier continuity and comparative diagnostic reasoning additions, and the ten-chapter reader navigation, have been merged. The [targeted endpoint recheck](ENDPOINT_RECHECK_2026_12_06.md) records explicit access limitations; the [publication identity review](../../evidence/audit/PUBLICATION_IDENTITY_RECHECK_20261206.md) identifies four same-publication pairs without deleting stable IDs. These are source-support and identity checks, not independent scientific appraisal. Generated release snapshots and formal alias reconciliation require a complete checkout and validated regeneration before a new release candidate.
+
+## 6 December 2026: formal publication-identity and release-output refresh
+
+The four previously documented identity pairs are now formally declared, with exact-primary and validated shared DOI/PMID routes. The pure release model passed 1430 structural assertions against the pinned canonical registers and all nine generated outputs were regenerated. There are 317 registered claims, 33 themes and 11 declared publication identity groups. No independent appraisal, clinical validation, native filesystem CLI execution or release approval is implied.
