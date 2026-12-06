@@ -1,12 +1,12 @@
 # Cross-edition reading and review map
 
-Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. Pinned structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
+Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. Structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 46 registered themes to actual headings in all three manuscripts at commit [92566a577b5e](https://github.com/KAVentures/healthcare-2040/tree/92566a577b5e47a730a4f097ce65f250be7f0fcb). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 50 registered themes to actual headings in all three working manuscripts, based on [8ba2d7585909](https://github.com/KAVentures/healthcare-2040/tree/8ba2d758590989b5812d24017ed1e2058f181ac0) with the older-adult diabetes evidence correction applied in this increment. Links point to the working manuscripts. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
-A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
+A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md).
 
 | Theme | Registered claims | Policymakers | Healthcare professionals | Public |
 |---|---:|---|---|---|
@@ -56,16 +56,20 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T44: Kidney care, actionable decision support and longitudinal outcomes | 7 | [Kidney care: invest in outcomes rather than alert volume](../policymakers/BOOK.md#kidney-care-invest-in-outcomes-rather-than-alert-volume) | [Kidney care: detection, clinical decisions and longitudinal follow-up](../healthcare-professionals/BOOK.md#kidney-care-detection-clinical-decisions-and-longitudinal-follow-up) | [Kidney care: a warning is not the same as better health](../public/BOOK.md#kidney-care-a-warning-is-not-the-same-as-better-health) |
 | T45: Respiratory diagnosis, pulmonary rehabilitation and monitored response | 5 | [Invest in complete respiratory pathways, not isolated interpretation](../policymakers/BOOK.md#invest-in-complete-respiratory-pathways-not-isolated-interpretation) | [Connect respiratory intelligence to examination and rehabilitation](../healthcare-professionals/BOOK.md#connect-respiratory-intelligence-to-examination-and-rehabilitation) | [Better breathing care needs more than a computer reading a test](../public/BOOK.md#better-breathing-care-needs-more-than-a-computer-reading-a-test) |
 | T46: Cardiovascular detection, actual clinical response and economic outcomes | 6 | [Fund cardiovascular detection only with a credible response pathway](../policymakers/BOOK.md#fund-cardiovascular-detection-only-with-a-credible-response-pathway) | [Separate cardiovascular prediction, diagnosis and clinical response](../healthcare-professionals/BOOK.md#separate-cardiovascular-prediction-diagnosis-and-clinical-response) | [Finding a heart problem earlier should lead to better care](../public/BOOK.md#finding-a-heart-problem-earlier-should-lead-to-better-care) |
+| T47: Dermatology triage, diagnostic follow-through and equitable access | 5 | [Commission skin lesion triage with measured equity and safety](../policymakers/BOOK.md#commission-skin-lesion-triage-with-measured-equity-and-safety) | [Keep dermatology triage distinct from diagnosis and discharge](../healthcare-professionals/BOOK.md#keep-dermatology-triage-distinct-from-diagnosis-and-discharge) | [A skin photograph should lead to appropriate care](../public/BOOK.md#a-skin-photograph-should-lead-to-appropriate-care) |
+| T48: Diabetes technology, bounded automated treatment and device continuity | 8 | [Bounded automation in diabetes: fund outcomes and continuity](../policymakers/BOOK.md#bounded-automation-in-diabetes-fund-outcomes-and-continuity) | [Evaluate automated diabetes treatment as a complete device and care system](../healthcare-professionals/BOOK.md#evaluate-automated-diabetes-treatment-as-a-complete-device-and-care-system) | [Diabetes technology should reduce burden without taking away support](../public/BOOK.md#diabetes-technology-should-reduce-burden-without-taking-away-support) |
+| T49: Perioperative prediction, active comparators and clinical outcomes | 5 | [Perioperative modernization: compare prediction against the best simpler service](../policymakers/BOOK.md#perioperative-modernization-compare-prediction-against-the-best-simpler-service) | [Intraoperative intelligence must improve care, not just prediction](../healthcare-professionals/BOOK.md#intraoperative-intelligence-must-improve-care-not-just-prediction) | [Safer surgery depends on the whole team and service](../public/BOOK.md#safer-surgery-depends-on-the-whole-team-and-service) |
+| T50: Antimicrobial stewardship, clinical appropriateness and resistance-aware care | 7 | [Antimicrobial stewardship: improve appropriateness without rationing care](../policymakers/BOOK.md#antimicrobial-stewardship-improve-appropriateness-without-rationing-care) | [Make stewardship a closed clinical and microbiology loop](../healthcare-professionals/BOOK.md#make-stewardship-a-closed-clinical-and-microbiology-loop) | [Use antibiotics appropriately while preserving access to needed treatment](../public/BOOK.md#use-antibiotics-appropriately-while-preserving-access-to-needed-treatment) |
 
 ## Structural validation
 
-At the pinned revision all 138 theme-to-edition entries resolved to 160 exact heading references, including expanded numeric ranges. All 393 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+All 150 theme-to-edition entries resolved to 172 exact heading references. All 418 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 35474 | 327 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 25305 | 198 | 0 | 0 | 0 | 0 | 0 |
-| public | 22644 | 164 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 37595 | 348 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 27261 | 218 | 0 | 0 | 0 | 0 | 0 |
+| public | 24633 | 185 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

@@ -59,3 +59,13 @@ Classify final disposition as: confirmed correction incorporated; no material ch
 ## Related project records
 
 [Evidence policy](../../EVIDENCE_POLICY.md) · [Canonical source register](../SOURCES.md) · [Complete proposed review assignments](REVIEW_ASSIGNMENTS.md) · [Review map](../../blueprint/editorial/READING_AND_REVIEW_MAP.md) · [External review protocol](../../blueprint/editorial/EXTERNAL_REVIEW_PROTOCOL.md).
+
+## Additional source-integrity checks — 6 December 2026
+
+| ID | Source family | Finding and boundary | Next task |
+|---|---|---|---|
+| SI-017 | [E724](../SOURCES.md#e724) | Table-level sign reconciliation: abstract prints +0.2 with wholly negative interval, while opened PMC author manuscript Table 2 reports −0.20 (−0.30 to −0.10). Claim C402 and C418, T48. All three editions carry E724. | Check version of record and supplement; no formal publisher correction or independent appraisal asserted. |
+| SI-018 | [E735](../SOURCES.md#e735), [E737](../SOURCES.md#e737) | November 9 INSPIRE 3 correction changes monitoring numerator to 9219 and adds figure P values. C413/C414, T50; all editions. Correction identity and text verified. | Appraise corrected full article and supplement; do not infer changed primary outcome or a new trial. |
+| SI-019 | [E736](../SOURCES.md#e736) | INSPIRE 4 abstract Results classify days-to-ICU-transfer noninferiority as indeterminate, despite more reassuring summary wording. C415/C416, T50; all editions. | Verify estimand, event population and margin; do not generalize to overall safety. |
+
+These editorial reconciliations and restrictions do not constitute independent review closure.

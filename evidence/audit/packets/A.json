@@ -2372,8 +2372,8 @@
       "setting": "Older adults with type 1 diabetes",
       "comparator": "Three randomized 12-week treatment periods",
       "outcome": "CGM-measured time below range",
-      "existing_locator": "Direct primary abstract Methods and Results",
-      "existing_limitations": "Within-participant analysis; rare adverse events uncertain. Abstract HbA1c direction inconsistent with printed interval; not extracted.",
+      "existing_locator": "Direct primary abstract and PMC author manuscript Table 2",
+      "existing_limitations": "Within-participant analysis; rare adverse events uncertain. Abstract HbA1c sign discrepancy reconciled against Table 2; no formal publisher correction asserted. Independent appraisal pending.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -2740,6 +2740,31 @@
       ],
       "themes": [
         "T50"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C418",
+      "priority": "first-pass",
+      "proposition": "In the same older-adult crossover trial, author-manuscript Table 2 gives adjusted HbA1c difference −0.20 percentage points (95% CI −0.30 to −0.10), hybrid closed-loop versus sensor-augmented pump, reconciling the abstract sign discrepancy. Table 3 reports two ketoacidosis events during hybrid closed-loop and none during the other two treatment periods.",
+      "design": "Secondary and safety outcomes of randomized crossover",
+      "setting": "Same 82 older adults with type 1 diabetes",
+      "comparator": "Three randomized 12-week treatment periods",
+      "outcome": "HbA1c and diabetic ketoacidosis",
+      "existing_locator": "Direct PMC author manuscript Tables 2 and 3",
+      "existing_limitations": "Author manuscript table; no formal published correction established. Outcome-specific denominators differ (HbA1c 76 and 70 in HCL/SAP, safety 81, 80 and 79 across periods); sparse events do not prove differential risk or equivalence. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E724",
+          "locator": "https://doi.org/10.1056/EVIDoa2400200",
+          "preferred_source_id": "E724"
+        }
+      ],
+      "themes": [
+        "T48"
       ],
       "recommendations": [],
       "review_status": "pending"
