@@ -1660,6 +1660,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C392",
+      "priority": "first-pass",
+      "proposition": "In the economic analysis of the same AI-ECG mortality trial, mean 90-day medical costs were $6,204 versus $5,803, with incremental cost $402 (95% CI 61–735) and reported $59,500 per death averted (95% CI −4,657 to 385,950).",
+      "design": "Trial-based economic analysis",
+      "setting": "Same Taiwan trial, payer perspective",
+      "comparator": "AI-ECG alert versus usual care",
+      "outcome": "Cost and incremental cost per death averted",
+      "existing_locator": "PMC Table 1, Cost analysis and limitations",
+      "existing_limitations": "Same clinical cohort as E187, not replication. Excludes key implementation and patient/family costs; short horizon, wide ratio uncertainty; not a QALY result.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E718",
+          "locator": "https://doi.org/10.1038/s41746-025-01735-7",
+          "preferred_source_id": "E718"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

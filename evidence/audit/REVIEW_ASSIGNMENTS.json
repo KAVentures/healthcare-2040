@@ -5641,6 +5641,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominators, missingness, comparator, outcome-specific uncertainty, conflicts, implementation capacity and applicability."
+    },
+    {
+      "claim": "C388",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E716"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+    },
+    {
+      "claim": "C389",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E717"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+    },
+    {
+      "claim": "C390",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E717"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+    },
+    {
+      "claim": "C391",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E187"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+    },
+    {
+      "claim": "C392",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E718"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+    },
+    {
+      "claim": "C393",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E236"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
     }
   ]
 }

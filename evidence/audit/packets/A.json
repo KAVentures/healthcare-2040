@@ -2063,6 +2063,131 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C388",
+      "priority": "first-pass",
+      "proposition": "In the pragmatic EAGLE trial of 22,641 adults without prior heart failure, low ejection fraction was newly diagnosed in 2.1% with AI-ECG clinical support versus 1.6% with usual care.",
+      "design": "Pragmatic cluster randomized trial",
+      "setting": "Routine-care ECG, cluster-randomized clinical teams",
+      "comparator": "Access to AI result versus usual care",
+      "outcome": "New low EF diagnosis",
+      "existing_locator": "Indexed primary abstract",
+      "existing_limitations": "Rounded proportions; diagnosis is not patient benefit; cluster analysis and missingness require full report.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E716",
+          "locator": "https://doi.org/10.1038/s41591-021-01335-4",
+          "preferred_source_id": "E716"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C389",
+      "priority": "first-pass",
+      "proposition": "An October 2026 systematic review of three randomized trials (37,467 total reported participants) gives cluster-adjusted pooled RR 1.36 (95% CI 1.12–1.64) for new low EF diagnoses in Results 3.3.1.",
+      "design": "Systematic review of RCTs",
+      "setting": "US, Taiwan and Nigerian trial settings",
+      "comparator": "AI-enabled screening versus usual care",
+      "outcome": "New low EF diagnosis",
+      "existing_locator": "PMC Results 3.2–3.3.1",
+      "existing_limitations": "Includes EAGLE and related registered trials; intervention and threshold heterogeneity; other estimates and participant totals in same review differ. Not mortality evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E717",
+          "locator": "https://doi.org/10.1111/anec.70248",
+          "preferred_source_id": "E717"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C390",
+      "priority": "first-pass",
+      "proposition": "The same review describes high certainty for new low EF diagnoses and moderate certainty for echo referrals in narrative prose, but Table 2 rates both Low. The abstract/results and summary/table also report differing pooled point estimates or intervals.",
+      "design": "Source-integrity observation",
+      "setting": "Same review",
+      "comparator": "Narrative versus table",
+      "outcome": "Internal reporting consistency",
+      "existing_locator": "PMC Results 3.3, Table 2 and Summary",
+      "existing_limitations": "Do not select a favorable certainty rating or invent reconciliation. Independent appraisal and supplementary analysis required.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E717",
+          "locator": "https://doi.org/10.1111/anec.70248",
+          "preferred_source_id": "E717"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C391",
+      "priority": "first-pass",
+      "proposition": "A 15,965-patient pragmatic AI-ECG alert trial reported 90-day all-cause mortality of 3.6% versus 4.3% with usual care (HR 0.83, 95% CI 0.70–0.99).",
+      "design": "Pragmatic randomized trial",
+      "setting": "Hospital services in Taiwan, 39 physicians",
+      "comparator": "AI report plus warning to physicians versus usual care",
+      "outcome": "90-day all-cause mortality",
+      "existing_locator": "Direct primary abstract",
+      "existing_limitations": "Bundled clinical response, not autonomous intervention or universal mortality reduction; exact mechanism unclear; independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E187",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38684860/",
+          "preferred_source_id": "E187"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C393",
+      "priority": "first-pass",
+      "proposition": "LOOP randomized 6,004 adults aged 70–90 with additional stroke risk factors. Despite more AF diagnoses and anticoagulation, stroke/systemic embolism occurred in 67/1,501 versus 251/4,503 (HR 0.80, 95% CI 0.61–1.05); major bleeding HR 1.26 (0.95–1.69).",
+      "design": "Randomized trial",
+      "setting": "Selected Danish older high-risk population",
+      "comparator": "Implantable loop recorder monitoring versus usual care",
+      "outcome": "Stroke/systemic embolism and major bleeding",
+      "existing_locator": "Direct primary abstract Findings",
+      "existing_limitations": "Non-AI comparator; null superiority does not establish equivalence or individual treatment guidance; funding/disclosures and erratum require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E236",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/34469766/",
+          "preferred_source_id": "E236"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

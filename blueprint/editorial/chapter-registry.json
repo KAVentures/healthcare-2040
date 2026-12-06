@@ -1022,6 +1022,25 @@
       ],
       "qualification": "Separate clinician interpretation, completion/attrition, actual admissions, short-term physical function and global modeled burden. No autonomous diagnosis or treatment; rehabilitation remains a qualified service.",
       "review_status": "pending"
+    },
+    {
+      "id": "T46",
+      "title": "Cardiovascular detection, actual clinical response and economic outcomes",
+      "chapters": {
+        "policymakers": "Fund cardiovascular detection only with a credible response pathway",
+        "healthcare-professionals": "Separate cardiovascular prediction, diagnosis and clinical response",
+        "public": "Finding a heart problem earlier should lead to better care"
+      },
+      "claims": [
+        "C388",
+        "C389",
+        "C390",
+        "C391",
+        "C392",
+        "C393"
+      ],
+      "qualification": "Separate diagnostic yield, patient-level mortality, linked economic report, conventional monitoring counterevidence and review reporting discrepancies. No universal screening or treatment rule.",
+      "review_status": "pending"
     }
   ]
 }
