@@ -3472,3 +3472,18 @@ Primary PubMed Abstract and bibliographic record opened 2026-12-06. Small select
 Levine DM, Desai MP, Findeisen SM, et al. Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial. JAMA Netw Open. 2025;8(12):e2545712. https://doi.org/10.1001/jamanetworkopen.2025.45712 ; https://pubmed.ncbi.nlm.nih.gov/41324962/
 
 Primary publisher HTML Abstract and Methods opened 2026-12-06. Three rural sites; late home transfer, clinical and cost endpoints differ. Not proof of equivalence or AI benefit. Independent appraisal pending.
+
+## E678
+Chen RJ, Wu MS, Tsai LW, Chang SS, Shen Hsiao ST, Lo YS. Integrating a Large Language Model to Streamline Nursing Handover Documentation Across Multiple Hospitals in Taiwan: Development and Implementation Study. J Med Internet Res. 2026;28:e81604. https://doi.org/10.2196/81604 ; https://pubmed.ncbi.nlm.nih.gov/41819121/
+
+Direct publisher HTML metadata, Methods, Results, Tables 8 and 10–11, Discussion and Limitations checked 2026-12-06. One month preintegration and three months postintegration; documentation log comparisons, no randomized patient outcomes. Table 10 aggregate FTE values differ from discussion summary; retain table and arithmetic, not staffing reductions. Structured vital-sign generation was abandoned following observed hallucinations; formal fidelity and reliability evaluation absent.
+
+## E679
+Wieben A, Pfaff J, Baumann MR et al. Protocol for an EHR-embedded pragmatic randomized controlled trial of ambient AI to reduce nursing staff documentation time. Contemp Clin Trials. 2026;172:108534. Published online 19 November 2026. https://doi.org/10.1016/j.cct.2026.108534 ; https://pubmed.ncbi.nlm.nih.gov/43057368/
+
+Direct PubMed metadata and abstract checked 2026-12-06. Published trial protocol, not comparative results. Unit-randomized closed-cohort stepped wedge, three inpatient medical/surgical units; NCT07456241. Vendor staff participated in project workgroups; authors report trial not vendor funded. No effect claim.
+
+## E680
+McHugh MD, Aiken LH, Sloane DM, Windsor C, Douglas C, Yates P. Effects of nurse-to-patient ratio legislation on nurse staffing and patient mortality, readmissions, and length of stay: a prospective study in a panel of hospitals. Lancet. 2021;397(10288):1905–1913. https://doi.org/10.1016/S0140-6736(21)00768-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8408834/
+
+Direct PMC full text metadata, methods and Tables 3–4 opened 2026-12-06. Nonrandom prospective panel of 27 intervention and 28 comparison hospitals; staffing-linked subset 36 hospitals. Conventional staffing policy, not AI or universal staffing threshold. Survey and residual confounding limits; independent appraisal pending.

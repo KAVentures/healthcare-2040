@@ -1,14 +1,14 @@
 {
-  "source_records": 672,
-  "claim_records": 323,
+  "source_records": 680,
+  "claim_records": 336,
   "recommendation_records": 12,
-  "theme_records": 34,
+  "theme_records": 37,
   "claim_statuses": {
     "discovery": 1,
-    "extracted": 322
+    "extracted": 335
   },
   "claim_certainty": {
-    "not assessed": 323
+    "not assessed": 336
   },
   "duplicate_source_ids": [],
   "duplicate_claim_ids": [],
@@ -192,7 +192,7 @@
   "unknown_recommendation_claim_links": [],
   "unknown_theme_claim_links": [],
   "claims_not_in_theme_registry": [],
-  "review_assignment_records": 323,
+  "review_assignment_records": 336,
   "review_package_count": 5,
   "unassigned_review_claims": [],
   "duplicate_review_claims": [],

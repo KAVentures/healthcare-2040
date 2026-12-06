@@ -5334,6 +5334,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Related outcomes in same cohort, not replication. Activity not surrogate for every health outcome; experience exploratory. Independent appraisal pending."
+    },
+    {
+      "id": "C332",
+      "type": "observation",
+      "text": "Across three Taiwanese hospitals, a pre/post nursing handover documentation study reported shorter logged completion times after LLM integration; the pre-versus-post coefficient in Table 8 was 63.48 seconds (95% CI 53.81–73.16).",
+      "sources": [
+        "E678"
+      ],
+      "locator": "Table 8, Results",
+      "setting": "Three hospitals in one health system; nursing handover logs",
+      "comparator": "One preintegration month versus three postintegration months",
+      "outcome": "Per-patient document completion time",
+      "design": "Uncontrolled pre/post implementation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Limited baseline, unavailable nurse identifiers, incomplete reliability and acuity metrics; no patient outcome or causal guarantee."
+    },
+    {
+      "id": "C333",
+      "type": "observation",
+      "text": "Table 10 modeled aggregate monthly savings of 474–981 hours across the three hospitals; its monthly total FTE range spans 2.96–6.13 at 160 hours per FTE-month. The discussion's 0.7–1.8 FTE aggregate wording is inconsistent with Table 10.",
+      "sources": [
+        "E678"
+      ],
+      "locator": "Table 10 and Discussion",
+      "setting": "Three Taiwanese hospitals",
+      "comparator": "Modeled time from observed pre/post ranges",
+      "outcome": "Estimated hours and FTE-equivalent opportunity",
+      "design": "Modeled economic analysis within implementation study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Range is an extrema-based scenario, not confidence interval; FTE arithmetic is not roster capacity, actual cost saving or causal estimate. Do not silently reconcile contradictory discussion."
+    },
+    {
+      "id": "C334",
+      "type": "observation",
+      "text": "The same study reports stopping LLM-based structured vital-sign extraction after occasional hallucinations, including an undocumented temperature value, and replacing it with direct vital-sign display.",
+      "sources": [
+        "E678"
+      ],
+      "locator": "Safety Considerations and Hallucination Mitigation; Limitations",
+      "setting": "Nursing information system development",
+      "comparator": "Generated structured values versus direct display",
+      "outcome": "Observed development failure and architecture response",
+      "design": "Implementation report",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No formal error rate, gold-standard fidelity evaluation or independent safety validation."
+    },
+    {
+      "id": "C335",
+      "type": "observation",
+      "text": "A November 2026 publication describes a three-unit, unit-randomized stepped-wedge trial of ambient nursing documentation AI with primary outcome documentation time per shift hour.",
+      "sources": [
+        "E679"
+      ],
+      "locator": "Abstract, Methods and trial identifier",
+      "setting": "Three inpatient medical/surgical units",
+      "comparator": "Staged unit-randomized implementation",
+      "outcome": "Planned primary endpoint from audit logs",
+      "design": "Trial protocol",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No comparative efficacy result reported; differential exposure and training require assessment."
+    },
+    {
+      "id": "C336",
+      "type": "observation",
+      "text": "In a nonrandom Queensland hospital staffing-policy evaluation, one fewer patient per nurse in the staffing-linked analysis was associated with mortality OR 0.93 (95% CI 0.86–0.99), 7-day readmission OR 0.93 (0.89–0.97) and length-of-stay IRR 0.97 (0.94–0.99).",
+      "sources": [
+        "E680"
+      ],
+      "locator": "Table 4 and Methods",
+      "setting": "36 hospitals with reliable staffing measures within 55-hospital prospective panel",
+      "comparator": "Changes in nurse staffing over time with model adjustment",
+      "outcome": "Patient outcomes",
+      "design": "Quasi-experimental prospective panel",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Staffing not randomized; nurse surveys and residual confounding; odds/rate ratios not absolute risks. Not evidence of AI substitution or a universal staffing rule."
     }
   ]
 }

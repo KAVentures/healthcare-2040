@@ -849,6 +849,24 @@
       ],
       "qualification": "Selected older-patient systematic review; urban trial nested in review and rural trial separate. Cost scope, selection and outcomes differ. No universal savings, equivalence or AI effect.",
       "review_status": "pending"
+    },
+    {
+      "id": "T37",
+      "title": "Nursing handover, staffing and bedside capacity",
+      "chapters": {
+        "policymakers": "Protect nursing capacity while removing unnecessary documentation",
+        "healthcare-professionals": "Make nursing handovers safer and preserve bedside capacity",
+        "public": "Give nurses more time for people, not fewer nurses by assumption"
+      },
+      "claims": [
+        "C332",
+        "C333",
+        "C334",
+        "C335",
+        "C336"
+      ],
+      "qualification": "Separate documentation implementation, modeled opportunity value, development failure, pending trial protocol and conventional staffing outcomes. No general staffing substitution or AI clinical outcome claim.",
+      "review_status": "pending"
     }
   ]
 }
