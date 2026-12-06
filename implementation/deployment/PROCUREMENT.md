@@ -30,3 +30,7 @@ Do not assume the same model performance transfers between products: retrieval, 
 Favor modular procurement and reversible commitments where feasible. Specify pilot outcomes and scale conditions, data portability and independent evaluation access, security and incident obligations, material-change notice and exit mechanisms. A fixed calendar renewal is not evidence that a system remains beneficial. Conversely, use shared assessments and reusable integrations to accelerate adoption when evidence supports it.
 
 No universal procurement threshold or legal contract clause is established here. Country-specific legal and payment issues belong in the jurisdiction profiles.
+
+## Demonstrate an exercisable exit
+
+Use the [supplier exit and continuity playbook](SUPPLIER_EXIT_AND_CONTINUITY.md) as a proposed contract-assessment and tabletop companion. Before scale, ask for a provider-side obligation inventory, versioned semantic transfer fixtures, receiving-side verification, funded continuity arrangements, total transition-cost estimate and a tested authority handoff. An export format or supplier assurance alone is not an operational exit plan.

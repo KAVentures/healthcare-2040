@@ -742,6 +742,12 @@ Medical-device life-cycle guidance emphasizes ongoing monitoring and managing re
 The [versioned monitoring playbook](../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) proposes practical records for actual exposure, review, change assessment, clinical continuity, pause and restart. Its linked mathematical research uses fictional finite cohorts and explicit sampling assumptions. It is not a clinical guideline or authorization to change patient care.
 
 
+## Preserve clinical responsibility when a supplier changes
+
+A new AI product or record interface does not close an outstanding referral, result or follow-up. During a locally approved migration, the service should identify the accountable owner, preserve clinically relevant source information and amendments, and independently reconcile prior effects before repeating a potentially duplicate action. The [supplier exit and continuity playbook](../../implementation/deployment/SUPPLIER_EXIT_AND_CONTINUITY.md) provides proposed tabletop cases for missing tasks, delayed acknowledgments, inconsistent units, restricted access and inadequate fallback staffing. FHIR capability and mapping documents are not evidence that a specific clinical record is correctly interpreted.[^hc-e377][^hc-e382]
+
+Historical EHR downtime research describes testing delays and incomplete paper records; it does not quantify the clinical effect of AI migration.[^hc-e515] Protect the capacity needed for conventional care, record unresolved discrepancies, and use approved escalation and fallback routes when safe continuity cannot be established. Do not treat successful import, message delivery or software restart as verified clinical resolution.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1011,3 +1017,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).
+
+[^hc-e377]: HL7 International. FHIR R4 (4.0.1): CapabilityStatement. https://hl7.org/fhir/R4/capabilitystatement.html. Version-specific specification and scope limitations rechecked 2026-12-06. [Canonical E377](../../evidence/SOURCES.md#e377).
+
+[^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
