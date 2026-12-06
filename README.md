@@ -665,3 +665,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Whole-pathway access and completed care](implementation/portfolio/whole-pathway-access/README.md): operational and measurement playbooks, finite-horizon queue and uncertain completion-time research, 20 proposed stress cases, commissioning record. Fictional resource examples, not clinical or waiting-time estimates.
 
 - [Oral healthcare and dental AI](implementation/workforce/ORAL_HEALTH_AND_DENTAL_AI.md): WHO burden/access context, controlled dental reader evidence, review limitations, reporting-discrepancy check, treatment appropriateness, synthetic loss/cost illustrations and 20 proposed stress cases; three-edition integration. 1502 structural release assertions passed; no clinical deployment claim.
+
+- [Kidney care and accountable decision support](implementation/workforce/KIDNEY_CARE_AND_DECISION_SUPPORT.md): separate AKI, CKD and transplant pathways, four randomized trials, protocol reconciliation, response-capacity arithmetic and 20 proposed stress cases; three-edition integration. 1512 structural release assertions passed; no clinical deployment claim.

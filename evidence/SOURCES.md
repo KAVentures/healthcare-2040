@@ -3623,3 +3623,28 @@ Direct PMC HTML metadata, Methods sections 2.3–2.7, Results, Table 1 and Discu
 Wu Y, Hou X, Ding P, et al. Multicentre Evaluation of AI-Assisted Caries Detection on Panoramic Radiographs Among Early-Career Dentists. Int Dent J. 2026;76(6):109812. https://doi.org/10.1016/j.identj.2026.109812 ; https://pubmed.ncbi.nlm.nih.gov/42710159/
 
 Direct PubMed metadata, abstract, affiliations and conflict statement opened 2026-12-06; PMC blocked. Multi-reader comparison on 402 anonymized images; tooth-level and case-level denominators differ. Standalone specificity point estimate 98.4% falls outside its printed 76.0–82.4% interval (duplicates sensitivity interval); unresolved, not used as quantitative evidence. Three authors affiliated with DeepCare; declared no relevant conflicts. Independent full-text appraisal pending.
+
+## E707
+Wilson FP, Martin M, Yamamoto Y, et al. Electronic health record alerts for acute kidney injury: multicenter, randomized clinical trial. BMJ. 2021;372:m4786. doi:10.1136/bmj.m4786. https://pubmed.ncbi.nlm.nih.gov/33461986/
+
+Accessed 2026-12-06. Direct PubMed abstract, bibliographic metadata and disclosures inspected. Conventional electronic alert, not a generative AI trial; site subgroup results require cautious interpretation.
+
+## E708
+Aklilu AM, Menez S, Baker ML, et al. Early, Individualized Recommendations for Hospitalized Patients With Acute Kidney Injury: A Randomized Clinical Trial. JAMA. 2024;332(24):2081–2090. doi:10.1001/jama.2024.22718. https://pmc.ncbi.nlm.nih.gov/articles/PMC11669049/
+
+Accessed 2026-12-06. Indexed primary article abstract and Table 2 results inspected; direct publisher and PMC HTML access blocked. Human physician/pharmacist kidney action team, not AI; recommendation-level process and patient-level outcome denominators differ.
+
+## E709
+Zheng X, Hui M, Yang H, et al. Clinical Decision Support for Chronic Kidney Disease in Primary Care: A Cluster Randomized Clinical Trial. JAMA Network Open. 2026;9(5):e2611112. doi:10.1001/jamanetworkopen.2026.11112. https://pubmed.ncbi.nlm.nih.gov/42101841/
+
+Accessed 2026-12-06. Direct PubMed metadata and abstract inspected. Six-month phase 1 report, both arms received specialist training; 36-month phase 2 clinical endpoint not reported in this publication.
+
+## E710
+Osmanodja B, Spencker JJ, Ömeroğlu ÖE, et al. Randomized trial of electronic health record implemented AI risk prediction in kidney transplant care. npj Digital Medicine. 2026;9(1):373. doi:10.1038/s41746-026-02757-5. https://pubmed.ncbi.nlm.nih.gov/42135463/
+
+Accessed 2026-12-06. Direct PubMed metadata and abstract plus indexed publisher Methods/Discussion inspected; direct publisher full text blocked. Small trial, low/variable tool use; registration identifier in abstract appears truncated relative to Methods and protocol.
+
+## E711
+Study protocol for the kidney transplant AI risk prediction trial. JMIR Research Protocols. 2024. doi:10.2196/54857. https://pubmed.ncbi.nlm.nih.gov/38557315/
+
+Accessed 2026-12-06. Indexed protocol primary publication inspected; same study as E710, not independent efficacy evidence. Protocol registration NCT06056518, planned enrollment 122; report randomized 76.

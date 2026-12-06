@@ -1,11 +1,11 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 375 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 382 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 79 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 154 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 161 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 64 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 45 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
@@ -387,5 +387,12 @@ Generated from the current canonical registers. Editorial triage only. 375 claim
 | C373 | A | first-pass | E705 | T43 | — |
 | C374 | A | first-pass | E706 | T43 | — |
 | C375 | A | first-pass | E706 | T43 | — |
+| C376 | B | first-pass | E707 | T44 | — |
+| C377 | B | first-pass | E707 | T44 | — |
+| C378 | B | first-pass | E708 | T44 | — |
+| C379 | B | first-pass | E708 | T44 | — |
+| C380 | B | first-pass | E709 | T44 | — |
+| C381 | B | first-pass | E710 | T44 | — |
+| C382 | B | first-pass | E710, E711 | T44 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
