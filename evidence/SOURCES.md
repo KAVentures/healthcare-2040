@@ -3603,3 +3603,23 @@ Opened Duke institutional primary abstract reproduction and metadata; publisher-
 The NICUSeq Study Group. Effect of Whole-Genome Sequencing on the Clinical Management of Acutely Ill Infants With Suspected Genetic Disease: A Randomized Clinical Trial. JAMA Pediatr. 2021;175(12):1218–1226. https://doi.org/10.1001/jamapediatrics.2021.3496 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8477301/
 
 Opened primary PMC HTML Abstract, Methods and Table 2, checked PubMed indexed bibliographic identity on 2026-12-06. Time-delayed randomized WGS result return; different denominators for diagnosis and management, sponsor Illumina as described in primary report. Not an AI effect, proof of improved survival or equivalence. Independent appraisal pending.
+
+## E703
+World Health Organization. Oral health. Fact sheet, 17 March 2025. https://www.who.int/news-room/fact-sheets/detail/oral-health
+
+Direct official WHO HTML Key facts, Access and policy sections opened 2026-12-06. Approximate global burden as reported in 2025 fact sheet, not a 2026 count or attributable AI-preventable fraction; national costs, prevalence and UHC coverage differ.
+
+## E704
+Mertens S, Krois J, Garcia Cantu A, Arsiwala LT, Schwendicke F. Artificial intelligence for caries detection: Randomized trial. J Dent. 2021;115:103849. https://doi.org/10.1016/j.jdent.2021.103849 ; https://pubmed.ncbi.nlm.nih.gov/34656656/
+
+Indexed primary PubMed and publisher abstracts and bibliographic record checked 2026-12-06; direct access blocked. Randomized crossover reader study, 22 dentists, bitewing task; includes treatment decisions but not actual delivered treatment or patient outcomes. Included in E705; full-text appraisal pending.
+
+## E705
+Chaple Gil AM, Suazo Galdames IC, Pereda Vázquez L, Santiesteban Velázquez M, Menendez JJ. Diagnostic Accuracy of Artificial Intelligence for Dental Caries Detection Across Clinical Imaging Modalities: A Systematic Review and Descriptive Synthesis. Diagnostics (Basel). 2026;16(18):2995. https://doi.org/10.3390/diagnostics16182995 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13605960/
+
+Direct PMC HTML metadata, Methods sections 2.3–2.7, Results, Table 1 and Discussion opened 2026-12-06. 29 reports/28 studies, five independent external datasets, very-low-certainty judgments by review authors. Unvalidated bulk exclusion of 130,245 records and incomplete audit trail; no pooled estimate. Includes Mertens; full supplementary and independent appraisal pending.
+
+## E706
+Wu Y, Hou X, Ding P, et al. Multicentre Evaluation of AI-Assisted Caries Detection on Panoramic Radiographs Among Early-Career Dentists. Int Dent J. 2026;76(6):109812. https://doi.org/10.1016/j.identj.2026.109812 ; https://pubmed.ncbi.nlm.nih.gov/42710159/
+
+Direct PubMed metadata, abstract, affiliations and conflict statement opened 2026-12-06; PMC blocked. Multi-reader comparison on 402 anonymized images; tooth-level and case-level denominators differ. Standalone specificity point estimate 98.4% falls outside its printed 76.0–82.4% interval (duplicates sensitivity interval); unresolved, not used as quantitative evidence. Three authors affiliated with DeepCare; declared no relevant conflicts. Independent full-text appraisal pending.
