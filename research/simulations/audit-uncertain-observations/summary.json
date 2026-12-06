@@ -1,0 +1,188 @@
+{
+  "status": "synthetic fixed-size simple random sample, arbitrary observation corruption within stipulated bounds",
+  "tally": {
+    "designs": 135,
+    "truthDesigns": 1630,
+    "truthBudgetContexts": 14670,
+    "sampleCountVisits": 42210,
+    "observationChecks": 228270,
+    "robustCoverageChecks": 14670,
+    "naiveNegativeBelow95": 10171,
+    "naiveCompleteCaseBelow95": 8938,
+    "robustBelow95": 0,
+    "robustContainsExactChecks": 49140,
+    "logicalBoundChecks": 49140
+  },
+  "min": {
+    "robust": {
+      "num": "200",
+      "den": "210",
+      "p": 0.9523809523809523,
+      "N": 10,
+      "n": 4,
+      "K": 5,
+      "m": 0,
+      "e": 0
+    },
+    "negative": {
+      "num": "0",
+      "den": "2",
+      "p": 0,
+      "N": 2,
+      "n": 1,
+      "K": 0,
+      "m": 0,
+      "e": 1
+    },
+    "completeCase": {
+      "num": "0",
+      "den": "2",
+      "p": 0,
+      "N": 2,
+      "n": 1,
+      "K": 0,
+      "m": 0,
+      "e": 1
+    }
+  },
+  "worked": [
+    {
+      "N": 100,
+      "y": 12,
+      "f": 6,
+      "u": 2,
+      "e": 0,
+      "logical": [
+        12,
+        94
+      ],
+      "robust": [
+        39,
+        86
+      ],
+      "naiveNegative": [
+        39,
+        79
+      ],
+      "naiveCompleteCase": [
+        44,
+        85
+      ]
+    },
+    {
+      "N": 100,
+      "y": 12,
+      "f": 6,
+      "u": 2,
+      "e": 1,
+      "logical": [
+        11,
+        95
+      ],
+      "robust": [
+        34,
+        90
+      ],
+      "naiveNegative": [
+        39,
+        79
+      ],
+      "naiveCompleteCase": [
+        44,
+        85
+      ]
+    },
+    {
+      "N": 100,
+      "y": 12,
+      "f": 6,
+      "u": 2,
+      "e": 2,
+      "logical": [
+        10,
+        96
+      ],
+      "robust": [
+        30,
+        93
+      ],
+      "naiveNegative": [
+        39,
+        79
+      ],
+      "naiveCompleteCase": [
+        44,
+        85
+      ]
+    },
+    {
+      "N": 100,
+      "y": 12,
+      "f": 6,
+      "u": 2,
+      "e": 5,
+      "logical": [
+        7,
+        99
+      ],
+      "robust": [
+        18,
+        99
+      ],
+      "naiveNegative": [
+        39,
+        79
+      ],
+      "naiveCompleteCase": [
+        44,
+        85
+      ]
+    },
+    {
+      "N": 20,
+      "y": 12,
+      "f": 6,
+      "u": 2,
+      "e": 1,
+      "logical": [
+        11,
+        15
+      ],
+      "robust": [
+        11,
+        15
+      ],
+      "naiveNegative": [
+        12,
+        12
+      ],
+      "naiveCompleteCase": [
+        12,
+        14
+      ]
+    },
+    {
+      "N": 100,
+      "y": 0,
+      "f": 0,
+      "u": 20,
+      "e": 1,
+      "logical": [
+        0,
+        100
+      ],
+      "robust": [
+        0,
+        100
+      ],
+      "naiveNegative": [
+        0,
+        15
+      ],
+      "naiveCompleteCase": [
+        0,
+        100
+      ]
+    }
+  ]
+}
