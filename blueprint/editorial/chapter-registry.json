@@ -1059,6 +1059,26 @@
       ],
       "qualification": "Distinguish selected diagnostic performance, counterfactual triage workload, actual outcomes and product-specific conditional policy; no autonomous discharge authorization.",
       "review_status": "pending"
+    },
+    {
+      "id": "T48",
+      "title": "Diabetes technology, bounded automated treatment and device continuity",
+      "chapters": {
+        "policymakers": "Bounded automation in diabetes: fund outcomes and continuity",
+        "healthcare-professionals": "Evaluate automated diabetes treatment as a complete device and care system",
+        "public": "Diabetes technology should reduce burden without taking away support"
+      },
+      "claims": [
+        "C399",
+        "C400",
+        "C401",
+        "C402",
+        "C403",
+        "C404",
+        "C405"
+      ],
+      "qualification": "Separate glycemic surrogate outcomes, severe adverse events, persistence, comparator strength and device-specific regulatory safety evidence. No generic dosing, product recommendation or authority to automate treatment.",
+      "review_status": "pending"
     }
   ]
 }

@@ -3704,3 +3704,28 @@ Direct PubMed metadata, Methods and Results abstract, author disclosures opened 
 National Institute for Health and Care Excellence. Artificial intelligence (AI) technologies for assessing and triaging skin lesions referred to the urgent suspected skin cancer pathway: early value assessment. HTG746 (formerly HTE24), 2025, updated 2026. https://www.nice.org.uk/guidance/htg746
 
 Indexed official NICE recommendation and evidence-generation HTML sections checked 2026-12-06, direct recommendation opening blocked. Scope: DERM specifically in NHS teledermatology during conditional evidence generation; not DermDx, universal AI authorization or general clinical rule. Evidence-generation plan updated March 2026; local applicability and full text review required.
+
+## E722
+Bionic Pancreas Research Group. Multicenter, Randomized Trial of a Bionic Pancreas in Type 1 Diabetes. N Engl J Med. 2022;387(13):1161–1172. https://doi.org/10.1056/NEJMoa2205225 ; https://pubmed.ncbi.nlm.nih.gov/36170500/
+
+Direct PubMed bibliographic record and indexed primary journal and PMC text checked 2026-12-06. Direct PMC full-text opening blocked. Randomized 13-week trial, 326 participants aged at least 6 years. Some control participants used existing hybrid closed-loop devices; related adult subgroup and extension reports not independent evidence. Rare adverse-event comparison imprecise; independent appraisal pending.
+
+## E723
+Kudva YC, et al. A Randomized Trial of Automated Insulin Delivery in Type 2 Diabetes. N Engl J Med. 2025;392(18):1801–1812. https://doi.org/10.1056/NEJMoa2415948 ; https://pubmed.ncbi.nlm.nih.gov/40105270/
+
+Direct PubMed primary abstract, metadata, funding and registration NCT05785832 opened 2026-12-06. 319 adults with insulin-treated type 2 diabetes; both groups used continuous glucose monitoring. 13-week intermediate glycemic endpoints, manufacturer funding; no lifetime clinical benefit or universal safety inference.
+
+## E724
+Automated Insulin Delivery in Older Adults with Type 1 Diabetes. NEJM Evid. 2025;4(1). https://doi.org/10.1056/EVIDoa2400200 ; https://pubmed.ncbi.nlm.nih.gov/39714936/
+
+Direct PubMed primary abstract and figure descriptions opened 2026-12-06. Randomized crossover of 82 older adults; three 12-week treatment periods. Glycemic time-below-range primary endpoint; severe-event comparisons uncertain. Abstract HbA1c point estimate printed without minus sign despite negative interval; no HbA1c effect quoted. Full-text independent appraisal pending.
+
+## E725
+Jancev M, Snoek FJ, van der Meulen MP, et al. Dual-hormone fully closed-loop therapy versus multiple daily insulin injections or hybrid closed-loop therapy in adults with type 1 diabetes: a multicentre, open-label, randomised controlled trial. Lancet Reg Health Eur. 2026;70:101872. https://doi.org/10.1016/j.lanepe.2026.101872 ; https://researchinformation.umcutrecht.nl/en/publications/dual-hormone-fully-closed-loop-therapy-versus-multiple-daily-insu/
+
+Direct Utrecht institutional record reproducing article abstract, indexed primary publisher abstract and bibliographic identity checked 2026-12-06. Direct publisher opening blocked. Published November 2026; 243 participants, two distinct comparator cohorts. High intervention discontinuation and unequal severe hypoglycemia event counts; do not infer rates or cause without exposure details. Independent full-text appraisal pending.
+
+## E726
+U.S. Food and Drug Administration. FDA Alerts Patients to Regularly Check Diabetes-Related Smartphone Device Alert Settings, Especially Following Phone Hardware or Software Changes: FDA Safety Communication. February 5, 2025. https://www.fda.gov/medical-devices/safety-communications/fda-alerts-patients-regularly-check-diabetes-related-smartphone-device-alert-settings-especially
+
+Direct FDA HTML, date, reported failure mechanisms and recommendations checked 2026-12-06. Historical US safety communication concerning smartphone-dependent alerts, not an incidence estimate, a complete global device-safety review or authorization for any specific device.

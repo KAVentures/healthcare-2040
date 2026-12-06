@@ -1250,6 +1250,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C405",
+      "priority": "first-pass",
+      "proposition": "FDA's February 2025 communication reports missed diabetes device smartphone alerts associated with notification settings, accessories and operating-system compatibility changes.",
+      "design": "Regulatory safety communication",
+      "setting": "US diabetes device safety communication",
+      "comparator": "None",
+      "outcome": "Reported safety failure mechanisms",
+      "existing_locator": "Direct official HTML",
+      "existing_limitations": "Not incidence, current product status or a worldwide legal rule; no specific dosing recommendation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E726",
+          "locator": "https://www.fda.gov/medical-devices/safety-communications/fda-alerts-patients-regularly-check-diabetes-related-smartphone-device-alert-settings-especially",
+          "preferred_source_id": "E726"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
