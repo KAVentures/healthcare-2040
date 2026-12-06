@@ -100,3 +100,7 @@ Three audience-specific supplier continuity and comparative diagnostic reasoning
 ## 6 December 2026: formal publication-identity and release-output refresh
 
 The four previously documented identity pairs are now formally declared, with exact-primary and validated shared DOI/PMID routes. The pure release model passed 1430 structural assertions against the pinned canonical registers and all nine generated outputs were regenerated. There are 317 registered claims, 33 themes and 11 declared publication identity groups. No independent appraisal, clinical validation, native filesystem CLI execution or release approval is implied.
+
+## 6 December 2026: remote monitoring and hospital-level alternatives
+
+Added E673, E674, E675, E676, E677 and C324, C325, C326, C327, C328, C329, C330, C331; reused E177 and E237. The three books and new companion include positive, null and mixed findings. Constituent trials and overlapping reviews are explicitly linked. Source checks include opened primary HTML for BEAT-HF and the rural trial, opened PubMed abstract for the urban trial, and indexed primary text for other reports where direct access failed. 331 claims across 36 themes have complete proposed review coverage. Independent appraisal, local approval, real-world validation and final author review remain pending.

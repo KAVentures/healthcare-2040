@@ -150,3 +150,7 @@ T31 routes C307, C308, C309, C310, C311 to the new diagnostic-quality passages a
 ## 6 December 2026: integrated care for multimorbidity
 
 T33 maps C312, C313, C314, C315, C316, C317 to new passages in all three primary manuscripts. The [companion review](../../research/evidence-reviews/2026-multimorbidity-and-integrated-care.md) distinguishes randomized and nonrandomized evidence, outcome-specific pooled results, resource-use trade-offs and official guidance. Current ledger: 317 registered claims, all assigned for proposed review, not independently appraised.
+
+## 6 December 2026: care beyond hospital walls
+
+T35 routes C324, C325, C326, C327 and existing C084/C233 to remote-monitoring passages. T36 routes C328, C329, C330, C331 and C053 to hospital-at-home passages. The [companion review](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md) distinguishes individual trials and pooled reviews, conventional services from proposed AI extensions, and receiving capacity from nominal digital activity. The ledger contains 331 claims; assignments are editorial, not independent appraisal.

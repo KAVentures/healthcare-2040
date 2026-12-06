@@ -249,6 +249,12 @@ A proposed workflow is to verify the current diagnoses, therapies, monitoring re
 
 Use a medication reconciliation and shared-decision process where appropriate. Preserve the difference between a patient choosing to defer an option and a service failing to deliver it. Reconcile plan changes at transfers of care and maintain an accessible human route. Measure actual clinical outcomes, treatment burden, safety, and whether the plan can be implemented. The proposed [evaluation and service companion](../../research/evidence-reviews/2026-multimorbidity-and-integrated-care.md) describes practical safeguards and research design.
 
+### Know who responds when monitoring detects deterioration
+
+A stream of biometric measurements is not itself a care pathway. Tele-HF and BEAT-HF did not demonstrate improved primary outcomes, while TIM-HF2 showed a benefit for its composite endpoint in a selected population. A 2026 synthesis found favorable pooled estimates but limited ability to choose the best modality for a particular subgroup. [^hc-e673][^hc-e674][^hc-e237][^hc-e675] Ask which clinical service, authority, response time and comparator were actually tested.
+
+In an approved local service, establish data quality, review times, named responders, and how patients obtain urgent help independently of monitoring. A missed measurement is not a reassuring normal finding; an alert is not a diagnosis; attempted contact is not successful contact; a signed order is not completed treatment. Preserve the ordinary clinical route and record disposition. Use AI only within a validated scope, measure whether it creates new work, and test for inappropriate reassurance. See the [implementation companion](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md).
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.
@@ -266,6 +272,12 @@ The goal is not to eliminate professional judgment. It is to make review effecti
 Better models and more reliable evidence may reduce errors substantially on particular tasks. Review itself can correct errors or introduce them. An increasingly capable system should be compared with actual clinical practice and other configurations, rather than automatically require the same review process forever. Independent clinical evidence and applicable authority determine which tasks may be delegated.
 
 When an automated service defers cases, those patients still require actual care. A lower error rate in the accepted branch does not establish better outcomes for everyone. Measure the clinical outcomes, staff work and delays of both branches, including unavailable response and incomplete care. The [comparative safety programme](../../implementation/safety-frontier/README.md) is a research and evaluation guide, not a clinical triage protocol.
+
+### Transfer to home only when the receiving service is ready
+
+Home-based acute treatment can be appropriate for selected people, but it is not merely remote consultation. The 2024 Cochrane review and subsequent rural randomized trial provide setting-specific evidence. The rural trial found improved activity and experience without a significant difference in direct costs or readmissions. [^hc-e177][^hc-e677]
+
+Before a locally authorized transfer, verify the clinical plan, patient agreement, home conditions, medicines and equipment, visiting team availability, communication, pending results, reassessment arrangements, and a functioning return route. Transfer acceptance must be explicit. If indispensable capacity is missing, the usual appropriate care remains available. Do not treat a remote signal as proof that a patient is safe or a home visit has occurred. The [implementation companion](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md) includes failure tests.
 
 ## 8. Learn and maintain independent competence
 
@@ -1102,3 +1114,15 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e671]: Waken RJ, Lou SS, Hofford M et al. Longitudinal effects of ambient artificial intelligence scribe use on documentation burden and financial productivity in primary care: a quasi-experimental study. J Am Med Inform Assoc. 2026;33(12):2207–2214. https://doi.org/10.1093/jamia/ocag151 ; https://pubmed.ncbi.nlm.nih.gov/42893542/. [Canonical E671](../../evidence/SOURCES.md#e671). Indexed primary PubMed metadata and complete abstract rechecked 2026-12-06; direct PubMed and publisher opening blocked. Interrupted time-series of initial access, 220 clinicians, 36 clinics, 314,845 encounters. Published final abstract used, not earlier preprint. Model-based credible intervals, financial productivity not cash saving, nonrandom exposure; independent appraisal pending.
 
 [^hc-e672]: Martini WA, Heaton H, Walker L, Urumov A, Rappaport D, Hodgson N. Ambient Artificial Intelligence Scribe Use and Objective Documentation Effort Among Emergency Physicians. Ann Emerg Med. Published online 27 October 2026. https://doi.org/10.1016/j.annemergmed.2026.08.737 ; https://pubmed.ncbi.nlm.nih.gov/42949694/. [Canonical E672](../../evidence/SOURCES.md#e672). Indexed primary PubMed metadata and complete abstract plus indexed publisher conflict disclosure checked 2026-12-06; direct PubMed and publisher opening blocked. Within-physician observational comparison across 20 EDs, 275 attending physicians; teaching/attestation encounters excluded. Exposure inferred from consent statement in note, not independent confirmation of every use. Corresponding author disclosed rollout champion role; no causal claim or independent appraisal.
+
+[^hc-e673]: Chaudhry SI, Mattera JA, Curtis JP, et al. Telemonitoring in Patients with Heart Failure. N Engl J Med. 2010;363:2301–2309. https://doi.org/10.1056/NEJMoa1010029 ; https://pubmed.ncbi.nlm.nih.gov/21080835/ [Source record E673](../../evidence/SOURCES.md#e673).
+
+[^hc-e674]: Ong MK, Romano PS, Edgington S, et al. Effectiveness of Remote Patient Monitoring After Discharge of Hospitalized Patients With Heart Failure: The Better Effectiveness After Transition–Heart Failure (BEAT-HF) Randomized Clinical Trial. JAMA Intern Med. 2016;176(3):310–318. https://doi.org/10.1001/jamainternmed.2015.7712 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4827701/ [Source record E674](../../evidence/SOURCES.md#e674).
+
+[^hc-e675]: Scholte NTB, Clephas PRD, Boersma E, et al. Telemonitoring modalities in heart failure: comparative effectiveness across the heart failure population—a meta-analysis. npj Digit Med. 2026;9:234. https://doi.org/10.1038/s41746-026-02415-w ; https://pubmed.ncbi.nlm.nih.gov/41667841/ [Source record E675](../../evidence/SOURCES.md#e675).
+
+[^hc-e677]: Levine DM, Desai MP, Findeisen SM, et al. Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial. JAMA Netw Open. 2025;8(12):e2545712. https://doi.org/10.1001/jamanetworkopen.2025.45712 ; https://pubmed.ncbi.nlm.nih.gov/41324962/ [Source record E677](../../evidence/SOURCES.md#e677).
+
+[^hc-e177]: Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev. 2024;3:CD007491. https://doi.org/10.1002/14651858.CD007491.pub3 [Source record E177](../../evidence/SOURCES.md#e177).
+
+[^hc-e237]: Koehler F, Koehler K, Deckwart O, et al. Efficacy of telemedical interventional management in patients with heart failure (TIM-HF2): a randomised, controlled, parallel-group, unmasked trial. Lancet. 2018;392:1047–1057. https://doi.org/10.1016/S0140-6736(18)31880-4 [Source record E237](../../evidence/SOURCES.md#e237).

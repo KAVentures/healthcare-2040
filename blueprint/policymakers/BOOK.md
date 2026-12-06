@@ -307,6 +307,12 @@ A 2025 systematic review included 33 studies and found limited evidence of benef
 
 Evaluate new AI-assisted coordination against a properly staffed conventional service. Count patient and caregiver time, clinical review capacity, medication changes, adverse events and quality of life. Report outcomes separately from utilization and costs. Do not penalize clinically necessary specialist care or assume fewer prescriptions are better. See the [implementation companion](../../research/evidence-reviews/2026-multimorbidity-and-integrated-care.md).
 
+### Commission remote monitoring as an accountable clinical service
+
+Remote monitoring offers a route to earlier support, but the service must do more than transmit measurements. Tele-HF did not improve its composite of readmission or death, and BEAT-HF did not improve its readmission endpoint (C324, C325). By contrast, structured TIM-HF2 remote management reduced days lost to cardiovascular admission or death in its defined population (C084). A 2026 meta-analysis of 79 trials found favorable pooled hospitalization and mortality estimates, but did not identify which patients benefit most from which modality (C326–C327). These studies evaluate different configurations and endpoints, not the incremental effect of AI. [^hc-e673][^hc-e674][^hc-e237][^hc-e675]
+
+**Commission the complete response pathway:** suitable monitoring, patient support, staffed review, clinically authorized action, physical assessment, backup access and verified follow-up. Compare against good ordinary care and a conventional monitored service. Publish missing transmissions, unanswered contacts, action delay, patient burden, appropriate treatment, health outcomes, staffing by role and whole-pathway cost. A future AI may improve prioritization and reduce routine review, but its contribution must be tested separately. The [implementation companion](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md) defines a capacity and evidence plan.
+
 ## 7. Infrastructure, procurement and national governance
 
 The useful life of healthcare integration infrastructure should exceed the useful life of an individual AI model. Procuring a separate closed application for every workflow makes model replacement, independent evaluation and cross-service coordination more difficult. Require portable data and configurations where feasible, defined interfaces, version identifiers, lawful access, monitoring and exit arrangements.
@@ -330,6 +336,12 @@ The implication for policy is to investigate how quickly a genuinely useful capa
 A common evaluation service should provide reusable evidence with clearly stated boundaries. A local service should still determine whether the patient population, input quality, authority, comparator and receiving capacity match the evidence. A modular contract should make model updates observable and component replacement feasible. Neither infrastructure nor a shared assessment should become a single point of failure.
 
 The [national programme](../../implementation/national-programme/README.md) specifies six workstreams, a first-100-days plan and an annual review cycle. Existing institutions can perform the proposed functions; a new bureaucracy is not necessarily required.
+
+### Make hospital-level care at home a complete alternative
+
+Hospital-level care at home supplies acute treatment in a different location. The existing 2024 Cochrane review (E177, C053) found little or no difference in six-month mortality for selected older patients, with uncertain readmission differences and lower residential-care residence in relevant subsets (C328). A small US trial, included in that review, reported lower specified direct cost but substantial refusal (C329). A subsequent three-site rural trial did not demonstrate cost or readmission improvement, although activity and experience improved (C330–C331). Do not import urban cost assumptions into rural services. [^hc-e177][^hc-e676][^hc-e677]
+
+**Commission a genuine clinical alternative:** home assessment, staff, diagnostics, medicines, equipment, escalation, transport and hospital fallback. Patient choice and home suitability remain distinct from clinical eligibility. Measure actual bed-days released, home-service staff and travel demand, caregiver time, delays, transfers back, health and experience. Do not withdraw hospital capacity before an alternative can reliably accept patients. The [implementation companion](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md) describes selection, resource accounting and staged evaluation.
 
 ## 8. International adaptation and equity
 
@@ -1505,3 +1517,17 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e671]: Waken RJ, Lou SS, Hofford M et al. Longitudinal effects of ambient artificial intelligence scribe use on documentation burden and financial productivity in primary care: a quasi-experimental study. J Am Med Inform Assoc. 2026;33(12):2207–2214. https://doi.org/10.1093/jamia/ocag151 ; https://pubmed.ncbi.nlm.nih.gov/42893542/. [Canonical E671](../../evidence/SOURCES.md#e671). Indexed primary PubMed metadata and complete abstract rechecked 2026-12-06; direct PubMed and publisher opening blocked. Interrupted time-series of initial access, 220 clinicians, 36 clinics, 314,845 encounters. Published final abstract used, not earlier preprint. Model-based credible intervals, financial productivity not cash saving, nonrandom exposure; independent appraisal pending.
 
 [^hc-e672]: Martini WA, Heaton H, Walker L, Urumov A, Rappaport D, Hodgson N. Ambient Artificial Intelligence Scribe Use and Objective Documentation Effort Among Emergency Physicians. Ann Emerg Med. Published online 27 October 2026. https://doi.org/10.1016/j.annemergmed.2026.08.737 ; https://pubmed.ncbi.nlm.nih.gov/42949694/. [Canonical E672](../../evidence/SOURCES.md#e672). Indexed primary PubMed metadata and complete abstract plus indexed publisher conflict disclosure checked 2026-12-06; direct PubMed and publisher opening blocked. Within-physician observational comparison across 20 EDs, 275 attending physicians; teaching/attestation encounters excluded. Exposure inferred from consent statement in note, not independent confirmation of every use. Corresponding author disclosed rollout champion role; no causal claim or independent appraisal.
+
+[^hc-e673]: Chaudhry SI, Mattera JA, Curtis JP, et al. Telemonitoring in Patients with Heart Failure. N Engl J Med. 2010;363:2301–2309. https://doi.org/10.1056/NEJMoa1010029 ; https://pubmed.ncbi.nlm.nih.gov/21080835/ [Source record E673](../../evidence/SOURCES.md#e673).
+
+[^hc-e674]: Ong MK, Romano PS, Edgington S, et al. Effectiveness of Remote Patient Monitoring After Discharge of Hospitalized Patients With Heart Failure: The Better Effectiveness After Transition–Heart Failure (BEAT-HF) Randomized Clinical Trial. JAMA Intern Med. 2016;176(3):310–318. https://doi.org/10.1001/jamainternmed.2015.7712 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4827701/ [Source record E674](../../evidence/SOURCES.md#e674).
+
+[^hc-e675]: Scholte NTB, Clephas PRD, Boersma E, et al. Telemonitoring modalities in heart failure: comparative effectiveness across the heart failure population—a meta-analysis. npj Digit Med. 2026;9:234. https://doi.org/10.1038/s41746-026-02415-w ; https://pubmed.ncbi.nlm.nih.gov/41667841/ [Source record E675](../../evidence/SOURCES.md#e675).
+
+[^hc-e676]: Levine DM, Ouchi K, Blanchfield B, et al. Hospital-Level Care at Home for Acutely Ill Adults: A Randomized Controlled Trial. Ann Intern Med. 2020;172(2):77–85. https://doi.org/10.7326/M19-0600 ; https://pubmed.ncbi.nlm.nih.gov/31842232/ [Source record E676](../../evidence/SOURCES.md#e676).
+
+[^hc-e677]: Levine DM, Desai MP, Findeisen SM, et al. Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial. JAMA Netw Open. 2025;8(12):e2545712. https://doi.org/10.1001/jamanetworkopen.2025.45712 ; https://pubmed.ncbi.nlm.nih.gov/41324962/ [Source record E677](../../evidence/SOURCES.md#e677).
+
+[^hc-e177]: Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev. 2024;3:CD007491. https://doi.org/10.1002/14651858.CD007491.pub3 [Source record E177](../../evidence/SOURCES.md#e177).
+
+[^hc-e237]: Koehler F, Koehler K, Deckwart O, et al. Efficacy of telemedical interventional management in patients with heart failure (TIM-HF2): a randomised, controlled, parallel-group, unmasked trial. Lancet. 2018;392:1047–1057. https://doi.org/10.1016/S0140-6736(18)31880-4 [Source record E237](../../evidence/SOURCES.md#e237).

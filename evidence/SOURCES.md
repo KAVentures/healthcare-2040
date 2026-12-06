@@ -3447,3 +3447,28 @@ Indexed primary PubMed metadata and complete abstract rechecked 2026-12-06; dire
 Martini WA, Heaton H, Walker L, Urumov A, Rappaport D, Hodgson N. Ambient Artificial Intelligence Scribe Use and Objective Documentation Effort Among Emergency Physicians. Ann Emerg Med. Published online 27 October 2026. https://doi.org/10.1016/j.annemergmed.2026.08.737 ; https://pubmed.ncbi.nlm.nih.gov/42949694/
 
 Indexed primary PubMed metadata and complete abstract plus indexed publisher conflict disclosure checked 2026-12-06; direct PubMed and publisher opening blocked. Within-physician observational comparison across 20 EDs, 275 attending physicians; teaching/attestation encounters excluded. Exposure inferred from consent statement in note, not independent confirmation of every use. Corresponding author disclosed rollout champion role; no causal claim or independent appraisal.
+
+## E673
+Chaudhry SI, Mattera JA, Curtis JP, et al. Telemonitoring in Patients with Heart Failure. N Engl J Med. 2010;363:2301–2309. https://doi.org/10.1056/NEJMoa1010029 ; https://pubmed.ncbi.nlm.nih.gov/21080835/
+
+Primary NEJM indexed Results and PubMed indexed Abstract checked 2026-12-06. Direct PMC/PubMed opens blocked. Null primary composite; no equivalence or AI effect. Independent appraisal pending.
+
+## E674
+Ong MK, Romano PS, Edgington S, et al. Effectiveness of Remote Patient Monitoring After Discharge of Hospitalized Patients With Heart Failure: The Better Effectiveness After Transition–Heart Failure (BEAT-HF) Randomized Clinical Trial. JAMA Intern Med. 2016;176(3):310–318. https://doi.org/10.1001/jamainternmed.2015.7712 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4827701/
+
+Primary PMC HTML Abstract, Methods, Results, Table 3 and Discussion opened 2026-12-06. Coaching plus nurse-reviewed telemonitoring; null primary endpoint. Independent appraisal pending.
+
+## E675
+Scholte NTB, Clephas PRD, Boersma E, et al. Telemonitoring modalities in heart failure: comparative effectiveness across the heart failure population—a meta-analysis. npj Digit Med. 2026;9:234. https://doi.org/10.1038/s41746-026-02415-w ; https://pubmed.ncbi.nlm.nih.gov/41667841/
+
+Publisher-indexed Abstract, Results, Discussion and Methods and institutional bibliographic record checked 2026-12-06; direct Nature/PMC opens blocked. Search through 10 January 2025. Heterogeneous modalities, 20% high risk of bias, potential reporting bias and indirect comparisons; not AI-specific. Independent appraisal pending.
+
+## E676
+Levine DM, Ouchi K, Blanchfield B, et al. Hospital-Level Care at Home for Acutely Ill Adults: A Randomized Controlled Trial. Ann Intern Med. 2020;172(2):77–85. https://doi.org/10.7326/M19-0600 ; https://pubmed.ncbi.nlm.nih.gov/31842232/
+
+Primary PubMed Abstract and bibliographic record opened 2026-12-06. Small selected two-site trial; cost definition restricted to specified direct costs. Constituent of E177, not independent evidence in addition to that review. Independent appraisal pending.
+
+## E677
+Levine DM, Desai MP, Findeisen SM, et al. Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial. JAMA Netw Open. 2025;8(12):e2545712. https://doi.org/10.1001/jamanetworkopen.2025.45712 ; https://pubmed.ncbi.nlm.nih.gov/41324962/
+
+Primary publisher HTML Abstract and Methods opened 2026-12-06. Three rural sites; late home transfer, clinical and cost endpoints differ. Not proof of equivalence or AI benefit. Independent appraisal pending.

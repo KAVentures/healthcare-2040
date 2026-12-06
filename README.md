@@ -70,6 +70,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Integrated multimorbidity care and treatment burden](research/evidence-reviews/2026-multimorbidity-and-integrated-care.md)
 
+[Remote monitoring and hospital-level alternatives](research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)
