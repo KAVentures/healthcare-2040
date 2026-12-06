@@ -1,0 +1,437 @@
+{
+  "status": "synthetic discrete FIFO tandem, no clinical allocation advice",
+  "tally": {
+    "contexts": 4096,
+    "policyEvaluations": 20480,
+    "referenceChecks": 20480,
+    "areaIdentities": 40960,
+    "monotonicityChecks": 65536,
+    "frontImprovesNoCompletionGain": 1389,
+    "frontImprovesNoWholeWaitGain": 1168,
+    "downstreamStockIncreases": 2249,
+    "coordinatedStrictCompletionGainOverFront": 2284,
+    "coordinatedStrictAreaGainOverFront": 3119,
+    "completedMeanFallsWithWorseFullArea": 2,
+    "sameTotalCapacityReversalChecks": 4096,
+    "sameTotalCapacityDifferentCompletion": 1406,
+    "sameTotalCapacityDifferentArea": 2568
+  },
+  "examples": {
+    "front": {
+      "a": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "p": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "base": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 2,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 3,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          }
+        ],
+        "completed": 0,
+        "area": 8,
+        "frontArea": 8,
+        "meanCompleted": null,
+        "unresolved": 2
+      },
+      "front": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 1,
+            "done": 0,
+            "front": 1,
+            "downstream": 1
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          },
+          {
+            "t": 2,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          },
+          {
+            "t": 3,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          }
+        ],
+        "completed": 0,
+        "area": 8,
+        "frontArea": 1,
+        "meanCompleted": null,
+        "unresolved": 2
+      }
+    },
+    "noWaitGain": {
+      "a": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "p": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "base": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 2,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 3,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          }
+        ],
+        "completed": 0,
+        "area": 8,
+        "frontArea": 8,
+        "meanCompleted": null,
+        "unresolved": 2
+      },
+      "front": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 1,
+            "done": 0,
+            "front": 1,
+            "downstream": 1
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          },
+          {
+            "t": 2,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          },
+          {
+            "t": 3,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          }
+        ],
+        "completed": 0,
+        "area": 8,
+        "frontArea": 1,
+        "meanCompleted": null,
+        "unresolved": 2
+      }
+    },
+    "timing": {
+      "a": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "p": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "base": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 2,
+            "done": 2,
+            "front": 0,
+            "downstream": 0
+          },
+          {
+            "t": 2,
+            "arrived": 2,
+            "first": 2,
+            "done": 2,
+            "front": 0,
+            "downstream": 0
+          },
+          {
+            "t": 3,
+            "arrived": 2,
+            "first": 2,
+            "done": 2,
+            "front": 0,
+            "downstream": 0
+          }
+        ],
+        "completed": 2,
+        "area": 2,
+        "frontArea": 0,
+        "meanCompleted": 1,
+        "unresolved": 0
+      },
+      "reverse": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 2,
+            "arrived": 2,
+            "first": 0,
+            "done": 0,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 3,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          }
+        ],
+        "completed": 0,
+        "area": 8,
+        "frontArea": 6,
+        "meanCompleted": null,
+        "unresolved": 2
+      }
+    },
+    "selection": {
+      "a": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "p": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "q": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "base": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 2,
+            "done": 0,
+            "front": 0,
+            "downstream": 2
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 2,
+            "done": 2,
+            "front": 0,
+            "downstream": 0
+          },
+          {
+            "t": 2,
+            "arrived": 4,
+            "first": 4,
+            "done": 4,
+            "front": 0,
+            "downstream": 0
+          },
+          {
+            "t": 3,
+            "arrived": 4,
+            "first": 4,
+            "done": 4,
+            "front": 0,
+            "downstream": 0
+          }
+        ],
+        "completed": 4,
+        "area": 2,
+        "frontArea": 0,
+        "meanCompleted": 0.5,
+        "unresolved": 0
+      },
+      "reverse": {
+        "rows": [
+          {
+            "t": 0,
+            "arrived": 2,
+            "first": 2,
+            "done": 2,
+            "front": 0,
+            "downstream": 0
+          },
+          {
+            "t": 1,
+            "arrived": 2,
+            "first": 2,
+            "done": 2,
+            "front": 0,
+            "downstream": 0
+          },
+          {
+            "t": 2,
+            "arrived": 4,
+            "first": 2,
+            "done": 2,
+            "front": 2,
+            "downstream": 0
+          },
+          {
+            "t": 3,
+            "arrived": 4,
+            "first": 4,
+            "done": 2,
+            "front": 0,
+            "downstream": 2
+          }
+        ],
+        "completed": 2,
+        "area": 4,
+        "frontArea": 2,
+        "meanCompleted": 0,
+        "unresolved": 2
+      }
+    }
+  },
+  "accounting": {
+    "eligible": 100,
+    "verifiedCompleted": 60,
+    "verifiedAppropriateNonAction": 10,
+    "verifiedUnresolved": 20,
+    "unknown": 10,
+    "adminClosedAmongUnresolved": 15
+  }
+}

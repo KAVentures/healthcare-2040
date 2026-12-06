@@ -3578,3 +3578,8 @@ Direct PubMed metadata, abstract and disclosures checked 2026-12-06; direct PMC 
 Choi SI, Lee W, Yang HW, et al. A mobile-based multimodal monitoring system with clinician feedback for home rehabilitation after stroke: a randomized clinical trial. J Neuroeng Rehabil. Published 23 October 2026. https://doi.org/10.1186/s12984-026-02197-y
 
 Direct publisher accepted-article HTML abstract, metadata and conflict disclosure opened 2026-12-06. Early citable version subject to final editing. 120 randomized; 110 with available data included in primary analysis, remaining missing postintervention outcomes imputed as described. Bundled wearables, self-report and weekly clinician feedback, not AI-specific benefit; one author disclosed stock options. Full methods, supplement, final-version and independent appraisal pending.
+
+## E698
+Ballini L, Negro A, Maltoni S, Vignatelli L, Flodgren G, Simera I, Holmes J, Grilli R. Interventions to reduce waiting times for elective procedures. Cochrane Database Syst Rev. 2015;(2):CD005610. https://doi.org/10.1002/14651858.CD005610.pub2 ; https://pubmed.ncbi.nlm.nih.gov/25706039/
+
+Official Cochrane plain-language summary and full abstract (main results and conclusions), and PubMed abstract opened 2026-12-06. Eight studies (three randomized, five interrupted time series), search through November 2013, heterogeneous interventions and endpoints, low to very low certainty, no pooled effect or firm conclusion. Some direct-access approaches showed promise; no general or AI-specific efficacy claim. Independent full-text appraisal pending.
