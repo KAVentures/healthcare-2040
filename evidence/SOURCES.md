@@ -3361,3 +3361,8 @@ PubMed bibliographic record and Abstract opened 2026-12-06. Methodological examp
 Toft N, Jørgensen E, Højsgaard S. Diagnosing diagnostic tests: evaluating the assumptions underlying the estimation of sensitivity and specificity in the absence of a gold standard. Prev Vet Med. 2005;68(1):19–33. https://doi.org/10.1016/j.prevetmed.2005.01.006 ; https://pubmed.ncbi.nlm.nih.gov/15795013/
 
 Indexed PubMed and publisher Abstract and Danish university bibliographic records checked 2026-12-06. Veterinary diagnostic-methodology analysis of assumptions, including conditional independence and constancy of test accuracy across populations; simulation illustrates potential bias under assumption violations. PubMed direct open returned browser challenge. Methodological analogy only, not a human clinical AI effect estimate, reviewer accuracy estimate or local safety standard. Full-text and independent appraisal pending.
+
+## E660
+Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820 ; https://pubmed.ncbi.nlm.nih.gov/6871349/
+
+PubMed-indexed abstract passage and institutional bibliographic record checked 2026-12-06. Methodological context for verification-selection bias when definitive disease verification is available for only selected participants. Direct PubMed open returned a browser challenge; no full-text or independent appraisal. Does not establish applicability of the project's specific audit bounds, reviewer error caps, clinical AI effectiveness or the validity of any actual outcome reference.
