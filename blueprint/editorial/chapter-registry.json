@@ -1097,6 +1097,26 @@
       ],
       "qualification": "Separate physiological burden, clinical AKI and mortality, superiority versus noninferiority, and simpler active comparators. No treatment thresholds or device recommendation.",
       "review_status": "pending"
+    },
+    {
+      "id": "T50",
+      "title": "Antimicrobial stewardship, clinical appropriateness and resistance-aware care",
+      "chapters": {
+        "policymakers": "Antimicrobial stewardship: improve appropriateness without rationing care",
+        "healthcare-professionals": "Make stewardship a closed clinical and microbiology loop",
+        "public": "Use antibiotics appropriately while preserving access to needed treatment"
+      },
+      "claims": [
+        "C411",
+        "C412",
+        "C413",
+        "C414",
+        "C415",
+        "C416",
+        "C417"
+      ],
+      "qualification": "Separate related hospital programmes, prescribing process, actual patient outcomes, indeterminate safety noninferiority, correction and secondary analysis. No universal prescribing threshold, clinical instruction or treatment denial.",
+      "review_status": "pending"
     }
   ]
 }
