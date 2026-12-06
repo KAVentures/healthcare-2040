@@ -703,6 +703,12 @@ Healthcare services should be able to choose improved technology without losing 
 
 In the EU, the European Health Data Space Regulation addresses health data access and portability and certain electronic health record requirements, with phased implementation; individual entitlements depend on applicable rules.[^hc-e381] The project's proposal is broader than any particular law: a person should not have to start their care journey again just because software changes. Services should check whether care actually continued, including for people who need telephone, in-person or accessible alternatives.
 
+## Care should have a workable alternative when technology fails
+
+A healthcare service should prepare for the possibility that its computer systems or AI tools are unavailable. A backup copy alone is not enough: staff need a way to obtain the correct information, communicate appropriately, continue necessary care and keep track of unfinished work. US guidance on electronic health record safety includes contingency planning and testing for downtime.[^hc-e517] It does not establish that a specific service is prepared or define your legal rights.
+
+The project's [fallback exercise proposal](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) describes fictional practice exercises and how to record what worked or remained uncertain. The purpose is to protect continuity, including for people who need a conventional communication route or additional support. Actual arrangements require local clinical and operational approval.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -928,3 +934,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e662]: Hautz WE, Marcin T, Hautz SC, et al. Diagnoses supported by a computerised diagnostic decision support system versus conventional diagnoses in emergency patients (DDX-BRO): a multicentre, multiple-period, double-blind, cluster-randomised, crossover superiority trial. Lancet Digit Health. 2025;7(2):e136–e144. https://doi.org/10.1016/S2589-7500(24)00250-4 ; https://pubmed.ncbi.nlm.nih.gov/39890244/ [Source record E662](../../evidence/SOURCES.md#e662).
 
 [^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
