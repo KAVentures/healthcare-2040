@@ -112,3 +112,7 @@ The encounter redesign and nursing handover increments added source-checked comm
 ## 6 December 2026: serious-illness communication and protected choice
 
 Added E681, E682, E683, E684, E685, E686 and C337, C338, C339, C340, C341, C342, C343. The three manuscripts now have dedicated sections, with positive, null and limited-certainty evidence and a practical implementation companion. No independent review, individualized prognosis or authorization to limit treatment is claimed. 343 claims across 38 themes have proposed review coverage. Source access limits and related reports are recorded. Publication and clinical approval gates remain unchanged.
+
+## 6 December 2026: maternity and neonatal outcomes
+
+Added E690, E691, E692, E693, E694, E695 and C350, C351, C352, C353, C354, C355, C356, C357. All three primary manuscripts now include dedicated evidence-linked maternity passages and an implementation companion; specialty module linked. E-MOTIVE clinical and economic reports are one trial family. Full source access limitations recorded. 357 claims across 40 themes have proposed review coverage. No independent review, clinical authorization or publication approval claimed.

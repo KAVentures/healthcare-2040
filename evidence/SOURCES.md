@@ -3534,3 +3534,33 @@ Direct PMC HTML bibliographic record, Methods, Results, Tables 2–3 and Discuss
 Avery AJ, Rodgers S, Cantrill JA, et al. A pharmacist-led information technology intervention for medication errors (PINCER): a multicentre, cluster randomised, controlled trial and cost-effectiveness analysis. Lancet. 2012;379(9823):1310–1319. https://doi.org/10.1016/S0140-6736(11)61817-5 ; https://pubmed.ncbi.nlm.nih.gov/22357106/
 
 Direct PubMed metadata and corrected abstract opened 2026-12-06. Pragmatic practice-cluster randomized bundled pharmacist/IT intervention versus simple computerized feedback; 72 practices. Prescribing and monitoring process endpoints; no direct AI or patient-harm effect inference. Erratum listed; full report, correction and economic methods appraisal pending.
+
+## E690
+The INFANT Collaborative Group. Computerised interpretation of fetal heart rate during labour (INFANT): a randomised controlled trial. Lancet. 2017;389(10080):1719–1729. https://doi.org/10.1016/S0140-6736(17)30568-8 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5413601/
+
+Opened primary PMC HTML Summary, Methods, Results, Table 2 and Discussion on 2026-12-06. Distinguish randomized women and analysed babies; primary composite and secondary multiplicity-adjusted intervals. Not modern generative AI. Independent appraisal pending.
+
+## E691
+Tucker KL, Mort S, Yu LM, et al. Effect of Self-monitoring of Blood Pressure on Diagnosis of Hypertension During Higher-Risk Pregnancy: The BUMP 1 Randomized Clinical Trial. JAMA. 2022;327(17):1656–1665. https://doi.org/10.1001/jama.2022.4712 ; https://www.bdi.ox.ac.uk/publication/1247085
+
+Opened Oxford institutional record reproducing primary abstract on 2026-12-06; publisher and PMC direct pages blocked. Detection endpoint, not maternal mortality or autonomous management. Independent appraisal pending.
+
+## E692
+Vousden N, Lawley E, Nathan HL, et al.; CRADLE Trial Collaborative Group. Effect of a novel vital sign device on maternal mortality and morbidity in low-resource settings: a pragmatic, stepped-wedge, cluster-randomised controlled trial. Lancet Glob Health. 2019;7(3):e347–e356. https://doi.org/10.1016/S2214-109X(18)30526-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6379820/
+
+Opened primary PMC HTML Summary, Methods, Discussion on 2026-12-06. Ten clusters; crude and adjusted contrasts differ substantially due to cluster/time variability. No demonstrated causal benefit or equivalence. Independent appraisal pending.
+
+## E693
+Gallos I, Devall A, Martin J, et al. Randomized Trial of Early Detection and Treatment of Postpartum Hemorrhage. N Engl J Med. 2023;389(1):11–21. https://doi.org/10.1056/NEJMoa2303966 ; https://discovery.ucl.ac.uk/id/eprint/10174506/
+
+Opened UCL institutional record reproducing primary abstract on 2026-12-06; NEJM indexed text checked, direct publisher and PubMed opens blocked. Cluster-randomized multicomponent intervention, not AI; 210,132 includes baseline and implementation periods; 78 hospitals with data. Independent appraisal pending.
+
+## E694
+Williams EV, Goranitis I, Oppong R, et al. A cost-effectiveness analysis of early detection and bundled treatment of postpartum hemorrhage alongside the E-MOTIVE trial. Nat Med. 2024;30(8):2343–2348. https://doi.org/10.1038/s41591-024-03069-5 ; https://pubmed.ncbi.nlm.nih.gov/38844798/
+
+Opened PubMed bibliographic record and Abstract on 2026-12-06; indexed primary Table 1 and publisher results checked, direct publisher/PMC opens blocked. Same E-MOTIVE trial family, public health-system perspective, 2022 USD. No independent replication or universal cost estimate. Independent appraisal pending.
+
+## E695
+World Health Organization. Maternal mortality. Fact sheet, 7 April 2025. https://www.who.int/news-room/fact-sheets/detail/maternal-mortality ; underlying interagency estimates: Trends in maternal mortality 2000 to 2023. https://www.who.int/publications/i/item/9789240108462
+
+Official WHO fact sheet and interagency report landing-page search records checked on 2026-12-06; estimated maternal deaths in 2023, not 2026 count or AI-preventable fraction. Full report not appraised. Independent appraisal pending.

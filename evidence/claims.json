@@ -5622,6 +5622,134 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending."
+    },
+    {
+      "id": "C350",
+      "type": "observation",
+      "text": "INFANT randomized 47,062 women, analysed 46,042 women, and found the composite poor neonatal outcome in 172/23,263 versus 171/23,351 babies (adjusted RR 1.01, 95% CI 0.82–1.25).",
+      "sources": [
+        "E690"
+      ],
+      "locator": "PMC Summary; Table 2; Discussion",
+      "setting": "24 UK and Irish maternity units; selected labour with continuous electronic fetal monitoring, gestation ≥35 weeks",
+      "comparator": "Computerized fetal-heart-rate interpretation versus no decision support",
+      "outcome": "Composite poor neonatal outcome",
+      "design": "Unblinded randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Women and infants have different denominators. No demonstrated superiority, equivalence or contemporary AI-class effect. Independent appraisal pending."
+    },
+    {
+      "id": "C351",
+      "type": "observation",
+      "text": "The same INFANT trial reported fetal blood sampling in 2,366 (10.3%) versus 2,187 (9.5%) women (adjusted RR 1.08, 99% CI 1.01–1.16).",
+      "sources": [
+        "E690"
+      ],
+      "locator": "PMC Results and Discussion; secondary outcomes",
+      "setting": "Same INFANT trial",
+      "comparator": "Computerized interpretation versus no decision support",
+      "outcome": "Fetal blood sampling",
+      "design": "Secondary outcome of randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not separate cohort or proof of patient harm; authors used 99% intervals for secondary comparisons. Independent appraisal pending."
+    },
+    {
+      "id": "C352",
+      "type": "observation",
+      "text": "BUMP 1 randomized 2,441 higher-risk pregnant individuals at 15 English maternity units; 2,346 completed the trial. Time to clinic-recorded hypertension was 104.3 vs 106.2 days (reported difference −1.6 days, 95% CI −8.1 to 4.9; P=.64).",
+      "sources": [
+        "E691"
+      ],
+      "locator": "Oxford institutional primary abstract Results; JAMA indexed abstract",
+      "setting": "Higher-risk pregnancy, England",
+      "comparator": "Self-monitoring with telemonitoring plus ordinary care versus ordinary antenatal care",
+      "outcome": "Time to hypertension recorded by healthcare professional",
+      "design": "Unblinded randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No earlier clinic detection demonstrated; not equivalence, general home monitoring or neonatal outcome evidence. Independent appraisal pending."
+    },
+    {
+      "id": "C353",
+      "type": "observation",
+      "text": "In CRADLE's ten-cluster stepped-wedge trial across eight countries, among 536,223 deliveries the maternal death/major morbidity composite declined from 79.4 to 72.8 per 10,000 before versus after intervention (OR 0.92, 95% CI 0.86–0.97); planned adjustment for cluster and temporal variability yielded OR 1.22 (0.73–2.06).",
+      "sources": [
+        "E692"
+      ],
+      "locator": "Opened PMC Summary Findings; Methods; Discussion",
+      "setting": "Community and facility maternity care in selected low-resource settings",
+      "comparator": "Vital-sign alert device plus education versus existing routine care",
+      "outcome": "Composite maternal death, eclampsia or emergency hysterectomy",
+      "design": "Stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Unanticipated cluster/time variability; observed decline not attributable to intervention. No effect claim from crude contrast. Independent appraisal pending."
+    },
+    {
+      "id": "C354",
+      "type": "observation",
+      "text": "E-MOTIVE randomized 80 secondary-level hospitals in Kenya, Nigeria, South Africa and Tanzania; 78 provided data, covering 210,132 vaginal births across baseline and implementation. Among hospitals and patients with data, primary composite events were 1.6% versus 4.3% (RR 0.40, 95% CI 0.32–0.50; P<.001).",
+      "sources": [
+        "E693"
+      ],
+      "locator": "UCL institutional primary abstract Results; NEJM indexed Methods and Results",
+      "setting": "Secondary-level hospitals in four African countries; vaginal births",
+      "comparator": "Calibrated blood-loss measurement plus first-response treatment bundle and implementation support versus usual care",
+      "outcome": "Severe postpartum hemorrhage, laparotomy for bleeding or maternal death from bleeding",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "210,132 is both trial periods, not postallocation primary endpoint denominator. Composite not a mortality-only effect, no isolated detection or AI effect. Independent appraisal pending."
+    },
+    {
+      "id": "C355",
+      "type": "observation",
+      "text": "E-MOTIVE reported detection in 93.1% versus 51.1% and bundle use in 91.2% versus 19.4% of relevant patients (reported rate ratios 1.58, 95% CI 1.41–1.76, and 4.94, 3.88–6.28 respectively).",
+      "sources": [
+        "E693"
+      ],
+      "locator": "UCL institutional primary abstract Results",
+      "setting": "Same E-MOTIVE trial",
+      "comparator": "Complete bundle and implementation strategy versus usual care",
+      "outcome": "Detection and bundle adherence, key secondary implementation outcomes",
+      "design": "Secondary outcomes of cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Reported adjusted rate ratios are not raw percentage ratios; not proof of isolated causal mediation or independent replication. Independent appraisal pending."
+    },
+    {
+      "id": "C356",
+      "type": "observation",
+      "text": "The linked E-MOTIVE economic evaluation estimated an adjusted additional cost of USD 0.30 per patient (2022 prices; 95% CI −2.31 to 2.78) from a public healthcare-system perspective, with estimated incremental ratios USD 11.83 per severe hemorrhage case averted and USD 113.91 per disability-adjusted life-year averted.",
+      "sources": [
+        "E694"
+      ],
+      "locator": "Indexed primary Table 1 and Results; opened PubMed abstract; Birmingham institutional summary",
+      "setting": "Same E-MOTIVE hospitals and trial family",
+      "comparator": "Detection/treatment bundle versus usual care",
+      "outcome": "Trial-based cost-effectiveness",
+      "design": "Economic analysis alongside cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not universal savings; costs and DALYs modelled under study assumptions; no local transfer, AI value or independent replication. Independent appraisal pending."
+    },
+    {
+      "id": "C357",
+      "type": "observation",
+      "text": "WHO's 2025 fact sheet reports an estimated 260,000 maternal deaths worldwide in 2023 and an approximately 40% decline in the global maternal mortality ratio from 2000 to 2023.",
+      "sources": [
+        "E695"
+      ],
+      "locator": "Official WHO fact-sheet indexed key facts and report landing page",
+      "setting": "Global interagency modelled estimates",
+      "comparator": "Calendar-year comparison",
+      "outcome": "Maternal deaths and maternal mortality ratio",
+      "design": "Official population estimates",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Modelled estimates not direct enumeration, not current 2026 count, attributable fraction or AI-preventable deaths. Independent appraisal pending."
     }
   ]
 }
