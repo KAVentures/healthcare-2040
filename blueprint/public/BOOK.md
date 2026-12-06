@@ -189,6 +189,14 @@ Some people may benefit from care that follows their condition between appointme
 
 A good service should tell you what is monitored, who looks at it, when they can respond, and how you can obtain help independently of an app or device. You should be able to discuss whether monitoring fits your life. If you cannot send a measurement, the service should not assume everything is fine. The aim is support and appropriate care, not constant surveillance or more work for patients.
 
+### Compassionate care when illness is serious
+
+Better healthcare also means helping people live as well as possible when they have a serious illness. Supportive and palliative care can be offered alongside other treatment. Studies suggest that specialist support may improve quality of life and symptoms, although results vary and some evidence is uncertain. [^hc-e681][^hc-e682] One study of people with advanced lung cancer found that a service using video appointments after an initial in-person visit provided similar quality of life to in-person specialist care, within the study's predefined limits. [^hc-e684]
+
+A computer might help a healthcare professional notice when someone could benefit from a conversation about their needs. A study of computer-generated risk estimates and reminders to cancer clinicians found that more conversations were documented. [^hc-e686] This does not mean a computer should decide what treatment a person receives.
+
+A future healthcare service should offer timely, compassionate support, understandable information, the opportunity to ask questions and the freedom to discuss or defer sensitive decisions where appropriate. Your preferences may change. You should not be pressured toward less treatment, a particular place of care, or a digital service to save money. Your family or trusted people can be involved according to your wishes and appropriate local rules. The goal is care that respects your life and choices, not an algorithm's prediction.
+
 ## 7. What should patients be able to expect?
 
 ### Information in a form you can understand
@@ -1019,3 +1027,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e679]: Wieben A, Pfaff J, Baumann MR et al. Protocol for an EHR-embedded pragmatic randomized controlled trial of ambient AI to reduce nursing staff documentation time. Contemp Clin Trials. 2026;172:108534. Published online 19 November 2026. https://doi.org/10.1016/j.cct.2026.108534 ; https://pubmed.ncbi.nlm.nih.gov/43057368/. [Canonical E679](../../evidence/SOURCES.md#e679). Direct PubMed metadata and abstract checked 2026-12-06. Published trial protocol, not comparative results. Unit-randomized closed-cohort stepped wedge, three inpatient medical/surgical units; NCT07456241. Vendor staff participated in project workgroups; authors report trial not vendor funded. No effect claim.
 
 [^hc-e680]: McHugh MD, Aiken LH, Sloane DM, Windsor C, Douglas C, Yates P. Effects of nurse-to-patient ratio legislation on nurse staffing and patient mortality, readmissions, and length of stay: a prospective study in a panel of hospitals. Lancet. 2021;397(10288):1905–1913. https://doi.org/10.1016/S0140-6736(21)00768-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8408834/. [Canonical E680](../../evidence/SOURCES.md#e680). Direct PMC full text metadata, methods and Tables 3–4 opened 2026-12-06. Nonrandom prospective panel of 27 intervention and 28 comparison hospitals; staffing-linked subset 36 hospitals. Conventional staffing policy, not AI or universal staffing threshold. Survey and residual confounding limits; independent appraisal pending.
+
+[^hc-e681]: Temel JS, Greer JA, Muzikansky A, et al. Early Palliative Care for Patients with Metastatic Non–Small-Cell Lung Cancer. N Engl J Med. 2010;363:733–742. https://doi.org/10.1056/NEJMoa1000678 ; https://pubmed.ncbi.nlm.nih.gov/20818875/ [Source record E681](../../evidence/SOURCES.md#e681).
+
+[^hc-e682]: Bajwah S, Oluyase AO, Yi D, et al. The effectiveness and cost-effectiveness of hospital-based specialist palliative care for adults with advanced illness and their caregivers. Cochrane Database Syst Rev. 2020;9:CD012780. https://doi.org/10.1002/14651858.CD012780.pub2 ; https://www.cochrane.org/evidence/CD012780_effectiveness-and-cost-effectiveness-hospital-based-specialist-palliative-care-hspc-adults-advanced [Source record E682](../../evidence/SOURCES.md#e682).
+
+[^hc-e684]: Greer JA, Temel JS, El-Jawahri A, et al. Telehealth vs In-Person Early Palliative Care for Patients With Advanced Lung Cancer: A Multisite Randomized Clinical Trial. JAMA. 2024;332(14):1153–1164. https://doi.org/10.1001/jama.2024.13964 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11391365/ [Source record E684](../../evidence/SOURCES.md#e684).
+
+[^hc-e686]: Manz CR, Zhang Y, Chen K, et al. Long-term Effect of Machine Learning–Triggered Behavioral Nudges on Serious Illness Conversations and End-of-Life Outcomes Among Patients With Cancer: A Randomized Clinical Trial. JAMA Oncol. 2023;9(3):414–418. https://doi.org/10.1001/jamaoncol.2022.6303 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/ [Source record E686](../../evidence/SOURCES.md#e686).

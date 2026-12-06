@@ -3487,3 +3487,33 @@ Direct PubMed metadata and abstract checked 2026-12-06. Published trial protocol
 McHugh MD, Aiken LH, Sloane DM, Windsor C, Douglas C, Yates P. Effects of nurse-to-patient ratio legislation on nurse staffing and patient mortality, readmissions, and length of stay: a prospective study in a panel of hospitals. Lancet. 2021;397(10288):1905–1913. https://doi.org/10.1016/S0140-6736(21)00768-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8408834/
 
 Direct PMC full text metadata, methods and Tables 3–4 opened 2026-12-06. Nonrandom prospective panel of 27 intervention and 28 comparison hospitals; staffing-linked subset 36 hospitals. Conventional staffing policy, not AI or universal staffing threshold. Survey and residual confounding limits; independent appraisal pending.
+
+## E681
+Temel JS, Greer JA, Muzikansky A, et al. Early Palliative Care for Patients with Metastatic Non–Small-Cell Lung Cancer. N Engl J Med. 2010;363:733–742. https://doi.org/10.1056/NEJMoa1000678 ; https://pubmed.ncbi.nlm.nih.gov/20818875/
+
+Primary NEJM-indexed Results and PubMed-indexed Abstract checked 2026-12-06. Direct PubMed access blocked. Single-center selected cancer population; missing outcomes and deaths before assessment matter. Not a general survival claim or AI trial. Independent appraisal pending.
+
+## E682
+Bajwah S, Oluyase AO, Yi D, et al. The effectiveness and cost-effectiveness of hospital-based specialist palliative care for adults with advanced illness and their caregivers. Cochrane Database Syst Rev. 2020;9:CD012780. https://doi.org/10.1002/14651858.CD012780.pub2 ; https://www.cochrane.org/evidence/CD012780_effectiveness-and-cost-effectiveness-hospital-based-specialist-palliative-care-hspc-adults-advanced
+
+Official Cochrane HTML Main results, GRADE summary, conclusion and citation opened 2026-12-06. Search through August 2019. Forty studies high risk of bias in at least one domain; cost evidence inconsistent. No AI-specific effect. Independent appraisal pending.
+
+## E683
+Bernacki R, Paladino J, Neville BA, et al. Effect of the Serious Illness Care Program in Outpatient Oncology: A Cluster Randomized Clinical Trial. JAMA Intern Med. 2019;179(6):751–759. https://doi.org/10.1001/jamainternmed.2019.0077 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6547155/
+
+Primary PMC HTML Key Points, Abstract, Methods and conclusions opened 2026-12-06. Co-primary endpoints null with fewer evaluable outcomes than expected. Do not equate documented conversation with goal-concordant care. Independent appraisal pending.
+
+## E684
+Greer JA, Temel JS, El-Jawahri A, et al. Telehealth vs In-Person Early Palliative Care for Patients With Advanced Lung Cancer: A Multisite Randomized Clinical Trial. JAMA. 2024;332(14):1153–1164. https://doi.org/10.1001/jama.2024.13964 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11391365/
+
+Primary PMC HTML bibliographic record, Abstract and Methods opened 2026-12-06. Prespecified 90% CI and ±4 point equivalence margin; initial in-person visit for video group. Clinical care by specialty-trained humans, not AI; caregiver participation differed. Independent appraisal pending.
+
+## E685
+Manz CR, et al. Effect of Integrating Machine Learning Mortality Estimates With Behavioral Nudges to Clinicians on Serious Illness Conversations Among Patients With Cancer: A Stepped-Wedge Cluster Randomized Clinical Trial. JAMA Oncol. 2020;6(12):e204759. https://doi.org/10.1001/jamaoncol.2020.4759 ; https://pubmed.ncbi.nlm.nih.gov/33057696/
+
+Primary publisher-indexed Abstract and high-risk encounter results, and PubMed-indexed bibliographic record checked 2026-12-06. Direct publisher access blocked. Bundled ML-triggered clinician intervention. Initial report of the same stepped-wedge trial family as the next source. Independent appraisal pending.
+
+## E686
+Manz CR, Zhang Y, Chen K, et al. Long-term Effect of Machine Learning–Triggered Behavioral Nudges on Serious Illness Conversations and End-of-Life Outcomes Among Patients With Cancer: A Randomized Clinical Trial. JAMA Oncol. 2023;9(3):414–418. https://doi.org/10.1001/jamaoncol.2022.6303 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/
+
+Primary PMC HTML Abstract, Methods, Results and Table opened 2026-12-06. Prespecified longer analysis of the SAME trial family as the preceding source; not an independent replication. Different encounter and decedent denominators; intervention combines ML risk estimates and clinician nudges. No direct measure of preference concordance inferred. Independent appraisal pending.

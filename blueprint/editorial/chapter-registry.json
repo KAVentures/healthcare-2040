@@ -867,6 +867,26 @@
       ],
       "qualification": "Separate documentation implementation, modeled opportunity value, development failure, pending trial protocol and conventional staffing outcomes. No general staffing substitution or AI clinical outcome claim.",
       "review_status": "pending"
+    },
+    {
+      "id": "T38",
+      "title": "Serious-illness communication, specialist palliative care and protected choice",
+      "chapters": {
+        "policymakers": "Make serious-illness and palliative care a core service",
+        "healthcare-professionals": "Use intelligence to support serious-illness conversations, not to decide for patients",
+        "public": "Compassionate care when illness is serious"
+      },
+      "claims": [
+        "C337",
+        "C338",
+        "C339",
+        "C340",
+        "C341",
+        "C342",
+        "C343"
+      ],
+      "qualification": "Conventional trials, low-certainty heterogeneous synthesis, specific video equivalence and linked ML-plus-nudge trial reports. Conversation, therapy frequency and preference-concordant care are distinct. No automatic treatment limitation, cost target or universal AI effect.",
+      "review_status": "pending"
     }
   ]
 }
