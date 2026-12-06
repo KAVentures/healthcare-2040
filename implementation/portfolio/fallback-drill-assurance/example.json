@@ -1,0 +1,347 @@
+{
+  "fixture": {
+    "plan": {
+      "schema": 1,
+      "claims": [
+        {
+          "id": "day-ai-only",
+          "scope": {
+            "release": "v2",
+            "site": "fictional-A",
+            "role": "qualified-review-team",
+            "shift": "day",
+            "task": "pending-result",
+            "faults": [
+              "ai"
+            ]
+          },
+          "requiredEvidence": [
+            "identity",
+            "source-version",
+            "receiver-handling",
+            "independent-test-check"
+          ]
+        },
+        {
+          "id": "night-ai-only",
+          "scope": {
+            "release": "v2",
+            "site": "fictional-A",
+            "role": "qualified-review-team",
+            "shift": "night",
+            "task": "pending-result",
+            "faults": [
+              "ai"
+            ]
+          },
+          "requiredEvidence": [
+            "identity",
+            "source-version",
+            "receiver-handling",
+            "independent-test-check"
+          ]
+        },
+        {
+          "id": "day-combined",
+          "scope": {
+            "release": "v2",
+            "site": "fictional-A",
+            "role": "qualified-review-team",
+            "shift": "day",
+            "task": "pending-result",
+            "faults": [
+              "ai",
+              "identity"
+            ]
+          },
+          "requiredEvidence": [
+            "identity",
+            "source-version",
+            "receiver-handling",
+            "independent-test-check"
+          ]
+        },
+        {
+          "id": "night-combined",
+          "scope": {
+            "release": "v2",
+            "site": "fictional-A",
+            "role": "qualified-review-team",
+            "shift": "night",
+            "task": "pending-result",
+            "faults": [
+              "ai",
+              "identity"
+            ]
+          },
+          "requiredEvidence": [
+            "identity",
+            "source-version",
+            "receiver-handling",
+            "independent-test-check"
+          ]
+        }
+      ]
+    },
+    "records": [
+      {
+        "id": "prior-version",
+        "sequence": 1,
+        "scope": {
+          "release": "v1",
+          "site": "fictional-A",
+          "role": "qualified-review-team",
+          "shift": "night",
+          "task": "pending-result",
+          "faults": [
+            "ai",
+            "identity"
+          ]
+        },
+        "exercise": "fictional-exercise-prior-version",
+        "status": "demonstrated",
+        "faultsActuallyRepresented": [
+          "ai",
+          "identity"
+        ],
+        "evidence": [
+          "identity",
+          "source-version",
+          "receiver-handling",
+          "independent-test-check"
+        ],
+        "operator": "fictional-operator",
+        "reviewer": "fictional-independent-reviewer",
+        "isolated": true,
+        "ordinaryCareProtected": true,
+        "deviations": [],
+        "supersedes": []
+      },
+      {
+        "id": "day-pass",
+        "sequence": 2,
+        "scope": {
+          "release": "v2",
+          "site": "fictional-A",
+          "role": "qualified-review-team",
+          "shift": "day",
+          "task": "pending-result",
+          "faults": [
+            "ai"
+          ]
+        },
+        "exercise": "fictional-exercise-day-pass",
+        "status": "demonstrated",
+        "faultsActuallyRepresented": [
+          "ai"
+        ],
+        "evidence": [
+          "identity",
+          "source-version",
+          "receiver-handling",
+          "independent-test-check"
+        ],
+        "operator": "fictional-operator",
+        "reviewer": "fictional-independent-reviewer",
+        "isolated": true,
+        "ordinaryCareProtected": true,
+        "deviations": [],
+        "supersedes": []
+      },
+      {
+        "id": "night-stop",
+        "sequence": 3,
+        "scope": {
+          "release": "v2",
+          "site": "fictional-A",
+          "role": "qualified-review-team",
+          "shift": "night",
+          "task": "pending-result",
+          "faults": [
+            "ai"
+          ]
+        },
+        "exercise": "fictional-exercise-night-stop",
+        "status": "stopped",
+        "faultsActuallyRepresented": [
+          "ai"
+        ],
+        "evidence": [
+          "identity",
+          "source-version",
+          "receiver-handling",
+          "independent-test-check"
+        ],
+        "operator": "fictional-operator",
+        "reviewer": "fictional-independent-reviewer",
+        "isolated": true,
+        "ordinaryCareProtected": true,
+        "deviations": [],
+        "supersedes": []
+      },
+      {
+        "id": "combined-incomplete",
+        "sequence": 4,
+        "scope": {
+          "release": "v2",
+          "site": "fictional-A",
+          "role": "qualified-review-team",
+          "shift": "day",
+          "task": "pending-result",
+          "faults": [
+            "ai",
+            "identity"
+          ]
+        },
+        "exercise": "fictional-exercise-combined-incomplete",
+        "status": "demonstrated",
+        "faultsActuallyRepresented": [
+          "ai"
+        ],
+        "evidence": [
+          "identity",
+          "source-version",
+          "receiver-handling",
+          "independent-test-check"
+        ],
+        "operator": "fictional-operator",
+        "reviewer": "fictional-independent-reviewer",
+        "isolated": true,
+        "ordinaryCareProtected": true,
+        "deviations": [],
+        "supersedes": []
+      },
+      {
+        "id": "day-failure",
+        "sequence": 5,
+        "scope": {
+          "release": "v2",
+          "site": "fictional-A",
+          "role": "qualified-review-team",
+          "shift": "day",
+          "task": "pending-result",
+          "faults": [
+            "ai"
+          ]
+        },
+        "exercise": "fictional-exercise-day-failure",
+        "status": "failed",
+        "faultsActuallyRepresented": [
+          "ai"
+        ],
+        "evidence": [
+          "identity",
+          "source-version",
+          "receiver-handling",
+          "independent-test-check"
+        ],
+        "operator": "fictional-operator",
+        "reviewer": "fictional-independent-reviewer",
+        "isolated": true,
+        "ordinaryCareProtected": true,
+        "deviations": [],
+        "supersedes": []
+      },
+      {
+        "id": "day-reexercise",
+        "sequence": 6,
+        "scope": {
+          "release": "v2",
+          "site": "fictional-A",
+          "role": "qualified-review-team",
+          "shift": "day",
+          "task": "pending-result",
+          "faults": [
+            "ai"
+          ]
+        },
+        "exercise": "fictional-exercise-day-reexercise",
+        "status": "demonstrated",
+        "faultsActuallyRepresented": [
+          "ai"
+        ],
+        "evidence": [
+          "identity",
+          "source-version",
+          "receiver-handling",
+          "independent-test-check"
+        ],
+        "operator": "fictional-operator",
+        "reviewer": "fictional-independent-reviewer",
+        "isolated": true,
+        "ordinaryCareProtected": true,
+        "deviations": [],
+        "supersedes": [
+          "day-pass",
+          "day-failure"
+        ]
+      }
+    ],
+    "result": {
+      "status": "incomplete-exercise-evidence",
+      "clinicalAuthorization": false,
+      "claims": [
+        {
+          "id": "day-ai-only",
+          "status": "demonstrated",
+          "active": [
+            {
+              "id": "day-reexercise",
+              "valid": true,
+              "failed": false,
+              "reasons": []
+            }
+          ],
+          "superseded": [
+            "day-pass",
+            "day-failure"
+          ]
+        },
+        {
+          "id": "night-ai-only",
+          "status": "unresolved",
+          "active": [
+            {
+              "id": "night-stop",
+              "valid": false,
+              "failed": false,
+              "reasons": [
+                "record:stopped"
+              ]
+            }
+          ],
+          "superseded": []
+        },
+        {
+          "id": "day-combined",
+          "status": "unresolved",
+          "active": [
+            {
+              "id": "combined-incomplete",
+              "valid": false,
+              "failed": false,
+              "reasons": [
+                "fault-representation-mismatch"
+              ]
+            }
+          ],
+          "superseded": []
+        },
+        {
+          "id": "night-combined",
+          "status": "not-exercised",
+          "active": [],
+          "superseded": []
+        }
+      ],
+      "unmatchedRecords": [
+        "prior-version"
+      ]
+    }
+  },
+  "checks": {
+    "checks": 275,
+    "rejectedMalformed": 7,
+    "combinations": 256
+  }
+}
