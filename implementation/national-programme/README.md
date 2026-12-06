@@ -31,6 +31,10 @@ Each candidate service should attach the [team capacity review packet](../workfo
 
 Require the [access measurement specification](../portfolio/whole-pathway-access/MEASUREMENT.md) and [commissioning record](../portfolio/whole-pathway-access/REVIEW_RECORD.md) for candidates promising shorter waits. Track original eligibility and time origin, actual stage and receiving capacity, appropriate disposition, unresolved need and unknown outcome, and independently measured ordinary-service effects. Keep resource and cash accounting separate; no fixed deployment or waiting-time quota substitutes for clinical evidence.
 
+## Marginal investment and accountable funding
+
+For each candidate service attach the [marginal investment decision record](../portfolio/marginal-investment-assurance/RECORD.md), identifying actual holders, permitted funds, time-specific commitments, alternative resource uses, donor-service outcomes, receiving capacity and safe exit. Separate projected and realized savings, and disclose meaningful trade-offs, uncertainties and affected populations. No numerical investment model authorizes clinical deployment.
+
 ## First 100 days
 
 ### Days 1–30: discover and choose

@@ -1,16 +1,16 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 1217,
-    "edges": 1023,
-    "sources": 738,
-    "distinct_registered_primary_locators": 729,
+    "nodes": 1201,
+    "edges": 1008,
+    "sources": 730,
+    "distinct_registered_primary_locators": 721,
     "declared_source_alias_groups": 11,
     "declared_alias_source_records": 11,
-    "claims": 417,
+    "claims": 410,
     "recommendations": 12,
-    "themes": 50,
-    "sources_without_registered_dependents": 353,
+    "themes": 49,
+    "sources_without_registered_dependents": 351,
     "claims_without_registered_downstream": 0
   },
   "source_impact": [
@@ -6449,82 +6449,6 @@
       "affected_ids": [
         "C410",
         "T49"
-      ]
-    },
-    {
-      "source": "E731",
-      "claims": 0,
-      "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
-    },
-    {
-      "source": "E732",
-      "claims": 0,
-      "recommendations": 0,
-      "themes": 0,
-      "affected_ids": []
-    },
-    {
-      "source": "E733",
-      "claims": 1,
-      "recommendations": 0,
-      "themes": 1,
-      "affected_ids": [
-        "C411",
-        "T50"
-      ]
-    },
-    {
-      "source": "E734",
-      "claims": 1,
-      "recommendations": 0,
-      "themes": 1,
-      "affected_ids": [
-        "C412",
-        "T50"
-      ]
-    },
-    {
-      "source": "E735",
-      "claims": 2,
-      "recommendations": 0,
-      "themes": 1,
-      "affected_ids": [
-        "C413",
-        "C414",
-        "T50"
-      ]
-    },
-    {
-      "source": "E736",
-      "claims": 2,
-      "recommendations": 0,
-      "themes": 1,
-      "affected_ids": [
-        "C415",
-        "C416",
-        "T50"
-      ]
-    },
-    {
-      "source": "E737",
-      "claims": 1,
-      "recommendations": 0,
-      "themes": 1,
-      "affected_ids": [
-        "C414",
-        "T50"
-      ]
-    },
-    {
-      "source": "E738",
-      "claims": 1,
-      "recommendations": 0,
-      "themes": 1,
-      "affected_ids": [
-        "C417",
-        "T50"
       ]
     }
   ],
