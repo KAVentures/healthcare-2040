@@ -4234,6 +4234,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C424",
+      "priority": "first-pass",
+      "proposition": "Among 904 participants with masked grader-confirmed referable diabetic retinopathy in the Tanzania trial, 157/437 (35.9%) receiving immediate AI results and face-to-face counselling attended the central clinic within eight weeks, versus 85/467 (18.2%) receiving delayed human grading and telephone counselling; risk difference 17.7 points (95% CI 12.0–23.4).",
+      "design": "Individually randomized trial",
+      "setting": "24 Tanzanian hospitals; 2,378 randomized adults with diabetes",
+      "comparator": "Immediate AI result and in-person counselling versus deferred human grading and telephone counselling",
+      "outcome": "Referral clinic attendance within eight weeks among true referable cases",
+      "existing_locator": "Direct PubMed abstract Methods and Findings",
+      "existing_limitations": "Bundled intervention; not a separate AI effect, treatment completion or visual outcome; most referable intervention participants did not attend.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E743",
+          "locator": "https://doi.org/10.1016/j.langlo.2026.104062",
+          "preferred_source_id": "E743"
+        }
+      ],
+      "themes": [
+        "T52"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C425",
+      "priority": "first-pass",
+      "proposition": "RAIDERS randomized 275 participants with AI-positive referable results at four Rwandan facilities; referral attendance was 70/136 (51.5%) versus 55/139 (39.6%), P=0.048; adjusted OR 1.74 (95% CI 1.05–2.88).",
+      "design": "Investigator-masked randomized trial",
+      "setting": "Adults with diabetes and AI-positive referral result in Rwanda",
+      "comparator": "Immediate AI feedback versus delayed human grading communication",
+      "outcome": "Referral attendance within 30 days",
+      "existing_locator": "Institutional primary abstract reproduction and indexed PubMed abstract",
+      "existing_limitations": "Selection differs from Tanzania masked-reference-positive denominator; bundled workflow; not visual outcome or proof of generalized performance.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E744",
+          "locator": "https://doi.org/10.1016/j.xops.2022.100168",
+          "preferred_source_id": "E744"
+        }
+      ],
+      "themes": [
+        "T52"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

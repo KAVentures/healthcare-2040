@@ -6809,6 +6809,70 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not truly randomized in final report; corrected numbers replace older abstract values. Not an AI effect; same study across correction and original report; full appraisal pending."
+    },
+    {
+      "id": "C424",
+      "type": "observation",
+      "text": "Among 904 participants with masked grader-confirmed referable diabetic retinopathy in the Tanzania trial, 157/437 (35.9%) receiving immediate AI results and face-to-face counselling attended the central clinic within eight weeks, versus 85/467 (18.2%) receiving delayed human grading and telephone counselling; risk difference 17.7 points (95% CI 12.0–23.4).",
+      "sources": [
+        "E743"
+      ],
+      "locator": "Direct PubMed abstract Methods and Findings",
+      "setting": "24 Tanzanian hospitals; 2,378 randomized adults with diabetes",
+      "comparator": "Immediate AI result and in-person counselling versus deferred human grading and telephone counselling",
+      "outcome": "Referral clinic attendance within eight weeks among true referable cases",
+      "design": "Individually randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Bundled intervention; not a separate AI effect, treatment completion or visual outcome; most referable intervention participants did not attend."
+    },
+    {
+      "id": "C425",
+      "type": "observation",
+      "text": "RAIDERS randomized 275 participants with AI-positive referable results at four Rwandan facilities; referral attendance was 70/136 (51.5%) versus 55/139 (39.6%), P=0.048; adjusted OR 1.74 (95% CI 1.05–2.88).",
+      "sources": [
+        "E744"
+      ],
+      "locator": "Institutional primary abstract reproduction and indexed PubMed abstract",
+      "setting": "Adults with diabetes and AI-positive referral result in Rwanda",
+      "comparator": "Immediate AI feedback versus delayed human grading communication",
+      "outcome": "Referral attendance within 30 days",
+      "design": "Investigator-masked randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection differs from Tanzania masked-reference-positive denominator; bundled workflow; not visual outcome or proof of generalized performance."
+    },
+    {
+      "id": "C426",
+      "type": "observation",
+      "text": "In a Hong Kong trial of 276 adults with suspected DME, false-positive DME referral proportion was 24.1% with additional AI-OCT versus 69.1% with automatic referral from fundus photographs, difference −45 points (95% CI −58.2 to −31.9); met prespecified 20-point noninferiority margin.",
+      "sources": [
+        "E745"
+      ],
+      "locator": "Institutional primary abstract reproduction, indexed publisher abstract",
+      "setting": "Secondary screening of referred suspected DME",
+      "comparator": "Fundus plus AI-OCT decision versus automatic fundus-based referral",
+      "outcome": "False-positive referral proportion among those referred",
+      "design": "Multicenter randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not false-positive rate among all nondiseased participants. All trial participants ultimately underwent specialist examination; no measured appointment saving or evidence of safe omission in routine care."
+    },
+    {
+      "id": "C427",
+      "type": "observation",
+      "text": "The same trial reported 100% sensitivity for DME referral in both arms (printed 95% CI 100–100%) and no DME among nonreferred intervention participants; preceding silent validation classified 86/1200 scans ungradable and 49/1114 gradable scans uncertain.",
+      "sources": [
+        "E745"
+      ],
+      "locator": "Institutional primary abstract reproduction",
+      "setting": "Separate silent validation and randomized trial cohorts in Hong Kong",
+      "comparator": "Secondary screening and reference evaluation",
+      "outcome": "Sensitivity and input quality/uncertainty",
+      "design": "Prospective validation and secondary randomized outcomes",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different scan/patient denominators; perfect sample sensitivity is not population certainty. Printed degenerate interval requires full methods appraisal; all randomized participants had specialist evaluation."
     }
   ]
 }
