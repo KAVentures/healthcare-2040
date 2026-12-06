@@ -768,6 +768,12 @@ A new AI product or record interface does not close an outstanding referral, res
 
 Historical EHR downtime research describes testing delays and incomplete paper records; it does not quantify the clinical effect of AI migration.[^hc-e515] Protect the capacity needed for conventional care, record unresolved discrepancies, and use approved escalation and fallback routes when safe continuity cannot be established. Do not treat successful import, message delivery or software restart as verified clinical resolution.
 
+## Practise the alternative pathway before depending on it
+
+An approved backup system is useful only when the relevant team can actually access current clinical information, maintain correct identity, communicate with the responsible receiver and preserve unfinished work. The SAFER contingency-planning guide discusses EHR downtime preparedness and testing.[^hc-e517] It is not a substitute for the local approved clinical downtime procedure. Participate in appropriately authorized isolated exercises with fictional records; check the actual alternative workflow rather than a demonstration of a login screen. Preserve uncertainty when a result, receipt or receiving action cannot be verified.
+
+The [fallback drill playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) distinguishes attempted, observed and independently verified fictional test actions, including shift transfer and restoration. Record scope limits, inaccessible evidence and ordinary-care burden. Never delay necessary care for a research exercise, or use a fictional test result as authorization for a clinical action.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1047,3 +1053,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
 
 [^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.

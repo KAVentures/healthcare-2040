@@ -917,6 +917,12 @@ A national or regional AI strategy should preserve the option to adopt better te
 
 Commission a rehearsed cutover with a provider-controlled obligation inventory, independent receiving-side verification, trained fallback staff, and predeclared clinical and equity gates. Compare staying, switching and non-AI alternatives on total incremental cost, including overlap, training, remediation and downstream work. Preserve the possibility that switching is neither safer nor cheaper. Do not transfer a prior model's clinical authorization to its replacement. A conventional downtime study illustrates why incomplete operational records can prevent end-to-end assessment, without measuring AI supplier switching effects.[^hc-e515]
 
+## Commission demonstrated fallback capability, not just redundancy
+
+AI-supported care should become more useful as technology improves, but a commissioned service must remain accountable if the technology is unavailable, restricted or retired. The SAFER contingency-planning guide addresses EHR backup testing, identification and downtime exercises; it is contextual US guidance rather than a local clinical or legal standard.[^hc-e517] Require scope-specific evidence that qualified staff can actually use an authorized alternative, retrieve the correct current information, complete a representative fictional workflow and reconcile its receiving effects. Two nominally independent products may depend on the same identity, connectivity, record or receiving service. Individual tests do not establish simultaneous capacity under combined disruption.
+
+The [fallback drill assurance playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) proposes twenty fictional exercises, explicit evidence limits, capacity checks and a procurement dossier. Fund real conventional alternatives, qualified staff, access support, transition and exit assistance. Preserve failed, unresolved, untested and superseded claims. A passed exercise is not clinical approval and does not prove that necessary care continued in a real disruption.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1442,3 +1448,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e663]: Marcin T, Werthmüller N, Kölbener F, et al. Identification of diagnostic discrepancies as a quality assurance measure in emergency medicine – a validation study. Scand J Trauma Resusc Emerg Med. 2026;34:56. https://doi.org/10.1186/s13049-026-01572-x ; https://link.springer.com/article/10.1186/s13049-026-01572-x [Source record E663](../../evidence/SOURCES.md#e663).
 
 [^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.

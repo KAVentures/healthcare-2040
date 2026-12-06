@@ -2651,6 +2651,9 @@ ASTP/ONC. 2025 SAFER Guide: Contingency Planning. https://healthit.gov/resources
 
 Official indexed HTML landing/overview checked 2026-12-03. Resource page updated May 6, 2026. Guidance identity and scope only; underlying PDF not appraised, no legal compliance or clinical readiness established.
 
+Supplemental retrieval 2026-12-06: official Contingency Planning guide PDF text (cover, introduction, checklist and indexed worksheets 2.2/3.1; publication footer August 2024, included in 2025 guide collection), https://www.healthit.gov/wp-content/uploads/2025/06/SAFER-Guide-2.-Contingency-Planning-Final.pdf. Relevant content includes testing backups, appropriate patient identification and monitoring downtime exercises. Page screenshot retrieval failed; this is text-level retrieval, not visual or independent appraisal. Recommendations are contextual US EHR safety guidance, not a local approval or measured clinical outcome.
+
+
 ## E518
 Lalani B, Siew G, Valdez Y et al. User Engagement and Feature Preferences in an AI-Powered mHealth Intervention for Diabetes Prevention: Secondary Analysis of a Randomized Controlled Trial. JMIR Mhealth Uhealth. 2026;14:e92981. https://doi.org/10.2196/92981 ; https://pubmed.ncbi.nlm.nih.gov/42685343/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13583526/
 
