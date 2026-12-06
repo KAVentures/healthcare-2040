@@ -28,7 +28,7 @@ Run in this directory:
     node check.mjs > reproduced.json
     node -e "const fs=require('fs');if(JSON.stringify(JSON.parse(fs.readFileSync('example.json')))!==JSON.stringify(JSON.parse(fs.readFileSync('reproduced.json'))))process.exit(1)"
 
-The script contains a deterministic embedded fixture and a reusable evaluate function; it is not a production command-line ingestion interface. It checks 275 assertions including seven malformed-input rejection checks and all 256 combinations of four declared statuses and six independent structural failure flags. The example is illustrative, not empirical. All calculations were executed in the JavaScript authoring runtime. No separate Node execution or repository CI result is asserted.
+The script contains a deterministic embedded fixture and a reusable evaluate function; it is not a production command-line ingestion interface. It checks 275 assertions including seven malformed-input rejection checks and all 256 combinations of four declared statuses and six independent structural failure flags. The example is illustrative, not empirical. All calculations were executed in the JavaScript authoring runtime; the committed checker was fetched and re-executed, reproducing the stored parsed JSON exactly. Relevant inline footnotes across the playbook and three manuscripts were checked against unique definitions and canonical evidence IDs. No separate Node execution or repository CI result is asserted.
 
 ## Operational and evidence boundaries
 
