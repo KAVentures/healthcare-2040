@@ -686,9 +686,16 @@
         "C280",
         "C281",
         "C282",
-        "C283"
+        "C283",
+        "C469",
+        "C470",
+        "C471",
+        "C472",
+        "C473",
+        "C474",
+        "C475"
       ],
-      "qualification": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty.",
+      "qualification": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Targeted medication-related ED transitions and broad discharge interventions have different populations, endpoints and comparators; preserve null primary findings and subgroup ascertainment limitations.",
       "review_status": "pending"
     },
     {

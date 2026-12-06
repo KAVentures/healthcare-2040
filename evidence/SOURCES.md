@@ -3914,3 +3914,13 @@ Primary PubMed abstract and bibliographic identity directly opened 2026-12-06. P
 Larsen MN, Dreisig TS, Rasmussen MK, et al. Hybrid Hospital at Home and Physical Activity for Adults Admitted to the Hospital With Acute Illness: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(6):e2618812. https://doi.org/10.1001/jamanetworkopen.2026.18812 ; https://pubmed.ncbi.nlm.nih.gov/42329654/ ; https://research.regionh.dk/en/publications/hybrid-hospital-at-home-and-physical-activity-for-adults-admitted/
 
 Capital Region of Denmark institutional reproduced primary abstract directly opened and publisher-indexed methods/results checked 2026-12-06; direct PubMed/PMC access blocked by browser challenge. Single center, nonblinded, selected adults; coprimary activity and experience endpoints. Reported satisfaction interval includes zero while P=.04; potentially different tests/estimands, not reconciled. Preserve both, do not claim confirmed satisfaction difference. No significant safety difference does not establish noninferiority. Full text and multiplicity appraisal pending.
+
+## E764
+Villiet M, Laureau M, Perier D, et al. Emergency Department Visits for Medication-Related Events With vs Without Pharmacist Intervention: The URGEIM Randomized Clinical Trial. JAMA Intern Med. 2025;185(6):669–678. https://doi.org/10.1001/jamainternmed.2025.0640 ; https://pubmed.ncbi.nlm.nih.gov/40293767/
+
+Primary PubMed metadata and indexed abstract plus publisher-indexed primary text checked 2026-12-06. Direct PubMed and PMC opening blocked by browser challenge. Single French ED, open-label intervention, blinded outcome assessment, selected patients presenting with medication-related events, six-month horizon. No independent appraisal or exhaustive correction check.
+
+## E765
+Pevnick JM, Kennelty K, Nguyen AT, et al. Pharmacist-Led Discharge Care to Reduce Postdischarge Health Care Utilization: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(3):e260719. https://doi.org/10.1001/jamanetworkopen.2026.0719 ; https://pubmed.ncbi.nlm.nih.gov/41842899/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13446754/
+
+Primary PMC HTML abstract, methods, Table 2, subgroup results and limitations directly inspected 2026-12-06. PHARM-DC pragmatic two-site US trial; repeated encounters, underenrollment, incomplete external claims coverage, active admission reconciliation, imperfect fidelity and contamination. Prespecified literacy/adherence subgroup with same-hospital endpoint and multiplicity adjustment; differential missingness and assessment changes limit interpretation. Full supplement and independent appraisal pending.

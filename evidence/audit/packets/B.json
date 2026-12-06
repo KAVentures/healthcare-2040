@@ -5354,6 +5354,181 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C469",
+      "priority": "first-pass",
+      "proposition": "URGEIM analyzed 330 adults presenting to a French emergency department with a medication-related event. Six-month recurrence-related ED attendance was 5/167 (3.0%) with pharmacist-led transition support versus 36/163 (22.1%) with usual care; intervention-minus-control risk difference −19.1 percentage points (95% CI −26.0 to −12.2).",
+      "design": "Randomized trial",
+      "setting": "Selected French ED medication-related-event presentations",
+      "comparator": "Pharmacist telephone and written communication to community clinicians plus usual care versus usual care including medication history",
+      "outcome": "ED attendance for same medication and symptom",
+      "existing_locator": "Primary PubMed indexed Abstract Results",
+      "existing_limitations": "Single site, open-label, blinded outcome assessment; not all ED patients or all medication harm; no AI component.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E764",
+          "locator": "https://doi.org/10.1001/jamainternmed.2025.0640",
+          "preferred_source_id": "E764"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C470",
+      "priority": "first-pass",
+      "proposition": "Same-event hospitalizations occurred in 3/167 versus 29/163 participants (risk difference −16.0 percentage points, 95% CI −22.2 to −9.8); all-cause ED attendance 35/167 versus 57/163 (−14.0, −23.6 to −4.4).",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Same comparison",
+      "outcome": "Secondary hospitalization and emergency attendance",
+      "existing_locator": "Primary PubMed indexed Abstract Results",
+      "existing_limitations": "Secondary endpoints in same population, not independent trials or mortality evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E764",
+          "locator": "https://doi.org/10.1001/jamainternmed.2025.0640",
+          "preferred_source_id": "E764"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C471",
+      "priority": "first-pass",
+      "proposition": "Same-event GP visits occurred in 88/158 versus 26/146 (risk difference 37.9 percentage points, 95% CI 28.0–47.8); specialist visits 67/158 versus 35/146 (18.4, 8.1–28.8).",
+      "design": "Randomized trial",
+      "setting": "Same trial, available follow-up subset",
+      "comparator": "Same comparison",
+      "outcome": "Secondary outpatient visits",
+      "existing_locator": "Primary PubMed indexed Abstract Results",
+      "existing_limitations": "Differing denominators; receiving-service utilization rose. Do not equate fewer emergency visits with lower total resource use or infer mediation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E764",
+          "locator": "https://doi.org/10.1001/jamainternmed.2025.0640",
+          "preferred_source_id": "E764"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C472",
+      "priority": "first-pass",
+      "proposition": "PHARM-DC randomized 6,478 hospitalizations (6,264 unique patients) and analyzed 6,428. In the 4,472 encounters with available all-hospital claims within the per-protocol population, primary 30-day unplanned acute-care utilization was 593/2,242 (26.4%) usual care versus 570/2,230 (25.6%) intervention; reported absolute reduction 0.9 percentage points (95% CI −1.7 to 3.5).",
+      "design": "Randomized trial",
+      "setting": "Two US urban teaching hospitals; adults ≥55 with selected polypharmacy/high-risk medicines",
+      "comparator": "Pharmacist-led peri/postdischarge medication management versus active admission medication history and reconciliation",
+      "outcome": "30-day unplanned hospital or ED utilization across hospitals",
+      "existing_locator": "Primary PMC HTML Methods, Results, Table 2 and subgroup results",
+      "existing_limitations": "Encounter rather than unique-person randomization counts; restricted external claims coverage, underenrollment, contamination and imperfect fidelity; null superiority, not equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E765",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.0719",
+          "preferred_source_id": "E765"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C473",
+      "priority": "first-pass",
+      "proposition": "Same-system unplanned 30-day utilization in PHARM-DC was 606/3,112 (19.5%) usual care versus 579/3,126 (18.5%) intervention; reported absolute reduction 1.0 percentage point (95% CI −1.0 to 3.0).",
+      "design": "Randomized trial",
+      "setting": "Same trial, 6,238 encounters",
+      "comparator": "Same comparison",
+      "outcome": "Secondary same-hospital unplanned utilization",
+      "existing_locator": "Primary PMC HTML Methods, Results, Table 2 and subgroup results",
+      "existing_limitations": "Different ascertainment and denominator from primary all-hospital endpoint; not equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E765",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.0719",
+          "preferred_source_id": "E765"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C474",
+      "priority": "first-pass",
+      "proposition": "In the prespecified low medication adherence and literacy subgroup (589 encounters), same-hospital unplanned 30-day utilization was 69/240 versus 64/349; absolute reduction 10.4 percentage points (95% CI 3.4–17.4); effect-modification P=.01, reported robust to multiplicity adjustment.",
+      "design": "Randomized trial",
+      "setting": "Same trial, assessed subgroup",
+      "comparator": "Same comparison",
+      "outcome": "Subgroup same-hospital utilization",
+      "existing_locator": "Primary PMC HTML Methods, Results, Table 2 and subgroup results",
+      "existing_limitations": "Differential missingness and assessment changes weaken inference; not primary all-hospital outcome or universal targeting rule; needs confirmation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E765",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.0719",
+          "preferred_source_id": "E765"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C475",
+      "priority": "first-pass",
+      "proposition": "The PHARM-DC primary outcome analysis excluded 1,766 encounters without fee-for-service Medicare claims from the 6,238-encounter analysis set; planned enrollment was 9,776.",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Ascertainment and recruitment",
+      "outcome": "Outcome data coverage and planned sample",
+      "existing_locator": "Primary PMC HTML Methods, Results, Table 2 and subgroup results",
+      "existing_limitations": "Do not count unavailable external encounters as no utilization; underenrollment and restricted ascertainment affect precision and transportability.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E765",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.0719",
+          "preferred_source_id": "E765"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

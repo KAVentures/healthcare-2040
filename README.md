@@ -22,6 +22,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Hybrid acute home care capacity assurance](implementation/workforce/HYBRID_ACUTE_HOME_ASSURANCE.md) · [Targeted evidence review](research/evidence-reviews/2026-hybrid-acute-home-capacity.md).
 
+[Medication transition assurance](implementation/workforce/MEDICATION_TRANSITION_ASSURANCE.md) · [Targeted evidence review](research/evidence-reviews/2026-medication-transition-targeting.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |
