@@ -784,6 +784,10 @@ An approved backup system is useful only when the relevant team can actually acc
 
 The [fallback drill playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) distinguishes attempted, observed and independently verified fictional test actions, including shift transfer and restoration. Record scope limits, inaccessible evidence and ordinary-care burden. Never delay necessary care for a research exercise, or use a fictional test result as authorization for a clinical action.
 
+## Evaluate the benefits and errors of stronger reasoning together
+
+A controlled retrospective comparison of reasoning and non-reasoning modes reported better primary diagnoses but more false-positive diagnoses and less reproducible outputs; a small clinician collaboration evaluation motivates prospective study.[^hc-e096] In a local approved evaluation, examine both the error the assistant corrects and the error it introduces. Repeated agreement is not equivalent to correctness. The [comparative diagnostic reasoning protocol](../../implementation/safety-frontier/DIAGNOSTIC_REASONING_COMPARATORS.md) proposes paired-case evaluation, distinct harm criteria, and tests of the burden and effectiveness of different review workflows. It is not a clinical guideline or authorization to order tests.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1075,3 +1079,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).
 
 [^hc-e669]: National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations [Source record E669](../../evidence/SOURCES.md#e669).
+
+[^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).

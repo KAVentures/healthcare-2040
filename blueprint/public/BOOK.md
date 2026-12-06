@@ -727,6 +727,10 @@ A healthcare service should prepare for the possibility that its computer system
 
 The project's [fallback exercise proposal](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) describes fictional practice exercises and how to record what worked or remained uncertain. The purpose is to protect continuity, including for people who need a conventional communication route or additional support. Actual arrangements require local clinical and operational approval.
 
+## Better reasoning should not create unnecessary worry or care
+
+A study of AI reasoning using existing clinical records found that stronger reasoning modes could improve the main diagnosis while also producing more incorrect additional diagnoses. This was controlled research, not a study of actual harm to patients.[^hc-e096] Healthcare should evaluate whether improved tools help people receive appropriate care, without causing unnecessary testing or worry. The project's [evaluation proposal](../../implementation/safety-frontier/DIAGNOSTIC_REASONING_COMPARATORS.md) asks services to measure both benefits and problems, including what happens when the computer and healthcare professional disagree.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -958,3 +962,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e665]: Salisbury C, Man MS, Bower P, et al. Management of multimorbidity using a patient-centred care model: a pragmatic cluster-randomised trial of the 3D approach. Lancet. 2018;392(10141):41–50. https://doi.org/10.1016/S0140-6736(18)31308-4 ; https://pubmed.ncbi.nlm.nih.gov/29961638/ [Source record E665](../../evidence/SOURCES.md#e665).
 
 [^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).
+
+[^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).

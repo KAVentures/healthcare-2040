@@ -935,6 +935,10 @@ AI-supported care should become more useful as technology improves, but a commis
 
 The [fallback drill assurance playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) proposes twenty fictional exercises, explicit evidence limits, capacity checks and a procurement dossier. Fund real conventional alternatives, qualified staff, access support, transition and exit assistance. Preserve failed, unresolved, untested and superseded claims. A passed exercise is not clinical approval and does not prove that necessary care continued in a real disruption.
 
+## Procure diagnostic improvement without concealing new failure modes
+
+Recent controlled retrospective research comparing six matched model pairs found that reasoning modes improved primary diagnostic accuracy while increasing false-positive diagnoses by more than 34% and lowering reproducibility by about 40%. A small structured collaboration study motivates testing improved human–AI workflows, not assuming clinical benefit.[^hc-e096] Compare reasoning capability, reliable verification, actual patient outcomes and whole-pathway cost separately. The [comparative diagnostic reasoning protocol](../../implementation/safety-frontier/DIAGNOSTIC_REASONING_COMPARATORS.md) proposes matched model and workflow arms, independent clinical adjudication, prespecified distinct safety and benefit endpoints, and separate information-request versus execution accounting. The objective is rapid justified adoption, not optimization of a single benchmark score.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1472,3 +1476,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).
 
 [^hc-e669]: National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations [Source record E669](../../evidence/SOURCES.md#e669).
+
+[^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).
