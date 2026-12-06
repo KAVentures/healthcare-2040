@@ -678,6 +678,15 @@ When a new healthcare technology is evaluated, checking only people whose record
 The project's [fictional audit examples](../../research/simulations/audit-uncertain-observations/README.md) demonstrate how incomplete reviews can change the range of defensible conclusions. They do not describe an actual hospital or establish AI effectiveness. A fair evaluation should preserve privacy, account for uncertainty and protect access to necessary care for everyone, including people who are not part of a research sample.
 
 
+## Better healthcare technology should remain accountable as it changes
+
+An AI-supported service may improve over time as technology develops. When it changes, the healthcare service should check whether the new version is useful and safe in its actual setting. Good past results are relevant, but they do not prove that the changed service works equally well for everyone.
+
+Medical-device development guidance includes ongoing performance monitoring as part of the life cycle.[^hc-e289] The project's [proposed monitoring framework](../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) illustrates how a service might keep track of changes, investigate concerns and protect people whose care remains unfinished. It is not a statement of particular legal rights or proof that a healthcare AI system is safe.
+
+If software is paused or replaced, appropriate care should continue through an accountable team and an available alternative route. A technical change should not erase responsibility for an earlier clinical decision. A credible evaluation should explain what was actually checked, which version was used, what remained uncertain and how problems were addressed.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -893,3 +902,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e658]: Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/. PubMed record and Abstract checked 2026-12-06; methodology, not actual reviewer accuracy. [Canonical E658](../../evidence/SOURCES.md#e658).
 
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
+
+[^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).

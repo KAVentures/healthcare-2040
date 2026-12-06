@@ -733,6 +733,15 @@ When a clinical service audits an AI-assisted workflow, the selected research sa
 The [random audit protocol](../../research/simulations/audit-uncertain-observations/PROTOCOL.md) specifies proposed checks for eligibility, sampling, review provenance, missingness, error assumptions and actual staff workload. Its synthetic examples show why complete-case summaries can be misleading. A numerical cap on incorrect reviews requires independent justification and is not inferred from reviewer agreement. Maintain original clinical responsibility, preserve uncertainty and seek appropriate evidence without postponing necessary care for research.
 
 
+## Keep clinical evidence and responsibility intact during software changes
+
+When a model, retrieval source, prompt, clinical permission or receiving workflow changes, retain the original exposure identity and the patient's outstanding clinical obligations. A technical rollback does not undo a clinical decision or a previously sent request. Record known actual effects, uncertainty, receiving-service responsibility and necessary follow-up. If outcome evidence from an older exposure arrives after an update, preserve its original attribution according to the agreed evaluation design.
+
+Medical-device life-cycle guidance emphasizes ongoing monitoring and managing retraining risks.[^hc-e289] It does not substitute for local clinical authority or demonstrate the safety of a particular release. A credible clinical concern warrants appropriate assessment through existing local escalation regardless of the statistical monitoring schedule. A missing review, green dashboard or favorable pooled outcome is not evidence that every affected patient received appropriate care.
+
+The [versioned monitoring playbook](../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) proposes practical records for actual exposure, review, change assessment, clinical continuity, pause and restart. Its linked mathematical research uses fictional finite cohorts and explicit sampling assumptions. It is not a clinical guideline or authorization to change patient care.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1000,3 +1009,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e658]: Hui SL, Walter SD. Estimating the error rates of diagnostic tests. Biometrics. 1980;36(1):167–171. https://pubmed.ncbi.nlm.nih.gov/7370371/. PubMed record and Abstract checked 2026-12-06; methodology, not actual reviewer accuracy. [Canonical E658](../../evidence/SOURCES.md#e658).
 
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
+
+[^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).

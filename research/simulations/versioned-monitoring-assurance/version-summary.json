@@ -1,0 +1,116 @@
+{
+  "status": "synthetic complete-cohort version pooling counterexamples and telescoping risk allocation",
+  "tally": {
+    "cohorts": 52900,
+    "thresholdContexts": 264500,
+    "pooledPass": 47745,
+    "newPass": 69230,
+    "pooledFalseReassurance": 11744,
+    "pooledFalseAlarm": 33229,
+    "identicalRateAgreement": 6400,
+    "weightedIdentityChecks": 529000
+  },
+  "example": {
+    "a": 1,
+    "b": 1,
+    "x": 0,
+    "y": 1,
+    "t": 50
+  },
+  "reverse": {
+    "a": 1,
+    "b": 1,
+    "x": 1,
+    "y": 0,
+    "t": 5
+  },
+  "worked": {
+    "old": {
+      "N": 1000,
+      "adverse": 10
+    },
+    "new": {
+      "N": 100,
+      "adverse": 20
+    },
+    "pooled": {
+      "N": 1100,
+      "adverse": 30
+    },
+    "threshold": 0.05
+  },
+  "epochs": [
+    {
+      "v": 1,
+      "riskDenominator": 40,
+      "cumulativeRisk": 0.025,
+      "remainingRisk": 0.025
+    },
+    {
+      "v": 2,
+      "riskDenominator": 120,
+      "cumulativeRisk": 0.03333333333333333,
+      "remainingRisk": 0.016666666666666666
+    },
+    {
+      "v": 3,
+      "riskDenominator": 240,
+      "cumulativeRisk": 0.0375,
+      "remainingRisk": 0.0125
+    },
+    {
+      "v": 4,
+      "riskDenominator": 400,
+      "cumulativeRisk": 0.04,
+      "remainingRisk": 0.01
+    },
+    {
+      "v": 5,
+      "riskDenominator": 600,
+      "cumulativeRisk": 0.041666666666666664,
+      "remainingRisk": 0.008333333333333333
+    },
+    {
+      "v": 6,
+      "riskDenominator": 840,
+      "cumulativeRisk": 0.04285714285714286,
+      "remainingRisk": 0.007142857142857143
+    },
+    {
+      "v": 7,
+      "riskDenominator": 1120,
+      "cumulativeRisk": 0.04375,
+      "remainingRisk": 0.00625
+    },
+    {
+      "v": 8,
+      "riskDenominator": 1440,
+      "cumulativeRisk": 0.044444444444444446,
+      "remainingRisk": 0.005555555555555556
+    },
+    {
+      "v": 9,
+      "riskDenominator": 1800,
+      "cumulativeRisk": 0.045,
+      "remainingRisk": 0.005
+    },
+    {
+      "v": 10,
+      "riskDenominator": 2200,
+      "cumulativeRisk": 0.045454545454545456,
+      "remainingRisk": 0.004545454545454545
+    },
+    {
+      "v": 11,
+      "riskDenominator": 2640,
+      "cumulativeRisk": 0.04583333333333333,
+      "remainingRisk": 0.004166666666666667
+    },
+    {
+      "v": 12,
+      "riskDenominator": 3120,
+      "cumulativeRisk": 0.046153846153846156,
+      "remainingRisk": 0.0038461538461538464
+    }
+  ]
+}

@@ -140,3 +140,7 @@ Use the [prospective clinical and economic protocol](../../research/evidence-pil
 ## Protect equitable access throughout follow-up
 
 Use the [equitable follow-up access playbook](EQUITABLE_FOLLOWUP_ACCESS.md) with the clinical delivery, financing and evaluation dossiers. Fund actual qualified support, preserve appropriate conventional routes and patient choice, maintain one independently established eligible roster, and measure completed appropriate care and unresolved needs across routes. Digital uptake alone does not demonstrate benefit.
+
+## Maintain version-specific evidence and clinical continuity
+
+Use the [versioned monitoring and change-control playbook](VERSIONED_MONITORING_PLAYBOOK.md) to record actual service exposure, independently evaluate material changes, separate statistical audits from individual clinical safety responses, and maintain necessary care during pause, correction or retirement. The [linked mathematical study](../../research/simulations/versioned-monitoring-assurance/README.md) provides illustrative repeated-look and version-pooling calculations, not a local approval or measured clinical effect.
