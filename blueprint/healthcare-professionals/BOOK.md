@@ -924,6 +924,8 @@ Recent randomized diabetic eye care research supports immediate results and coun
 
 Randomized digital mental-health research illustrates why comparator and endpoint matter. A selected student trial favored AI on anxiety but not every symptom domain; reduced intent to seek therapy was not actual service use, and acute-risk patients were excluded.[^hc-e746] In a matched iCBT trial, participation improved while the prespecified intention-to-treat depression score did not significantly differ. A short feasibility comparison did not show that structured AI outperformed a general chatbot, which is not evidence of equivalence.[^hc-e747][^hc-e748] The [active comparator guide](../../implementation/workforce/MENTAL_HEALTH_ACTIVE_COMPARATORS.md) separates digital guidance, clinical responsibility, independent outcome ascertainment, urgent response, attrition and functional recovery.
 
+In home dialysis research, distinguish device observations, patient reports, interpretations, qualified decisions and verified completion. Preserve missing or delayed telemetry as a separate state and keep an independent human contact pathway. The [home dialysis service design](../../implementation/workforce/HOME_DIALYSIS_SERVICE_ASSURANCE.md) proposes workflow, measurement and fallback tests; it does not authorize treatment changes or replace local clinical guidance.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.

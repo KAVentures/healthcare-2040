@@ -16,6 +16,8 @@ Kidney care provides a particularly useful test of the gap between identifying r
 
 Clinical indications, thresholds, treatment choices, and timing must come from the applicable clinical guidance and responsible professionals, not this implementation document.
 
+The [home dialysis service assurance companion](HOME_DIALYSIS_SERVICE_ASSURANCE.md) extends this design to established home-treatment services, explicitly separating device telemetry, clinical response, patient choice and the incremental effect of AI. Its source-discovery dossier is not yet a registered effectiveness review.
+
 ## 2. What the trials show
 
 | Intervention | Observed result | Interpretation |
