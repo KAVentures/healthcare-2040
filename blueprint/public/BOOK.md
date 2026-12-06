@@ -687,6 +687,13 @@ Medical-device development guidance includes ongoing performance monitoring as p
 If software is paused or replaced, appropriate care should continue through an accountable team and an available alternative route. A technical change should not erase responsibility for an earlier clinical decision. A credible evaluation should explain what was actually checked, which version was used, what remained uncertain and how problems were addressed.
 
 
+## Care should have a workable alternative when technology fails
+
+A healthcare service should prepare for the possibility that its computer systems or AI tools are unavailable. A backup copy alone is not enough: staff need a way to obtain the correct information, communicate appropriately, continue necessary care and keep track of unfinished work. US guidance on electronic health record safety includes contingency planning and testing for downtime.[^hc-e517] It does not establish that a specific service is prepared or define your legal rights.
+
+The project's [fallback exercise proposal](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) describes fictional practice exercises and how to record what worked or remained uncertain. The purpose is to protect continuity, including for people who need a conventional communication route or additional support. Actual arrangements require local clinical and operational approval.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -904,3 +911,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
