@@ -50,3 +50,7 @@ The [retained-competence pilot](../../research/evidence-pilots/retained-competen
 ## Nursing handover and bedside capacity — 6 December 2026
 
 The [nursing implementation guide](NURSING_HANDOVER_AND_CAPACITY.md) rechecks full-text handover documentation and conventional staffing evidence, distinguishes a published trial protocol from results, identifies an aggregate staffing-equivalent discrepancy, and proposes source-to-action workflow and protected bedside capacity evaluation. No staffing reduction or clinical authorization follows.
+
+## Team capacity assurance
+
+Use the [team capacity assurance package](team-capacity-assurance/README.md), [transition playbook](team-capacity-assurance/TRANSITION.md) and [review packet](team-capacity-assurance/REVIEW_PACKET.md) to compare conventional, AI-only, redistribution-only and combined service designs. Measure receiving work, role- and shift-specific qualified availability, actual learning, fallback and clinical outcomes; do not infer staffing feasibility from aggregate hours.

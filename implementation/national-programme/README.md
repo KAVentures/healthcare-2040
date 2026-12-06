@@ -23,6 +23,10 @@ Use existing review structures wherever they can perform these functions. A new 
 
 For each candidate selected through the programme, use the [decision dossier](../portfolio/commissioning-dossier/README.md), [measurement specification](../portfolio/commissioning-dossier/MEASUREMENT.md) and [blank decision record](../portfolio/commissioning-dossier/DECISION_RECORD.md). Record the stage, explicit clinical and implementation questions, independent evidence, local approval, resource commitments, and unresolved gates. Do not equate adoption with clinical benefit or impose a fixed number of live implementations within 100 days.
 
+## Workforce transition and qualified coverage
+
+Each candidate service should attach the [team capacity review packet](../workforce/team-capacity-assurance/REVIEW_PACKET.md), actual role/shift workload, authorized responsibilities, protected practice, receiving-service commitments, and contingency resources. Compare conventional redesign with incremental AI support and assess clinical and staff outcomes separately. No staffing target or deployment deadline substitutes for qualified local evidence.
+
 ## First 100 days
 
 ### Days 1–30: discover and choose

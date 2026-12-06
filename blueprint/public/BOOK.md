@@ -770,6 +770,13 @@ Researchers studying AI-supported nursing handovers found that some documentatio
 
 The [nursing redesign proposal](../../implementation/workforce/NURSING_HANDOVER_AND_CAPACITY.md) aims to free time for necessary care while maintaining reliable information and a trained, responsible team. Saving paperwork time alone is not proof that fewer nurses are safe. Healthcare should measure whether people receive the care they need, including when technology is unavailable.
 
+
+### Give the right team time to care
+
+Better technology can reduce unnecessary work, but the care you need still depends on qualified people being available at the right time. A historical review of some nurse-led primary-care arrangements found that outcomes could be similar or better than doctor-led care in the studied settings, although visits and follow-up patterns could differ and cost savings were uncertain.[^hc-e687] That does not mean every task can be transferred or that AI should replace a healthcare professional.
+
+The [workforce transition proposal](../../implementation/workforce/team-capacity-assurance/README.md) describes how services could examine actual workloads, training, access and care outcomes before changing staffing. It uses fictional examples, not evidence that a specific staffing reduction is safe. Patients should benefit from technology through better access, communication and appropriate care, with a workable alternative when technology fails.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1035,3 +1042,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e684]: Greer JA, Temel JS, El-Jawahri A, et al. Telehealth vs In-Person Early Palliative Care for Patients With Advanced Lung Cancer: A Multisite Randomized Clinical Trial. JAMA. 2024;332(14):1153–1164. https://doi.org/10.1001/jama.2024.13964 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11391365/ [Source record E684](../../evidence/SOURCES.md#e684).
 
 [^hc-e686]: Manz CR, Zhang Y, Chen K, et al. Long-term Effect of Machine Learning–Triggered Behavioral Nudges on Serious Illness Conversations and End-of-Life Outcomes Among Patients With Cancer: A Randomized Clinical Trial. JAMA Oncol. 2023;9(3):414–418. https://doi.org/10.1001/jamaoncol.2022.6303 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/ [Source record E686](../../evidence/SOURCES.md#e686).
+
+[^hc-e687]: Laurant M, van der Biezen M, Wijers N, Watananirun K, Kontopantelis E, van Vught AJAH. Nurses as substitutes for doctors in primary care. Cochrane Database Syst Rev. 2018;(7):CD001271. https://doi.org/10.1002/14651858.CD001271.pub3. [Canonical E687](../../evidence/SOURCES.md#e687). Official review summary and abstract checked 2026-12-06; historical conventional workforce evidence, not AI or staffing authorization.

@@ -827,6 +827,13 @@ A Taiwanese implementation reported faster nursing handover documentation after 
 
 The [nursing handover and capacity guide](../../implementation/workforce/NURSING_HANDOVER_AND_CAPACITY.md) separates draft, review, receipt, responsibility acceptance and delivered action. Evaluate patient and shift context, source correctness, interruptions, missed care and actual workload. Direct source display may be preferable for structured values; retain accountable clinical review for narrative material.
 
+
+### Measure the team's work, not only your own saved time
+
+A faster information task may release time for a physician while generating extra nursing, coordination or receiving work. Assess the actual authorized division of work, qualified staff available on each shift, clinical outcomes and appropriate protected learning. Evidence from conventional nurse-led primary-care arrangements suggests that selected tasks can be redesigned, but consultation and return-visit workloads can change and costs remain uncertain.[^hc-e687] It is not evidence that AI can replace a particular profession or permission to change clinical scope.
+
+The [team capacity assurance playbook](../../implementation/workforce/team-capacity-assurance/TRANSITION.md) proposes four comparison configurations and a practical role-specific ledger. Preserve clinical responsibility, independent competence and genuine alternative arrangements. If time is released, record whether it actually becomes more patient contact, less after-hours work, learning, ordinary-service protection or another benefit. Do not equate aggregate time savings with a feasible staffing plan.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1158,3 +1165,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e685]: Manz CR, et al. Effect of Integrating Machine Learning Mortality Estimates With Behavioral Nudges to Clinicians on Serious Illness Conversations Among Patients With Cancer: A Stepped-Wedge Cluster Randomized Clinical Trial. JAMA Oncol. 2020;6(12):e204759. https://doi.org/10.1001/jamaoncol.2020.4759 ; https://pubmed.ncbi.nlm.nih.gov/33057696/ [Source record E685](../../evidence/SOURCES.md#e685).
 
 [^hc-e686]: Manz CR, Zhang Y, Chen K, et al. Long-term Effect of Machine Learning–Triggered Behavioral Nudges on Serious Illness Conversations and End-of-Life Outcomes Among Patients With Cancer: A Randomized Clinical Trial. JAMA Oncol. 2023;9(3):414–418. https://doi.org/10.1001/jamaoncol.2022.6303 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/ [Source record E686](../../evidence/SOURCES.md#e686).
+
+[^hc-e687]: Laurant M, van der Biezen M, Wijers N, Watananirun K, Kontopantelis E, van Vught AJAH. Nurses as substitutes for doctors in primary care. Cochrane Database Syst Rev. 2018;(7):CD001271. https://doi.org/10.1002/14651858.CD001271.pub3. [Canonical E687](../../evidence/SOURCES.md#e687). Official review summary and abstract checked 2026-12-06; historical conventional workforce evidence, not AI or staffing authorization.
