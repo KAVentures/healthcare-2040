@@ -793,6 +793,25 @@
       ],
       "qualification": "Conventional service interventions and guidance, not AI-effect evidence. Preserve null randomized quality-of-life outcome, contrasting nonrandomized studies, heterogeneous pooled endpoints and sparse costing. No automatic medication changes or universal reduction targets.",
       "review_status": "pending"
+    },
+    {
+      "id": "T34",
+      "title": "Encounter workflow, previsit information and longitudinal documentation economics",
+      "chapters": {
+        "policymakers": "Finance encounter redesign rather than documentation output",
+        "healthcare-professionals": "Protect useful encounter time and check the whole workflow",
+        "public": "More time for understanding, not just faster appointments"
+      },
+      "claims": [
+        "C318",
+        "C319",
+        "C320",
+        "C321",
+        "C322",
+        "C323"
+      ],
+      "qualification": "Separate quality-checked patient-facing summaries, documentation access and actual use. Distinguish randomized communication outcomes, modeled workload estimates, financial productivity and observational ED returns. No clinical deployment or staffing recommendation.",
+      "review_status": "pending"
     }
   ]
 }

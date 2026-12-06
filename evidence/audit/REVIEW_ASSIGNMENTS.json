@@ -4657,6 +4657,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check original eligibility, baseline balance, endpoints, outcome-specific certainty, intervention fidelity, resource use and applicability; no independent appraisal implied."
+    },
+    {
+      "claim": "C318",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E021"
+      ],
+      "theme_ids": [
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
+    },
+    {
+      "claim": "C319",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E021"
+      ],
+      "theme_ids": [
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
+    },
+    {
+      "claim": "C320",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E671"
+      ],
+      "theme_ids": [
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
+    },
+    {
+      "claim": "C321",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E671"
+      ],
+      "theme_ids": [
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
+    },
+    {
+      "claim": "C322",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E672"
+      ],
+      "theme_ids": [
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
+    },
+    {
+      "claim": "C323",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E672"
+      ],
+      "theme_ids": [
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, exposure, outcome definitions, analysis and uncertainty, missingness, harms, implementation costs, conflicts and transportability."
     }
   ]
 }

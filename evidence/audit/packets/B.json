@@ -3397,6 +3397,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C318",
+      "priority": "first-pass",
+      "proposition": "In AI-INFOCARE, 300 adults randomized in outpatient neurosurgery had higher patient-rated interaction quality with quality-checked AI-generated previsit summaries (mean 4.42 vs 4.25; difference 0.17, 95% CI 0.05–0.29).",
+      "design": "Randomized trial",
+      "setting": "Single-center outpatient neurosurgery",
+      "comparator": "Standard care without summary",
+      "outcome": "Patient-reported interaction quality (FAPI), primary outcome",
+      "existing_locator": "Primary abstract: Methods and Results; direct PubMed HTML",
+      "existing_limitations": "No clinical outcome inference; score units not percentage points; review full analysis, missingness and outcome measurement.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E021",
+          "locator": "https://doi.org/10.1056/AIoa2600136",
+          "preferred_source_id": "E021"
+        }
+      ],
+      "themes": [
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C319",
+      "priority": "first-pass",
+      "proposition": "AI-INFOCARE reported median consultation times 25 versus 33 minutes, geometric mean ratio 0.79 (95% CI 0.70–0.88); physician-rated autonomy support was slightly lower (−0.12, cluster-robust 95% CI −0.21 to −0.04).",
+      "design": "Randomized trial",
+      "setting": "Single-center outpatient neurosurgery",
+      "comparator": "Standard care without summary",
+      "outcome": "Consultation duration and physician-rated autonomy support, secondary outcomes",
+      "existing_locator": "Primary abstract: Methods and Results; direct PubMed HTML",
+      "existing_limitations": "Secondary intervals unadjusted for multiplicity; consultation time excludes summary preparation and checking; not a net workload, clinical outcome or generalized effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E021",
+          "locator": "https://doi.org/10.1056/AIoa2600136",
+          "preferred_source_id": "E021"
+        }
+      ],
+      "themes": [
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -1259,6 +1259,106 @@
         "R002"
       ],
       "review_status": "pending"
+    },
+    {
+      "claim": "C320",
+      "priority": "first-pass",
+      "proposition": "A December 2026 primary-care interrupted time-series reported a note-writing time IRR of 0.93 (95% credible interval 0.89–0.98) at initial scribe access and 0.84 (0.82–0.87) at day 150, relative to the modeled pre-period.",
+      "design": "Quasi-experimental interrupted time-series",
+      "setting": "220 clinicians, 36 clinics, 314,845 encounters",
+      "comparator": "Modeled pre-access time series",
+      "outcome": "Modeled note writing time",
+      "existing_locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "existing_limitations": "Initial access differs from confirmed encounter use; modeled credible intervals, secular changes and selection; no patient outcome or causal guarantee.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E671",
+          "locator": "https://doi.org/10.1093/jamia/ocag151",
+          "preferred_source_id": "E671"
+        }
+      ],
+      "themes": [
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C321",
+      "priority": "first-pass",
+      "proposition": "The same interrupted time-series reported day-150 work relative value unit ratio 1.02 (95% credible interval 1.01–1.04), after no change at initial access; note closure improvement at day zero was not sustained at day 150.",
+      "design": "Quasi-experimental interrupted time-series",
+      "setting": "220 primary-care clinicians",
+      "comparator": "Modeled pre-access time series",
+      "outcome": "Billed work relative value units and note closure",
+      "existing_locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "existing_limitations": "wRVU is not visit count, cash savings, net margin, health outcome or proof of upcoding; do not infer productivity transfer ratio by dividing unlike endpoints.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E671",
+          "locator": "https://doi.org/10.1093/jamia/ocag151",
+          "preferred_source_id": "E671"
+        }
+      ],
+      "themes": [
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C322",
+      "priority": "first-pass",
+      "proposition": "In a 20-ED within-physician observational study of 275 attendings, AI-scribed notes were associated with 2.4 fewer adjusted active note minutes, later note start and longer notes.",
+      "design": "Observational fixed-effects comparison",
+      "setting": "Academic and community EDs; selected attending-only encounters",
+      "comparator": "Same adopter's unassisted notes",
+      "outcome": "Active note time, note timing and length",
+      "existing_locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "existing_limitations": "Nonrandom encounter selection; consent-statement exposure proxy, teaching exclusions and rollout champion conflict. No overall ED length-of-stay or staffing estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E672",
+          "locator": "https://doi.org/10.1016/j.annemergmed.2026.08.737",
+          "preferred_source_id": "E672"
+        }
+      ],
+      "themes": [
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C323",
+      "priority": "first-pass",
+      "proposition": "The same multisite ED study reported an adjusted 72-hour return difference of −0.8 percentage points (95% CI −1.5 to −0.1) for AI-scribed versus unassisted notes.",
+      "design": "Observational fixed-effects comparison",
+      "setting": "Selected attending ED encounters",
+      "comparator": "Same adopter's unassisted notes",
+      "outcome": "72-hour ED return",
+      "existing_locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "existing_limitations": "Not proof of safety, prevented returns, equivalence or causal benefit; short-window return is not all harm; unmeasured confounding possible.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E672",
+          "locator": "https://doi.org/10.1016/j.annemergmed.2026.08.737",
+          "preferred_source_id": "E672"
+        }
+      ],
+      "themes": [
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

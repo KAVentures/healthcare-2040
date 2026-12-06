@@ -76,7 +76,9 @@ FDA. AI-enabled medical devices list and related guidance. https://www.fda.gov/m
 From Decision Support to Delegated Clinical Action: Governing the Autonomy Gradient of AI-Driven Clinical Decision Support Systems. https://www.jmir.org/2026/1/e108260/
 
 ## E021
-Effect of Previsit AI-Generated Document Summaries on Consultation Time and Patient–Physician Communication — AI-INFOCARE randomized controlled trial. https://doi.org/10.1056/AIoa2600136
+Benker-Hasani E, Richter S, Buszello C et al. Effect of Previsit AI-Generated Document Summaries on Consultation Time and Patient-Physician Communication — The AI-INFOCARE Randomized Controlled Trial. NEJM AI. 2026;3(11):AIoa2600136. https://doi.org/10.1056/AIoa2600136 ; https://pubmed.ncbi.nlm.nih.gov/42932468/
+
+Direct PubMed metadata and abstract opened 2026-12-06. Single-center randomized trial of quality-checked AI summaries before outpatient neurosurgery consultation. Full-text independent appraisal pending; no clinical outcome estimate.
 
 ## E022
 Human-AI Collaboration in Healthcare: A Scoping Review. https://doi.org/10.1038/s41746-026-02918-6
@@ -3435,3 +3437,13 @@ Official NICE indexed recommendation text and overview checked 2026-12-06; direc
 Proctor E, Silmere H, Raghavan R, Hovmand P, Aarons G, Bunger A, Griffey R, Hensley M. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. Adm Policy Ment Health. 2011;38(2):65–76. https://doi.org/10.1007/s10488-010-0319-7 ; https://pubmed.ncbi.nlm.nih.gov/20957426/
 
 Publisher HTML Table 1 and sections on referent, unit of analysis and measurement opened 2026-12-06; PubMed indexed bibliographic record checked. Conceptual implementation-outcome taxonomy distinguishing implementation, service and clinical outcomes, not a validated clinical AI evaluation instrument or an effect estimate. Independent appraisal pending.
+
+## E671
+Waken RJ, Lou SS, Hofford M et al. Longitudinal effects of ambient artificial intelligence scribe use on documentation burden and financial productivity in primary care: a quasi-experimental study. J Am Med Inform Assoc. 2026;33(12):2207–2214. https://doi.org/10.1093/jamia/ocag151 ; https://pubmed.ncbi.nlm.nih.gov/42893542/
+
+Indexed primary PubMed metadata and complete abstract rechecked 2026-12-06; direct PubMed and publisher opening blocked. Interrupted time-series of initial access, 220 clinicians, 36 clinics, 314,845 encounters. Published final abstract used, not earlier preprint. Model-based credible intervals, financial productivity not cash saving, nonrandom exposure; independent appraisal pending.
+
+## E672
+Martini WA, Heaton H, Walker L, Urumov A, Rappaport D, Hodgson N. Ambient Artificial Intelligence Scribe Use and Objective Documentation Effort Among Emergency Physicians. Ann Emerg Med. Published online 27 October 2026. https://doi.org/10.1016/j.annemergmed.2026.08.737 ; https://pubmed.ncbi.nlm.nih.gov/42949694/
+
+Indexed primary PubMed metadata and complete abstract plus indexed publisher conflict disclosure checked 2026-12-06; direct PubMed and publisher opening blocked. Within-physician observational comparison across 20 EDs, 275 attending physicians; teaching/attestation encounters excluded. Exposure inferred from consent statement in note, not independent confirmation of every use. Corresponding author disclosed rollout champion role; no causal claim or independent appraisal.
