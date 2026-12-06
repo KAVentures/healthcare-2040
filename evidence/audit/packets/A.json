@@ -2438,6 +2438,131 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C406",
+      "priority": "first-pass",
+      "proposition": "HYPE's preliminary randomized comparison included 68 patients and reported median time-weighted hypotension of 0.10 versus 0.44 mmHg with AI early warning plus response versus standard care.",
+      "design": "Preliminary randomized trial",
+      "setting": "Single Dutch tertiary center, elective noncardiac surgery",
+      "comparator": "ML-derived warning plus protocol versus standard care",
+      "outcome": "Intraoperative physiological burden",
+      "existing_locator": "Indexed primary abstract and Key Points",
+      "existing_limitations": "Unblinded, small study; not evidence of lower postoperative morbidity or autonomous treatment.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E727",
+          "locator": "https://doi.org/10.1001/jama.2020.0592",
+          "preferred_source_id": "E727"
+        }
+      ],
+      "themes": [
+        "T49"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C407",
+      "priority": "first-pass",
+      "proposition": "In a 28-hospital trial with 917 patients analyzed, postoperative moderate-to-severe AKI occurred in 28/459 (6.1%) versus 32/458 (7.0%); RR 0.89 (95% CI 0.54–1.49).",
+      "design": "Multicentre randomized trial",
+      "setting": "Moderate- to high-risk elective abdominal surgery",
+      "comparator": "HPI-guided management versus real-world standard care",
+      "outcome": "AKI within seven days",
+      "existing_locator": "Indexed primary abstract Results",
+      "existing_limitations": "Null superiority does not prove equivalence; wide interval and variable comparator.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E728",
+          "locator": "https://doi.org/10.1097/ALN.0000000000005355",
+          "preferred_source_id": "E728"
+        }
+      ],
+      "themes": [
+        "T49"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C408",
+      "priority": "first-pass",
+      "proposition": "The same trial reported overall complications 146/459 versus 136/458 (RR 1.08, 95% CI 0.85–1.37), and 30-day mortality 5/459 versus 4/458 (RR 1.35, 0.36–5.10).",
+      "design": "Secondary randomized trial outcomes",
+      "setting": "Same randomized cohort",
+      "comparator": "Same comparison",
+      "outcome": "Overall complications and mortality",
+      "existing_locator": "Indexed primary abstract Results",
+      "existing_limitations": "Rare events and wide intervals; no definitive safety or harm conclusion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E728",
+          "locator": "https://doi.org/10.1097/ALN.0000000000005355",
+          "preferred_source_id": "E728"
+        }
+      ],
+      "themes": [
+        "T49"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C409",
+      "priority": "first-pass",
+      "proposition": "In a 100-person December 2026 issue trial, median time-weighted hypotension was 0.07 versus 0.16 mmHg for prediction versus proactive higher pressure strategy (P=0.119), both using the same hemodynamic protocol.",
+      "design": "Randomized superiority trial",
+      "setting": "Two centres, major noncardiac surgery with invasive monitoring",
+      "comparator": "HPI versus proactive conventional trigger",
+      "outcome": "Time-weighted hypotension",
+      "existing_locator": "Direct PubMed abstract",
+      "existing_limitations": "No demonstrated superiority, not equivalence; studied protocols are not clinical recommendations.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E729",
+          "locator": "https://doi.org/10.1097/ALN.0000000000006335",
+          "preferred_source_id": "E729"
+        }
+      ],
+      "themes": [
+        "T49"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C410",
+      "priority": "first-pass",
+      "proposition": "A separate blinded randomized trial analyzed 143 participants and found conventional pressure alarm noninferior to HPI on log-transformed area under the hypotension threshold: mean difference 0.03 (95% CI −0.24 to 0.29), prespecified lower margin −0.4.",
+      "design": "Randomized noninferiority trial",
+      "setting": "Single centre, elective moderate/high-risk noncardiac surgery",
+      "comparator": "Proactive conventional alarm versus HPI",
+      "outcome": "Log-transformed physiological burden",
+      "existing_locator": "Indexed complete primary abstract Results",
+      "existing_limitations": "Not clinical-outcome noninferiority, cost-effectiveness proof or universal treatment threshold; full analysis-set justification pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E730",
+          "locator": "https://doi.org/10.1097/ALN.0000000000006338",
+          "preferred_source_id": "E730"
+        }
+      ],
+      "themes": [
+        "T49"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -3729,3 +3729,23 @@ Direct Utrecht institutional record reproducing article abstract, indexed primar
 U.S. Food and Drug Administration. FDA Alerts Patients to Regularly Check Diabetes-Related Smartphone Device Alert Settings, Especially Following Phone Hardware or Software Changes: FDA Safety Communication. February 5, 2025. https://www.fda.gov/medical-devices/safety-communications/fda-alerts-patients-regularly-check-diabetes-related-smartphone-device-alert-settings-especially
 
 Direct FDA HTML, date, reported failure mechanisms and recommendations checked 2026-12-06. Historical US safety communication concerning smartphone-dependent alerts, not an incidence estimate, a complete global device-safety review or authorization for any specific device.
+
+## E727
+Effect of a Machine Learning–Derived Early Warning System for Intraoperative Hypotension vs Standard Care on Depth and Duration of Intraoperative Hypotension During Elective Noncardiac Surgery: The HYPE Randomized Clinical Trial. JAMA. 2020;323(11):1052–1060. https://doi.org/10.1001/jama.2020.0592 ; https://pubmed.ncbi.nlm.nih.gov/32065827/
+
+Indexed primary JAMA, PMC and PubMed abstract text checked 2026-12-06. Direct PubMed blocked. Small single-centre preliminary unblinded study; outcome was physiological hypotension burden rather than patient morbidity. Full report and conflict appraisal pending.
+
+## E728
+Hemodynamic Management Guided by the Hypotension Prediction Index in Abdominal Surgery: A Multicenter Randomized Clinical Trial. Anesthesiology. 2025;142(4):639–654. https://doi.org/10.1097/ALN.0000000000005355 ; https://pubmed.ncbi.nlm.nih.gov/39746186/
+
+Indexed complete primary PubMed abstract and bibliographic identity checked 2026-12-06; direct PubMed blocked. 28 hospitals, 917 analyzed, clinical primary endpoint; variable standard-care comparators. No demonstrated superiority, not equivalence. Full-text appraisal pending.
+
+## E729
+Wu TT, Chen PJ, Tu YK, et al. Hypotension Prediction Index versus High Mean Arterial Pressure Target for Preventing Intraoperative Hypotension: A Randomized Controlled Trial. Anesthesiology. 2026;145(6):1375–1386. https://doi.org/10.1097/ALN.0000000000006335 ; https://pubmed.ncbi.nlm.nih.gov/42606079/
+
+Direct PubMed metadata and abstract opened 2026-12-06. Two-centre open-label superiority trial, both groups received same predefined management protocol; not a noninferiority trial. December issue, PubMed online date August 17. Full-text appraisal pending.
+
+## E730
+Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial. Anesthesiology. December 1, 2026. https://doi.org/10.1097/ALN.0000000000006338 ; https://pubmed.ncbi.nlm.nih.gov/42617035/
+
+Indexed complete primary PubMed abstract and DOI-indexed publisher passages checked 2026-12-06; direct PubMed blocked. Single-centre blinded noninferiority design, 143 in final analysis. Margin on log-transformed physiological outcome; no separate economic evaluation established in abstract. Full protocol, population and analysis appraisal pending.

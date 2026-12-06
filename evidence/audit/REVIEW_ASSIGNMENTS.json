@@ -5893,6 +5893,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C406",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E727"
+      ],
+      "theme_ids": [
+        "T49"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess randomization, comparator fidelity, eligibility, protocol, analysis population, endpoint and margin, adverse events, uncertainty and applicability."
+    },
+    {
+      "claim": "C407",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E728"
+      ],
+      "theme_ids": [
+        "T49"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess randomization, comparator fidelity, eligibility, protocol, analysis population, endpoint and margin, adverse events, uncertainty and applicability."
+    },
+    {
+      "claim": "C408",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E728"
+      ],
+      "theme_ids": [
+        "T49"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess randomization, comparator fidelity, eligibility, protocol, analysis population, endpoint and margin, adverse events, uncertainty and applicability."
+    },
+    {
+      "claim": "C409",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E729"
+      ],
+      "theme_ids": [
+        "T49"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess randomization, comparator fidelity, eligibility, protocol, analysis population, endpoint and margin, adverse events, uncertainty and applicability."
+    },
+    {
+      "claim": "C410",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E730"
+      ],
+      "theme_ids": [
+        "T49"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess randomization, comparator fidelity, eligibility, protocol, analysis population, endpoint and margin, adverse events, uncertainty and applicability."
     }
   ]
 }

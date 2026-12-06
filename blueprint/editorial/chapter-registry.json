@@ -1079,6 +1079,24 @@
       ],
       "qualification": "Separate glycemic surrogate outcomes, severe adverse events, persistence, comparator strength and device-specific regulatory safety evidence. No generic dosing, product recommendation or authority to automate treatment.",
       "review_status": "pending"
+    },
+    {
+      "id": "T49",
+      "title": "Perioperative prediction, active comparators and clinical outcomes",
+      "chapters": {
+        "policymakers": "Perioperative modernization: compare prediction against the best simpler service",
+        "healthcare-professionals": "Intraoperative intelligence must improve care, not just prediction",
+        "public": "Safer surgery depends on the whole team and service"
+      },
+      "claims": [
+        "C406",
+        "C407",
+        "C408",
+        "C409",
+        "C410"
+      ],
+      "qualification": "Separate physiological burden, clinical AKI and mortality, superiority versus noninferiority, and simpler active comparators. No treatment thresholds or device recommendation.",
+      "review_status": "pending"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 1191,
-    "edges": 998,
-    "sources": 726,
-    "distinct_registered_primary_locators": 717,
+    "nodes": 1201,
+    "edges": 1008,
+    "sources": 730,
+    "distinct_registered_primary_locators": 721,
     "declared_source_alias_groups": 11,
     "declared_alias_source_records": 11,
-    "claims": 405,
+    "claims": 410,
     "recommendations": 12,
-    "themes": 48,
+    "themes": 49,
     "sources_without_registered_dependents": 351,
     "claims_without_registered_downstream": 0
   },
@@ -6408,6 +6408,47 @@
       "affected_ids": [
         "C405",
         "T48"
+      ]
+    },
+    {
+      "source": "E727",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C406",
+        "T49"
+      ]
+    },
+    {
+      "source": "E728",
+      "claims": 2,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C407",
+        "C408",
+        "T49"
+      ]
+    },
+    {
+      "source": "E729",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C409",
+        "T49"
+      ]
+    },
+    {
+      "source": "E730",
+      "claims": 1,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C410",
+        "T49"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 405 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 410 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 96 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 101 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 163 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 65 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 48 |
@@ -417,5 +417,10 @@ Generated from the current canonical registers. Editorial triage only. 405 claim
 | C403 | A | first-pass | E725 | T48 | — |
 | C404 | A | first-pass | E725 | T48 | — |
 | C405 | D | first-pass | E726 | T48 | — |
+| C406 | A | first-pass | E727 | T49 | — |
+| C407 | A | first-pass | E728 | T49 | — |
+| C408 | A | first-pass | E728 | T49 | — |
+| C409 | A | first-pass | E729 | T49 | — |
+| C410 | A | first-pass | E730 | T49 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
