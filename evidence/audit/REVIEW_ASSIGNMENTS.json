@@ -6786,6 +6786,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review eligibility, comparator, physical service and fallback, estimand, noninferiority margin or multiplicity, missingness, safety outcomes, disclosure and transportability. For E763 reconcile satisfaction interval and test."
+    },
+    {
+      "claim": "C469",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E764"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C470",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E764"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C471",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E764"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C472",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E765"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C473",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E765"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C474",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E765"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C475",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E765"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
     }
   ]
 }
