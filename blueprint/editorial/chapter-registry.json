@@ -1136,6 +1136,23 @@
       ],
       "qualification": "Separate a multifaceted stroke CDSS trial, workflow trial, exploratory functional results and corrected conventional service evidence. No autonomous acute stroke pathway or universal routing rule.",
       "review_status": "pending"
+    },
+    {
+      "id": "T52",
+      "title": "Eye screening, conditional referral, equitable attendance and visual outcomes",
+      "chapters": {
+        "policymakers": "Fund eye screening through confirmed care, not just detection",
+        "healthcare-professionals": "Separate eye image assessment, referral and actual treatment",
+        "public": "An eye screening result is only the beginning of care"
+      },
+      "claims": [
+        "C424",
+        "C425",
+        "C426",
+        "C427"
+      ],
+      "qualification": "Separate true referable and AI-positive cohorts, referral proportions and specificity, silent validation and actual service outcomes. Do not equate specialist attendance with visual benefit or hypothetical referral reductions with actual cost savings.",
+      "review_status": "pending"
     }
   ]
 }

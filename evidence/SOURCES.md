@@ -3809,3 +3809,18 @@ Indexed primary bibliographic record and institutional reproduction checked 2026
 Prospective, Multicenter, Controlled Trial of Mobile Stroke Units. Correction to N Engl J Med 2021;385:971–981. N Engl J Med. 2023. https://doi.org/10.1056/NEJMx230002 ; https://pubmed.ncbi.nlm.nih.gov/37379155/
 
 Publisher-indexed correction text and PubMed correction identity checked 2026-12-06; direct publisher opening blocked. Corrected abstract reports mean 90-day utility-weighted mRS 0.73 versus 0.67 and adjusted OR 2.12 (95% CI 1.54–2.93) without inverse-probability weighting, 2.14 (1.55–2.95) with weighting. Same BEST-MSU cohort as E741; not independent efficacy evidence. Full corrected report appraisal pending.
+
+## E743
+Cleland CR, Bascaran C, Makupa WU, et al. Artificial intelligence-supported diabetic retinopathy screening in Tanzania: a randomised controlled trial. Lancet Glob Health. Published online October 12, 2026:104062. https://doi.org/10.1016/j.langlo.2026.104062 ; https://pubmed.ncbi.nlm.nih.gov/42863478/
+
+Direct PubMed metadata, abstract, registration and disclosures opened 2026-12-06. Individually randomized at 24 Tanzanian hospitals; 2,378 enrolled, primary outcome restricted to 904 with masked grader-confirmed referable disease. Bundles immediate results and face-to-face counselling versus delayed human grading and telephone counselling. Attendance, not treatment or visual outcome; independent appraisal pending.
+
+## E744
+Mathenge W, Whitestone N, Nkurikiye J, et al. Impact of Artificial Intelligence Assessment of Diabetic Retinopathy on Referral Service Uptake in a Low-Resource Setting: The RAIDERS Randomized Trial. Ophthalmol Sci. 2022;2(4):100168. https://doi.org/10.1016/j.xops.2022.100168 ; https://pubmed.ncbi.nlm.nih.gov/36531575/
+
+University institutional reproduction of primary abstract and bibliographic record directly opened; primary publisher-indexed and PubMed-indexed abstracts checked 2026-12-06. Direct PubMed and PMC opens challenged. Selected participants with AI-positive referable result, immediate versus delayed grading communication; primary 30-day attendance. Not all screened or reference-positive population. Independent full-text appraisal pending.
+
+## E745
+An AI-Based OCT System to Detect Diabetic Macular Edema: A Prospective Validation and Noninferiority Randomized Clinical Trial. JAMA. 2026;336(3):215–223. https://doi.org/10.1001/jama.2026.7025 ; https://pubmed.ncbi.nlm.nih.gov/42295755/ ; https://research.cuhk.edu.hk/en/publications/an-ai-based-oct-system-to-detect-diabetic-macular-edema-a-prospec/
+
+University institutional reproduction of primary abstract and metadata directly opened; primary publisher-indexed abstract and metadata checked 2026-12-06. Direct PubMed/JAMA full text blocked. Silent validation followed by randomized comparison of referral decisions; all trial participants received specialist evaluation for ethical reasons. False-positive referral proportion is among referred participants, not 1-specificity. Reported 100% sensitivity with degenerate confidence interval requires methods appraisal; no actual omission of visits or visual benefit demonstrated.

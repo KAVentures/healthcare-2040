@@ -6147,6 +6147,62 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check cluster/time effects, eligibility and exclusions, correction history, outcome ascertainment, component attribution, safety, transportability and real resource use."
+    },
+    {
+      "claim": "C424",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E743"
+      ],
+      "theme_ids": [
+        "T52"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check enrollment, selection, masked ascertainment, randomization, numerator/denominator, interval method, treatment outcomes, cost and transferability."
+    },
+    {
+      "claim": "C425",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E744"
+      ],
+      "theme_ids": [
+        "T52"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check enrollment, selection, masked ascertainment, randomization, numerator/denominator, interval method, treatment outcomes, cost and transferability."
+    },
+    {
+      "claim": "C426",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E745"
+      ],
+      "theme_ids": [
+        "T52"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check enrollment, selection, masked ascertainment, randomization, numerator/denominator, interval method, treatment outcomes, cost and transferability."
+    },
+    {
+      "claim": "C427",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E745"
+      ],
+      "theme_ids": [
+        "T52"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check enrollment, selection, masked ascertainment, randomization, numerator/denominator, interval method, treatment outcomes, cost and transferability."
     }
   ]
 }

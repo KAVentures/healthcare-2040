@@ -2868,6 +2868,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C426",
+      "priority": "first-pass",
+      "proposition": "In a Hong Kong trial of 276 adults with suspected DME, false-positive DME referral proportion was 24.1% with additional AI-OCT versus 69.1% with automatic referral from fundus photographs, difference −45 points (95% CI −58.2 to −31.9); met prespecified 20-point noninferiority margin.",
+      "design": "Multicenter randomized noninferiority trial",
+      "setting": "Secondary screening of referred suspected DME",
+      "comparator": "Fundus plus AI-OCT decision versus automatic fundus-based referral",
+      "outcome": "False-positive referral proportion among those referred",
+      "existing_locator": "Institutional primary abstract reproduction, indexed publisher abstract",
+      "existing_limitations": "Not false-positive rate among all nondiseased participants. All trial participants ultimately underwent specialist examination; no measured appointment saving or evidence of safe omission in routine care.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E745",
+          "locator": "https://doi.org/10.1001/jama.2026.7025",
+          "preferred_source_id": "E745"
+        }
+      ],
+      "themes": [
+        "T52"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C427",
+      "priority": "first-pass",
+      "proposition": "The same trial reported 100% sensitivity for DME referral in both arms (printed 95% CI 100–100%) and no DME among nonreferred intervention participants; preceding silent validation classified 86/1200 scans ungradable and 49/1114 gradable scans uncertain.",
+      "design": "Prospective validation and secondary randomized outcomes",
+      "setting": "Separate silent validation and randomized trial cohorts in Hong Kong",
+      "comparator": "Secondary screening and reference evaluation",
+      "outcome": "Sensitivity and input quality/uncertainty",
+      "existing_locator": "Institutional primary abstract reproduction",
+      "existing_limitations": "Different scan/patient denominators; perfect sample sensitivity is not population certainty. Printed degenerate interval requires full methods appraisal; all randomized participants had specialist evaluation.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E745",
+          "locator": "https://doi.org/10.1001/jama.2026.7025",
+          "preferred_source_id": "E745"
+        }
+      ],
+      "themes": [
+        "T52"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
