@@ -4,11 +4,9 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. P
 
 ## How to use this map
 
-The three manuscripts share the same evidence base but answer different reader questions. Use the ten opening numbered chapters for the argument and the later sections for topic-specific detail. For independent review, this map resolves all 44 registered themes to actual headings in all three manuscripts at commit [0e4cfbaad513](https://github.com/KAVentures/healthcare-2040/tree/0e4cfbaad513dd14bfa502dfcf8ea70bbd6bb3d1). The legacy registry uses chapter numbers/ranges and some historical positional descriptions; those references are resolved here without changing their meaning or the stable registry. Links below point to the working manuscripts; if content changes, consult the pinned revision and rerun the mapping before issuing a new review candidate.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 46 registered themes to actual headings in all three manuscripts at commit [92566a577b5e](https://github.com/KAVentures/healthcare-2040/tree/92566a577b5e47a730a4f097ce65f250be7f0fcb). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
-A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three texts. Reviewer assignments are proposed, not completed review. Several claims can refer to the same publication, and a source may support multiple themes. Do not count links or source IDs as independent studies.
-
-## Complete thematic reading map
+A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
 | Theme | Registered claims | Policymakers | Healthcare professionals | Public |
 |---|---:|---|---|---|
@@ -56,29 +54,23 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T42: Pediatric safety, age-specific context and meaningful clinical outcomes | 7 | [Make child-specific safety and development first-class requirements](../policymakers/BOOK.md#make-child-specific-safety-and-development-first-class-requirements) | [Build pediatric assistance around the child, not an adult template](../healthcare-professionals/BOOK.md#build-pediatric-assistance-around-the-child-not-an-adult-template) | [Better technology should work for children and families](../public/BOOK.md#better-technology-should-work-for-children-and-families) |
 | T43: Oral health access, dental diagnostic AI and appropriate treatment | 6 | [Integrate oral healthcare into prevention and accessible services](../policymakers/BOOK.md#integrate-oral-healthcare-into-prevention-and-accessible-services) | [Distinguish dental image findings from appropriate treatment](../healthcare-professionals/BOOK.md#distinguish-dental-image-findings-from-appropriate-treatment) | [Healthy teeth and gums are part of healthcare too](../public/BOOK.md#healthy-teeth-and-gums-are-part-of-healthcare-too) |
 | T44: Kidney care, actionable decision support and longitudinal outcomes | 7 | [Kidney care: invest in outcomes rather than alert volume](../policymakers/BOOK.md#kidney-care-invest-in-outcomes-rather-than-alert-volume) | [Kidney care: detection, clinical decisions and longitudinal follow-up](../healthcare-professionals/BOOK.md#kidney-care-detection-clinical-decisions-and-longitudinal-follow-up) | [Kidney care: a warning is not the same as better health](../public/BOOK.md#kidney-care-a-warning-is-not-the-same-as-better-health) |
+| T45: Respiratory diagnosis, pulmonary rehabilitation and monitored response | 5 | [Invest in complete respiratory pathways, not isolated interpretation](../policymakers/BOOK.md#invest-in-complete-respiratory-pathways-not-isolated-interpretation) | [Connect respiratory intelligence to examination and rehabilitation](../healthcare-professionals/BOOK.md#connect-respiratory-intelligence-to-examination-and-rehabilitation) | [Better breathing care needs more than a computer reading a test](../public/BOOK.md#better-breathing-care-needs-more-than-a-computer-reading-a-test) |
+| T46: Cardiovascular detection, actual clinical response and economic outcomes | 6 | [Fund cardiovascular detection only with a credible response pathway](../policymakers/BOOK.md#fund-cardiovascular-detection-only-with-a-credible-response-pathway) | [Separate cardiovascular prediction, diagnosis and clinical response](../healthcare-professionals/BOOK.md#separate-cardiovascular-prediction-diagnosis-and-clinical-response) | [Finding a heart problem earlier should lead to better care](../public/BOOK.md#finding-a-heart-problem-earlier-should-lead-to-better-care) |
 
 ## Structural validation
 
-At the pinned revision, the resolver matched all 132 theme-to-edition entries to 154 exact heading references (including expanded numeric chapter ranges). All 382 canonical claims are represented in at least one theme. Existing section numbers were expanded as inclusive ranges; historical parenthetical placement hints were removed only for matching heading text. The generated slugs use lowercased headings with punctuation removed and duplicate suffixes; heading matching was executed, but GitHub-rendered anchor navigation was not browser-tested.
+At the pinned revision all 138 theme-to-edition entries resolved to 160 exact heading references, including expanded numeric ranges. All 393 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 34751 | 320 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 24537 | 190 | 0 | 0 | 0 | 0 | 0 |
-| public | 21850 | 156 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 35474 | 327 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 25305 | 198 | 0 | 0 | 0 | 0 | 0 |
+| public | 22644 | 164 | 0 | 0 | 0 | 0 | 0 |
 
-The named-footnote check is lexical: it checks definitions against usages and canonical source IDs/fragments. It does not establish that the external source supports the claim or that every externally derived statement has a citation. Counts include bibliographies and are not estimates of scientific quality. Full prose-level citation support, rendering, accessibility, independent critical appraisal and audience testing remain outstanding.
+Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 
 ## Reviewer handoff and independent evidence
 
-Use the [claim-to-review assignments](../../evidence/audit/REVIEW_ASSIGNMENTS.md), [reviewer packets](../../evidence/audit/packets/README.md), [independent review protocol](EXTERNAL_REVIEW_PROTOCOL.md) and [release checklist](RELEASE_CHECKLIST.md). Each reviewer should record:
+Use the [claim-to-review assignments](../../evidence/audit/REVIEW_ASSIGNMENTS.md), [reviewer packets](../../evidence/audit/packets/README.md), [source-integrity queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md), [external review protocol](EXTERNAL_REVIEW_PROTOCOL.md) and [release checklist](RELEASE_CHECKLIST.md).
 
-- Exact pinned source and manuscript revisions, reviewed claim IDs and the scope of review.
-- Primary publication identity, retrieval level, population, comparator, endpoint, estimate, uncertainty and study limitations.
-- Whether the text faithfully represents the source, whether independent methods appraisal supports the inference, and what correction is needed.
-- Whether a recommendation is a proposed design, a supported local implementation decision, or outside the evidence scope.
-- Disagreement, conflicts, unresolved source access, and required author response.
-
-For policy review, prioritize legal and financing feasibility and whether institutional duties are assigned. For professional review, prioritize clinical responsibility, feasibility and safety. For public review, prioritize clear explanation, patient agency, accessibility, and whether uncertainty is understandable without reading the technical library.
-
-The project can prepare review materials but cannot claim reviewer recruitment or scientific endorsement from these structural results.
+Reviewers should record exact revisions, claims, primary publication identity, retrieval level, population, comparator, endpoint, estimate, uncertainty, limitations, methods appraisal, relevant conflicts, actual correction and remaining review scope. Distinguish proposed designs from supported local decisions. Policy review should assess legal, financing and institutional feasibility; clinical review should assess responsibility and safety; public review should assess accessibility, agency and understandable uncertainty. No reviewer recruitment, independent appraisal or endorsement is established by this map.
