@@ -117,3 +117,7 @@ The [integration supplement](claim-integration/README.md) adds C202–C227 from 
 ## Endpoint-transfer evidence and reference routing — 3 December 2026
 
 The [reference-resolution supplement](reference-resolution/README.md) adds seven claims (C228–C234), preserves the oncology abstract/Results discrepancy and distinguishes process and clinical outcomes. The earlier 63 unlocated sources have 50 recovered existing locations and 13 new scope-note citations, not 63 recovered historical citations. The current registry has 531 sources, 234 claims, 12 recommendations and 20 themes, with 1,124 structural checks passed. Five updated evidence/manuscript documents have 387 linked definitions and 419 anchors; no recognized structural issues. Independent appraisal and whole-repository coverage remain outstanding.
+
+## Publication identity recheck — 6 December 2026
+
+The [bounded identity review](PUBLICATION_IDENTITY_RECHECK_20261206.md) records four verified duplicate-publication pairs across eight source records and the directly dependent claim sets. Stable source IDs and primary locator lines remain unchanged. Formal alias registration and regenerated reviewer artifacts remain pending; do not interpret source counts as independent evidence.

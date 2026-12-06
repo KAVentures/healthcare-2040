@@ -425,6 +425,8 @@ Sequential diagnosis with language models (2026). https://pubmed.ncbi.nlm.nih.go
 
 Indexed abstract and research institution publication listing checked; full text and quantitative results not retrieved.
 
+6 December 2026 identity reconciliation: same publication as E248 (PMID 42912144; DOI 10.1126/science.aeh7930). For new narrative citations prefer E248; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
+
 ## E094
 Grounding large language models in clinical diagnostics (2026). https://doi.org/10.1038/s41467-026-70274-w
 
@@ -1116,6 +1118,8 @@ WHO. Workload Indicators of Staffing Need (WISN): user's manual, revised edition
 
 Opened official publication overview; activity time standards and workload planning. Full manual not examined.
 
+6 December 2026 identity reconciliation: same publication as E577 (ISBN 9789240070066; identical WHO item URL). For new narrative citations prefer E577; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
+
 ## E227
 NHS England. System level demand and capacity planning. https://www.england.nhs.uk/ourwork/demand-and-capacity/system-level-demand-and-capacity-planning/
 
@@ -1193,6 +1197,8 @@ Artificial Intelligence-Enabled Detection and Management of Physiological Instab
 
 Indexed publisher Methods/Results rechecked 2026-12-03; direct PubMed unavailable. 176 randomized, 171 analyzed, 108 of 206 intervention notifications communicated; clinical outcomes exploratory and no significant differences established. Alert-day post hoc contrast differs from competing-risk sensitivity. Not an established clinical benefit.
 
+6 December 2026 identity reconciliation: same publication as E305 (DOI 10.1016/j.jchf.2026.103422; PMID 42853165). For new narrative citations prefer E241; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
+
 ## E242
 Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2025;3:CD000259. https://doi.org/10.1002/14651858.CD000259.pub4 ; https://pubmed.ncbi.nlm.nih.gov/40130784/
 
@@ -1229,6 +1235,8 @@ Indexed primary abstract rechecked 2026-12-03; direct PubMed unavailable. Lam et
 Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930
 
 Opened published PubMed abstract PMID 42912144. Use final publication rather than conflate with 2025 preprint estimates; all authors listed at Microsoft. Controlled benchmark, not prospective care.
+
+6 December 2026 identity reconciliation: same publication as E093 (PMID 42912144; DOI 10.1126/science.aeh7930). For new narrative citations prefer E248; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
 
 ## E249
 Microsoft AI. Building Medical Superintelligence (22 October 2026). https://microsoft.ai/news/building-medical-superintelligence/
@@ -1530,6 +1538,8 @@ Opened abstract; 134 randomized, app and clinician dashboard with study coordina
 Sideris et al. Artificial Intelligence–Enabled Detection and Management of Physiological Instability in Heart Failure: Results of the Randomized LINK-HF2 Trial. JACC Heart Failure, 9 October 2026. https://www.jacc.org/doi/full/10.1016/j.jchf.2026.103422
 
 Indexed publisher results text; 171 analyzed, feasibility study, exploratory clinical endpoints. Direct PubMed retrieval minimal. Full protocol and prespecified vs post hoc analysis appraisal pending.
+
+6 December 2026 identity reconciliation: same publication as E241 (DOI 10.1016/j.jchf.2026.103422; PMID 42853165). For new narrative citations prefer E241; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
 
 ## E306
 Kunz et al. Artificial intelligence in cardiovascular medicine: systematic review of randomized controlled trials. Eur Heart J Digit Health. 2026;7:ztag164. https://pubmed.ncbi.nlm.nih.gov/42985432/
@@ -2646,6 +2656,8 @@ Larsen E, Fong A, Wernz C, Ratwani RM. Implications of electronic health record 
 
 Primary PubMed abstract inspected 2026-12-03. Selected narratives among safety reports; report fractions are not rates per patient or outage. No full-text appraisal.
 
+6 December 2026 identity reconciliation: same publication as E600 (DOI 10.1093/jamia/ocx057; PMID 28575417; PMCID PMC7647128). For new narrative citations prefer E600; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
+
 ## E517
 ASTP/ONC. 2025 SAFER Guide: Contingency Planning. https://healthit.gov/resources/2025-safer-guide-contingency-planning/ ; https://healthit.gov/clinical-quality-and-safety/safer-guides/selecting-or-upgrading-health-it/
 
@@ -2955,6 +2967,8 @@ World Health Organization. Workload indicators of staffing need: user's manual, 
 
 WHO official publication landing and WISN tool description checked 2026-12-04; workload-based staffing methodology. Full manual not appraised.
 
+6 December 2026 identity reconciliation: same publication as E226 (ISBN 9789240070066; identical WHO item URL). For new narrative citations prefer E577; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
+
 ## E578
 Bertsimas D, Sim M. The Price of Robustness. Operations Research. 2004;52(1):35–53. https://doi.org/10.1287/opre.1030.0065
 
@@ -3069,6 +3083,8 @@ Official HL7 R5 specification page inspected 2026-12-04. Provenance scope, versi
 Larsen E, Fong A, Wernz C, Ratwani RM. Implications of electronic health record downtime: an analysis of patient safety event reports. J Am Med Inform Assoc. 2018;25(2):187–191. https://doi.org/10.1093/jamia/ocx057 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7647128/
 
 Primary PMC HTML abstract, Methods, Table 1 and Discussion opened 2026-12-04. 76 explicitly downtime-associated reports from 80,381 reports; voluntary reporting, one health system, no harm-score analysis and no patient-level incidence or AI effect.
+
+6 December 2026 identity reconciliation: same publication as E516 (DOI 10.1093/jamia/ocx057; PMID 28575417; PMCID PMC7647128). For new narrative citations prefer E600; preserve both extraction histories and all legacy links. Do not count as separate evidence. Formal alias registry and generated release snapshots are unchanged; see [identity review](audit/PUBLICATION_IDENTITY_RECHECK_20261206.md).
 
 ## E601
 Office of the National Coordinator for Health Information Technology. 2025 SAFER Guides: Contingency Planning, System Management, Patient Identification and Clinician Communication. https://healthit.gov/clinical-quality-and-safety/safer-guides/ (overview updated February 27, 2026).
