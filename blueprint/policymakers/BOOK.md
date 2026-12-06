@@ -891,6 +891,13 @@ An earlier favorable outcome can be diluted or strengthened by later exposure wh
 Fund qualified independent outcome verification, actual response capacity, accessible alternatives, clinical incident management and appropriate statistical review throughout the service life cycle. Require a release-specific evidence and change dossier, explicitly justified evidence transfer, version-specific denominators and preserved unresolved work. The [proposed monitoring playbook](../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) specifies these requirements, including response, retirement and twenty fictional acceptance scenarios. Do not equate an update, dashboard recovery, statistical non-rejection, or previous validation with current clinical safety.
 
 
+## Commission demonstrated fallback capability, not just redundancy
+
+AI-supported care should become more useful as technology improves, but a commissioned service must remain accountable if the technology is unavailable, restricted or retired. The SAFER contingency-planning guide addresses EHR backup testing, identification and downtime exercises; it is contextual US guidance rather than a local clinical or legal standard.[^hc-e517] Require scope-specific evidence that qualified staff can actually use an authorized alternative, retrieve the correct current information, complete a representative fictional workflow and reconcile its receiving effects. Two nominally independent products may depend on the same identity, connectivity, record or receiving service. Individual tests do not establish simultaneous capacity under combined disruption.
+
+The [fallback drill assurance playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) proposes twenty fictional exercises, explicit evidence limits, capacity checks and a procurement dossier. Fund real conventional alternatives, qualified staff, access support, transition and exit assistance. Preserve failed, unresolved, untested and superseded claims. A passed exercise is not clinical approval and does not prove that necessary care continued in a real disruption.
+
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1402,3 +1409,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).
 
 [^hc-e611]: Waudby-Smith I, Ramdas A. Confidence sequences for sampling without replacement. Advances in Neural Information Processing Systems 33 (2020). https://proceedings.neurips.cc/paper/2020/hash/e96c7de8f6390b1e6c71556e4e0a4959-Abstract.html. Official proceedings abstract rechecked 2026-12-06; methodological context. [Canonical E611](../../evidence/SOURCES.md#e611).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
