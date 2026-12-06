@@ -44,3 +44,7 @@ Calendar horizons are not forecasts. Advance sooner when evidence supports it; r
 Decentralized measurement may expand access but requires a real pathway for additional examinations and treatment.
 
 This is a proposed mechanism, not an observed effect in this specialty. Compare complementary investments and preserve unfavorable findings.
+
+## Whole-pathway maternity evidence
+
+The [maternity complete-pathway companion](../../research/evidence-reviews/2026-maternity-complete-pathway.md) adds large randomized conventional monitoring comparisons, a beneficial hemorrhage response bundle, linked trial-based economic evidence and global context (E690, E691, E692, E693, E694, E695; C350–C357). It separates narrow ultrasound accuracy from maternal and neonatal outcomes, and proposes clinical capacity, identity, comparative evaluation and patient-access safeguards. No new clinical permissions follow.

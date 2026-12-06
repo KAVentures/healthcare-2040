@@ -906,6 +906,27 @@
       ],
       "qualification": "Separate simulated decisions, retrospective prescription classifications, selected error types, pharmacist time excluding inference and conventional randomized process outcomes. No autonomous prescribing or universal staffing recommendation.",
       "review_status": "pending"
+    },
+    {
+      "id": "T40",
+      "title": "Maternity, neonatal outcomes and complete response pathways",
+      "chapters": {
+        "policymakers": "Make maternity care an end-to-end priority for AI-native health systems",
+        "healthcare-professionals": "Maternal and neonatal safety requires more than a better alert",
+        "public": "Safer pregnancy and childbirth, wherever you live"
+      },
+      "claims": [
+        "C350",
+        "C351",
+        "C352",
+        "C353",
+        "C354",
+        "C355",
+        "C356",
+        "C357"
+      ],
+      "qualification": "Official population estimate, distinct conventional monitoring trials, cluster/time confounding, beneficial bundle and linked economic analysis. Separate maternal/infant denominators, process, clinical outcomes and AI increment.",
+      "review_status": "pending"
     }
   ]
 }

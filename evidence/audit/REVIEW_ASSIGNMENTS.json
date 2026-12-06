@@ -5108,6 +5108,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+    },
+    {
+      "claim": "C350",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E690"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C351",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E690"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C352",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E691"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C353",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E692"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C354",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E693"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C355",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E693"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C356",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E694"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
+    },
+    {
+      "claim": "C357",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E695"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess original population, unit, endpoints, cluster design, uncertainty, linked report overlap, costs, and applicability; no independent appraisal."
     }
   ]
 }

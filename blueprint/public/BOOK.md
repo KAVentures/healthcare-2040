@@ -197,6 +197,14 @@ A computer might help a healthcare professional notice when someone could benefi
 
 A future healthcare service should offer timely, compassionate support, understandable information, the opportunity to ask questions and the freedom to discuss or defer sensitive decisions where appropriate. Your preferences may change. You should not be pressured toward less treatment, a particular place of care, or a digital service to save money. Your family or trusted people can be involved according to your wishes and appropriate local rules. The goal is care that respects your life and choices, not an algorithm's prediction.
 
+### Safer pregnancy and childbirth, wherever you live
+
+Better healthcare should make pregnancy, childbirth and the weeks afterwards safer, including in communities far from specialist services. WHO estimates that hundreds of thousands of women died worldwide from pregnancy-related causes in 2023. [^hc-e695] Better information can help, but it is not a substitute for skilled people, necessary treatment and transport.
+
+Large studies of computerized fetal monitoring and home blood-pressure monitoring did not show improvement on their main outcomes. [^hc-e690][^hc-e691] In a different study in four African countries, a complete service approach combining earlier recognition of bleeding after childbirth with coordinated treatment improved a serious bleeding-related outcome. [^hc-e693] This was not a test of AI. It shows why the whole care pathway matters.
+
+A future AI-supported maternity service should help professionals recognize important information and coordinate appropriate care, while respecting your privacy, choices and need for personal support. You should know who to contact and have a route to urgent assessment even if your device or internet connection fails. A reassuring computer reading should never be the only route to help. The purpose is healthier parents and babies, not more measurements.
+
 ## 7. What should patients be able to expect?
 
 ### Information in a form you can understand
@@ -1056,3 +1064,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e689]: Avery AJ, Rodgers S, Cantrill JA, et al. A pharmacist-led information technology intervention for medication errors (PINCER): a multicentre, cluster randomised, controlled trial and cost-effectiveness analysis. Lancet. 2012;379(9823):1310–1319. https://doi.org/10.1016/S0140-6736(11)61817-5 ; https://pubmed.ncbi.nlm.nih.gov/22357106/. [Canonical E689](../../evidence/SOURCES.md#e689). Direct PubMed metadata and corrected abstract opened 2026-12-06. Pragmatic practice-cluster randomized bundled pharmacist/IT intervention versus simple computerized feedback; 72 practices. Prescribing and monitoring process endpoints; no direct AI or patient-harm effect inference. Erratum listed; full report, correction and economic methods appraisal pending.
 
 [^hc-e203]: Impact of AI assistance on pharmacist and pharmacy trainee accuracy and automation bias during medication order verification: A randomized simulation trial. Am J Health Syst Pharm. Published online 25 September 2026. https://doi.org/10.1093/ajhp/zxag259 ; https://pubmed.ncbi.nlm.nih.gov/42788619/. [Canonical E203](../../evidence/SOURCES.md#e203). Indexed primary PubMed and publisher abstracts rechecked 2026-12-06; direct PubMed opening blocked. Scenario-level randomized assistance, 77 participants including trainees; ten scenarios per participant. Conditional performance depends on model correctness and is not a clinical incidence estimate. Full-text and independent appraisal pending.
+
+[^hc-e690]: The INFANT Collaborative Group. Computerised interpretation of fetal heart rate during labour (INFANT): a randomised controlled trial. Lancet. 2017;389(10080):1719–1729. https://doi.org/10.1016/S0140-6736(17)30568-8 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5413601/ [Source record E690](../../evidence/SOURCES.md#e690).
+
+[^hc-e691]: Tucker KL, Mort S, Yu LM, et al. Effect of Self-monitoring of Blood Pressure on Diagnosis of Hypertension During Higher-Risk Pregnancy: The BUMP 1 Randomized Clinical Trial. JAMA. 2022;327(17):1656–1665. https://doi.org/10.1001/jama.2022.4712 ; https://www.bdi.ox.ac.uk/publication/1247085 [Source record E691](../../evidence/SOURCES.md#e691).
+
+[^hc-e693]: Gallos I, Devall A, Martin J, et al. Randomized Trial of Early Detection and Treatment of Postpartum Hemorrhage. N Engl J Med. 2023;389(1):11–21. https://doi.org/10.1056/NEJMoa2303966 ; https://discovery.ucl.ac.uk/id/eprint/10174506/ [Source record E693](../../evidence/SOURCES.md#e693).
+
+[^hc-e695]: World Health Organization. Maternal mortality. Fact sheet, 7 April 2025. https://www.who.int/news-room/fact-sheets/detail/maternal-mortality ; underlying interagency estimates: Trends in maternal mortality 2000 to 2023. https://www.who.int/publications/i/item/9789240108462 [Source record E695](../../evidence/SOURCES.md#e695).

@@ -158,3 +158,7 @@ T35 routes C324, C325, C326, C327 and existing C084/C233 to remote-monitoring pa
 ## 6 December 2026: serious-illness and palliative care
 
 T38 routes C337, C338, C339, C340, C341, C342, C343 to dedicated passages in all three books. The [companion](../../research/evidence-reviews/2026-serious-illness-palliative-care.md) separates specialist care, hybrid telehealth, structured communication, ML-triggered reminders and treatment decisions. The two Manz reports are one trial family. Current ledger: 343 registered claims, all assigned for proposed review, not independently appraised.
+
+## 6 December 2026: maternity care and complete response pathways
+
+T40 routes C350, C351, C352, C353, C354, C355, C356, C357 to dedicated passages in all three books. The [companion](../../research/evidence-reviews/2026-maternity-complete-pathway.md) preserves maternal versus infant denominators, null and inconclusive monitoring findings, beneficial bundled care and the linked economic analysis. Current ledger: 357 registered claims, all assigned for proposed review, not independently appraised.

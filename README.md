@@ -74,6 +74,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Serious-illness communication, specialist palliative care and protected choice](research/evidence-reviews/2026-serious-illness-palliative-care.md)
 
+[Maternity care and neonatal safety: complete pathways](research/evidence-reviews/2026-maternity-complete-pathway.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)
