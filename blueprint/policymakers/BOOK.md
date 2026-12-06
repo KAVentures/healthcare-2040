@@ -897,6 +897,12 @@ A national or regional AI strategy should preserve the option to adopt better te
 
 Commission a rehearsed cutover with a provider-controlled obligation inventory, independent receiving-side verification, trained fallback staff, and predeclared clinical and equity gates. Compare staying, switching and non-AI alternatives on total incremental cost, including overlap, training, remediation and downstream work. Preserve the possibility that switching is neither safer nor cheaper. Do not transfer a prior model's clinical authorization to its replacement. A conventional downtime study illustrates why incomplete operational records can prevent end-to-end assessment, without measuring AI supplier switching effects.[^hc-e515]
 
+## Commission demonstrated fallback capability, not just redundancy
+
+AI-supported care should become more useful as technology improves, but a commissioned service must remain accountable if the technology is unavailable, restricted or retired. The SAFER contingency-planning guide addresses EHR backup testing, identification and downtime exercises; it is contextual US guidance rather than a local clinical or legal standard.[^hc-e517] Require scope-specific evidence that qualified staff can actually use an authorized alternative, retrieve the correct current information, complete a representative fictional workflow and reconcile its receiving effects. Two nominally independent products may depend on the same identity, connectivity, record or receiving service. Individual tests do not establish simultaneous capacity under combined disruption.
+
+The [fallback drill assurance playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) proposes twenty fictional exercises, explicit evidence limits, capacity checks and a procurement dossier. Fund real conventional alternatives, qualified staff, access support, transition and exit assistance. Preserve failed, unresolved, untested and superseded claims. A passed exercise is not clinical approval and does not prove that necessary care continued in a real disruption.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1414,3 +1420,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e381]: European Parliament and Council. Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space. OJ L, 2025/327, 5 March 2025. https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng. Article 7, Chapter III and Annex II context rechecked 2026-12-06; applicability and phased dates require local legal review. [Canonical E381](../../evidence/SOURCES.md#e381).
 
 [^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
+
+[^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
