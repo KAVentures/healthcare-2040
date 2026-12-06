@@ -2013,6 +2013,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C383",
+      "priority": "first-pass",
+      "proposition": "In a randomized online assessment of primary-care clinicians interpreting 50 real-world spirometry records, AI assistance improved agreement of the preferred diagnosis with expert reference by a mean 9.0 percentage points (95% CI 4.5–13.3); in COPD cases the difference was 15.9 points (9.0–22.7).",
+      "design": "Clinician-randomized controlled assessment",
+      "setting": "UK primary-care clinician assessment",
+      "comparator": "AI-assisted versus unassisted interpretation",
+      "outcome": "Preferred diagnosis agreement",
+      "existing_locator": "Abstract Methods and Results",
+      "existing_limitations": "133/234 randomized clinicians completed; historical cases, not prospective patient care, and multiple manufacturer-affiliated authors; full missingness and analysis appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E712",
+          "locator": "https://doi.org/10.1056/AIoa2400804",
+          "preferred_source_id": "E712"
+        }
+      ],
+      "themes": [
+        "T45"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C384",
+      "priority": "first-pass",
+      "proposition": "Only 133 of 234 randomized clinicians (57%) completed the assessment, with 67 intervention and 66 control completers. Technical quality and differential diagnosis assessment improved, but pattern interpretation and clinician confidence did not.",
+      "design": "Randomized assessment",
+      "setting": "Same clinician assessment",
+      "comparator": "AI support versus control",
+      "outcome": "Completion and secondary assessment domains",
+      "existing_locator": "Abstract Results",
+      "existing_limitations": "Completer proportion not patient reach or outcome; secondary endpoint multiplicity and missingness require full report.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E712",
+          "locator": "https://doi.org/10.1056/AIoa2400804",
+          "preferred_source_id": "E712"
+        }
+      ],
+      "themes": [
+        "T45"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

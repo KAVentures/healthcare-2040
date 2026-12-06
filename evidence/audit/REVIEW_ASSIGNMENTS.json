@@ -5571,6 +5571,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check original eligibility, denominator and effect estimates, site and cluster heterogeneity, endpoint time horizon, protocol consistency, applicability and clinical actionability."
+    },
+    {
+      "claim": "C383",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E712"
+      ],
+      "theme_ids": [
+        "T45"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominators, missingness, comparator, outcome-specific uncertainty, conflicts, implementation capacity and applicability."
+    },
+    {
+      "claim": "C384",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E712"
+      ],
+      "theme_ids": [
+        "T45"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominators, missingness, comparator, outcome-specific uncertainty, conflicts, implementation capacity and applicability."
+    },
+    {
+      "claim": "C385",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E713"
+      ],
+      "theme_ids": [
+        "T45"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominators, missingness, comparator, outcome-specific uncertainty, conflicts, implementation capacity and applicability."
+    },
+    {
+      "claim": "C386",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E714"
+      ],
+      "theme_ids": [
+        "T45"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominators, missingness, comparator, outcome-specific uncertainty, conflicts, implementation capacity and applicability."
+    },
+    {
+      "claim": "C387",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E715"
+      ],
+      "theme_ids": [
+        "T45"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominators, missingness, comparator, outcome-specific uncertainty, conflicts, implementation capacity and applicability."
     }
   ]
 }

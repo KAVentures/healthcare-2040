@@ -4154,6 +4154,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C385",
+      "priority": "first-pass",
+      "proposition": "In a 256-participant COPD telemonitoring randomized trial with access to the same clinical services in both arms, the adjusted hazard ratio for first COPD hospital admission was 0.98 (95% CI 0.66–1.44).",
+      "design": "Randomized controlled trial",
+      "setting": "UK primary care, prior COPD admission",
+      "comparator": "Telemonitoring versus usual care",
+      "outcome": "Time to first COPD admission over one year",
+      "existing_locator": "Indexed abstract and primary Results",
+      "existing_limitations": "No demonstrated improvement; interval does not establish equivalence. Intervention was conventional telemonitoring, not AI.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E713",
+          "locator": "https://doi.org/10.1136/bmj.f6070",
+          "preferred_source_id": "E713"
+        }
+      ],
+      "themes": [
+        "T45"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C386",
+      "priority": "first-pass",
+      "proposition": "In a 166-participant trial of stable COPD, home-based pulmonary rehabilitation with a home visit and weekly physiotherapist telephone calls was noninferior for six-minute walk distance at programme end; mean difference favoring home 18.6 m (95% CI −3.3 to 40.7).",
+      "design": "Randomized equivalence trial",
+      "setting": "Two Australian tertiary hospitals; stable COPD",
+      "comparator": "Structured home rehabilitation versus centre-based programme",
+      "outcome": "Six-minute walk distance at eight weeks",
+      "existing_locator": "Indexed primary abstract Results",
+      "existing_limitations": "Not unsupervised AI; long-term functional noninferiority not established. Conflicting indexed 12-month numerical excerpt requires full-text check; no long-term point estimate used here.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E714",
+          "locator": "https://doi.org/10.1136/thoraxjnl-2016-208514",
+          "preferred_source_id": "E714"
+        }
+      ],
+      "themes": [
+        "T45"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

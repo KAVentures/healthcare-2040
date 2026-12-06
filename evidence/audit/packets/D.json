@@ -1200,6 +1200,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C387",
+      "priority": "first-pass",
+      "proposition": "WHO's June 2026 fact sheet attributes an estimated 3.4 million worldwide deaths in 2023 to COPD, approximately 6% of all deaths, citing GBD 2023.",
+      "design": "Official summary of modeled burden",
+      "setting": "Global estimated 2023 burden",
+      "comparator": "None",
+      "outcome": "Estimated deaths attributable to COPD",
+      "existing_locator": "Official fact sheet Key facts and reference 1",
+      "existing_limitations": "Not observed complete death registration, 2026 deaths, causal intervention effect or AI-preventable share.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E715",
+          "locator": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%2528copd%2529",
+          "preferred_source_id": "E715"
+        }
+      ],
+      "themes": [
+        "T45"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
