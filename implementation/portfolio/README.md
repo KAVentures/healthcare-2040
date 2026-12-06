@@ -2,6 +2,8 @@
 
 Initial decision toolkit for service leaders; linked issues #5, #6, #8 and #20. Use [the research review](../../research/evidence-reviews/2026-pathway-productivity.md) and [the data dictionary](DATA_DICTIONARY.md). This is a decision process, not a clinical algorithm.
 
+Use the [service commissioning dossier](commissioning-dossier/README.md) for a concrete staged decision record, separate implementation/service/clinical measures, and worked emergency, follow-up and documentation examples. These proposals require local independent evidence and authorization.
+
 ## 1. Set the outcome before choosing the tool
 
 Define the population, episode, current unmet need, time period, baseline and decision owner. A 15-minute saving in a visit is not automatically 15 minutes of budget savings, additional appointments or reduced waiting.

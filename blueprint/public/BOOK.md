@@ -670,6 +670,13 @@ Researchers studying implementation costs recommend considering the resources ne
 The project's [proposed financing and capacity framework](../../implementation/portfolio/FOLLOWUP_CAPACITY_FINANCING.md) shows how a health service could evaluate these questions using local evidence. It is not a forecast or medical advice. The objective remains better access, safe and appropriate care, understandable information and a healthcare workforce with time to do what matters.
 
 
+
+### Ask whether a new service really improves care
+
+A healthcare technology can be easy to use without improving people's health, and a useful technology can still be difficult for a service to provide. Implementation researchers distinguish these questions.[^hc-e670] For example, a service that finds more unfinished follow-up needs may still need additional staff or appointments before people receive the appropriate care.
+
+The proposed [commissioning framework](../../implementation/portfolio/commissioning-dossier/README.md) illustrates how health services could evaluate new tools, compare them with better conventional care, and check actual patient outcomes and access. It does not show that a particular tool works. Patients should remain able to obtain appropriate care through an accountable team, including when a technology is not used or unavailable.
+
 ## Digital care should be an option, not an obstacle
 
 A good future healthcare service should make it easier for you to receive the care you need in a way that works for you. Some people prefer an app or portal; others need a phone call, an accessible format, language support or an in-person conversation. These routes should lead to accountable care, not separate systems that lose track of patients.
@@ -964,3 +971,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e668]: Lim YW, Al-Busaidi IS, Caya R, Bricca A, Mangin D, Wilson R, Abbott JH. Effectiveness of interventions for the management of multimorbidity in primary care and community settings: systematic review and meta-analysis. Fam Pract. 2025;42(6):cmaf085. https://doi.org/10.1093/fampra/cmaf085 ; https://pubmed.ncbi.nlm.nih.gov/41215648/ [Source record E668](../../evidence/SOURCES.md#e668).
 
 [^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).
+
+[^hc-e670]: Proctor E et al. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. Adm Policy Ment Health. 2011;38(2):65–76. https://doi.org/10.1007/s10488-010-0319-7. [Canonical E670](../../evidence/SOURCES.md#e670). Publisher HTML taxonomy and measurement sections checked 2026-12-06; conceptual methodology only.

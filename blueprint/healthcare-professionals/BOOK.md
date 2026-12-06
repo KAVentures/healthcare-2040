@@ -469,6 +469,13 @@ Useful national infrastructure and independent research can reduce unnecessary d
 
 The [rollout companion](../../implementation/national-programme/rollout/README.md) distinguishes annual new investment from the cost of operating and supporting existing services. Report actual care and patient outcomes rather than installation counts. A blocked candidate should remain outside the affected scope until the appropriate independent decision is made; use ordinary alternatives where needed.
 
+
+### Distinguish implementing a tool from improving clinical care
+
+When a service introduces AI, assess whether the intended workflow is actually delivered and whether it improves care. Implementation-science methodology distinguishes implementation outcomes from clinical and service outcomes.[^hc-e670] A tool that is easy to use can still generate inaccurate information or shift workload; low uptake may reflect appropriate clinical judgment, unavailable resources, or an unsuitable workflow. Measure actual review, correction, coordination, unresolved needs and independent outcomes, not only activation or clinician acceptance.
+
+The [commissioning dossier](../../implementation/portfolio/commissioning-dossier/README.md) includes worked fictional emergency medicine, follow-up and documentation cases. It separates existing care, optimized conventional care and the incremental AI package, with actual receiving capacity and independently assessed outcomes. Use the strongest appropriate capabilities when they have been evaluated for the intended scope. Protect patient choice, professional responsibility and ordinary care; research participation and adoption metrics must never determine whether necessary care is provided.
+
 ## Read clinical context with its source and limitations
 
 An intelligent service may combine information from several independently governed sources. A returned summary is not the whole medical record; an empty response is not proof of absence. A source may be unavailable, restricted, incomplete or stale. Preserve the authoritative source, observed version, timing and explicit limitations. Directional terminology mappings can change meaning even when a later translation returns to the original representation. [^hc-e382][^hc-e383][^hc-e385]
@@ -1081,3 +1088,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e669]: National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations [Source record E669](../../evidence/SOURCES.md#e669).
 
 [^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).
+
+[^hc-e670]: Proctor E et al. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. Adm Policy Ment Health. 2011;38(2):65–76. https://doi.org/10.1007/s10488-010-0319-7. [Canonical E670](../../evidence/SOURCES.md#e670). Publisher HTML taxonomy and measurement sections checked 2026-12-06; conceptual methodology only.

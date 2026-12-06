@@ -19,6 +19,10 @@ Improve meaningful health outcomes, access, affordability and workforce conditio
 
 Use existing review structures wherever they can perform these functions. A new national authority is not a prerequisite for useful local work.
 
+## Individual service commissioning packet
+
+For each candidate selected through the programme, use the [decision dossier](../portfolio/commissioning-dossier/README.md), [measurement specification](../portfolio/commissioning-dossier/MEASUREMENT.md) and [blank decision record](../portfolio/commissioning-dossier/DECISION_RECORD.md). Record the stage, explicit clinical and implementation questions, independent evidence, local approval, resource commitments, and unresolved gates. Do not equate adoption with clinical benefit or impose a fixed number of live implementations within 100 days.
+
 ## First 100 days
 
 ### Days 1–30: discover and choose
