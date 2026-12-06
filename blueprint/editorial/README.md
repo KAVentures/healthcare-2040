@@ -51,3 +51,7 @@ The [roadmap issue deliverable register](issue-tracker/ISSUE_DELIVERABLES.md) tr
 ## Candidate snapshot and reviewer handoff
 
 The [version-pinned reviewer preparation](../../evidence/audit/review-freeze/README.md) freezes the three manuscripts, selected evidence extracts and claim assignments at a historical Git revision. The [review plan](../../evidence/audit/review-freeze/REVIEW_PLAN.md) provides proposed scopes and questions, and the drift tools identify later changes requiring human review. No invitations have been sent or reviews completed.
+
+## Reader navigation and clinical endpoint check
+
+The three manuscripts now link their ten core chapters separately from the extended research material. See the [6 December targeted endpoint recheck](ENDPOINT_RECHECK_2026_12_06.md) for the ACCESS, diagnostic-reasoning and Kenyan primary-care examples, structural footnote audit and outstanding access/appraisal limitations.

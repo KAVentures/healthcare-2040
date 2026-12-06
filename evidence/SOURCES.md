@@ -142,7 +142,7 @@ Primary abstract checked; 66 practitioners, stepped-wedge design, task/workforce
 
 ## E038
 Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 ; https://pubmed.ncbi.nlm.nih.gov/39466245/
-Publisher abstract checked; randomized controlled diagnostic case study, 50 physicians; not patient outcomes.
+Publisher abstract previously checked; direct PubMed abstract rechecked 2026-12-06. Randomized controlled diagnostic vignette study, 50 physicians; primary comparison +2 percentage points (95% CI −4 to +8). Standalone model comparison with conventional resources was exploratory; no patient outcomes or independent clinical service comparison. Full-text independent appraisal pending.
 
 ## E039
 Qazi et al. Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. NEJM AI (2026). https://doi.org/10.1056/AIoa2501001 ; https://pubmed.ncbi.nlm.nih.gov/42932681/  
@@ -495,7 +495,7 @@ Indexed primary abstract: PrIME-LLM longitudinal clinical reasoning benchmark; s
 ## E107
 Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/
 
-Indexed primary abstract, 164 participants randomized in academic pediatric diabetes care; trial-specific screening completion, not a general indication or evidence of improved visual outcomes.
+Indexed primary abstract and Nature Communications bibliographic identity rechecked 2026-12-06 (2024;15:421, https://doi.org/10.1038/s41467-023-44676-z). 164 participants aged 8–21 randomized in academic pediatric diabetes care; trial-specific screening completion, not a general indication or evidence of improved visual outcomes. Direct PubMed and publisher opening blocked in this recheck; full-text independent appraisal pending.
 
 ## E108
 ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth (2026). https://pubmed.ncbi.nlm.nih.gov/43069285/
