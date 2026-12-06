@@ -1205,9 +1205,16 @@
         "C441",
         "C442",
         "C443",
-        "C444"
+        "C444",
+        "C445",
+        "C446",
+        "C447",
+        "C448",
+        "C449",
+        "C450",
+        "C451"
       ],
-      "qualification": "Differentiate historical adherence, uncertain clinical effects of decision support, drug trial evidence in selected low-risk adults, evolving clinical eligibility and correction status. Do not prescribe, infer clinical equivalence or extrapolate to all detected arrhythmias.",
+      "qualification": "Differentiate historical adherence, uncertain clinical effects of decision support, drug trial evidence in selected low-risk adults, evolving clinical eligibility and correction status. Do not prescribe, infer clinical equivalence or extrapolate to all detected arrhythmias. Device-detected trial and synthesis evidence preserves distinct endpoints, analysis populations and overlapping participants; no pooled net benefit or generalized treatment rule.",
       "review_status": "pending"
     }
   ]

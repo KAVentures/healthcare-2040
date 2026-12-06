@@ -3869,3 +3869,18 @@ Direct corrected publisher HTML abstract, Results, primary and safety population
 Rivard L, Khairy P, Talajic M, et al. Publisher Correction: Anticoagulation to prevent ischemic stroke and neurocognitive impairment in atrial fibrillation: the BRAIN-AF randomized clinical trial. Nat Med. 2026;32(2):767. https://doi.org/10.1038/s41591-026-04245-5 ; https://pubmed.ncbi.nlm.nih.gov/41639380/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12920110/
 
 Direct PMC correction HTML, date and identity inspected 2026-12-06. Corrects duplicated investigator names across author and consortium lists; no numerical endpoint correction described. Same report E753, not a second efficacy study.
+
+## E755
+Healey JS, Lopes RD, Granger CB, et al. Apixaban for Stroke Prevention in Subclinical Atrial Fibrillation. N Engl J Med. 2024;390(2):107–117. https://doi.org/10.1056/NEJMoa2310234 ; https://pubmed.ncbi.nlm.nih.gov/37952132/
+
+Primary PubMed metadata and abstract directly opened 2026-12-06. Efficacy intention-to-treat; safety on-treatment with post-discontinuation censoring. Full text and supplements not independently appraised. Trial-specific eligibility, comparator and switch rule.
+
+## E756
+Kirchhof P, Toennis T, Goette A, et al. Anticoagulation with Edoxaban in Patients with Atrial High-Rate Episodes. N Engl J Med. 2023;389(13):1167–1179. https://doi.org/10.1056/NEJMoa2303062 ; https://pubmed.ncbi.nlm.nih.gov/37622677/
+
+Primary publisher and PubMed indexed text checked 2026-12-06; direct page retrieval blocked. Modified intention-to-treat denominator 2,536; primary efficacy and safety composites differ from ARTESiA; early stop for safety and informal futility assessment. Full text and supplements require independent appraisal.
+
+## E757
+McIntyre WF, Benz AP, Becher N, et al. Direct Oral Anticoagulants for Stroke Prevention in Patients With Device-Detected Atrial Fibrillation: A Study-Level Meta-Analysis of the NOAH-AFNET 6 and ARTESiA Trials. Circulation. 2024;149(13):981–988. https://doi.org/10.1161/CIRCULATIONAHA.123.067512 ; https://experts.mcmaster.ca/scholarly-works/3309118
+
+Direct McMaster institutional bibliographic record and reproduced abstract checked 2026-12-06; publisher-indexed DOI corroboration. A search snippet associates PMID 37952187 with different pagination and DOI (067919); do not attach it pending identifier reconciliation. Includes E755/E756 only, not additional participants; author GRADE ratings not independent project appraisal. Full text and disclosure review outstanding.
