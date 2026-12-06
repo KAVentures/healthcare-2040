@@ -687,6 +687,12 @@ Medical-device development guidance includes ongoing performance monitoring as p
 If software is paused or replaced, appropriate care should continue through an accountable team and an available alternative route. A technical change should not erase responsibility for an earlier clinical decision. A credible evaluation should explain what was actually checked, which version was used, what remained uncertain and how problems were addressed.
 
 
+## Your care should continue when the software changes
+
+Healthcare services should be able to choose improved technology without losing track of people waiting for care. The proposed [continuity playbook](../../implementation/deployment/SUPPLIER_EXIT_AND_CONTINUITY.md) calls for clear responsibility during a change, safe transfer of relevant information, and a way to contact the responsible team if digital access fails. A study of interruptions in electronic health records found operational delays and gaps in paper documentation; it did not test a change of AI supplier.[^hc-e515]
+
+In the EU, the European Health Data Space Regulation addresses health data access and portability and certain electronic health record requirements, with phased implementation; individual entitlements depend on applicable rules.[^hc-e381] The project's proposal is broader than any particular law: a person should not have to start their care journey again just because software changes. Services should check whether care actually continued, including for people who need telephone, in-person or accessible alternatives.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -904,3 +910,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e660]: Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215. https://doi.org/10.2307/2530820. PubMed-indexed abstract passage and institutional metadata checked 2026-12-06; direct PubMed open blocked; methodological context, not an AI trial. [Canonical E660](../../evidence/SOURCES.md#e660).
 
 [^hc-e289]: FDA. Good Machine Learning Practice for Medical Device Development: Guiding Principles. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles. FDA summary and IMDRF N88 FINAL:2025 landing record rechecked 2026-12-06, including indexed monitoring principle; medical-device life-cycle context, not a local approval. [Canonical E289](../../evidence/SOURCES.md#e289).
+
+[^hc-e515]: Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM. Continuing Patient Care during Electronic Health Record Downtime. Appl Clin Inform. 2019;10(3):495–504. https://doi.org/10.1055/s-0039-1692678. Primary PMC HTML abstract and discussion rechecked 2026-12-06; mixed-methods downtime study, incomplete operational records. [Canonical E515](../../evidence/SOURCES.md#e515).
+
+[^hc-e381]: European Parliament and Council. Regulation (EU) 2025/327 of 11 February 2025 on the European Health Data Space. OJ L, 2025/327, 5 March 2025. https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng. Article 7, Chapter III and Annex II context rechecked 2026-12-06; applicability and phased dates require local legal review. [Canonical E381](../../evidence/SOURCES.md#e381).
