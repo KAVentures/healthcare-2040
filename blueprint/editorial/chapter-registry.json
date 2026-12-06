@@ -1,6 +1,6 @@
 {
   "version": "0.3-draft.2",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
@@ -543,7 +543,9 @@
         "C296",
         "C300",
         "C301",
-        "C302"
+        "C302",
+        "C303",
+        "C304"
       ],
       "qualification": "Selected targeted extraction; distinct interventions, populations and endpoints. Retain null results, adjusted versus raw contrasts and study-family overlap. No generative-AI effect, pooled estimate, independent appraisal or clinical authorization. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending. Distinguish viewed versus released result denominators, adjusted strata, self-reported distress and actual clinical disposition.",
       "review_status": "pending"
@@ -738,6 +740,39 @@
         "C299"
       ],
       "qualification": "Distinguish conventional decision-aid evidence from the single-center bundled AI intervention. Outcome-specific review-author GRADE; not independently reassessed. Avoid causal interpretation of treatment-specific prognostic estimates or universal cost claims.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T31",
+      "title": "Diagnostic assistance, real-world outcomes and valid audit",
+      "chapters": {
+        "policymakers": "Diagnose better, not simply generate more diagnoses",
+        "healthcare-professionals": "Use diagnostic assistance without losing independent reasoning",
+        "public": "Better diagnosis means more than a longer list of possibilities"
+      },
+      "claims": [
+        "C307",
+        "C308",
+        "C309",
+        "C310",
+        "C311"
+      ],
+      "qualification": "Selected retrospective inpatient risk study; randomized null superiority trial and two linked secondary reports, not independent cohorts. Discrepancy screening, clinician behavior and actual diagnostic harm differ. No LLM-class effect or delegation authorization.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T32",
+      "title": "Equitable communication and non-digital access",
+      "chapters": {
+        "policymakers": "Make equitable access a condition of healthcare modernization",
+        "healthcare-professionals": "Communicate so that patients can actually act",
+        "public": "Digital care should be an option, not an obstacle"
+      },
+      "claims": [
+        "C305",
+        "C306"
+      ],
+      "qualification": "Observational digital-use review and selected US hospital portal language assessment. Neither measures completed care or a causal AI effect. Local applicability and independent review pending.",
       "review_status": "pending"
     }
   ]

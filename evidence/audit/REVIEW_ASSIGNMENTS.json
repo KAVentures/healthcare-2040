@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -4447,6 +4447,132 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check denominator, unit, missingness, subgroup contrasts and limitations against primary HTML; no clinical AI effect or independent appraisal."
+    },
+    {
+      "claim": "C303",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E650"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C304",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E651"
+      ],
+      "theme_ids": [
+        "T20"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C305",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E653"
+      ],
+      "theme_ids": [
+        "T32"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C306",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E654"
+      ],
+      "theme_ids": [
+        "T32"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C307",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E661"
+      ],
+      "theme_ids": [
+        "T31"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C308",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E662"
+      ],
+      "theme_ids": [
+        "T31"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C309",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E663"
+      ],
+      "theme_ids": [
+        "T31"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C310",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E663"
+      ],
+      "theme_ids": [
+        "T31"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
+    },
+    {
+      "claim": "C311",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E664"
+      ],
+      "theme_ids": [
+        "T31"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source identity, original selection and denominators, design, outcome definition, uncertainty, limitations and applicability. No independent appraisal implied."
     }
   ]
 }

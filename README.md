@@ -64,6 +64,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Informed choice and AI-enabled decision support](research/evidence-reviews/2026-informed-choice-and-ai-decision-support.md) · [Patient result access and clinical responsibility](research/evidence-reviews/2026-result-access-and-responsibility.md)
 
+[Diagnostic assistance, real-world outcomes and safe clinical learning](research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

@@ -142,3 +142,7 @@ T30 maps C297–C299 to the three new main-narrative sections on informed choice
 ### Result-access follow-up recheck
 
 T20 additionally routes C300–C302: viewed versus released denominator, adjusted messaging strata and increased anxiety / future preference. C296 now uses source response categories rather than an implied severity scale. The full primary-source recheck and design implications are in the [result access companion](../../research/evidence-reviews/2026-result-access-and-responsibility.md). No independent appraisal or clinical AI effect inferred.
+
+## 6 December 2026: diagnostic assistance and equitable access
+
+T31 routes C307, C308, C309, C310, C311 to the new diagnostic-quality passages across the three books. The main DDx-BRO trial and two secondary reports are one study family. T32 routes C305–C306 to the existing equitable-access chapters; C303–C304 are routed to T20. See the [diagnostic assistance companion](../../research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md). All 311 registered claims have proposed primary assignments; this is editorial coverage, not scientific appraisal.

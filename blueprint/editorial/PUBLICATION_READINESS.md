@@ -84,3 +84,7 @@ This is not evidence that every registered claim has been independently appraise
 ## 5 December 2026: informed choice and result-access evidence update
 
 The ledger now contains 302 registered claims and 30 themes, all with proposed primary review assignments. The informed-choice companion adds conventional and AI-enabled decision-aid evidence; the result-access recheck explicitly adds unseen-result denominators, heterogeneous messaging and patient distress/preference distinctions. All three manuscripts now include these qualifications. The source checks are AI-assisted extraction and reconciliation, not independent review; release gates remain unchanged.
+
+## 6 December 2026: diagnostic safety and claim routing
+
+Added E661, E662, E663, E664 and C307, C308, C309, C310, C311; the source family includes a selected retrospective cohort, a null randomized clinical support trial and two secondary reports of the same randomized cohort. Four existing unassigned claims (C303–C306) were routed to review and exact chapter headings. The canonical ledger contains 311 claims across 32 themes with complete proposed assignment coverage. New source access levels are explicit: two indexed primary reports, one publisher full HTML, one opened bibliographic abstract. No independent appraisal or clinical authorization. Final publication still requires independent expert review and author approval.
