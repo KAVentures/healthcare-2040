@@ -18,6 +18,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Preventive pathway assurance protocol](implementation/portfolio/commissioning-dossier/PREVENTIVE_PATHWAY_ASSURANCE.md): evaluate detection, decision, delivery, patient benefit, harm and displaced care separately.
 
+[Post-infection recovery and accountable monitoring](implementation/workforce/POST_INFECTION_RECOVERY.md) · [Targeted evidence review](research/evidence-reviews/2026-post-infection-recovery.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

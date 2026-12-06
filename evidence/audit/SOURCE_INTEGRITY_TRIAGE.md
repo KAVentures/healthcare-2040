@@ -94,3 +94,7 @@ A search snippet concatenated an adjacent editorial's citation with the meta-ana
 | Patel and Ruff | [067919](https://doi.org/10.1161/CIRCULATIONAHA.123.067919) | [38527139](https://pubmed.ncbi.nlm.nih.gov/38527139/) | 989–992 | Accompanying editorial |
 
 Source metadata corroboration: [McMaster](https://experts.mcmaster.ca/scholarly-works/3309118), [Duke](https://scholars.duke.edu/publication/1608754). PMID restored to E757 and copied footnotes; no numeric claim changes. The editorial is not primary efficacy evidence. Full methods appraisal and correction surveillance remain open.
+
+## 6 December 2026 — remote monitoring after infection, E759/E760
+
+The October 16 correction affects recruitment flow, subgroup headings and baseline tables/supplement. Use corrected HTML and independently reconcile Figure 1, Figure 3, Table 1 and eTable 8 before relying on affected denominators or subgroup labels. C455–C460 preserve scope and uncertainty. [Correction notice](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396) · [targeted review](../../research/evidence-reviews/2026-post-infection-recovery.md).

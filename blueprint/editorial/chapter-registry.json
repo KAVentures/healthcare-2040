@@ -1216,6 +1216,28 @@
       ],
       "qualification": "Differentiate historical adherence, uncertain clinical effects of decision support, drug trial evidence in selected low-risk adults, evolving clinical eligibility and correction status. Do not prescribe, infer clinical equivalence or extrapolate to all detected arrhythmias. Device-detected trial and synthesis evidence preserves distinct endpoints, analysis populations and overlapping participants; no pooled net benefit or generalized treatment rule.",
       "review_status": "pending"
+    },
+    {
+      "id": "T56",
+      "title": "Post-infection recovery, active transitional care and monitoring burden",
+      "chapters": {
+        "policymakers": "Fund recovery after serious infection, not monitoring volume",
+        "healthcare-professionals": "Make post-sepsis support accountable and responsive",
+        "public": "Recovery after serious infection needs more than an app"
+      },
+      "claims": [
+        "C452",
+        "C453",
+        "C454",
+        "C455",
+        "C456",
+        "C457",
+        "C458",
+        "C459",
+        "C460"
+      ],
+      "qualification": "Both primary trial results null; secondary mortality and subgroup inferiority observations exploratory or context-specific; preserve active usual care, device access, engagement, alert burden and correction. Neither trial isolates AI.",
+      "review_status": "pending"
     }
   ]
 }

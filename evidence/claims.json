@@ -7260,6 +7260,156 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Both intervals span unity; not equivalence, not proof of no harm or benefit; same participants as C450."
+    },
+    {
+      "id": "C452",
+      "type": "observation",
+      "text": "ENCOMPASS enrolled 3,548 patients at seven US hospitals; 90-day mortality or all-cause readmission was 1,023/2,122 (48.2%) with STAR versus 684/1,426 (48.0%) with usual care, adjusted OR 1.05 (95% CI 0.90–1.24).",
+      "sources": [
+        "E758"
+      ],
+      "locator": "Primary PMC HTML abstract, Methods and Results",
+      "setting": "Seven hospitals in one North Carolina system",
+      "comparator": "Navigator-led telehealth transition and recovery versus usual care",
+      "outcome": "90-day composite",
+      "design": "Stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Primary superiority result null, not equivalence; one health system, pandemic period, time and clustering adjustment."
+    },
+    {
+      "id": "C453",
+      "type": "observation",
+      "text": "ENCOMPASS secondary mortality was 367/2,122 (17.3%) versus 292/1,426 (20.5%), adjusted OR 0.88 (0.77–0.99); readmission was 763/2,122 (35.9%) versus 478/1,426 (33.5%), adjusted OR 1.13 (0.92–1.38).",
+      "sources": [
+        "E758"
+      ],
+      "locator": "Primary PMC HTML abstract, Methods and Results",
+      "setting": "Seven hospitals in one North Carolina system",
+      "comparator": "STAR versus usual care",
+      "outcome": "90-day mortality and readmission components",
+      "design": "Stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Secondary exploratory comparisons after null primary endpoint; do not claim confirmed mortality benefit or equate readmission with poor care."
+    },
+    {
+      "id": "C454",
+      "type": "observation",
+      "text": "Of 2,122 patients assigned to STAR, 1,393 (66%) engaged at least once after discharge.",
+      "sources": [
+        "E758"
+      ],
+      "locator": "Primary PMC HTML abstract, Methods and Results",
+      "setting": "Seven hospitals in one North Carolina system",
+      "comparator": "STAR assignment",
+      "outcome": "Engagement",
+      "design": "Stepped-wedge cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Assignment and actual engagement differ; no causal estimate for engaged subgroup."
+    },
+    {
+      "id": "C455",
+      "type": "observation",
+      "text": "The 2026 remote therapeutic monitoring trial analyzed 1,286 adults after serious infection; 529 of 887 assigned to monitoring (59.6%) enrolled in the programme.",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four symptom-monitoring strategies versus usual care",
+      "outcome": "Enrollment and uptake",
+      "design": "Response-adaptive randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Eligibility required connected device and no cognitive impairment; symptom monitoring not physiological monitoring or hospital-at-home. Corrected source."
+    },
+    {
+      "id": "C456",
+      "type": "observation",
+      "text": "Compared with usual care, 90-day home-days cumulative odds ratios for low/standard, high/standard, low/enhanced and high/enhanced monitoring were 0.96 (95% CrI 0.70–1.32), 0.86 (0.60–1.23), 1.01 (0.76–1.33) and 0.96 (0.69–1.36), respectively; all superiority probabilities were below 55%.",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four monitoring strategies versus usual care including structured telephone support",
+      "outcome": "Postdischarge home days with death assigned -1",
+      "design": "Response-adaptive randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Bayesian ordinal outcome; medians at ceiling, not conventional mean days difference or equivalence. No isolated AI effect."
+    },
+    {
+      "id": "C457",
+      "type": "observation",
+      "text": "At least one readmission was observed in 151/399 usual care participants, 81/204 low/standard, 57/129 high/standard, 143/383 low/enhanced and 62/171 high/enhanced.",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four monitoring strategies versus usual care",
+      "outcome": "Readmission",
+      "design": "Response-adaptive randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Descriptive counts by assigned arm; not adjusted causal estimates; death competes with readmission."
+    },
+    {
+      "id": "C458",
+      "type": "observation",
+      "text": "In the prespecified subgroup aged at least 65, standard and enhanced response strategies had home-days cumulative ORs of 0.56 (95% CrI 0.36–0.85) and 0.67 (0.45–0.98) versus usual care; inferiority probabilities 99.6% and 97.9%.",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Grouped response-team strategies versus usual care",
+      "outcome": "Home days in age subgroup",
+      "design": "Response-adaptive randomized trial subgroup analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Subgroup heterogeneity warrants safety follow-up, not a universal age exclusion. Figure 3 labels corrected in October 2026; supplementary subgroup results require independent verification."
+    },
+    {
+      "id": "C459",
+      "type": "observation",
+      "text": "Among monitoring arms, 10,561 questionnaires generated 5,922 responses (56.1%), 3,166 yellow alerts and 425 red alerts.",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Four monitoring arms",
+      "outcome": "Workflow load",
+      "design": "Response-adaptive randomized trial, descriptive process data",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Counts are not unique people or completed clinical responses. Do not equate alert color with independent adjudicated severity."
+    },
+    {
+      "id": "C460",
+      "type": "observation",
+      "text": "Trial authors reported 717 otherwise potentially eligible people excluded for lack of an appropriate internet-connected device; the 2026 correction also changes the first exclusion box of the flow diagram.",
+      "sources": [
+        "E759",
+        "E760"
+      ],
+      "locator": "Corrected primary PMC HTML abstract, Results and Discussion; E760 correction",
+      "setting": "19 hospitals, western Pennsylvania",
+      "comparator": "Trial screening and recruitment",
+      "outcome": "Digital access",
+      "design": "Randomized trial screening observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Corrected HTML discussion; reconcile flow diagram and screening denominator before calculating exclusion fractions. No inference about all potential patients."
     }
   ]
 }
