@@ -55,3 +55,7 @@ The [version-pinned reviewer preparation](../../evidence/audit/review-freeze/REA
 ## Reader navigation and clinical endpoint check
 
 The three manuscripts now link their ten core chapters separately from the extended research material. See the [6 December targeted endpoint recheck](ENDPOINT_RECHECK_2026_12_06.md) for the ACCESS, diagnostic-reasoning and Kenyan primary-care examples, structural footnote audit and outstanding access/appraisal limitations.
+
+## Pinned cross-edition reading and review map
+
+The [reading and review map](READING_AND_REVIEW_MAP.md) expands chapter ranges and resolves legacy chapter references to actual manuscript headings, with a pinned lexical footnote audit. It makes the growing research library navigable without implying that review is complete.

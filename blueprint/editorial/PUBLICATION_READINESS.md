@@ -104,3 +104,7 @@ The four previously documented identity pairs are now formally declared, with ex
 ## 6 December 2026: remote monitoring and hospital-level alternatives
 
 Added E673, E674, E675, E676, E677 and C324, C325, C326, C327, C328, C329, C330, C331; reused E177 and E237. The three books and new companion include positive, null and mixed findings. Constituent trials and overlapping reviews are explicitly linked. Source checks include opened primary HTML for BEAT-HF and the rural trial, opened PubMed abstract for the urban trial, and indexed primary text for other reports where direct access failed. 331 claims across 36 themes have complete proposed review coverage. Independent appraisal, local approval, real-world validation and final author review remain pending.
+
+## 6 December 2026: encounter, nursing and cross-edition review checkpoint
+
+The encounter redesign and nursing handover increments added source-checked communication, documentation, staffing and capacity evidence and prospective service designs. The [cross-edition reading and review map](READING_AND_REVIEW_MAP.md) resolves all 37 themes to 133 exact heading references at a pinned commit, with 336 claims represented and 569 manuscript footnote definitions checked for structural integrity. The map provides a reviewer route, not a substitute for independent scientific appraisal, full prose-level citation support or actual reader testing.
