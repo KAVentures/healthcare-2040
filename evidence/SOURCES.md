@@ -438,7 +438,7 @@ Indexed MedR-Bench article; reported examination and treatment planning difficul
 ## E096
 The accuracy-safety trade-off of large reasoning models in clinical diagnostics (2026). https://doi.org/10.1038/s41467-026-78520-x
 
-Indexed primary study; full appraisal pending; different accuracy and safety dimensions.
+Direct PubMed metadata, abstract and figure descriptions rechecked 2026-12-06 (Wu S et al. Nature Communications. 2026;17:12052; PMID 43099011). Six matched model pairs, 12 specialties, retrospective benchmark; reported relative differences in false-positive diagnoses and reproducibility, separate 15-physician collaboration evaluation. These do not measure actual patient harm, treatment benefit or clinical deployment safety. Independent full-text appraisal pending.
 
 ## E097
 METR. Task-completion time horizons of frontier AI models, September 8, 2026. https://metr.org/time-horizons/

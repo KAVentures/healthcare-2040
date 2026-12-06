@@ -23,3 +23,7 @@ This framework extends the existing autonomy ladder. It does not redefine regula
 ## Versioned evidence pilot
 
 [Version-level extraction and longitudinal comparison protocol](../../research/evidence-pilots/versioned-capability/README.md) adds explicit known/unknown release fields, all-request coverage sensitivity, paired-marginal bounds and a separate actual screening-trial endpoint ladder. It is not a clinical evaluation or a model leaderboard.
+
+## Diagnostic reasoning and workup burden
+
+The [comparative diagnostic reasoning protocol](DIAGNOSTIC_REASONING_COMPARATORS.md) connects recent controlled benchmark evidence to proposed paired and workflow evaluations with distinct benefit, safety, workup, clinical outcome and economic measures. No patient trial or clinical authorization is implied.

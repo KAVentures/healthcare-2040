@@ -923,6 +923,10 @@ AI-supported care should become more useful as technology improves, but a commis
 
 The [fallback drill assurance playbook](../../implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md) proposes twenty fictional exercises, explicit evidence limits, capacity checks and a procurement dossier. Fund real conventional alternatives, qualified staff, access support, transition and exit assistance. Preserve failed, unresolved, untested and superseded claims. A passed exercise is not clinical approval and does not prove that necessary care continued in a real disruption.
 
+## Procure diagnostic improvement without concealing new failure modes
+
+Recent controlled retrospective research comparing six matched model pairs found that reasoning modes improved primary diagnostic accuracy while increasing false-positive diagnoses by more than 34% and lowering reproducibility by about 40%. A small structured collaboration study motivates testing improved human–AI workflows, not assuming clinical benefit.[^hc-e096] Compare reasoning capability, reliable verification, actual patient outcomes and whole-pathway cost separately. The [comparative diagnostic reasoning protocol](../../implementation/safety-frontier/DIAGNOSTIC_REASONING_COMPARATORS.md) proposes matched model and workflow arms, independent clinical adjudication, prespecified distinct safety and benefit endpoints, and separate information-request versus execution accounting. The objective is rapid justified adoption, not optimization of a single benchmark score.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
@@ -1450,3 +1454,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e664]: Hautz SC, Epprecht TP, Marcin T, Jankovska K, Krummrey G, Hautz WE. Effects and use of a computerized diagnostic decision support system during the diagnostic process in emergency medicine. A mixed-methods study. Diagnosis (Berl). Published online July 14, 2026. https://doi.org/10.1515/dx-2026-0025 ; https://pubmed.ncbi.nlm.nih.gov/42439063/ [Source record E664](../../evidence/SOURCES.md#e664).
 
 [^hc-e517]: ASTP/ONC. SAFER Self Assessment: Contingency Planning, 2025 guide collection (document footer August 2024). https://healthit.gov/resources/2025-safer-guide-contingency-planning/. [Canonical E517](../../evidence/SOURCES.md#e517). Official PDF text retrieved 2026-12-06; screenshots unavailable; contextual US guidance.
+
+[^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).
