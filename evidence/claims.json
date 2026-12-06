@@ -6463,14 +6463,14 @@
       "sources": [
         "E724"
       ],
-      "locator": "Direct primary abstract Methods and Results",
+      "locator": "Direct primary abstract and PMC author manuscript Table 2",
       "setting": "Older adults with type 1 diabetes",
       "comparator": "Three randomized 12-week treatment periods",
       "outcome": "CGM-measured time below range",
       "design": "Randomized crossover",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Within-participant analysis; rare adverse events uncertain. Abstract HbA1c direction inconsistent with printed interval; not extracted."
+      "limitations": "Within-participant analysis; rare adverse events uncertain. Abstract HbA1c sign discrepancy reconciled against Table 2; no formal publisher correction asserted. Independent appraisal pending."
     },
     {
       "id": "C403",
@@ -6712,6 +6712,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Overlapping cohorts, not fifth independent trial; no generalization to critically ill or all immunocompromised people; not proof of rare-harm equivalence."
+    },
+    {
+      "id": "C418",
+      "type": "observation",
+      "text": "In the same older-adult crossover trial, author-manuscript Table 2 gives adjusted HbA1c difference −0.20 percentage points (95% CI −0.30 to −0.10), hybrid closed-loop versus sensor-augmented pump, reconciling the abstract sign discrepancy. Table 3 reports two ketoacidosis events during hybrid closed-loop and none during the other two treatment periods.",
+      "sources": [
+        "E724"
+      ],
+      "locator": "Direct PMC author manuscript Tables 2 and 3",
+      "setting": "Same 82 older adults with type 1 diabetes",
+      "comparator": "Three randomized 12-week treatment periods",
+      "outcome": "HbA1c and diabetic ketoacidosis",
+      "design": "Secondary and safety outcomes of randomized crossover",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Author manuscript table; no formal published correction established. Outcome-specific denominators differ (HbA1c 76 and 70 in HCL/SAP, safety 81, 80 and 79 across periods); sparse events do not prove differential risk or equivalence. Independent appraisal pending."
     }
   ]
 }

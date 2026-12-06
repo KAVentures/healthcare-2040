@@ -6062,6 +6062,20 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check cluster allocation and overlap, actual admission denominators, prescribing outcome definitions, comparator bundle, safety ascertainment and margin, correction, missingness, conflicts and transportability."
+    },
+    {
+      "claim": "C418",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E724"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check version-of-record tables, crossover estimands, missingness, adverse events and abstract sign discrepancy."
     }
   ]
 }

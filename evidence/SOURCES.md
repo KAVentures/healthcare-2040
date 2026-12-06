@@ -3718,7 +3718,7 @@ Direct PubMed primary abstract, metadata, funding and registration NCT05785832 o
 ## E724
 Automated Insulin Delivery in Older Adults with Type 1 Diabetes. NEJM Evid. 2025;4(1). https://doi.org/10.1056/EVIDoa2400200 ; https://pubmed.ncbi.nlm.nih.gov/39714936/
 
-Direct PubMed primary abstract and figure descriptions opened 2026-12-06. Randomized crossover of 82 older adults; three 12-week treatment periods. Glycemic time-below-range primary endpoint; severe-event comparisons uncertain. Abstract HbA1c point estimate printed without minus sign despite negative interval; no HbA1c effect quoted. Full-text independent appraisal pending.
+Direct PubMed primary abstract and PMC author manuscript Methods and Tables 2–3 opened 2026-12-06 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11840810/). Randomized crossover of 82 older adults. Table 2 confirms HbA1c difference −0.20 points (95% CI −0.30 to −0.10) for hybrid closed-loop versus sensor-augmented pump, reconciling abstract sign inconsistency; Table 3 gives separate event and participant denominators. Two ketoacidosis events during hybrid closed-loop, none during other periods. Author manuscript, not independently appraised version-of-record supplement; no definitive rare-harm inference.
 
 ## E725
 Jancev M, Snoek FJ, van der Meulen MP, et al. Dual-hormone fully closed-loop therapy versus multiple daily insulin injections or hybrid closed-loop therapy in adults with type 1 diabetes: a multicentre, open-label, randomised controlled trial. Lancet Reg Health Eur. 2026;70:101872. https://doi.org/10.1016/j.lanepe.2026.101872 ; https://researchinformation.umcutrecht.nl/en/publications/dual-hormone-fully-closed-loop-therapy-versus-multiple-daily-insu/
