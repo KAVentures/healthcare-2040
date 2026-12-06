@@ -144,3 +144,7 @@ Use the [equitable follow-up access playbook](EQUITABLE_FOLLOWUP_ACCESS.md) with
 ## Maintain version-specific evidence and clinical continuity
 
 Use the [versioned monitoring and change-control playbook](VERSIONED_MONITORING_PLAYBOOK.md) to record actual service exposure, independently evaluate material changes, separate statistical audits from individual clinical safety responses, and maintain necessary care during pause, correction or retirement. The [linked mathematical study](../../research/simulations/versioned-monitoring-assurance/README.md) provides illustrative repeated-look and version-pooling calculations, not a local approval or measured clinical effect.
+
+## Demonstrate actual fallback capability
+
+Use the [fallback drill assurance playbook](FALLBACK_DRILL_ASSURANCE.md) and its [illustrative evidence checker](fallback-drill-assurance/README.md) to record actual represented fault conditions, exact release/site/role/shift scope, qualified staffing, receiving effects and unresolved evidence. A backup or successful isolated exercise is not clinical approval.
