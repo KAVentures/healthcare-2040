@@ -632,3 +632,5 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 - [Random outcome audits under incomplete and fallible verification](research/simulations/audit-uncertain-observations/README.md): fixed-size finite-population confidence bounds with unknown reviews and stipulated error caps, shared-cap stratified optimization, and proposed audit protocol. Synthetic research, not a clinical outcome estimate.
 
 - [Version-specific clinical monitoring](implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md) and [registered-look assurance research](research/simulations/versioned-monitoring-assurance/README.md): simultaneous count sets, uncertainty at repeated reviews, version-specific outcomes, change-control and clinical continuity. Synthetic research and proposed implementation only.
+
+- [Clinical fallback drill assurance](implementation/portfolio/FALLBACK_DRILL_ASSURANCE.md): scope-specific exercise evidence, shared dependency and staff capacity checks, procurement and exit dossier, twenty fictional scenarios and a [structural checker](implementation/portfolio/fallback-drill-assurance/README.md). No actual clinical readiness or authorization.
