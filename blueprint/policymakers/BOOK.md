@@ -597,6 +597,15 @@ An annual transformation budget must pay both new investment and inherited opera
 
 Policy milestones through 2040 should be conditional on meaningful outcomes, evidence, lawful authority and actual capacity, not calendar-based permission. Compare strengthened ordinary services and complete AI-assisted alternatives. Reassess recurring commitments, independent evaluation, accessibility, continuity and actual outcomes annually. A failed gate may justify redesign, additional research or retirement rather than inevitable approval.
 
+
+### Commission implementation, clinical value and sustainability separately
+
+A deployment programme is successful only in relation to its actual purpose. Implementation-science research distinguishes the introduction and delivery of a service from its service-level and patient outcomes.[^hc-e670] Clinical AI implementation frameworks also emphasize staged evaluation and the organization surrounding the technology.[^hc-e041][^hc-e042] These frameworks are methodological guidance, not evidence that an intervention improves care. A popular service may have no clinical benefit, and a beneficial service may fail to reach patients because resources or access are insufficient.
+
+Commission a named local service package, not merely a model. Establish independently measured unmet need, the current and strongest feasible conventional comparator, the incremental AI capability, clinical authority, an eligible denominator and independently ascertainable outcomes. Measure adoption, feasibility and fidelity alongside access, actual care, clinical harms, staff burden, costs, and protected ordinary work. An increase in uptake cannot replace clinical evidence; a favorable clinical estimate cannot create receiving-service capacity. Assess independently justified safety and access conditions without averaging away material contradictions.
+
+The [commissioning dossier](../../implementation/portfolio/commissioning-dossier/README.md) provides seven proposed stages from problem selection through sustained operation, a measurement plan, three worked fictional specialty cases and a reusable decision record. Prepare inexpensive reversible work in parallel, reuse relevant evidence with an explicit transfer rationale, and accelerate appropriate comparative evaluation without removing safeguards or shortening clinically necessary observation. Fund the ongoing service and a feasible alternative, not only initial adoption. The proposed stages do not authorize deployment.
+
 ## Build portable clinical context, not dependence on a particular model
 
 Healthcare organizations should be able to benefit from increasingly capable intelligence without rebuilding every information interface whenever a model changes. Existing HL7 FHIR and International Patient Summary specifications, Europe's phased health-data exchange arrangements and US TEFCA provide relevant institutional and technical foundations. The European Commission describes priority primary-use exchange categories phased in March 2029 and March 2031; these dates are legal context to verify, not automatic clinical AI permissions. [^hc-e377][^hc-e384][^hc-e047][^hc-e386]
@@ -1478,3 +1487,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e669]: National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NICE guideline NG56. Published 21 September 2016. https://www.nice.org.uk/guidance/ng56/chapter/recommendations [Source record E669](../../evidence/SOURCES.md#e669).
 
 [^hc-e096]: Wu S, Chen L, Fu Y et al. The accuracy-safety trade-off of large reasoning models in clinical diagnostics. Nature Communications. 2026;17:12052. https://doi.org/10.1038/s41467-026-78520-x. PubMed abstract and figure descriptions directly checked 2026-12-06; controlled retrospective research. [Canonical E096](../../evidence/SOURCES.md#e096).
+
+[^hc-e670]: Proctor E et al. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. Adm Policy Ment Health. 2011;38(2):65–76. https://doi.org/10.1007/s10488-010-0319-7. [Canonical E670](../../evidence/SOURCES.md#e670). Publisher HTML taxonomy and measurement sections checked 2026-12-06; conceptual methodology only.
+
+[^hc-e041]: Implementation frameworks for end-to-end clinical AI: derivation of the SALIENT framework. J Am Med Inform Assoc. 2023;30(9):1503–1515. https://doi.org/10.1093/jamia/ocad088. [Canonical E041](../../evidence/SOURCES.md#e041). Publisher HTML and indexed task/stage descriptions rechecked 2026-12-06; framework development.
+
+[^hc-e042]: Powis M et al. Framework for artificial intelligence implementation research in healthcare: synthesizing current evidence on barriers and facilitators. npj Digit Med. 2026;9:543. https://doi.org/10.1038/s41746-026-02705-3. [Canonical E042](../../evidence/SOURCES.md#e042). Publisher abstract rechecked 2026-12-06; theoretical synthesis.
