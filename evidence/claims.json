@@ -5110,6 +5110,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not causal evidence, legal advice, universal deployment authority or independent appraisal."
+    },
+    {
+      "id": "C318",
+      "type": "observation",
+      "text": "In AI-INFOCARE, 300 adults randomized in outpatient neurosurgery had higher patient-rated interaction quality with quality-checked AI-generated previsit summaries (mean 4.42 vs 4.25; difference 0.17, 95% CI 0.05–0.29).",
+      "sources": [
+        "E021"
+      ],
+      "locator": "Primary abstract: Methods and Results; direct PubMed HTML",
+      "setting": "Single-center outpatient neurosurgery",
+      "comparator": "Standard care without summary",
+      "outcome": "Patient-reported interaction quality (FAPI), primary outcome",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No clinical outcome inference; score units not percentage points; review full analysis, missingness and outcome measurement."
+    },
+    {
+      "id": "C319",
+      "type": "observation",
+      "text": "AI-INFOCARE reported median consultation times 25 versus 33 minutes, geometric mean ratio 0.79 (95% CI 0.70–0.88); physician-rated autonomy support was slightly lower (−0.12, cluster-robust 95% CI −0.21 to −0.04).",
+      "sources": [
+        "E021"
+      ],
+      "locator": "Primary abstract: Methods and Results; direct PubMed HTML",
+      "setting": "Single-center outpatient neurosurgery",
+      "comparator": "Standard care without summary",
+      "outcome": "Consultation duration and physician-rated autonomy support, secondary outcomes",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Secondary intervals unadjusted for multiplicity; consultation time excludes summary preparation and checking; not a net workload, clinical outcome or generalized effect."
+    },
+    {
+      "id": "C320",
+      "type": "observation",
+      "text": "A December 2026 primary-care interrupted time-series reported a note-writing time IRR of 0.93 (95% credible interval 0.89–0.98) at initial scribe access and 0.84 (0.82–0.87) at day 150, relative to the modeled pre-period.",
+      "sources": [
+        "E671"
+      ],
+      "locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "setting": "220 clinicians, 36 clinics, 314,845 encounters",
+      "comparator": "Modeled pre-access time series",
+      "outcome": "Modeled note writing time",
+      "design": "Quasi-experimental interrupted time-series",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Initial access differs from confirmed encounter use; modeled credible intervals, secular changes and selection; no patient outcome or causal guarantee."
+    },
+    {
+      "id": "C321",
+      "type": "observation",
+      "text": "The same interrupted time-series reported day-150 work relative value unit ratio 1.02 (95% credible interval 1.01–1.04), after no change at initial access; note closure improvement at day zero was not sustained at day 150.",
+      "sources": [
+        "E671"
+      ],
+      "locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "setting": "220 primary-care clinicians",
+      "comparator": "Modeled pre-access time series",
+      "outcome": "Billed work relative value units and note closure",
+      "design": "Quasi-experimental interrupted time-series",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "wRVU is not visit count, cash savings, net margin, health outcome or proof of upcoding; do not infer productivity transfer ratio by dividing unlike endpoints."
+    },
+    {
+      "id": "C322",
+      "type": "observation",
+      "text": "In a 20-ED within-physician observational study of 275 attendings, AI-scribed notes were associated with 2.4 fewer adjusted active note minutes, later note start and longer notes.",
+      "sources": [
+        "E672"
+      ],
+      "locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "setting": "Academic and community EDs; selected attending-only encounters",
+      "comparator": "Same adopter's unassisted notes",
+      "outcome": "Active note time, note timing and length",
+      "design": "Observational fixed-effects comparison",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Nonrandom encounter selection; consent-statement exposure proxy, teaching exclusions and rollout champion conflict. No overall ED length-of-stay or staffing estimate."
+    },
+    {
+      "id": "C323",
+      "type": "observation",
+      "text": "The same multisite ED study reported an adjusted 72-hour return difference of −0.8 percentage points (95% CI −1.5 to −0.1) for AI-scribed versus unassisted notes.",
+      "sources": [
+        "E672"
+      ],
+      "locator": "Primary abstract: Methods and Results; indexed primary PubMed text",
+      "setting": "Selected attending ED encounters",
+      "comparator": "Same adopter's unassisted notes",
+      "outcome": "72-hour ED return",
+      "design": "Observational fixed-effects comparison",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not proof of safety, prevented returns, equivalence or causal benefit; short-window return is not all harm; unmeasured confounding possible."
     }
   ]
 }
