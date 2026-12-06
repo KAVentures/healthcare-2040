@@ -1171,6 +1171,24 @@
       ],
       "qualification": "Separate symptom scales, active comparator scope, engagement, help-seeking intention, missing outcomes and rare adverse events. No general equivalence to therapists or crisis care; no substitution solely on engagement.",
       "review_status": "pending"
+    },
+    {
+      "id": "T54",
+      "title": "Home dialysis: comparative outcomes, remote monitoring and protected choice",
+      "chapters": {
+        "policymakers": "Home dialysis: compare outcomes and fund receiving capacity",
+        "healthcare-professionals": "Home dialysis: separate monitoring from incremental AI assistance",
+        "public": "Home dialysis should support choice and reliable care"
+      },
+      "claims": [
+        "C433",
+        "C434",
+        "C435",
+        "C436",
+        "C437"
+      ],
+      "qualification": "Preserve both primary composites, secondary death component, study overlap, design-stratified review estimates and endpoint-specific uncertainty. No isolated AI effect, autonomous treatment authority, equivalence, or universal modality recommendation.",
+      "review_status": "pending"
     }
   ]
 }

@@ -6,7 +6,11 @@
 
 ## Why this extension matters
 
-The existing [kidney care and decision support guide](KIDNEY_CARE_AND_DECISION_SUPPORT.md) distinguishes inpatient injury, community CKD and transplant care. Its evidence illustrates why notification and recommendation implementation must be separated from health outcomes.[^hc-e707][^hc-e708] Home dialysis requires an additional architecture: care delivered partly by the patient in their own environment, sustained over months or years, with physical supplies, equipment, training, clinical assessment and an accountable receiving service. The new [targeted source discovery and appraisal queue](../../research/evidence-reviews/2026-home-dialysis-discovery.md) identifies promising but conflicting comparative evidence; its candidate findings must not be used as approved effectiveness claims.
+The existing [kidney care and decision support guide](KIDNEY_CARE_AND_DECISION_SUPPORT.md) distinguishes inpatient injury, community CKD and transplant care. Its evidence illustrates why notification and recommendation implementation must be separated from health outcomes.[^hc-e707][^hc-e708] Home dialysis requires an additional architecture: care delivered partly by the patient in their own environment, sustained over months or years, with physical supplies, equipment, training, clinical assessment and an accountable receiving service. The new [targeted source discovery and appraisal queue](../../research/evidence-reviews/2026-home-dialysis-discovery.md) identifies promising but conflicting comparative evidence; two source-checked, narrowly scoped abstract observations are now registered, with independent appraisal pending; the remaining candidates are not approved effectiveness claims.
+
+## Source-checked evidence boundaries
+
+The cluster trial's first primary composite did not differ between groups, whereas the second composite occurred earlier with conventional APD. Its secondary death component favored monitoring (55 conventional versus 33 monitored; abstract sHR 1.69, 95% CI 1.39–2.05).[^hc-e749] This is neither an isolated AI effect nor independently appraised evidence. The 2026 synthesis separated randomized and nonrandomized studies: hospitalization IRR 0.73 (95% CI 0.58–0.92) in four nonrandomized studies, very uncertain randomized evidence and author-assessed low overall certainty; randomized technique-failure OR 1.07 (0.37–3.08).[^hc-e750] The review includes the preceding trial. Preserve endpoint differences and uncertainty, rather than counting both publications as independent confirmations. See the linked appraisal queue for exact source limitations and claim IDs C433–C437.
 
 ## Service boundary and accountability
 
@@ -107,7 +111,11 @@ Each case is a proposed test, not a successfully executed test or a clinical esc
 
 ## References
 
-The following sources are already registered and establish the broader kidney decision-support comparison; they are not trials of remote home dialysis.
+E707–E708 establish the broader kidney decision-support comparison; E749–E750 are source-checked remote-monitoring evidence. None is a trial of the incremental AI arm proposed here.
 
 [^hc-e707]: Wilson FP, Martin M, Yamamoto Y, et al. Electronic health record alerts for acute kidney injury: multicenter, randomized clinical trial. BMJ. 2021;372:m4786. https://doi.org/10.1136/bmj.m4786. [Canonical E707](../../evidence/SOURCES.md#e707).
 [^hc-e708]: Aklilu AM, Menez S, Baker ML, et al. Early, Individualized Recommendations for Hospitalized Patients With Acute Kidney Injury: A Randomized Clinical Trial. JAMA. 2024;332(24):2081–2090. https://doi.org/10.1001/jama.2024.22718. [Canonical E708](../../evidence/SOURCES.md#e708).
+
+[^hc-e749]: Paniagua R, Ramos A, Ávila M, et al.; Mexican Nephrology Collaborative Study Group. Remote monitoring of automated peritoneal dialysis reduces mortality, adverse events and hospitalizations: a cluster-randomized controlled trial. Nephrol Dial Transplant. 2025;40(3):588–597. https://doi.org/10.1093/ndt/gfae188 ; https://pubmed.ncbi.nlm.nih.gov/39165115/ [Canonical E749](../../evidence/SOURCES.md#e749). Direct primary abstract and figure descriptions checked; independent full-text appraisal pending.
+
+[^hc-e750]: Radimaher F, Ghafourifard M, Maghalian M. Digital health interventions for hospitalization, serum albumin, and peritonitis in patients undergoing peritoneal dialysis: a systematic review and meta-analysis. Ren Fail. 2026;48(1):2763887. Epub November 24, 2026. https://doi.org/10.1080/0886022X.2026.2763887 ; https://pubmed.ncbi.nlm.nih.gov/43074690/ [Canonical E750](../../evidence/SOURCES.md#e750). Direct primary abstract and figure descriptions checked; independent full-review appraisal pending.
