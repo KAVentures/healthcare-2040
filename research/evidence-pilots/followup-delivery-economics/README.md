@@ -18,3 +18,5 @@ The protocol and measurement companion contain inline citations and bibliographi
 - [Adjudication assurance](../../simulations/adjudication-error-assurance/README.md): fallible and incomplete reference ratings, sensitivity to independently justified error constraints, and review-quality protocol. No actual reviewer-error estimate or clinical outcome claim.
 
 - [Random audit assurance](../../simulations/audit-uncertain-observations/README.md): probability sampling, incomplete reference reviews, explicit error-cap sensitivity, and shared constraints across strata. Requires actual design and independently justified assumptions.
+
+- [Versioned monitoring assurance](../../simulations/versioned-monitoring-assurance/README.md): simultaneous registered-look uncertainty and separate outcome evidence across materially changed versions; see the [operational playbook](../../../implementation/portfolio/VERSIONED_MONITORING_PLAYBOOK.md).
