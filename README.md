@@ -78,6 +78,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Pediatric safety, development and meaningful clinical outcomes](research/evidence-reviews/2026-pediatric-safety-and-development.md)
 
+[Home dialysis service assurance](implementation/workforce/HOME_DIALYSIS_SERVICE_ASSURANCE.md) · [Candidate evidence and appraisal queue](research/evidence-reviews/2026-home-dialysis-discovery.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)

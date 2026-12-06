@@ -867,6 +867,8 @@ In Tanzania and Rwanda, studies found that offering faster AI-assisted eye scree
 
 Some studies suggest that AI-based mental health support can help people with certain symptoms. Other studies find that people use a programme more often without a clear additional improvement in depression, and many studies exclude people with more serious or urgent needs.[^hc-e746][^hc-e747][^hc-e748] The [mental health proposal](../../implementation/workforce/MENTAL_HEALTH_ACTIVE_COMPARATORS.md) calls for voluntary choice, honest explanations of what a tool can do, access to qualified professionals and continued ordinary care if someone stops using the technology. Feeling connected to a tool should not be used to discourage seeking help.
 
+If care happens at home, a connected device should not leave you to interpret unexplained signals by yourself. The service should explain who reviews information, what happens if the technology fails, how you can speak to a person and what alternatives are available. The [home dialysis proposal](../../implementation/workforce/HOME_DIALYSIS_SERVICE_ASSURANCE.md) describes how to test whether these arrangements actually improve care, without assuming that more monitoring is always better.
+
 ## References
 
 These footnotes reproduce the project's registered source records for the cited passages. They retain the existing claim identifiers and link to the canonical evidence register for appraisal status, limitations and source history. This editorial migration does not constitute a fresh primary-source check or independent review; passages lacking explicit source mappings still require review.
