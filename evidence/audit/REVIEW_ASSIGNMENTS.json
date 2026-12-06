@@ -5290,6 +5290,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check eligibility, intervention content, noninferiority margin and analysis populations, missingness, functional outcomes, harms, adherence, transferability and cost."
+    },
+    {
+      "claim": "C363",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E699"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C364",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E699"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C365",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E700"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C366",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E701"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C367",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E701"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C368",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E702"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C369",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E702"
+      ],
+      "theme_ids": [
+        "T42"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
     }
   ]
 }

@@ -5830,6 +5830,118 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not all functional measures improved; limited adherence and six-week follow-up. One author disclosed stock options; final version and supplementary appraisal pending."
+    },
+    {
+      "id": "C363",
+      "type": "observation",
+      "text": "The EPOCH cluster randomized trial included 21 hospitals in seven countries, 144,539 patient discharges and 559,443 patient-days during the intervention period. All-cause hospital mortality was 1.93 versus 1.56 per 1,000 discharges; adjusted OR 1.01 (95% CI 0.61–1.69), adjusted rate difference 0.01 per 1,000 (−0.80 to 0.81).",
+      "sources": [
+        "E699"
+      ],
+      "locator": "PMC Abstract Results; Methods and Table 3",
+      "setting": "Pediatric inpatient units at hospitals with continuous physician staffing and pediatric ICUs",
+      "comparator": "BedsidePEWS versus usual care without severity-of-illness score",
+      "outcome": "All-cause hospital mortality",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No primary benefit demonstrated, not equivalence or AI evidence; patient discharges differ from patient-days; mortality lower than anticipated. Independent appraisal pending."
+    },
+    {
+      "id": "C364",
+      "type": "observation",
+      "text": "The same EPOCH trial reported significant clinical deterioration events at 0.50 versus 0.84 per 1,000 patient-days (adjusted RR 0.77, 95% CI 0.61–0.97; adjusted rate difference −0.34 per 1,000, −0.73 to 0.05).",
+      "sources": [
+        "E699"
+      ],
+      "locator": "PMC Results; Table 3; Discussion",
+      "setting": "Same EPOCH trial",
+      "comparator": "BedsidePEWS versus usual care",
+      "outcome": "Composite reflecting late ICU admission",
+      "design": "Secondary endpoint of cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different model-based relative and absolute intervals; not mortality benefit; authors report no significant change in several other ICU outcomes. Same cohort. Independent appraisal pending."
+    },
+    {
+      "id": "C365",
+      "type": "observation",
+      "text": "In a 2021 multicenter randomized simulation study, 150 paramedics in 14 Swiss EMS centers completed 600 simulated pediatric drug preparations; the authors reported fewer medication errors with the preparation-support app than with conventional methods.",
+      "sources": [
+        "E700"
+      ],
+      "locator": "Indexed primary JAMA article Abstract and Discussion; PubMed bibliographic record; ScienceOpen abstract reproduction",
+      "setting": "Swiss paramedics, standardized simulated pediatric resuscitation",
+      "comparator": "Preparation-support mobile app versus conventional preparation",
+      "outcome": "Simulation medication errors",
+      "design": "Multicenter simulation-based randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Manikin simulation, no real patient exposure; preparation-level outcome with repeated measures. Not clinical harm, survival, AI effect or medication guidance. Independent appraisal pending."
+    },
+    {
+      "id": "C366",
+      "type": "observation",
+      "text": "In a 2026 retrospective four-hospital study of 122,869 medication orders for 63,081 children, the confirmed error rate was 3.6% for the screened orders; adjusted association of computerized order entry versus free-text prescribing was OR 0.98 (95% CI 0.88–1.09).",
+      "sources": [
+        "E701"
+      ],
+      "locator": "Duke institutional primary abstract Methods and Results; publisher-indexed abstract",
+      "setting": "Four Israeli general hospitals, ten commonly administered systemic medications, 2022–2023",
+      "comparator": "Structured computerized versus free-text electronic prescribing",
+      "outcome": "Screen-flagged and expert-confirmed dosing error",
+      "design": "Retrospective multicenter cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selected medications, threshold-triggered verification and residual confounding; not comprehensive error incidence, equivalence or causal effect. Independent appraisal pending."
+    },
+    {
+      "id": "C367",
+      "type": "observation",
+      "text": "The same study reported an adjusted OR 1.33 (95% CI 1.18–1.51) for dosing errors in the enteral-only analysis of computerized order entry versus free-text electronic prescribing.",
+      "sources": [
+        "E701"
+      ],
+      "locator": "Duke institutional primary abstract Results",
+      "setting": "Same four-hospital cohort, enteral-only analysis",
+      "comparator": "Structured computerized versus free-text electronic prescribing",
+      "outcome": "Confirmed dosing errors in specified route",
+      "design": "Retrospective subgroup analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Odds ratio is not risk ratio; observational association, no causal or all-route generalization; not independent replication. Independent appraisal pending."
+    },
+    {
+      "id": "C368",
+      "type": "observation",
+      "text": "NICUSeq randomized 354 acutely ill infants with suspected genetic disease to WGS result return at day 15 or day 60. At day 60, management changes were recorded in 34/161 (21.1%) versus 17/165 (10.3%), OR 2.3 (95% CI 1.22–4.32).",
+      "sources": [
+        "E702"
+      ],
+      "locator": "PMC Abstract and Table 2, footnote on denominators",
+      "setting": "Five US centers, ICU infants aged 0–120 days",
+      "comparator": "Earlier versus delayed WGS result return; usual care continued",
+      "outcome": "Change of management by day 60",
+      "design": "Time-delayed randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Outcome denominators account for death, transfers and losses; management change is not necessarily benefit. Industry sponsorship; no isolated AI effect. Independent appraisal pending."
+    },
+    {
+      "id": "C369",
+      "type": "observation",
+      "text": "The same NICUSeq trial reported molecular diagnoses by day 60 in 55/176 versus 27/178 infants (reported 31.0% versus 15.0%, P<.001); no differences in length of stay or survival were observed.",
+      "sources": [
+        "E702"
+      ],
+      "locator": "PMC Abstract, Results and Table 2",
+      "setting": "Same NICUSeq trial",
+      "comparator": "Earlier versus delayed WGS return",
+      "outcome": "Diagnostic efficacy, length of stay and survival",
+      "design": "Secondary outcomes of time-delayed randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Diagnosis denominators are all randomized, unlike management changes. Reported percentages preserved as published; not proof of survival equivalence or AI efficacy. Independent appraisal pending."
     }
   ]
 }

@@ -44,3 +44,7 @@ Calendar horizons are not forecasts. Advance sooner when evidence supports it; r
 An efficient digital pathway can exclude families without language, connectivity or accessible support.
 
 This is a proposed mechanism, not an observed effect in this specialty. Compare complementary investments and preserve unfavorable findings.
+
+## Pediatric clinical outcome and medication integrity evidence
+
+The [child-specific safety companion](../../research/evidence-reviews/2026-pediatric-safety-and-development.md) adds EPOCH, a simulated preparation-aid trial, real-world order-entry evidence and randomized timing of genomic results (E699, E700, E701, E702; C363–C369). It separates process and clinical outcomes, age-specific context, caregiver authority, clinical execution and patient outcomes. No new clinical permissions follow.
