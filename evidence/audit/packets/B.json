@@ -4534,6 +4534,196 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C438",
+      "priority": "first-pass",
+      "proposition": "The Swedish CDS-AF cluster trial assigned 43 primary care clinics; at 12 months historical guideline adherence was 73.0% versus 71.2%, with adjusted treatment-effect estimate 0.016 (95% CI 0.003–0.028), based on final groups of 8,292 versus 6,508 patients with AF.",
+      "design": "Cluster randomized trial",
+      "setting": "43 clinics in Östergötland, Sweden",
+      "comparator": "EHR guideline alert versus usual care",
+      "outcome": "12-month adherence to historical anticoagulant guidance",
+      "existing_locator": "Primary PubMed abstract and PMC HTML Results",
+      "existing_limitations": "Process not health outcome; population changed from baseline; high baseline adherence and local historical guidelines; no AI-specific effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E751",
+          "locator": "https://doi.org/10.1371/journal.pmed.1002528",
+          "preferred_source_id": "E751"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C439",
+      "priority": "first-pass",
+      "proposition": "CDS-AF reported secondary stroke/TIA/systemic thromboembolism incidence of 49 versus 47 per 1,000 patients with AF (P=.64), and significant bleeding of 12 versus 16 per 1,000 (P=.04).",
+      "design": "Cluster randomized trial",
+      "setting": "Same Swedish clinic trial",
+      "comparator": "EHR guideline alert versus usual care",
+      "outcome": "Secondary clinical-event rates",
+      "existing_locator": "Primary PubMed abstract and PMC HTML Results",
+      "existing_limitations": "Not equivalence or independently powered benefit–harm result; verify cluster correction, definitions and multiplicity. Same cohort as C438.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E751",
+          "locator": "https://doi.org/10.1371/journal.pmed.1002528",
+          "preferred_source_id": "E751"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C440",
+      "priority": "first-pass",
+      "proposition": "A 2024 review included nine RCTs with 25,573 participants. Its abstract and Results report oral anticoagulant prescribing RR 1.06 (95% CI 0.98–1.14; I² 87%); GRADE Table 3 instead reports RR 1.04 (0.96–1.12) for eight trials, rated very low certainty by review authors.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Randomized clinical decision support literature through August 2023",
+      "comparator": "Decision support versus routine care",
+      "outcome": "Anticoagulant prescription",
+      "existing_locator": "Primary review PMC HTML Results and Table 3",
+      "existing_limitations": "Unresolved within-publication numerical discrepancy, both intervals cross one; includes E751. No corrected pooled estimate chosen; cluster handling and study overlap require review. Author certainty not independent project rating.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E752",
+          "locator": "https://doi.org/10.1186/s12959-024-00614-7",
+          "preferred_source_id": "E752"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C441",
+      "priority": "first-pass",
+      "proposition": "The same review reported a secondary stroke/TIA/systemic embolic-event RR 0.11 (95% CI 0.01–0.83), but Table 3 rated that outcome very low certainty and tabulated eight events in usual care and zero in CDS across three trials.",
+      "design": "Systematic review and meta-analysis",
+      "setting": "Selected trial populations from the 2024 review",
+      "comparator": "Decision support versus routine care",
+      "outcome": "Secondary clinical events",
+      "existing_locator": "Primary review PMC HTML Results and Table 3",
+      "existing_limitations": "Sparse events and potential incompatibility of extracted event counts with the underlying Swedish trial require primary-data reconciliation. Do not promote clinical efficacy; no isolated modern AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E752",
+          "locator": "https://doi.org/10.1186/s12959-024-00614-7",
+          "preferred_source_id": "E752"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C442",
+      "priority": "first-pass",
+      "proposition": "BRAIN-AF randomized 1,235 adults aged 30–60 with documented AF and low baseline thromboembolic risk; at median 3.7 years the cognitive-decline/stroke/TIA composite occurred in 130/610 versus 126/623 evaluable participants, HR 1.10 (95% CI 0.86–1.40; P=.46), and the trial was stopped for futility.",
+      "design": "Double-blind randomized trial",
+      "setting": "53 Canadian sites; selected AF population without an established thromboprophylaxis indication",
+      "comparator": "Rivaroxaban versus placebo",
+      "outcome": "Primary composite dominated by cognitive decline",
+      "existing_locator": "Corrected publisher HTML Results; E754 PMC correction",
+      "existing_limitations": "Drug trial, not CDS or AI; 256/410 planned events accrued; population restrictions and interval-censored analysis matter; not equivalence, not applicable to all AF. Correction E754 concerns authorship only.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E753",
+          "locator": "https://doi.org/10.1038/s41591-025-04101-y",
+          "preferred_source_id": "E753"
+        },
+        {
+          "id": "E754",
+          "locator": "https://doi.org/10.1038/s41591-026-04245-5",
+          "preferred_source_id": "E754"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C443",
+      "priority": "first-pass",
+      "proposition": "In BRAIN-AF, 234 of the 256 primary composite events were cognitive decline; in the separate safety population major bleeding was reported in two versus five participants (annualized 0.09% versus 0.21%, P=.27).",
+      "design": "Double-blind randomized trial",
+      "setting": "Same selected Canadian AF trial",
+      "comparator": "Rivaroxaban versus placebo",
+      "outcome": "Composite composition and safety",
+      "existing_locator": "Corrected publisher HTML Results; E754 PMC correction",
+      "existing_limitations": "Rare bleeding events do not establish safety equivalence or a protective bleeding effect. Efficacy and safety populations differ. Not a treatment recommendation or AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E753",
+          "locator": "https://doi.org/10.1038/s41591-025-04101-y",
+          "preferred_source_id": "E753"
+        },
+        {
+          "id": "E754",
+          "locator": "https://doi.org/10.1038/s41591-026-04245-5",
+          "preferred_source_id": "E754"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C444",
+      "priority": "first-pass",
+      "proposition": "During BRAIN-AF follow-up, 75/611 versus 78/624 randomized participants developed a clinical indication for anticoagulation, illustrating that baseline eligibility was not permanent in this trial.",
+      "design": "Double-blind randomized trial",
+      "setting": "Same selected Canadian AF trial",
+      "comparator": "Rivaroxaban versus placebo",
+      "outcome": "New clinical indication during follow-up",
+      "existing_locator": "Corrected publisher HTML Results; E754 PMC correction",
+      "existing_limitations": "Descriptive postrandomization outcome, not proof of any AI reassessment intervention; use updated local clinical criteria, not historical trial criteria.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E753",
+          "locator": "https://doi.org/10.1038/s41591-025-04101-y",
+          "preferred_source_id": "E753"
+        },
+        {
+          "id": "E754",
+          "locator": "https://doi.org/10.1038/s41591-026-04245-5",
+          "preferred_source_id": "E754"
+        }
+      ],
+      "themes": [
+        "T55"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

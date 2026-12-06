@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 53 registered themes to actual headings in all three manuscripts at commit [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 55 registered themes to actual headings in all three manuscripts at the revision containing this updated map. The previous checkpoint is commit [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3); the current map is reproducible from this revision. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -63,16 +63,18 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T51: Stroke networks, time-sensitive coordination and functional outcomes | 5 | [Build stroke networks around time-sensitive care and functional outcomes](../policymakers/BOOK.md#build-stroke-networks-around-time-sensitive-care-and-functional-outcomes) | [Separate stroke detection, coordination and meaningful outcomes](../healthcare-professionals/BOOK.md#separate-stroke-detection-coordination-and-meaningful-outcomes) | [Faster stroke care must also improve people's lives](../public/BOOK.md#faster-stroke-care-must-also-improve-peoples-lives) |
 | T52: Eye screening, conditional referral, equitable attendance and visual outcomes | 4 | [Fund eye screening through confirmed care, not just detection](../policymakers/BOOK.md#fund-eye-screening-through-confirmed-care-not-just-detection) | [Separate eye image assessment, referral and actual treatment](../healthcare-professionals/BOOK.md#separate-eye-image-assessment-referral-and-actual-treatment) | [An eye screening result is only the beginning of care](../public/BOOK.md#an-eye-screening-result-is-only-the-beginning-of-care) |
 | T53: Digital mental health, active comparators, help-seeking and protected choice | 5 | [Commission digital mental health by outcomes, not engagement](../policymakers/BOOK.md#commission-digital-mental-health-by-outcomes-not-engagement) | [Evaluate AI mental health support against real active alternatives](../healthcare-professionals/BOOK.md#evaluate-ai-mental-health-support-against-real-active-alternatives) | [Mental health support should increase choice, not create dependence](../public/BOOK.md#mental-health-support-should-increase-choice-not-create-dependence) |
+| T54: Home dialysis: comparative outcomes, remote monitoring and protected choice | 5 | [Home dialysis: compare outcomes and fund receiving capacity](../policymakers/BOOK.md#home-dialysis-compare-outcomes-and-fund-receiving-capacity) | [Home dialysis: separate monitoring from incremental AI assistance](../healthcare-professionals/BOOK.md#home-dialysis-separate-monitoring-from-incremental-ai-assistance) | [Home dialysis should support choice and reliable care](../public/BOOK.md#home-dialysis-should-support-choice-and-reliable-care) |
+| T55: Atrial fibrillation, accountable treatment selection and changing eligibility | 7 | [Fund appropriate cardiovascular prevention, not prescription volume](../policymakers/BOOK.md#fund-appropriate-cardiovascular-prevention-not-prescription-volume) | [Separate rhythm detection, treatment eligibility and clinical outcomes](../healthcare-professionals/BOOK.md#separate-rhythm-detection-treatment-eligibility-and-clinical-outcomes) | [Better heart monitoring should lead to informed choices](../public/BOOK.md#better-heart-monitoring-should-lead-to-informed-choices) |
 
 ## Structural validation
 
-At the pinned revision all 159 theme-to-edition entries resolved to 181 exact heading references, including expanded numeric ranges. All 432 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 165 theme-to-edition entries resolved to 187 heading references, including expanded numeric ranges. All 444 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 38767 | 358 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 28411 | 228 | 0 | 0 | 0 | 0 | 0 |
-| public | 25790 | 195 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 39525 | 364 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 29155 | 234 | 0 | 0 | 0 | 0 | 0 |
+| public | 26530 | 201 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

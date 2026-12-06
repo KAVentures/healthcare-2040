@@ -56,6 +56,8 @@ Days 1–30: map actual ECG workflows, response and confirmation capacities, app
 
 Twenty proposed exercises, not performed tests: incorrect patient identity; poor signal; unsupported device; stale ECG; incomplete context; uncertain risk; false-negative warning; erroneous positive warning; unacknowledged result; simultaneous warnings; reviewer overload; conflicting interpretation; unnecessary repeated test; confirmatory service unavailable; prior diagnosis already known; duplicate referral; patient cannot access communication; receiving care fails; model change; technical outage with inadequate fallback. For each, require independently observed behavior, accountable owner, scope, response time, actual resolution and unresolved risks. No simulated exercise or published benchmark constitutes deployment authorization.
 
+For treatment eligibility after rhythm detection, see [atrial fibrillation treatment selection and reassessment](AF_TREATMENT_SELECTION.md), with a comparative evidence review, active comparator and protected non-treatment pathway.
+
 ## References
 
 [^hc-e716]: Yao X, Rushlow DR, Inselman JW, et al. Artificial intelligence–enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial. Nat Med. 2021;27:815–819. https://doi.org/10.1038/s41591-021-01335-4 ; https://pubmed.ncbi.nlm.nih.gov/33958795/. [Canonical E716](../../evidence/SOURCES.md#e716). Indexed primary PubMed abstract and publisher metadata checked 2026-12-06. Direct PubMed/publisher opens blocked. Pragmatic cluster trial; diagnosis of low EF, not patient-outcome evidence. Included in the 2026 review below; do not count twice.

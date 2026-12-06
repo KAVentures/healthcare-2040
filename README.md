@@ -80,6 +80,8 @@ Start with the three integrated working manuscripts, then use the detailed resea
 
 [Home dialysis service assurance](implementation/workforce/HOME_DIALYSIS_SERVICE_ASSURANCE.md) · [Candidate evidence and appraisal queue](research/evidence-reviews/2026-home-dialysis-discovery.md)
 
+[Atrial fibrillation treatment selection and reassessment](implementation/workforce/AF_TREATMENT_SELECTION.md) · [Decision-support evidence and source-integrity review](research/evidence-reviews/2026-af-treatment-selection.md)
+
 ### Research and implementation library
 
 - [Vision and principles](VISION.md)
