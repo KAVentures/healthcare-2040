@@ -6519,6 +6519,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not incidence, current product status or a worldwide legal rule; no specific dosing recommendation."
+    },
+    {
+      "id": "C406",
+      "type": "observation",
+      "text": "HYPE's preliminary randomized comparison included 68 patients and reported median time-weighted hypotension of 0.10 versus 0.44 mmHg with AI early warning plus response versus standard care.",
+      "sources": [
+        "E727"
+      ],
+      "locator": "Indexed primary abstract and Key Points",
+      "setting": "Single Dutch tertiary center, elective noncardiac surgery",
+      "comparator": "ML-derived warning plus protocol versus standard care",
+      "outcome": "Intraoperative physiological burden",
+      "design": "Preliminary randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Unblinded, small study; not evidence of lower postoperative morbidity or autonomous treatment."
+    },
+    {
+      "id": "C407",
+      "type": "observation",
+      "text": "In a 28-hospital trial with 917 patients analyzed, postoperative moderate-to-severe AKI occurred in 28/459 (6.1%) versus 32/458 (7.0%); RR 0.89 (95% CI 0.54–1.49).",
+      "sources": [
+        "E728"
+      ],
+      "locator": "Indexed primary abstract Results",
+      "setting": "Moderate- to high-risk elective abdominal surgery",
+      "comparator": "HPI-guided management versus real-world standard care",
+      "outcome": "AKI within seven days",
+      "design": "Multicentre randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Null superiority does not prove equivalence; wide interval and variable comparator."
+    },
+    {
+      "id": "C408",
+      "type": "observation",
+      "text": "The same trial reported overall complications 146/459 versus 136/458 (RR 1.08, 95% CI 0.85–1.37), and 30-day mortality 5/459 versus 4/458 (RR 1.35, 0.36–5.10).",
+      "sources": [
+        "E728"
+      ],
+      "locator": "Indexed primary abstract Results",
+      "setting": "Same randomized cohort",
+      "comparator": "Same comparison",
+      "outcome": "Overall complications and mortality",
+      "design": "Secondary randomized trial outcomes",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Rare events and wide intervals; no definitive safety or harm conclusion."
+    },
+    {
+      "id": "C409",
+      "type": "observation",
+      "text": "In a 100-person December 2026 issue trial, median time-weighted hypotension was 0.07 versus 0.16 mmHg for prediction versus proactive higher pressure strategy (P=0.119), both using the same hemodynamic protocol.",
+      "sources": [
+        "E729"
+      ],
+      "locator": "Direct PubMed abstract",
+      "setting": "Two centres, major noncardiac surgery with invasive monitoring",
+      "comparator": "HPI versus proactive conventional trigger",
+      "outcome": "Time-weighted hypotension",
+      "design": "Randomized superiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No demonstrated superiority, not equivalence; studied protocols are not clinical recommendations."
+    },
+    {
+      "id": "C410",
+      "type": "observation",
+      "text": "A separate blinded randomized trial analyzed 143 participants and found conventional pressure alarm noninferior to HPI on log-transformed area under the hypotension threshold: mean difference 0.03 (95% CI −0.24 to 0.29), prespecified lower margin −0.4.",
+      "sources": [
+        "E730"
+      ],
+      "locator": "Indexed complete primary abstract Results",
+      "setting": "Single centre, elective moderate/high-risk noncardiac surgery",
+      "comparator": "Proactive conventional alarm versus HPI",
+      "outcome": "Log-transformed physiological burden",
+      "design": "Randomized noninferiority trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not clinical-outcome noninferiority, cost-effectiveness proof or universal treatment threshold; full analysis-set justification pending."
     }
   ]
 }
