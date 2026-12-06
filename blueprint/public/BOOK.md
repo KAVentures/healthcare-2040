@@ -449,6 +449,13 @@ Different countries organize healthcare differently. A useful technology may nee
 
 Governments and healthcare organizations can learn from each other while checking whether an approach actually works locally. They should measure whether people receive appropriate care, whether access is fair and affordable, and whether existing services remain available. Future milestones are opportunities for careful evaluation, not promises that particular technologies will be ready on a fixed date.
 
+
+### Shorter queues should mean better access to actual care
+
+A service might review a referral more quickly but still lack a clinician or appointment for the next step. Technology should help people obtain appropriate care rather than move their waiting time into another part of the system. Waiting-time reports may describe people still waiting or people already treated, and can begin counting at different points.[^hc-e161] These are different measures.
+
+The project's [whole-pathway access proposal](../../implementation/portfolio/whole-pathway-access/README.md) uses fictional examples to show why a smaller list or faster average among people already treated does not necessarily mean everyone is getting care sooner. A credible evaluation should account for unfinished care, people who cannot use a digital route, uncertainty and appropriate patient choices. It should also preserve a responsible team and a way to seek clinical reassessment. The proposal does not establish a particular service's performance or define legal waiting-time rights.
+
 ## Medical information that can follow people safely
 
 Future healthcare could use compatible systems that share the necessary information with appropriate permission, even when clinics use different software or AI tools. The information should remain linked to its source and corrections. A missing or unavailable record should not be mistaken for a confirmed finding.
@@ -1086,3 +1093,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e205]: Shehzadi K, Tătaru T. Effectiveness of Telerehabilitation Versus Conventional Rehabilitation on Motor Function and Activities of Daily Living After Stroke: A Systematic Review of Randomized Controlled Trials. NeuroRehabilitation. 2026;59(3):473–484. https://doi.org/10.1177/10538135261478641 ; https://pubmed.ncbi.nlm.nih.gov/42610950/. [Canonical E205](../../evidence/SOURCES.md#e205). Direct PubMed metadata and abstract opened 2026-12-06. Four randomized trials, 226 randomized, heterogeneous content/dose, very low certainty for motor and daily-living outcomes as rated by review authors. Includes the Cramer trial; do not treat it and review as independent primary studies. Full review and independent appraisal pending.
 
 [^hc-e697]: Choi SI, Lee W, Yang HW, et al. A mobile-based multimodal monitoring system with clinician feedback for home rehabilitation after stroke: a randomized clinical trial. J Neuroeng Rehabil. Published 23 October 2026. https://doi.org/10.1186/s12984-026-02197-y. [Canonical E697](../../evidence/SOURCES.md#e697). Direct publisher accepted-article HTML abstract, metadata and conflict disclosure opened 2026-12-06. Early citable version subject to final editing. 120 randomized; 110 with available data included in primary analysis, remaining missing postintervention outcomes imputed as described. Bundled wearables, self-report and weekly clinician feedback, not AI-specific benefit; one author disclosed stock options. Full methods, supplement, final-version and independent appraisal pending.
+
+[^hc-e161]: OECD. Health at a Glance 2025: Waiting times. https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/waiting-times_3a1021fa.html. [Canonical E161](../../evidence/SOURCES.md#e161). Official chapter and indexed definition/comparability text checked 2026-12-06; descriptive context.
