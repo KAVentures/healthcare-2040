@@ -4,16 +4,16 @@ Generated from canonical registries; not a count of clinical effects. Legacy sna
 
 | Quantity | Count |
 |---|---:|
-| nodes | 1112 |
-| edges | 911 |
-| sources | 697 |
-| distinct registered primary locators | 688 |
+| nodes | 1136 |
+| edges | 937 |
+| sources | 706 |
+| distinct registered primary locators | 697 |
 | declared source alias groups | 11 |
 | declared alias source records | 11 |
-| claims | 362 |
+| claims | 375 |
 | recommendations | 12 |
-| themes | 41 |
-| sources without registered dependents | 351 |
+| themes | 43 |
+| sources without registered dependents | 352 |
 | claims without registered downstream | 0 |
 
 [Machine-readable inventory](snapshot-2026-11-30.json). Unmapped records require editorial investigation; independent appraisal remains pending.

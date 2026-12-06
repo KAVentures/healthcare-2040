@@ -965,6 +965,25 @@
       ],
       "qualification": "Distinguish null primary mortality, secondary composite, simulation, observational route-specific prescribing errors and time-delayed genomic results. No extrapolation to all ages or AI-specific outcome effect.",
       "review_status": "pending"
+    },
+    {
+      "id": "T43",
+      "title": "Oral health access, dental diagnostic AI and appropriate treatment",
+      "chapters": {
+        "policymakers": "Integrate oral healthcare into prevention and accessible services",
+        "healthcare-professionals": "Distinguish dental image findings from appropriate treatment",
+        "public": "Healthy teeth and gums are part of healthcare too"
+      },
+      "claims": [
+        "C370",
+        "C371",
+        "C372",
+        "C373",
+        "C374",
+        "C375"
+      ],
+      "qualification": "Separate global burden estimate, randomized reader performance, proposed treatment intensity, overlapping review and newer reader study. Explicitly flag inconsistent specificity interval and unvalidated review screening; no patient outcome or automatic treatment claim.",
+      "review_status": "pending"
     }
   ]
 }

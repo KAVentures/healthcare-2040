@@ -5388,6 +5388,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess age-specific eligibility, outcome denominators, design, uncertainty, source overlap, verification bias, sponsor and applicability."
+    },
+    {
+      "claim": "C370",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E703"
+      ],
+      "theme_ids": [
+        "T43"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
+    },
+    {
+      "claim": "C371",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E704"
+      ],
+      "theme_ids": [
+        "T43"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
+    },
+    {
+      "claim": "C372",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E705"
+      ],
+      "theme_ids": [
+        "T43"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
+    },
+    {
+      "claim": "C373",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E705"
+      ],
+      "theme_ids": [
+        "T43"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
+    },
+    {
+      "claim": "C374",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E706"
+      ],
+      "theme_ids": [
+        "T43"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
+    },
+    {
+      "claim": "C375",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E706"
+      ],
+      "theme_ids": [
+        "T43"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check original eligibility, reference standard, clinical unit and reader/patient clustering, treatment appropriateness, uncertainty, source access, conflicts, overlap and local applicability."
     }
   ]
 }

@@ -1175,6 +1175,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C370",
+      "priority": "first-pass",
+      "proposition": "WHO's March 2025 oral-health fact sheet reports an estimated global burden of nearly 3.7 billion people affected by oral diseases and identifies out-of-pocket cost and insufficient service availability as access barriers.",
+      "design": "Official institutional synthesis",
+      "setting": "Global descriptive burden and policy context",
+      "comparator": "None",
+      "outcome": "Estimated affected people and access barriers",
+      "existing_locator": "Direct WHO fact sheet, Key facts and Access",
+      "existing_limitations": "Approximate reported burden, not a 2026 measured count, national estimate, treatment indication or AI-effect prediction.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E703",
+          "locator": "https://www.who.int/news-room/fact-sheets/detail/oral-health",
+          "preferred_source_id": "E703"
+        }
+      ],
+      "themes": [
+        "T43"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-Generated from the canonical registers as of 6 December 2026. Editorial triage only. 369 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending. A theme link routes a claim to reviewers; it does not mean every edition quotes it.
+Generated from the current canonical registers. Editorial triage only. 375 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 74 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 79 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 154 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 64 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 44 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 45 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -230,7 +230,7 @@ Generated from the canonical registers as of 6 December 2026. Editorial triage o
 | C216 | B | first-pass | E522 | T02, T06 | — |
 | C217 | B | first-pass | E523 | T02, T06 | R011 |
 | C218 | B | first-pass | E353 | T02, T03 | R010 |
-| C219 | B | first-pass | E353 | T05, T03 | R010 |
+| C219 | B | first-pass | E353 | T03, T05 | R010 |
 | C220 | B | first-pass | E524 | T02, T03 | R008 |
 | C221 | E | first-pass | E242, E525 | T10 | R004 |
 | C222 | B | first-pass | E526 | T05, T08 | — |
@@ -381,3 +381,11 @@ Generated from the canonical registers as of 6 December 2026. Editorial triage o
 | C367 | A | first-pass | E701 | T42 | — |
 | C368 | A | first-pass | E702 | T42 | — |
 | C369 | A | first-pass | E702 | T42 | — |
+| C370 | D | first-pass | E703 | T43 | — |
+| C371 | A | first-pass | E704 | T43 | — |
+| C372 | A | first-pass | E705 | T43 | — |
+| C373 | A | first-pass | E705 | T43 | — |
+| C374 | A | first-pass | E706 | T43 | — |
+| C375 | A | first-pass | E706 | T43 | — |
+
+[Review packets](packets/README.md). Assignment is not completed review.

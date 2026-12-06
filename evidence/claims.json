@@ -5942,6 +5942,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Diagnosis denominators are all randomized, unlike management changes. Reported percentages preserved as published; not proof of survival equivalence or AI efficacy. Independent appraisal pending."
+    },
+    {
+      "id": "C370",
+      "type": "observation",
+      "text": "WHO's March 2025 oral-health fact sheet reports an estimated global burden of nearly 3.7 billion people affected by oral diseases and identifies out-of-pocket cost and insufficient service availability as access barriers.",
+      "sources": [
+        "E703"
+      ],
+      "locator": "Direct WHO fact sheet, Key facts and Access",
+      "setting": "Global descriptive burden and policy context",
+      "comparator": "None",
+      "outcome": "Estimated affected people and access barriers",
+      "design": "Official institutional synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Approximate reported burden, not a 2026 measured count, national estimate, treatment indication or AI-effect prediction."
+    },
+    {
+      "id": "C371",
+      "type": "observation",
+      "text": "A cluster-randomized crossover reader study of 22 dentists reported bitewing caries detection sensitivity 0.81 (95% CI 0.74–0.87) with AI versus 0.72 (0.64–0.79) without, mainly for enamel lesions. Both noninvasive and invasive proposed treatment decisions increased.",
+      "sources": [
+        "E704"
+      ],
+      "locator": "Indexed primary abstract, Methods and Results",
+      "setting": "22 dentists reading selected bitewing images",
+      "comparator": "AI-assisted versus unaided reading",
+      "outcome": "Detection performance and proposed treatments",
+      "design": "Randomized crossover reader study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No actual treatment or patient outcome; nonsignificant specificity difference not equivalence; potential inappropriate treatment requires separate assessment. Included in subsequent review."
+    },
+    {
+      "id": "C372",
+      "type": "observation",
+      "text": "A September 2026 systematic review included 29 reports representing 28 studies; five used external validation. Authors judged all 28 numerical estimates at high overall risk of bias and certainty very low for standalone accuracy and incremental clinician benefit.",
+      "sources": [
+        "E705"
+      ],
+      "locator": "Direct PMC Methods, Results, Table 1 and section 3.5",
+      "setting": "Heterogeneous dental imaging and caries tasks",
+      "comparator": "Standalone model or assisted clinician versus study-specific reference",
+      "outcome": "Accuracy evidence and methodological certainty",
+      "design": "Systematic review and descriptive synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Authors' ratings not independently reassessed; no pooled operating point; includes the Mertens reader trial, not independent primary evidence."
+    },
+    {
+      "id": "C373",
+      "type": "observation",
+      "text": "The same review reported that automated rule-based preprocessing excluded 130,245 of 137,274 retrieved records before duplicate human screening, without a retained human validation sample to estimate false negatives.",
+      "sources": [
+        "E705"
+      ],
+      "locator": "Direct PMC Methods 2.4 and Results 3.1",
+      "setting": "Review search and screening process",
+      "comparator": "None",
+      "outcome": "Review screening auditability",
+      "design": "Methodological limitation of systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No estimate of actual missed eligible publications or false-negative rate; explicitly limits completeness; no inference that deterministic automation necessarily fails."
+    },
+    {
+      "id": "C374",
+      "type": "observation",
+      "text": "A 2026 multicentre reader study of 402 anonymized panoramic radiographs reported tooth-level sensitivity 82.4% assisted versus 67.4% unassisted; specificity 97.4% versus 97.2%; interpretation time 50.37 versus 65.12 seconds.",
+      "sources": [
+        "E706"
+      ],
+      "locator": "Direct PubMed abstract Methods and Results",
+      "setting": "12 early-career and three senior dentists; expert annotations",
+      "comparator": "AI-assisted versus unaided reader interpretation",
+      "outcome": "Tooth-level performance and image-reading time",
+      "design": "Multireader imaging evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not patient-level clinical outcomes or net workflow time; clustering, design and independent validation need full-text appraisal; no general equivalence of specificity."
+    },
+    {
+      "id": "C375",
+      "type": "observation",
+      "text": "The same abstract gives standalone specificity 98.4% with an interval of 76.0–82.4%, identical to the stated sensitivity interval; the specificity interval cannot contain the point estimate and is not used in project decision calculations.",
+      "sources": [
+        "E706"
+      ],
+      "locator": "Direct PubMed abstract Results",
+      "setting": "Same panoramic reader study",
+      "comparator": "Standalone model",
+      "outcome": "Reported specificity uncertainty",
+      "design": "Publication reporting discrepancy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Do not infer corrected interval or error in underlying data. Check full text, supplement and any correction; direct PMC access blocked."
     }
   ]
 }
