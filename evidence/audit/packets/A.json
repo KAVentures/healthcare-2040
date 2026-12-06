@@ -2288,6 +2288,156 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C399",
+      "priority": "first-pass",
+      "proposition": "In a 13-week randomized bionic pancreas trial in 326 people with type 1 diabetes aged at least six, adjusted HbA1c difference was −0.5 percentage points (95% CI −0.6 to −0.3) versus standard care with continuous glucose monitoring.",
+      "design": "Randomized controlled trial",
+      "setting": "Multicentre type 1 diabetes trial",
+      "comparator": "Bionic pancreas versus usual insulin delivery with CGM",
+      "outcome": "HbA1c at 13 weeks",
+      "existing_locator": "Primary abstract and indexed primary Results",
+      "existing_limitations": "Some controls used hybrid closed-loop; no long-term outcome inference. Subgroup reports overlap.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E722",
+          "locator": "https://doi.org/10.1056/NEJMoa2205225",
+          "preferred_source_id": "E722"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C400",
+      "priority": "first-pass",
+      "proposition": "The same trial reported severe hypoglycemia rates of 17.7 versus 10.8 events per 100 participant-years (P=0.39).",
+      "design": "Randomized trial safety result",
+      "setting": "Same 326-person trial",
+      "comparator": "Same comparison",
+      "outcome": "Severe hypoglycemia event rate",
+      "existing_locator": "Primary abstract Results",
+      "existing_limitations": "Short follow-up; nonsignificant difference is not equivalent safety. Not a general device risk estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E722",
+          "locator": "https://doi.org/10.1056/NEJMoa2205225",
+          "preferred_source_id": "E722"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C401",
+      "priority": "first-pass",
+      "proposition": "In 319 adults with insulin-treated type 2 diabetes, 13-week automated insulin delivery versus existing insulin delivery with CGM improved adjusted HbA1c by −0.6 percentage points (95% CI −0.8 to −0.4) and time in range by 14 points (11–17); one severe hypoglycemia event occurred in the intervention arm.",
+      "design": "Randomized controlled trial",
+      "setting": "Multicentre adult insulin-treated type 2 diabetes",
+      "comparator": "Both arms receive CGM",
+      "outcome": "HbA1c, time in range and reported severe event",
+      "existing_locator": "Direct primary abstract Results",
+      "existing_limitations": "Manufacturer funded; limited follow-up, population and device scope. No lifetime complications or rare-harm equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E723",
+          "locator": "https://doi.org/10.1056/NEJMoa2415948",
+          "preferred_source_id": "E723"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C402",
+      "priority": "first-pass",
+      "proposition": "Among 82 randomized adults aged 65–86, hybrid closed-loop and predictive low-glucose suspend reduced time below 70 mg/dL relative to sensor-augmented pump by 1.05 (95% CI 0.73–1.48) and 0.93 (0.66–1.27) percentage points respectively.",
+      "design": "Randomized crossover",
+      "setting": "Older adults with type 1 diabetes",
+      "comparator": "Three randomized 12-week treatment periods",
+      "outcome": "CGM-measured time below range",
+      "existing_locator": "Direct primary abstract Methods and Results",
+      "existing_limitations": "Within-participant analysis; rare adverse events uncertain. Abstract HbA1c direction inconsistent with printed interval; not extracted.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E724",
+          "locator": "https://doi.org/10.1056/EVIDoa2400200",
+          "preferred_source_id": "E724"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C403",
+      "priority": "first-pass",
+      "proposition": "In the November 2026 dual-hormone trial (243 randomized), adjusted 12-month time-in-range difference versus injections plus CGM was +8.3 percentage points (95% CI 1.0–15.6; 70-person cohort), versus hybrid closed-loop −0.4 (−3.7 to 2.9; 173-person cohort).",
+      "design": "Open-label multicentre randomized trial",
+      "setting": "Adults with type 1 diabetes, two comparator cohorts",
+      "comparator": "Dual-hormone fully closed-loop versus respective usual care",
+      "outcome": "Time in range at 12 months",
+      "existing_locator": "Institutional reproduction of primary abstract Findings",
+      "existing_limitations": "Distinct cohorts; no formal comparison of cohort effects inferred. Null superiority not equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E725",
+          "locator": "https://doi.org/10.1016/j.lanepe.2026.101872",
+          "preferred_source_id": "E725"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C404",
+      "priority": "first-pass",
+      "proposition": "The same report states that 59 of 119 intervention participants discontinued during the trial, with nine severe hypoglycemic events in the intervention group and two in usual care.",
+      "design": "Randomized trial safety and persistence",
+      "setting": "Same 243-person trial",
+      "comparator": "Dual-hormone fully closed-loop versus respective usual care",
+      "outcome": "Discontinuation and severe hypoglycemia event counts",
+      "existing_locator": "Institutional primary abstract Findings",
+      "existing_limitations": "Event counts are not patient incidence or exposure-adjusted rates; missing-data, actual exposure and reasons require full-text review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E725",
+          "locator": "https://doi.org/10.1016/j.lanepe.2026.101872",
+          "preferred_source_id": "E725"
+        }
+      ],
+      "themes": [
+        "T48"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

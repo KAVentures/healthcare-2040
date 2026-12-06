@@ -5795,6 +5795,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, lesion and patient denominators, reference ascertainment, clustering, exclusions, uncertainty, conflicts, subgroup coverage, missed diagnoses, actual pathway outcomes and applicability."
+    },
+    {
+      "claim": "C399",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E722"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C400",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E722"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C401",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E723"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C402",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E724"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C403",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E725"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C404",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E725"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
+    },
+    {
+      "claim": "C405",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E726"
+      ],
+      "theme_ids": [
+        "T48"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check eligibility, exposure, comparator technology, missingness, clustering or crossover, severe events, device version, funding, patient burden, access and external validity."
     }
   ]
 }
