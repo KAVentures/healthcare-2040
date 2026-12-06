@@ -3899,3 +3899,18 @@ Corrected PMC primary HTML abstract, methods, results and discussion inspected 2
 Errors in Figures, Table, and Supplement. JAMA Network Open. Published October 16, 2026. https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13675822/
 
 Publisher-indexed correction text and correction notice in E759 directly checked 2026-12-06. Corrects exclusion count in Figure 1, age and comorbidity headings in Figure 3, ICU percentages in Table 1, final five data columns in supplement eTable 8 and footnote consolidation. Not an independent trial; use corrected version and verify affected tables and figures in independent review. Correction DOI not established in this pass.
+
+## E761
+Levine DM, Paz M, Burke K, et al. Remote vs In-home Physician Visits for Hospital-Level Care at Home: A Randomized Clinical Trial. JAMA Netw Open. 2022;5(8):e2229067. https://doi.org/10.1001/jamanetworkopen.2022.29067 ; https://pubmed.ncbi.nlm.nih.gov/36040741/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9428739/
+
+Primary PubMed abstract, metadata, disclosures directly opened 2026-12-06. Two US hospitals; all patients received physical home care; remote arm initial physician home visit and additional visits when needed. Enrollment stopped early due to pandemic. Adverse-event noninferiority margin 10 events/100 patients; margin justification and per-protocol analysis require independent appraisal.
+
+## E762
+Maniaci MJ, Sangaralingham LR, Behnken EM, et al. Safety in a hybrid hospital-at-home program versus traditional inpatient care: A pragmatic randomized controlled trial. J Hosp Med. 2025;20(11):1174–1184. https://doi.org/10.1002/jhm.70076 ; https://pubmed.ncbi.nlm.nih.gov/40400147/
+
+Primary PubMed abstract and bibliographic identity directly opened 2026-12-06. Pragmatic three-hospital randomized trial, virtual physician encounters with in-home care team. Authors report primary composite meeting noninferiority criterion; full-text margin justification, adherence/crossover, per-protocol analysis and disclosures not appraised. Mortality component interval wide. Not an AI trial.
+
+## E763
+Larsen MN, Dreisig TS, Rasmussen MK, et al. Hybrid Hospital at Home and Physical Activity for Adults Admitted to the Hospital With Acute Illness: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(6):e2618812. https://doi.org/10.1001/jamanetworkopen.2026.18812 ; https://pubmed.ncbi.nlm.nih.gov/42329654/ ; https://research.regionh.dk/en/publications/hybrid-hospital-at-home-and-physical-activity-for-adults-admitted/
+
+Capital Region of Denmark institutional reproduced primary abstract directly opened and publisher-indexed methods/results checked 2026-12-06; direct PubMed/PMC access blocked by browser challenge. Single center, nonblinded, selected adults; coprimary activity and experience endpoints. Reported satisfaction interval includes zero while P=.04; potentially different tests/estimands, not reconciled. Preserve both, do not claim confirmed satisfaction difference. No significant safety difference does not establish noninferiority. Full text and multiplicity appraisal pending.

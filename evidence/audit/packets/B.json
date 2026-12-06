@@ -5154,6 +5154,206 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C461",
+      "priority": "first-pass",
+      "proposition": "In a two-hospital trial of 172 adults receiving hospital-level care at home, adjusted adverse-event counts were 6.8 versus 3.9 per 100 patients for remote versus in-home physician visits, adjusted difference 2.8 (95% CI −3.3 to 8.9), within the prespecified noninferiority margin of 10 events per 100 patients.",
+      "design": "Randomized trial",
+      "setting": "Two US hospitals, selected acute conditions",
+      "comparator": "Initial in-home physician visit then nurse-facilitated remote physician care versus daily in-home physician care",
+      "outcome": "Adverse-event count per 100 patients",
+      "existing_locator": "Primary PubMed abstract Results and Methods",
+      "existing_limitations": "Early termination for COVID-19; margin justification and per-protocol analysis not appraised; counts not person-level risk.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E761",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2022.29067",
+          "preferred_source_id": "E761"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C462",
+      "priority": "first-pass",
+      "proposition": "Of 84 participants assigned remote physician care, 16 (19.0%) required additional in-home physician visits after the initial visit.",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Remote physician care with in-person fallback",
+      "outcome": "Additional in-home physician visits",
+      "existing_locator": "Primary PubMed abstract Results and Methods",
+      "existing_limitations": "Observed fallback use, not a universal staffing ratio; all participants received physical home services.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E761",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2022.29067",
+          "preferred_source_id": "E761"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C463",
+      "priority": "first-pass",
+      "proposition": "The remote versus in-home physician trial reported adjusted absolute 30-day readmission rate difference 2.28 percentage points (95% CI −3.23 to 7.79), inconclusive.",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Remote versus in-home physician care",
+      "outcome": "30-day readmission",
+      "existing_locator": "Primary PubMed abstract Results and Methods",
+      "existing_limitations": "Different endpoint from primary noninferiority test; interval includes harm and benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E761",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2022.29067",
+          "preferred_source_id": "E761"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C464",
+      "priority": "first-pass",
+      "proposition": "A pragmatic randomized trial of 1,150 selected acute-care patients reported a 30-day composite of death or unplanned readmission in 99 (17.3%) home versus 114 (19.8%) inpatient participants, OR 0.85 (95% CI 0.63–1.14); authors report meeting the noninferiority criterion.",
+      "design": "Randomized trial",
+      "setting": "Three US hospitals",
+      "comparator": "Virtual-hybrid hospital at home with physical care team versus inpatient",
+      "outcome": "30-day death or unplanned readmission",
+      "existing_locator": "Primary PubMed abstract Results and Methods",
+      "existing_limitations": "Abstract-level extraction; margin not independently established; not evidence of superiority or component-level noninferiority.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E762",
+          "locator": "https://doi.org/10.1002/jhm.70076",
+          "preferred_source_id": "E762"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C465",
+      "priority": "first-pass",
+      "proposition": "The same pragmatic trial reported 30-day mortality 25 (4.4%) versus 19 (3.3%), OR 1.34 (95% CI 0.73–2.46), and unplanned readmissions 84 (14.7%) versus 101 (17.5%), OR 0.81 (0.59–1.11).",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Home versus inpatient",
+      "outcome": "30-day mortality and readmission components",
+      "existing_locator": "Primary PubMed abstract Results and Methods",
+      "existing_limitations": "Wide intervals, distinct components; not mortality equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E762",
+          "locator": "https://doi.org/10.1002/jhm.70076",
+          "preferred_source_id": "E762"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C466",
+      "priority": "first-pass",
+      "proposition": "In a Danish single-center trial, 111 of 230 assessed adults were randomized (58 hybrid home, 53 inpatient); adjusted first-24-hour step-count difference was 1,763 (95% CI 153–3,373) in favor of hybrid home care.",
+      "design": "Randomized trial",
+      "setting": "Two internal medicine wards in one Danish public hospital",
+      "comparator": "Hybrid home service versus continued inpatient care",
+      "outcome": "Early physical activity",
+      "existing_locator": "Institutional reproduced primary abstract and publisher-indexed Results",
+      "existing_limitations": "Selected population, nonblinded; activity measured from assignment regardless of actual transfer; not a patient-important outcome by itself.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E763",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.18812",
+          "preferred_source_id": "E763"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C467",
+      "priority": "first-pass",
+      "proposition": "The same trial reported satisfaction mean difference 0.31 (95% CI −0.03 to 0.65; P=.04) and perceived safety difference 0.14 (−0.22 to 0.50; P=.24).",
+      "design": "Randomized trial",
+      "setting": "Same Danish trial",
+      "comparator": "Hybrid home versus continued inpatient care",
+      "outcome": "Patient-reported experience",
+      "existing_locator": "Institutional reproduced primary abstract and publisher-indexed Results",
+      "existing_limitations": "Satisfaction interval spans zero despite reported P=.04; tests may differ, unresolved; no confirmatory satisfaction claim or equivalence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E763",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.18812",
+          "preferred_source_id": "E763"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C468",
+      "priority": "first-pass",
+      "proposition": "In exploratory analysis grouped by actual home transfer within 24 hours, adjusted step-count differences versus inpatient were 3,292 (95% CI 1,548–5,035) for earlier transfer and −689 (−2,724 to 1,346) for those not transferred within 24 hours.",
+      "design": "Randomized trial",
+      "setting": "Same Danish trial, postassignment strata",
+      "comparator": "Actual early or later/no transfer versus inpatient",
+      "outcome": "Early activity",
+      "existing_locator": "Institutional reproduced primary abstract and publisher-indexed Results",
+      "existing_limitations": "Postassignment stratification is not a randomized timing comparison; do not infer causal effect of earlier transfer.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E763",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.18812",
+          "preferred_source_id": "E763"
+        }
+      ],
+      "themes": [
+        "T36"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

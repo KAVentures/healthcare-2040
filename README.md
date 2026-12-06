@@ -20,6 +20,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Post-infection recovery and accountable monitoring](implementation/workforce/POST_INFECTION_RECOVERY.md) · [Targeted evidence review](research/evidence-reviews/2026-post-infection-recovery.md).
 
+[Hybrid acute home care capacity assurance](implementation/workforce/HYBRID_ACUTE_HOME_ASSURANCE.md) · [Targeted evidence review](research/evidence-reviews/2026-hybrid-acute-home-capacity.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

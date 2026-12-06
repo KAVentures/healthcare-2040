@@ -26,3 +26,5 @@ Evaluate ordinary inpatient care, eligible home care without AI, and AI-assisted
 ## Expansion conditions
 
 Check local geography, reliable receiving services, clinical eligibility, workforce and patient participation. Do not expand a pathway because remote monitoring is inexpensive if in-person response is unavailable. Preserve inpatient fallback. Report who is excluded, whether alternative routes are viable and whether access improves for rural and underserved patients.
+
+See the [hybrid acute home-care capacity assurance protocol](../workforce/HYBRID_ACUTE_HOME_ASSURANCE.md) for recent randomized evidence, physical fallback, verified transfers, synthetic capacity accounting and proposed tabletop tests.

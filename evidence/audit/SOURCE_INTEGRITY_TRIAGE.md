@@ -98,3 +98,7 @@ Source metadata corroboration: [McMaster](https://experts.mcmaster.ca/scholarly-
 ## 6 December 2026 — remote monitoring after infection, E759/E760
 
 The October 16 correction affects recruitment flow, subgroup headings and baseline tables/supplement. Use corrected HTML and independently reconcile Figure 1, Figure 3, Table 1 and eTable 8 before relying on affected denominators or subgroup labels. C455–C460 preserve scope and uncertainty. [Correction notice](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855396) · [targeted review](../../research/evidence-reviews/2026-post-infection-recovery.md).
+
+## 6 December 2026 — E763 satisfaction analysis
+
+Reported mean difference 0.31 (95% CI −0.03 to 0.65), P=.04. Preserve both values; the CI spans zero. Different analyses may explain the discrepancy; do not infer misconduct or silently correct the number. Verify exact test, estimator, interval construction, multiplicity and correction history. [Institutional reproduced abstract](https://research.regionh.dk/en/publications/hybrid-hospital-at-home-and-physical-activity-for-adults-admitted/) · [targeted review](../../research/evidence-reviews/2026-hybrid-acute-home-capacity.md).
