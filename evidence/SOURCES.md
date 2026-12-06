@@ -3824,3 +3824,18 @@ University institutional reproduction of primary abstract and bibliographic reco
 An AI-Based OCT System to Detect Diabetic Macular Edema: A Prospective Validation and Noninferiority Randomized Clinical Trial. JAMA. 2026;336(3):215–223. https://doi.org/10.1001/jama.2026.7025 ; https://pubmed.ncbi.nlm.nih.gov/42295755/ ; https://research.cuhk.edu.hk/en/publications/an-ai-based-oct-system-to-detect-diabetic-macular-edema-a-prospec/
 
 University institutional reproduction of primary abstract and metadata directly opened; primary publisher-indexed abstract and metadata checked 2026-12-06. Direct PubMed/JAMA full text blocked. Silent validation followed by randomized comparison of referral decisions; all trial participants received specialist evaluation for ethical reasons. False-positive referral proportion is among referred participants, not 1-specificity. Reported 100% sensitivity with degenerate confidence interval requires methods appraisal; no actual omission of visits or visual benefit demonstrated.
+
+## E746
+Shoshani A, et al. Efficacy of a Conversational AI Agent for Psychiatric Symptoms and Digital Therapeutic Alliance: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(4):e266713. https://doi.org/10.1001/jamanetworkopen.2026.6713 ; https://pubmed.ncbi.nlm.nih.gov/41979879/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13080544/
+
+Direct primary PMC HTML Methods, Results, adverse events and Limitations and PubMed abstract/disclosures opened 2026-12-06. 995 randomized students with distress; excludes psychiatric crisis, active suicidal ideation, current psychiatric treatment and history of severe mental disorders. AI intervention included safety monitoring and access to licensed clinicians for urgent cases. Self-reported endpoints, substantial follow-up attrition, disclosed company interests, multiple comparisons; no inference to crisis care or all therapists. Independent appraisal pending.
+
+## E747
+So M, Sekizawa Y, Hashimoto S, Kashimura M, Yamakage H, Watanabe N. Effect of AI-Based Natural Language Feedback on Engagement and Clinical Outcomes in Fully Self-Guided Internet-Based Cognitive Behavioral Therapy for Depression: 3-Arm Randomized Controlled Trial. J Med Internet Res. 2026;28:e76902. https://doi.org/10.2196/76902 ; https://pubmed.ncbi.nlm.nih.gov/41490574/
+
+Direct PubMed primary abstract, metadata, figure descriptions and disclosure opened 2026-12-06. 1,187 randomized to structured self-guided iCBT with or without NLP feedback, or waitlist. Primary ITT PHQ-9 result null; exploratory efficacy-set results and engagement separate. Not a general-purpose LLM or clinical safety equivalence trial. Independent full-text appraisal pending.
+
+## E748
+Kuta B, Novak L, Zidkova R, Furstova J, Malinakova K, De Winter A, Husek V. Effectiveness of a Fully Automated Mobile Therapeutic Versus a General Chatbot in Reducing Depression and Anxiety and Improving Well-Being: Feasibility Randomized Controlled Trial. JMIR Ment Health. 2026;13:e82642. https://doi.org/10.2196/82642 ; https://mental.jmir.org/2026/1/e82642
+
+Direct publisher HTML abstract, Methods, Results and ethical considerations checked 2026-12-06. Feasibility trial, 185 randomized and 147 eligible baseline assessments, short duration, excluded current psychiatric treatment; no power for equivalence. General chatbot comparator specified GPT-4o-based models. Publisher abstract reports completion percentages alongside counts; no independent appraisal.
