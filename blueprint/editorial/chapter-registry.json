@@ -1275,6 +1275,25 @@
       ],
       "qualification": "Preserve primary survival null result, secondary quality of life and utilization, distinct palliative population, survivor/observed estimands, caregiver involvement, mortality and nursing response. Neither trial isolates AI.",
       "review_status": "pending"
+    },
+    {
+      "id": "T58",
+      "title": "Hearing care, communication, choice and supported fitting",
+      "chapters": {
+        "policymakers": "Fund hearing care for communication and choice",
+        "healthcare-professionals": "Separate supported fitting, clinical assessment and functional hearing outcomes",
+        "public": "Better hearing care should help people communicate on their own terms"
+      },
+      "claims": [
+        "C485",
+        "C486",
+        "C487",
+        "C488",
+        "C489",
+        "C490"
+      ],
+      "qualification": "Separate communication and cognition, supported versus preset self-service, active versus wait-list comparators, device scope and very low-certainty comparative evidence. No isolated AI effect or clinical authorization.",
+      "review_status": "pending"
     }
   ]
 }

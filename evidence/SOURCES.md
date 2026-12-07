@@ -3934,3 +3934,28 @@ Primary publisher abstract, bibliographic metadata, disclosure and figure captio
 Chan WL, Soong IS, Lim MY, et al. Digital Self-Management of Symptoms and Quality of Life for Patients With Advanced Cancer: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(6):e2615509. https://doi.org/10.1001/jamanetworkopen.2026.15509 ; https://pubmed.ncbi.nlm.nih.gov/42224222/ ; https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2849792
 
 Primary publisher HTML abstract, methods, Table 1, Table 2, Results, limitations and disclosures directly checked 2026-12-07. Selected community-dwelling advanced solid cancer patients no longer receiving systemic treatment; bundled digital reports, advice and nurse follow-up. Analysis among participants alive with observed assessments, substantial death/attrition, open-label design. Patent ownership reported for corresponding author. Registry NCT07475312 posted after recruitment period based on indexed registry dates; separate local registry and dated protocol referenced but not independently verified. Preserve estimands and direction; apparent responder OR interval and adjusted contrast orientation need review. No isolated AI effect.
+
+## E768
+Lin FR, Pike JR, Albert MS, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. Lancet. 2023;402(10404):786–797. https://doi.org/10.1016/S0140-6736(23)01406-X ; https://pubmed.ncbi.nlm.nih.gov/37478886/
+
+Primary PubMed abstract, figure captions and disclosures inspected 2026-12-07. Overall cognitive outcome null; prespecified recruitment-source interaction. Selected older adults, unmasked treatment; independent appraisal and full protocol review pending.
+
+## E769
+De Sousa KC, Manchaiah V, Moore DR, et al. Effectiveness of an Over-the-Counter Self-fitting Hearing Aid Compared With an Audiologist-Fitted Hearing Aid: A Randomized Clinical Trial. JAMA Otolaryngol Head Neck Surg. 2023. https://doi.org/10.1001/jamaoto.2023.0376 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10102918/
+
+Primary PMC HTML abstract, methods, limitations and funding text inspected 2026-12-07. One commercially available device, six weeks, 68 randomized and 64 analyzed, nonblinded; remote support available on request after week two. Device and software support supplied by funder. No independent appraisal.
+
+## E770
+Wu YH, et al. Hearing Aid Service Models, Technology, and Patient Outcomes: A Randomized Clinical Trial. JAMA Otolaryngol Head Neck Surg. 2025;151(7):684–692. https://doi.org/10.1001/jamaoto.2025.1008 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12082484/
+
+Primary PMC HTML abstract and methods inspected 2026-12-07. Two-site six-arm factorial trial, 245 completers, simulated preset-based OTC devices; seven-week endpoint. Independent appraisal, complete flow and disclosures review pending.
+
+## E771
+Nieman CL, Betz J, et al. Effect of a Community Health Worker–Delivered Personal Sound Amplification Device on Self-Perceived Communication Function in Older Adults With Hearing Loss: A Randomized Clinical Trial. JAMA. 2022;328(23):2324–2333. https://doi.org/10.1001/jama.2022.21820 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9856971/
+
+Primary PMC HTML abstract, methods, follow-up and disclosures inspected 2026-12-07. Open-label wait-list comparator; personal amplification plus instruction; nonprofit and other relevant author interests reported. Control offered intervention after three months. No independent appraisal.
+
+## E772
+Albazee E, Alismail H, Albannai N, et al. Self-Fitting Versus Professional-Fitting Hearing Aids: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Audiol Res. 2026;16(5):139. https://doi.org/10.3390/audiolres16050139 ; https://pubmed.ncbi.nlm.nih.gov/42776781/
+
+Primary PubMed abstract and figure descriptions inspected 2026-12-07. Review authors report very low certainty, high heterogeneity and sparse safety evidence; search through June 1, 2026. Overlaps primary trial literature; not an independent trial cohort. Full extraction and independent appraisal pending.
