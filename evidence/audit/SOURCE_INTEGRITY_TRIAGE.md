@@ -102,3 +102,7 @@ The October 16 correction affects recruitment flow, subgroup headings and baseli
 ## 6 December 2026 — E763 satisfaction analysis
 
 Reported mean difference 0.31 (95% CI −0.03 to 0.65), P=.04. Preserve both values; the CI spans zero. Different analyses may explain the discrepancy; do not infer misconduct or silently correct the number. Verify exact test, estimator, interval construction, multiplicity and correction history. [Institutional reproduced abstract](https://research.regionh.dk/en/publications/hybrid-hospital-at-home-and-physical-activity-for-adults-admitted/) · [targeted review](../../research/evidence-reviews/2026-hybrid-acute-home-capacity.md).
+
+## 7 December 2026 — E767 analysis and registry checks
+
+Review the reported EQ-5D-5L contrast orientation and responder OR 2.04 interval 1.29–2.22 (same displayed interval as VAS OR 1.69), exact analysis, dated local registration/protocol and observed-survivor population. The responder OR is deliberately not promoted. Later ClinicalTrials.gov registration does not establish lack of earlier local registration. [Primary article](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2849792) · [registry](https://clinicaltrials.gov/study/NCT07475312) · [targeted review](../../research/evidence-reviews/2026-oncology-symptom-response.md).

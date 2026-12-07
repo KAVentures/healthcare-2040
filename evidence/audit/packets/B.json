@@ -5529,6 +5529,231 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C476",
+      "priority": "first-pass",
+      "proposition": "PRO-TECT randomized 52 US oncology practices and enrolled 1,191 patients with metastatic cancer. Overall survival, the primary endpoint, yielded HR 0.99 (95% CI 0.83–1.17).",
+      "design": "Cluster randomized trial",
+      "setting": "Metastatic cancer treatment in community oncology practices",
+      "comparator": "Weekly electronic symptom reporting and care-team alerts versus usual care",
+      "outcome": "Overall survival",
+      "existing_locator": "Publisher primary abstract and metadata",
+      "existing_limitations": "Null superiority, not equivalence; cluster-randomized trial, abstract extraction only.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E766",
+          "locator": "https://doi.org/10.1038/s41591-025-03507-y",
+          "preferred_source_id": "E766"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C477",
+      "priority": "first-pass",
+      "proposition": "In PRO-TECT, first emergency visit HR was 0.84 (95% CI 0.71–0.98); authors reported a 6.1% cumulative incidence reduction and mean emergency visits of 1.02 versus 1.30 at 12 months.",
+      "design": "Cluster randomized trial",
+      "setting": "Same trial",
+      "comparator": "Same comparison",
+      "outcome": "Secondary emergency utilization",
+      "existing_locator": "Publisher primary abstract and metadata",
+      "existing_limitations": "Time to first event, cumulative incidence and recurrent visits are different measures; preserve primary survival result and consider competing death.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E766",
+          "locator": "https://doi.org/10.1038/s41591-025-03507-y",
+          "preferred_source_id": "E766"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C478",
+      "priority": "first-pass",
+      "proposition": "PRO-TECT reported delayed deterioration of physical function (median 12.6 versus 8.5 months, HR 0.73), symptoms (12.7 versus 9.9 months, HR 0.69) and health-related quality of life (15.6 versus 12.2 months, HR 0.72).",
+      "design": "Cluster randomized trial",
+      "setting": "Same trial",
+      "comparator": "Same comparison",
+      "outcome": "Secondary patient-reported deterioration outcomes",
+      "existing_locator": "Publisher primary abstract and metadata",
+      "existing_limitations": "Secondary outcomes; full definitions, confidence intervals, missingness, multiplicity and handling of death require review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E766",
+          "locator": "https://doi.org/10.1038/s41591-025-03507-y",
+          "preferred_source_id": "E766"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C479",
+      "priority": "first-pass",
+      "proposition": "PRO-TECT participants completed 20,565 of 22,486 expected weekly symptom surveys (91.5%). Of 244 respondents to experience questions, 188 reported improved discussions and 205 greater control.",
+      "design": "Cluster randomized trial",
+      "setting": "Same trial; selected experience respondents",
+      "comparator": "Electronic symptom monitoring",
+      "outcome": "Participation and experience",
+      "existing_locator": "Publisher primary abstract and metadata",
+      "existing_limitations": "Survey events not unique participants; experience denominator is not all enrolled patients; no causal comparison for selected respondents.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E766",
+          "locator": "https://doi.org/10.1038/s41591-025-03507-y",
+          "preferred_source_id": "E766"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C480",
+      "priority": "first-pass",
+      "proposition": "The 2026 Hong Kong palliative-care trial randomized 1,214 participants (590 intervention, 624 control) across six clinics. At 18 weeks reported EQ-5D-5L model-based values changed from 0.49 to 0.52 versus 0.50 to 0.38, with reported mean contrast −0.15 (95% CI −0.21 to −0.10).",
+      "design": "Randomized trial",
+      "setting": "Selected advanced solid cancer patients no longer receiving systemic therapy",
+      "comparator": "Digital symptom monitoring, guidance and nurse follow-up plus usual palliative care versus usual care",
+      "outcome": "Quality-of-life utility",
+      "existing_locator": "Publisher HTML Abstract, Methods, Results and Tables 1–2",
+      "existing_limitations": "Preserve reported negative contrast and arm values; analysis among alive/observed participants, not an unconditional survivor-adjusted causal effect; open-label; direction/estimand review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E767",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.15509",
+          "preferred_source_id": "E767"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C481",
+      "priority": "first-pass",
+      "proposition": "At week 18, worsening unplanned hospitalization episodes were observed in 63/367 (17.2%) versus 108/379 (28.5%), while worsening ED utilization was observed in 74/367 versus 97/379, reported ordinal OR 1.27 (95% CI 0.97–1.67).",
+      "design": "Randomized trial",
+      "setting": "Same trial, available week-18 population",
+      "comparator": "Same comparison",
+      "outcome": "Change in hospital utilization and ED utilization",
+      "existing_locator": "Publisher HTML Abstract, Methods, Results and Tables 1–2",
+      "existing_limitations": "Worsening from baseline is not incidence of any event; distinct endpoints and selected survivor/observed denominators; ED result not significant.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E767",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.15509",
+          "preferred_source_id": "E767"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C482",
+      "priority": "first-pass",
+      "proposition": "During follow-up, 343 participants died and 96 were lost to follow-up; 633 had complete assessment data. Reported survival medians were 43.3 versus 44.0 weeks (P=.98).",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Same comparison",
+      "outcome": "Attrition and reported survival",
+      "existing_locator": "Publisher HTML Abstract, Methods, Results and Tables 1–2",
+      "existing_limitations": "Death and missingness affect outcome observability; survival result not equivalence; ascertainment horizon and analysis need appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E767",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.15509",
+          "preferred_source_id": "E767"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C483",
+      "priority": "first-pass",
+      "proposition": "Within 315 complete-case intervention participants, 271 submitted regular reports. Of 3,167 submitted symptom reports, 1,140 described severe symptoms; 763 severe alerts required telephone follow-up with median call duration 13.5 minutes (range 10–45).",
+      "design": "Randomized trial",
+      "setting": "Same trial, complete-case intervention subset",
+      "comparator": "Digital symptom reporting and nurse-led response",
+      "outcome": "Observed service work and reporting",
+      "existing_locator": "Publisher HTML Abstract, Methods, Results and Tables 1–2",
+      "existing_limitations": "Report/alert counts not unique patients; median duration not mean, no total labor estimate; excluded and missing participants not represented.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E767",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.15509",
+          "preferred_source_id": "E767"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C484",
+      "priority": "first-pass",
+      "proposition": "The Hong Kong trial characterized 821/1,214 participants (67.6%) as having caregiver proxy app users, including 421/590 intervention and 400/624 usual care.",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Descriptive baseline user characteristics",
+      "outcome": "Caregiver participation",
+      "existing_locator": "Publisher HTML Abstract, Methods, Results and Tables 1–2",
+      "existing_limitations": "Proxy and patient reports need separate provenance; caregiver burden not assessed, app access and actual exposure differ.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E767",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.15509",
+          "preferred_source_id": "E767"
+        }
+      ],
+      "themes": [
+        "T57"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
