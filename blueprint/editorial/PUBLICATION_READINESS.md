@@ -142,3 +142,7 @@ Three specialty guides add ten source records and fourteen registered observatio
 ## 7 December 2026 — dementia and caregiver continuity
 
 Targeted review and implementation module integrated into all three editions, with separate patient/caregiver outcomes, conventional active comparators, a waitlist AI-containing programme, related D-CARE analysis and explicit SMART4MD discrepancy. Source records E776–E780 and claims C496–C503 require independent appraisal; no clinical deployment or publication approval. See [review](../../research/evidence-reviews/2026-dementia-caregiver-continuity.md) and [implementation](../../implementation/workforce/DEMENTIA_CAREGIVER_CONTINUITY.md).
+
+## 7 December 2026: reproducible structural checkpoint
+
+At pinned input revision [c6e66c0d679e](https://github.com/KAVentures/healthcare-2040/tree/c6e66c0d679e8f24af04fb8e0fdb37b1567ccf23), the repository's existing pure release model was executed against the exact canonical registries in an isolated JavaScript environment. The compiler reported zero errors and zero warnings; 1650 structural assertions passed. All 9 generated outputs were compared byte-for-byte; one differed and was regenerated from the model. The registry includes 780 source records (771 distinct primary locator strings), 503 claims, 60 themes and 12 recommendations. The filesystem CLI and independent reproduction were not run. These checks do not establish completeness of primary evidence, scientific validity, accessibility, independent appraisal or clinical authorization.

@@ -129,3 +129,7 @@ The four identity pairs in the [dated review](PUBLICATION_IDENTITY_RECHECK_20261
 ## Source-integrity triage — 6 December 2026
 
 The [source-integrity queue](SOURCE_INTEGRITY_TRIAGE.md) consolidates 16 selected previously documented corrections, source discrepancies and protocol/report limitations. Direct claim and theme dependencies and manuscript footnote uses were resolved at a pinned revision. The queue retains explicit restrictions and required next verification steps; it does not assert independent appraisal, misconduct or final correction resolution.
+
+## 7 December 2026: reproducible structural checkpoint
+
+At pinned input revision [c6e66c0d679e](https://github.com/KAVentures/healthcare-2040/tree/c6e66c0d679e8f24af04fb8e0fdb37b1567ccf23), the repository's existing pure release model was executed against the exact canonical registries in an isolated JavaScript environment. The compiler reported zero errors and zero warnings; 1650 structural assertions passed. All 9 generated outputs were compared byte-for-byte; one differed and was regenerated from the model. The registry includes 780 source records (771 distinct primary locator strings), 503 claims, 60 themes and 12 recommendations. The filesystem CLI and independent reproduction were not run. These checks do not establish completeness of primary evidence, scientific validity, accessibility, independent appraisal or clinical authorization.

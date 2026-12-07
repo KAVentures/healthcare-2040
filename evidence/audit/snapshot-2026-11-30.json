@@ -4,8 +4,8 @@
   "recommendation_records": 12,
   "theme_records": 60,
   "claim_statuses": {
-    "extracted": 502,
-    "discovery": 1
+    "discovery": 1,
+    "extracted": 502
   },
   "claim_certainty": {
     "not assessed": 503
