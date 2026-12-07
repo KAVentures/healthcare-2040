@@ -7890,6 +7890,86 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "No equivalence established; sparse inconclusive safety data; overlapping primary reports."
+    },
+    {
+      "id": "C491",
+      "type": "observation",
+      "text": "SmArt-E randomized 330 adults in 27 German physiotherapy practices; at 12 months the pain contrast was −0.36 (95% CI −0.84 to 0.12) on the 0–10 NRS, p=0.14.",
+      "sources": [
+        "E773"
+      ],
+      "locator": "Primary PubMed abstract and bibliographic metadata",
+      "setting": "German practices, mild hip and/or knee OA",
+      "comparator": "Blended smartphone-assisted physiotherapy and education versus usual care",
+      "outcome": "Pain at 12 months",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No superiority demonstrated; not noninferiority or universal equality."
+    },
+    {
+      "id": "C492",
+      "type": "observation",
+      "text": "SmArt-E reported a 12-month physical function difference of 2.66 (95% CI −0.46 to 5.77) on the 0–100 HOOS/KOOS-ADL scale, p=0.09.",
+      "sources": [
+        "E773"
+      ],
+      "locator": "Primary PubMed abstract and bibliographic metadata",
+      "setting": "Same study",
+      "comparator": "Same trial and comparator",
+      "outcome": "Physical function at 12 months",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Secondary signals described as small; co-primary endpoint uncertainty and multiplicity must be preserved."
+    },
+    {
+      "id": "C493",
+      "type": "observation",
+      "text": "In a 118-participant knee OA trial, telerehabilitation versus booklet-based exercise showed no significant group-by-time interactions for pain, range of motion and WOMAC; therapist-contact comparisons were retrospective exploratory subgroups within the digital arm.",
+      "sources": [
+        "E774"
+      ],
+      "locator": "Primary PubMed abstract and bibliographic metadata",
+      "setting": "Single-center 12-week study",
+      "comparator": "Digital rehabilitation versus booklet-based home exercise",
+      "outcome": "Pain, function and exploratory subgroup outcomes",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Nonrandomized contact subgroup may be confounded by engagement or prognosis; not proof of equivalence or causal effect of therapist contact."
+    },
+    {
+      "id": "C494",
+      "type": "observation",
+      "text": "A 2026 review of 14 randomized trials (1,730 participants; search through 31 March 2025) found a small WOMAC pain difference of −0.55 (95% CI −0.91 to −0.19, I²=0%), characterized by authors as clinically trivial.",
+      "sources": [
+        "E775"
+      ],
+      "locator": "Primary PubMed abstract and bibliographic metadata",
+      "setting": "Predominantly knee OA, also hip, hand and mixed-joint trials",
+      "comparator": "Interactive therapist-guided digital interventions versus supervised in-person physical therapy",
+      "outcome": "Short-term WOMAC pain",
+      "design": "Systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Limited certainty; not a formal equivalence finding. Search predates 2026 trials."
+    },
+    {
+      "id": "C495",
+      "type": "observation",
+      "text": "The same review reported WOMAC function MD −1.61 (95% CI −2.44 to −0.79, I²=68%), and NRS pain MD −0.79 (95% CI −1.35 to −0.23, I²=89%).",
+      "sources": [
+        "E775"
+      ],
+      "locator": "Primary PubMed abstract and bibliographic metadata",
+      "setting": "Same review",
+      "comparator": "Same review",
+      "outcome": "Short-term WOMAC function and NRS pain",
+      "design": "Systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Substantial heterogeneity and risk of bias; scale-specific outcomes and overlapping cohorts not independent estimates of overall benefit."
     }
   ]
 }

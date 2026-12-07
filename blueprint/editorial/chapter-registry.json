@@ -1294,6 +1294,25 @@
       ],
       "qualification": "Separate communication and cognition, supported versus preset self-service, active versus wait-list comparators, device scope and very low-certainty comparative evidence. No isolated AI effect or clinical authorization.",
       "review_status": "pending"
+    },
+    {
+      "id": "T59",
+      "title": "Osteoarthritis: functional outcomes, rehabilitation access and preference-sensitive decisions",
+      "chapters": {
+        "policymakers": "Fund osteoarthritis care for function, access and informed choice",
+        "healthcare-professionals": "Compare osteoarthritis service models and decision quality separately",
+        "public": "Better joint care should improve everyday life and preserve choice"
+      },
+      "claims": [
+        "C299",
+        "C491",
+        "C492",
+        "C493",
+        "C494",
+        "C495"
+      ],
+      "qualification": "Preserve active comparator scope, co-primary null outcomes, exploratory nonrandomized therapist contact, heterogeneous short-term review and multicomponent decision quality. No automatic surgical selection or isolated AI outcome effect.",
+      "review_status": "pending"
     }
   ]
 }
