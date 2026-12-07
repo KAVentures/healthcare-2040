@@ -45,3 +45,5 @@ The output includes no statistical confidence intervals, no p-values, no causal 
 ## References
 
 Project-derived design: [deployment gate record](../GATE_RECORD.md), [workflow record](../WORKFLOW_RECORD.md), [longitudinal panel accountability](../../primary-community-2040/panel-audit/README.md), [public-health intervention evaluation](../../public-health-2040/INTERVENTION_EVALUATION.md). Calculations and synthetic findings: [model](model.mjs), [fixture](fixture.mjs), [snapshots](example-snapshots.json). No external empirical effect estimate or new clinical source identity is asserted.
+
+See the [fixed-horizon survivor outcome identification bounds](../survivor-outcome-bounds/README.md) for a research-only numerical companion distinguishing known deaths, missing vital status and missing living scores, with a separate alive-and-meets-threshold composite. It supplies logical bounds, not confidence intervals or causal effects.
