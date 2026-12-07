@@ -3959,3 +3959,18 @@ Primary PMC HTML abstract, methods, follow-up and disclosures inspected 2026-12-
 Albazee E, Alismail H, Albannai N, et al. Self-Fitting Versus Professional-Fitting Hearing Aids: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Audiol Res. 2026;16(5):139. https://doi.org/10.3390/audiolres16050139 ; https://pubmed.ncbi.nlm.nih.gov/42776781/
 
 Primary PubMed abstract and figure descriptions inspected 2026-12-07. Review authors report very low certainty, high heterogeneity and sparse safety evidence; search through June 1, 2026. Overlaps primary trial literature; not an independent trial cohort. Full extraction and independent appraisal pending.
+
+## E773
+Weber F, Kloek CJJ, Neumann S, et al. Effectiveness of a blended care intervention in physiotherapy with exercise and education for patients with hip or knee osteoarthritis (SmArt-E): A multicentre pragmatic randomized controlled trial. Osteoarthritis Cartilage. 2026;34(10):1525–1538. https://doi.org/10.1016/j.joca.2026.06.010 ; https://pubmed.ncbi.nlm.nih.gov/42373005/
+
+Primary PubMed abstract, bibliographic metadata and declaration checked 2026-12-07. German pragmatic trial in 27 practices, 330 randomized, mild hip and/or knee OA, 12-month co-primary outcomes. Full-text attrition, multiplicity, baseline eligibility, adherence and outcome appraisal pending.
+
+## E774
+Kotnik P, Hussein M. Does physical therapist contact matter? A randomised controlled trial comparing telerehabilitation and booklet-based exercise for knee osteoarthritis. Eur J Transl Myol. 2026;36(2):15253. https://doi.org/10.4081/ejtm.2026.15253 ; https://pubmed.ncbi.nlm.nih.gov/42183822/
+
+Primary PubMed abstract and bibliographic identity checked 2026-12-07. Single-center 118-participant randomized study. Therapist-contact subgroup formed retrospectively within digital arm, not randomized. Full protocol, attrition, effect intervals and subgroup multiplicity pending.
+
+## E775
+Wang Y, Wang K, Xian F, et al. Digital versus in-person physical therapy for osteoarthritis pain and function. NPJ Digit Med. 2026;9(1):912. https://doi.org/10.1038/s41746-026-02998-4 ; https://pubmed.ncbi.nlm.nih.gov/43052365/
+
+Primary PubMed abstract, metadata, figure descriptions and disclosures checked 2026-12-07; PMC and publisher HTML access blocked. Review search through 31 March 2025, 14 randomized trials, predominantly knee OA; therapist-guided digital versus supervised in-person care. Risk of bias, outcome scaling, exact certainty and overlapping trials require full-text independent review. Not a new trial or AI-effect estimate.
