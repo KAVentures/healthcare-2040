@@ -3120,7 +3120,8 @@
         }
       ],
       "themes": [
-        "T30"
+        "T30",
+        "T59"
       ],
       "recommendations": [],
       "review_status": "pending"
@@ -5901,6 +5902,131 @@
       ],
       "themes": [
         "T58"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C491",
+      "priority": "first-pass",
+      "proposition": "SmArt-E randomized 330 adults in 27 German physiotherapy practices; at 12 months the pain contrast was −0.36 (95% CI −0.84 to 0.12) on the 0–10 NRS, p=0.14.",
+      "design": "Randomized trial",
+      "setting": "German practices, mild hip and/or knee OA",
+      "comparator": "Blended smartphone-assisted physiotherapy and education versus usual care",
+      "outcome": "Pain at 12 months",
+      "existing_locator": "Primary PubMed abstract and bibliographic metadata",
+      "existing_limitations": "No superiority demonstrated; not noninferiority or universal equality.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E773",
+          "locator": "https://doi.org/10.1016/j.joca.2026.06.010",
+          "preferred_source_id": "E773"
+        }
+      ],
+      "themes": [
+        "T59"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C492",
+      "priority": "first-pass",
+      "proposition": "SmArt-E reported a 12-month physical function difference of 2.66 (95% CI −0.46 to 5.77) on the 0–100 HOOS/KOOS-ADL scale, p=0.09.",
+      "design": "Randomized trial",
+      "setting": "Same study",
+      "comparator": "Same trial and comparator",
+      "outcome": "Physical function at 12 months",
+      "existing_locator": "Primary PubMed abstract and bibliographic metadata",
+      "existing_limitations": "Secondary signals described as small; co-primary endpoint uncertainty and multiplicity must be preserved.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E773",
+          "locator": "https://doi.org/10.1016/j.joca.2026.06.010",
+          "preferred_source_id": "E773"
+        }
+      ],
+      "themes": [
+        "T59"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C493",
+      "priority": "first-pass",
+      "proposition": "In a 118-participant knee OA trial, telerehabilitation versus booklet-based exercise showed no significant group-by-time interactions for pain, range of motion and WOMAC; therapist-contact comparisons were retrospective exploratory subgroups within the digital arm.",
+      "design": "Randomized trial",
+      "setting": "Single-center 12-week study",
+      "comparator": "Digital rehabilitation versus booklet-based home exercise",
+      "outcome": "Pain, function and exploratory subgroup outcomes",
+      "existing_locator": "Primary PubMed abstract and bibliographic metadata",
+      "existing_limitations": "Nonrandomized contact subgroup may be confounded by engagement or prognosis; not proof of equivalence or causal effect of therapist contact.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E774",
+          "locator": "https://doi.org/10.4081/ejtm.2026.15253",
+          "preferred_source_id": "E774"
+        }
+      ],
+      "themes": [
+        "T59"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C494",
+      "priority": "first-pass",
+      "proposition": "A 2026 review of 14 randomized trials (1,730 participants; search through 31 March 2025) found a small WOMAC pain difference of −0.55 (95% CI −0.91 to −0.19, I²=0%), characterized by authors as clinically trivial.",
+      "design": "Systematic review of randomized trials",
+      "setting": "Predominantly knee OA, also hip, hand and mixed-joint trials",
+      "comparator": "Interactive therapist-guided digital interventions versus supervised in-person physical therapy",
+      "outcome": "Short-term WOMAC pain",
+      "existing_locator": "Primary PubMed abstract and bibliographic metadata",
+      "existing_limitations": "Limited certainty; not a formal equivalence finding. Search predates 2026 trials.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E775",
+          "locator": "https://doi.org/10.1038/s41746-026-02998-4",
+          "preferred_source_id": "E775"
+        }
+      ],
+      "themes": [
+        "T59"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C495",
+      "priority": "first-pass",
+      "proposition": "The same review reported WOMAC function MD −1.61 (95% CI −2.44 to −0.79, I²=68%), and NRS pain MD −0.79 (95% CI −1.35 to −0.23, I²=89%).",
+      "design": "Systematic review of randomized trials",
+      "setting": "Same review",
+      "comparator": "Same review",
+      "outcome": "Short-term WOMAC function and NRS pain",
+      "existing_locator": "Primary PubMed abstract and bibliographic metadata",
+      "existing_limitations": "Substantial heterogeneity and risk of bias; scale-specific outcomes and overlapping cohorts not independent estimates of overall benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E775",
+          "locator": "https://doi.org/10.1038/s41746-026-02998-4",
+          "preferred_source_id": "E775"
+        }
+      ],
+      "themes": [
+        "T59"
       ],
       "recommendations": [],
       "review_status": "pending"

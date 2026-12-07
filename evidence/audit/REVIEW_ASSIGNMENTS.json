@@ -4403,7 +4403,8 @@
         "E642"
       ],
       "theme_ids": [
-        "T30"
+        "T30",
+        "T59"
       ],
       "recommendations": [],
       "status": "independent review pending",
@@ -7094,6 +7095,76 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify search dates, included trial overlap, statistical heterogeneity and effect estimates, author certainty ratings, sparse adverse-event data, and applicability. No equivalence or independent-trial duplication."
+    },
+    {
+      "claim": "C491",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E773"
+      ],
+      "theme_ids": [
+        "T59"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify prespecified pain endpoint, randomized and observed denominators, missing outcomes, usual-care content and meaningful margin. No noninferiority claim."
+    },
+    {
+      "claim": "C492",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E773"
+      ],
+      "theme_ids": [
+        "T59"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify physical function scale direction, primary outcome multiplicity, uncertainty, missingness and clinically meaningful change. No equivalence claim."
+    },
+    {
+      "claim": "C493",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E774"
+      ],
+      "theme_ids": [
+        "T59"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify randomized comparison separately from retrospective therapist-contact subgroup, selection/engagement confounding, attrition and multiple comparisons."
+    },
+    {
+      "claim": "C494",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E775"
+      ],
+      "theme_ids": [
+        "T59"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify search cut-off, inclusion, WOMAC scaling, risk of bias, clinical importance, active comparator and overlapping studies."
+    },
+    {
+      "claim": "C495",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E775"
+      ],
+      "theme_ids": [
+        "T59"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify outcome-specific heterogeneity, confidence intervals, effect direction and certainty; no common overall benefit or independent participant total."
     }
   ]
 }
