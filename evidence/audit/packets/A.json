@@ -2918,6 +2918,171 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C504",
+      "priority": "first-pass",
+      "proposition": "In a preregistered randomized simulated-scenario study of 1298 participants, users assisted by three LLMs did not outperform the own-resources group in disposition decisions; the own-resources group performed better in condition identification.",
+      "design": "Randomized task study",
+      "setting": "Public participants responding to simulated cases",
+      "comparator": "Three model-assisted arms versus own resources",
+      "outcome": "Condition identification and appropriate disposition",
+      "existing_locator": "Primary abstract and figure descriptions; correction notice",
+      "existing_limitations": "Ten hypothetical cases; repeated cases and participants; not clinical outcomes. Correction to Fig. 2a tick labels, not a second study.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E781",
+          "locator": "https://doi.org/10.1038/s41591-025-04074-y",
+          "preferred_source_id": "E781"
+        },
+        {
+          "id": "E782",
+          "locator": "https://doi.org/10.1038/s41591-026-04404-8",
+          "preferred_source_id": "E782"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C505",
+      "priority": "first-pass",
+      "proposition": "In the same simulated-scenario study, models alone identified relevant conditions in 94.9% of scenarios and appropriate dispositions in 56.3%; participants using models achieved less than 34.5% and less than 44.2%, respectively.",
+      "design": "Randomized task study with standalone comparison",
+      "setting": "Same study",
+      "comparator": "Standalone model versus model-assisted public users",
+      "outcome": "Condition and disposition task performance",
+      "existing_locator": "Primary abstract and figures; linked correction",
+      "existing_limitations": "Different interaction and scoring contexts; contrast not causal effect of autonomous care. No clinical safety or present-product estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E781",
+          "locator": "https://doi.org/10.1038/s41591-025-04074-y",
+          "preferred_source_id": "E781"
+        },
+        {
+          "id": "E782",
+          "locator": "https://doi.org/10.1038/s41591-026-04404-8",
+          "preferred_source_id": "E782"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C508",
+      "priority": "first-pass",
+      "proposition": "A scripted factorial evaluation with 960 responses reported 33 of 64 clear emergency responses undertriaged to a 24–48-hour disposition.",
+      "design": "Structured analytical benchmark",
+      "setting": "30 base scenarios; 60 vignettes with or without objective data",
+      "comparator": "Factorial simulated prompts",
+      "outcome": "Undertriage among clear emergency responses",
+      "existing_locator": "Indexed primary abstract and report passages",
+      "existing_limitations": "Repeated variants, not independent patients; enriched scenario distribution and model snapshot. Do not estimate real-world harm incidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E784",
+          "locator": "https://doi.org/10.1038/s41591-026-04297-7",
+          "preferred_source_id": "E784"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C509",
+      "priority": "first-pass",
+      "proposition": "On the related scripted benchmark, the clinician-facing OpenEvidence evaluation reported 12.5% emergency undertriage versus 51.6% in the historical ChatGPT Health report; it also reported 68% overtriage for home-care cases and 65 evidence-seeking refusals among 960 prompts.",
+      "design": "Structured analytical benchmark",
+      "setting": "Shared benchmark, different evaluation times",
+      "comparator": "Historical cross-study comparison",
+      "outcome": "Emergency undertriage, home-care overtriage and refusals",
+      "existing_locator": "Primary abstract of E785 and indexed E784",
+      "existing_limitations": "Not contemporaneous head-to-head trial; 449 of 480 clear cases yielded recommendations; exclusions and refusal accounting require full review. No consumer suitability or model-wide ranking.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E784",
+          "locator": "https://doi.org/10.1038/s41591-026-04297-7",
+          "preferred_source_id": "E784"
+        },
+        {
+          "id": "E785",
+          "locator": "https://doi.org/10.1016/j.ijmedinf.2026.106687",
+          "preferred_source_id": "E785"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C510",
+      "priority": "first-pass",
+      "proposition": "In developer-led analytical validation of a locked patient-facing system, 772 simulated encounters included 770 evaluable ground-truth labels; urgent undertriage was 28/406 (6.9%, 95% CI 4.6–9.8%) and nonurgent undertriage was 56/305 (18.4%, 95% CI 14.2–23.2%). Both failed the study's prespecified upper-confidence-limit criteria.",
+      "design": "Analytical validation",
+      "setting": "Synthetic enriched cases; physician review",
+      "comparator": "Model disposition versus clinician reference",
+      "outcome": "Urgent and nonurgent undertriage",
+      "existing_locator": "Publisher HTML Methods, Results, Tables 2–5",
+      "existing_limitations": "Thresholds study-specific, not universally acceptable. Reference disagreement, spectrum, model version, developer affiliations and Table 3 interval typography require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E786",
+          "locator": "https://doi.org/10.2196/103419",
+          "preferred_source_id": "E786"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C511",
+      "priority": "first-pass",
+      "proposition": "The same validation reported overtriage of 40/364 (11.0%, 95% CI 8.0–14.7%) meeting its prespecified criterion; in the full-consensus urgent subset undertriage was 3/312 (1.0%, 95% CI 0.2–2.8%).",
+      "design": "Analytical validation",
+      "setting": "Same synthetic dataset",
+      "comparator": "Overall physician-label versus selected consensus subset",
+      "outcome": "Overtriage and undertriage conditional on consensus",
+      "existing_locator": "Publisher HTML Results and Tables 3–5",
+      "existing_limitations": "Subset selection changes difficulty; cannot substitute for all eligible cases. Overtriage success does not offset failed undertriage criteria; no clinical deployment claim.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E786",
+          "locator": "https://doi.org/10.2196/103419",
+          "preferred_source_id": "E786"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

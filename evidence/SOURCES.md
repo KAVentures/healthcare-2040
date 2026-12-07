@@ -3999,3 +3999,33 @@ Direct primary publisher HTML, Methods, Tables 1–5, attrition and Discussion i
 Comparison of Two Dementia Care Interventions and Usual Care on Days Spent at Home: The D-CARE Randomized Clinical Trial. J Am Geriatr Soc. Published online November 17, 2026. https://doi.org/10.1111/jgs.70838 ; https://pubmed.ncbi.nlm.nih.gov/43046128/ ; https://escholarship.org/uc/item/7cs3b1gf
 
 Indexed primary PubMed/publisher and university repository abstract checked 2026-12-07; direct retrieval blocked. Related report from same D-CARE trial, not independent replication. Author list and final pagination not independently verified; full analysis set, claims coverage, uncertainty and methods appraisal pending.
+
+## E781
+Bean AM, Payne RE, Parsons G, et al. Reliability of LLMs as medical assistants for the general public: a randomized preregistered study. Nat Med. 2026;32(2):609–615. https://doi.org/10.1038/s41591-025-04074-y ; https://pubmed.ncbi.nlm.nih.gov/41663592/
+
+Primary PubMed abstract, figures and disclosures inspected 2026-12-07. Preregistered randomized simulated-scenario study, not patient outcome trial. 1298 participants randomized; scenario observations not independent patients. Linked correction E782.
+
+## E782
+Bean AM, Payne RE, Parsons G, et al. Author Correction: Reliability of LLMs as medical assistants for the general public: a randomized preregistered study. Nat Med. 2026;32(5):1937. https://doi.org/10.1038/s41591-026-04404-8 ; https://pubmed.ncbi.nlm.nih.gov/41998345/
+
+Crossmark and indexed correction text including institutional reproduction checked 2026-12-07. Published 17 April 2026; erroneous axis tick labels in both panels of Fig. 2a. Not independent evidence; direct PubMed correction access blocked.
+
+## E783
+Tao X, Zhou S, Ding K, et al. An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial. Nat Med. 2026;32:934–942. https://doi.org/10.1038/s41591-025-04176-7 ; https://pubmed.ncbi.nlm.nih.gov/41555035/
+
+Indexed primary abstract, publisher passages, metadata and Crossmark checked 2026-12-07; direct article retrieval blocked. 2069 randomized, two Chinese health centers; specialist care retained. Crossmark records 27 January update to affiliation and reference journal names. Compute/technical support and affiliations require full conflict assessment.
+
+## E784
+Ramaswamy A, Tyagi A, Hugo H, et al. ChatGPT Health performance in a structured test of triage recommendations. Nat Med. 2026;32:1671–1675. https://doi.org/10.1038/s41591-026-04297-7 ; https://pubmed.ncbi.nlm.nih.gov/41731097/
+
+Indexed primary PubMed, PMC and publisher passages checked 2026-12-07; direct publisher retrieval blocked. Factorial scripted scenarios; snapshot specific; response denominator, not clinical incidence. No comparison to patient outcomes or later versions.
+
+## E785
+Jia E, Omar M, Barash Y, et al. OpenEvidence errs on the safe side in a structured test of triage recommendations. Int J Med Inform. 2026;222:106687. https://doi.org/10.1016/j.ijmedinf.2026.106687 ; https://pubmed.ncbi.nlm.nih.gov/42673790/
+
+Direct primary PubMed abstract and disclosures checked 2026-12-07. Shared scripted benchmark with earlier ChatGPT Health report; historical, not concurrently randomized comparison; clinician-facing tool. Refusals and missing recommendations matter. Full paired scenario-level analysis pending.
+
+## E786
+Patwardhan A, Verma N, Barman P, et al. Patient-Facing AI System for Symptom Guidance Using Simulated Encounters and Physician Review: Analytical Validation Study. JMIR Form Res. 2026;10:e103419. https://doi.org/10.2196/103419 ; https://www.jmir.org/2026/1/e103419 ; https://pubmed.ncbi.nlm.nih.gov/42615486/
+
+Primary publisher HTML Methods and Tables 2–5 inspected 2026-12-07. Synthetic enriched sample, physician plurality labels; locked configuration. All authors affiliated with developer. Two undertriage criteria failed; table interval formatting discrepancy flagged. No prospective outcomes or independent appraisal.

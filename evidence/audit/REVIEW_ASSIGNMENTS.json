@@ -7277,6 +7277,121 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Same trial family; death and institutional days jointly affect measure; full analysis population, confidence intervals and claims coverage not verified."
+    },
+    {
+      "claim": "C504",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E781",
+        "E782"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Ten hypothetical cases; repeated cases and participants; not clinical outcomes. Correction to Fig. 2a tick labels, not a second study."
+    },
+    {
+      "claim": "C505",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E781",
+        "E782"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Different interaction and scoring contexts; contrast not causal effect of autonomous care. No clinical safety or present-product estimate."
+    },
+    {
+      "claim": "C506",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E783"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Specialist consultation retained. No isolated system-wide time savings, diagnosis accuracy, clinical outcome or clinician-substitution effect."
+    },
+    {
+      "claim": "C507",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E783"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Measurement scales and reporting/response bias require full-text review. Same trial, not replication; not actual treatment completion."
+    },
+    {
+      "claim": "C508",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E784"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Repeated variants, not independent patients; enriched scenario distribution and model snapshot. Do not estimate real-world harm incidence."
+    },
+    {
+      "claim": "C509",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E785",
+        "E784"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Not contemporaneous head-to-head trial; 449 of 480 clear cases yielded recommendations; exclusions and refusal accounting require full review. No consumer suitability or model-wide ranking."
+    },
+    {
+      "claim": "C510",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E786"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Thresholds study-specific, not universally acceptable. Reference disagreement, spectrum, model version, developer affiliations and Table 3 interval typography require appraisal."
+    },
+    {
+      "claim": "C511",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E786"
+      ],
+      "theme_ids": [
+        "T61"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Subset selection changes difficulty; cannot substitute for all eligible cases. Overtriage success does not offset failed undertriage criteria; no clinical deployment claim."
     }
   ]
 }
