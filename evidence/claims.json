@@ -7857,7 +7857,7 @@
       "design": "Randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Simulated preset-based OTC devices, not all self-fitting technologies; completer denominator."
+      "limitations": "Simulated preset-based OTC devices; 245 of 290 intervention recipients completed. Global score was analyzed per protocol; both confidence intervals include the trial's 0.3-point importance threshold. The intention-to-treat analysis was limited to the use score."
     },
     {
       "id": "C489",

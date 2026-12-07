@@ -3941,14 +3941,14 @@ Lin FR, Pike JR, Albert MS, et al. Hearing intervention versus health education 
 Primary PubMed abstract, figure captions and disclosures inspected 2026-12-07. Overall cognitive outcome null; prespecified recruitment-source interaction. Selected older adults, unmasked treatment; independent appraisal and full protocol review pending.
 
 ## E769
-De Sousa KC, Manchaiah V, Moore DR, et al. Effectiveness of an Over-the-Counter Self-fitting Hearing Aid Compared With an Audiologist-Fitted Hearing Aid: A Randomized Clinical Trial. JAMA Otolaryngol Head Neck Surg. 2023. https://doi.org/10.1001/jamaoto.2023.0376 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10102918/
+De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an Over-the-Counter Self-fitting Hearing Aid Compared With an Audiologist-Fitted Hearing Aid: A Randomized Clinical Trial. JAMA Otolaryngol Head Neck Surg. 2023;149(6):522–530. https://doi.org/10.1001/jamaoto.2023.0376 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10102918/
 
 Primary PMC HTML abstract, methods, limitations and funding text inspected 2026-12-07. One commercially available device, six weeks, 68 randomized and 64 analyzed, nonblinded; remote support available on request after week two. Device and software support supplied by funder. No independent appraisal.
 
 ## E770
-Wu YH, et al. Hearing Aid Service Models, Technology, and Patient Outcomes: A Randomized Clinical Trial. JAMA Otolaryngol Head Neck Surg. 2025;151(7):684–692. https://doi.org/10.1001/jamaoto.2025.1008 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12082484/
+Wu YH, Stangl E, Branscome K, Oleson J, Ricketts T. Hearing Aid Service Models, Technology, and Patient Outcomes: A Randomized Clinical Trial. JAMA Otolaryngol Head Neck Surg. 2025;151(7):684–692. https://doi.org/10.1001/jamaoto.2025.1008 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12082484/
 
-Primary PMC HTML abstract and methods inspected 2026-12-07. Two-site six-arm factorial trial, 245 completers, simulated preset-based OTC devices; seven-week endpoint. Independent appraisal, complete flow and disclosures review pending.
+Primary PMC HTML methods, flow description, Table 2 and disclosures rechecked 2026-12-07. Of 290 intervention recipients, 245 completed; the global score analysis was per protocol. Preset-based simulated OTC, six to seven weeks. NIH funding and Signia nonfinancial support reported. Independent appraisal pending.
 
 ## E771
 Nieman CL, Betz J, et al. Effect of a Community Health Worker–Delivered Personal Sound Amplification Device on Self-Perceived Communication Function in Older Adults With Hearing Loss: A Randomized Clinical Trial. JAMA. 2022;328(23):2324–2333. https://doi.org/10.1001/jama.2022.21820 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9856971/
