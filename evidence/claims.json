@@ -7794,6 +7794,102 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Proxy and patient reports need separate provenance; caregiver burden not assessed, app access and actual exposure differ."
+    },
+    {
+      "id": "C485",
+      "type": "observation",
+      "text": "ACHIEVE randomized 977 adults aged 70–84; the overall three-year global cognitive change difference was 0.002 SD (95% CI −0.077 to 0.081; p=0.96).",
+      "sources": [
+        "E768"
+      ],
+      "locator": "Primary abstract and methods/figure text as recorded in source register",
+      "setting": "Four US community study sites",
+      "comparator": "Hearing intervention versus active health education",
+      "outcome": "Global cognition at three years",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No overall cognitive benefit demonstrated; not incident dementia prevention."
+    },
+    {
+      "id": "C486",
+      "type": "observation",
+      "text": "ACHIEVE reported a prespecified recruitment-source interaction for cognitive change (p=0.010).",
+      "sources": [
+        "E768"
+      ],
+      "locator": "Primary abstract and methods/figure text as recorded in source register",
+      "setting": "Same randomized trial",
+      "comparator": "ARIC versus newly recruited volunteers",
+      "outcome": "Treatment-effect heterogeneity",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Subgroup heterogeneity is not a universal patient selection rule; no independent confirmation."
+    },
+    {
+      "id": "C487",
+      "type": "observation",
+      "text": "Of 68 randomized adults, 64 were analyzed; authors reported no meaningful between-group differences at six weeks with one supported self-fitting device versus best-practice fitting of the same device.",
+      "sources": [
+        "E769"
+      ],
+      "locator": "Primary abstract and methods/figure text as recorded in source register",
+      "setting": "University of Pretoria trial",
+      "comparator": "Supported self-fitting versus audiologist fitting",
+      "outcome": "Self-reported and speech-in-noise measures",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Short follow-up, one device and nonblinding; not class-wide safety or equivalence."
+    },
+    {
+      "id": "C488",
+      "type": "observation",
+      "text": "Among 245 completers, adjusted week-seven EMA-GHABP global scores favored best-practice audiologist care over limited-support and independent preset OTC pathways by 0.33 (95% CI 0.14–0.52) and 0.32 (0.13–0.51) points, respectively, on a 1–5 scale.",
+      "sources": [
+        "E770"
+      ],
+      "locator": "Primary abstract and methods/figure text as recorded in source register",
+      "setting": "Two US research sites",
+      "comparator": "Three service models and two technology levels",
+      "outcome": "Ecological momentary patient-reported hearing benefit",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Simulated preset-based OTC devices, not all self-fitting technologies; completer denominator."
+    },
+    {
+      "id": "C489",
+      "type": "observation",
+      "text": "HEARS randomized 151 older adults; three-month estimated HHIE-S change favored community-worker delivery of amplification and instruction over wait-list by −12.98 points (95% CI −15.51 to −10.42); 136 completed primary follow-up.",
+      "sources": [
+        "E771"
+      ],
+      "locator": "Primary abstract and methods/figure text as recorded in source register",
+      "setting": "13 Baltimore community sites",
+      "comparator": "Community-worker intervention versus wait-list",
+      "outcome": "Self-perceived communication function at three months",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Unmasked, no sham or active audiology comparator; missing outcomes and disclosure considerations."
+    },
+    {
+      "id": "C490",
+      "type": "observation",
+      "text": "A September 2026 review reported seven randomized trials (1,092 participants); pooled patient-reported hearing benefit SMD 0.01 (95% CI −0.44 to 0.46; I² 89.2%), with very low certainty.",
+      "sources": [
+        "E772"
+      ],
+      "locator": "Primary abstract and methods/figure text as recorded in source register",
+      "setting": "Systematic review of heterogeneous trials",
+      "comparator": "Self-fitting versus professional fitting",
+      "outcome": "Patient-reported hearing benefit",
+      "design": "Systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No equivalence established; sparse inconclusive safety data; overlapping primary reports."
     }
   ]
 }
