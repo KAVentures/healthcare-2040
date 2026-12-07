@@ -106,3 +106,7 @@ Reported mean difference 0.31 (95% CI −0.03 to 0.65), P=.04. Preserve both val
 ## 7 December 2026 — E767 analysis and registry checks
 
 Review the reported EQ-5D-5L contrast orientation and responder OR 2.04 interval 1.29–2.22 (same displayed interval as VAS OR 1.69), exact analysis, dated local registration/protocol and observed-survivor population. The responder OR is deliberately not promoted. Later ClinicalTrials.gov registration does not establish lack of earlier local registration. [Primary article](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2849792) · [registry](https://clinicaltrials.gov/study/NCT07475312) · [targeted review](../../research/evidence-reviews/2026-oncology-symptom-response.md).
+
+## 7 December 2026 — SMART4MD analysis and denominator discrepancy (E779)
+
+The reported model-based primary contrast and protocol-described permutation analysis do not agree in statistical significance. The participant totals also differ across Methods, Table 1, abstract and attrition discussion. Preserve source-specific counts; independent review must reconcile CONSORT flow, dated analysis plan, estimands, missingness and corrections. See C500–C502 and [primary publisher HTML](https://www.jmir.org/2026/1/e83123). Do not infer fraud, automatically reject the result, or advertise definitive improvement.

@@ -7165,6 +7165,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify outcome-specific heterogeneity, confidence intervals, effect direction and certainty; no common overall benefit or independent participant total."
+    },
+    {
+      "claim": "C496",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E776"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. No superiority; not equivalence. Small usual-care arm and substantial death/withdrawal; no isolated AI effect."
+    },
+    {
+      "claim": "C497",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E776"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Do not equate complete follow-up among survivors with overall retention; outcomes after death require explicit estimand."
+    },
+    {
+      "claim": "C498",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E777"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Different intervention, population and horizon from D-CARE; numeric primary interval requires full-table reconciliation; secondary outcomes and uncertainty warrant appraisal."
+    },
+    {
+      "claim": "C499",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E778"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Control received intervention after first month; no active comparator, no isolation of chatbot effect, no evidence of clinical service substitution."
+    },
+    {
+      "claim": "C500",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E779"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Different estimands/analyses; protocol-described test and model result both preserved; clinical importance uncertain, post hoc analysis choices require appraisal."
+    },
+    {
+      "claim": "C501",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E779"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Do not extrapolate app reminders to medication safety, cognitive improvement or caregiver relief."
+    },
+    {
+      "claim": "C502",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E779"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Abstract uses 429/1083 and Discussion uses 539/544 arm denominators; Methods report 1083 enrolled and 26 caregiver-change exclusions; reconcile flow and analysis sets before publication; do not silently substitute totals."
+    },
+    {
+      "claim": "C503",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E780"
+      ],
+      "theme_ids": [
+        "T60"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, comparator, outcome, missingness, analysis choices and publication identity. Same trial family; death and institutional days jointly affect measure; full analysis population, confidence intervals and claims coverage not verified."
     }
   ]
 }

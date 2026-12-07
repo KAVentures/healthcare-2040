@@ -1313,6 +1313,27 @@
       ],
       "qualification": "Preserve active comparator scope, co-primary null outcomes, exploratory nonrandomized therapist contact, heterogeneous short-term review and multicomponent decision quality. No automatic surgical selection or isolated AI outcome effect.",
       "review_status": "pending"
+    },
+    {
+      "id": "T60",
+      "title": "Dementia care, cognitive support, caregiver wellbeing and continuity",
+      "chapters": {
+        "policymakers": "Commission dementia services around patient and caregiver outcomes",
+        "healthcare-professionals": "Preserve consent, provenance and clinical responsibility in cognitive support",
+        "public": "Living with cognitive impairment: support should respect your choices"
+      },
+      "claims": [
+        "C496",
+        "C497",
+        "C498",
+        "C499",
+        "C500",
+        "C501",
+        "C502",
+        "C503"
+      ],
+      "qualification": "Separate patient and caregiver outcomes, MCI and dementia populations, conventional services, waitlist AI-containing bundle, same-trial follow-up, analysis discrepancy and missingness. No disease modification or caregiver substitution claim.",
+      "review_status": "pending"
     }
   ]
 }

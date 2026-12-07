@@ -3974,3 +3974,28 @@ Primary PubMed abstract and bibliographic identity checked 2026-12-07. Single-ce
 Wang Y, Wang K, Xian F, et al. Digital versus in-person physical therapy for osteoarthritis pain and function. NPJ Digit Med. 2026;9(1):912. https://doi.org/10.1038/s41746-026-02998-4 ; https://pubmed.ncbi.nlm.nih.gov/43052365/
 
 Primary PubMed abstract, metadata, figure descriptions and disclosures checked 2026-12-07; PMC and publisher HTML access blocked. Review search through 31 March 2025, 14 randomized trials, predominantly knee OA; therapist-guided digital versus supervised in-person care. Risk of bias, outcome scaling, exact certainty and overlapping trials require full-text independent review. Not a new trial or AI-effect estimate.
+
+## E776
+Reuben DB, Gill TM, Stevens A, et al. Health System, Community-Based, or Usual Dementia Care for Persons With Dementia and Caregivers: The D-CARE Randomized Clinical Trial. JAMA. 2025;333(11):950–961. https://doi.org/10.1001/jama.2024.25056 ; https://pubmed.ncbi.nlm.nih.gov/39878968/
+
+Indexed primary PubMed abstract, PMC and publisher passages checked 2026-12-07; direct PubMed/PMC access blocked. Pragmatic trial of 2176 dyads; small usual-care arm, community-dwelling selected population; death and attrition. Independent full-text and analysis-plan appraisal pending.
+
+## E777
+Possin KL, Merrilees JJ, Dulaney S, et al. Effect of Collaborative Dementia Care via Telephone and Internet on Quality of Life, Caregiver Well-being, and Health Care Use: The Care Ecosystem Randomized Clinical Trial. JAMA Intern Med. 2019;179(12):1658–1667. https://doi.org/10.1001/jamainternmed.2019.4101 ; https://pubmed.ncbi.nlm.nih.gov/31566651/
+
+Indexed primary abstract and publisher text checked 2026-12-07; direct PubMed and PMC blocked. 780 dyads, 12 months, human care navigation. Numerical primary QoL interval requires Table 2 reconciliation; no numeric effect promoted. No isolated AI effect.
+
+## E778
+Cheng ST, Ng PHF. Intervention Without Borders – an Automated Self-Guided AI-Enhanced Psychoeducation Intervention for Dementia Caregivers: Parallel-Group Randomized Waitlist-Controlled Trial. Am J Geriatr Psychiatry. 2026;34(10):1284–1296. https://doi.org/10.1016/j.jagp.2026.01.001 ; https://pubmed.ncbi.nlm.nih.gov/41644333/
+
+Primary PubMed abstract and disclosures directly opened 2026-12-07. Multicomponent intervention, waitlist crossover after month one; selected caregivers with depressive symptoms; internet recruitment. No active comparator or component randomization; full text and adverse-event appraisal pending.
+
+## E779
+Ghani Z, Thant PE, Saha S, et al. Effects of the Digital App “Support, Monitoring and Reminder Technology for Mild Dementia” (SMART4MD) on People With Mild Cognitive Impairment and Their Informal Caregivers: 18-Month Multicenter Pragmatic Randomized Controlled Trial. J Med Internet Res. 2026;28:e83123. https://doi.org/10.2196/83123 ; https://www.jmir.org/2026/1/e83123 ; https://pubmed.ncbi.nlm.nih.gov/42497412/
+
+Direct primary publisher HTML, Methods, Tables 1–5, attrition and Discussion inspected 2026-12-07. Mixed model primary result positive; protocol-described permutation analysis null. Inconsistent participant totals/attrition denominators; preserve exact report-specific counts, no reconciliation inferred. Trial registration NCT03325699; no independent appraisal.
+
+## E780
+Comparison of Two Dementia Care Interventions and Usual Care on Days Spent at Home: The D-CARE Randomized Clinical Trial. J Am Geriatr Soc. Published online November 17, 2026. https://doi.org/10.1111/jgs.70838 ; https://pubmed.ncbi.nlm.nih.gov/43046128/ ; https://escholarship.org/uc/item/7cs3b1gf
+
+Indexed primary PubMed/publisher and university repository abstract checked 2026-12-07; direct retrieval blocked. Related report from same D-CARE trial, not independent replication. Author list and final pagination not independently verified; full analysis set, claims coverage, uncertainty and methods appraisal pending.

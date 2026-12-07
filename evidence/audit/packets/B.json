@@ -6030,6 +6030,206 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C496",
+      "priority": "first-pass",
+      "proposition": "D-CARE randomized 2,176 person-caregiver dyads (1,016 health-system care, 1,016 community care, 144 usual care); neither co-primary behavioral symptom nor caregiver strain outcome showed a significant difference among the interventions at 18 months.",
+      "design": "Randomized trial",
+      "setting": "Four US sites, selected community-dwelling people with dementia and caregivers",
+      "comparator": "Health-system specialist or community consultant versus usual care and each other",
+      "outcome": "Patient behavioral symptoms and caregiver strain",
+      "existing_locator": "Indexed primary abstract and selected publisher passages",
+      "existing_limitations": "No superiority; not equivalence. Small usual-care arm and substantial death/withdrawal; no isolated AI effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E776",
+          "locator": "https://doi.org/10.1001/jama.2024.25056",
+          "preferred_source_id": "E776"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C497",
+      "priority": "first-pass",
+      "proposition": "D-CARE reported 1,343 participants completing 18 months (62% of enrolled, 91% of those alive and not withdrawn); 514 people with dementia died and 191 withdrew during follow-up.",
+      "design": "Randomized trial",
+      "setting": "Same D-CARE study",
+      "comparator": "Trial follow-up accounting",
+      "outcome": "Follow-up, death and withdrawal",
+      "existing_locator": "Indexed primary abstract and selected publisher passages",
+      "existing_limitations": "Do not equate complete follow-up among survivors with overall retention; outcomes after death require explicit estimand.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E776",
+          "locator": "https://doi.org/10.1001/jama.2024.25056",
+          "preferred_source_id": "E776"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C498",
+      "priority": "first-pass",
+      "proposition": "The Care Ecosystem trial enrolled 780 dyads and reported improved patient quality of life and secondary reductions in ED visits, caregiver depression and burden versus usual care at 12 months.",
+      "design": "Randomized trial",
+      "setting": "Three US states",
+      "comparator": "Human collaborative care via phone/internet versus usual care",
+      "outcome": "Patient quality of life; secondary utilization and caregiver measures",
+      "existing_locator": "Indexed primary abstract and selected publisher passages",
+      "existing_limitations": "Different intervention, population and horizon from D-CARE; numeric primary interval requires full-table reconciliation; secondary outcomes and uncertainty warrant appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E777",
+          "locator": "https://doi.org/10.1001/jamainternmed.2019.4101",
+          "preferred_source_id": "E777"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C499",
+      "priority": "first-pass",
+      "proposition": "PDC30 randomized 274 caregivers recruited online from 43 countries; month-one reported standardized effects were −0.37 for depression, −0.34 for burden and +0.42 for positive gains; anxiety did not show an intervention effect.",
+      "design": "Randomized trial",
+      "setting": "Selected adult relatives providing at least 10 weekly care hours and PHQ-9 at least 5",
+      "comparator": "AI-enhanced multicomponent self-guided support versus waitlist",
+      "outcome": "Caregiver self-reported depressive symptoms and secondary outcomes",
+      "existing_locator": "Primary PubMed abstract and disclosures",
+      "existing_limitations": "Control received intervention after first month; no active comparator, no isolation of chatbot effect, no evidence of clinical service substitution.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E778",
+          "locator": "https://doi.org/10.1016/j.jagp.2026.01.001",
+          "preferred_source_id": "E778"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C500",
+      "priority": "first-pass",
+      "proposition": "SMART4MD reported a site-adjusted mixed-model 18-month composite QoL-AD contrast of +0.746 points (95% CI 0.07–1.42; p=.03); the protocol-described permutation test of change was nonsignificant (p=.45).",
+      "design": "Randomized trial",
+      "setting": "Selected people with mild cognitive impairment in Sweden and Spain, with caregiver",
+      "comparator": "Tablet app plus routine care versus routine care",
+      "outcome": "Composite patient/proxy quality of life at 18 months",
+      "existing_locator": "Publisher HTML Methods, Tables 1–5, Attrition and Discussion",
+      "existing_limitations": "Different estimands/analyses; protocol-described test and model result both preserved; clinical importance uncertain, post hoc analysis choices require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E779",
+          "locator": "https://doi.org/10.2196/83123",
+          "preferred_source_id": "E779"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C501",
+      "priority": "first-pass",
+      "proposition": "SMART4MD did not demonstrate significant confirmatory effects on cognition, medication adherence, EQ-5D or caregiver burden at 18 months.",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Same trial and comparator",
+      "outcome": "Confirmatory patient and caregiver outcomes",
+      "existing_locator": "Publisher HTML Methods, Tables 1–5, Attrition and Discussion",
+      "existing_limitations": "Do not extrapolate app reminders to medication safety, cognitive improvement or caregiver relief.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E779",
+          "locator": "https://doi.org/10.2196/83123",
+          "preferred_source_id": "E779"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C502",
+      "priority": "first-pass",
+      "proposition": "SMART4MD Table 1 lists 537 intervention and 541 control dyads; Table 2 reports 289 and 314 with the composite outcome at 18 months. Attrition text reports 225/537 and 204/541 failing to respond to all outcomes.",
+      "design": "Randomized trial",
+      "setting": "Same trial",
+      "comparator": "Descriptive trial accounting",
+      "outcome": "Outcome-specific ascertainment and follow-up",
+      "existing_locator": "Publisher HTML Methods, Tables 1–5, Attrition and Discussion",
+      "existing_limitations": "Abstract uses 429/1083 and Discussion uses 539/544 arm denominators; Methods report 1083 enrolled and 26 caregiver-change exclusions; reconcile flow and analysis sets before publication; do not silently substitute totals.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E779",
+          "locator": "https://doi.org/10.2196/83123",
+          "preferred_source_id": "E779"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C503",
+      "priority": "first-pass",
+      "proposition": "A November 2026 D-CARE follow-up report did not find significant differences in days spent at home over 18 months among health-system, community-based and usual-care groups.",
+      "design": "Related randomized trial analysis",
+      "setting": "Related claims-based D-CARE analysis",
+      "comparator": "Three D-CARE assignments",
+      "outcome": "Days alive and outside inpatient/institutional care",
+      "existing_locator": "Indexed primary abstract and selected publisher passages",
+      "existing_limitations": "Same trial family; death and institutional days jointly affect measure; full analysis population, confidence intervals and claims coverage not verified.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E780",
+          "locator": "https://doi.org/10.1111/jgs.70838",
+          "preferred_source_id": "E780"
+        }
+      ],
+      "themes": [
+        "T60"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
