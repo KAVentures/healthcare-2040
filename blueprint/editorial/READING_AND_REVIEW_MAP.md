@@ -1,10 +1,10 @@
 # Cross-edition reading and review map
 
-Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 6 December 2026. Pinned structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
+Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 7 December 2026. Pinned structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 57 registered themes to actual headings in all three manuscripts at the revision containing this updated map. The previous checkpoint is commit [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3); the current map is reproducible from this revision. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 58 registered themes to actual headings in all three manuscripts at the revision containing this updated map. The previous checkpoint is commit [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3); the current map is reproducible from this revision. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -67,16 +67,17 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T55: Atrial fibrillation, accountable treatment selection and changing eligibility | 14 | [Fund appropriate cardiovascular prevention, not prescription volume](../policymakers/BOOK.md#fund-appropriate-cardiovascular-prevention-not-prescription-volume) | [Separate rhythm detection, treatment eligibility and clinical outcomes](../healthcare-professionals/BOOK.md#separate-rhythm-detection-treatment-eligibility-and-clinical-outcomes) | [Better heart monitoring should lead to informed choices](../public/BOOK.md#better-heart-monitoring-should-lead-to-informed-choices) |
 | T56: Post-infection recovery, active transitional care and monitoring burden | 9 | [Fund recovery after serious infection, not monitoring volume](../policymakers/BOOK.md#fund-recovery-after-serious-infection-not-monitoring-volume) | [Make post-sepsis support accountable and responsive](../healthcare-professionals/BOOK.md#make-post-sepsis-support-accountable-and-responsive) | [Recovery after serious infection needs more than an app](../public/BOOK.md#recovery-after-serious-infection-needs-more-than-an-app) |
 | T57: Cancer treatment and palliative care: patient-reported symptoms, response and quality of life | 9 | [Fund responsive symptom services throughout cancer care](../policymakers/BOOK.md#fund-responsive-symptom-services-throughout-cancer-care) | [Treat patient-reported symptoms as clinical obligations, not dashboard data](../healthcare-professionals/BOOK.md#treat-patient-reported-symptoms-as-clinical-obligations-not-dashboard-data) | [Cancer care should listen and respond between visits](../public/BOOK.md#cancer-care-should-listen-and-respond-between-visits) |
+| T58: Hearing care, communication, choice and supported fitting | 6 | [Fund hearing care for communication and choice](../policymakers/BOOK.md#fund-hearing-care-for-communication-and-choice) | [Separate supported fitting, clinical assessment and functional hearing outcomes](../healthcare-professionals/BOOK.md#separate-supported-fitting-clinical-assessment-and-functional-hearing-outcomes) | [Better hearing care should help people communicate on their own terms](../public/BOOK.md#better-hearing-care-should-help-people-communicate-on-their-own-terms) |
 
 ## Structural validation
 
-At this structural checkpoint all 171 theme-to-edition entries resolved to 193 heading references, including expanded numeric ranges. All 484 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 174 theme-to-edition entries resolved to 196 heading references, including expanded numeric ranges. All 490 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 41187 | 377 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 30797 | 247 | 0 | 0 | 0 | 0 | 0 |
-| public | 28165 | 214 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 41558 | 381 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 31245 | 252 | 0 | 0 | 0 | 0 | 0 |
+| public | 28551 | 218 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

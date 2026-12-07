@@ -7010,6 +7010,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C485",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E768"
+      ],
+      "theme_ids": [
+        "T58"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify active health-education comparator, cluster/site handling, cognitive instrument, analysis population, missingness, follow-up, effect orientation and disclosure. No incident-dementia prevention claim."
+    },
+    {
+      "claim": "C486",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E768"
+      ],
+      "theme_ids": [
+        "T58"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify prespecified recruitment-source interaction, subgroup baseline differences, multiplicity, model and uncertainty, generalizability and lack of independent replication. No automated eligibility rule."
+    },
+    {
+      "claim": "C487",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E769"
+      ],
+      "theme_ids": [
+        "T58"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify exact intervention device, remote-support timing, randomization, attrition, comparator fitting procedure, speech-in-noise and reported outcome measures, device/funder relationships and absence of formal equivalence inference."
+    },
+    {
+      "claim": "C488",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E770"
+      ],
+      "theme_ids": [
+        "T58"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify factorial design, completer and randomized denominators, service versus technology contrasts, adjusted estimates and intervals, multiplicity and device scope. No generalized self-fitting inference."
+    },
+    {
+      "claim": "C489",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E771"
+      ],
+      "theme_ids": [
+        "T58"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify waiting-list comparison, unmasked reporting, community-worker training, missing follow-up, instrument direction and disclosures. No active-comparator efficacy inference."
+    },
+    {
+      "claim": "C490",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E772"
+      ],
+      "theme_ids": [
+        "T58"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify search dates, included trial overlap, statistical heterogeneity and effect estimates, author certainty ratings, sparse adverse-event data, and applicability. No equivalence or independent-trial duplication."
     }
   ]
 }
