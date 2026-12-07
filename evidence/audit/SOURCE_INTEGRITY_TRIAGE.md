@@ -110,3 +110,7 @@ Review the reported EQ-5D-5L contrast orientation and responder OR 2.04 interval
 ## 7 December 2026 — SMART4MD analysis and denominator discrepancy (E779)
 
 The reported model-based primary contrast and protocol-described permutation analysis do not agree in statistical significance. The participant totals also differ across Methods, Table 1, abstract and attrition discussion. Preserve source-specific counts; independent review must reconcile CONSORT flow, dated analysis plan, estimands, missingness and corrections. See C500–C502 and [primary publisher HTML](https://www.jmir.org/2026/1/e83123). Do not infer fraud, automatically reject the result, or advertise definitive improvement.
+
+## 7 December 2026 — public-interaction correction and analytical triage limits (E781–E786)
+
+E782 corrects two axis tick labels in E781 Fig. 2a; not an independent trial. E783 direct full-text retrieval was blocked; verify reported means, flow and updated metadata. E784 and E785 use a shared benchmark with a historical comparator, not concurrent randomization. E786 Table 3 urgent interval typography differs from abstract/Results; retain the latter (4.6–9.8%) without inventing a correction. The prespecified upper confidence limits for urgent and nonurgent undertriage failed; do not substitute the selected full-consensus urgent subset. See [targeted review](../../research/evidence-reviews/2026-patient-facing-ai-triage-access.md).

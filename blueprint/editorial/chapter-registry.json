@@ -1334,6 +1334,27 @@
       ],
       "qualification": "Separate patient and caregiver outcomes, MCI and dementia populations, conventional services, waitlist AI-containing bundle, same-trial follow-up, analysis discrepancy and missingness. No disease modification or caregiver substitution claim.",
       "review_status": "pending"
+    },
+    {
+      "id": "T61",
+      "title": "Patient-facing AI, interaction safety, triage and clinical access",
+      "chapters": {
+        "policymakers": "Commission patient-facing AI for completed access and safe escalation",
+        "healthcare-professionals": "Evaluate the interaction and receiving pathway, not just model answers",
+        "public": "Online health guidance should help you reach appropriate care"
+      },
+      "claims": [
+        "C504",
+        "C505",
+        "C506",
+        "C507",
+        "C508",
+        "C509",
+        "C510",
+        "C511"
+      ],
+      "qualification": "Separate simulated public interaction, retained specialist transitions, historical product comparisons, synthetic physician-reference validation, refusals and prespecified failure criteria. No generalized autonomous triage or replacement claim.",
+      "review_status": "pending"
     }
   ]
 }

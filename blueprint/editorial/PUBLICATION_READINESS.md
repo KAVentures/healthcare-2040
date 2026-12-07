@@ -146,3 +146,7 @@ Targeted review and implementation module integrated into all three editions, wi
 ## 7 December 2026: reproducible structural checkpoint
 
 At pinned input revision [c6e66c0d679e](https://github.com/KAVentures/healthcare-2040/tree/c6e66c0d679e8f24af04fb8e0fdb37b1567ccf23), the repository's existing pure release model was executed against the exact canonical registries in an isolated JavaScript environment. The compiler reported zero errors and zero warnings; 1650 structural assertions passed. All 9 generated outputs were compared byte-for-byte; one differed and was regenerated from the model. The registry includes 780 source records (771 distinct primary locator strings), 503 claims, 60 themes and 12 recommendations. The filesystem CLI and independent reproduction were not run. These checks do not establish completeness of primary evidence, scientific validity, accessibility, independent appraisal or clinical authorization.
+
+## 7 December 2026 — patient-facing interaction and access
+
+Added E781–E786, C504–C511 and T61; linked all three editions to the evidence review and proposed implementation design. Canonical compiler: zero errors and warnings; 1662 structural assertions passed; all nine generated outputs regenerated from exact inputs. The lexical footnote checks detected no duplicate, missing or unused IDs in the three editions. No independent appraisal, filesystem CLI execution, real stress testing or clinical authorization. See [targeted review](../../research/evidence-reviews/2026-patient-facing-ai-triage-access.md).

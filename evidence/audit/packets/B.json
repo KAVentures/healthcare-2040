@@ -6230,6 +6230,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C506",
+      "priority": "first-pass",
+      "proposition": "A randomized primary-to-specialist transition trial assigned 2069 participants to chatbot, staff-assisted chatbot or conventional transition; specialist consultation duration was 3.14 versus 4.41 minutes in chatbot-alone versus conventional groups (reported p<.001).",
+      "design": "Randomized service trial",
+      "setting": "Two Chinese health centers",
+      "comparator": "Chatbot preparation versus conventional transition",
+      "outcome": "Physician consultation duration",
+      "existing_locator": "Indexed primary abstract",
+      "existing_limitations": "Specialist consultation retained. No isolated system-wide time savings, diagnosis accuracy, clinical outcome or clinician-substitution effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E783",
+          "locator": "https://doi.org/10.1038/s41591-025-04176-7",
+          "preferred_source_id": "E783"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C507",
+      "priority": "first-pass",
+      "proposition": "The same trial reported patient-rated communication scores of 3.99 versus 3.44 and physician-rated coordination scores of 3.69 versus 1.73 for chatbot-alone versus conventional transition.",
+      "design": "Randomized service trial",
+      "setting": "Same trial",
+      "comparator": "Same groups",
+      "outcome": "Reported communication and coordination scales",
+      "existing_locator": "Indexed primary abstract",
+      "existing_limitations": "Measurement scales and reporting/response bias require full-text review. Same trial, not replication; not actual treatment completion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E783",
+          "locator": "https://doi.org/10.1038/s41591-025-04176-7",
+          "preferred_source_id": "E783"
+        }
+      ],
+      "themes": [
+        "T61"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

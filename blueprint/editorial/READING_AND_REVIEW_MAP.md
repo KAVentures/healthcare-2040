@@ -70,16 +70,17 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T58: Hearing care, communication, choice and supported fitting | 6 | [Fund hearing care for communication and choice](../policymakers/BOOK.md#fund-hearing-care-for-communication-and-choice) | [Separate supported fitting, clinical assessment and functional hearing outcomes](../healthcare-professionals/BOOK.md#separate-supported-fitting-clinical-assessment-and-functional-hearing-outcomes) | [Better hearing care should help people communicate on their own terms](../public/BOOK.md#better-hearing-care-should-help-people-communicate-on-their-own-terms) |
 | T59: Osteoarthritis: functional outcomes, rehabilitation access and preference-sensitive decisions | 6 | [Fund osteoarthritis care for function, access and informed choice](../policymakers/BOOK.md#fund-osteoarthritis-care-for-function-access-and-informed-choice) | [Compare osteoarthritis service models and decision quality separately](../healthcare-professionals/BOOK.md#compare-osteoarthritis-service-models-and-decision-quality-separately) | [Better joint care should improve everyday life and preserve choice](../public/BOOK.md#better-joint-care-should-improve-everyday-life-and-preserve-choice) |
 | T60: Dementia care, cognitive support, caregiver wellbeing and continuity | 8 | [Commission dementia services around patient and caregiver outcomes](../policymakers/BOOK.md#commission-dementia-services-around-patient-and-caregiver-outcomes) | [Preserve consent, provenance and clinical responsibility in cognitive support](../healthcare-professionals/BOOK.md#preserve-consent-provenance-and-clinical-responsibility-in-cognitive-support) | [Living with cognitive impairment: support should respect your choices](../public/BOOK.md#living-with-cognitive-impairment-support-should-respect-your-choices) |
+| T61: Patient-facing AI, interaction safety, triage and clinical access | 8 | [Commission patient-facing AI for completed access and safe escalation](../policymakers/BOOK.md#commission-patient-facing-ai-for-completed-access-and-safe-escalation) | [Evaluate the interaction and receiving pathway, not just model answers](../healthcare-professionals/BOOK.md#evaluate-the-interaction-and-receiving-pathway-not-just-model-answers) | [Online health guidance should help you reach appropriate care](../public/BOOK.md#online-health-guidance-should-help-you-reach-appropriate-care) |
 
 ## Structural validation
 
-At this structural checkpoint all 180 theme-to-edition entries resolved to 202 heading references, including expanded numeric ranges. All 503 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 183 theme-to-edition entries resolved to 205 heading references, including expanded numeric ranges. All 511 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 42326 | 388 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 31813 | 257 | 0 | 0 | 0 | 0 | 0 |
-| public | 29168 | 223 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 42832 | 394 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 32323 | 263 | 0 | 0 | 0 | 0 | 0 |
+| public | 29556 | 227 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 
