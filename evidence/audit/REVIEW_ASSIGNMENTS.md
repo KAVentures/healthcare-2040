@@ -1,11 +1,11 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 495 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 503 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 115 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 234 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 242 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 65 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 48 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
@@ -507,5 +507,13 @@ Generated from the current canonical registers. Editorial triage only. 495 claim
 | C493 | B | first-pass | E774 | T59 | — |
 | C494 | B | first-pass | E775 | T59 | — |
 | C495 | B | first-pass | E775 | T59 | — |
+| C496 | B | first-pass | E776 | T60 | — |
+| C497 | B | first-pass | E776 | T60 | — |
+| C498 | B | first-pass | E777 | T60 | — |
+| C499 | B | first-pass | E778 | T60 | — |
+| C500 | B | first-pass | E779 | T60 | — |
+| C501 | B | first-pass | E779 | T60 | — |
+| C502 | B | first-pass | E779 | T60 | — |
+| C503 | B | first-pass | E780 | T60 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
