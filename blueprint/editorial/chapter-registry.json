@@ -1,6 +1,6 @@
 {
   "version": "0.3-draft.2",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
@@ -1252,6 +1252,28 @@
         "C460"
       ],
       "qualification": "Both primary trial results null; secondary mortality and subgroup inferiority observations exploratory or context-specific; preserve active usual care, device access, engagement, alert burden and correction. Neither trial isolates AI.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T57",
+      "title": "Cancer treatment and palliative care: patient-reported symptoms, response and quality of life",
+      "chapters": {
+        "policymakers": "Fund responsive symptom services throughout cancer care",
+        "healthcare-professionals": "Treat patient-reported symptoms as clinical obligations, not dashboard data",
+        "public": "Cancer care should listen and respond between visits"
+      },
+      "claims": [
+        "C476",
+        "C477",
+        "C478",
+        "C479",
+        "C480",
+        "C481",
+        "C482",
+        "C483",
+        "C484"
+      ],
+      "qualification": "Preserve primary survival null result, secondary quality of life and utilization, distinct palliative population, survivor/observed estimands, caregiver involvement, mortality and nursing response. Neither trial isolates AI.",
       "review_status": "pending"
     }
   ]

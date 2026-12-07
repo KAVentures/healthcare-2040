@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -6884,6 +6884,132 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Confirm enrollment unit, endpoints and follow-up, denominator and effect orientation, active comparator and receiving-service burden; review missingness, fidelity, contamination, subgroup multiplicity and transportability. No AI efficacy inference."
+    },
+    {
+      "claim": "C476",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E766"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C477",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E766"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C478",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E766"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C479",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E766"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C480",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E767"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C481",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E767"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C482",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E767"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C483",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E767"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
+    },
+    {
+      "claim": "C484",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E767"
+      ],
+      "theme_ids": [
+        "T57"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review eligibility, intervention and active comparator, analysis populations, endpoint hierarchy, mortality/missingness, multiplicity, proxy reports, workload and disclosures; verify protocol and correction status. Do not infer isolated AI effectiveness."
     }
   ]
 }

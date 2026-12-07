@@ -24,6 +24,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Medication transition assurance](implementation/workforce/MEDICATION_TRANSITION_ASSURANCE.md) · [Targeted evidence review](research/evidence-reviews/2026-medication-transition-targeting.md).
 
+[Oncology symptom response and patient-reported outcomes](implementation/workforce/ONCOLOGY_SYMPTOM_RESPONSE.md) · [Targeted evidence review](research/evidence-reviews/2026-oncology-symptom-response.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

@@ -1,15 +1,15 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 1308,
-    "edges": 1149,
-    "sources": 765,
-    "distinct_registered_primary_locators": 756,
+    "nodes": 1320,
+    "edges": 1167,
+    "sources": 767,
+    "distinct_registered_primary_locators": 758,
     "declared_source_alias_groups": 11,
     "declared_alias_source_records": 11,
-    "claims": 475,
+    "claims": 484,
     "recommendations": 12,
-    "themes": 56,
+    "themes": 57,
     "sources_without_registered_dependents": 353,
     "claims_without_registered_downstream": 0
   },
@@ -6836,6 +6836,33 @@
         "C474",
         "C475",
         "T27"
+      ]
+    },
+    {
+      "source": "E766",
+      "claims": 4,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C476",
+        "C477",
+        "C478",
+        "C479",
+        "T57"
+      ]
+    },
+    {
+      "source": "E767",
+      "claims": 5,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C480",
+        "C481",
+        "C482",
+        "C483",
+        "C484",
+        "T57"
       ]
     }
   ],
