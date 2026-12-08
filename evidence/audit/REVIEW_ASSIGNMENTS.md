@@ -1,12 +1,12 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 576 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 578 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 131 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 132 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 291 |
-| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 67 |
+| C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 68 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 54 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
@@ -588,5 +588,7 @@ Generated from the current canonical registers. Editorial triage only. 576 claim
 | C574 | B | first-pass | E824 | T69 | — |
 | C575 | C | first-pass | E825 | T39 | — |
 | C576 | A | first-pass | E038 | T02 | — |
+| C577 | A | first-pass | E090 | T02 | — |
+| C578 | C | first-pass | E003 | T04 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
