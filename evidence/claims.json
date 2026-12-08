@@ -8725,6 +8725,118 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Selected postrandomization subset; control arm's initial screening attendance uses a different denominator and is not an equivalent follow-up endpoint. Nine of 25 did not complete follow-up. No verified treatment completion, visual outcome or separate replication."
+    },
+    {
+      "id": "C543",
+      "type": "observation",
+      "text": "WHO's 2022 policy brief recommends decentralizing and integrating HCV testing and treatment, sharing tasks with appropriately trained non-specialist clinicians, and using point-of-care RNA and reflex RNA testing where applicable.",
+      "sources": [
+        "E806"
+      ],
+      "locator": "Official HTML overview",
+      "setting": "WHO global policy brief",
+      "comparator": "No randomized comparison",
+      "outcome": "Service delivery and diagnostic policy",
+      "design": "Official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Dated guidance; local eligibility, training and current rules require review."
+    },
+    {
+      "id": "C544",
+      "type": "observation",
+      "text": "In a New York 12-program stepped-wedge cluster randomized trial, 268/290 facilitated telemedicine participants versus 126/312 referred participants initiated antiviral treatment; observed sustained virologic response was 246/290 versus 106/312.",
+      "sources": [
+        "E807"
+      ],
+      "locator": "Primary HTML Table 2 and Results",
+      "setting": "Participants in opioid treatment programs, New York, 2017–2020",
+      "comparator": "Facilitated specialist telemedicine versus off-site referral",
+      "outcome": "Treatment initiation and observed sustained virologic response",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Required six months of opioid treatment enrollment and medication insurance; multicomponent conventional service, not AI."
+    },
+    {
+      "id": "C545",
+      "type": "observation",
+      "text": "In the same trial, multiply imputed ITT cure percentages were 90.3% versus 39.4%; adjusted log odds ratio 2.9 (95% CI 2.0–3.5).",
+      "sources": [
+        "E807"
+      ],
+      "locator": "Primary HTML abstract and model results",
+      "setting": "Same 602 participants",
+      "comparator": "Facilitated telemedicine versus referral",
+      "outcome": "Imputed cure and adjusted log odds",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Observed outcomes differ; 20 imputed datasets, adjustment for time and clustering. Log odds ratio is not risk ratio. Same cohort as C544."
+    },
+    {
+      "id": "C546",
+      "type": "observation",
+      "text": "In a 203-person rural Oregon randomized trial, 63/100 participants receiving peer-assisted telemedicine versus 16/103 receiving peer-assisted referral had viral clearance (RR 4.06, 95% CI 2.52–6.52). Treatment initiation was 85/100 versus 13/103.",
+      "sources": [
+        "E808"
+      ],
+      "locator": "Primary HTML Table 2 and Results",
+      "setting": "Seven rural Oregon counties, HCV viremia and recent drug use",
+      "comparator": "Peer-assisted telemedicine with medication delivery and adherence support versus peer-assisted referral",
+      "outcome": "Viral clearance and initiation",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Both groups completed pretreatment labs before allocation. Clearance includes spontaneous clearance; not identical to cure among treated. Missing data and pandemic context."
+    },
+    {
+      "id": "C547",
+      "type": "observation",
+      "text": "Among treatment initiators in the Oregon trial, viral clearance was 63/85 versus 10/13 (RR 0.96, 95% CI 0.67–1.33); six comparator noninitiators cleared spontaneously.",
+      "sources": [
+        "E808"
+      ],
+      "locator": "Primary HTML Results, Fig 3",
+      "setting": "Postrandomization treatment initiators",
+      "comparator": "Descriptive conditional comparison",
+      "outcome": "Viral clearance among initiators",
+      "design": "Secondary conditional analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection after allocation; not a randomized treatment efficacy comparison or equivalence result. Reinfection and failure not distinguished."
+    },
+    {
+      "id": "C548",
+      "type": "observation",
+      "text": "A 150-person 2026 rural New England randomized trial reported antiviral initiation 43/75 versus 20/75 (RR 2.15, 95% CI 1.41–3.28) and viral clearance 28/75 versus 14/75 (RR 2.00, 95% CI 1.15–3.49) with mobile telemedicine versus enhanced referral.",
+      "sources": [
+        "E809"
+      ],
+      "locator": "Primary HTML abstract, Results, Tables 2–3",
+      "setting": "Three rural New Hampshire and Vermont counties",
+      "comparator": "Mobile telemedicine with syringe services versus facilitated referral with syringe services",
+      "outcome": "Initiation and viral clearance",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selected insured English-speaking adults; 24 versus 16 missing clearance outcomes; conservative ITT treats missing as negative. Bundled service, no AI-specific effect."
+    },
+    {
+      "id": "C549",
+      "type": "observation",
+      "text": "The same trial did not detect an effect on reported abstention from sharing injection equipment (RR 0.95, 95% CI 0.68–1.32).",
+      "sources": [
+        "E809"
+      ],
+      "locator": "Primary HTML abstract and Results",
+      "setting": "Same 150 randomized participants",
+      "comparator": "Mobile telemedicine versus enhanced referral",
+      "outcome": "Reported equipment sharing abstention",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-report, open label, missingness and multiple outcomes; not evidence of equivalence or reduced transmission. Same trial as C548."
     }
   ]
 }

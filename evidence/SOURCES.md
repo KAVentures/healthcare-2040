@@ -4124,3 +4124,23 @@ Primary PMC HTML, results and discussion inspected 2026-12-08. Hold-out slides, 
 Hawaria D, Ewnetu Y, Kamugisha H, et al. Artificial Intelligence–Supported Automated Microscopy for Malaria Diagnosis: A Multicenter Study. Clin Infect Dis. 2026. https://doi.org/10.1093/cid/ciag484 ; https://pubmed.ncbi.nlm.nih.gov/42814025/
 
 Primary PubMed and publisher HTML Methods, Tables 2–4, Discussion and funding inspected 2026-12-08. Three sites in Ethiopia and Ghana, 2,201 samples. Manufacturer Noul funded study and compensated expenses of one author; authors reported no conflicts. Table 2 and prose disagree on some P. vivax denominators and percentages; malformed intervals; no inferred correction. Mixed infections not directly reported, quantification underestimated; not powered for differences among diagnostic tools.
+
+## E806
+World Health Organization. Updated recommendations on simplified service delivery and diagnostics for hepatitis C infection. Policy brief, 24 June 2022. ISBN 978-92-4-005269-7. https://www.who.int/publications/i/item/9789240052697
+
+Official HTML summary inspected 2026-12-08; PDF not inspected. Dated policy, not causal evidence.
+
+## E807
+Talal AH, Markatou M, Liu A, et al. Integrated Hepatitis C–Opioid Use Disorder Care Through Facilitated Telemedicine: A Randomized Trial. JAMA. 2024;331(16):1369–1378. https://doi.org/10.1001/jama.2024.2452 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10993166/
+
+Primary HTML abstract, Methods, Table 2 and model results inspected 2026-12-08. NCT02933970; 12-cluster stepped-wedge trial; observed versus multiply imputed outcomes distinct. Lead author disclosed commercial research support; supplementary methods and independent appraisal pending.
+
+## E808
+Seaman A, Cook R, Leichtling G, et al. Peer-Assisted Telemedicine for Hepatitis C in People Who Use Drugs: A Randomized Controlled Trial. Clin Infect Dis. 2025. https://doi.org/10.1093/cid/ciae520 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11912958/
+
+Primary HTML abstract, Table 2, outcomes, discussion and conflicts inspected 2026-12-08. NCT04798521; 203 randomized; pretreatment labs before randomization. Numerators preferred over inconsistent displayed initiation percentages. Clearance includes spontaneous clearance. Independent appraisal pending.
+
+## E809
+Friedmann PD, et al. Mobile Telemedicine for Treating Chronic Hepatitis C Among Rural People Who Inject Drugs: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(1):e2555125. https://doi.org/10.1001/jamanetworkopen.2025.55125 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12836132/
+
+Primary HTML abstract, Methods, Results and Discussion inspected 2026-12-08; NCT05466331. Open-label, 150 randomized; missing outcomes treated as negative in conservative ITT; active comparator. Three primary outcomes; multiplicity and supplements await independent appraisal.

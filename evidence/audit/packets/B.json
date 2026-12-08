@@ -6805,6 +6805,156 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C544",
+      "priority": "first-pass",
+      "proposition": "In a New York 12-program stepped-wedge cluster randomized trial, 268/290 facilitated telemedicine participants versus 126/312 referred participants initiated antiviral treatment; observed sustained virologic response was 246/290 versus 106/312.",
+      "design": "Cluster randomized trial",
+      "setting": "Participants in opioid treatment programs, New York, 2017–2020",
+      "comparator": "Facilitated specialist telemedicine versus off-site referral",
+      "outcome": "Treatment initiation and observed sustained virologic response",
+      "existing_locator": "Primary HTML Table 2 and Results",
+      "existing_limitations": "Required six months of opioid treatment enrollment and medication insurance; multicomponent conventional service, not AI.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E807",
+          "locator": "https://doi.org/10.1001/jama.2024.2452",
+          "preferred_source_id": "E807"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C545",
+      "priority": "first-pass",
+      "proposition": "In the same trial, multiply imputed ITT cure percentages were 90.3% versus 39.4%; adjusted log odds ratio 2.9 (95% CI 2.0–3.5).",
+      "design": "Cluster randomized trial",
+      "setting": "Same 602 participants",
+      "comparator": "Facilitated telemedicine versus referral",
+      "outcome": "Imputed cure and adjusted log odds",
+      "existing_locator": "Primary HTML abstract and model results",
+      "existing_limitations": "Observed outcomes differ; 20 imputed datasets, adjustment for time and clustering. Log odds ratio is not risk ratio. Same cohort as C544.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E807",
+          "locator": "https://doi.org/10.1001/jama.2024.2452",
+          "preferred_source_id": "E807"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C546",
+      "priority": "first-pass",
+      "proposition": "In a 203-person rural Oregon randomized trial, 63/100 participants receiving peer-assisted telemedicine versus 16/103 receiving peer-assisted referral had viral clearance (RR 4.06, 95% CI 2.52–6.52). Treatment initiation was 85/100 versus 13/103.",
+      "design": "Randomized trial",
+      "setting": "Seven rural Oregon counties, HCV viremia and recent drug use",
+      "comparator": "Peer-assisted telemedicine with medication delivery and adherence support versus peer-assisted referral",
+      "outcome": "Viral clearance and initiation",
+      "existing_locator": "Primary HTML Table 2 and Results",
+      "existing_limitations": "Both groups completed pretreatment labs before allocation. Clearance includes spontaneous clearance; not identical to cure among treated. Missing data and pandemic context.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E808",
+          "locator": "https://doi.org/10.1093/cid/ciae520",
+          "preferred_source_id": "E808"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C547",
+      "priority": "first-pass",
+      "proposition": "Among treatment initiators in the Oregon trial, viral clearance was 63/85 versus 10/13 (RR 0.96, 95% CI 0.67–1.33); six comparator noninitiators cleared spontaneously.",
+      "design": "Secondary conditional analysis",
+      "setting": "Postrandomization treatment initiators",
+      "comparator": "Descriptive conditional comparison",
+      "outcome": "Viral clearance among initiators",
+      "existing_locator": "Primary HTML Results, Fig 3",
+      "existing_limitations": "Selection after allocation; not a randomized treatment efficacy comparison or equivalence result. Reinfection and failure not distinguished.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E808",
+          "locator": "https://doi.org/10.1093/cid/ciae520",
+          "preferred_source_id": "E808"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C548",
+      "priority": "first-pass",
+      "proposition": "A 150-person 2026 rural New England randomized trial reported antiviral initiation 43/75 versus 20/75 (RR 2.15, 95% CI 1.41–3.28) and viral clearance 28/75 versus 14/75 (RR 2.00, 95% CI 1.15–3.49) with mobile telemedicine versus enhanced referral.",
+      "design": "Randomized trial",
+      "setting": "Three rural New Hampshire and Vermont counties",
+      "comparator": "Mobile telemedicine with syringe services versus facilitated referral with syringe services",
+      "outcome": "Initiation and viral clearance",
+      "existing_locator": "Primary HTML abstract, Results, Tables 2–3",
+      "existing_limitations": "Selected insured English-speaking adults; 24 versus 16 missing clearance outcomes; conservative ITT treats missing as negative. Bundled service, no AI-specific effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E809",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.55125",
+          "preferred_source_id": "E809"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C549",
+      "priority": "first-pass",
+      "proposition": "The same trial did not detect an effect on reported abstention from sharing injection equipment (RR 0.95, 95% CI 0.68–1.32).",
+      "design": "Randomized trial",
+      "setting": "Same 150 randomized participants",
+      "comparator": "Mobile telemedicine versus enhanced referral",
+      "outcome": "Reported equipment sharing abstention",
+      "existing_locator": "Primary HTML abstract and Results",
+      "existing_limitations": "Self-report, open label, missingness and multiple outcomes; not evidence of equivalence or reduced transmission. Same trial as C548.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E809",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.55125",
+          "preferred_source_id": "E809"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

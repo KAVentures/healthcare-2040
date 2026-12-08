@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 65 registered themes to actual headings in the three manuscripts after the ACCESS recheck. The parent revision was [5cf01c7cd5c5](https://github.com/KAVentures/healthcare-2040/tree/5cf01c7cd5c58ca91fb846f34d750074d2ff4881). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 66 registered themes to actual headings after the hepatitis C integration. The parent revision was [d940466bc2c7](https://github.com/KAVentures/healthcare-2040/tree/d940466bc2c78c5495fb58d7965e34775f1fd3a2). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -75,16 +75,17 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T63: Tuberculosis screening, diagnostic completion, treatment and access | 8 | [Fund tuberculosis screening as a complete diagnostic and treatment service](../policymakers/BOOK.md#fund-tuberculosis-screening-as-a-complete-diagnostic-and-treatment-service) | [Tuberculosis: separate screening scores, confirmed disease and treatment continuity](../healthcare-professionals/BOOK.md#tuberculosis-separate-screening-scores-confirmed-disease-and-treatment-continuity) | [Finding tuberculosis earlier should lead to effective treatment](../public/BOOK.md#finding-tuberculosis-earlier-should-lead-to-effective-treatment) |
 | T64: HIV treatment continuity, confidential access and active service comparators | 8 | [Commission confidential HIV care around sustained treatment and access](../policymakers/BOOK.md#commission-confidential-hiv-care-around-sustained-treatment-and-access) | [HIV care: distinguish recorded contact, laboratory monitoring and sustained treatment](../healthcare-professionals/BOOK.md#hiv-care-distinguish-recorded-contact-laboratory-monitoring-and-sustained-treatment) | [Reliable and private support for people living with HIV](../public/BOOK.md#reliable-and-private-support-for-people-living-with-hiv) |
 | T65: Malaria prevention, diagnostic quality and appropriate treatment | 7 | [Commission malaria diagnosis and prevention around appropriate care](../policymakers/BOOK.md#commission-malaria-diagnosis-and-prevention-around-appropriate-care) | [Malaria: distinguish detection, species identification and parasite quantification](../healthcare-professionals/BOOK.md#malaria-distinguish-detection-species-identification-and-parasite-quantification) | [Better malaria testing should lead to the right care](../public/BOOK.md#better-malaria-testing-should-lead-to-the-right-care) |
+| T66: Hepatitis C decentralized care and verified viral clearance | 7 | [Commission hepatitis C care around verified clearance and durable access](../policymakers/BOOK.md#commission-hepatitis-c-care-around-verified-clearance-and-durable-access) | [Hepatitis C: complete the pathway beyond referral](../healthcare-professionals/BOOK.md#hepatitis-c-complete-the-pathway-beyond-referral) | [Hepatitis C care should reach people where they are](../public/BOOK.md#hepatitis-c-care-should-reach-people-where-they-are) |
 
 ## Structural validation
 
-At this structural checkpoint all 195 theme-to-edition entries resolved to 217 heading references, including expanded numeric ranges. All 542 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 198 theme-to-edition entries resolved to 220 heading references, including expanded numeric ranges. All 549 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 44716 | 413 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 34225 | 282 | 0 | 0 | 0 | 0 | 0 |
-| public | 31507 | 247 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 45152 | 417 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 34629 | 286 | 0 | 0 | 0 | 0 | 0 |
+| public | 31947 | 251 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

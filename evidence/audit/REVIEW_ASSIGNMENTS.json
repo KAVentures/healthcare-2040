@@ -7826,6 +7826,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check conditional intervention denominator and different secondary comparator denominator; no causal referral effect, treatment completion or visual outcome."
+    },
+    {
+      "claim": "C543",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E806"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Dated guidance; local eligibility, training and current rules require review."
+    },
+    {
+      "claim": "C544",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E807"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Required six months of opioid treatment enrollment and medication insurance; multicomponent conventional service, not AI."
+    },
+    {
+      "claim": "C545",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E807"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Observed outcomes differ; 20 imputed datasets, adjustment for time and clustering. Log odds ratio is not risk ratio. Same cohort as C544."
+    },
+    {
+      "claim": "C546",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E808"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Both groups completed pretreatment labs before allocation. Clearance includes spontaneous clearance; not identical to cure among treated. Missing data and pandemic context."
+    },
+    {
+      "claim": "C547",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E808"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Selection after allocation; not a randomized treatment efficacy comparison or equivalence result. Reinfection and failure not distinguished."
+    },
+    {
+      "claim": "C548",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E809"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Selected insured English-speaking adults; 24 versus 16 missing clearance outcomes; conservative ITT treats missing as negative. Bundled service, no AI-specific effect."
+    },
+    {
+      "claim": "C549",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E809"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Self-report, open label, missingness and multiple outcomes; not evidence of equivalence or reduced transmission. Same trial as C548."
     }
   ]
 }

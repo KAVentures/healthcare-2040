@@ -164,3 +164,7 @@ Rechecked existing E350 against full primary HTML; registered E798–E801 and C5
 ## 8 December 2026 — malaria and core ACCESS full-text checkpoint
 
 Following the malaria integration and [ACCESS full-text recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md), the three manuscripts have a shared corrected primary denominator and conditional follow-up interpretation. 805 source records, 542 registered claims, 65 themes, 217 heading references and 942 manuscript footnote definitions. Existing pure models passed 1700 evidence and 48 editorial assertions, with 0 evidence errors, 0 warnings and 0 editorial errors. Generated all nine release artifacts and reading map. Parent revision 5cf01c7cd5c58ca91fb846f34d750074d2ff4881. No native CLI execution, independent review, exhaustive citation-support verification or release approval.
+
+## 8 December 2026 — hepatitis C service delivery
+
+Parent revision d940466bc2c78c5495fb58d7965e34775f1fd3a2. Registered E806–E809, C543–C549 and T66. 1708 evidence and 48 editorial assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 809 sources, 549 claims and 66 themes. Targeted primary HTML/official summary extraction, not independent appraisal, full supplement review or clinical authorization; native filesystem CLI not executed.

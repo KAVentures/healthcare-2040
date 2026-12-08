@@ -34,6 +34,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Malaria diagnostic pathways and appropriate treatment](implementation/workforce/MALARIA_DIAGNOSTIC_PATHWAYS.md) · [Targeted evidence review](research/evidence-reviews/2026-malaria-diagnostic-pathways.md).
 
+[Hepatitis C completed-care assurance](implementation/workforce/HEPATITIS_C_COMPLETED_CARE.md) · [Targeted evidence review](research/evidence-reviews/2026-hepatitis-c-completed-care.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |
