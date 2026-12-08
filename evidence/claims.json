@@ -2846,18 +2846,18 @@
     {
       "id": "C177",
       "type": "observation",
-      "text": "The indexed VITAL trial abstract reports maintained viral suppression and engagement for a bundled digitally supported differentiated rural HIV service in Lesotho versus enhanced digital documentation.",
+      "text": "The VITAL trial met its prespecified noninferiority criterion, but did not demonstrate superiority, for engagement with documented viral suppression at 24 months in a bundled digitally supported differentiated rural HIV service versus enhanced digital documentation.",
       "sources": [
         "E350"
       ],
-      "locator": "Primary abstract or indexed excerpt, 2026-11-30; see limitations",
+      "locator": "Primary PMC HTML, Methods and Table 2, rechecked 2026-12-08; numerical detail in C528–C531",
       "setting": "18 rural nurse-led clinics",
       "comparator": "Enhanced standard care with digital documentation",
       "outcome": "Viral suppression and care engagement",
       "design": "cluster randomized noninferiority trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed abstract; direct retrieval blocked. Verify exact margin, estimates, safety, missingness and methods; no generalized AI effect."
+      "limitations": "Originally indexed abstract only; primary HTML subsequently retrieved. Bundled service, 18 clusters, modified ITT, missing measurements and guideline changes; no isolated AI effect or proof of equivalent safety. Same trial as C528–C531."
     },
     {
       "id": "C178",

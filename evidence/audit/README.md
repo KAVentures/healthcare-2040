@@ -145,3 +145,7 @@ Executed the exact existing pure release model with proposed post-integration ca
 ## 8 December 2026: HIV continuity and evidence checkpoint
 
 Rechecked existing E350 against full primary HTML; registered E798–E801 and C527–C534. Exact existing pure models executed against proposed canonical records: 1692 evidence assertions and 48 editorial assertions passed; 0 evidence errors, 0 warnings, 0 editorial errors. Regenerated nine release artifacts and reading map. 801 source records, 534 claims, 64 themes, 214 heading references, 930 manuscript footnote definitions. Parent revision da30d15f23db8bcef5da29c54d82fd7680ec2612. No native filesystem CLI, complete prose-support audit, independent appraisal or clinical authorization.
+
+## 8 December 2026 — retrospective E350/C177 reconciliation
+
+Updated the older claim and rural evidence review after recovery of full VITAL HTML. Regenerated the changed release outputs with the existing pure model: 1692 structural assertions, 0 errors and 0 warnings. Recorded alternate-threshold inference issue in the source-integrity queue. No new claim IDs or certainty upgrade; independent appraisal and native CLI reproduction remain outstanding.
