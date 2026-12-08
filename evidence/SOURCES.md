@@ -4104,3 +4104,23 @@ Primary PubMed abstract, metadata and conflict statement checked 2026-12-08. NCT
 Njuguna C, Mistri P, Long L, et al. Behaviourally-Informed Two-Way Text Messaging to Improve Return to HIV Care in South Africa: Evidence from a Randomised Controlled Trial. AIDS Behav. 2025;29(11):3661–3672. https://doi.org/10.1007/s10461-025-04808-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12500771/ ; https://pubmed.ncbi.nlm.nih.gov/40643830/
 
 Primary PMC HTML abstract, methods and discussion inspected 2026-12-08. PACTR202202748760768; active one-way comparator, routine tracing in both groups, English messages and recorded phone eligibility. Published report, not separate replication of 2024 preprint.
+
+## E802
+World Health Organization. New tools saved a million lives from malaria last year but progress under threat as drug resistance rises. 4 December 2025. https://www.who.int/news/item/04-12-2025-new-tools-saved-a-million-lives-from-malaria-last-year-but-progress-under-threat-as-drug-resistance-rises
+
+Official HTML checked 2026-12-08; World malaria report 2025 estimates refer to 2024. The 2026 report was scheduled for 9 December 2026 and not yet available at extraction (https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026). No estimate of AI-attributable benefit.
+
+## E803
+Adding rapid diagnostic tests to community-based programmes for treating malaria. Cochrane Database Syst Rev. 2022; CD009527. https://www.cochrane.org/evidence/CD009527_does-adding-rapid-diagnostic-tests-community-based-malaria-programmes-improve-treatment-people ; https://pubmed.ncbi.nlm.nih.gov/36073718/
+
+Official Cochrane full abstract inspected 2026-12-08; direct PubMed blocked. Search through 14 September 2021; eight studies. Review-reported outcome-specific certainty, not independent appraisal here. Conventional rapid testing, not AI.
+
+## E804
+Field evaluation of the diagnostic performance of EasyScan GO: a digital malaria microscopy device based on machine-learning. Malar J. 2022;21:122. https://doi.org/10.1186/s12936-022-04146-1 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9004086/
+
+Primary PMC HTML, results and discussion inspected 2026-12-08. Hold-out slides, site-level slide-quality variation, distinct detection/species/quantification measures; not a treatment-outcome trial. Full methods, funding and independent appraisal pending.
+
+## E805
+Hawaria D, Ewnetu Y, Kamugisha H, et al. Artificial Intelligence–Supported Automated Microscopy for Malaria Diagnosis: A Multicenter Study. Clin Infect Dis. 2026. https://doi.org/10.1093/cid/ciag484 ; https://pubmed.ncbi.nlm.nih.gov/42814025/
+
+Primary PubMed and publisher HTML Methods, Tables 2–4, Discussion and funding inspected 2026-12-08. Three sites in Ethiopia and Ghana, 2,201 samples. Manufacturer Noul funded study and compensated expenses of one author; authors reported no conflicts. Table 2 and prose disagree on some P. vivax denominators and percentages; malformed intervals; no inferred correction. Mixed infections not directly reported, quantification underestimated; not powered for differences among diagnostic tools.

@@ -178,3 +178,7 @@ T63 routes C519–C526 to all three manuscripts. The [companion review](../../re
 ## 8 December 2026: HIV treatment continuity
 
 T64 routes C527–C534 to all three manuscripts. E350 is the existing VITAL source; C177 and C528–C531 derive from the same trial, not independent replications. See the [companion review](../../research/evidence-reviews/2026-hiv-treatment-continuity.md) for distinct randomized comparisons, noninferiority margin, missing results and privacy. Independent appraisal pending.
+
+## 8 December 2026 — malaria diagnostic pathways
+
+T65 routes C535–C541 to all editions. E803 supports C536–C537 as one review; E804 supports C538–C539 as one field evaluation; E805 supports C540–C541 as one diagnostic study. See the [companion review](../../research/evidence-reviews/2026-malaria-diagnostic-pathways.md) for unresolved report inconsistencies and distinct endpoints. Independent appraisal pending.

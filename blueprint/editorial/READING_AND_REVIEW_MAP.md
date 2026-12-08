@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 64 registered themes to actual headings in the three manuscripts in the HIV integration revision. The parent revision was [da30d15f23db](https://github.com/KAVentures/healthcare-2040/tree/da30d15f23db8bcef5da29c54d82fd7680ec2612). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 65 registered themes to actual headings in the three manuscripts in the malaria integration revision. The parent revision was [6b0abb03f8db](https://github.com/KAVentures/healthcare-2040/tree/6b0abb03f8dbda063de37c38ed91a3424cbcc716). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -74,16 +74,17 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T62: Epilepsy detection, accountable response and specialist treatment access | 7 | [Commission epilepsy services for seizure outcomes and completed specialist care](../policymakers/BOOK.md#commission-epilepsy-services-for-seizure-outcomes-and-completed-specialist-care) | [Separate seizure detection, response and specialist treatment decisions](../healthcare-professionals/BOOK.md#separate-seizure-detection-response-and-specialist-treatment-decisions) | [Better epilepsy care means help after a seizure and access to treatment](../public/BOOK.md#better-epilepsy-care-means-help-after-a-seizure-and-access-to-treatment) |
 | T63: Tuberculosis screening, diagnostic completion, treatment and access | 8 | [Fund tuberculosis screening as a complete diagnostic and treatment service](../policymakers/BOOK.md#fund-tuberculosis-screening-as-a-complete-diagnostic-and-treatment-service) | [Tuberculosis: separate screening scores, confirmed disease and treatment continuity](../healthcare-professionals/BOOK.md#tuberculosis-separate-screening-scores-confirmed-disease-and-treatment-continuity) | [Finding tuberculosis earlier should lead to effective treatment](../public/BOOK.md#finding-tuberculosis-earlier-should-lead-to-effective-treatment) |
 | T64: HIV treatment continuity, confidential access and active service comparators | 8 | [Commission confidential HIV care around sustained treatment and access](../policymakers/BOOK.md#commission-confidential-hiv-care-around-sustained-treatment-and-access) | [HIV care: distinguish recorded contact, laboratory monitoring and sustained treatment](../healthcare-professionals/BOOK.md#hiv-care-distinguish-recorded-contact-laboratory-monitoring-and-sustained-treatment) | [Reliable and private support for people living with HIV](../public/BOOK.md#reliable-and-private-support-for-people-living-with-hiv) |
+| T65: Malaria prevention, diagnostic quality and appropriate treatment | 7 | [Commission malaria diagnosis and prevention around appropriate care](../policymakers/BOOK.md#commission-malaria-diagnosis-and-prevention-around-appropriate-care) | [Malaria: distinguish detection, species identification and parasite quantification](../healthcare-professionals/BOOK.md#malaria-distinguish-detection-species-identification-and-parasite-quantification) | [Better malaria testing should lead to the right care](../public/BOOK.md#better-malaria-testing-should-lead-to-the-right-care) |
 
 ## Structural validation
 
-At this structural checkpoint all 192 theme-to-edition entries resolved to 214 heading references, including expanded numeric ranges. All 534 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 195 theme-to-edition entries resolved to 217 heading references, including expanded numeric ranges. All 541 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 44281 | 409 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 33778 | 278 | 0 | 0 | 0 | 0 | 0 |
-| public | 31070 | 243 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 44658 | 413 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 34158 | 282 | 0 | 0 | 0 | 0 | 0 |
+| public | 31447 | 247 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

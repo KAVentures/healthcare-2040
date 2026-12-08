@@ -7714,6 +7714,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Delivery-restricted comparison is postrandomization; not equivalence, no isolated AI or suppression outcome. English and phone eligibility limit transfer."
+    },
+    {
+      "claim": "C535",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E802"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. Model estimates and vintage-specific; 2026 report not yet published on 8 December 2026. No AI-attributable fraction."
+    },
+    {
+      "claim": "C536",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E803"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. Review-defined outcome; conventional technology, heterogeneous delivery. No independent certainty assessment here."
+    },
+    {
+      "claim": "C537",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E803"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. Few deaths; no equivalence or AI effect. Same review as C536; health facility comparison insufficient."
+    },
+    {
+      "claim": "C538",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E804"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. Site-level observational comparison, not randomized effect of slide quality; no general deployment guarantee."
+    },
+    {
+      "claim": "C539",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E804"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. Same study as C538; quantification is separate from detection. No severity assessment or treatment effect."
+    },
+    {
+      "claim": "C540",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E805"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. Not powered for between-tool differences; not all infections, species-correct classification or clinical outcomes. Manufacturer funded."
+    },
+    {
+      "claim": "C541",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E805"
+      ],
+      "theme_ids": [
+        "T65"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. 147/148 conditional on species determination differs from 147/177 across selected infections. Same report as C540. Other Table 2/prose inconsistencies pending."
     }
   ]
 }

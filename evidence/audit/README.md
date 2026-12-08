@@ -149,3 +149,7 @@ Rechecked existing E350 against full primary HTML; registered E798–E801 and C5
 ## 8 December 2026 — retrospective E350/C177 reconciliation
 
 Updated the older claim and rural evidence review after recovery of full VITAL HTML. Regenerated the changed release outputs with the existing pure model: 1692 structural assertions, 0 errors and 0 warnings. Recorded alternate-threshold inference issue in the source-integrity queue. No new claim IDs or certainty upgrade; independent appraisal and native CLI reproduction remain outstanding.
+
+## 8 December 2026 — malaria integration checkpoint
+
+Parent revision 6b0abb03f8dbda063de37c38ed91a3424cbcc716. Registered E802–E805 and C535–C541; 1700 evidence and 48 editorial assertions passed using exact existing pure models; 0 errors, 0 warnings and 0 editorial errors. Generated nine release artifacts and reading map; 805 sources, 541 claims, 65 themes. Dated WHO estimates and report inconsistencies retained. No native CLI execution, independent appraisal or clinical authorization.
