@@ -6505,6 +6505,206 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C527",
+      "priority": "first-pass",
+      "proposition": "WHO's 30 November 2026 update estimates 41 million people living with HIV in 2025, 1.2 million new infections and 570,000 HIV-related deaths; around 9 million were not receiving ART.",
+      "design": "Official surveillance synthesis",
+      "setting": "Global 2025 estimates",
+      "comparator": "Not a comparative intervention",
+      "outcome": "Burden and treatment access",
+      "existing_locator": "Official dated update, opening section",
+      "existing_limitations": "Rounded estimates, not AI-attributable fraction; consult full estimates for uncertainty.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E798",
+          "locator": "https://www.who.int/news/item/30-11-2026-who-calls-for-equitable-access-to-hiv-services-and-innovations-to-end-aids",
+          "preferred_source_id": "E798"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C528",
+      "priority": "first-pass",
+      "proposition": "VITAL enrolled 5,809 adults across 18 rural nurse-led Lesotho clinics; modified intention-to-treat population 5,770. Documented viral suppression below 50 copies/mL with engagement at 24 months occurred in 2,649/3,401 versus 1,759/2,369 (aOR 1.18, 95% CI 0.95–1.46); lower bound exceeded prespecified 0.8 noninferiority margin but not 1.0.",
+      "design": "Cluster randomized noninferiority trial",
+      "setting": "Adults receiving ART, rural Lesotho",
+      "comparator": "Combined digital support and differentiated dispensing versus enhanced digital documentation",
+      "outcome": "24-month composite documented outcome (16–28-month window)",
+      "existing_locator": "Primary PMC Methods and Table 2",
+      "existing_limitations": "Same trial as C177; no superiority, no isolated AI effect. Cluster imbalance, modified ITT, national guideline changes and missingness.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E350",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/",
+          "preferred_source_id": "E350"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C529",
+      "priority": "first-pass",
+      "proposition": "VITAL Table 2 reports no documented viral load in 614/3,401 versus 530/2,369; per-protocol analysis included 1,726 versus 1,302 and reported aOR 1.26 (95% CI 0.92–1.72).",
+      "design": "Cluster randomized trial, selected analysis",
+      "setting": "Same VITAL population",
+      "comparator": "Bundled intervention versus enhanced standard",
+      "outcome": "Missing documentation and per-protocol outcome",
+      "existing_locator": "PMC Table 2 and statistical analysis",
+      "existing_limitations": "Missing measurement is not known virologic failure; per-protocol selection based on result availability within 31 days; same trial.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E350",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/",
+          "preferred_source_id": "E350"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C530",
+      "priority": "first-pass",
+      "proposition": "VITAL reported lower 24-month disengagement (156/3,401 versus 167/2,369, aOR 0.67, 95% CI 0.48–0.93), but all-cause mortality aHR 1.10 (95% CI 0.78–1.58).",
+      "design": "Secondary endpoints in cluster randomized trial",
+      "setting": "Same VITAL population",
+      "comparator": "Bundle versus enhanced standard",
+      "outcome": "Disengagement and mortality",
+      "existing_locator": "PMC Table 3",
+      "existing_limitations": "Multiplicity, ascertainment and broad mortality interval; no claim of equivalent safety or isolated intervention effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E350",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/",
+          "preferred_source_id": "E350"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C531",
+      "priority": "first-pass",
+      "proposition": "VITAL Table 3 reports ART regimen modification for 2/46 versus 2/36 participants meeting virological failure criteria at 24 months; median clinic visit rate was 2.5/year in both groups.",
+      "design": "Secondary descriptive and comparative endpoints",
+      "setting": "Same VITAL population",
+      "comparator": "Bundle versus enhanced standard",
+      "outcome": "Treatment response and visit rate",
+      "existing_locator": "PMC Table 3, footnote c",
+      "existing_limitations": "Failure definition changed mid-trial; not a claim that every person required immediate switch. No demonstrated visit reduction; clinical reasons require review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E350",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42005925/",
+          "preferred_source_id": "E350"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C532",
+      "priority": "first-pass",
+      "proposition": "WelTel Kenya1 randomized 538 adults initiating ART. Documented viral suppression at 12 months (<400 copies/mL) was 156/273 with weekly nurse-linked SMS versus 128/265 standard care (RR for virologic failure 0.84, 95% CI 0.71–0.99).",
+      "design": "Randomized trial",
+      "setting": "Three Kenyan clinics, historical ART context",
+      "comparator": "Weekly nurse SMS versus standard care",
+      "outcome": "12-month viral suppression",
+      "existing_locator": "PubMed primary abstract, Methods and Findings",
+      "existing_limitations": "Abstract only; thresholds, era, human response and regimen differences limit transfer. No AI component.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E799",
+          "locator": "https://doi.org/10.1016/S0140-6736(10)61997-6",
+          "preferred_source_id": "E799"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C533",
+      "priority": "first-pass",
+      "proposition": "WelTel Retain found 12-month retention in 277/349 versus 285/351 (RR 0.98, 95% CI 0.91–1.05); one mild intervention-related domestic dispute was reported.",
+      "design": "Randomized trial",
+      "setting": "Two Nairobi clinics, adults with phone access",
+      "comparator": "Weekly interactive message plus usual care versus usual care",
+      "outcome": "Retention and reported adverse event",
+      "existing_locator": "PubMed primary abstract and disclosures",
+      "existing_limitations": "Not equivalence; one event is not privacy risk incidence; disclosed platform interests. Different trial and outcome from E799.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E800",
+          "locator": "https://doi.org/10.1016/S2468-2667(17)30239-6",
+          "preferred_source_id": "E800"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C534",
+      "priority": "first-pass",
+      "proposition": "South African randomized return-to-care trial enrolled 3,695 adults with missed ART visits and recorded phone numbers. Return within 45 days was 515/1,845 with one-way versus 503/1,850 with two-way messaging (difference −0.7 percentage points, p=.622); only 210/1,076 delivered two-way messages elicited a response.",
+      "design": "Randomized trial",
+      "setting": "Capricorn District, routine tracing in both arms",
+      "comparator": "One-way versus tailored two-way messages",
+      "outcome": "Return to care and response",
+      "existing_locator": "PMC abstract and Methods",
+      "existing_limitations": "Delivery-restricted comparison is postrandomization; not equivalence, no isolated AI or suppression outcome. English and phone eligibility limit transfer.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E801",
+          "locator": "https://doi.org/10.1007/s10461-025-04808-6",
+          "preferred_source_id": "E801"
+        }
+      ],
+      "themes": [
+        "T64"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

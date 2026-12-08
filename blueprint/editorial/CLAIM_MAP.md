@@ -174,3 +174,7 @@ T62 routes C512–C518 to the three dedicated manuscript passages. The [companio
 ## 8 December 2026: tuberculosis screening and treatment continuity
 
 T63 routes C519–C526 to all three manuscripts. The [companion review](../../research/evidence-reviews/2026-tuberculosis-screening-and-treatment.md) separates surveillance, 2025 policy and linked evaluation, PROSPECT primary-care trial and CASTLE inpatient cluster trial. C522–C524 and C525–C526 are each one trial family; E794 and E795 are related policy/evaluation records. No independent appraisal completed.
+
+## 8 December 2026: HIV treatment continuity
+
+T64 routes C527–C534 to all three manuscripts. E350 is the existing VITAL source; C177 and C528–C531 derive from the same trial, not independent replications. See the [companion review](../../research/evidence-reviews/2026-hiv-treatment-continuity.md) for distinct randomized comparisons, noninferiority margin, missing results and privacy. Independent appraisal pending.

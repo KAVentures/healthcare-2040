@@ -7602,6 +7602,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check source support, denominator, population, design, uncertainty and applicability. Wide interval compatible with benefit and harm; no equivalence or proof of mortality benefit. Same trial as C525; full methods appraisal pending."
+    },
+    {
+      "claim": "C527",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E798"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Rounded estimates, not AI-attributable fraction; consult full estimates for uncertainty."
+    },
+    {
+      "claim": "C528",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E350"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Same trial as C177; no superiority, no isolated AI effect. Cluster imbalance, modified ITT, national guideline changes and missingness."
+    },
+    {
+      "claim": "C529",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E350"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Missing measurement is not known virologic failure; per-protocol selection based on result availability within 31 days; same trial."
+    },
+    {
+      "claim": "C530",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E350"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Multiplicity, ascertainment and broad mortality interval; no claim of equivalent safety or isolated intervention effect."
+    },
+    {
+      "claim": "C531",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E350"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Failure definition changed mid-trial; not a claim that every person required immediate switch. No demonstrated visit reduction; clinical reasons require review."
+    },
+    {
+      "claim": "C532",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E799"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Abstract only; thresholds, era, human response and regimen differences limit transfer. No AI component."
+    },
+    {
+      "claim": "C533",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E800"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Not equivalence; one event is not privacy risk incidence; disclosed platform interests. Different trial and outcome from E799."
+    },
+    {
+      "claim": "C534",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E801"
+      ],
+      "theme_ids": [
+        "T64"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, comparator, endpoint, uncertainty, source support and applicability. Delivery-restricted comparison is postrandomization; not equivalence, no isolated AI or suppression outcome. English and phone eligibility limit transfer."
     }
   ]
 }
