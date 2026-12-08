@@ -8597,6 +8597,118 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Delivery-restricted comparison is postrandomization; not equivalence, no isolated AI or suppression outcome. English and phone eligibility limit transfer."
+    },
+    {
+      "id": "C535",
+      "type": "observation",
+      "text": "WHO's December 2025 report announcement estimates 282 million malaria cases and 610,000 deaths in 2024; 95% of estimated deaths were in the WHO African Region.",
+      "sources": [
+        "E802"
+      ],
+      "locator": "Official release, 4 December 2025",
+      "setting": "Global 2024 estimates",
+      "comparator": "No intervention comparison",
+      "outcome": "Burden",
+      "design": "Official surveillance synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Model estimates and vintage-specific; 2026 report not yet published on 8 December 2026. No AI-attributable fraction."
+    },
+    {
+      "id": "C536",
+      "type": "observation",
+      "text": "A 2022 Cochrane review of community malaria rapid testing versus clinical diagnosis reported appropriate antimalarial treatment RR 3.04 (95% CI 2.46–3.74; three cluster trials, 9,332 participants), rated high certainty by the review authors.",
+      "sources": [
+        "E803"
+      ],
+      "locator": "Official full abstract, main results",
+      "setting": "Community programmes in endemic settings",
+      "comparator": "Rapid diagnostic testing versus clinical diagnosis",
+      "outcome": "Appropriate antimalarial treatment",
+      "design": "Systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review-defined outcome; conventional technology, heterogeneous delivery. No independent certainty assessment here."
+    },
+    {
+      "id": "C537",
+      "type": "observation",
+      "text": "The same Cochrane review reported increased antibiotic prescribing after rapid testing versus clinical diagnosis (RR 2.02, 95% CI 1.21–3.37; two cluster trials, 5,179 participants), moderate certainty by its authors; mortality effect was not demonstrated.",
+      "sources": [
+        "E803"
+      ],
+      "locator": "Official full abstract, main results",
+      "setting": "Community programmes",
+      "comparator": "Rapid diagnostic testing versus clinical diagnosis",
+      "outcome": "Antibiotic use and mortality",
+      "design": "Systematic review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Few deaths; no equivalence or AI effect. Same review as C536; health facility comparison insufficient."
+    },
+    {
+      "id": "C538",
+      "type": "observation",
+      "text": "EasyScan GO field evaluation reported sensitivity 89.1% and specificity 85.1% on 1,478 first-tier slides versus sensitivity 94.2% and specificity 51.5% on 705 second-tier slides.",
+      "sources": [
+        "E804"
+      ],
+      "locator": "Primary PMC Results and Discussion, Fig 4",
+      "setting": "Multisite field slide evaluation",
+      "comparator": "Automated microscopy versus expert microscopy; site quality strata",
+      "outcome": "Parasite detection",
+      "design": "Diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Site-level observational comparison, not randomized effect of slide quality; no general deployment guarantee."
+    },
+    {
+      "id": "C539",
+      "type": "observation",
+      "text": "EasyScan GO reported parasite count agreement within ±25% of reference in 27% of first-tier quantitations and 17% of second-tier quantitations.",
+      "sources": [
+        "E804"
+      ],
+      "locator": "Primary PMC Results and Discussion",
+      "setting": "Same field evaluation",
+      "comparator": "Automated versus expert microscopy",
+      "outcome": "Quantification agreement",
+      "design": "Diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same study as C538; quantification is separate from detection. No severity assessment or treatment effect."
+    },
+    {
+      "id": "C540",
+      "type": "observation",
+      "text": "A 2026 miLab multicentre diagnostic study collected 2,201 samples from febrile patients; among P. falciparum infections at qPCR density above 200 parasites/µL, the device detected 298/306 (97.4%) versus 297/306 (97.1%) with combined HRP2/LDH rapid testing.",
+      "sources": [
+        "E805"
+      ],
+      "locator": "Primary publisher Methods and Table 2",
+      "setting": "Three sites in Ethiopia and Ghana",
+      "comparator": "miLab, rapid tests and microscopy against qPCR",
+      "outcome": "Density-restricted parasite detection",
+      "design": "Descriptive diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not powered for between-tool differences; not all infections, species-correct classification or clinical outcomes. Manufacturer funded."
+    },
+    {
+      "id": "C541",
+      "type": "observation",
+      "text": "In the same miLab report, among 177 P. falciparum mono-infections above 20 parasites/µL at Ethiopian sites, 147 were assigned the correct species, 1 the wrong species, 19 an unspecified Plasmodium result and 10 negative. The device did not directly report mixed infections and tended to underestimate density.",
+      "sources": [
+        "E805"
+      ],
+      "locator": "Primary publisher Table 4 and Discussion",
+      "setting": "Ethiopian sites, selected mono-infections",
+      "comparator": "miLab species labels versus qPCR",
+      "outcome": "Species identification and quantification limitation",
+      "design": "Descriptive diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "147/148 conditional on species determination differs from 147/177 across selected infections. Same report as C540. Other Table 2/prose inconsistencies pending."
     }
   ]
 }

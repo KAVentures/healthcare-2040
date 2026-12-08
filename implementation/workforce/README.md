@@ -66,3 +66,7 @@ The [implementation guide](TUBERCULOSIS_SCREENING_AND_TREATMENT.md) connects pro
 ## HIV treatment continuity
 
 [Confidential digital assistance and care continuity](HIV_TREATMENT_CONTINUITY.md) connects actual medicine access, laboratory review, consented communication and protected alternatives; see the [targeted review](../../research/evidence-reviews/2026-hiv-treatment-continuity.md).
+
+## Malaria diagnostic pathways
+
+[Malaria diagnosis, prevention and treatment](MALARIA_DIAGNOSTIC_PATHWAYS.md) connects locally validated testing to actual clinical care, specimen quality, conventional alternatives and downstream workload. See the [evidence review](../../research/evidence-reviews/2026-malaria-diagnostic-pathways.md).

@@ -1417,6 +1417,26 @@
       ],
       "qualification": "Separate global access estimates, noninferiority versus superiority, missing viral load, secondary outcomes, conventional human-linked messaging, active comparator and confidentiality harms. No isolated generative AI effect.",
       "review_status": "pending"
+    },
+    {
+      "id": "T65",
+      "title": "Malaria prevention, diagnostic quality and appropriate treatment",
+      "chapters": {
+        "policymakers": "Commission malaria diagnosis and prevention around appropriate care",
+        "healthcare-professionals": "Malaria: distinguish detection, species identification and parasite quantification",
+        "public": "Better malaria testing should lead to the right care"
+      },
+      "claims": [
+        "C535",
+        "C536",
+        "C537",
+        "C538",
+        "C539",
+        "C540",
+        "C541"
+      ],
+      "qualification": "Distinguish surveillance vintage, conventional randomized evidence synthesis, site-quality strata, density-restricted detection, species and quantification, manufacturer funding and unresolved table discrepancies. No patient-outcome AI effect.",
+      "review_status": "pending"
     }
   ]
 }

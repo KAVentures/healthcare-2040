@@ -6705,6 +6705,81 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C535",
+      "priority": "first-pass",
+      "proposition": "WHO's December 2025 report announcement estimates 282 million malaria cases and 610,000 deaths in 2024; 95% of estimated deaths were in the WHO African Region.",
+      "design": "Official surveillance synthesis",
+      "setting": "Global 2024 estimates",
+      "comparator": "No intervention comparison",
+      "outcome": "Burden",
+      "existing_locator": "Official release, 4 December 2025",
+      "existing_limitations": "Model estimates and vintage-specific; 2026 report not yet published on 8 December 2026. No AI-attributable fraction.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E802",
+          "locator": "https://www.who.int/news/item/04-12-2025-new-tools-saved-a-million-lives-from-malaria-last-year-but-progress-under-threat-as-drug-resistance-rises",
+          "preferred_source_id": "E802"
+        }
+      ],
+      "themes": [
+        "T65"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C536",
+      "priority": "first-pass",
+      "proposition": "A 2022 Cochrane review of community malaria rapid testing versus clinical diagnosis reported appropriate antimalarial treatment RR 3.04 (95% CI 2.46–3.74; three cluster trials, 9,332 participants), rated high certainty by the review authors.",
+      "design": "Systematic review",
+      "setting": "Community programmes in endemic settings",
+      "comparator": "Rapid diagnostic testing versus clinical diagnosis",
+      "outcome": "Appropriate antimalarial treatment",
+      "existing_locator": "Official full abstract, main results",
+      "existing_limitations": "Review-defined outcome; conventional technology, heterogeneous delivery. No independent certainty assessment here.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E803",
+          "locator": "https://www.cochrane.org/evidence/CD009527_does-adding-rapid-diagnostic-tests-community-based-malaria-programmes-improve-treatment-people",
+          "preferred_source_id": "E803"
+        }
+      ],
+      "themes": [
+        "T65"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C537",
+      "priority": "first-pass",
+      "proposition": "The same Cochrane review reported increased antibiotic prescribing after rapid testing versus clinical diagnosis (RR 2.02, 95% CI 1.21–3.37; two cluster trials, 5,179 participants), moderate certainty by its authors; mortality effect was not demonstrated.",
+      "design": "Systematic review",
+      "setting": "Community programmes",
+      "comparator": "Rapid diagnostic testing versus clinical diagnosis",
+      "outcome": "Antibiotic use and mortality",
+      "existing_locator": "Official full abstract, main results",
+      "existing_limitations": "Few deaths; no equivalence or AI effect. Same review as C536; health facility comparison insufficient.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E803",
+          "locator": "https://www.cochrane.org/evidence/CD009527_does-adding-rapid-diagnostic-tests-community-based-malaria-programmes-improve-treatment-people",
+          "preferred_source_id": "E803"
+        }
+      ],
+      "themes": [
+        "T65"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
