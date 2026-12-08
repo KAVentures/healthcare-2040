@@ -153,7 +153,7 @@ Keep unseen results in the follow-up denominator. In the 2025 study, approximate
 
 ### Use decision support to clarify choices, not to choose for patients
 
-An AI-native service should help patients make difficult choices without substituting a machine's preferences for theirs. Conventional decision aids have an evidence base: a Cochrane review published in 2024 found better knowledge and probably better alignment of decisions with informed patient values (C297). The effect is not the same as improved disease outcomes. [^hc-e641]
+An AI-native service should help patients make difficult choices without substituting a machine's preferences for theirs. Conventional decision aids have an evidence base: a Cochrane review published in 2024 found better knowledge and probably better alignment of decisions with informed patient values (C297). The effect is not the same as improved disease outcomes. The knowledge result (mean difference 11.90/100, 95% CI 10.60–13.19) came from 107 studies; the informed values-congruence result (RR 1.75, 95% CI 1.44–2.13) came from 21. These are different outcomes and trial subsets. Test whether a new AI-supported aid adds value to an existing good decision aid: can the patient explain the options, material benefits and harms, and why an option fits their goals? This is a proposed encounter check, not a validated new instrument. [^hc-e641]
 
 In a 2025 knee osteoarthritis trial, the AI-enabled group received education, preference assessment and individualized outcome predictions. Its mean decision-quality score exceeded that of the education-only group (C299); appointment duration and knee replacement rates were reported as similar. The trial was open-label and single-center, and the incremental contribution of prediction cannot be separated from preferences and education. [^hc-e642]
 
@@ -181,7 +181,7 @@ Explore the [specialty portfolio](../../implementation/specialties/README.md) an
 
 ### Earlier care and a learning clinical service
 
-A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported comparable composite outcome rates under its prespecified noninferiority criterion (C085). The study concerns particular programmes and outcomes, not every patient or automated lifestyle tool. Keep meaningful patient choices and evaluate sustained health outcomes. [^hc-e239]
+A future practice may be able to offer more people appropriate preventive support and follow-up. A 368-participant trial of AI-led versus human-coached diabetes prevention referral reported 12-month composite success in 58/183 (31.7%) versus 59/185 (31.9%) participants (C085). The lower one-sided confidence bound was −8.2 percentage points, meeting the trial's prespecified −15-point noninferiority threshold. This does not demonstrate equivalence or prevention of incident diabetes. The composite combined specified weight, activity or HbA1c improvements with HbA1c remaining below 6.5% during follow-up. Missing 12-month visits counted as nonachievement in the primary analysis. In practice, offer a clinically appropriate alternative if digital participation is impractical or unwanted; assess eligibility, participation, actual metabolic outcomes and follow-up separately. The service must not assume a person who has opened the app has achieved the clinical endpoint. [^hc-e239]
 
 More detection is not necessarily better care. A positive test needs the right confirmation and action; a remote signal needs a responsible clinical team. A system that sends more alerts without response capacity can add work and leave patients waiting. Evaluate actual response, clinical outcomes, missed cases, unnecessary workups and patient burden. The [prevention and monitoring companion](../../implementation/prevention/README.md) offers evaluation designs, not clinical instructions.
 
@@ -1037,7 +1037,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e218]: Socialstyrelsen. Nästa steg för en god och nära vård. https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/god-och-nara-vard/nasta-steg-for-en-god-och-nara-vard/ [Source record E218](../../evidence/SOURCES.md#e218).
 
-[^hc-e239]: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563 [Source record E239](../../evidence/SOURCES.md#e239).
+[^hc-e239]: Mathioudakis N et al. An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial. JAMA. 2025;334(23):2079–2089. https://doi.org/10.1001/jama.2025.19563 ; https://pubmed.ncbi.nlm.nih.gov/41144242/ [Source record E239](../../evidence/SOURCES.md#e239).
 
 [^hc-e248]: Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930 [Source record E248](../../evidence/SOURCES.md#e248).
 
