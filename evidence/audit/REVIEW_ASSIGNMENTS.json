@@ -7924,6 +7924,34 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, endpoint, uncertainty and applicability. Self-report, open label, missingness and multiple outcomes; not evidence of equivalence or reduced transmission. Same trial as C548."
+    },
+    {
+      "claim": "C550",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E810"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. 167 randomized; two postallocation exclusions from accessible care. Site-specific conventional intervention, no AI or telemedicine attribution."
+    },
+    {
+      "claim": "C551",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E811"
+      ],
+      "theme_ids": [
+        "T66"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Review authors rated evidence low certainty; separate comparison subsets. No established cure effect, universal transferability or AI attribution."
     }
   ]
 }

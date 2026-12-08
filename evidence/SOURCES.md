@@ -4144,3 +4144,13 @@ Primary HTML abstract, Table 2, outcomes, discussion and conflicts inspected 202
 Friedmann PD, et al. Mobile Telemedicine for Treating Chronic Hepatitis C Among Rural People Who Inject Drugs: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(1):e2555125. https://doi.org/10.1001/jamanetworkopen.2025.55125 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12836132/
 
 Primary HTML abstract, Methods, Results and Discussion inspected 2026-12-08; NCT05466331. Open-label, 150 randomized; missing outcomes treated as negative in conservative ITT; active comparator. Three primary outcomes; multiplicity and supplements await independent appraisal.
+
+## E810
+Eckhardt B, Mateu-Gelabert P, Aponte-Melendez Y, et al. Accessible Hepatitis C Care for People Who Inject Drugs: A Randomized Clinical Trial. JAMA Intern Med. 2022;182(5):494–502. https://doi.org/10.1001/jamainternmed.2022.0170 ; https://pubmed.ncbi.nlm.nih.gov/35285851/
+
+Indexed primary journal and PMC text and PubMed abstract checked 2026-12-08; direct retrieval challenged. 167 randomized, two exclusions in accessible-care arm; reported ITT 82 versus 83. Conventional colocated care, not AI; full independent appraisal pending.
+
+## E811
+Trickey A, Fajardo E, Alemu D, Artenie AA, Easterbrook P. Impact of hepatitis C virus point-of-care RNA viral load testing compared with laboratory-based testing on uptake of RNA testing and treatment, and turnaround times: a systematic review and meta-analysis. Lancet Gastroenterol Hepatol. 2023;8(3):253–270. https://doi.org/10.1016/S2468-1253(22)00346-6 ; https://pubmed.ncbi.nlm.nih.gov/36706775/
+
+Indexed primary PMC and PubMed text and University of Bristol abstract checked 2026-12-08; direct full text not inspected. 45 observational studies, 64 arms; direct comparisons are smaller subsets. Review-reported low certainty. WHO annex is related evidence, not an independent review.

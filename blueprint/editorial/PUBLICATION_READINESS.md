@@ -168,3 +168,7 @@ Following the malaria integration and [ACCESS full-text recheck](ACCESS_FULL_TEX
 ## 8 December 2026 — hepatitis C service delivery
 
 Parent revision d940466bc2c78c5495fb58d7965e34775f1fd3a2. Registered E806–E809, C543–C549 and T66. 1708 evidence and 48 editorial assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 809 sources, 549 claims and 66 themes. Targeted primary HTML/official summary extraction, not independent appraisal, full supplement review or clinical authorization; native filesystem CLI not executed.
+
+## 8 December 2026 — active comparator and audit correction
+
+Parent revision 87ee1fa0ee757e594a59be5f3a02d95d4637e544. E810–E811 and C550–C551 extend T66 with conventional colocated care and observational testing logistics. 1712 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. 811 source records, 551 claims and 66 themes. Independent appraisal and native CLI execution remain pending. A historical tuberculosis checkpoint incorrectly printed zero source records; the pinned post-integration revision bad4b4491cdf6fd7bf2631687a0b8c2b0bcdabc0 contains 797 unique E headings and a generated snapshot with source_records=797. Corrected the prose only; no independent study count is implied.
