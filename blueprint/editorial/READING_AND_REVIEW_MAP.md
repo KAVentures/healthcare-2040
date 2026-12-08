@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 68 registered themes to actual headings after the sickle cell integration. The parent revision was [4e5fc7681288](https://github.com/KAVentures/healthcare-2040/tree/4e5fc76812884614fd62c9f35bf62a5ca5166c60). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 69 registered themes to actual headings after the breast-screening integration. The parent revision was [10751838099f](https://github.com/KAVentures/healthcare-2040/tree/10751838099f7f2410b57d8b731f1a69706db8bf). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -78,16 +78,17 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T66: Hepatitis C decentralized care and verified viral clearance | 9 | [Commission hepatitis C care around verified clearance and durable access](../policymakers/BOOK.md#commission-hepatitis-c-care-around-verified-clearance-and-durable-access) | [Hepatitis C: complete the pathway beyond referral](../healthcare-professionals/BOOK.md#hepatitis-c-complete-the-pathway-beyond-referral) | [Hepatitis C care should reach people where they are](../public/BOOK.md#hepatitis-c-care-should-reach-people-where-they-are) |
 | T67: Fall prevention, functional independence and completed rehabilitation | 8 | [Commission fall prevention for mobility and injury outcomes](../policymakers/BOOK.md#commission-fall-prevention-for-mobility-and-injury-outcomes) | [Fall prevention: connect risk identification to completed support](../healthcare-professionals/BOOK.md#fall-prevention-connect-risk-identification-to-completed-support) | [Support safe movement and independence as people age](../public/BOOK.md#support-safe-movement-and-independence-as-people-age) |
 | T68: Sickle cell treatment continuity, precision therapy access and postmarket safety | 9 | [Build sickle cell services around proven treatment and accountable innovation](../policymakers/BOOK.md#build-sickle-cell-services-around-proven-treatment-and-accountable-innovation) | [Sickle cell disease: separate treatment delivery, digital support and advanced therapy](../healthcare-professionals/BOOK.md#sickle-cell-disease-separate-treatment-delivery-digital-support-and-advanced-therapy) | [Better care for people living with sickle cell disease](../public/BOOK.md#better-care-for-people-living-with-sickle-cell-disease) |
+| T69: Breast screening, AI-selected MRI and clinical endpoint integrity | 7 | [Commission risk-stratified breast screening around meaningful outcomes](../policymakers/BOOK.md#commission-risk-stratified-breast-screening-around-meaningful-outcomes) | [Breast screening: separate reader support and risk-selected MRI](../healthcare-professionals/BOOK.md#breast-screening-separate-reader-support-and-risk-selected-mri) | [Better breast screening should find important cancers earlier](../public/BOOK.md#better-breast-screening-should-find-important-cancers-earlier) |
 
 ## Structural validation
 
-At this structural checkpoint all 204 theme-to-edition entries resolved to 226 heading references, including expanded numeric ranges. All 568 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 207 theme-to-edition entries resolved to 229 heading references, including expanded numeric ranges. All 574 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 46480 | 429 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 35923 | 298 | 0 | 0 | 0 | 0 | 0 |
-| public | 33241 | 263 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 46999 | 433 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 36414 | 302 | 0 | 0 | 0 | 0 | 0 |
+| public | 33761 | 267 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

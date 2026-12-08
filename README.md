@@ -40,6 +40,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Sickle cell continuity and accountable innovation](implementation/workforce/SICKLE_CELL_CONTINUITY_AND_INNOVATION.md) · [Targeted evidence review](research/evidence-reviews/2026-sickle-cell-continuity-and-innovation.md).
 
+[Risk-stratified breast screening and MRI](implementation/workforce/BREAST_SCREENING_RISK_SELECTED_MRI.md) · [Targeted evidence review](research/evidence-reviews/2026-breast-screening-risk-selected-mri.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

@@ -180,3 +180,7 @@ Parent revision 0cd50eca5fd43f3125f5b04d2e27df3e5978499a. Registered E812–E815
 ## 8 December 2026 — sickle cell continuity and accountable innovation
 
 Parent revision 4e5fc76812884614fd62c9f35bf62a5ca5166c60. Registered E816–E821, C560–C568 and T68. 1732 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 821 sources, 568 claims and 68 themes. Dated US authorization/withdrawal and clinical-study denominators preserved; indexed exa-cel direct access blocked; source inconsistencies queued. No independent appraisal, full supplement review, native filesystem CLI execution or clinical authorization.
+
+## 8 December 2026 — breast-screening primary outcomes and comparator recheck
+
+Parent revision 10751838099f7f2410b57d8b731f1a69706db8bf. Rechecked C007/E026 and registered E822–E824, C569–C574 and T69. 1738 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 824 sources, 574 claims and 69 themes. Indexed primary/reproduced abstracts and DENSE direct PubMed abstract inspected; no full independent appraisal, native CLI run or clinical authorization.

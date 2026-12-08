@@ -95,8 +95,9 @@ FDA. Artificial Intelligence-Enabled Device Software Functions: Lifecycle Manage
 Country-specific source candidates are linked in [systems/README.md](../systems/README.md).
 
 ## E026
-Gommers et al. Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study. Lancet (2026). https://doi.org/10.1016/S0140-6736(25)02464-X ; abstract: https://pubmed.ncbi.nlm.nih.gov/41620232/
-Population-based randomized noninferiority screening trial; abstract checked. Supports a particular human-AI screening workflow, not broad clinical autonomy.
+Gommers J, Hernström V, Josefsson V, et al. Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study: a randomised, controlled, non-inferiority, single-blinded, population-based, screening-accuracy trial. Lancet. 2026;407(10527):505–514. https://doi.org/10.1016/S0140-6736(25)02464-X ; https://pubmed.ncbi.nlm.nih.gov/41620232/
+
+Indexed primary journal/abstract and direct Lund University reproduction of the primary abstract and bibliographic record checked 2026-12-08 (https://portal.research.lu.se/sv/publications/interval-cancer-sensitivity-and-specificity-comparing-ai-supporte/). 105,934 randomized, 19 excluded; prespecified 20% margin. NCT04838756; same trial family as E467 and E468. Direct publisher and PubMed retrieval blocked; no full-text or independent appraisal.
 
 ## E027
 Evaluating the robustness and readiness of large frontier models in health AI applications. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04501-8
@@ -4204,3 +4205,18 @@ Official dated FDA HTML inspected 2026-12-08. Market withdrawal and safety signa
 US Food and Drug Administration. Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 Milligrams and 500 Milligrams and OXBRYTA (Voxelotor) Tablet, for Suspension, 300 Milligrams. Federal Register. 30 November 2026;91:77164–77165. FR Doc 2026-24166. https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24166.htm
 
 Official Federal Register HTML, including DATES and supplementary explanation, inspected 2026-12-08. Formal US withdrawal effective 30 November 2026; not an international legal conclusion or independent reanalysis of confirmatory trials.
+
+## E822
+Salim M, Crippa A, Azizpour H, Eklund M, Smith K, Strand F. Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial. Lancet. Online 30 November 2026. https://doi.org/10.1016/S0140-6736(26)01728-9 ; https://pubmed.ncbi.nlm.nih.gov/43112877/
+
+Indexed primary PubMed and publisher abstract, reproduced abstract and direct Karolinska Institutet institutional report (https://news.ki.se/ai-identifies-high-risk-group-following-a-healthy-mammogram) checked 2026-12-08. NCT04832594. Direct primary HTML blocked; postallocation baseline-cancer exclusion, low consent uptake, small event count and investigator commercial interests require independent appraisal. MRI randomized within AI-selected group, not AI versus other selection.
+
+## E823
+Salim M, Liu Y, Sorkhei M, et al. AI-based selection of individuals for supplemental MRI in population-based breast cancer screening: the randomized ScreenTrustMRI trial. Nat Med. 2024. https://doi.org/10.1038/s41591-024-03093-5 ; https://pubmed.ncbi.nlm.nih.gov/38977914/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11405258/
+
+Indexed primary PMC Table 3 and abstract, publisher indexed identity checked 2026-12-08; direct publisher retrieval blocked. Same cohort and registry NCT04832594 as E822. Baseline MRI yield among recipients; historical cross-trial comparison to DENSE not randomized comparative selection.
+
+## E824
+Bakker MF, de Lange SV, Pijnappel RM, et al. Supplemental MRI Screening for Women with Extremely Dense Breast Tissue. N Engl J Med. 2019;381(22):2091–2102. https://doi.org/10.1056/NEJMoa1903986 ; https://pubmed.ncbi.nlm.nih.gov/31774954/
+
+Direct primary PubMed abstract and bibliographic record checked 2026-12-08; publisher full text blocked. NCT01315015. Randomized MRI invitation among extremely dense breast subgroup, not AI comparison. Conditional recipients differ from randomized invitation cohort; full methods appraisal pending.
