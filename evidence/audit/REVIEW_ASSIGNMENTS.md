@@ -1,11 +1,11 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 511 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 518 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 121 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 244 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 124 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 248 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 65 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 48 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
@@ -523,5 +523,13 @@ Generated from the current canonical registers. Editorial triage only. 511 claim
 | C509 | A | first-pass | E784, E785 | T61 | — |
 | C510 | A | first-pass | E786 | T61 | — |
 | C511 | A | first-pass | E786 | T61 | — |
+
+| C512 | A | first-pass | E787 | T62 | — |
+| C513 | A | first-pass | E788 | T62 | — |
+| C514 | A | first-pass | E789 | T62 | — |
+| C515 | B | first-pass | E789 | T62 | — |
+| C516 | B | first-pass | E790 | T62 | — |
+| C517 | B | first-pass | E791 | T62 | — |
+| C518 | B | first-pass | E792 | T62 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

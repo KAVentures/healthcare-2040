@@ -4029,3 +4029,33 @@ Direct primary PubMed abstract and disclosures checked 2026-12-07. Shared script
 Patwardhan A, Verma N, Barman P, et al. Patient-Facing AI System for Symptom Guidance Using Simulated Encounters and Physician Review: Analytical Validation Study. JMIR Form Res. 2026;10:e103419. https://doi.org/10.2196/103419 ; https://www.jmir.org/2026/1/e103419 ; https://pubmed.ncbi.nlm.nih.gov/42615486/
 
 Primary publisher HTML Methods and Tables 2–5 inspected 2026-12-07. Synthetic enriched sample, physician plurality labels; locked configuration. All authors affiliated with developer. Two undertriage criteria failed; table interval formatting discrepancy flagged. No prospective outcomes or independent appraisal.
+
+## E787
+Beniczky S, Wiebe S, Jeppesen J, et al. Automated seizure detection using wearable devices: A clinical practice guideline of the International League Against Epilepsy and the International Federation of Clinical Neurophysiology. Epilepsia. 2021;62:632–646. https://doi.org/10.1111/epi.16818
+
+Publisher HTML abstract, bibliographic metadata and conflicts checked 2026-12-08. Conditional recommendations for validated devices in selected convulsive-seizure contexts; uncertainty about clinical outcomes. Simultaneous Clinical Neurophysiology publication is not independent evidence.
+
+## E788
+Spahr A, Bernini A, Ducouret P, et al. Deep learning–based detection of generalized convulsive seizures using a wrist-worn accelerometer. Epilepsia. 2025;66(Suppl 3):53–63. https://doi.org/10.1111/epi.18406
+
+Primary publisher HTML abstract, methods and disclosures checked 2026-12-08. Multicenter EMU validation of locked accelerometer model; test set separate from training, not a home intervention or outcome trial. Authors declared no conflicts.
+
+## E789
+van Westrhenen A, Lazeron RHC, van Dijk JP, Leijten FSS, Thijs RD, the Dutch TeleEpilepsy Consortium. Multimodal nocturnal seizure detection in children with epilepsy: A prospective, multicenter, long-term, in-home trial. Epilepsia. 2023;64:2137–2152. https://doi.org/10.1111/epi.17654 ; https://pubmed.ncbi.nlm.nih.gov/37195144/
+
+Primary publisher HTML abstract, methods and disclosures checked 2026-12-08. PROMISE, NCT03909984; sequential baseline/intervention, selected children with frequent nocturnal seizures. Device and population specific; caregiver endpoints nonrandomized; not a mortality trial.
+
+## E790
+Engel J Jr, McDermott MP, Wiebe S, et al. Early surgical therapy for drug-resistant temporal lobe epilepsy: a randomized trial. JAMA. 2012;307(9):922–930. https://doi.org/10.1001/jama.2012.220 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4821633/
+
+Primary PMC author manuscript and indexed PubMed abstract checked 2026-12-08. ERSET: small selected randomized trial, crossovers, cognitive trade-offs; no AI intervention or universal surgical indication.
+
+## E791
+Jehi L, Jette N, Kwon CS, et al. Timing of referral to evaluate for epilepsy surgery: Expert Consensus Recommendations from the Surgical Therapies Commission of the International League Against Epilepsy. Epilepsia. 2022. https://doi.org/10.1111/epi.17350 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9562030/
+
+Primary PMC HTML abstract, discussion and Table 3 checked 2026-12-08. Delphi expert consensus on evaluation referral, not an outcome trial or decision to perform surgery. Preserve age, management and contextual qualifications.
+
+## E792
+Bahrani K, Singh MB, Bhatia R, et al. Telephonic review for outpatients with epilepsy-A prospective randomized, parallel group study. Seizure. 2017;53:55–61. https://doi.org/10.1016/j.seizure.2017.11.003 ; https://pubmed.ncbi.nlm.nih.gov/29127858/
+
+Primary PubMed abstract and bibliographic metadata checked 2026-12-08. Selected stable patients, 465 randomized and 429 analyzed. No significant difference is not equivalence; full text, missingness and endpoint precision pending. Linked published comment PMID 29880192 not appraised.

@@ -26,6 +26,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Oncology symptom response and patient-reported outcomes](implementation/workforce/ONCOLOGY_SYMPTOM_RESPONSE.md) · [Targeted evidence review](research/evidence-reviews/2026-oncology-symptom-response.md).
 
+[Epilepsy detection, response and treatment continuity](implementation/workforce/EPILEPSY_DETECTION_AND_RESPONSE.md) · [Targeted evidence review](research/evidence-reviews/2026-epilepsy-detection-and-response.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

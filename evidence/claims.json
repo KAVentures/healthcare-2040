@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -8229,6 +8229,118 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Subset selection changes difficulty; cannot substitute for all eligible cases. Overtriage success does not offset failed undertriage criteria; no clinical deployment claim."
+    },
+    {
+      "id": "C512",
+      "type": "observation",
+      "text": "The 2021 ILAE/IFCN guideline conditionally supports validated wearable detection for selected patients with generalized or focal-to-bilateral tonic-clonic seizures where timely intervention is possible; meaningful clinical outcome benefit remained uncertain.",
+      "sources": [
+        "E787"
+      ],
+      "locator": "Publisher abstract, recommendations",
+      "setting": "Ambulatory epilepsy care",
+      "comparator": "Wearable clinical adjunct; guideline evidence synthesis",
+      "outcome": "Detection accuracy versus clinical utility",
+      "design": "Clinical practice guideline",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Historical device scope; conditional recommendation, not current universal authorization; other seizure types not recommended in that guideline."
+    },
+    {
+      "id": "C513",
+      "type": "observation",
+      "text": "A phase 2 deep-learning accelerometer study across eight European epilepsy monitoring units reported 96% sensitivity (95% CI 90–100%) in a held-out test set of 347 patients, including 33 with 49 convulsive seizures, with a false alarm rate below one per eight days and median detection delay of 26 seconds.",
+      "sources": [
+        "E788"
+      ],
+      "locator": "Publisher abstract, Methods",
+      "setting": "EMU patients aged at least 12 with history of convulsive seizures",
+      "comparator": "Locked model versus video-EEG reference",
+      "outcome": "Convulsive seizure detection, false alarms, latency",
+      "design": "Prospective multicenter observational algorithm validation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Held-out patients are not independent replication; not home monitoring, prediction before onset, response, mortality or all seizure types. Threshold and signal acquisition matter."
+    },
+    {
+      "id": "C514",
+      "type": "observation",
+      "text": "In the PROMISE sequential home study of 53 children with frequent nocturnal seizures, 2310 nights and 552 major motor seizures were analyzed; 19 children had no target episode, and median participant-level sensitivity was 100% (range 46–100%) with median participant false alarms of 0.04/hour.",
+      "sources": [
+        "E789"
+      ],
+      "locator": "Publisher abstract and Methods",
+      "setting": "Three Dutch tertiary centers; children aged 4–16 at home",
+      "comparator": "Video-controlled device evaluation",
+      "outcome": "Participant-level detection and false-alarm rates",
+      "design": "Prospective sequential implementation study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Median is not pooled sensitivity; event-free children cannot contribute sensitivity. Selected frequent-seizure cohort; no general home population estimate."
+    },
+    {
+      "id": "C515",
+      "type": "observation",
+      "text": "In the same sequential study, caregiver strain scores declined from 8.0 to 7.1 (p=.032), while sleep and quality-of-life outcomes did not significantly change.",
+      "sources": [
+        "E789"
+      ],
+      "locator": "Publisher abstract and Methods",
+      "setting": "Caregivers in PROMISE",
+      "comparator": "Two-month baseline versus two-month intervention",
+      "outcome": "Caregiver strain, sleep and quality of life",
+      "design": "Nonrandomized within-cohort comparison",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same study family as C514; cannot isolate intervention effects; null findings do not establish equivalence; no mortality evidence."
+    },
+    {
+      "id": "C516",
+      "type": "observation",
+      "text": "ERSET randomized 38 selected patients with drug-resistant mesial temporal lobe epilepsy: 11 of 15 assigned to surgery and 0 of 23 assigned to continued medical treatment were free of disabling seizures in the second follow-up year.",
+      "sources": [
+        "E790"
+      ],
+      "locator": "PMC author manuscript and indexed abstract",
+      "setting": "16 US surgical centers; selected patients aged ≥12",
+      "comparator": "Early surgery versus continued medical treatment",
+      "outcome": "Freedom from disabling seizures during year two",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Small, selected surgical candidates; treatment crossovers; cognitive risks and imprecise secondary outcomes. Not an AI effect or indication for all patients."
+    },
+    {
+      "id": "C517",
+      "type": "observation",
+      "text": "A 2022 ILAE surgical commission Delphi consensus recommends offering surgical evaluation after drug resistance is established for patients up to age 70 within its stated qualifications and considering referral in selected additional groups.",
+      "sources": [
+        "E791"
+      ],
+      "locator": "PMC Table 3 and abstract",
+      "setting": "International expert panel",
+      "comparator": "Delphi scenarios; no randomized comparator",
+      "outcome": "Referral recommendation",
+      "design": "Expert consensus",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Referral does not equal surgery; local clinical assessment, patient choice, contraindications and management circumstances apply. Not evidence of an AI referral intervention."
+    },
+    {
+      "id": "C518",
+      "type": "observation",
+      "text": "A randomized telephone-review study in selected stable epilepsy outpatients enrolled 465 and analyzed 429; breakthrough seizure measures were not significantly different from face-to-face follow-up.",
+      "sources": [
+        "E792"
+      ],
+      "locator": "PubMed abstract",
+      "setting": "Single Indian outpatient service; selected stable epilepsy",
+      "comparator": "Telephone versus face-to-face management",
+      "outcome": "Breakthrough seizures",
+      "design": "Randomized parallel-group trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Abstract-only; no equivalence claim, missingness and precision require appraisal; no AI component or applicability to unstable or newly diagnosed patients."
     }
   ]
 }
