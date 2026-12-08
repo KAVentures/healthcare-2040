@@ -188,3 +188,7 @@ Parent revision 10751838099f7f2410b57d8b731f1a69706db8bf. Rechecked C007/E026 an
 ## 8 December 2026 — medication economics and correction identity recheck
 
 Parent revision 4629b706b36c23735941de1b23cb522b39b392de. Registered E825–E826 and C575; strengthened C349 and E236-related limitations. 1742 evidence and 48 editorial structural assertions passed, 0 errors and 0 warnings. 826 sources, 575 claims and 69 themes. Corrected PINCER abstract and linked model abstract, LOOP correction metadata inspected; exact correction texts and full model not retrieved. No independent appraisal, native CLI run or release authorization.
+
+## 8 December 2026 — core argument source recheck
+
+Parent revision 6a1ed0621ef4ea063a06cd994804079c92cd9a00. Rechecked E006, E038, E121/E155 and C006, C013, C046–C047; registered C576 on secondary time uncertainty. Updated all three core manuscripts and linked [source recheck](CORE_ANCHOR_RECHECK_2026_12_08.md). 1742 evidence and 48 editorial structural assertions passed; 0 errors and 0 warnings. 826 sources, 576 claims and 69 themes. Primary PubMed, PMC HTML and official summary inspected as documented; full Kenyan HTML and independent review unavailable. Native CLI not executed.

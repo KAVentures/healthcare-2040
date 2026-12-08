@@ -23,8 +23,9 @@ WHO Europe. Governments across Europe and Central Asia unanimously adopt new vis
 Roadmap policy context; verify detailed roadmap commitments from its source.
 
 ## E006
-Agweyu et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04503-6 ; https://pubmed.ncbi.nlm.nih.gov/42362867/
-Publisher retrieval initially failed; abstract/primary-source indexed results subsequently checked via https://pubmed.ncbi.nlm.nih.gov/42362867/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC13472850/. See the capability review for adjusted primary outcome and limitations; full-text critical appraisal remains pending.
+Agweyu A, Mwaniki P, Menon V, et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nat Med. 2026;32(8):3032–3039. https://doi.org/10.1038/s41591-026-04503-6 ; https://pubmed.ncbi.nlm.nih.gov/42362867/
+
+Direct primary PubMed abstract, figures and competing-interest statement opened 2026-12-08; publisher and PMC HTML blocked. 103 clinician clusters, 16 facilities; 9,691 enrolled and 9,347 analyzed, with post-enrollment exclusions. Raw counts differ in direction from adjusted OR. No demonstrated superiority, equivalence or rare-event safety. Penda Health stock options disclosed by two authors; OpenAI supplied in-kind support, no reported role in trial analysis or publication.
 
 ## E007
 Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000  
@@ -144,8 +145,9 @@ Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Inte
 Primary abstract checked; 66 practitioners, stepped-wedge design, task/workforce outcomes.
 
 ## E038
-Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 ; https://pubmed.ncbi.nlm.nih.gov/39466245/
-Publisher abstract previously checked; direct PubMed abstract rechecked 2026-12-06. Randomized controlled diagnostic vignette study, 50 physicians; primary comparison +2 percentage points (95% CI −4 to +8). Standalone model comparison with conventional resources was exploratory; no patient outcomes or independent clinical service comparison. Full-text independent appraisal pending.
+Goh E, et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440969. https://doi.org/10.1001/jamanetworkopen.2024.40969 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/ ; https://pubmed.ncbi.nlm.nih.gov/39466245/
+
+Direct primary PMC HTML Methods, Results, Tables 1–3 and Discussion inspected 2026-12-08. 50 physicians, 244 completed cases, three standalone model runs; primary rubric, exploratory standalone comparison, not patient care. Time contrast −82 seconds (95% CI −195 to 31); prose p=.20, Table 3 p=.15. No inferred correction. Supplement, scoring and independence appraisal pending.
 
 ## E039
 Qazi et al. Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. NEJM AI (2026). https://doi.org/10.1056/AIoa2501001 ; https://pubmed.ncbi.nlm.nih.gov/42932681/  
@@ -750,7 +752,7 @@ Working paper, field experiment across 66 firms and 7,137 knowledge workers; ind
 ## E155
 WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025
 
-Official page opened, summary of E121 (same report). Separate years and definitions for service coverage and financial hardship.
+Official page opened, summary of E121 (same report); re-opened 2026-12-08. Revised indicators, 4.6 billion not fully covered in 2023 and 2.1 billion with financial hardship in 2022. Separate years and definitions; no summation or individual AI-beneficiary estimate.
 
 ## E156
 Obermeyer, Powers, Vogeli and Mullainathan, Dissecting racial bias in an algorithm used to manage the health of populations (2019). https://doi.org/10.1126/science.aax2342

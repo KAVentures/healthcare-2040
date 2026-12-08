@@ -121,7 +121,7 @@
         "R008"
       ],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. Direct source recheck 8 December 2026; see core anchor note; independent review pending."
     },
     {
       "claim": "C007",
@@ -222,7 +222,7 @@
         "R010"
       ],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. Direct source recheck 8 December 2026; see core anchor note; independent review pending."
     },
     {
       "claim": "C014",
@@ -703,7 +703,7 @@
         "R012"
       ],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. Direct source recheck 8 December 2026; see core anchor note; independent review pending."
     },
     {
       "claim": "C047",
@@ -721,7 +721,7 @@
         "R012"
       ],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. Direct source recheck 8 December 2026; see core anchor note; independent review pending."
     },
     {
       "claim": "C048",
@@ -8289,6 +8289,20 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Review model, trial links, economic perspective, five-year horizon, uncertainty and ratio discrepancy. No observed clinical or cash effect."
+    },
+    {
+      "claim": "C576",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E038"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Resolve secondary time-analysis prose/table p-value discrepancy; appraise task-level timing and no demonstrated real-world productivity benefit."
     }
   ]
 }

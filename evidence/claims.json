@@ -87,18 +87,18 @@
     {
       "id": "C006",
       "type": "observation",
-      "text": "A pragmatic cluster-randomized primary-care trial in Kenya reported adjusted odds ratio for treatment failure 0.77 (95% CI 0.55–1.08; p=0.13) for LLM-assisted care versus control.",
+      "text": "In a Kenyan cluster-randomized trial with 9,691 enrolled patients and 103 clinical officers across 16 facilities, treatment failure within 14 days occurred in 102/4,693 versus 94/4,654 analyzed participants (adjusted OR 0.77, 95% CI 0.55–1.08; p=.13).",
       "sources": [
         "E006"
       ],
-      "locator": "PubMed abstract, figures and competing-interest statement, rechecked 2026-11-30 (PMID 42362867)",
+      "locator": "Direct primary PubMed abstract, CONSORT figure caption and competing-interest statement, 2026-12-08",
       "setting": "16 Kenyan primary care facilities",
       "comparator": "Usual clinical officer-led care",
       "outcome": "14-day treatment failure",
       "design": "cluster-randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending. 30 November 2026 abstract recheck: 9,691 enrolled, 103 clinical-officer clusters, and 9,347 in reported primary endpoint denominators; the abstract does not explain every excluded observation. Check the full participant flow, estimand and clustering before independent appraisal. No significant primary outcome improvement."
+      "limitations": "No statistically established superiority, not proof of equivalence or rare-event safety; indexed primary abstract accessed, full-text critical appraisal pending. The 16-facility study randomized clinical officers, not facilities. Raw event counts were 102/4693 versus 94/4654; the adjusted estimate differs in direction from the crude comparison. No significant difference in the primary endpoint; not a proof of equivalence or rare-event safety. Two authors held Penda Health stock options; OpenAI supplied in-kind support, with no reported role in trial design, analysis or publication. Full appraisal pending. 30 November 2026 abstract recheck: 9,691 enrolled, 103 clinical-officer clusters, and 9,347 in reported primary endpoint denominators; the abstract does not explain every excluded observation. Check the full participant flow, estimand and clustering before independent appraisal. No significant primary outcome improvement. Direct PubMed access restored 8 December; 344 enrolled patients not represented in analyzed denominators. Figure caption lists withdrawal, loss to follow-up and protocol deviations, but counts by arm/cause require full flow appraisal."
     },
     {
       "id": "C007",
@@ -199,18 +199,18 @@
     {
       "id": "C013",
       "type": "observation",
-      "text": "A randomized clinical reasoning case study of 50 physicians found no statistically significant improvement from providing LLM access compared with conventional resources, while the LLM alone performed better than the physician groups.",
+      "text": "In a randomized diagnostic-vignette trial of 50 physicians (25 per group; 244 completed cases), LLM access versus conventional resources yielded adjusted reasoning-rubric difference +2 percentage points (95% CI −4 to +8; p=.60). An exploratory three-run standalone LLM comparison versus conventional-resource physicians yielded +16 points (95% CI +2 to +30).",
       "sources": [
         "E038"
       ],
-      "locator": "Primary abstract; see targeted reviews 02–03",
+      "locator": "Direct primary PMC HTML, Results, Table 2 and LLM Alone, 2026-12-08",
       "setting": "Controlled clinical reasoning cases",
       "comparator": "Conventional resources vs LLM assistance",
       "outcome": "Diagnostic reasoning rubric",
       "design": "randomized task trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not real-world diagnosis or clinical outcome evidence; specific model, cases and workflow."
+      "limitations": "Controlled curated vignettes and specific GPT-4 workflow, not patient outcomes or randomized autonomous clinical service. Cases clustered by physician; standalone comparison exploratory. No demonstrated assistance superiority or equivalence. Generalization and independent appraisal pending."
     },
     {
       "id": "C014",
@@ -731,12 +731,12 @@
     {
       "id": "C046",
       "type": "observation",
-      "text": "WHO's summary of the 2025 UHC monitoring report estimates that 4.6 billion people lacked essential health service coverage in 2023.",
+      "text": "WHO's online summary of the 2025 UHC monitoring report estimates that 4.6 billion people were not fully covered by essential health services in 2023.",
       "sources": [
         "E121",
         "E155"
       ],
-      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "locator": "Direct official WHO online summary of 2025 global monitoring report re-opened 2026-12-08",
       "setting": "Global",
       "comparator": "Not applicable",
       "outcome": "Service coverage estimate",
@@ -753,7 +753,7 @@
         "E121",
         "E155"
       ],
-      "locator": "Official summary, opened primary abstract or indexed record; review 10",
+      "locator": "Direct official WHO online summary of 2025 global monitoring report re-opened 2026-12-08",
       "setting": "Global",
       "comparator": "Not applicable",
       "outcome": "Financial hardship estimate",
@@ -9253,6 +9253,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Not a separately randomized cohort, observed health gain, realized cash saving or AI effect. Authors identify poor evidence for patient outcomes of avoided errors; full model, uncertainty and inconsistent displayed deterministic ratio require appraisal."
+    },
+    {
+      "id": "C576",
+      "type": "observation",
+      "text": "The Goh diagnostic-vignette trial reported an adjusted time-per-case difference of −82 seconds (95% CI −195 to 31) for LLM-assisted versus conventional-resource physicians; the interval spans zero.",
+      "sources": [
+        "E038"
+      ],
+      "locator": "Direct primary PMC Results and Table 3",
+      "setting": "Same 50-physician trial as C013",
+      "comparator": "GPT-4 access plus conventional resources versus conventional resources",
+      "outcome": "Time spent solving curated cases",
+      "design": "Secondary outcome in randomized task trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Prose p=.20 and Table 3 p=.15 differ; do not infer corrected p value or a productivity benefit. Not patient-facing workflow time or staffing savings. Same study as C013."
     }
   ]
 }
