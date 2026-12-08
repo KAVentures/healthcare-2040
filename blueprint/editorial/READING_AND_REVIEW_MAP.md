@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 69 registered themes to actual headings after the core anchor recheck. The parent revision was [6a1ed0621ef4](https://github.com/KAVentures/healthcare-2040/tree/6a1ed0621ef4ea063a06cd994804079c92cd9a00). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 69 registered themes to actual headings after the prevention, choice and communication rechecks. The inspected revision was [e6534a9906a5](https://github.com/KAVentures/healthcare-2040/tree/e6534a9906a5ebe53361f81f178a41af3fd2f255). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -86,9 +86,9 @@ At this structural checkpoint all 207 theme-to-edition entries resolved to 229 h
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 47348 | 434 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 36722 | 303 | 0 | 0 | 0 | 0 | 0 |
-| public | 34073 | 268 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 47784 | 435 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 37104 | 304 | 0 | 0 | 0 | 0 | 0 |
+| public | 34400 | 269 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 
