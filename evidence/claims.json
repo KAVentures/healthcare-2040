@@ -75,14 +75,14 @@
       "sources": [
         "E003"
       ],
-      "locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
+      "locator": "Indexed primary JAMA and PubMed results rechecked 2026-12-08",
       "setting": "US ambulatory academic care",
       "comparator": "Adoption-related difference-in-differences comparison",
       "outcome": "Documentation time, weekly visits",
       "design": "observational",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate."
+      "limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate. See C578 for nonadditive total EHR time and outside-hours findings from the same cohort."
     },
     {
       "id": "C006",
@@ -413,14 +413,14 @@
       "sources": [
         "E090"
       ],
-      "locator": "Primary abstract or indexed official guidance; review 05",
+      "locator": "Publisher-indexed primary abstract and direct institutional reproduction, checked 2026-12-08",
       "setting": "Clinical vignettes",
       "comparator": "Conventional resources",
       "outcome": "Management reasoning score",
       "design": "randomized task trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed abstract only; workflow and model specific; not clinical outcomes."
+      "limitations": "Simulated vignette rubric; no patient outcomes or clinical autonomy inference. C577 records secondary time and standalone-model contrast from same trial; full methods and publisher correction text require appraisal."
     },
     {
       "id": "C027",
@@ -9269,6 +9269,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Prose p=.20 and Table 3 p=.15 differ; do not infer corrected p value or a productivity benefit. Not patient-facing workflow time or staffing savings. Same study as C013."
+    },
+    {
+      "id": "C577",
+      "type": "observation",
+      "text": "In the same randomized 92-physician simulated management-reasoning trial as C026, GPT-4-assisted physicians spent an estimated 119.3 additional seconds per case (95% CI 17.4–221.2); the assisted-versus-standalone-model rubric contrast was −0.9 points (95% CI −9.0 to 7.2).",
+      "sources": [
+        "E090"
+      ],
+      "locator": "Publisher-indexed primary abstract and direct institutional reproduction, checked 2026-12-08",
+      "setting": "Five sequential clinical management vignettes; NCT06208423",
+      "comparator": "GPT-4 with conventional resources vs conventional resources; separate standalone-model comparison",
+      "outcome": "Secondary task time and assisted-versus-standalone rubric contrast",
+      "design": "randomized simulated-task study and separate model comparison",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Task time is not clinical productivity; standalone comparison not equivalence or independent patient care. Full methods and correction text not accessible; correction indexed as contribution footnotes. Same trial family as C026."
+    },
+    {
+      "id": "C578",
+      "type": "observation",
+      "text": "In the five-center scribe cohort underlying C003 and C005 (8,581 clinicians, including 1,809 adopters), adoption was associated with 13.4 fewer total EHR minutes per eight scheduled patient hours (95% CI 9.1–17.7); EHR time outside working hours did not change significantly.",
+      "sources": [
+        "E003"
+      ],
+      "locator": "Indexed primary JAMA and PubMed results, checked 2026-12-08",
+      "setting": "Ambulatory academic care, United States",
+      "comparator": "Adoption-related difference-in-differences comparison",
+      "outcome": "Normalized total EHR time and outside-work-hours EHR time",
+      "design": "observational multisite longitudinal cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Total EHR and documentation time overlap, not additive. Weekly visits use a distinct denominator. No causal inference, proof of no outside-hours effect, realized cash saving or system-level capacity conversion. Full methods and correspondence not directly retrieved."
     }
   ]
 }
