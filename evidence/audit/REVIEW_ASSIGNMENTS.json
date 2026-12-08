@@ -451,7 +451,7 @@
         "R008"
       ],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Primary full HTML retrieved; appraise one postrandomization exclusion, missingness sensitivity, exact outcome definitions, comparator intensity, device scope and conflicts. The primary result concerns screening completion, not visual health."
     },
     {
       "claim": "C030",
@@ -7812,6 +7812,20 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, comparator, endpoint, uncertainty and applicability. 147/148 conditional on species determination differs from 147/177 across selected infections. Same report as C540. Other Table 2/prose inconsistencies pending."
+    },
+    {
+      "claim": "C542",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E107"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check conditional intervention denominator and different secondary comparator denominator; no causal referral effect, treatment completion or visual outcome."
     }
   ]
 }

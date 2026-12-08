@@ -10,7 +10,7 @@ The objective is to expand appropriate care and reduce unmet need rather than ma
 
 ## A bounded autonomous diagnostic pathway can improve access
 
-The ACCESS randomized trial (E107) studied young people aged 8–21 with diabetes in a particular academic pediatric service. It randomized 81 participants to a point-of-care autonomous eye exam and 83 to conventional eye-care referral and education. Exam completion was 100% (95% CI 95.5–100) and 22% (95% CI 14.2–32.4), respectively. This is a striking access outcome in that study, not proof of prevention of blindness, a universal screening recommendation, or authorization for the pediatric use of any system. [^hc-e107]
+The ACCESS randomized trial (E107) studied young people aged 8–21 with diabetes in a particular academic pediatric service. It randomized 81 participants to a point-of-care autonomous eye exam and 83 to conventional eye-care referral and education. The full Results/Table 3 report 81/81 versus 18/82 analyzed (100% versus 22%; absolute difference 78 percentage points, 95% CI 69–87). One control was excluded after inadvertent enrollment in another screening study. Three unreachable controls were counted incomplete. Of 25 screen-positive intervention participants, 16 completed an eye-care-provider visit within six months; the control attendance endpoint is not the same conditional follow-up estimand (C542). The study did not establish treatment or visual outcomes. This is a striking access outcome in that study, not proof of prevention of blindness, a universal screening recommendation, or authorization for the pediatric use of any system. [^hc-e107]
 
 The intervention changes location, convenience and the diagnostic workflow together. To identify the marginal contribution of the AI component, compare with feasible human-assisted point-of-care screening and account for equipment, image quality, eligibility, follow-up, and treatment capacity. The 2018 pivotal diagnostic study E087 and observational implementation E088 answer different questions; do not combine diagnostic accuracy and uptake as if they were identical endpoints. E108 and E109 merit further extraction for equity and follow-up. [^hc-e087][^hc-e088][^hc-e108][^hc-e109]
 
@@ -58,7 +58,7 @@ Source identities are reproduced from the canonical evidence register. Existing 
 
 [^hc-e088]: Autonomous AI-assisted diabetic retinopathy screening at primary care is associated with increased presentation to eye care by at risk patients (2026). https://doi.org/10.1038/s41746-026-02460-5 [Source record E088](../../evidence/SOURCES.md#e088).
 
-[^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/ [Source record E107](../../evidence/SOURCES.md#e107).
+[^hc-e107]: Wolf RM, Channa R, Liu TYA, et al. Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nat Commun. 2024;15:421. https://pubmed.ncbi.nlm.nih.gov/38212308/ ; https://doi.org/10.1038/s41467-023-44676-z ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/ [Canonical E107](../../evidence/SOURCES.md#e107). Primary full text rechecked 2026-12-08; independent appraisal pending.
 
 [^hc-e108]: ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth (2026). https://pubmed.ncbi.nlm.nih.gov/43069285/ [Source record E108](../../evidence/SOURCES.md#e108).
 

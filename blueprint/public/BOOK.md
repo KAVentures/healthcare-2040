@@ -43,7 +43,7 @@ The goal is to make the benefits of improving technology reach people promptly w
 
 ## 2. What is changing already?
 
-One example comes from a study of eye examinations for young people with diabetes. The study included people aged 8–21 with diabetes. An AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people assigned to that service completed the exam, compared with about 22% of the 83 offered the usual referral and education. This is a remarkable difference in access in one study. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029). [^hc-e107]
+One example comes from a study of eye examinations for young people with diabetes. The study included people aged 8–21 with diabetes. An AI-supported eye test was offered at the clinic where participants already received diabetes care. All 81 people in that service completed the exam, compared with 18 of 82 people included in the comparison analysis (about 22%; one of the 83 originally assigned was excluded). This is a remarkable difference in access in one study. But of the 25 people whose AI test was positive, only 16 went to an eye-care provider within six months. The study does not show that they received every treatment they needed. It does not show that every such device works for every patient or that long-term vision improved ([study](https://pubmed.ncbi.nlm.nih.gov/38212308/), project claim C029). [^hc-e107]
 
 The lesson is bigger than eye screening. If a useful service can be delivered where people already go for healthcare, fewer separate journeys and appointments may be necessary. That may be particularly important where expertise is difficult to reach.
 
@@ -940,7 +940,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e038]: Goh et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open (2024). https://doi.org/10.1001/jamanetworkopen.2024.40969 [Source record E038](../../evidence/SOURCES.md#e038).
 
-[^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/ [Source record E107](../../evidence/SOURCES.md#e107).
+[^hc-e107]: Wolf RM, Channa R, Liu TYA, et al. Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nat Commun. 2024;15:421. https://pubmed.ncbi.nlm.nih.gov/38212308/ ; https://doi.org/10.1038/s41467-023-44676-z ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/ [Canonical E107](../../evidence/SOURCES.md#e107). Primary full text rechecked 2026-12-08; independent appraisal pending.
 
 [^hc-e121]: WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ [Source record E121](../../evidence/SOURCES.md#e121).
 

@@ -182,3 +182,7 @@ T64 routes C527–C534 to all three manuscripts. E350 is the existing VITAL sour
 ## 8 December 2026 — malaria diagnostic pathways
 
 T65 routes C535–C541 to all editions. E803 supports C536–C537 as one review; E804 supports C538–C539 as one field evaluation; E805 supports C540–C541 as one diagnostic study. See the [companion review](../../research/evidence-reviews/2026-malaria-diagnostic-pathways.md) for unresolved report inconsistencies and distinct endpoints. Independent appraisal pending.
+
+## 8 December 2026 — core ACCESS recheck
+
+C029 corrected to analyzed denominators, and C542 added under T02 for the intervention-positive follow-up subset. E107 is the shared source; no new publication or independent replication. [Detailed recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md).

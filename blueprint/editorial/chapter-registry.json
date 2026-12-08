@@ -88,7 +88,8 @@
         "C228",
         "C230",
         "C232",
-        "C233"
+        "C233",
+        "C542"
       ],
       "qualification": "Task, setting, comparator and endpoint differ; no generalized autonomy. Include published methodological debate and null patient-outcome evidence; compare actual configurations rather than model categories. New prevention and monitoring findings concern defined programmes and endpoints; no generalized prevention effect. Clinical agent benchmarks and execution failure subsets are not patient outcome evidence. Comparative safety findings are task- and context-specific; historical clinical harms and benchmark labels are not interchangeable. C116–C117 distinguish overall and advanced detection outcomes, with differing study subsets; C060 has a waitlist comparator and short follow-up. No general clinical efficacy inferred. C128–C133 distinguish long-term ordinary prevention, intermediate digital outcomes, AI monitoring feasibility and heterogeneous trial review classifications. Hospital evidence is configuration-specific and distinguishes process measures and observational associations from randomized clinical outcomes. Primary-care evidence is configuration-specific; utilization and prescribing are not automatically patient benefit or quality. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"

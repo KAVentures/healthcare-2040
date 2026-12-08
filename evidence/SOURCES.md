@@ -497,9 +497,9 @@ Indexed primary abstract: PrIME-LLM longitudinal clinical reasoning benchmark; s
 ## Clinical pathway discovery — 2026-11-30
 
 ## E107
-Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial (2024). https://pubmed.ncbi.nlm.nih.gov/38212308/
+Wolf RM, Channa R, Liu TYA, et al. Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nat Commun. 2024;15:421. https://pubmed.ncbi.nlm.nih.gov/38212308/ ; https://doi.org/10.1038/s41467-023-44676-z ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/
 
-Indexed primary abstract and Nature Communications bibliographic identity rechecked 2026-12-06 (2024;15:421, https://doi.org/10.1038/s41467-023-44676-z). 164 participants aged 8–21 randomized in academic pediatric diabetes care; trial-specific screening completion, not a general indication or evidence of improved visual outcomes. Direct PubMed and publisher opening blocked in this recheck; full-text independent appraisal pending.
+Primary full PMC HTML retrieved 2026-12-08, including Table 3, Methods, limitations and competing interests; supersedes earlier access restriction. 164 randomized, 163 analyzed; one control participant inadvertently enrolled in another screening study was excluded, and three unreachable controls counted as incomplete. 16/25 AI-positive participants completed an eye-care-provider visit, not necessarily treatment. The secondary between-arm comparison uses differently conditioned denominators. At publication the tested device was not FDA-cleared for age 21 and under. Manufacturer-related conflicts declared; the manufacturer-linked author was reported not to have underlying data access. Independent appraisal pending.
 
 ## E108
 ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth (2026). https://pubmed.ncbi.nlm.nih.gov/43069285/

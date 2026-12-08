@@ -160,3 +160,7 @@ For the next editorial review, prioritize a reader's ability to navigate the cor
 ## 8 December 2026: HIV continuity and evidence checkpoint
 
 Rechecked existing E350 against full primary HTML; registered E798–E801 and C527–C534. Exact existing pure models executed against proposed canonical records: 1692 evidence assertions and 48 editorial assertions passed; 0 evidence errors, 0 warnings, 0 editorial errors. Regenerated nine release artifacts and reading map. 801 source records, 534 claims, 64 themes, 214 heading references, 930 manuscript footnote definitions. Parent revision da30d15f23db8bcef5da29c54d82fd7680ec2612. No native filesystem CLI, complete prose-support audit, independent appraisal or clinical authorization.
+
+## 8 December 2026 — malaria and core ACCESS full-text checkpoint
+
+Following the malaria integration and [ACCESS full-text recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md), the three manuscripts have a shared corrected primary denominator and conditional follow-up interpretation. 805 source records, 542 registered claims, 65 themes, 217 heading references and 942 manuscript footnote definitions. Existing pure models passed 1700 evidence and 48 editorial assertions, with 0 evidence errors, 0 warnings and 0 editorial errors. Generated all nine release artifacts and reading map. Parent revision 5cf01c7cd5c58ca91fb846f34d750074d2ff4881. No native CLI execution, independent review, exhaustive citation-support verification or release approval.

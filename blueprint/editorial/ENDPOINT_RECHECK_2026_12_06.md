@@ -54,3 +54,8 @@ The ten core chapter anchors in each manuscript were constructed from existing u
 [^hc-e038]: Goh E et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open. 2024;7(10):e2440969. https://doi.org/10.1001/jamanetworkopen.2024.40969. [Canonical E038](../../evidence/SOURCES.md#e038). PubMed bibliographic record and abstract directly opened and checked 2026-12-06. Independent full-text appraisal pending.
 
 [^hc-e107]: Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nature Communications. 2024;15:421. https://doi.org/10.1038/s41467-023-44676-z. [Canonical E107](../../evidence/SOURCES.md#e107). Indexed primary abstract and publisher metadata checked 2026-12-06; direct PubMed and publisher opening blocked. Independent full-text appraisal pending.
+
+
+## Subsequent primary full-text retrieval — 8 December 2026
+
+The ACCESS entry above records the historical 6 December access limitation. See [the full-text recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md) for the corrected primary analysis denominator, secondary follow-through and cross-edition updates. Independent appraisal remains pending.

@@ -457,18 +457,18 @@
     {
       "id": "C029",
       "type": "observation",
-      "text": "In the ACCESS randomized trial, 81 youth were assigned to point-of-care autonomous diabetic eye examination and 83 to conventional referral/education; reported examination completion was 100% (95% CI 95.5–100) versus 22% (95% CI 14.2–32.4).",
+      "text": "ACCESS randomized 81 participants to point-of-care autonomous diabetic eye examination and 83 to conventional referral/education; the primary analysis reported completion in 81/81 versus 18/82 (100% versus 22%). The reported absolute difference was 78 percentage points (95% CI 69–87).",
       "sources": [
         "E107"
       ],
-      "locator": "Indexed primary abstract; review 06",
+      "locator": "Primary PMC HTML, Results, Table 3 footnote a, and Methods; rechecked 2026-12-08",
       "setting": "Academic pediatric diabetes center",
       "comparator": "Referral and education",
       "outcome": "Exam completion",
       "design": "randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Trial-specific access outcome; no long-term visual outcome or universal regulatory indication inferred. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
+      "limitations": "One randomized control excluded after inadvertent enrollment in another screening study; three unreachable controls counted incomplete. Trial-specific access outcome, not long-term vision benefit, proof of subgroup equity, pediatric regulatory authorization or isolated algorithm effect. Manufacturer-linked competing interests; independent appraisal pending."
     },
     {
       "id": "C030",
@@ -8709,6 +8709,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "147/148 conditional on species determination differs from 147/177 across selected infections. Same report as C540. Other Table 2/prose inconsistencies pending."
+    },
+    {
+      "id": "C542",
+      "type": "observation",
+      "text": "In ACCESS, 25 of 81 intervention participants received a DED-present result and 16 of those 25 completed an eye-care-provider visit within six months (64%, 95% CI 43–81).",
+      "sources": [
+        "E107"
+      ],
+      "locator": "Primary PMC HTML, Secondary outcomes and Methods; 2026-12-08",
+      "setting": "Academic pediatric diabetes service, intervention screen-positive subset",
+      "comparator": "Descriptive within-arm outcome; control secondary measure was attendance for initial screening",
+      "outcome": "Eye-care-provider visit following positive screening",
+      "design": "Secondary descriptive endpoint within randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selected postrandomization subset; control arm's initial screening attendance uses a different denominator and is not an equivalent follow-up endpoint. Nine of 25 did not complete follow-up. No verified treatment completion, visual outcome or separate replication."
     }
   ]
 }
