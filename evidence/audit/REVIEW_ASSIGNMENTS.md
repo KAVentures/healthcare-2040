@@ -523,7 +523,6 @@ Generated from the current canonical registers. Editorial triage only. 518 claim
 | C509 | A | first-pass | E784, E785 | T61 | — |
 | C510 | A | first-pass | E786 | T61 | — |
 | C511 | A | first-pass | E786 | T61 | — |
-
 | C512 | A | first-pass | E787 | T62 | — |
 | C513 | A | first-pass | E788 | T62 | — |
 | C514 | A | first-pass | E789 | T62 | — |

@@ -6280,6 +6280,106 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C515",
+      "priority": "first-pass",
+      "proposition": "In the same sequential study, caregiver strain scores declined from 8.0 to 7.1 (p=.032), while sleep and quality-of-life outcomes did not significantly change.",
+      "design": "Nonrandomized within-cohort comparison",
+      "setting": "Caregivers in PROMISE",
+      "comparator": "Two-month baseline versus two-month intervention",
+      "outcome": "Caregiver strain, sleep and quality of life",
+      "existing_locator": "Publisher abstract and Methods",
+      "existing_limitations": "Same study family as C514; cannot isolate intervention effects; null findings do not establish equivalence; no mortality evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E789",
+          "locator": "https://doi.org/10.1111/epi.17654",
+          "preferred_source_id": "E789"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C516",
+      "priority": "first-pass",
+      "proposition": "ERSET randomized 38 selected patients with drug-resistant mesial temporal lobe epilepsy: 11 of 15 assigned to surgery and 0 of 23 assigned to continued medical treatment were free of disabling seizures in the second follow-up year.",
+      "design": "Randomized trial",
+      "setting": "16 US surgical centers; selected patients aged ≥12",
+      "comparator": "Early surgery versus continued medical treatment",
+      "outcome": "Freedom from disabling seizures during year two",
+      "existing_locator": "PMC author manuscript and indexed abstract",
+      "existing_limitations": "Small, selected surgical candidates; treatment crossovers; cognitive risks and imprecise secondary outcomes. Not an AI effect or indication for all patients.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E790",
+          "locator": "https://doi.org/10.1001/jama.2012.220",
+          "preferred_source_id": "E790"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C517",
+      "priority": "first-pass",
+      "proposition": "A 2022 ILAE surgical commission Delphi consensus recommends offering surgical evaluation after drug resistance is established for patients up to age 70 within its stated qualifications and considering referral in selected additional groups.",
+      "design": "Expert consensus",
+      "setting": "International expert panel",
+      "comparator": "Delphi scenarios; no randomized comparator",
+      "outcome": "Referral recommendation",
+      "existing_locator": "PMC Table 3 and abstract",
+      "existing_limitations": "Referral does not equal surgery; local clinical assessment, patient choice, contraindications and management circumstances apply. Not evidence of an AI referral intervention.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E791",
+          "locator": "https://doi.org/10.1111/epi.17350",
+          "preferred_source_id": "E791"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C518",
+      "priority": "first-pass",
+      "proposition": "A randomized telephone-review study in selected stable epilepsy outpatients enrolled 465 and analyzed 429; breakthrough seizure measures were not significantly different from face-to-face follow-up.",
+      "design": "Randomized parallel-group trial",
+      "setting": "Single Indian outpatient service; selected stable epilepsy",
+      "comparator": "Telephone versus face-to-face management",
+      "outcome": "Breakthrough seizures",
+      "existing_locator": "PubMed abstract",
+      "existing_limitations": "Abstract-only; no equivalence claim, missingness and precision require appraisal; no AI component or applicability to unstable or newly diagnosed patients.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E792",
+          "locator": "https://doi.org/10.1016/j.seizure.2017.11.003",
+          "preferred_source_id": "E792"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
