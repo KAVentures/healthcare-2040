@@ -122,3 +122,7 @@ Primary PMC HTML is now accessible; [Table 2 and Methods](https://pmc.ncbi.nlm.n
 ## 8 December 2026 — E805 malaria diagnostic table inconsistencies
 
 [Primary publisher Table 2 and Results](https://doi.org/10.1093/cid/ciag484) show divergent P. vivax denominators (419/437 versus prose 419/427), 447/502 with divergent percentages (89.0% versus 98.0%), malformed intervals and differing specificity descriptions. Do not infer corrected values. C540 uses the undisputed falciparum higher-density denominator; C541 uses the explicit Table 4 mono-infection classification. Reconcile with supplements, authors or corrections; evaluate manufacturer funding and density/selection effects. See [review](../../research/evidence-reviews/2026-malaria-diagnostic-pathways.md).
+
+## 8 December 2026 — ACCESS allocation versus analysis denominator (E107)
+
+[Primary Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/) reports 81/81 versus 18/82 although 83 controls were randomized. One excluded control and three unreachable controls are explicitly described. C029 corrected; C542 preserves 16/25 positive-screen follow-up separately. The control secondary endpoint is initial screening attendance, not conditional follow-up. See [full-text recheck](../../blueprint/editorial/ACCESS_FULL_TEXT_RECHECK_2026_12_08.md). No independent appraisal or certainty upgrade.
