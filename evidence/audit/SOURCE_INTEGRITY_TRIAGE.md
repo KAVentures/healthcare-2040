@@ -138,3 +138,7 @@ The meSH primary report gives mean PDC 39.7% and 56.0% (absolute 16.3 points); t
 ## 8 December 2026 — MASAI primary recheck and ScreenTrustMRI estimand (E026, E822–E824)
 
 MASAI numeric extraction now corroborated by the primary indexed abstract and Lund University direct reproduction; E468 correction status remains unresolved. ScreenTrustMRI primary analysis excludes baseline cancers after randomization, and only 1,315/4,103 invited consented. Verify exact flow and alternative all-assigned estimands, follow-up, baseline detection and commercial interests. E822/E823 are the same trial; E824 is a conventional extreme-density MRI invitation comparison with different eligibility and endpoint. Do not infer AI-versus-density superiority, mortality benefit or causal cross-trial efficiency. [Targeted review](../../research/evidence-reviews/2026-breast-screening-risk-selected-mri.md).
+
+## 8 December 2026 — PINCER corrected masking and modeled economic uncertainty; LOOP erratum identity
+
+Corrected primary abstract E689 explicitly restricts masking to processing/analysis personnel; an uncorrected institutional reproduction differs. Separate erratum text remains inaccessible. E825 linked model's reported deterministic ICER does not equal the ratio of rounded reported costs and QALYs; do not infer a corrected ratio, realized savings or observed health gains. E826 is the exact LOOP correction identity (PMID 34688368); content not retrieved, no inferred changes. [Recheck](../../research/evidence-reviews/2026-pincer-economics-and-correction-recheck.md).

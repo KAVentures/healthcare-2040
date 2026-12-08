@@ -184,3 +184,7 @@ Parent revision 4e5fc76812884614fd62c9f35bf62a5ca5166c60. Registered E816–E821
 ## 8 December 2026 — breast-screening primary outcomes and comparator recheck
 
 Parent revision 10751838099f7f2410b57d8b731f1a69706db8bf. Rechecked C007/E026 and registered E822–E824, C569–C574 and T69. 1738 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 824 sources, 574 claims and 69 themes. Indexed primary/reproduced abstracts and DENSE direct PubMed abstract inspected; no full independent appraisal, native CLI run or clinical authorization.
+
+## 8 December 2026 — medication economics and correction identity recheck
+
+Parent revision 4629b706b36c23735941de1b23cb522b39b392de. Registered E825–E826 and C575; strengthened C349 and E236-related limitations. 1742 evidence and 48 editorial structural assertions passed, 0 errors and 0 warnings. 826 sources, 575 claims and 69 themes. Corrected PINCER abstract and linked model abstract, LOOP correction metadata inspected; exact correction texts and full model not retrieved. No independent appraisal, native CLI run or release authorization.

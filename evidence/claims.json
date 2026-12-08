@@ -1344,7 +1344,7 @@
       "design": "randomized controlled trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence."
+      "limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence. E826 precise erratum identity confirmed 2026-12-08; correction contents inaccessible, no inferred change."
     },
     {
       "id": "C084",
@@ -5614,14 +5614,14 @@
       "sources": [
         "E689"
       ],
-      "locator": "Corrected PubMed abstract Methods and Findings",
+      "locator": "Direct corrected PubMed abstract, Methods and Findings re-opened 2026-12-08",
       "setting": "72 UK practices; combined list size 480,942",
       "comparator": "Computerized simple feedback",
       "outcome": "Three distinct process indicators",
       "design": "Practice-cluster randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending."
+      "limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending. Corrected abstract states analysis/processing personnel masked but practices, patients, pharmacists and visiting extraction researchers not masked; uncorrected institutional reproduction differs. Linked E825 models, rather than observes, health gain."
     },
     {
       "id": "C350",
@@ -6326,7 +6326,7 @@
       "design": "Randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Non-AI comparator; null superiority does not establish equivalence or individual treatment guidance; funding/disclosures and erratum require appraisal."
+      "limitations": "Non-AI comparator; null superiority does not establish equivalence or individual treatment guidance; funding/disclosures and erratum require appraisal. E826 precise erratum identity confirmed 2026-12-08; correction contents inaccessible, no inferred change."
     },
     {
       "id": "C394",
@@ -9237,6 +9237,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Same cohort as C573; selected recipients not randomized comparator; do not infer relative efficiency of AI from cross-trial yield."
+    },
+    {
+      "id": "C575",
+      "type": "observation",
+      "text": "A 2014 five-year NHS England economic model linked to PINCER reported deterministic estimates of £2,679 lower costs and 0.81 more QALYs per practice, but probabilistic mean differences of only £4.20 lower costs and 0.001 additional QALYs, with 59% probability of cost-effectiveness at £20,000/QALY.",
+      "sources": [
+        "E825"
+      ],
+      "locator": "Direct PubMed abstract, Methods, Results and Conclusions",
+      "setting": "Model using UK PINCER trial, literature and costing tariffs",
+      "comparator": "Pharmacist-led IT intervention versus simple feedback",
+      "outcome": "Modeled costs and quality-adjusted life-years",
+      "design": "Linked decision-analytic economic model",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a separately randomized cohort, observed health gain, realized cash saving or AI effect. Authors identify poor evidence for patient outcomes of avoided errors; full model, uncertainty and inconsistent displayed deterministic ratio require appraisal."
     }
   ]
 }

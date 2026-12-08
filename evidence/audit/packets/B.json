@@ -369,7 +369,7 @@
       "comparator": "Usual care",
       "outcome": "AF detection and clinical events",
       "existing_locator": "Indexed primary record or opened abstract; review 17",
-      "existing_limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence.",
+      "existing_limitations": "Monitoring intervention, not AI trial; absence of significance does not establish equivalence. E826 precise erratum identity confirmed 2026-12-08; correction contents inaccessible, no inferred change.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -3810,8 +3810,8 @@
       "setting": "72 UK practices; combined list size 480,942",
       "comparator": "Computerized simple feedback",
       "outcome": "Three distinct process indicators",
-      "existing_locator": "Corrected PubMed abstract Methods and Findings",
-      "existing_limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending.",
+      "existing_locator": "Direct corrected PubMed abstract, Methods and Findings re-opened 2026-12-08",
+      "existing_limitations": "Bundled non-AI intervention, not direct harm or treatment effect; historical UK thresholds/conditions not universal clinical rules; full report and erratum appraisal pending. Corrected abstract states analysis/processing personnel masked but practices, patients, pharmacists and visiting extraction researchers not masked; uncorrected institutional reproduction differs. Linked E825 models, rather than observes, health gain.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [

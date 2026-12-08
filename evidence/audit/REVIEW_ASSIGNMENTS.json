@@ -1247,7 +1247,7 @@
         "R008"
       ],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. E826 correction identity verified; contents inaccessible."
     },
     {
       "claim": "C084",
@@ -5109,7 +5109,7 @@
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity."
+      "scope": "Check original eligibility, reference standard, pairing and clustering, endpoint denominators, confidence intervals, missingness, implementation costs, safety and external validity. Verify corrected masking and linked economic model, including original erratum."
     },
     {
       "claim": "C350",
@@ -5726,7 +5726,7 @@
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions."
+      "scope": "Check population, cluster/randomization analysis, primary endpoints, missingness, harms, source identity, reporting discrepancies and economic assumptions. E826 correction identity verified; contents inaccessible."
     },
     {
       "claim": "C394",
@@ -8275,6 +8275,20 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, endpoint, uncertainty and applicability. Same cohort as C573; selected recipients not randomized comparator; do not infer relative efficiency of AI from cross-trial yield."
+    },
+    {
+      "claim": "C575",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E825"
+      ],
+      "theme_ids": [
+        "T39"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Review model, trial links, economic perspective, five-year horizon, uncertainty and ratio discrepancy. No observed clinical or cash effect."
     }
   ]
 }
