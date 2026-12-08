@@ -146,3 +146,7 @@ Corrected primary abstract E689 explicitly restricts masking to processing/analy
 ## 8 December 2026 — core primary-care and reasoning anchor recheck
 
 E006 primary PubMed abstract now directly accessible. Crude outcome proportions and adjusted OR differ in direction; 344 enrolled participants are not represented in displayed analysis denominators. Do not substitute crude for adjusted or infer excluded counts by arm. E038 full PMC HTML: secondary time contrast −82 seconds (−195 to 31); Results prose p=.20 versus Table 3 p=.15. Preserve estimate and interval, no inferred correction. C006/C013/C576; see [core anchor recheck](../../blueprint/editorial/CORE_ANCHOR_RECHECK_2026_12_08.md). No independent appraisal.
+
+## 8 December 2026 — reasoning time and scribe measurement denominators
+
+E090/C026/C577: separate randomized management-vignette trial from diagnostic-vignette trial E038. Secondary time increased; standalone-model score comparison is inconclusive, not equivalence. Publisher correction DOI 10.1038/s41591-025-03586-x (PMID 39962288) is indexed as addressing author-contribution footnotes; complete correction inaccessible. E003/C003/C005/C578: total EHR time overlaps documentation time; weekly visits and time per eight scheduled hours are incompatible conversion denominators. No significant change in outside-work-hours EHR time does not establish zero effect. See [recheck](../../blueprint/editorial/REASONING_PRODUCTIVITY_RECHECK_2026_12_08.md). Independent full appraisal pending.
