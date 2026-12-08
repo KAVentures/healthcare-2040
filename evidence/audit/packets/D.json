@@ -1325,6 +1325,106 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C565",
+      "priority": "first-pass",
+      "proposition": "On 1 July 2026 FDA announced US supplemental approval of Casgevy for patients aged 2 years and older with recurrent vaso-occlusive crises due to SCD or transfusion-dependent beta thalassemia.",
+      "design": "Official regulatory communication",
+      "setting": "United States",
+      "comparator": "Regulatory action, no comparator",
+      "outcome": "Product-specific authorization",
+      "existing_locator": "Official FDA announcement, dated approval scope",
+      "existing_limitations": "Dated US scope; verify current prescribing information and jurisdiction. No comparative effectiveness, affordability or broad access claim.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E819",
+          "locator": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease",
+          "preferred_source_id": "E819"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C566",
+      "priority": "first-pass",
+      "proposition": "The FDA announcement describes 11 children with SCD aged 5 to under 12 years in the supporting trial, with all eight efficacy-evaluable children meeting the stated VF12 endpoint; extension to age 2 and older used extrapolation.",
+      "design": "Regulatory summary",
+      "setting": "Selected pediatric SCD trial",
+      "comparator": "No concurrent comparator reported in announcement",
+      "outcome": "Protocol-defined severe crisis freedom for at least 12 consecutive months",
+      "existing_locator": "Official FDA announcement, evidence and extrapolation paragraphs",
+      "existing_limitations": "Not direct trial evidence in every age group; eight evaluable, not 11/11. Myeloablative conditioning and label warnings; no independent primary trial appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E819",
+          "locator": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease",
+          "preferred_source_id": "E819"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C567",
+      "priority": "first-pass",
+      "proposition": "On 26 September 2024 FDA announced manufacturer voluntary market withdrawal of voxelotor after reported increased vaso-occlusive crises and deaths in postmarketing studies.",
+      "design": "Official regulatory communication",
+      "setting": "US market alert",
+      "comparator": "Regulatory communication based on postmarketing evidence",
+      "outcome": "Withdrawal and safety concern",
+      "existing_locator": "Official FDA safety communication",
+      "existing_limitations": "No individual risk estimate or independent trial reanalysis; distinct from later formal US approval withdrawal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E820",
+          "locator": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due",
+          "preferred_source_id": "E820"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C568",
+      "priority": "first-pass",
+      "proposition": "The Federal Register notice states that FDA withdrew US approval of the specified voxelotor new drug applications effective 30 November 2026 after the sponsor voluntarily requested withdrawal; FDA concluded the modest reduction in transcranial Doppler velocity did not outweigh risks of crises and death.",
+      "design": "Official regulatory notice",
+      "setting": "United States",
+      "comparator": "Regulatory action following confirmatory and other evidence",
+      "outcome": "Formal withdrawal of approval",
+      "existing_locator": "Official Federal Register DATES and supplementary information",
+      "existing_limitations": "Not a global legal determination or full trial appraisal; 2024 market withdrawal and 2026 approval withdrawal are distinct events.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E821",
+          "locator": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24166.htm",
+          "preferred_source_id": "E821"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 559 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 568 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 129 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 281 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 130 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 285 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 66 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 50 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 54 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -571,5 +571,14 @@ Generated from the current canonical registers. Editorial triage only. 559 claim
 | C557 | B | first-pass | E814 | T67 | — |
 | C558 | B | first-pass | E815 | T67 | — |
 | C559 | B | first-pass | E815 | T67 | — |
+| C560 | B | first-pass | E816 | T68 | — |
+| C561 | B | first-pass | E816 | T68 | — |
+| C562 | B | first-pass | E817 | T68 | — |
+| C563 | B | first-pass | E817 | T68 | — |
+| C564 | A | first-pass | E818 | T68 | — |
+| C565 | D | first-pass | E819 | T68 | — |
+| C566 | D | first-pass | E819 | T68 | — |
+| C567 | D | first-pass | E820 | T68 | — |
+| C568 | D | first-pass | E821 | T68 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

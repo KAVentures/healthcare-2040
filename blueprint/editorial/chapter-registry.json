@@ -1481,6 +1481,28 @@
       ],
       "qualification": "Separate fall rate, fallers, first adjudicated serious injury, coded injury, self-reported outcomes, withdrawal and adherence. Conventional exercise and implementation comparisons; no isolated AI effect or extrapolation across inpatient and community settings.",
       "review_status": "pending"
+    },
+    {
+      "id": "T68",
+      "title": "Sickle cell treatment continuity, precision therapy access and postmarket safety",
+      "chapters": {
+        "policymakers": "Build sickle cell services around proven treatment and accountable innovation",
+        "healthcare-professionals": "Sickle cell disease: separate treatment delivery, digital support and advanced therapy",
+        "public": "Better care for people living with sickle cell disease"
+      },
+      "claims": [
+        "C560",
+        "C561",
+        "C562",
+        "C563",
+        "C564",
+        "C565",
+        "C566",
+        "C567",
+        "C568"
+      ],
+      "qualification": "Separate laboratory and clinical randomized outcomes, nonrandomized refill proxy, conditional single-group therapy outcomes, pediatric extrapolation and dated US authorization/withdrawal. No isolated AI effect or generalized cure, access or safety claim.",
+      "review_status": "pending"
     }
   ]
 }

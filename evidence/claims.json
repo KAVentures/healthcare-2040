@@ -8997,6 +8997,150 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Coding-based, not adjudicated fracture, serious injury or mortality; same trial as C558; full methods appraisal pending."
+    },
+    {
+      "id": "C560",
+      "type": "observation",
+      "text": "In the NOHARM MTD randomized trial, 86% of children receiving dose escalation versus 37% receiving fixed-dose hydroxyurea reached the prespecified hemoglobin or fetal hemoglobin threshold at trial closure.",
+      "sources": [
+        "E816"
+      ],
+      "locator": "Primary PubMed abstract, Methods and Results",
+      "setting": "187 Ugandan children; 93 escalation and 94 fixed-dose",
+      "comparator": "Clinician-directed dose escalation versus fixed dose",
+      "outcome": "Laboratory composite",
+      "design": "Randomized double-blind trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Trial stopped early; surrogate primary endpoint; local protocol and qualified monitoring required. No AI."
+    },
+    {
+      "id": "C561",
+      "type": "observation",
+      "text": "NOHARM MTD reported vaso-occlusive pain crisis incidence rate ratio 0.43 (95% CI 0.34–0.56) and hospitalization IRR 0.21 (0.13–0.34) with escalation versus fixed-dose hydroxyurea.",
+      "sources": [
+        "E816"
+      ],
+      "locator": "Primary PubMed abstract, Results",
+      "setting": "Same children",
+      "comparator": "Same comparator",
+      "outcome": "Pain crises and hospitalization",
+      "design": "Secondary clinical outcomes of randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same cohort as C560; early stopping, multiplicity and specific service capacity. Similar reported laboratory toxic effects do not establish universal safety or unmonitored dosing."
+    },
+    {
+      "id": "C562",
+      "type": "observation",
+      "text": "In a seven-site nonrandomized study, among 235 evaluable of 293 enrolled participants, mean refill-derived percentage of days covered changed from 39.7% at baseline to 56.0% at 24 weeks and 51.4% in the subsequent 12 weeks.",
+      "sources": [
+        "E817"
+      ],
+      "locator": "Primary PMC abstract and Results",
+      "setting": "US participants aged 15–45, English-speaking and mobile-phone owning, with hydroxyurea prescription history",
+      "comparator": "Within-person before/after; no randomized comparator",
+      "outcome": "Medication possession proxy",
+      "design": "Nonrandomized hybrid effectiveness cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Missingness and selected evaluable cohort, time trends and confounding. Does not verify ingestion or isolate AI. At 36 weeks data available for 232."
+    },
+    {
+      "id": "C563",
+      "type": "observation",
+      "text": "In the same study, 199/235 evaluable patients used InCharge Health at least once; 58/89 providers used HU Toolbox at least once and 10/89 used it at least six days over 168 days. Provider use did not affect change in days covered according to the report.",
+      "sources": [
+        "E817"
+      ],
+      "locator": "Primary PMC Table 2 and abstract",
+      "setting": "Same trial, patient and provider cohorts",
+      "comparator": "Descriptive implementation measures",
+      "outcome": "Digital uptake",
+      "design": "Descriptive nonrandomized cohort",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Provider tool included an AI algorithm, but no randomized incremental comparison; patient and provider denominators differ. No established AI efficacy."
+    },
+    {
+      "id": "C564",
+      "type": "observation",
+      "text": "The 2024 single-group exa-cel interim report describes 58 participants starting mobilization, 44 receiving treatment, and 30 with sufficient follow-up for the primary endpoint; 29/30 were free of protocol-defined severe vaso-occlusive crises for at least 12 consecutive months (97%, 95% CI 83–100).",
+      "sources": [
+        "E818"
+      ],
+      "locator": "Indexed primary journal Results and abstract",
+      "setting": "Selected patients with severe SCD undergoing cell therapy",
+      "comparator": "No concurrent control; prespecified null response 50%",
+      "outcome": "Conditional efficacy among evaluable infused patients",
+      "design": "Single-group interim trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not 29/44 or 29/58 efficacy estimate, population-level reach or lifelong cure; conditioning, selection and incomplete follow-up. Full safety appraisal pending."
+    },
+    {
+      "id": "C565",
+      "type": "observation",
+      "text": "On 1 July 2026 FDA announced US supplemental approval of Casgevy for patients aged 2 years and older with recurrent vaso-occlusive crises due to SCD or transfusion-dependent beta thalassemia.",
+      "sources": [
+        "E819"
+      ],
+      "locator": "Official FDA announcement, dated approval scope",
+      "setting": "United States",
+      "comparator": "Regulatory action, no comparator",
+      "outcome": "Product-specific authorization",
+      "design": "Official regulatory communication",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Dated US scope; verify current prescribing information and jurisdiction. No comparative effectiveness, affordability or broad access claim."
+    },
+    {
+      "id": "C566",
+      "type": "observation",
+      "text": "The FDA announcement describes 11 children with SCD aged 5 to under 12 years in the supporting trial, with all eight efficacy-evaluable children meeting the stated VF12 endpoint; extension to age 2 and older used extrapolation.",
+      "sources": [
+        "E819"
+      ],
+      "locator": "Official FDA announcement, evidence and extrapolation paragraphs",
+      "setting": "Selected pediatric SCD trial",
+      "comparator": "No concurrent comparator reported in announcement",
+      "outcome": "Protocol-defined severe crisis freedom for at least 12 consecutive months",
+      "design": "Regulatory summary",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not direct trial evidence in every age group; eight evaluable, not 11/11. Myeloablative conditioning and label warnings; no independent primary trial appraisal."
+    },
+    {
+      "id": "C567",
+      "type": "observation",
+      "text": "On 26 September 2024 FDA announced manufacturer voluntary market withdrawal of voxelotor after reported increased vaso-occlusive crises and deaths in postmarketing studies.",
+      "sources": [
+        "E820"
+      ],
+      "locator": "Official FDA safety communication",
+      "setting": "US market alert",
+      "comparator": "Regulatory communication based on postmarketing evidence",
+      "outcome": "Withdrawal and safety concern",
+      "design": "Official regulatory communication",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No individual risk estimate or independent trial reanalysis; distinct from later formal US approval withdrawal."
+    },
+    {
+      "id": "C568",
+      "type": "observation",
+      "text": "The Federal Register notice states that FDA withdrew US approval of the specified voxelotor new drug applications effective 30 November 2026 after the sponsor voluntarily requested withdrawal; FDA concluded the modest reduction in transcranial Doppler velocity did not outweigh risks of crises and death.",
+      "sources": [
+        "E821"
+      ],
+      "locator": "Official Federal Register DATES and supplementary information",
+      "setting": "United States",
+      "comparator": "Regulatory action following confirmatory and other evidence",
+      "outcome": "Formal withdrawal of approval",
+      "design": "Official regulatory notice",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not a global legal determination or full trial appraisal; 2024 market withdrawal and 2026 approval withdrawal are distinct events."
     }
   ]
 }

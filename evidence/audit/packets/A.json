@@ -3283,6 +3283,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C564",
+      "priority": "first-pass",
+      "proposition": "The 2024 single-group exa-cel interim report describes 58 participants starting mobilization, 44 receiving treatment, and 30 with sufficient follow-up for the primary endpoint; 29/30 were free of protocol-defined severe vaso-occlusive crises for at least 12 consecutive months (97%, 95% CI 83–100).",
+      "design": "Single-group interim trial",
+      "setting": "Selected patients with severe SCD undergoing cell therapy",
+      "comparator": "No concurrent control; prespecified null response 50%",
+      "outcome": "Conditional efficacy among evaluable infused patients",
+      "existing_locator": "Indexed primary journal Results and abstract",
+      "existing_limitations": "Not 29/44 or 29/58 efficacy estimate, population-level reach or lifelong cure; conditioning, selection and incomplete follow-up. Full safety appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E818",
+          "locator": "https://doi.org/10.1056/NEJMoa2309676",
+          "preferred_source_id": "E818"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
