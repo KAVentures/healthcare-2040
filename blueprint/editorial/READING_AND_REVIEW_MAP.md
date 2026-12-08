@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 66 registered themes to actual headings after the hepatitis C active-comparator recheck. The parent revision was [87ee1fa0ee75](https://github.com/KAVentures/healthcare-2040/tree/87ee1fa0ee757e594a59be5f3a02d95d4637e544). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 67 registered themes to actual headings after the fall-prevention integration. The parent revision was [0cd50eca5fd4](https://github.com/KAVentures/healthcare-2040/tree/0cd50eca5fd43f3125f5b04d2e27df3e5978499a). Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -76,16 +76,17 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T64: HIV treatment continuity, confidential access and active service comparators | 8 | [Commission confidential HIV care around sustained treatment and access](../policymakers/BOOK.md#commission-confidential-hiv-care-around-sustained-treatment-and-access) | [HIV care: distinguish recorded contact, laboratory monitoring and sustained treatment](../healthcare-professionals/BOOK.md#hiv-care-distinguish-recorded-contact-laboratory-monitoring-and-sustained-treatment) | [Reliable and private support for people living with HIV](../public/BOOK.md#reliable-and-private-support-for-people-living-with-hiv) |
 | T65: Malaria prevention, diagnostic quality and appropriate treatment | 7 | [Commission malaria diagnosis and prevention around appropriate care](../policymakers/BOOK.md#commission-malaria-diagnosis-and-prevention-around-appropriate-care) | [Malaria: distinguish detection, species identification and parasite quantification](../healthcare-professionals/BOOK.md#malaria-distinguish-detection-species-identification-and-parasite-quantification) | [Better malaria testing should lead to the right care](../public/BOOK.md#better-malaria-testing-should-lead-to-the-right-care) |
 | T66: Hepatitis C decentralized care and verified viral clearance | 9 | [Commission hepatitis C care around verified clearance and durable access](../policymakers/BOOK.md#commission-hepatitis-c-care-around-verified-clearance-and-durable-access) | [Hepatitis C: complete the pathway beyond referral](../healthcare-professionals/BOOK.md#hepatitis-c-complete-the-pathway-beyond-referral) | [Hepatitis C care should reach people where they are](../public/BOOK.md#hepatitis-c-care-should-reach-people-where-they-are) |
+| T67: Fall prevention, functional independence and completed rehabilitation | 8 | [Commission fall prevention for mobility and injury outcomes](../policymakers/BOOK.md#commission-fall-prevention-for-mobility-and-injury-outcomes) | [Fall prevention: connect risk identification to completed support](../healthcare-professionals/BOOK.md#fall-prevention-connect-risk-identification-to-completed-support) | [Support safe movement and independence as people age](../public/BOOK.md#support-safe-movement-and-independence-as-people-age) |
 
 ## Structural validation
 
-At this structural checkpoint all 198 theme-to-edition entries resolved to 220 heading references, including expanded numeric ranges. All 551 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 201 theme-to-edition entries resolved to 223 heading references, including expanded numeric ranges. All 559 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 45405 | 419 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 34869 | 288 | 0 | 0 | 0 | 0 | 0 |
-| public | 32192 | 253 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 45864 | 423 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 35313 | 292 | 0 | 0 | 0 | 0 | 0 |
+| public | 32643 | 257 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

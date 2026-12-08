@@ -4154,3 +4154,23 @@ Indexed primary journal and PMC text and PubMed abstract checked 2026-12-08; dir
 Trickey A, Fajardo E, Alemu D, Artenie AA, Easterbrook P. Impact of hepatitis C virus point-of-care RNA viral load testing compared with laboratory-based testing on uptake of RNA testing and treatment, and turnaround times: a systematic review and meta-analysis. Lancet Gastroenterol Hepatol. 2023;8(3):253–270. https://doi.org/10.1016/S2468-1253(22)00346-6 ; https://pubmed.ncbi.nlm.nih.gov/36706775/
 
 Indexed primary PMC and PubMed text and University of Bristol abstract checked 2026-12-08; direct full text not inspected. 45 observational studies, 64 arms; direct comparisons are smaller subsets. Review-reported low certainty. WHO annex is related evidence, not an independent review.
+
+## E812
+Sherrington C, Fairhall NJ, Wallbank GK, et al. Exercise for preventing falls in older people living in the community. Cochrane Database Syst Rev. 2019;1:CD012424. https://doi.org/10.1002/14651858.CD012424.pub2 ; https://pubmed.ncbi.nlm.nih.gov/30703272/
+
+Primary PubMed review abstract and official Cochrane indexed record inspected 2026-12-08. Outcome-specific denominators and review-reported certainty; not independent appraisal here. Conventional exercise, not AI.
+
+## E813
+Bhasin S, Gill TM, Reuben DB, et al. A Randomized Trial of a Multifactorial Strategy to Prevent Serious Fall Injuries. N Engl J Med. 2020;383:129–140. https://doi.org/10.1056/NEJMoa2002183 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7421468/
+
+Primary PMC HTML abstract, Results and Discussion inspected 2026-12-08. NCT02475850; 86 practices, 10 US systems; adjudicated first serious injury and participant-reported first injury distinct. Supplements and independent appraisal pending.
+
+## E814
+Pettersson B, Lundin-Olsson L, Skelton DA, Liv P, Zingmark M, Rosendahl E, Sandlund M. Effectiveness of the Safe Step Digital Exercise Program to Prevent Falls in Older Community-Dwelling Adults: Randomized Controlled Trial. J Med Internet Res. 2025;27:e67539. https://doi.org/10.2196/67539 ; https://pubmed.ncbi.nlm.nih.gov/40163860/
+
+Primary PubMed abstract and bibliographic record directly inspected 2026-12-08; PMC full text access challenged. NCT03963570; 1,628 participants, monthly self-reports, unequal attrition. No AI-specific intervention or independent appraisal.
+
+## E815
+Latham NK, Hommel E, Kiesman M, et al. Clinical Decision Support for Fall Prevention in Primary Care: The eSTEPS Cluster Randomized Clinical Trial. JAMA Netw Open. 2026;9(10):e2639240. https://doi.org/10.1001/jamanetworkopen.2026.39240 ; https://pubmed.ncbi.nlm.nih.gov/42886484/
+
+Indexed primary journal abstract, Table 2 and Results, indexed PubMed and institutional reproduction checked 2026-12-08; direct publisher and PubMed retrieval blocked. Published October 2026. Matched-pair cluster trial; 24 initially randomized practices, 22 analyzed. EHR-integrated CDS, not isolated AI. Full trial flow, methods, conflicts and supplements pending.
