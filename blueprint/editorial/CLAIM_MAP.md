@@ -170,3 +170,7 @@ T42 routes C363, C364, C365, C366, C367, C368, C369 to dedicated passages in all
 ## 8 December 2026: epilepsy detection and treatment continuity
 
 T62 routes C512–C518 to the three dedicated manuscript passages. The [companion review](../../research/evidence-reviews/2026-epilepsy-detection-and-response.md) distinguishes monitoring-unit detection, selected pediatric home monitoring, caregiver outcomes, surgical treatment, referral consensus and conventional telephone review. C514 and C515 are one study, not replication. All 518 claims have proposed primary review assignments; independent appraisal remains pending.
+
+## 8 December 2026: tuberculosis screening and treatment continuity
+
+T63 routes C519–C526 to all three manuscripts. The [companion review](../../research/evidence-reviews/2026-tuberculosis-screening-and-treatment.md) separates surveillance, 2025 policy and linked evaluation, PROSPECT primary-care trial and CASTLE inpatient cluster trial. C522–C524 and C525–C526 are each one trial family; E794 and E795 are related policy/evaluation records. No independent appraisal completed.

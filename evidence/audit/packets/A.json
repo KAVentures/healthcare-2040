@@ -3158,6 +3158,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C521",
+      "priority": "first-pass",
+      "proposition": "In an eight-product evaluation supporting the WHO policy update, AUC ranged from 0.72–0.84 in community and 0.77–0.86 in facility screening; at 90% sensitivity specificity ranged from 26–56% and 30–49%, respectively.",
+      "design": "Comparative diagnostic accuracy study",
+      "setting": "Two CXR libraries",
+      "comparator": "Eight products versus microbiological reference and expert readers",
+      "outcome": "Discrimination and specificity",
+      "existing_locator": "PubMed abstract, Results",
+      "existing_limitations": "Image-library evaluation; exact versions and reference standards require full appraisal. Same evaluation underpinning E794.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E795",
+          "locator": "https://doi.org/10.1183/23120541.00215-2026",
+          "preferred_source_id": "E795"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

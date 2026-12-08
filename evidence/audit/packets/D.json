@@ -1275,6 +1275,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C520",
+      "priority": "first-pass",
+      "proposition": "WHO's June 2025 statement reports six CAD products meeting its TB screening performance standards for people aged 15 or older; it does not recommend CAD screening for younger children.",
+      "design": "Official policy",
+      "setting": "TB screening policy",
+      "comparator": "Product-specific independent assessment",
+      "outcome": "Screening eligibility",
+      "existing_locator": "Official policy summary",
+      "existing_limitations": "Dated guidance; verify actual version and current local requirements. Not proof of outcome benefit or regulatory authorization.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E794",
+          "locator": "https://www.who.int/publications/i/item/9789240110373",
+          "preferred_source_id": "E794"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
