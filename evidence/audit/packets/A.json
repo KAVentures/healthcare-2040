@@ -3083,6 +3083,81 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C512",
+      "priority": "first-pass",
+      "proposition": "The 2021 ILAE/IFCN guideline conditionally supports validated wearable detection for selected patients with generalized or focal-to-bilateral tonic-clonic seizures where timely intervention is possible; meaningful clinical outcome benefit remained uncertain.",
+      "design": "Clinical practice guideline",
+      "setting": "Ambulatory epilepsy care",
+      "comparator": "Wearable clinical adjunct; guideline evidence synthesis",
+      "outcome": "Detection accuracy versus clinical utility",
+      "existing_locator": "Publisher abstract, recommendations",
+      "existing_limitations": "Historical device scope; conditional recommendation, not current universal authorization; other seizure types not recommended in that guideline.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E787",
+          "locator": "https://doi.org/10.1111/epi.16818",
+          "preferred_source_id": "E787"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C513",
+      "priority": "first-pass",
+      "proposition": "A phase 2 deep-learning accelerometer study across eight European epilepsy monitoring units reported 96% sensitivity (95% CI 90–100%) in a held-out test set of 347 patients, including 33 with 49 convulsive seizures, with a false alarm rate below one per eight days and median detection delay of 26 seconds.",
+      "design": "Prospective multicenter observational algorithm validation",
+      "setting": "EMU patients aged at least 12 with history of convulsive seizures",
+      "comparator": "Locked model versus video-EEG reference",
+      "outcome": "Convulsive seizure detection, false alarms, latency",
+      "existing_locator": "Publisher abstract, Methods",
+      "existing_limitations": "Held-out patients are not independent replication; not home monitoring, prediction before onset, response, mortality or all seizure types. Threshold and signal acquisition matter.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E788",
+          "locator": "https://doi.org/10.1111/epi.18406",
+          "preferred_source_id": "E788"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C514",
+      "priority": "first-pass",
+      "proposition": "In the PROMISE sequential home study of 53 children with frequent nocturnal seizures, 2310 nights and 552 major motor seizures were analyzed; 19 children had no target episode, and median participant-level sensitivity was 100% (range 46–100%) with median participant false alarms of 0.04/hour.",
+      "design": "Prospective sequential implementation study",
+      "setting": "Three Dutch tertiary centers; children aged 4–16 at home",
+      "comparator": "Video-controlled device evaluation",
+      "outcome": "Participant-level detection and false-alarm rates",
+      "existing_locator": "Publisher abstract and Methods",
+      "existing_limitations": "Median is not pooled sensitivity; event-free children cannot contribute sensitivity. Selected frequent-seizure cohort; no general home population estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E789",
+          "locator": "https://doi.org/10.1111/epi.17654",
+          "preferred_source_id": "E789"
+        }
+      ],
+      "themes": [
+        "T62"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
