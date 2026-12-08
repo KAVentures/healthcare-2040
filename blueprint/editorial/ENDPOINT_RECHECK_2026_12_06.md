@@ -59,3 +59,5 @@ The ten core chapter anchors in each manuscript were constructed from existing u
 ## Subsequent primary full-text retrieval — 8 December 2026
 
 The ACCESS entry above records the historical 6 December access limitation. See [the full-text recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md) for the corrected primary analysis denominator, secondary follow-through and cross-edition updates. Independent appraisal remains pending.
+
+See the [subsequent core anchor recheck](CORE_ANCHOR_RECHECK_2026_12_08.md) for restored access to the primary Kenyan abstract and diagnostic-vignette full HTML, precise denominators and time-analysis discrepancy. Historical access statements above are retained as historical.

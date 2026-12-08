@@ -142,3 +142,7 @@ MASAI numeric extraction now corroborated by the primary indexed abstract and Lu
 ## 8 December 2026 — PINCER corrected masking and modeled economic uncertainty; LOOP erratum identity
 
 Corrected primary abstract E689 explicitly restricts masking to processing/analysis personnel; an uncorrected institutional reproduction differs. Separate erratum text remains inaccessible. E825 linked model's reported deterministic ICER does not equal the ratio of rounded reported costs and QALYs; do not infer a corrected ratio, realized savings or observed health gains. E826 is the exact LOOP correction identity (PMID 34688368); content not retrieved, no inferred changes. [Recheck](../../research/evidence-reviews/2026-pincer-economics-and-correction-recheck.md).
+
+## 8 December 2026 — core primary-care and reasoning anchor recheck
+
+E006 primary PubMed abstract now directly accessible. Crude outcome proportions and adjusted OR differ in direction; 344 enrolled participants are not represented in displayed analysis denominators. Do not substitute crude for adjusted or infer excluded counts by arm. E038 full PMC HTML: secondary time contrast −82 seconds (−195 to 31); Results prose p=.20 versus Table 3 p=.15. Preserve estimate and interval, no inferred correction. C006/C013/C576; see [core anchor recheck](../../blueprint/editorial/CORE_ANCHOR_RECHECK_2026_12_08.md). No independent appraisal.
