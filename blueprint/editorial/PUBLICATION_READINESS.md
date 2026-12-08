@@ -150,3 +150,9 @@ At pinned input revision [c6e66c0d679e](https://github.com/KAVentures/healthcare
 ## 7 December 2026 — patient-facing interaction and access
 
 Added E781–E786, C504–C511 and T61; linked all three editions to the evidence review and proposed implementation design. Canonical compiler: zero errors and warnings; 1662 structural assertions passed; all nine generated outputs regenerated from exact inputs. The lexical footnote checks detected no duplicate, missing or unused IDs in the three editions. No independent appraisal, filesystem CLI execution, real stress testing or clinical authorization. See [targeted review](../../research/evidence-reviews/2026-patient-facing-ai-triage-access.md).
+
+## 8 December 2026 — current editorial checkpoint
+
+At pinned input revision [bad4b4491cdf](https://github.com/KAVentures/healthcare-2040/tree/bad4b4491cdf6fd7bf2631687a0b8c2b0bcdabc0), all three primary manuscripts contain dedicated epilepsy and tuberculosis sections. The exact existing review-map compiler and test model were executed in an isolated JavaScript environment. 48 review-map assertions passed, covering 63 themes, 211 heading references, 526 claims and 917 manuscript footnote definitions. The updated [reading and review map](READING_AND_REVIEW_MAP.md) resolves the current canonical theme registry. Separately, the evidence release model recorded 1,684 structural assertions at the same integration checkpoint. Source counts are not independent studies. Neither check establishes complete claim support, verified browser rendering, independent appraisal or final author approval.
+
+For the next editorial review, prioritize a reader's ability to navigate the core argument, then evaluate the specialty material as optional reference chapters. All three manuscripts remain working drafts; no external reviewer acceptance or clinical authorization is implied.

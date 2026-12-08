@@ -1,10 +1,10 @@
 # Cross-edition reading and review map
 
-Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 7 December 2026. Pinned structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
+Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. Pinned structural review map, not independent appraisal, a comprehensive evidence audit or publication approval.
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 60 registered themes to actual headings in all three manuscripts at the revision containing this updated map. The previous checkpoint is commit [736603ab6d8c](https://github.com/KAVentures/healthcare-2040/tree/736603ab6d8c06faa66f03bce88faa633be90ee3); the current map is reproducible from this revision. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 63 registered themes to actual headings in the three manuscripts at pinned input revision [bad4b4491cdf](https://github.com/KAVentures/healthcare-2040/tree/bad4b4491cdf6fd7bf2631687a0b8c2b0bcdabc0); the current map is reproducible from that revision. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -71,16 +71,18 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 | T59: Osteoarthritis: functional outcomes, rehabilitation access and preference-sensitive decisions | 6 | [Fund osteoarthritis care for function, access and informed choice](../policymakers/BOOK.md#fund-osteoarthritis-care-for-function-access-and-informed-choice) | [Compare osteoarthritis service models and decision quality separately](../healthcare-professionals/BOOK.md#compare-osteoarthritis-service-models-and-decision-quality-separately) | [Better joint care should improve everyday life and preserve choice](../public/BOOK.md#better-joint-care-should-improve-everyday-life-and-preserve-choice) |
 | T60: Dementia care, cognitive support, caregiver wellbeing and continuity | 8 | [Commission dementia services around patient and caregiver outcomes](../policymakers/BOOK.md#commission-dementia-services-around-patient-and-caregiver-outcomes) | [Preserve consent, provenance and clinical responsibility in cognitive support](../healthcare-professionals/BOOK.md#preserve-consent-provenance-and-clinical-responsibility-in-cognitive-support) | [Living with cognitive impairment: support should respect your choices](../public/BOOK.md#living-with-cognitive-impairment-support-should-respect-your-choices) |
 | T61: Patient-facing AI, interaction safety, triage and clinical access | 8 | [Commission patient-facing AI for completed access and safe escalation](../policymakers/BOOK.md#commission-patient-facing-ai-for-completed-access-and-safe-escalation) | [Evaluate the interaction and receiving pathway, not just model answers](../healthcare-professionals/BOOK.md#evaluate-the-interaction-and-receiving-pathway-not-just-model-answers) | [Online health guidance should help you reach appropriate care](../public/BOOK.md#online-health-guidance-should-help-you-reach-appropriate-care) |
+| T62: Epilepsy detection, accountable response and specialist treatment access | 7 | [Commission epilepsy services for seizure outcomes and completed specialist care](../policymakers/BOOK.md#commission-epilepsy-services-for-seizure-outcomes-and-completed-specialist-care) | [Separate seizure detection, response and specialist treatment decisions](../healthcare-professionals/BOOK.md#separate-seizure-detection-response-and-specialist-treatment-decisions) | [Better epilepsy care means help after a seizure and access to treatment](../public/BOOK.md#better-epilepsy-care-means-help-after-a-seizure-and-access-to-treatment) |
+| T63: Tuberculosis screening, diagnostic completion, treatment and access | 8 | [Fund tuberculosis screening as a complete diagnostic and treatment service](../policymakers/BOOK.md#fund-tuberculosis-screening-as-a-complete-diagnostic-and-treatment-service) | [Tuberculosis: separate screening scores, confirmed disease and treatment continuity](../healthcare-professionals/BOOK.md#tuberculosis-separate-screening-scores-confirmed-disease-and-treatment-continuity) | [Finding tuberculosis earlier should lead to effective treatment](../public/BOOK.md#finding-tuberculosis-earlier-should-lead-to-effective-treatment) |
 
 ## Structural validation
 
-At this structural checkpoint all 183 theme-to-edition entries resolved to 205 heading references, including expanded numeric ranges. All 511 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 189 theme-to-edition entries resolved to 211 heading references, including expanded numeric ranges. All 526 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 42832 | 394 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 32323 | 263 | 0 | 0 | 0 | 0 | 0 |
-| public | 29556 | 227 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 43868 | 405 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 33368 | 274 | 0 | 0 | 0 | 0 | 0 |
+| public | 30626 | 238 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 
