@@ -141,3 +141,7 @@ At pinned input revision [6611c8b13911](https://github.com/KAVentures/healthcare
 ## 8 December 2026: tuberculosis integration checkpoint
 
 Executed the exact existing pure release model with proposed post-integration canonical records from pinned main revision 138da63b7795279c78b737f1c76e236ebd87342a. 1684 structural assertions passed; 0 errors and 0 warnings. All nine generated files were produced from the model. Five documents were checked for one definition and at least one use of each new source. Canonical inventory: 526 claims, 63 themes and 0 source records. Native filesystem CLI, complete prose audit and independent scientific appraisal not performed.
+
+## 8 December 2026: HIV continuity and evidence checkpoint
+
+Rechecked existing E350 against full primary HTML; registered E798–E801 and C527–C534. Exact existing pure models executed against proposed canonical records: 1692 evidence assertions and 48 editorial assertions passed; 0 evidence errors, 0 warnings, 0 editorial errors. Regenerated nine release artifacts and reading map. 801 source records, 534 claims, 64 themes, 214 heading references, 930 manuscript footnote definitions. Parent revision da30d15f23db8bcef5da29c54d82fd7680ec2612. No native filesystem CLI, complete prose-support audit, independent appraisal or clinical authorization.

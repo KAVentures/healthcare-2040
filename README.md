@@ -30,6 +30,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Tuberculosis screening and treatment continuity](implementation/workforce/TUBERCULOSIS_SCREENING_AND_TREATMENT.md) · [Targeted evidence review](research/evidence-reviews/2026-tuberculosis-screening-and-treatment.md).
 
+[HIV treatment continuity and confidential digital assistance](implementation/workforce/HIV_TREATMENT_CONTINUITY.md) · [Targeted evidence review](research/evidence-reviews/2026-hiv-treatment-continuity.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

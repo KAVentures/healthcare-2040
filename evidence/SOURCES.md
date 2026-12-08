@@ -1794,9 +1794,9 @@ Gerber et al. Community health worker-led hypertension management with independe
 Primary PubMed abstract opened (PMID 43025432; 13 November 2026). Defined population with treated controlled hypertension; 807 enrolled. Funding and declarations in abstract. Independent full-text appraisal pending.
 
 ## E350
-Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial. https://pubmed.ncbi.nlm.nih.gov/42005925/
+Tschumi N, Lerotholi M, Kopo M, et al. Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial. eClinicalMedicine. 2026;94:103850. https://pubmed.ncbi.nlm.nih.gov/42005925/ ; https://doi.org/10.1016/j.eclinm.2026.103850 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13084333/
 
-Indexed primary abstract; direct HTML blocked. Bundled intervention in 18 rural nurse-led clinics versus enhanced digital documentation. Verify margin, estimates and harms.
+Full primary PMC HTML, Methods, Tables 2–3 and Discussion inspected 2026-12-08; supersedes abstract-only access note, not independent appraisal. NCT04527874; 18 clinics, modified ITT, bundle versus enhanced digital documentation. Missing results, guideline changes, cluster imbalance and secondary multiplicity require appraisal.
 
 ## E351
 Adoption of an Electronic Decision Support Tool for Capacity Building of Community Health Workers: Mixed Methods Study. https://pubmed.ncbi.nlm.nih.gov/41499769/
@@ -4084,3 +4084,23 @@ Publisher HTML Methods, Results, Discussion and disclosures inspected 2026-12-08
 Burke RM, et al. Enhanced Tuberculosis Diagnosis With Computer-aided Chest X-ray and Urine Lipoarabinomannan in Adults With HIV Admitted to Hospital (CASTLE Study): A Cluster Randomized Trial. Clin Infect Dis. 2025;80(5):1143–1151. https://doi.org/10.1093/cid/ciae273 ; https://pubmed.ncbi.nlm.nih.gov/38748183/
 
 Primary PubMed abstract, metadata, figure captions and disclosures checked 2026-12-08; PMC full text blocked. NCT04545164; modified intention-to-treat, randomization by admission day, bundled intervention. No reported conflicts. Protocol and full analysis pending.
+
+## E798
+World Health Organization. WHO calls for equitable access to HIV services and innovations to end AIDS. 30 November 2026. https://www.who.int/news/item/30-11-2026-who-calls-for-equitable-access-to-hiv-services-and-innovations-to-end-aids
+
+Official dated HTML inspected 2026-12-08. Rounded global 2025 estimates, not measured individual outcomes or forecast of AI benefit.
+
+## E799
+Lester RT, Ritvo P, Mills EJ, et al. Effects of a mobile phone short message service on antiretroviral treatment adherence in Kenya (WelTel Kenya1): a randomised trial. Lancet. 2010;376(9755):1838–1845. https://doi.org/10.1016/S0140-6736(10)61997-6 ; https://pubmed.ncbi.nlm.nih.gov/21071074/
+
+Primary PubMed abstract and bibliographic record checked 2026-12-08; NCT00830622. Adults starting ART; human nurse communication, not AI; full-text appraisal pending.
+
+## E800
+van der Kop ML, Muhula S, Nagide PI, et al. Effect of an interactive text-messaging service on patient retention during the first year of HIV care in Kenya (WelTel Retain): an open-label, randomised parallel-group study. Lancet Public Health. 2018;3(3):e143–e152. https://doi.org/10.1016/S2468-2667(17)30239-6 ; https://pubmed.ncbi.nlm.nih.gov/29361433/
+
+Primary PubMed abstract, metadata and conflict statement checked 2026-12-08. NCT01630304; separate randomized trial from E799, different endpoint and population; co-investigator financial/professional interests disclosed.
+
+## E801
+Njuguna C, Mistri P, Long L, et al. Behaviourally-Informed Two-Way Text Messaging to Improve Return to HIV Care in South Africa: Evidence from a Randomised Controlled Trial. AIDS Behav. 2025;29(11):3661–3672. https://doi.org/10.1007/s10461-025-04808-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12500771/ ; https://pubmed.ncbi.nlm.nih.gov/40643830/
+
+Primary PMC HTML abstract, methods and discussion inspected 2026-12-08. PACTR202202748760768; active one-way comparator, routine tracing in both groups, English messages and recorded phone eligibility. Published report, not separate replication of 2024 preprint.

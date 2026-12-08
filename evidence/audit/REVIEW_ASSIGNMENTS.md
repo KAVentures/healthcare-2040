@@ -1,11 +1,11 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 526 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 534 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 125 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 253 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 261 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 66 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 49 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 33 |
@@ -538,5 +538,13 @@ Generated from the current canonical registers. Editorial triage only. 526 claim
 | C524 | C | first-pass | E796 | T63 | — |
 | C525 | B | first-pass | E797 | T63 | — |
 | C526 | B | first-pass | E797 | T63 | — |
+| C527 | B | first-pass | E798 | T64 | — |
+| C528 | B | first-pass | E350 | T64 | — |
+| C529 | B | first-pass | E350 | T64 | — |
+| C530 | B | first-pass | E350 | T64 | — |
+| C531 | B | first-pass | E350 | T64 | — |
+| C532 | B | first-pass | E799 | T64 | — |
+| C533 | B | first-pass | E800 | T64 | — |
+| C534 | B | first-pass | E801 | T64 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

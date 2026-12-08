@@ -62,3 +62,7 @@ The [epilepsy service guide](EPILEPSY_DETECTION_AND_RESPONSE.md) links bounded d
 ## Tuberculosis screening and treatment continuity
 
 The [implementation guide](TUBERCULOSIS_SCREENING_AND_TREATMENT.md) connects product-specific screening to testing, clinical assessment and treatment, including offline workflow, downstream capacity, economic counterevidence and comparative evaluation. The [review](../../research/evidence-reviews/2026-tuberculosis-screening-and-treatment.md) records WHO policy, linked comparative evaluation and randomized service-bundle findings.
+
+## HIV treatment continuity
+
+[Confidential digital assistance and care continuity](HIV_TREATMENT_CONTINUITY.md) connects actual medicine access, laboratory review, consented communication and protected alternatives; see the [targeted review](../../research/evidence-reviews/2026-hiv-treatment-continuity.md).

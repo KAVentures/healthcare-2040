@@ -1396,6 +1396,27 @@
       ],
       "qualification": "Separate surveillance, dated product-specific policy, same-family diagnostic comparison, bundled randomized interventions, short-term economics and inconclusive mortality. No isolated CAD outcome effect.",
       "review_status": "pending"
+    },
+    {
+      "id": "T64",
+      "title": "HIV treatment continuity, confidential access and active service comparators",
+      "chapters": {
+        "policymakers": "Commission confidential HIV care around sustained treatment and access",
+        "healthcare-professionals": "HIV care: distinguish recorded contact, laboratory monitoring and sustained treatment",
+        "public": "Reliable and private support for people living with HIV"
+      },
+      "claims": [
+        "C527",
+        "C528",
+        "C529",
+        "C530",
+        "C531",
+        "C532",
+        "C533",
+        "C534"
+      ],
+      "qualification": "Separate global access estimates, noninferiority versus superiority, missing viral load, secondary outcomes, conventional human-linked messaging, active comparator and confidentiality harms. No isolated generative AI effect.",
+      "review_status": "pending"
     }
   ]
 }
