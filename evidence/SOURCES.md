@@ -1187,6 +1187,8 @@ Direct PubMed metadata, Methods/Findings and disclosures opened 2026-12-06. Four
 
 Indexed primary abstract; direct retrieval restricted. Continuous monitoring, not a generative AI trial.
 
+8 December 2026: precise erratum identity E826 verified in PubMed. Correction text remains inaccessible; no inferred change to outcome.
+
 ## E237
 Koehler et al. Efficacy of telemedical interventional management in patients with heart failure (TIM-HF2): a randomised, controlled, parallel-group, unmasked trial (2018). https://pubmed.ncbi.nlm.nih.gov/30153985/
 
@@ -3546,6 +3548,8 @@ Avery AJ, Rodgers S, Cantrill JA, et al. A pharmacist-led information technology
 
 Direct PubMed metadata and corrected abstract opened 2026-12-06. Pragmatic practice-cluster randomized bundled pharmacist/IT intervention versus simple computerized feedback; 72 practices. Prescribing and monitoring process endpoints; no direct AI or patient-harm effect inference. Erratum listed; full report, correction and economic methods appraisal pending.
 
+8 December 2026: corrected PubMed abstract re-opened. Masking applies to processing/analysis researchers and statisticians, not practices, patients, pharmacists or researchers extracting data during practice visits. Uncorrected institutional abstract has conflicting masking wording. Listed erratum Lancet 2012;379(9833):2242; separate correction text not recovered. See E825 for linked economic model, not clinical outcome replication.
+
 ## E690
 The INFANT Collaborative Group. Computerised interpretation of fetal heart rate during labour (INFANT): a randomised controlled trial. Lancet. 2017;389(10080):1719–1729. https://doi.org/10.1016/S0140-6736(17)30568-8 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5413601/
 
@@ -4220,3 +4224,13 @@ Indexed primary PMC Table 3 and abstract, publisher indexed identity checked 202
 Bakker MF, de Lange SV, Pijnappel RM, et al. Supplemental MRI Screening for Women with Extremely Dense Breast Tissue. N Engl J Med. 2019;381(22):2091–2102. https://doi.org/10.1056/NEJMoa1903986 ; https://pubmed.ncbi.nlm.nih.gov/31774954/
 
 Direct primary PubMed abstract and bibliographic record checked 2026-12-08; publisher full text blocked. NCT01315015. Randomized MRI invitation among extremely dense breast subgroup, not AI comparison. Conditional recipients differ from randomized invitation cohort; full methods appraisal pending.
+
+## E825
+Elliott RA, Putman KD, Franklin M, et al. Cost effectiveness of a pharmacist-led information technology intervention for reducing rates of clinically important errors in medicines management in general practices (PINCER). Pharmacoeconomics. 2014;32(6):573–590. https://doi.org/10.1007/s40273-014-0148-8 ; https://pubmed.ncbi.nlm.nih.gov/24639038/
+
+Direct primary PubMed abstract, bibliographic metadata and methods inspected 2026-12-08. Five-year NHS England perspective model combines E689 trial inputs with literature and tariffs; no independent cohort or observed QALY gain. Deterministic and probabilistic outputs differ substantially; original ratio and unrounded model inputs not verified. Full model, supplements and independent appraisal pending.
+
+## E826
+Department of Error. Lancet. 2021;398(10310):1486. https://doi.org/10.1016/S0140-6736(21)02090-0 ; https://pubmed.ncbi.nlm.nih.gov/34688368/
+
+Direct PubMed metadata inspected 2026-12-08; explicitly an erratum for E236/PMID 34469766, not an independent trial. Publisher correction text blocked and no abstract; exact scope unknown.

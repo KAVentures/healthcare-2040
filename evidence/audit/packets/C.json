@@ -1710,6 +1710,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C575",
+      "priority": "first-pass",
+      "proposition": "A 2014 five-year NHS England economic model linked to PINCER reported deterministic estimates of £2,679 lower costs and 0.81 more QALYs per practice, but probabilistic mean differences of only £4.20 lower costs and 0.001 additional QALYs, with 59% probability of cost-effectiveness at £20,000/QALY.",
+      "design": "Linked decision-analytic economic model",
+      "setting": "Model using UK PINCER trial, literature and costing tariffs",
+      "comparator": "Pharmacist-led IT intervention versus simple feedback",
+      "outcome": "Modeled costs and quality-adjusted life-years",
+      "existing_locator": "Direct PubMed abstract, Methods, Results and Conclusions",
+      "existing_limitations": "Not a separately randomized cohort, observed health gain, realized cash saving or AI effect. Authors identify poor evidence for patient outcomes of avoided errors; full model, uncertainty and inconsistent displayed deterministic ratio require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E825",
+          "locator": "https://doi.org/10.1007/s40273-014-0148-8",
+          "preferred_source_id": "E825"
+        }
+      ],
+      "themes": [
+        "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
