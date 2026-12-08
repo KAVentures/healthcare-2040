@@ -219,8 +219,8 @@
       "setting": "Clinical vignettes",
       "comparator": "Conventional resources",
       "outcome": "Management reasoning score",
-      "existing_locator": "Primary abstract or indexed official guidance; review 05",
-      "existing_limitations": "Indexed abstract only; workflow and model specific; not clinical outcomes.",
+      "existing_locator": "Publisher-indexed primary abstract and direct institutional reproduction, checked 2026-12-08",
+      "existing_limitations": "Simulated vignette rubric; no patient outcomes or clinical autonomy inference. C577 records secondary time and standalone-model contrast from same trial; full methods and publisher correction text require appraisal.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -3326,6 +3326,31 @@
           "id": "E038",
           "locator": "https://doi.org/10.1001/jamanetworkopen.2024.40969",
           "preferred_source_id": "E038"
+        }
+      ],
+      "themes": [
+        "T02"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C577",
+      "priority": "first-pass",
+      "proposition": "In the same randomized 92-physician simulated management-reasoning trial as C026, GPT-4-assisted physicians spent an estimated 119.3 additional seconds per case (95% CI 17.4–221.2); the assisted-versus-standalone-model rubric contrast was −0.9 points (95% CI −9.0 to 7.2).",
+      "design": "randomized simulated-task study and separate model comparison",
+      "setting": "Five sequential clinical management vignettes; NCT06208423",
+      "comparator": "GPT-4 with conventional resources vs conventional resources; separate standalone-model comparison",
+      "outcome": "Secondary task time and assisted-versus-standalone rubric contrast",
+      "existing_locator": "Publisher-indexed primary abstract and direct institutional reproduction, checked 2026-12-08",
+      "existing_limitations": "Task time is not clinical productivity; standalone comparison not equivalence or independent patient care. Full methods and correction text not accessible; correction indexed as contribution footnotes. Same trial family as C026.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E090",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/",
+          "preferred_source_id": "E090"
         }
       ],
       "themes": [
