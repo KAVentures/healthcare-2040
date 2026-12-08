@@ -58,3 +58,7 @@ Use the [team capacity assurance package](team-capacity-assurance/README.md), [t
 ## Epilepsy detection, response and treatment continuity
 
 The [epilepsy service guide](EPILEPSY_DETECTION_AND_RESPONSE.md) links bounded detection to an accountable response and clinical review, accessible conventional follow-up, specialist assessment, and meaningful patient and caregiver outcomes. The [evidence review](../../research/evidence-reviews/2026-epilepsy-detection-and-response.md) preserves setting-specific accuracy and distinguishes conventional treatment from AI effects.
+
+## Tuberculosis screening and treatment continuity
+
+The [implementation guide](TUBERCULOSIS_SCREENING_AND_TREATMENT.md) connects product-specific screening to testing, clinical assessment and treatment, including offline workflow, downstream capacity, economic counterevidence and comparative evaluation. The [review](../../research/evidence-reviews/2026-tuberculosis-screening-and-treatment.md) records WHO policy, linked comparative evaluation and randomized service-bundle findings.

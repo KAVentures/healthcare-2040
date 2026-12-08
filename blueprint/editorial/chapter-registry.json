@@ -1375,6 +1375,27 @@
       ],
       "qualification": "Separate event-level and person-level detection, monitored hospital and home populations, nonrandomized caregiver outcomes, conventional telephone care, surgical trial and referral consensus. No AI mortality benefit, automatic treatment decision or universal authorization.",
       "review_status": "pending"
+    },
+    {
+      "id": "T63",
+      "title": "Tuberculosis screening, diagnostic completion, treatment and access",
+      "chapters": {
+        "policymakers": "Fund tuberculosis screening as a complete diagnostic and treatment service",
+        "healthcare-professionals": "Tuberculosis: separate screening scores, confirmed disease and treatment continuity",
+        "public": "Finding tuberculosis earlier should lead to effective treatment"
+      },
+      "claims": [
+        "C519",
+        "C520",
+        "C521",
+        "C522",
+        "C523",
+        "C524",
+        "C525",
+        "C526"
+      ],
+      "qualification": "Separate surveillance, dated product-specific policy, same-family diagnostic comparison, bundled randomized interventions, short-term economics and inconclusive mortality. No isolated CAD outcome effect.",
+      "review_status": "pending"
     }
   ]
 }

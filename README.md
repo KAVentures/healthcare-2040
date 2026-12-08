@@ -28,6 +28,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Epilepsy detection, response and treatment continuity](implementation/workforce/EPILEPSY_DETECTION_AND_RESPONSE.md) · [Targeted evidence review](research/evidence-reviews/2026-epilepsy-detection-and-response.md).
 
+[Tuberculosis screening and treatment continuity](implementation/workforce/TUBERCULOSIS_SCREENING_AND_TREATMENT.md) · [Targeted evidence review](research/evidence-reviews/2026-tuberculosis-screening-and-treatment.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

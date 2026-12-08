@@ -4059,3 +4059,28 @@ Primary PMC HTML abstract, discussion and Table 3 checked 2026-12-08. Delphi exp
 Bahrani K, Singh MB, Bhatia R, et al. Telephonic review for outpatients with epilepsy-A prospective randomized, parallel group study. Seizure. 2017;53:55–61. https://doi.org/10.1016/j.seizure.2017.11.003 ; https://pubmed.ncbi.nlm.nih.gov/29127858/
 
 Primary PubMed abstract and bibliographic metadata checked 2026-12-08. Selected stable patients, 465 randomized and 429 analyzed. No significant difference is not equivalence; full text, missingness and endpoint precision pending. Linked published comment PMID 29880192 not appraised.
+
+## E793
+World Health Organization. Global tuberculosis report 2026. Geneva: WHO; 12 November 2026. ISBN 978-92-4-012648-0. https://www.who.int/publications/i/item/9789240126480 ; chapter 2.3: https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-3-tb-treatment-coverage-outcomes
+
+Official report HTML and chapter 2.3 checked 2026-12-08. Model estimates, reporting gaps, no cross-vintage comparisons.
+
+## E794
+World Health Organization. Use of computer-aided detection software for tuberculosis screening: WHO policy statement. Geneva: WHO; 10 June 2025. ISBN 978-92-4-011037-3. https://www.who.int/publications/i/item/9789240110373
+
+Official HTML summary inspected 2026-12-08; PDF not inspected. Dated product-specific policy; E795 reports underlying evaluation.
+
+## E795
+Kohli M, Mace A, Miller C, et al.; Technical Advisory Group. Evaluation of computer-aided detection products in community and facility tuberculosis screening: 2025 policy update. ERJ Open Res. 2026;12(6):00215-2026. https://doi.org/10.1183/23120541.00215-2026 ; https://pubmed.ncbi.nlm.nih.gov/43081024/
+
+Primary PubMed abstract, metadata, figure captions and disclosures checked 2026-12-08. Published 23 November 2026. Two image libraries and eight products; informs E794, not independent replication. One author currently employed by Delft Imaging Systems; independent full methods appraisal pending.
+
+## E796
+MacPherson P, Webb EL, Kamchedzera W, et al. Computer-aided X-ray screening for tuberculosis and HIV testing among adults with cough in Malawi (the PROSPECT study): A randomised trial and cost-effectiveness analysis. PLoS Med. 2021;18(9):e1003752. https://doi.org/10.1371/journal.pmed.1003752 ; https://pubmed.ncbi.nlm.nih.gov/34499665/
+
+Publisher HTML Methods, Results, Discussion and disclosures inspected 2026-12-08. NCT03519425; single clinic, three arms, 56-day horizon, sparse TB events and bundled intervention. Abstract and body differ on recruitment end date; date range not promoted.
+
+## E797
+Burke RM, et al. Enhanced Tuberculosis Diagnosis With Computer-aided Chest X-ray and Urine Lipoarabinomannan in Adults With HIV Admitted to Hospital (CASTLE Study): A Cluster Randomized Trial. Clin Infect Dis. 2025;80(5):1143–1151. https://doi.org/10.1093/cid/ciae273 ; https://pubmed.ncbi.nlm.nih.gov/38748183/
+
+Primary PubMed abstract, metadata, figure captions and disclosures checked 2026-12-08; PMC full text blocked. NCT04545164; modified intention-to-treat, randomization by admission day, bundled intervention. No reported conflicts. Protocol and full analysis pending.

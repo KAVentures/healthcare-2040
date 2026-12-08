@@ -1685,6 +1685,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C524",
+      "priority": "first-pass",
+      "proposition": "PROSPECT found no significant 56-day mortality difference across arms. Its within-trial model estimated US$4,620.47 per QALY gained for combined HIV/TB screening versus usual care and 0% probability of cost-effectiveness at the studied US$400–1,200/QALY thresholds.",
+      "design": "Randomized trial and economic evaluation",
+      "setting": "Malawi primary care, 56-day trial",
+      "comparator": "Combined intervention versus usual care",
+      "outcome": "Mortality and modeled cost-effectiveness",
+      "existing_locator": "Publisher Results, Table 3 and Discussion",
+      "existing_limitations": "No proof of absence of mortality effect or long-term economic value; historical cost, comparator and thresholds not universal. Same trial as C522–C523.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E796",
+          "locator": "https://doi.org/10.1371/journal.pmed.1003752",
+          "preferred_source_id": "E796"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

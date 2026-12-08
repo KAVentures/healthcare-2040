@@ -7490,6 +7490,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Abstract-only; no equivalence claim, missingness and precision require appraisal; no AI component or applicability to unstable or newly diagnosed patients."
+    },
+    {
+      "claim": "C519",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E793"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Gap includes underdiagnosis and underreporting; no AI-attributable fraction; do not compare previous report vintages directly."
+    },
+    {
+      "claim": "C520",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E794"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Dated guidance; verify actual version and current local requirements. Not proof of outcome benefit or regulatory authorization."
+    },
+    {
+      "claim": "C521",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E795"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Image-library evaluation; exact versions and reference standards require full appraisal. Same evaluation underpinning E794."
+    },
+    {
+      "claim": "C522",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E796"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Sparse events, broad interval, missing outcomes, no significant proportion trend; does not isolate CAD."
+    },
+    {
+      "claim": "C523",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E796"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Not randomized stage-level effects or population accuracy. Same trial as C522; other treatment initiations occurred through additional routes."
+    },
+    {
+      "claim": "C524",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E796"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. No proof of absence of mortality effect or long-term economic value; historical cost, comparator and thresholds not universal. Same trial as C522–C523."
+    },
+    {
+      "claim": "C525",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E797"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Modified intention-to-treat; bundle effect, not CAD alone. Authors attributed increase principally to greater Determine-LAM use."
+    },
+    {
+      "claim": "C526",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E797"
+      ],
+      "theme_ids": [
+        "T63"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source support, denominator, population, design, uncertainty and applicability. Wide interval compatible with benefit and harm; no equivalence or proof of mortality benefit. Same trial as C525; full methods appraisal pending."
     }
   ]
 }

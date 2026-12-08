@@ -8341,6 +8341,134 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Abstract-only; no equivalence claim, missingness and precision require appraisal; no AI component or applicability to unstable or newly diagnosed patients."
+    },
+    {
+      "id": "C519",
+      "type": "observation",
+      "text": "WHO's November 2026 report estimates 10.6 million incident TB cases and 1.13 million deaths in 2025; 8.38 million newly diagnosed and notified cases were 79% (95% UI 74–86%) of estimated incidence.",
+      "sources": [
+        "E793"
+      ],
+      "locator": "Official overview and section 2.3",
+      "setting": "Global 2025 estimates",
+      "comparator": "Notifications relative to estimated incidence",
+      "outcome": "Burden and coverage",
+      "design": "Official surveillance and modeled estimates",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Gap includes underdiagnosis and underreporting; no AI-attributable fraction; do not compare previous report vintages directly."
+    },
+    {
+      "id": "C520",
+      "type": "observation",
+      "text": "WHO's June 2025 statement reports six CAD products meeting its TB screening performance standards for people aged 15 or older; it does not recommend CAD screening for younger children.",
+      "sources": [
+        "E794"
+      ],
+      "locator": "Official policy summary",
+      "setting": "TB screening policy",
+      "comparator": "Product-specific independent assessment",
+      "outcome": "Screening eligibility",
+      "design": "Official policy",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Dated guidance; verify actual version and current local requirements. Not proof of outcome benefit or regulatory authorization."
+    },
+    {
+      "id": "C521",
+      "type": "observation",
+      "text": "In an eight-product evaluation supporting the WHO policy update, AUC ranged from 0.72–0.84 in community and 0.77–0.86 in facility screening; at 90% sensitivity specificity ranged from 26–56% and 30–49%, respectively.",
+      "sources": [
+        "E795"
+      ],
+      "locator": "PubMed abstract, Results",
+      "setting": "Two CXR libraries",
+      "comparator": "Eight products versus microbiological reference and expert readers",
+      "outcome": "Discrimination and specificity",
+      "design": "Comparative diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Image-library evaluation; exact versions and reference standards require full appraisal. Same evaluation underpinning E794."
+    },
+    {
+      "id": "C522",
+      "type": "observation",
+      "text": "PROSPECT randomized 1,462 adults with cough to usual care (473), HIV screening (492), or combined HIV/TB screening (497); TB treatment was initiated in 5, 8 and 15 respectively by day 56. Combined versus usual care HR 2.86 (95% CI 1.04–7.87); other pairwise time-to-treatment comparisons not significant.",
+      "sources": [
+        "E796"
+      ],
+      "locator": "Publisher Results, Table 2 and Fig 3",
+      "setting": "Urban primary clinic, Malawi",
+      "comparator": "Three randomized bundled service arms",
+      "outcome": "Time to TB treatment initiation",
+      "design": "Pragmatic randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Sparse events, broad interval, missing outcomes, no significant proportion trend; does not isolate CAD."
+    },
+    {
+      "id": "C523",
+      "type": "observation",
+      "text": "In the PROSPECT combined arm 448/497 received CAD-interpreted radiography, 305/448 met its score threshold, 279/305 completed sputum Xpert testing, and 12/279 initial tests confirmed TB; all 12 initiated treatment.",
+      "sources": [
+        "E796"
+      ],
+      "locator": "Publisher Results, Fig 2 discussion",
+      "setting": "Combined intervention arm",
+      "comparator": "Sequential process denominators",
+      "outcome": "Screen-to-test-to-treatment completion",
+      "design": "Descriptive within randomized arm",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Not randomized stage-level effects or population accuracy. Same trial as C522; other treatment initiations occurred through additional routes."
+    },
+    {
+      "id": "C524",
+      "type": "observation",
+      "text": "PROSPECT found no significant 56-day mortality difference across arms. Its within-trial model estimated US$4,620.47 per QALY gained for combined HIV/TB screening versus usual care and 0% probability of cost-effectiveness at the studied US$400–1,200/QALY thresholds.",
+      "sources": [
+        "E796"
+      ],
+      "locator": "Publisher Results, Table 3 and Discussion",
+      "setting": "Malawi primary care, 56-day trial",
+      "comparator": "Combined intervention versus usual care",
+      "outcome": "Mortality and modeled cost-effectiveness",
+      "design": "Randomized trial and economic evaluation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No proof of absence of mortality effect or long-term economic value; historical cost, comparator and thresholds not universal. Same trial as C522–C523."
+    },
+    {
+      "id": "C525",
+      "type": "observation",
+      "text": "CASTLE analyzed 415 adults with HIV recruited over 207 randomized admission days: inpatient TB treatment initiation was 46/207 versus 24/208 (RR 1.92, 95% CI 1.20–3.08) for enhanced diagnostics versus usual care.",
+      "sources": [
+        "E797"
+      ],
+      "locator": "PubMed abstract, Findings",
+      "setting": "Malawian hospital",
+      "comparator": "Urine LAM tests plus CAD and usual care versus usual care",
+      "outcome": "Treatment initiation during admission",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Modified intention-to-treat; bundle effect, not CAD alone. Authors attributed increase principally to greater Determine-LAM use."
+    },
+    {
+      "id": "C526",
+      "type": "observation",
+      "text": "CASTLE reported 56-day deaths in 54/207 enhanced-diagnostics participants versus 52/208 usual-care participants (HR 1.05, 95% CI 0.72–1.53).",
+      "sources": [
+        "E797"
+      ],
+      "locator": "PubMed abstract, Findings",
+      "setting": "Same hospitalized adult HIV cohort",
+      "comparator": "Enhanced diagnostics versus usual care",
+      "outcome": "56-day mortality",
+      "design": "Cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Wide interval compatible with benefit and harm; no equivalence or proof of mortality benefit. Same trial as C525; full methods appraisal pending."
     }
   ]
 }

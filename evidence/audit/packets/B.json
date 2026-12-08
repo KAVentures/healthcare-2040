@@ -6380,6 +6380,131 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C519",
+      "priority": "first-pass",
+      "proposition": "WHO's November 2026 report estimates 10.6 million incident TB cases and 1.13 million deaths in 2025; 8.38 million newly diagnosed and notified cases were 79% (95% UI 74–86%) of estimated incidence.",
+      "design": "Official surveillance and modeled estimates",
+      "setting": "Global 2025 estimates",
+      "comparator": "Notifications relative to estimated incidence",
+      "outcome": "Burden and coverage",
+      "existing_locator": "Official overview and section 2.3",
+      "existing_limitations": "Gap includes underdiagnosis and underreporting; no AI-attributable fraction; do not compare previous report vintages directly.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E793",
+          "locator": "https://www.who.int/publications/i/item/9789240126480",
+          "preferred_source_id": "E793"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C522",
+      "priority": "first-pass",
+      "proposition": "PROSPECT randomized 1,462 adults with cough to usual care (473), HIV screening (492), or combined HIV/TB screening (497); TB treatment was initiated in 5, 8 and 15 respectively by day 56. Combined versus usual care HR 2.86 (95% CI 1.04–7.87); other pairwise time-to-treatment comparisons not significant.",
+      "design": "Pragmatic randomized trial",
+      "setting": "Urban primary clinic, Malawi",
+      "comparator": "Three randomized bundled service arms",
+      "outcome": "Time to TB treatment initiation",
+      "existing_locator": "Publisher Results, Table 2 and Fig 3",
+      "existing_limitations": "Sparse events, broad interval, missing outcomes, no significant proportion trend; does not isolate CAD.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E796",
+          "locator": "https://doi.org/10.1371/journal.pmed.1003752",
+          "preferred_source_id": "E796"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C523",
+      "priority": "first-pass",
+      "proposition": "In the PROSPECT combined arm 448/497 received CAD-interpreted radiography, 305/448 met its score threshold, 279/305 completed sputum Xpert testing, and 12/279 initial tests confirmed TB; all 12 initiated treatment.",
+      "design": "Descriptive within randomized arm",
+      "setting": "Combined intervention arm",
+      "comparator": "Sequential process denominators",
+      "outcome": "Screen-to-test-to-treatment completion",
+      "existing_locator": "Publisher Results, Fig 2 discussion",
+      "existing_limitations": "Not randomized stage-level effects or population accuracy. Same trial as C522; other treatment initiations occurred through additional routes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E796",
+          "locator": "https://doi.org/10.1371/journal.pmed.1003752",
+          "preferred_source_id": "E796"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C525",
+      "priority": "first-pass",
+      "proposition": "CASTLE analyzed 415 adults with HIV recruited over 207 randomized admission days: inpatient TB treatment initiation was 46/207 versus 24/208 (RR 1.92, 95% CI 1.20–3.08) for enhanced diagnostics versus usual care.",
+      "design": "Cluster randomized trial",
+      "setting": "Malawian hospital",
+      "comparator": "Urine LAM tests plus CAD and usual care versus usual care",
+      "outcome": "Treatment initiation during admission",
+      "existing_locator": "PubMed abstract, Findings",
+      "existing_limitations": "Modified intention-to-treat; bundle effect, not CAD alone. Authors attributed increase principally to greater Determine-LAM use.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E797",
+          "locator": "https://doi.org/10.1093/cid/ciae273",
+          "preferred_source_id": "E797"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C526",
+      "priority": "first-pass",
+      "proposition": "CASTLE reported 56-day deaths in 54/207 enhanced-diagnostics participants versus 52/208 usual-care participants (HR 1.05, 95% CI 0.72–1.53).",
+      "design": "Cluster randomized trial",
+      "setting": "Same hospitalized adult HIV cohort",
+      "comparator": "Enhanced diagnostics versus usual care",
+      "outcome": "56-day mortality",
+      "existing_locator": "PubMed abstract, Findings",
+      "existing_limitations": "Wide interval compatible with benefit and harm; no equivalence or proof of mortality benefit. Same trial as C525; full methods appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E797",
+          "locator": "https://doi.org/10.1093/cid/ciae273",
+          "preferred_source_id": "E797"
+        }
+      ],
+      "themes": [
+        "T63"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -137,3 +137,7 @@ At pinned input revision [c6e66c0d679e](https://github.com/KAVentures/healthcare
 ## 8 December 2026: epilepsy and current release regeneration
 
 At pinned input revision [6611c8b13911](https://github.com/KAVentures/healthcare-2040/tree/6611c8b139117290ce312a05a47cfeeba090e861), executed the existing pure release model against the exact canonical registries in an isolated JavaScript environment. Zero errors and 0 warnings; 1674 structural assertions passed. Compared 9 generated outputs byte-for-byte; 6 differed and were regenerated. Canonical inventory: 518 claims, 62 themes, 12 recommendations and 792 source records. This is a structural checkpoint only; no native filesystem CLI execution, independent replication, clinical appraisal or complete prose citation audit is claimed.
+
+## 8 December 2026: tuberculosis integration checkpoint
+
+Executed the exact existing pure release model with proposed post-integration canonical records from pinned main revision 138da63b7795279c78b737f1c76e236ebd87342a. 1684 structural assertions passed; 0 errors and 0 warnings. All nine generated files were produced from the model. Five documents were checked for one definition and at least one use of each new source. Canonical inventory: 526 claims, 63 themes and 0 source records. Native filesystem CLI, complete prose audit and independent scientific appraisal not performed.
