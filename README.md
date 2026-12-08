@@ -42,6 +42,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Risk-stratified breast screening and MRI](implementation/workforce/BREAST_SCREENING_RISK_SELECTED_MRI.md) · [Targeted evidence review](research/evidence-reviews/2026-breast-screening-risk-selected-mri.md).
 
+[Core-first independent review docket](blueprint/editorial/CORE_REVIEW_DOCKET_2026_12_08.md): pinned passage-level review routing, not scientific approval.
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |

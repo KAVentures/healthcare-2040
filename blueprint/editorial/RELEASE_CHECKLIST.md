@@ -21,3 +21,7 @@ Before a candidate is promoted, resolve material blockers, document noncritical 
 ## Audience review preparation
 
 The [audience review toolkit](audience-review/README.md) provides 18 fictional cases, 54 audience-specific prompts, a facilitator protocol, coded observation ledger and accessibility review. The preparation gate has a tangible draft artifact; actual participation, accessibility testing, independent scientific review and accountable release approval remain pending. A fixture result is not reader feedback.
+
+## Core-first review gate
+
+Use the [Core manuscript review docket](CORE_REVIEW_DOCKET_2026_12_08.md) to route the central narrative for independent review. The core-only scope must be declared explicitly; it is not permission to promote the full reference library. Require passage-level appraisal, review of uncited factual statements, correction reconciliation, audience testing and human release approval. A source occurrence is not an appraisal.
