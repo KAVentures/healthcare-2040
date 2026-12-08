@@ -87,7 +87,7 @@ Researchers can test different possibilities with simplified models, but the num
 
 ### Helping people stay well
 
-More accessible intelligence may make useful preventive support available to people who cannot easily attend a regular programme. One randomized study of adults at risk of diabetes found promising results for a particular automated lifestyle programme compared with human coaching, on a defined set of outcomes. It does not establish that every automated programme works or prevents diabetes over the long term. [^hc-e239]
+More accessible intelligence may make useful preventive support available to people who cannot easily attend a regular programme. One randomized study compared referral to an automated lifestyle programme with referral to a human-coached programme for 368 adults at risk of diabetes. About 32 out of 100 people in each group achieved the study's combined health target after a year. The target concerned improvements in weight, activity or blood sugar under specified conditions, not whether people avoided diabetes for the rest of their lives. The researchers had decided in advance how much worse the automated service could be and still meet their statistical test; the result met that test. It does not mean the two services are identical or work equally well for everyone. If you prefer a person to coach you or need help accessing technology, that should matter when services are designed. [^hc-e239]
 
 A future service might also help identify problems earlier and connect people with appropriate care. But finding more abnormalities is not automatically a benefit. People need access to the next examination and treatment when appropriate, and unnecessary tests can cause burden. Continuous monitoring should be used for a meaningful purpose, with appropriate privacy, choice and a reliable response service.
 
@@ -263,7 +263,7 @@ Not everyone opens an online result. In one study about one in five released res
 
 When there are several reasonable ways to treat a condition, what matters to you may be different from what matters to someone else. A good explanation should help you understand the choices, likely benefits, possible harms and what remains uncertain. It should not pressure you into a particular decision.
 
-Research on conventional decision aids is encouraging. A large Cochrane review found that people who used such aids generally understood their options better and were probably more likely to make choices matching their informed preferences. [^hc-e641] A smaller randomized study of people with knee arthritis found better decision quality when a digital tool added personal predictions and questions about preferences to educational information. It was a study of one service and does not show that all AI tools improve medical choices. [^hc-e642]
+Research on conventional decision aids is encouraging. A 2024 Cochrane review included 209 studies of adults making healthcare decisions. People using such aids generally understood their options better; a smaller set of studies also suggested they were more likely to make choices matching their informed preferences. These are not studies showing that AI is better than a good ordinary decision aid. The purpose is to help you understand your choices, not persuade you to choose the option the software prefers. [^hc-e641] A smaller randomized study of people with knee arthritis found better decision quality when a digital tool added personal predictions and questions about preferences to educational information. It was a study of one service and does not show that all AI tools improve medical choices. [^hc-e642]
 
 Imagine a future consultation in which you can review your options in accessible language beforehand, discuss what matters most with a healthcare professional, and ask how reliable a prediction is for someone like you. A trustworthy system should make uncertainty visible and give you a way to ask questions, correct information or request human help. It should not steer you toward an option because it is cheaper for a provider or more profitable for a supplier.
 
@@ -978,7 +978,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e191]: Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770 [Source record E191](../../evidence/SOURCES.md#e191).
 
-[^hc-e239]: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (2025). https://doi.org/10.1001/jama.2025.19563 [Source record E239](../../evidence/SOURCES.md#e239).
+[^hc-e239]: Mathioudakis N et al. An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial. JAMA. 2025;334(23):2079–2089. https://doi.org/10.1001/jama.2025.19563 ; https://pubmed.ncbi.nlm.nih.gov/41144242/ [Source record E239](../../evidence/SOURCES.md#e239).
 
 [^hc-e248]: Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930 [Source record E248](../../evidence/SOURCES.md#e248).
 
