@@ -166,3 +166,7 @@ T40 routes C350, C351, C352, C353, C354, C355, C356, C357 to dedicated passages 
 ## 6 December 2026: child-specific safety and development
 
 T42 routes C363, C364, C365, C366, C367, C368, C369 to dedicated passages in all three books. The [companion](../../research/evidence-reviews/2026-pediatric-safety-and-development.md) separates mortality, deterioration, simulated preparation errors, real-world prescribing errors, genetic diagnoses and management changes. Current ledger: 369 registered claims, all assigned for proposed review, not independently appraised.
+
+## 8 December 2026: epilepsy detection and treatment continuity
+
+T62 routes C512–C518 to the three dedicated manuscript passages. The [companion review](../../research/evidence-reviews/2026-epilepsy-detection-and-response.md) distinguishes monitoring-unit detection, selected pediatric home monitoring, caregiver outcomes, surgical treatment, referral consensus and conventional telephone review. C514 and C515 are one study, not replication. All 518 claims have proposed primary review assignments; independent appraisal remains pending.

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -7392,6 +7392,104 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Verify population, unit of analysis, exact endpoint, comparator, correction history, uncertainty and applicability. Subset selection changes difficulty; cannot substitute for all eligible cases. Overtriage success does not offset failed undertriage criteria; no clinical deployment claim."
+    },
+    {
+      "claim": "C512",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E787"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Historical device scope; conditional recommendation, not current universal authorization; other seizure types not recommended in that guideline."
+    },
+    {
+      "claim": "C513",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E788"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Held-out patients are not independent replication; not home monitoring, prediction before onset, response, mortality or all seizure types. Threshold and signal acquisition matter."
+    },
+    {
+      "claim": "C514",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E789"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Median is not pooled sensitivity; event-free children cannot contribute sensitivity. Selected frequent-seizure cohort; no general home population estimate."
+    },
+    {
+      "claim": "C515",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E789"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Same study family as C514; cannot isolate intervention effects; null findings do not establish equivalence; no mortality evidence."
+    },
+    {
+      "claim": "C516",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E790"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Small, selected surgical candidates; treatment crossovers; cognitive risks and imprecise secondary outcomes. Not an AI effect or indication for all patients."
+    },
+    {
+      "claim": "C517",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E791"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Referral does not equal surgery; local clinical assessment, patient choice, contraindications and management circumstances apply. Not evidence of an AI referral intervention."
+    },
+    {
+      "claim": "C518",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E792"
+      ],
+      "theme_ids": [
+        "T62"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Verify population, endpoint, denominator, comparator, uncertainty and applicability. Abstract-only; no equivalence claim, missingness and precision require appraisal; no AI component or applicability to unstable or newly diagnosed patients."
     }
   ]
 }

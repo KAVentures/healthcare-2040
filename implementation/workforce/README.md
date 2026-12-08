@@ -54,3 +54,7 @@ The [nursing implementation guide](NURSING_HANDOVER_AND_CAPACITY.md) rechecks fu
 ## Team capacity assurance
 
 Use the [team capacity assurance package](team-capacity-assurance/README.md), [transition playbook](team-capacity-assurance/TRANSITION.md) and [review packet](team-capacity-assurance/REVIEW_PACKET.md) to compare conventional, AI-only, redistribution-only and combined service designs. Measure receiving work, role- and shift-specific qualified availability, actual learning, fallback and clinical outcomes; do not infer staffing feasibility from aggregate hours.
+
+## Epilepsy detection, response and treatment continuity
+
+The [epilepsy service guide](EPILEPSY_DETECTION_AND_RESPONSE.md) links bounded detection to an accountable response and clinical review, accessible conventional follow-up, specialist assessment, and meaningful patient and caregiver outcomes. The [evidence review](../../research/evidence-reviews/2026-epilepsy-detection-and-response.md) preserves setting-specific accuracy and distinguishes conventional treatment from AI effects.
