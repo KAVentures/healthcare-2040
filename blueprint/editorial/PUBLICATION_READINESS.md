@@ -192,3 +192,7 @@ Parent revision 4629b706b36c23735941de1b23cb522b39b392de. Registered E825–E826
 ## 8 December 2026 — core argument source recheck
 
 Parent revision 6a1ed0621ef4ea063a06cd994804079c92cd9a00. Rechecked E006, E038, E121/E155 and C006, C013, C046–C047; registered C576 on secondary time uncertainty. Updated all three core manuscripts and linked [source recheck](CORE_ANCHOR_RECHECK_2026_12_08.md). 1742 evidence and 48 editorial structural assertions passed; 0 errors and 0 warnings. 826 sources, 576 claims and 69 themes. Primary PubMed, PMC HTML and official summary inspected as documented; full Kenyan HTML and independent review unavailable. Native CLI not executed.
+
+## 8 December 2026 — core-first review workload
+
+At pinned revision ace4d87f0ba7f86afcfb3a48ce501e21f3ac7e26, the ten core chapters and policy executive synthesis have approximately 29670 combined whitespace tokens, 143 distinct canonical source IDs and 256 citation occurrences. 38 source IDs appear in all three cores. The [Core manuscript review docket](CORE_REVIEW_DOCKET_2026_12_08.md) provides exact source-to-passage lines, direct claim and package routing, chapter workload and an independent reviewer worksheet. All included citations passed canonical source/definition checks in the isolated lexical inspection. No uncited claim audit, independent appraisal, audience testing, rendered link validation or release authorization is implied.

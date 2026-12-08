@@ -71,3 +71,7 @@ node blueprint/editorial/review-map-cli.mjs rows
 ```
 
 The read-only checker validates the actual theme references, canonical manuscript footnote links and current generated map rows and counts. The `rows` mode prints regenerated rows and statistics for an editorial update; it does not overwrite the historical revision or narrative. The pure model passed 48 assertions on pinned revision `ae10f292ad0c849eea9da18ef6db077c3735d0c4`, including negative cases. Native checkout CLI execution and rendered GitHub anchor testing remain outstanding. This is a restricted Markdown structural audit, not a scientific citation-support or publication-readiness assessment.
+
+## Core-first independent review routing
+
+[Core manuscript review docket](CORE_REVIEW_DOCKET_2026_12_08.md) pins the ten opening chapters and policy executive synthesis to revision ace4d87f0ba7f86afcfb3a48ce501e21f3ac7e26, enumerates 143 canonical sources and exact citation occurrence lines, and provides a staged independent review worksheet. It is not a comprehensive citation-completeness audit, an independent appraisal or a release candidate approval.
