@@ -1438,6 +1438,26 @@
       ],
       "qualification": "Distinguish surveillance vintage, conventional randomized evidence synthesis, site-quality strata, density-restricted detection, species and quantification, manufacturer funding and unresolved table discrepancies. No patient-outcome AI effect.",
       "review_status": "pending"
+    },
+    {
+      "id": "T66",
+      "title": "Hepatitis C decentralized care and verified viral clearance",
+      "chapters": {
+        "policymakers": "Commission hepatitis C care around verified clearance and durable access",
+        "healthcare-professionals": "Hepatitis C: complete the pathway beyond referral",
+        "public": "Hepatitis C care should reach people where they are"
+      },
+      "claims": [
+        "C543",
+        "C544",
+        "C545",
+        "C546",
+        "C547",
+        "C548",
+        "C549"
+      ],
+      "qualification": "Separate dated WHO policy, observed and imputed cure, all-randomized viral clearance and treatment-selected outcomes, spontaneous clearance, missingness and null equipment-sharing result. Conventional facilitated care is an active comparator; no isolated AI effect.",
+      "review_status": "pending"
     }
   ]
 }

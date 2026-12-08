@@ -1300,6 +1300,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C543",
+      "priority": "first-pass",
+      "proposition": "WHO's 2022 policy brief recommends decentralizing and integrating HCV testing and treatment, sharing tasks with appropriately trained non-specialist clinicians, and using point-of-care RNA and reflex RNA testing where applicable.",
+      "design": "Official policy",
+      "setting": "WHO global policy brief",
+      "comparator": "No randomized comparison",
+      "outcome": "Service delivery and diagnostic policy",
+      "existing_locator": "Official HTML overview",
+      "existing_limitations": "Dated guidance; local eligibility, training and current rules require review.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E806",
+          "locator": "https://www.who.int/publications/i/item/9789240052697",
+          "preferred_source_id": "E806"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

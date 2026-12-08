@@ -153,3 +153,7 @@ Updated the older claim and rural evidence review after recovery of full VITAL H
 ## 8 December 2026 — malaria integration checkpoint
 
 Parent revision 6b0abb03f8dbda063de37c38ed91a3424cbcc716. Registered E802–E805 and C535–C541; 1700 evidence and 48 editorial assertions passed using exact existing pure models; 0 errors, 0 warnings and 0 editorial errors. Generated nine release artifacts and reading map; 805 sources, 541 claims, 65 themes. Dated WHO estimates and report inconsistencies retained. No native CLI execution, independent appraisal or clinical authorization.
+
+## 8 December 2026 — hepatitis C service delivery
+
+Parent revision d940466bc2c78c5495fb58d7965e34775f1fd3a2. Registered E806–E809, C543–C549 and T66. 1708 evidence and 48 editorial assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 809 sources, 549 claims and 66 themes. Targeted primary HTML/official summary extraction, not independent appraisal, full supplement review or clinical authorization; native filesystem CLI not executed.
