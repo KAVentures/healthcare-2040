@@ -75,3 +75,7 @@ The read-only checker validates the actual theme references, canonical manuscrip
 ## Core-first independent review routing
 
 [Core manuscript review docket](CORE_REVIEW_DOCKET_2026_12_08.md) pins the ten opening chapters and policy executive synthesis to revision ace4d87f0ba7f86afcfb3a48ce501e21f3ac7e26, enumerates 143 canonical sources and exact citation occurrence lines, and provides a staged independent review worksheet. It is not a comprehensive citation-completeness audit, an independent appraisal or a release candidate approval.
+
+### Prevention, patient choice and context-sensitive evaluation
+
+[Core prevention and choice recheck](PREVENTION_CHOICE_RECHECK_2026_12_08.md) documents the source-level check of C085, C086, C212, C297 and C298, the three-edition changes and a proposed local comparative evaluation. The pinned docket and generated reading map remain historical until regenerated against the actual candidate. A [new colonoscopy review discovery card](../../research/evidence-reviews/2026-colonoscopy-context-discovery.md) identifies a candidate for context-specific appraisal; it has not been added to the canonical evidence inventory or promoted into the books.
