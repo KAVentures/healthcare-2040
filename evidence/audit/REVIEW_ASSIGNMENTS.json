@@ -8064,6 +8064,132 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, endpoint, uncertainty and applicability. Coding-based, not adjudicated fracture, serious injury or mortality; same trial as C558; full methods appraisal pending."
+    },
+    {
+      "claim": "C560",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E816"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Trial stopped early; surrogate primary endpoint; local protocol and qualified monitoring required. No AI."
+    },
+    {
+      "claim": "C561",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E816"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Same cohort as C560; early stopping, multiplicity and specific service capacity. Similar reported laboratory toxic effects do not establish universal safety or unmonitored dosing."
+    },
+    {
+      "claim": "C562",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E817"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Missingness and selected evaluable cohort, time trends and confounding. Does not verify ingestion or isolate AI. At 36 weeks data available for 232."
+    },
+    {
+      "claim": "C563",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E817"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Provider tool included an AI algorithm, but no randomized incremental comparison; patient and provider denominators differ. No established AI efficacy."
+    },
+    {
+      "claim": "C564",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E818"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Not 29/44 or 29/58 efficacy estimate, population-level reach or lifelong cure; conditioning, selection and incomplete follow-up. Full safety appraisal pending."
+    },
+    {
+      "claim": "C565",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E819"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Dated US scope; verify current prescribing information and jurisdiction. No comparative effectiveness, affordability or broad access claim."
+    },
+    {
+      "claim": "C566",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E819"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Not direct trial evidence in every age group; eight evaluable, not 11/11. Myeloablative conditioning and label warnings; no independent primary trial appraisal."
+    },
+    {
+      "claim": "C567",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E820"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. No individual risk estimate or independent trial reanalysis; distinct from later formal US approval withdrawal."
+    },
+    {
+      "claim": "C568",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E821"
+      ],
+      "theme_ids": [
+        "T68"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Not a global legal determination or full trial appraisal; 2024 market withdrawal and 2026 approval withdrawal are distinct events."
     }
   ]
 }

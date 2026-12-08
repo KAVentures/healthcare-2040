@@ -4174,3 +4174,33 @@ Primary PubMed abstract and bibliographic record directly inspected 2026-12-08; 
 Latham NK, Hommel E, Kiesman M, et al. Clinical Decision Support for Fall Prevention in Primary Care: The eSTEPS Cluster Randomized Clinical Trial. JAMA Netw Open. 2026;9(10):e2639240. https://doi.org/10.1001/jamanetworkopen.2026.39240 ; https://pubmed.ncbi.nlm.nih.gov/42886484/
 
 Indexed primary journal abstract, Table 2 and Results, indexed PubMed and institutional reproduction checked 2026-12-08; direct publisher and PubMed retrieval blocked. Published October 2026. Matched-pair cluster trial; 24 initially randomized practices, 22 analyzed. EHR-integrated CDS, not isolated AI. Full trial flow, methods, conflicts and supplements pending.
+
+## E816
+John CC, Opoka RO, Latham TS, et al. Hydroxyurea Dose Escalation for Sickle Cell Anemia in Sub-Saharan Africa. N Engl J Med. 2020;382(26):2524–2533. https://doi.org/10.1056/NEJMoa2000146 ; https://pubmed.ncbi.nlm.nih.gov/32579813/
+
+Direct primary PubMed abstract and bibliographic record checked 2026-12-08; NCT03128515; Uganda, 187 children, stopped early by monitoring board; primary laboratory composite differs from secondary clinical endpoints. Full text and independent appraisal pending.
+
+## E817
+Hankins JS, Brambilla D, Potter MB, et al. A multilevel mHealth intervention boosts adherence to hydroxyurea in individuals with sickle cell disease. Blood Adv. 2023;7(23):7190–7201. https://doi.org/10.1182/bloodadvances.2023010670 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10698253/
+
+Direct primary PMC HTML Methods, Results, Table 2 and abstract inspected 2026-12-08; NCT04080167; nonrandomized closed cohort, 293 enrolled and 235 evaluable. Relative-change and threshold-count presentation needs reconciliation. AI-containing provider component had low adoption; no isolated efficacy.
+
+## E818
+Frangoul H, Locatelli F, Sharma A, et al. Exagamglogene Autotemcel for Severe Sickle Cell Disease. N Engl J Med. 2024;390:1649–1662. https://doi.org/10.1056/NEJMoa2309676 ; https://pubmed.ncbi.nlm.nih.gov/38661449/
+
+Indexed primary journal abstract, Results and cohort flow plus PubMed identity checked 2026-12-08; direct article and PubMed retrieval blocked. Single-group interim report; 58 mobilization starts, 44 infused, 30 endpoint-evaluable, not all eligible. Full safety, conflicts and supplements require independent appraisal.
+
+## E819
+US Food and Drug Administration. FDA Approves First Gene Therapy for Young Children with Sickle Cell Disease. 1 July 2026. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease
+
+Official dated HTML inspected 2026-12-08. US product-specific supplemental approval age 2 and older for defined indications; eight of eight efficacy-evaluable children aged 5 to under 12 among 11 in the SCD study; younger indication extrapolation. Not comparative effectiveness or global authorization.
+
+## E820
+US Food and Drug Administration. FDA is alerting patients and health care professionals about the voluntary withdrawal of Oxbryta from the market due to safety concerns. 26 September 2024. https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due
+
+Official dated FDA HTML inspected 2026-12-08. Market withdrawal and safety signal, not formal NDA withdrawal date. Source is a regulatory communication, not primary trial analysis.
+
+## E821
+US Food and Drug Administration. Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 Milligrams and 500 Milligrams and OXBRYTA (Voxelotor) Tablet, for Suspension, 300 Milligrams. Federal Register. 30 November 2026;91:77164–77165. FR Doc 2026-24166. https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24166.htm
+
+Official Federal Register HTML, including DATES and supplementary explanation, inspected 2026-12-08. Formal US withdrawal effective 30 November 2026; not an international legal conclusion or independent reanalysis of confirmatory trials.

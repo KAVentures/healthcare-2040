@@ -7205,6 +7205,106 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C560",
+      "priority": "first-pass",
+      "proposition": "In the NOHARM MTD randomized trial, 86% of children receiving dose escalation versus 37% receiving fixed-dose hydroxyurea reached the prespecified hemoglobin or fetal hemoglobin threshold at trial closure.",
+      "design": "Randomized double-blind trial",
+      "setting": "187 Ugandan children; 93 escalation and 94 fixed-dose",
+      "comparator": "Clinician-directed dose escalation versus fixed dose",
+      "outcome": "Laboratory composite",
+      "existing_locator": "Primary PubMed abstract, Methods and Results",
+      "existing_limitations": "Trial stopped early; surrogate primary endpoint; local protocol and qualified monitoring required. No AI.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E816",
+          "locator": "https://doi.org/10.1056/NEJMoa2000146",
+          "preferred_source_id": "E816"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C561",
+      "priority": "first-pass",
+      "proposition": "NOHARM MTD reported vaso-occlusive pain crisis incidence rate ratio 0.43 (95% CI 0.34–0.56) and hospitalization IRR 0.21 (0.13–0.34) with escalation versus fixed-dose hydroxyurea.",
+      "design": "Secondary clinical outcomes of randomized trial",
+      "setting": "Same children",
+      "comparator": "Same comparator",
+      "outcome": "Pain crises and hospitalization",
+      "existing_locator": "Primary PubMed abstract, Results",
+      "existing_limitations": "Same cohort as C560; early stopping, multiplicity and specific service capacity. Similar reported laboratory toxic effects do not establish universal safety or unmonitored dosing.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E816",
+          "locator": "https://doi.org/10.1056/NEJMoa2000146",
+          "preferred_source_id": "E816"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C562",
+      "priority": "first-pass",
+      "proposition": "In a seven-site nonrandomized study, among 235 evaluable of 293 enrolled participants, mean refill-derived percentage of days covered changed from 39.7% at baseline to 56.0% at 24 weeks and 51.4% in the subsequent 12 weeks.",
+      "design": "Nonrandomized hybrid effectiveness cohort",
+      "setting": "US participants aged 15–45, English-speaking and mobile-phone owning, with hydroxyurea prescription history",
+      "comparator": "Within-person before/after; no randomized comparator",
+      "outcome": "Medication possession proxy",
+      "existing_locator": "Primary PMC abstract and Results",
+      "existing_limitations": "Missingness and selected evaluable cohort, time trends and confounding. Does not verify ingestion or isolate AI. At 36 weeks data available for 232.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E817",
+          "locator": "https://doi.org/10.1182/bloodadvances.2023010670",
+          "preferred_source_id": "E817"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C563",
+      "priority": "first-pass",
+      "proposition": "In the same study, 199/235 evaluable patients used InCharge Health at least once; 58/89 providers used HU Toolbox at least once and 10/89 used it at least six days over 168 days. Provider use did not affect change in days covered according to the report.",
+      "design": "Descriptive nonrandomized cohort",
+      "setting": "Same trial, patient and provider cohorts",
+      "comparator": "Descriptive implementation measures",
+      "outcome": "Digital uptake",
+      "existing_locator": "Primary PMC Table 2 and abstract",
+      "existing_limitations": "Provider tool included an AI algorithm, but no randomized incremental comparison; patient and provider denominators differ. No established AI efficacy.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E817",
+          "locator": "https://doi.org/10.1182/bloodadvances.2023010670",
+          "preferred_source_id": "E817"
+        }
+      ],
+      "themes": [
+        "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
