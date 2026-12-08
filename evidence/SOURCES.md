@@ -11,8 +11,9 @@ Everett et al. From tool to teammate in a randomized controlled trial of clinici
 Design: randomized clinician diagnostic workflow study, 70 clinicians; task-level not patient-outcome evidence. Relevant to human–AI design.
 
 ## E003
-Rotenstein et al. Changes in clinician time expenditure and visit quantity with adoption of artificial intelligence–powered scribes: a multisite study. JAMA (2026). https://doi.org/10.1001/jama.2026.2253  
-Design: multisite longitudinal cohort; association, not causal guarantee. Relevant to task versus system productivity.
+Rotenstein LS, Holmgren AJ, Thombley R, et al. Changes in Clinician Time Expenditure and Visit Quantity With Adoption of Artificial Intelligence–Powered Scribes: A Multisite Study. JAMA. 2026;335(16):1408–1417. https://doi.org/10.1001/jama.2026.2253 ; https://pubmed.ncbi.nlm.nih.gov/41920565/
+
+Indexed primary publisher and PubMed results rechecked 2026-12-08; direct publisher and PMC HTML blocked. Five centers, 8,581 clinicians, 1,809 adopters; difference-in-differences, distinct time and visit denominators, no significant change in outside-work-hours EHR time. Full methods, selection, subgroup and causal assumptions require independent appraisal.
 
 ## E004
 OECD. Scaling Artificial Intelligence in Health (2026). https://doi.org/10.1787/a436e12d-en  
@@ -411,9 +412,9 @@ Large language model diagnostic assistance for physicians in a lower-middle-inco
 Indexed primary abstract: 58 completers, vignette reasoning; full-text access blocked in this pass.
 
 ## E090
-GPT4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial. https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/
+Goh E, Gallo RJ, Strong E, et al. GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial. Nat Med. 2025;31:1233–1238. https://pmc.ncbi.nlm.nih.gov/articles/PMC12380382/ ; https://doi.org/10.1038/s41591-024-03456-y ; https://pubmed.ncbi.nlm.nih.gov/39910272/
 
-Indexed primary abstract: 92 physicians, simulated management tasks; direct article access blocked. Check full methods.
+Publisher-indexed primary abstract and direct University of Minnesota reproduction checked 2026-12-08; direct PMC/publisher access blocked. NCT06208423, 92 physicians, five simulated management vignettes, primary rubric score and secondary time contrast. Publisher correction https://doi.org/10.1038/s41591-025-03586-x (PMID 39962288) directly identified through PubMed; indexed text concerns author-contribution footnotes, full correction inaccessible. No independent appraisal or patient-outcome evidence.
 
 ## E091
 Conformal selective prediction with cost aware deferral for safe clinical triage under distribution shift (2026). https://doi.org/10.1038/s41598-026-40637-w

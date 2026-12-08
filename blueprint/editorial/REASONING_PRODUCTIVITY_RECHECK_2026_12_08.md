@@ -29,7 +29,7 @@ Consider a fictional clinic that releases 100 clinician-hours over a defined per
 
 Predefine the primary clinical outcome, plausible meaningful effect, acceptable harm threshold and resource opportunity cost. A slower workflow may justify adoption if the additional benefit and capacity implications warrant it. A faster workflow that worsens safety or transfers unmanageable work should not be scaled simply on a time metric. Monitor the distribution of effort, rather than only the mean, and explicitly evaluate complex cases and underserved groups. Any permitted clinical scope requires applicable authorization, local evidence and a responsible receiving service.
 
-The new passages in all three manuscripts are grounded in the existing E003 and E090 records. The additional time and denominator details are targeted source-extraction additions, pending canonical ledger and release-artifact synchronization. No independent appraisal or new causal clinical estimate is asserted.
+The new passages in all three manuscripts are grounded in E003 and E090. The canonical ledger now records secondary time and standalone comparison as C577 and nonadditive total EHR and outside-hours observations as C578. Both have independent-review assignments and generated release packets. No independent appraisal or new causal clinical estimate is asserted.
 
 ## References
 

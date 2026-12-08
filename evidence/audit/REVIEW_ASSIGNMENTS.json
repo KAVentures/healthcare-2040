@@ -8303,6 +8303,34 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Resolve secondary time-analysis prose/table p-value discrepancy; appraise task-level timing and no demonstrated real-world productivity benefit."
+    },
+    {
+      "claim": "C577",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E090"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise secondary time and standalone contrast, full methods, correction and limits on clinical transfer."
+    },
+    {
+      "claim": "C578",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E003"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise causal assumptions, utilization selection, nonadditive time measures and actual resource conversion."
     }
   ]
 }

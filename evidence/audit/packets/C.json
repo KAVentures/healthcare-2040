@@ -38,8 +38,8 @@
       "setting": "US ambulatory academic care",
       "comparator": "Adoption-related difference-in-differences comparison",
       "outcome": "Documentation time, weekly visits",
-      "existing_locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
-      "existing_limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate.",
+      "existing_locator": "Indexed primary JAMA and PubMed results rechecked 2026-12-08",
+      "existing_limitations": "Selection and time-varying confounding possible; different denominators; not a direct capacity-conversion estimate. See C578 for nonadditive total EHR time and outside-hours findings from the same cohort.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -1732,6 +1732,31 @@
       ],
       "themes": [
         "T39"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C578",
+      "priority": "first-pass",
+      "proposition": "In the five-center scribe cohort underlying C003 and C005 (8,581 clinicians, including 1,809 adopters), adoption was associated with 13.4 fewer total EHR minutes per eight scheduled patient hours (95% CI 9.1–17.7); EHR time outside working hours did not change significantly.",
+      "design": "observational multisite longitudinal cohort",
+      "setting": "Ambulatory academic care, United States",
+      "comparator": "Adoption-related difference-in-differences comparison",
+      "outcome": "Normalized total EHR time and outside-work-hours EHR time",
+      "existing_locator": "Indexed primary JAMA and PubMed results, checked 2026-12-08",
+      "existing_limitations": "Total EHR and documentation time overlap, not additive. Weekly visits use a distinct denominator. No causal inference, proof of no outside-hours effect, realized cash saving or system-level capacity conversion. Full methods and correspondence not directly retrieved.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E003",
+          "locator": "https://doi.org/10.1001/jama.2026.2253",
+          "preferred_source_id": "E003"
+        }
+      ],
+      "themes": [
+        "T04"
       ],
       "recommendations": [],
       "review_status": "pending"
