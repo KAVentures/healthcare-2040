@@ -131,11 +131,12 @@
         "E026"
       ],
       "theme_ids": [
-        "T02"
+        "T02",
+        "T69"
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Indexed primary and reproduced abstract confirm effect and margin; independent review of protocol, exclusions and final methods remains pending."
     },
     {
       "claim": "C008",
@@ -8190,6 +8191,90 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, endpoint, uncertainty and applicability. Not a global legal determination or full trial appraisal; 2024 market withdrawal and 2026 approval withdrawal are distinct events."
+    },
+    {
+      "claim": "C569",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E026"
+      ],
+      "theme_ids": [
+        "T69"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Not separate replication; in-situ sensitivity did not show the same effect; no mortality or specificity equivalence conclusion."
+    },
+    {
+      "claim": "C570",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E822"
+      ],
+      "theme_ids": [
+        "T69"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Consent uptake 1,315/4,103; not whole screened population or all high-risk people. No randomized selection rule comparison."
+    },
+    {
+      "claim": "C571",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E822"
+      ],
+      "theme_ids": [
+        "T69"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Baseline cancers excluded after assignment; detection by MRI changes the analysis population. Few events; composite not mortality, overdiagnosis or lifetime net benefit. Direct full-text access blocked; AI rule not randomized."
+    },
+    {
+      "claim": "C572",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E823"
+      ],
+      "theme_ids": [
+        "T69"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Not independent cohort, not all randomized, not a head-to-head comparison of selection rules, no overdiagnosis or mortality estimate."
+    },
+    {
+      "claim": "C573",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E824"
+      ],
+      "theme_ids": [
+        "T69"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Conventional density-based selection; 59% accepted MRI invitation. Not randomized comparison with AI-selected Swedish trial or equivalent endpoint."
+    },
+    {
+      "claim": "C574",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E824"
+      ],
+      "theme_ids": [
+        "T69"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Same cohort as C573; selected recipients not randomized comparator; do not infer relative efficiency of AI from cross-trial yield."
     }
   ]
 }

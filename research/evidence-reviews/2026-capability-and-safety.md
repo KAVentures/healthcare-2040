@@ -135,3 +135,7 @@ Source identities are reproduced from the canonical evidence register. Existing 
 ## Version-specific extraction and trial-family follow-up — 3 December 2026
 
 The [new evidence pilot](../evidence-pilots/versioned-capability/README.md) expands the original E001, E002 and E026 evidence families without pooling their different endpoints. It records E001 refusal denominators and conditional ratings, indexed critique and reply, and the MASAI earlier companion reports E467–E468. The latter are reports from the same trial, not independent replications. See the [extraction](../evidence-pilots/versioned-capability/MASAI.md) for access and correction-status limitations. No clinical safety equivalence or independent review is established.
+
+## 8 December 2026 — MASAI primary endpoint recheck
+
+The direct Lund University reproduction of the primary abstract and indexed primary journal confirm the previously extracted interval-cancer ratio and 20% margin. See [updated evidence review](../../research/evidence-reviews/2026-breast-screening-risk-selected-mri.md) and [canonical E026](../../evidence/SOURCES.md#e026). Direct full publisher retrieval remains blocked and no independent appraisal or superiority claim is made. Earlier access limitations are historical.

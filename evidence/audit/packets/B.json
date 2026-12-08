@@ -35,13 +35,13 @@
     {
       "claim": "C007",
       "priority": "first-pass",
-      "proposition": "The Swedish MASAI trial reported noninferior interval cancer rates for AI-supported mammography versus standard double reading, with ratio 0.88 (95% CI 0.65–1.18) and prespecified 20% margin.",
+      "proposition": "MASAI randomized 105,934 women, excluded 19 from analysis, and reported interval cancer rates 1.55 versus 1.76 per 1,000 participants for AI-supported versus standard double reading, proportion ratio 0.88 (95% CI 0.65–1.18), meeting the prespecified 20% noninferiority margin.",
       "design": "randomized noninferiority trial",
       "setting": "Swedish population-based mammography screening",
       "comparator": "Standard double reading without AI",
       "outcome": "Interval cancer rate",
-      "existing_locator": "Abstract / results as specified in research/evidence-reviews/2026-capability-and-safety.md",
-      "existing_limitations": "Specific workflow and population; no claim of autonomous LLM safety or mortality benefit. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority.",
+      "existing_locator": "Indexed primary abstract and direct Lund University reproduced abstract, Methods and Findings, 2026-12-08",
+      "existing_limitations": "Specific radiologist-in-the-loop screening workflow; noninferiority, not demonstrated superiority, equivalence, mortality benefit or autonomous interpretation. Full publisher and PubMed HTML blocked; independently appraise protocol, exclusions and complete analyses. Same family as E467/E468.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -52,7 +52,8 @@
         }
       ],
       "themes": [
-        "T02"
+        "T02",
+        "T69"
       ],
       "recommendations": [],
       "review_status": "pending"
@@ -7302,6 +7303,156 @@
       ],
       "themes": [
         "T68"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C569",
+      "priority": "first-pass",
+      "proposition": "MASAI reported sensitivity 80.5% (95% CI 76.4–84.2) versus 73.8% (68.9–78.3), p=.031; specificity was 98.5% in both groups (95% CI 98.4–98.6), p=.88.",
+      "design": "Secondary outcomes of randomized noninferiority trial",
+      "setting": "Same MASAI trial as C007",
+      "comparator": "AI-supported human reading versus standard double reading",
+      "outcome": "Sensitivity and specificity",
+      "existing_locator": "Lund University reproduced primary abstract, Findings",
+      "existing_limitations": "Not separate replication; in-situ sensitivity did not show the same effect; no mortality or specificity equivalence conclusion.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E026",
+          "locator": "https://doi.org/10.1016/S0140-6736(25)02464-X",
+          "preferred_source_id": "E026"
+        }
+      ],
+      "themes": [
+        "T69"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C570",
+      "priority": "first-pass",
+      "proposition": "ScreenTrustMRI screened 59,810 women, classified 4,555 as high risk, invited 4,103 after excluding screening recalls, randomized 1,315 consenting participants (663 MRI and 652 no MRI), and 559/663 underwent MRI.",
+      "design": "Randomized trial recruitment and implementation measures",
+      "setting": "Karolinska University Hospital, AI-selected population screening participants",
+      "comparator": "Supplemental MRI offer versus no MRI in consenting AI-selected subgroup",
+      "outcome": "Selection, recruitment and uptake",
+      "existing_locator": "Indexed primary abstract Methods and Findings, reproduced abstract",
+      "existing_limitations": "Consent uptake 1,315/4,103; not whole screened population or all high-risk people. No randomized selection rule comparison.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E822",
+          "locator": "https://doi.org/10.1016/S0140-6736(26)01728-9",
+          "preferred_source_id": "E822"
+        }
+      ],
+      "themes": [
+        "T69"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C571",
+      "priority": "first-pass",
+      "proposition": "ScreenTrustMRI reported early detection failure over 27 months of 4.8 versus 26.1 per 1,000 women, absolute risk difference −21.3 per 1,000 (95% CI −34.9 to −7.7; p=.0021), in the reported modified intention-to-treat analysis.",
+      "design": "Randomized trial with modified intention-to-treat analysis",
+      "setting": "Consenting AI-high-risk women after screening",
+      "comparator": "Supplemental MRI versus no MRI",
+      "outcome": "Composite interval cancer, subsequent large invasive cancer or node-positive disease",
+      "existing_locator": "Indexed primary abstract and reproduced Methods and Findings",
+      "existing_limitations": "Baseline cancers excluded after assignment; detection by MRI changes the analysis population. Few events; composite not mortality, overdiagnosis or lifetime net benefit. Direct full-text access blocked; AI rule not randomized.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E822",
+          "locator": "https://doi.org/10.1016/S0140-6736(26)01728-9",
+          "preferred_source_id": "E822"
+        }
+      ],
+      "themes": [
+        "T69"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C572",
+      "priority": "first-pass",
+      "proposition": "The 2024 ScreenTrustMRI report found 36 cancers in 559 participants receiving supplemental MRI, detection rate 64.4 per 1,000 examinations (95% CI 46.8–88.1).",
+      "design": "Within-arm secondary report of randomized study",
+      "setting": "MRI recipients in same ScreenTrustMRI cohort as E822",
+      "comparator": "Descriptive conditional yield",
+      "outcome": "Baseline MRI cancer detection",
+      "existing_locator": "Indexed primary PMC Table 3 and Results",
+      "existing_limitations": "Not independent cohort, not all randomized, not a head-to-head comparison of selection rules, no overdiagnosis or mortality estimate.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E823",
+          "locator": "https://doi.org/10.1038/s41591-024-03093-5",
+          "preferred_source_id": "E823"
+        }
+      ],
+      "themes": [
+        "T69"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C573",
+      "priority": "first-pass",
+      "proposition": "The DENSE trial randomized 40,373 women with extremely dense breasts and negative mammography (8,061 MRI invitation, 32,312 control), reporting 2-year interval cancer rates 2.5 versus 5.0 per 1,000 screenings; difference 2.5 (95% CI 1.0–3.7).",
+      "design": "Randomized trial",
+      "setting": "Netherlands, ages 50–75, extremely dense breast tissue",
+      "comparator": "MRI invitation versus mammography alone",
+      "outcome": "Interval cancers",
+      "existing_locator": "Direct primary PubMed abstract, Methods and Results",
+      "existing_limitations": "Conventional density-based selection; 59% accepted MRI invitation. Not randomized comparison with AI-selected Swedish trial or equivalent endpoint.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E824",
+          "locator": "https://doi.org/10.1056/NEJMoa1903986",
+          "preferred_source_id": "E824"
+        }
+      ],
+      "themes": [
+        "T69"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C574",
+      "priority": "first-pass",
+      "proposition": "Among DENSE MRI recipients, the cancer detection rate was 16.5 per 1,000 examinations (95% CI 13.3–20.5), false-positive rate 79.8 per 1,000, and biopsy PPV 26.3% (21.7–31.6).",
+      "design": "Secondary conditional trial measures",
+      "setting": "Selected MRI recipients in DENSE",
+      "comparator": "Descriptive within-arm outcome",
+      "outcome": "Detection, false positives and biopsy PPV",
+      "existing_locator": "Direct primary PubMed abstract, Results",
+      "existing_limitations": "Same cohort as C573; selected recipients not randomized comparator; do not infer relative efficiency of AI from cross-trial yield.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E824",
+          "locator": "https://doi.org/10.1056/NEJMoa1903986",
+          "preferred_source_id": "E824"
+        }
+      ],
+      "themes": [
+        "T69"
       ],
       "recommendations": [],
       "review_status": "pending"
