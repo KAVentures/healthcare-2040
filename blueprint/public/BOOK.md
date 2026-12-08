@@ -219,7 +219,7 @@ A better future should help families understand what is happening, enable childr
 
 ### Information in a form you can understand
 
-Studies of computer-translated discharge instructions show that quality varies across languages and tools. Even when most sentences are translated correctly, a complete set of instructions can still contain mistakes. [^hc-e527][^hc-e528][^hc-e529]
+Studies of computer-translated discharge instructions show that quality varies across languages and tools. Even when most sentences are translated correctly, a complete set of instructions can still contain mistakes. In one study of a particular GPT-4 translation system, 97 out of 100 Spanish sentences were accurate, but 16 out of 100 complete Spanish instruction sets contained at least one error (percentages from the study). Other languages performed differently. This is not a measure of how many patients were harmed. A better service should check important instructions as a whole and make qualified language help available when needed. [^hc-e527][^hc-e528][^hc-e529]
 
 Healthcare should make information accessible, give people the opportunity to ask questions and provide qualified communication support when needed. A message being sent is not the same as a person understanding it. Services should check whether information actually reaches people in a form they can use, and should correct important errors. Patients should not have to judge the technical quality of a translation system themselves.
 
@@ -251,7 +251,7 @@ A device may detect a change before a person notices it. That is valuable only i
 
 A future healthcare service could let you see your results promptly and help you understand what they mean. Some people want access before they speak to their care team; others want support when reading difficult information. In a survey of people who had already used online test results at four US medical centers, most respondents wanted immediate access, even before a healthcare professional reviewed the result. Fewer than one in five people who received the survey responded, so it does not tell us what everyone wants. Another survey found that some people were worried while waiting for results, while most reported less anxiety after viewing them. [^hc-e635][^hc-e637]
 
-Better explanations are worth pursuing, but they are not a substitute for care. One study found that adding clearer information to selected test results made little overall difference to how often people sent messages to their healthcare team. It did not show whether people understood their results better. [^hc-e636]
+Better explanations are worth pursuing, but they are not a substitute for care. One study found that adding clearer information to selected test results made little overall difference to how often people sent messages to their healthcare team. It did not show whether people understood their results better. A message may be an important request for help, and not sending a message does not mean someone has understood the result. The goal should be appropriate support, not fewer questions. [^hc-e636]
 
 Imagine that you receive a result in an app. The original report is visible, the explanation is clearly labeled, and you can see which team is responsible and how to ask questions. If you need another test or appointment, the team still has to make sure that the appropriate next step happens. You should not lose access to care if you cannot use the app, need an interpreter or prefer another way to communicate.
 
@@ -1095,7 +1095,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e527]: Kong M et al. Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis. BMJ Qual Saf. 2026;35:150–158. https://doi.org/10.1136/bmjqs-2024-018384 [Source record E527](../../evidence/SOURCES.md#e527).
 
-[^hc-e528]: Martos M et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8:e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312 [Source record E528](../../evidence/SOURCES.md#e528).
+[^hc-e528]: Martos M, Fields B, Finlayson SG, et al. Accuracy of Artificial Intelligence vs Professionally Translated Discharge Instructions. JAMA Netw Open. 2025;8(9):e2532312. https://doi.org/10.1001/jamanetworkopen.2025.32312 ; https://pubmed.ncbi.nlm.nih.gov/40960827/ [Source record E528](../../evidence/SOURCES.md#e528).
 
 [^hc-e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 [Source record E529](../../evidence/SOURCES.md#e529).
 

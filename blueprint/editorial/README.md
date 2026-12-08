@@ -79,3 +79,5 @@ The read-only checker validates the actual theme references, canonical manuscrip
 ### Prevention, patient choice and context-sensitive evaluation
 
 [Core prevention and choice recheck](PREVENTION_CHOICE_RECHECK_2026_12_08.md) documents the source-level check of C085, C086, C212, C297 and C298, the three-edition changes and a proposed local comparative evaluation. The pinned docket and generated reading map remain historical until regenerated against the actual candidate. A [new colonoscopy review discovery card](../../research/evidence-reviews/2026-colonoscopy-context-discovery.md) identifies a candidate for context-specific appraisal; it has not been added to the canonical evidence inventory or promoted into the books.
+
+[Core communication and results recheck](COMMUNICATION_RESULTS_RECHECK_2026_12_08.md) verifies selected translation and portal-access anchors and proposes a stage-specific commissioning specification. It distinguishes translation errors from clinical injuries and message counts from completed clinical obligations.
