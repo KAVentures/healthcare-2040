@@ -85,3 +85,5 @@ The read-only checker validates the actual theme references, canonical manuscrip
 ## Current pinned core review snapshot
 
 [Current core review docket after PR #254](CORE_REVIEW_DOCKET_CURRENT_2026_12_08.md) supersedes the earlier docket for passage routing, while retaining the historical record. The three core editions contain approximately 30,659 whitespace-delimited words and 144 distinct canonical source IDs (39 shared across all three). All 69 themes and 576 claims remain mapped; the full manuscripts have 1,008 footnote definitions and passed a direct lexical consistency check. The [reading map](READING_AND_REVIEW_MAP.md) was refreshed against the same pinned revision. These checks do not establish scientific accuracy, independent review, or publication readiness.
+
+[Core reasoning and productivity recheck](REASONING_PRODUCTIVITY_RECHECK_2026_12_08.md) documents the distinct 92-physician management trial and five-center scribe cohort, including time trade-offs, nonadditive measures, correction metadata, and a proposed service-evaluation design. The pinned core docket and reading map require refresh after these manuscript changes.
