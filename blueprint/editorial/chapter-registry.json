@@ -1454,9 +1454,11 @@
         "C546",
         "C547",
         "C548",
-        "C549"
+        "C549",
+        "C550",
+        "C551"
       ],
-      "qualification": "Separate dated WHO policy, observed and imputed cure, all-randomized viral clearance and treatment-selected outcomes, spontaneous clearance, missingness and null equipment-sharing result. Conventional facilitated care is an active comparator; no isolated AI effect.",
+      "qualification": "Separate dated WHO policy, observed and imputed cure, all-randomized viral clearance and treatment-selected outcomes, spontaneous clearance, missingness and null equipment-sharing result. Conventional facilitated care is an active comparator; no isolated AI effect. Colocated care and point-of-care testing are distinct conventional alternatives; no incremental AI or telemedicine effect against equally accessible care.",
       "review_status": "pending"
     }
   ]

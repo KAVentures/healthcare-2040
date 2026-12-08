@@ -140,7 +140,7 @@ At pinned input revision [6611c8b13911](https://github.com/KAVentures/healthcare
 
 ## 8 December 2026: tuberculosis integration checkpoint
 
-Executed the exact existing pure release model with proposed post-integration canonical records from pinned main revision 138da63b7795279c78b737f1c76e236ebd87342a. 1684 structural assertions passed; 0 errors and 0 warnings. All nine generated files were produced from the model. Five documents were checked for one definition and at least one use of each new source. Canonical inventory: 526 claims, 63 themes and 0 source records. Native filesystem CLI, complete prose audit and independent scientific appraisal not performed.
+Executed the exact existing pure release model with proposed post-integration canonical records from pinned main revision 138da63b7795279c78b737f1c76e236ebd87342a. 1684 structural assertions passed; 0 errors and 0 warnings. All nine generated files were produced from the model. Five documents were checked for one definition and at least one use of each new source. Canonical inventory: 526 claims, 63 themes and 797 source records. Native filesystem CLI, complete prose audit and independent scientific appraisal not performed.
 
 ## 8 December 2026: HIV continuity and evidence checkpoint
 
@@ -157,3 +157,7 @@ Parent revision 6b0abb03f8dbda063de37c38ed91a3424cbcc716. Registered E802–E805
 ## 8 December 2026 — hepatitis C service delivery
 
 Parent revision d940466bc2c78c5495fb58d7965e34775f1fd3a2. Registered E806–E809, C543–C549 and T66. 1708 evidence and 48 editorial assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 809 sources, 549 claims and 66 themes. Targeted primary HTML/official summary extraction, not independent appraisal, full supplement review or clinical authorization; native filesystem CLI not executed.
+
+## 8 December 2026 — active comparator and audit correction
+
+Parent revision 87ee1fa0ee757e594a59be5f3a02d95d4637e544. E810–E811 and C550–C551 extend T66 with conventional colocated care and observational testing logistics. 1712 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. 811 source records, 551 claims and 66 themes. Independent appraisal and native CLI execution remain pending. A historical tuberculosis checkpoint incorrectly printed zero source records; the pinned post-integration revision bad4b4491cdf6fd7bf2631687a0b8c2b0bcdabc0 contains 797 unique E headings and a generated snapshot with source_records=797. Corrected the prose only; no independent study count is implied.

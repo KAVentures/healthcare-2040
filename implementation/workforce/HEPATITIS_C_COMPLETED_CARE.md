@@ -58,6 +58,19 @@ Days 1–30: co-design with people using the service, peer workers, laboratory, 
 | Prevention budget displaced | Reassess investment; protect essential care |
 | Updated model changes behavior | Versioned evaluation, rollback and audit |
 
+## Additional commissioning gate: optimize the non-AI comparator
+
+Conventional colocated care can outperform facilitated referral; point-of-care RNA logistics may improve treatment uptake, though the latter synthesis is observational and not a cure-effect estimate.[^hc-e810][^hc-e811] Do not purchase an AI layer until the local service can demonstrate that patients have access to validated testing, treatment and follow-up. Compare colocated, facilitated remote and hybrid modes under equivalent staffing and medicine access when feasible; test the incremental AI layer separately.
+
+| Decision | Minimum proposed evidence |
+|---|---|
+| Choose specimen pathway | Actual turnaround distribution, invalid specimens, repeat completion, costs, privacy, laboratory capacity |
+| Select care mode | Completed clinical assessment and outcome follow-up by mode; patient preference, travel burden and staffing |
+| Add AI coordination | Randomized or credible controlled incremental comparison against the same accessible service without AI; record rework and confidentiality incidents |
+| Expand | Sustained independently verified patient outcomes, protected alternative access and no unacceptable displacement of services |
+
+Proposed stress drill: if rapid tests shorten turnaround but medication capacity remains unchanged, measure backlog and do not claim a cure gain. If the AI arm changes notification or ascertainment, independently adjudicate outcomes. A patient who declines digital care retains equivalent access to a human service.
+
 ## References
 
 [^hc-e806]: World Health Organization. Updated recommendations on simplified service delivery and diagnostics for hepatitis C infection. Policy brief, 24 June 2022. ISBN 978-92-4-005269-7. https://www.who.int/publications/i/item/9789240052697 [Canonical E806](../../evidence/SOURCES.md#e806). Official HTML summary inspected 2026-12-08; PDF not inspected. Dated policy, not causal evidence.
@@ -67,3 +80,7 @@ Days 1–30: co-design with people using the service, peer workers, laboratory, 
 [^hc-e808]: Seaman A, Cook R, Leichtling G, et al. Peer-Assisted Telemedicine for Hepatitis C in People Who Use Drugs: A Randomized Controlled Trial. Clin Infect Dis. 2025. https://doi.org/10.1093/cid/ciae520 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11912958/ [Canonical E808](../../evidence/SOURCES.md#e808). Primary HTML abstract, Table 2, outcomes, discussion and conflicts inspected 2026-12-08. NCT04798521; 203 randomized; pretreatment labs before randomization. Numerators preferred over inconsistent displayed initiation percentages. Clearance includes spontaneous clearance. Independent appraisal pending.
 
 [^hc-e809]: Friedmann PD, et al. Mobile Telemedicine for Treating Chronic Hepatitis C Among Rural People Who Inject Drugs: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(1):e2555125. https://doi.org/10.1001/jamanetworkopen.2025.55125 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12836132/ [Canonical E809](../../evidence/SOURCES.md#e809). Primary HTML abstract, Methods, Results and Discussion inspected 2026-12-08; NCT05466331. Open-label, 150 randomized; missing outcomes treated as negative in conservative ITT; active comparator. Three primary outcomes; multiplicity and supplements await independent appraisal.
+
+[^hc-e810]: Eckhardt B, Mateu-Gelabert P, Aponte-Melendez Y, et al. Accessible Hepatitis C Care for People Who Inject Drugs: A Randomized Clinical Trial. JAMA Intern Med. 2022;182(5):494–502. https://doi.org/10.1001/jamainternmed.2022.0170 ; https://pubmed.ncbi.nlm.nih.gov/35285851/ [Canonical E810](../../evidence/SOURCES.md#e810). Indexed primary journal and PMC text and PubMed abstract checked 2026-12-08; direct retrieval challenged. 167 randomized, two exclusions in accessible-care arm; reported ITT 82 versus 83. Conventional colocated care, not AI; full independent appraisal pending.
+
+[^hc-e811]: Trickey A, Fajardo E, Alemu D, Artenie AA, Easterbrook P. Impact of hepatitis C virus point-of-care RNA viral load testing compared with laboratory-based testing on uptake of RNA testing and treatment, and turnaround times: a systematic review and meta-analysis. Lancet Gastroenterol Hepatol. 2023;8(3):253–270. https://doi.org/10.1016/S2468-1253(22)00346-6 ; https://pubmed.ncbi.nlm.nih.gov/36706775/ [Canonical E811](../../evidence/SOURCES.md#e811). Indexed primary PMC and PubMed text and University of Bristol abstract checked 2026-12-08; direct full text not inspected. 45 observational studies, 64 arms; direct comparisons are smaller subsets. Review-reported low certainty. WHO annex is related evidence, not an independent review.

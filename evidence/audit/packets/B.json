@@ -6955,6 +6955,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C550",
+      "priority": "first-pass",
+      "proposition": "A 2022 randomized trial of low-threshold colocated HCV care versus facilitated off-site referral reported SVR12 within one year in 55/82 versus 19/83 analyzed participants (67.1% versus 22.9%; P<.001).",
+      "design": "Randomized trial",
+      "setting": "New York syringe service program, people who inject drugs",
+      "comparator": "Colocated human-led care versus facilitated referral",
+      "outcome": "Sustained virologic response",
+      "existing_locator": "Indexed primary abstract and journal results",
+      "existing_limitations": "167 randomized; two postallocation exclusions from accessible care. Site-specific conventional intervention, no AI or telemedicine attribution.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E810",
+          "locator": "https://doi.org/10.1001/jamainternmed.2022.0170",
+          "preferred_source_id": "E810"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C551",
+      "priority": "first-pass",
+      "proposition": "A 2023 review included 45 observational studies with 64 arms; four direct comparisons yielded RNA testing uptake RR 1.11 (95% CI 0.89–1.38), and ten yielded treatment uptake RR 1.32 (95% CI 1.06–1.64) for point-of-care versus laboratory-based testing.",
+      "design": "Systematic review of observational studies",
+      "setting": "Mixed populations and service settings",
+      "comparator": "Point-of-care RNA testing versus laboratory testing",
+      "outcome": "RNA testing and treatment uptake",
+      "existing_locator": "Indexed primary abstract and institutional publication",
+      "existing_limitations": "Review authors rated evidence low certainty; separate comparison subsets. No established cure effect, universal transferability or AI attribution.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E811",
+          "locator": "https://doi.org/10.1016/S2468-1253(22)00346-6",
+          "preferred_source_id": "E811"
+        }
+      ],
+      "themes": [
+        "T66"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

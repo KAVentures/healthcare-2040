@@ -8837,6 +8837,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Self-report, open label, missingness and multiple outcomes; not evidence of equivalence or reduced transmission. Same trial as C548."
+    },
+    {
+      "id": "C550",
+      "type": "observation",
+      "text": "A 2022 randomized trial of low-threshold colocated HCV care versus facilitated off-site referral reported SVR12 within one year in 55/82 versus 19/83 analyzed participants (67.1% versus 22.9%; P<.001).",
+      "sources": [
+        "E810"
+      ],
+      "locator": "Indexed primary abstract and journal results",
+      "setting": "New York syringe service program, people who inject drugs",
+      "comparator": "Colocated human-led care versus facilitated referral",
+      "outcome": "Sustained virologic response",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "167 randomized; two postallocation exclusions from accessible care. Site-specific conventional intervention, no AI or telemedicine attribution."
+    },
+    {
+      "id": "C551",
+      "type": "observation",
+      "text": "A 2023 review included 45 observational studies with 64 arms; four direct comparisons yielded RNA testing uptake RR 1.11 (95% CI 0.89–1.38), and ten yielded treatment uptake RR 1.32 (95% CI 1.06–1.64) for point-of-care versus laboratory-based testing.",
+      "sources": [
+        "E811"
+      ],
+      "locator": "Indexed primary abstract and institutional publication",
+      "setting": "Mixed populations and service settings",
+      "comparator": "Point-of-care RNA testing versus laboratory testing",
+      "outcome": "RNA testing and treatment uptake",
+      "design": "Systematic review of observational studies",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review authors rated evidence low certainty; separate comparison subsets. No established cure effect, universal transferability or AI attribution."
     }
   ]
 }
