@@ -7952,6 +7952,118 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check population, denominator, endpoint, uncertainty and applicability. Review authors rated evidence low certainty; separate comparison subsets. No established cure effect, universal transferability or AI attribution."
+    },
+    {
+      "claim": "C552",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E812"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Different outcome-specific study sets; not independent certainty appraisal here; no AI effect."
+    },
+    {
+      "claim": "C553",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E812"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Same review as C552; uncertainty differs by endpoint; adverse events incompletely monitored."
+    },
+    {
+      "claim": "C554",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E813"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. No demonstrated primary benefit or equivalence; lower-than-anticipated event rate, incomplete implementation and contextual constraints."
+    },
+    {
+      "claim": "C555",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E813"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Same participants as C554. Distinct estimands and ascertainment; no generalized injury benefit."
+    },
+    {
+      "claim": "C556",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E814"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Self-reported events, unequal withdrawal, endpoint distinction; no demonstrated fall-rate benefit, no isolated AI effect."
+    },
+    {
+      "claim": "C557",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E814"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Self-reported adherence; denominator details require full-text review; same study as C556."
+    },
+    {
+      "claim": "C558",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E815"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. 24 practices initially randomized, 22 analyzed; coding-dependent outcome, not all events or adjudicated serious injury; no isolated AI effect."
+    },
+    {
+      "claim": "C559",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E815"
+      ],
+      "theme_ids": [
+        "T67"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check population, denominator, endpoint, uncertainty and applicability. Coding-based, not adjudicated fracture, serious injury or mortality; same trial as C558; full methods appraisal pending."
     }
   ]
 }

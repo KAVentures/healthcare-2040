@@ -161,3 +161,7 @@ Parent revision d940466bc2c78c5495fb58d7965e34775f1fd3a2. Registered E806–E809
 ## 8 December 2026 — active comparator and audit correction
 
 Parent revision 87ee1fa0ee757e594a59be5f3a02d95d4637e544. E810–E811 and C550–C551 extend T66 with conventional colocated care and observational testing logistics. 1712 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. 811 source records, 551 claims and 66 themes. Independent appraisal and native CLI execution remain pending. A historical tuberculosis checkpoint incorrectly printed zero source records; the pinned post-integration revision bad4b4491cdf6fd7bf2631687a0b8c2b0bcdabc0 contains 797 unique E headings and a generated snapshot with source_records=797. Corrected the prose only; no independent study count is implied.
+
+## 8 December 2026 — community fall prevention and functional independence
+
+Parent revision 0cd50eca5fd43f3125f5b04d2e27df3e5978499a. Registered E812–E815, C552–C559 and T67. 1720 evidence and 48 editorial structural assertions passed using exact pure models; 0 errors and 0 warnings. Regenerated release artifacts and reading map; 815 sources, 559 claims and 67 themes. Safe Step and eSTEPS full-text access blocked; primary abstract/indexed results inspected. No independent appraisal, full supplement review, native filesystem CLI execution or clinical authorization.

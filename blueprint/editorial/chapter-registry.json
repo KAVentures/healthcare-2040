@@ -1460,6 +1460,27 @@
       ],
       "qualification": "Separate dated WHO policy, observed and imputed cure, all-randomized viral clearance and treatment-selected outcomes, spontaneous clearance, missingness and null equipment-sharing result. Conventional facilitated care is an active comparator; no isolated AI effect. Colocated care and point-of-care testing are distinct conventional alternatives; no incremental AI or telemedicine effect against equally accessible care.",
       "review_status": "pending"
+    },
+    {
+      "id": "T67",
+      "title": "Fall prevention, functional independence and completed rehabilitation",
+      "chapters": {
+        "policymakers": "Commission fall prevention for mobility and injury outcomes",
+        "healthcare-professionals": "Fall prevention: connect risk identification to completed support",
+        "public": "Support safe movement and independence as people age"
+      },
+      "claims": [
+        "C552",
+        "C553",
+        "C554",
+        "C555",
+        "C556",
+        "C557",
+        "C558",
+        "C559"
+      ],
+      "qualification": "Separate fall rate, fallers, first adjudicated serious injury, coded injury, self-reported outcomes, withdrawal and adherence. Conventional exercise and implementation comparisons; no isolated AI effect or extrapolation across inpatient and community settings.",
+      "review_status": "pending"
     }
   ]
 }

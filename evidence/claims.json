@@ -8869,6 +8869,134 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Review authors rated evidence low certainty; separate comparison subsets. No established cure effect, universal transferability or AI attribution."
+    },
+    {
+      "id": "C552",
+      "type": "observation",
+      "text": "The 2019 Cochrane review reported exercise versus control fall rate ratio 0.77 (95% CI 0.71–0.83; 59 studies, 12,981 participants) and risk ratio for at least one fall 0.85 (0.81–0.89; 63 studies, 13,518 participants), rated high certainty by review authors.",
+      "sources": [
+        "E812"
+      ],
+      "locator": "Primary review abstract, Main results",
+      "setting": "Community-dwelling older adults",
+      "comparator": "Exercise versus control not expected to prevent falls",
+      "outcome": "Fall rate and people experiencing falls",
+      "design": "Systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different outcome-specific study sets; not independent certainty appraisal here; no AI effect."
+    },
+    {
+      "id": "C553",
+      "type": "observation",
+      "text": "The same review reported risk ratio 0.73 (95% CI 0.56–0.95; 10 studies, 4,047 participants) for people with fall-related fractures, rated low certainty, and 0.78 (0.51–1.18; 2 studies, 1,705 participants) for falls requiring hospital admission, rated very low certainty by review authors.",
+      "sources": [
+        "E812"
+      ],
+      "locator": "Primary review abstract, Main results",
+      "setting": "Community-dwelling older adults",
+      "comparator": "Exercise versus control",
+      "outcome": "Fractures and admission",
+      "design": "Systematic review of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same review as C552; uncertainty differs by endpoint; adverse events incompletely monitored."
+    },
+    {
+      "id": "C554",
+      "type": "observation",
+      "text": "STRIDE, a cluster trial at 86 practices with 5,451 participants, reported first adjudicated serious fall injury rates of 4.9 versus 5.3 per 100 person-years with nurse-led multifactorial prevention versus enhanced usual care (HR 0.92, 95% CI 0.80–1.06).",
+      "sources": [
+        "E813"
+      ],
+      "locator": "Primary PMC abstract and Results",
+      "setting": "US older community-dwelling adults at increased risk",
+      "comparator": "Nurse-administered multifactorial intervention versus enhanced usual care",
+      "outcome": "First adjudicated serious fall injury",
+      "design": "Pragmatic cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "No demonstrated primary benefit or equivalence; lower-than-anticipated event rate, incomplete implementation and contextual constraints."
+    },
+    {
+      "id": "C555",
+      "type": "observation",
+      "text": "STRIDE reported a first participant-reported fall injury HR 0.90 (95% CI 0.83–0.99), while rates of all adjudicated serious and all participant-reported fall injuries did not differ significantly.",
+      "sources": [
+        "E813"
+      ],
+      "locator": "Primary PMC Results",
+      "setting": "Same STRIDE trial",
+      "comparator": "Same comparator",
+      "outcome": "First participant-reported injury and recurrent injury outcomes",
+      "design": "Secondary outcomes of cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Same participants as C554. Distinct estimands and ascertainment; no generalized injury benefit."
+    },
+    {
+      "id": "C556",
+      "type": "observation",
+      "text": "In the Swedish Safe Step trial of 1,628 participants, 12-month fall rates were 2.21 versus 2.41 per person-year for unsupervised app exercise plus educational videos versus videos alone (IRR 0.92, 95% CI 0.76–1.11); risk of at least one fall was 53% versus 59.6% (RR 0.89, 0.80–0.99).",
+      "sources": [
+        "E814"
+      ],
+      "locator": "Primary PubMed abstract, Results",
+      "setting": "Community-dwelling people aged at least 70 with previous fall or balance decline",
+      "comparator": "Safe Step exercise app plus videos versus videos",
+      "outcome": "Fall rate and at least one fall",
+      "design": "Randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-reported events, unequal withdrawal, endpoint distinction; no demonstrated fall-rate benefit, no isolated AI effect."
+    },
+    {
+      "id": "C557",
+      "type": "observation",
+      "text": "In Safe Step, 161 (20%) intervention and 63 (8%) control participants formally withdrew; only 9.1% of intervention participants met the reported 90-minute weekly exercise goal at 12 months.",
+      "sources": [
+        "E814"
+      ],
+      "locator": "Primary PubMed abstract, Results",
+      "setting": "Same randomized trial",
+      "comparator": "Differential withdrawal and intervention adherence",
+      "outcome": "Retention and exercise target attainment",
+      "design": "Descriptive trial outcomes",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Self-reported adherence; denominator details require full-text review; same study as C556."
+    },
+    {
+      "id": "C558",
+      "type": "observation",
+      "text": "eSTEPS analyzed 11,945 participants in 22 primary care practices and reported rates of patients with at least one ICD-10-coded fall or fall injury of 19.3 versus 21.2 per 100 patient-years (rate ratio 0.91, 95% CI 0.88–0.95).",
+      "sources": [
+        "E815"
+      ],
+      "locator": "Indexed primary abstract and Table 2",
+      "setting": "US integrated primary care, older adults with elevated risk",
+      "comparator": "EHR-integrated decision support and tailored exercise resources versus control",
+      "outcome": "Patients with coded falls or injury per patient-time",
+      "design": "Matched-pair cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "24 practices initially randomized, 22 analyzed; coding-dependent outcome, not all events or adjudicated serious injury; no isolated AI effect."
+    },
+    {
+      "id": "C559",
+      "type": "observation",
+      "text": "eSTEPS reported ICD-10-coded fall-related injury rates of 15.7 versus 16.7 per 100 patient-years (RR 0.94, 95% CI 0.90–0.97).",
+      "sources": [
+        "E815"
+      ],
+      "locator": "Indexed primary Results and Table 2",
+      "setting": "Same eSTEPS trial",
+      "comparator": "Same comparator",
+      "outcome": "Coded fall-related injury",
+      "design": "Secondary outcome of cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Coding-based, not adjudicated fracture, serious injury or mortality; same trial as C558; full methods appraisal pending."
     }
   ]
 }

@@ -36,6 +36,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Hepatitis C completed-care assurance](implementation/workforce/HEPATITIS_C_COMPLETED_CARE.md) · [Targeted evidence review](research/evidence-reviews/2026-hepatitis-c-completed-care.md).
 
+[Fall prevention and functional independence](implementation/workforce/FALLS_PREVENTION_AND_FUNCTION.md) · [Targeted evidence review](research/evidence-reviews/2026-falls-prevention-and-function.md).
+
 Start with the three integrated working manuscripts, then use the detailed research and implementation library below.
 
 | Audience | Working manuscript |
