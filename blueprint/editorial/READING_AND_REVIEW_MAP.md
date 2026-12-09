@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 8 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 69 registered themes to actual headings after the mental-health evidence recheck. The inspected manuscripts and theme/evidence registries include the C579–C581 additions on branch editorial/mental-health-evidence-1209. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 69 registered themes to actual headings after the mental-health evidence recheck. The inspected manuscripts and canonical evidence/theme registries are pinned to [028d1f5d8987](https://github.com/KAVentures/healthcare-2040/tree/028d1f5d8987f233be72edcacb74519a1915e369), including C579–C581. Links point to the working manuscripts; if content changes, consult the pinned revision and rerun mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
