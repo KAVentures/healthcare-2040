@@ -406,7 +406,8 @@
         }
       ],
       "themes": [
-        "T02"
+        "T02",
+        "T40"
       ],
       "recommendations": [],
       "review_status": "pending"
@@ -3381,6 +3382,81 @@
       "themes": [
         "T01",
         "T05"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C583",
+      "priority": "first-pass",
+      "proposition": "In the 2026 blind-sweep gestational-age diagnostic study, the primary set comprised 385 participants at 16–36 weeks from a broader cohort of 2,043; adapted model MAE was 4.2 days (95% CI 3.8–4.6) versus 4.5 (4.1–4.9), meeting the study one-day noninferiority criterion.",
+      "design": "Prospective multicenter diagnostic accuracy study",
+      "setting": "Chicago and Nairobi; specified hardware and study window",
+      "comparator": "Clinical standard Hadlock estimate",
+      "outcome": "Mean absolute gestational-age estimation error",
+      "existing_locator": "Primary PMC abstract, Methods and Table 2, checked 2026-12-09",
+      "existing_limitations": "Diagnostic comparison only; paired difference interval not reconstructed from separate intervals; no completed care, clinical outcome or universal hardware transfer claim. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E192",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.22484",
+          "preferred_source_id": "E192"
+        }
+      ],
+      "themes": [
+        "T40"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C584",
+      "priority": "first-pass",
+      "proposition": "The same study used a Chicago adaptation set of 180 examinations from 120 participants to fine-tune the model for new hardware and distribution; Nairobi was evaluated without further site-specific fine-tuning.",
+      "design": "Prospective multicenter diagnostic accuracy study",
+      "setting": "Chicago adaptation, Nairobi external site",
+      "comparator": "Previously trained model and adapted configuration",
+      "outcome": "Study adaptation and evaluation design",
+      "existing_locator": "Primary PMC Methods, model fine-tuning, checked 2026-12-09",
+      "existing_limitations": "Related model lineage, not evidence of unchanged-model generalization across both sites; sponsor involvement and employee interests disclosed. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E192",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.22484",
+          "preferred_source_id": "E192"
+        }
+      ],
+      "themes": [
+        "T40"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C585",
+      "priority": "first-pass",
+      "proposition": "In the same study's exploratory beyond-36-weeks Nairobi subset (n=54), model MAE was 12.0 days (95% CI 10.8–13.2), versus 5.0 days (3.0–8.2) for the clinical standard.",
+      "design": "Prospective multicenter diagnostic accuracy study",
+      "setting": "Nairobi, exploratory late gestation subset",
+      "comparator": "Clinical standard estimate",
+      "outcome": "Gestational-age estimation error outside primary window",
+      "existing_locator": "Primary PMC Results, performance beyond 36 weeks, checked 2026-12-09",
+      "existing_limitations": "Authors note possible comparator unblinding; small exploratory subset, not a causal comparison or independent replication. Supports scope restriction, not a universal error estimate. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E192",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.22484",
+          "preferred_source_id": "E192"
+        }
+      ],
+      "themes": [
+        "T40"
       ],
       "recommendations": [],
       "review_status": "pending"

@@ -1,6 +1,6 @@
 {
   "version": "0.3-draft.2",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
@@ -948,9 +948,13 @@
         "C354",
         "C355",
         "C356",
-        "C357"
+        "C357",
+        "C059",
+        "C583",
+        "C584",
+        "C585"
       ],
-      "qualification": "Official population estimate, distinct conventional monitoring trials, cluster/time confounding, beneficial bundle and linked economic analysis. Separate maternal/infant denominators, process, clinical outcomes and AI increment.",
+      "qualification": "Official population estimate, distinct conventional monitoring trials, cluster/time confounding, beneficial bundle and linked economic analysis. Separate maternal/infant denominators, process, clinical outcomes and AI increment. Distinguish E191 equivalence from adapted E192 noninferiority, device and site scope, and exploratory late-window counterevidence; neither demonstrates clinical outcomes.",
       "review_status": "pending"
     },
     {
