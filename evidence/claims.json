@@ -9917,6 +9917,23 @@
       "outcome": "Patch completion, detection and anticoagulation exposure",
       "design": "Randomized trial; process and exploratory outcomes",
       "limitations": "Patch return and detection are conditional process measures; exploratory intervals not multiplicity adjusted. Device manufacturer provided equipment and analysis without charge; economic transfer requires local prices. Not evidence of stroke prevention."
+    },
+    {
+      "id": "C617",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "The published AMALFI protocol specifies new AF detection at 2.5 years as primary and longer follow-up including time with known AF at five years; exploratory assessments include anticoagulation exposure and clinical events. These plans are not evidence of realized five-year effects.",
+      "sources": [
+        "E844",
+        "E841"
+      ],
+      "locator": "Indexed Oxford protocol PDF abstract and PubMed metadata; JAMA primary report, 2026-12-09",
+      "setting": "UK primary care",
+      "comparator": "Remote ECG patch versus usual care",
+      "outcome": "Protocol-defined outcomes and follow-up",
+      "design": "Protocol and corresponding randomized trial report",
+      "limitations": "Protocol publication after recruitment; original registration history and amendments not independently reconciled. Same trial family, not replication."
     }
   ]
 }

@@ -8878,6 +8878,21 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check conditional denominators, exploratory outcomes, multiplicity, industry in-kind support and economic transfer."
+    },
+    {
+      "claim": "C617",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E844",
+        "E841"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Reconcile original registry history, protocol amendments, statistical analysis plan, endpoint hierarchy and follow-up publications."
     }
   ]
 }
