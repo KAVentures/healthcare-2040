@@ -347,6 +347,8 @@ A randomized-trial review of trainee and less-experienced operators supports the
 
 Protected learning requires actual cover and faculty time. Keep that resource requirement visible rather than treating practice time and clinical work as simultaneous savings. Work with educators, patients and service leadership to define appropriate independent and assisted assessments and a safe ordinary alternative. See the [proposed measurement worksheet](../../research/evidence-pilots/retained-competence/MEASUREMENT.md).
 
+A proposed investment can remove one bottleneck while another still prevents patients from receiving care. Ask which roles, visits and physical resources are jointly required, whether improvements can be combined within the budget, and whether actual patients complete the intended pathway. A fluid capacity bound is not a forecast of your department's throughput. [Synthetic investment example and assumptions](../../research/working-papers/001-investment-complementarity.md).
+
 ## 9. Participate in redesign
 
 Healthcare workers should not be passive recipients of technology. You know where unnecessary work, incomplete information, inconvenient processes and patient access barriers appear. A useful implementation programme should involve all affected roles, including those who receive work from your team.

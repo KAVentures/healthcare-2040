@@ -293,6 +293,8 @@ A future service should offer an appropriate choice rather than pressure people 
 
 The World Health Organization has published general guidance on keeping health services available during emergencies and strengthening resilience. [^hc-e845][^hc-e846] A restored computer system does not mean everyone has received the care they missed. Health services should check whether care really happened, whether it was late, and whether people still need help. [Proposed continuity plan](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
 
+Making one step faster may not help much if people still wait for the next step. A health system might need to improve both assessment and access to treatment together. That is a reason to compare whole services, not evidence that a particular AI product will shorten waiting times.
+
 ## 8. Will healthcare become cheaper?
 
 Better technology may reduce the resources required for some tasks. That could make it possible to help more people, improve care or reduce costs. But the total amount spent on healthcare does not automatically fall.
