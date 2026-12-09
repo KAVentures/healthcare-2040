@@ -109,7 +109,7 @@ It is important that healthcare workers help design and evaluate changes, rather
 
 ## 5. Could AI become safe enough to do more?
 
-AI systems can make mistakes, just as people and organizations can make mistakes. The objective is to build services that perform better in real life and are able to find and correct errors.
+AI systems can make mistakes, just as people and organizations can make mistakes. Studies of older AI-generated emergency-care summaries and a separate real-world note-drafting pilot found missing or unsupported information; reviewers identified some errors that might have been serious if not corrected. They did not measure actual injury from these errors or establish how newer systems perform. [^hc-e829][^hc-e511] In a controlled study, doctors who had completed training in AI literacy performed worse when shown deliberately wrong suggestions instead of correct ones. [^hc-e039] The objective is to build services that perform better in real life and can find and correct errors, not simply assume that every error will be caught. [Evidence and design](../editorial/CORE_SAFETY_EVIDENCE_RECHECK_2026_12_09.md).
 
 A more capable system may make fewer mistakes and be better at recognizing uncertainty. Other tools may help check information and detect errors. When a system cannot handle a situation, it should be able to involve the appropriate person or service. These are important possibilities researchers are investigating.
 
@@ -1524,3 +1524,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e582]: Corrections: Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM). BMJ. 2022;379:o2859. https://doi.org/10.1136/bmj.o2859 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9713625/ [Source record E582](../../evidence/SOURCES.md#e582).
 
 [^hc-e828]: Retraction Statement: Predictive validity of a medication adherence measure in an outpatient setting. J Clin Hypertens (Greenwich). 2023;25(9):889. https://doi.org/10.1111/jch.14718 ; https://pubmed.ncbi.nlm.nih.gov/37594022/ [Source record E828](../../evidence/SOURCES.md#e828).
+
+[^hc-e039]: Qazi IA et al. Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. NEJM AI. 2026. https://doi.org/10.1056/AIoa2501001 ; https://pubmed.ncbi.nlm.nih.gov/42932681/ [Source record E039](../../evidence/SOURCES.md#e039).
+
+[^hc-e511]: Taylor SL et al. Quality of Clinical Notes Created by Ambient Listening Generative AI: Pragmatic Prospective Pilot Study. JMIR Med Inform. 2026;14:e86474. https://doi.org/10.2196/86474 ; https://pubmed.ncbi.nlm.nih.gov/41996389/ [Source record E511](../../evidence/SOURCES.md#e511).
+
+[^hc-e829]: Williams CYK, Bains J, Tang T, et al. Evaluating large language models for drafting emergency department encounter summaries. PLOS Digit Health. 2025;4(6):e0000899. https://doi.org/10.1371/journal.pdig.0000899 ; https://pubmed.ncbi.nlm.nih.gov/40526634/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12173386/ [Source record E829](../../evidence/SOURCES.md#e829).

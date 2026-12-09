@@ -9463,6 +9463,54 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Different conditional denominators; receipt and implementation are not clinical outcomes. Missing implementation observations and postallocation selection preclude causal comparison of compliers; no isolated AI effect."
+    },
+    {
+      "id": "C589",
+      "type": "observation",
+      "text": "A 2025 cross-sectional held-out comparison of 100 discharged adult ED encounter notes reported 33/100 GPT-4-0613 summaries versus 10/100 GPT-3.5-turbo-0613 summaries free of all assessed error types. Among GPT-4 summaries, 10% had inaccuracies, 42% had unsupported information and 47% had clinically relevant omissions.",
+      "sources": [
+        "E829"
+      ],
+      "locator": "Direct PMC12173386 Methods, Results and Figure 2, rechecked 2026-12-09",
+      "setting": "Single US academic ED; selected historical discharge notes",
+      "comparator": "Two historical model versions applied to same notes",
+      "outcome": "Summary-level reviewer-classified errors",
+      "design": "Cross-sectional model comparison",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selected note lengths and sections; overlapping error categories, reference note may be incomplete, not patient outcome or current model performance; no ordinary human-summary comparator."
+    },
+    {
+      "id": "C590",
+      "type": "observation",
+      "text": "In a post-hoc assessment of GPT-4 summary errors from the same study, mean potential-harm rating was 0.57/7 (SD 1.11); three individual errors were rated at least 4/7. A separate post-hoc exclusion of some redaction-related and unrecorded follow-up or return-instruction errors increased the error-free summary proportion from 33% to 47%.",
+      "sources": [
+        "E829"
+      ],
+      "locator": "Direct PMC12173386 Results and Discussion, checked 2026-12-09",
+      "setting": "Same historical ED note evaluation",
+      "comparator": "Descriptive potential-harm scoring and post-hoc definition sensitivity",
+      "outcome": "Rated potential harm and error-free summary proportion",
+      "design": "Post-hoc analyses",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Potential harm is not observed injury; ratings by one attending reviewer; excluded categories must not be interpreted as all clinically safe or prespecified."
+    },
+    {
+      "id": "C591",
+      "type": "observation",
+      "text": "A 2026 ambulatory ambient-scribe quality-improvement study reported clinician assessments of 356/7,545 generated drafts; 64 of 356 had omissions, 41 had hallucinations, and 19 of 356 contained errors rated as potentially serious or imminent risk if uncorrected.",
+      "sources": [
+        "E511"
+      ],
+      "locator": "Direct JMIR Med Inform 2026 e86474 abstract, Methods and Results, checked 2026-12-09",
+      "setting": "31 volunteer physicians, two-month 2024 pilot at UC Davis",
+      "comparator": "No randomized comparator; selected clinician-evaluated notes",
+      "outcome": "Draft error types and potential severity",
+      "design": "Prospective quality-improvement pilot",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "4.7% evaluated; self-selected clinician review, categories may overlap, no estimate of actual injury or general population prevalence; no causal effect."
     }
   ]
 }

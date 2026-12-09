@@ -186,7 +186,10 @@
         "C225",
         "C227",
         "C231",
-        "C582"
+        "C582",
+        "C589",
+        "C590",
+        "C591"
       ],
       "qualification": "Benchmark and simulated evidence; no claim that safety will be solved by a date. Clinical agent benchmarks and execution failure subsets are not patient outcome evidence. Comparative safety findings are task- and context-specific; historical clinical harms and benchmark labels are not interchangeable. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
       "review_status": "pending"
@@ -827,7 +830,10 @@
         "C320",
         "C321",
         "C322",
-        "C323"
+        "C323",
+        "C589",
+        "C590",
+        "C591"
       ],
       "qualification": "Separate quality-checked patient-facing summaries, documentation access and actual use. Distinguish randomized communication outcomes, modeled workload estimates, financial productivity and observational ED returns. No clinical deployment or staffing recommendation.",
       "review_status": "pending"

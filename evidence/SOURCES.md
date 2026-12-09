@@ -152,7 +152,7 @@ Direct primary PMC HTML Methods, Results, Tables 1–3 and Discussion inspected 
 
 ## E039
 Qazi et al. Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial. NEJM AI (2026). https://doi.org/10.1056/AIoa2501001 ; https://pubmed.ncbi.nlm.nih.gov/42932681/  
-Primary abstract checked; randomized vignettes with deliberately erroneous suggestions; not real-world error prevalence.
+Primary abstract previously checked; indexed primary final journal and PubMed abstract rechecked 2026-12-09 (direct opens challenged). 44 trained physicians; 20-hour literacy course; adjusted composite score difference −14.0 percentage points (95% CI −18.9 to −9.1) with deliberately erroneous versus correct suggestions. Distinguish final journal interval from earlier preprint text; no natural error prevalence or clinical injury estimate.
 
 ## E040
 Reporting guideline for the early stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI (2022). https://pmc.ncbi.nlm.nih.gov/articles/PMC9116198/  
@@ -4248,3 +4248,8 @@ Direct primary PubMed abstract and bibliographic record checked 2026-12-09; PMC 
 Retraction Statement: Predictive validity of a medication adherence measure in an outpatient setting. J Clin Hypertens (Greenwich). 2023;25(9):889. https://doi.org/10.1111/jch.14718 ; https://pubmed.ncbi.nlm.nih.gov/37594022/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10497024/
 
 Direct publisher HTML notice and PubMed indexed metadata checked 2026-12-09. Published online 18 August 2023. Retracts Morisky DE et al. 2008 (https://doi.org/10.1111/j.1751-7176.2008.07572.x; PMID 18453793) after the journal's independent statistical review of reported sensitivity and specificity. The retracted article is reference 35 of E581, not E581 itself. This is a measurement-validity review trigger, not evidence that all uses of the instrument or the OPERAM primary clinical outcome are invalid. Independent assessment of target-population measurement properties pending.
+
+## E829
+Williams CYK, Bains J, Tang T, et al. Evaluating large language models for drafting emergency department encounter summaries. PLOS Digit Health. 2025;4(6):e0000899. https://doi.org/10.1371/journal.pdig.0000899 ; https://pubmed.ncbi.nlm.nih.gov/40526634/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12173386/
+
+Direct primary PMC HTML metadata, Methods, Results, Figure 2, Table 2 and Discussion checked 2026-12-09. Held-out 100 discharged ED notes (2012–2023) after excluding long or structurally incomplete notes; two fixed 0613 model versions. Distinguish summary-level error prevalence, individual potential-harm ratings, and post-hoc excluded categories. No patient harm, current-model estimate, clinical implementation or independent appraisal. Prior preprint same report family; no independent replication count.
