@@ -16,6 +16,10 @@ Different studies concern different tools, conditions, support arrangements and 
 
 E354/C181: collaborative care; E355/C182: guided and unguided internet CBT; E356/C183: support levels; E357/C184: engagement trial; E358/C185: narrative synthesis; E359: commercial chatbot review; existing E189/C060: Therabot. All new empirical claims are based on indexed extracts and await independent primary-source verification. The bibliography and proposed review assignments are registered; generated audit snapshots still require regeneration. [^hc-e189][^hc-e354][^hc-e355][^hc-e356][^hc-e357][^hc-e358][^hc-e359]
 
+## 9 December 2026 targeted recheck
+
+The [core evidence recheck](../../blueprint/editorial/MENTAL_HEALTH_RECHECK_2026_12_09.md) adds C579–C581: the Therabot research centre's reported safety and correction interventions, and the directly inspected November 2026 behavioral-medicine meta-analysis. The pooled evidence is uncertain, and the review includes the earlier trial. These additions support stronger comparative evaluation and explicit human receiving capacity, not autonomous mental-health treatment or cost savings. Earlier access descriptions above remain historical.
+
 ## References
 
 Registered source identities and supplemental locators are reproduced from the existing review. Supplemental references retain their existing access limitations; they have not been independently reverified or automatically promoted into the canonical ledger. Distinct locators can refer to the same study. This structural migration is not a new appraisal or a complete audit of uncited prose.
