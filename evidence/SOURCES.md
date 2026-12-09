@@ -4253,3 +4253,13 @@ Direct publisher HTML notice and PubMed indexed metadata checked 2026-12-09. Pub
 Williams CYK, Bains J, Tang T, et al. Evaluating large language models for drafting emergency department encounter summaries. PLOS Digit Health. 2025;4(6):e0000899. https://doi.org/10.1371/journal.pdig.0000899 ; https://pubmed.ncbi.nlm.nih.gov/40526634/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12173386/
 
 Direct primary PMC HTML metadata, Methods, Results, Figure 2, Table 2 and Discussion checked 2026-12-09. Held-out 100 discharged ED notes (2012–2023) after excluding long or structurally incomplete notes; two fixed 0613 model versions. Distinguish summary-level error prevalence, individual potential-harm ratings, and post-hoc excluded categories. No patient harm, current-model estimate, clinical implementation or independent appraisal. Prior preprint same report family; no independent replication count.
+
+## E830
+Kent DM, Paulus JK, van Klaveren D, et al. The Predictive Approaches to Treatment effect Heterogeneity (PATH) Statement. Ann Intern Med. 2020;172(1):35–45. https://doi.org/10.7326/M18-3667 ; https://pubmed.ncbi.nlm.nih.gov/31711134/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7531587/
+
+Indexed primary abstract and PMC article excerpts checked 2026-12-09; direct PMC open challenged. Consensus methods guidance distinguishes baseline-risk stratification of randomized trial evidence from modeling treatment-by-covariate interactions. No treatment or AI efficacy estimate. Full statement and linked explanation document await independent review.
+
+## E831
+Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs: A Scoping Review. JAMA Netw Open. 2025;8(7):e2522390. https://doi.org/10.1001/jamanetworkopen.2025.22390 ; https://pubmed.ncbi.nlm.nih.gov/40694348/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12284745/
+
+Indexed primary publisher and PubMed abstract checked 2026-12-09; PMC direct open challenged. Search through July 5, 2024; 65 reports analyzing 162 RCTs, 31 risk models and 41 effect models; review authors judged 24/65 reports to show credible clinically important HTE. Counts describe selected reports citing PATH, not the prevalence of actionable heterogeneity across all trials, validated clinical deployment, or independent effect estimates. Earlier 2024 scoping report appears related and is not counted separately; version lineage and full appraisal pending.

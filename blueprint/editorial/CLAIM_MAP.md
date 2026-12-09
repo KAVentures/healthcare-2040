@@ -196,3 +196,5 @@ T40 now includes C059 and C583–C585 alongside C350–C357. The [commissioning 
 T27 now also includes C586–C588: corrected-table adherence measurement, cited validation-paper retraction and conditional intervention fidelity. C277–C278 clarified. E828 is a retraction notice for a cited validation paper, not a second clinical trial. [Dated recheck](MEDICATION_MEASUREMENT_RECHECK_2026_12_09.md). All three manuscripts include the qualifications; independent appraisal pending.
 
 9 December: C589–C591 now route documentation fidelity and potential severity to T05 and T34. C014 source final-journal interval rechecked. [Core safety recheck](CORE_SAFETY_EVIDENCE_RECHECK_2026_12_09.md).
+
+9 December: C592–C593 routed to T30; methods guidance and selected scoping review are distinct from clinical efficacy evidence. [Personalized effect specification](PERSONALIZED_EFFECT_SPECIFICATION_2026_12_09.md).

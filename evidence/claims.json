@@ -9511,6 +9511,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "4.7% evaluated; self-selected clinician review, categories may overlap, no estimate of actual injury or general population prevalence; no causal effect."
+    },
+    {
+      "id": "C592",
+      "type": "observation",
+      "text": "The 2020 PATH methods statement distinguishes risk modeling that stratifies randomized trial evidence by predicted baseline outcome risk from effect modeling that incorporates treatment assignment and treatment-by-covariate interactions.",
+      "sources": [
+        "E830"
+      ],
+      "locator": "Indexed final PATH statement abstract and PMC excerpts, checked 2026-12-09",
+      "setting": "Predictive heterogeneity of treatment effects in clinical trials",
+      "comparator": "Risk modeling versus effect modeling approaches",
+      "outcome": "Methodological distinction",
+      "design": "Consensus methodological guidance",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Guidance is not a validated clinical model or treatment effect; full statement and explanation document require appraisal."
+    },
+    {
+      "id": "C593",
+      "type": "observation",
+      "text": "A 2025 scoping review of selected reports citing the PATH Statement identified 65 reports analyzing 162 randomized trials, including 31 risk models and 41 effect models. Review authors judged 24/65 reports (37%) to identify credible, clinically important treatment-effect heterogeneity.",
+      "sources": [
+        "E831"
+      ],
+      "locator": "Indexed primary publisher and PubMed abstract, checked 2026-12-09",
+      "setting": "Selected clinical trial-based predictive modeling reports citing PATH",
+      "comparator": "Descriptive review of modeling methods and reported heterogeneity",
+      "outcome": "Review-author credibility judgments at report level",
+      "design": "Scoping review",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Selection by citation and reporting, not pooled effect or prevalence in all trials; methods and judgments not independently verified; earlier related report not counted separately."
     }
   ]
 }

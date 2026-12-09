@@ -57,6 +57,10 @@ In tax-funded systems, protect access to reasonable options from throughput targ
 
 Prespecify local safety stopping criteria for materially misleading option descriptions, fabricated probabilities, unrecognized urgent needs, systematic steering, denied alternative routes, unconsented use of personal data, and unexplained subgroup degradation. Preserve the authoritative record, disable the unsafe layer, inform affected services, review whether patients need corrected communication, and test the revised version before resuming. Maintain the conventional decision support and clinical route during downtime.
 
+## Comparative-effect specification
+
+The [prediction and treatment-effect specification](../../blueprint/editorial/PERSONALIZED_EFFECT_SPECIFICATION_2026_12_09.md) extends the proposed prediction layer with explicit estimands, comparator, validation requirements and failure tests. It separates prognosis from causal benefit and independently reviewed decisions. See C592–C593; neither the PATH methods statement nor the selected scoping review validates a particular clinical model. [^hc-e830][^hc-e831]
+
 ## Open research questions
 
 Does personalization add benefit beyond a well-designed conventional aid and preference elicitation? How does it affect clinically appropriate treatment uptake, health and resource use? Can independently validated estimates remain calibrated under a different case mix and service capacity? Does giving people time before consultation improve decision quality and reduce rework without shifting unpaid work onto patients? How can the service support people who want to delegate decisions while preserving voluntary choice? These remain hypotheses.
@@ -66,3 +70,7 @@ Does personalization add benefit beyond a well-designed conventional aid and pre
 [^hc-e641]: Stacey D, Lewis KB, Smith M, et al. Decision aids for people facing health treatment or screening decisions. Cochrane Database Syst Rev. 2024;1:CD001431. https://doi.org/10.1002/14651858.CD001431.pub6 ; https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening [Source record E641](../../evidence/SOURCES.md#e641).
 
 [^hc-e642]: Jayakumar P, Rathouz PJ, Lin E, Trutner Z, Uhler LM, Andrawis J, Koenig KM, Tsevat J, Bozic KJ. Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience. EClinicalMedicine. 2025;89:103545. https://doi.org/10.1016/j.eclinm.2025.103545 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12528923/ [Source record E642](../../evidence/SOURCES.md#e642).
+
+[^hc-e830]: Kent DM, Paulus JK, van Klaveren D, et al. The Predictive Approaches to Treatment effect Heterogeneity (PATH) Statement. Ann Intern Med. 2020;172(1):35–45. https://doi.org/10.7326/M18-3667 ; https://pubmed.ncbi.nlm.nih.gov/31711134/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7531587/ [Source record E830](../../evidence/SOURCES.md#e830).
+
+[^hc-e831]: Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs: A Scoping Review. JAMA Netw Open. 2025;8(7):e2522390. https://doi.org/10.1001/jamanetworkopen.2025.22390 ; https://pubmed.ncbi.nlm.nih.gov/40694348/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12284745/ [Source record E831](../../evidence/SOURCES.md#e831).

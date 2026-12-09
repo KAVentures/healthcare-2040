@@ -759,9 +759,11 @@
       "claims": [
         "C297",
         "C298",
-        "C299"
+        "C299",
+        "C592",
+        "C593"
       ],
-      "qualification": "Distinguish conventional decision-aid evidence from the single-center bundled AI intervention. Outcome-specific review-author GRADE; not independently reassessed. Avoid causal interpretation of treatment-specific prognostic estimates or universal cost claims.",
+      "qualification": "Distinguish conventional decision-aid evidence from the single-center bundled AI intervention. Outcome-specific review-author GRADE; not independently reassessed. Avoid causal interpretation of treatment-specific prognostic estimates or universal cost claims. Distinguish prognostic risk from comparative causal benefit; PATH is methods guidance, and the selected scoping review's credibility judgments are not independently validated.",
       "review_status": "pending"
     },
     {
