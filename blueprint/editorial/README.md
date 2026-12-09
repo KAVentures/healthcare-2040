@@ -89,3 +89,5 @@ The read-only checker validates the actual theme references, canonical manuscrip
 [Core reasoning and productivity recheck](REASONING_PRODUCTIVITY_RECHECK_2026_12_08.md) documents the distinct 92-physician management trial and five-center scribe cohort, including time trade-offs, nonadditive measures, correction metadata, and a proposed service-evaluation design. The pinned core docket and reading map require refresh after these manuscript changes.
 
 [Core mental-health evidence recheck](MENTAL_HEALTH_RECHECK_2026_12_09.md): human safety-layer requirements, uncertain pooled effects, comparator choice and accountable service commissioning. C579–C581; independent appraisal remains pending.
+
+[Existing-care harm and workforce recheck](BASELINE_HARM_AND_WORKFORCE_RECHECK_2026_12_09.md): C582/E827 and the missing E219 professional footnote; proposes matched service evaluation without treating historical harm as AI-preventable.
