@@ -3145,7 +3145,7 @@ Primary PubMed bibliographic record and abstract and indexed publisher text insp
 ## E608
 Doidge JC, Harron KL. Corrigendum to: Reflections on modern methods: linkage error bias. Int J Epidemiol. 2020;49(2):709. https://doi.org/10.1093/ije/dyaa028 ; https://pubmed.ncbi.nlm.nih.gov/32091094/
 
-Correction notice bibliographic identity verified against indexed publisher and PubMed metadata 2026-12-04. Full correction not retrieved; no substantive correction content relied on.
+Correction notice bibliographic identity verified 2026-12-04; full published corrigendum opened 2026-12-09 at https://pmc.ncbi.nlm.nih.gov/articles/PMC7266547/. Figure 1 caption specificity is corrected from b/(b+d) to d/(b+d) in the article's notation; Box 2 corrects a typographical error (flight records). The notice states these errors have been corrected. This is a methodological correction, not clinical efficacy evidence. Independent appraisal of the original article remains pending.
 
 ## E609
 Aleshin-Guendel S, Sadinle M. Multifile Partitioning for Record Linkage and Duplicate Detection. J Am Stat Assoc. 2023;118(543):1786–1795. https://doi.org/10.1080/01621459.2021.2013242 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10530869/
@@ -3637,7 +3637,7 @@ Direct PMC HTML metadata, Methods sections 2.3–2.7, Results, Table 1 and Discu
 ## E706
 Wu Y, Hou X, Ding P, et al. Multicentre Evaluation of AI-Assisted Caries Detection on Panoramic Radiographs Among Early-Career Dentists. Int Dent J. 2026;76(6):109812. https://doi.org/10.1016/j.identj.2026.109812 ; https://pubmed.ncbi.nlm.nih.gov/42710159/
 
-Direct PubMed metadata, abstract, affiliations and conflict statement opened 2026-12-06; PMC blocked. Multi-reader comparison on 402 anonymized images; tooth-level and case-level denominators differ. Standalone specificity point estimate 98.4% falls outside its printed 76.0–82.4% interval (duplicates sensitivity interval); unresolved, not used as quantitative evidence. Three authors affiliated with DeepCare; declared no relevant conflicts. Independent full-text appraisal pending.
+PubMed abstract, affiliations and conflict statement opened 2026-12-06; indexed primary article Results, PMC13579388, rechecked 2026-12-09 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13579388/). Multi-reader comparison on 402 anonymized images. Abstract standalone tooth-level specificity 98.4% has an incompatible 76.0–82.4% interval; indexed article Results reports 98.4% (95% CI 98.1–98.7%). The abstract discrepancy persists; not a verified publisher correction or independently recalculated interval. Tooth-level and case-level results differ; no patient-outcome evidence. Three authors affiliated with DeepCare; declared no relevant conflicts. Direct full-text access challenged; independent appraisal pending.
 
 ## E707
 Wilson FP, Martin M, Yamamoto Y, et al. Electronic health record alerts for acute kidney injury: multicenter, randomized clinical trial. BMJ. 2021;372:m4786. doi:10.1136/bmj.m4786. https://pubmed.ncbi.nlm.nih.gov/33461986/
