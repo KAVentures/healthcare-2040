@@ -212,3 +212,7 @@ E827/C582 added after direct primary PubMed abstract check; E219 official announ
 ## 9 December 2026 — antenatal measurement transfer and review routing
 
 E192 rechecked using primary PMC HTML, E191 using direct primary PubMed abstract/participant flow and indexed JAMA results. C583–C585 and C059 are routed to T40; all 585 claims have one proposed review assignment and at least one theme link. Three books and the commissioning guide include scope, adaptation, adverse evidence and clinical outcome limits. Reconstructed the affected structural snapshots and reviewer packet using the current canonical graph; checked all claim-assignment links, source locators, and all 229 mapped heading references plus three-book footnote coverage. Native release CLI, independent appraisal and full release approval remain pending. [Implementation guide](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md).
+
+## 9 December 2026 — audit-and-feedback comparator reconciliation
+
+E242/E525 rechecked via indexed primary Cochrane text, including Results and 2026 Table A/Summary of findings. A prescribing-specific version discrepancy is retained, no new independent study or clinical claim added; C221 limitations and packet updated. All three manuscripts now link the [implementation comparator dossier](AUDIT_FEEDBACK_RECHECK_2026_12_09.md). Direct version-history and native CLI validation remain pending.

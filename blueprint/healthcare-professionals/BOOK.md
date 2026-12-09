@@ -505,7 +505,7 @@ The [transition finance toolkit](../../implementation/financing/transition-finan
 
 ## From a shared evidence dossier to a functioning local service
 
-Evidence summaries are only one stage of improvement. Conventional audit and feedback can improve desired professional practice, although effects vary considerably; the 2026 Cochrane review's main estimate is not an estimate of AI's contribution or of better patient health. [^hc-e525] A synthesis of learning-system guidance also emphasizes the institutional capabilities required to act, measure and reconsider. [^hc-e128]
+Evidence summaries are only one stage of improvement. Conventional audit and feedback can improve desired professional practice, although effects vary considerably; the 2026 Cochrane review's main estimate is not an estimate of AI's contribution or of better patient health. [^hc-e525] A synthesis of learning-system guidance also emphasizes the institutional capabilities required to act, measure and reconsider. [^hc-e128] In a proposed improvement cycle, compare actionable conventional feedback with the same feedback plus an approved AI component; retain qualified responsibility and monitor unintended underuse as well as overuse. See the [comparator design](../editorial/AUDIT_FEEDBACK_RECHECK_2026_12_09.md).
 
 In a local learning project, retain the exact source version, applicable population, independent appraisal, reasons for adoption or no change, and the accountable decision. Track actual implementation and patient outcomes separately. If a material source correction changes the basis of an existing decision, identify affected work and document its actual correction. Do not equate rapid publication alerts with authorization to change care.
 

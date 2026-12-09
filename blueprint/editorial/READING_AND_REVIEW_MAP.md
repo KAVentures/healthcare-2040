@@ -86,9 +86,9 @@ At this structural checkpoint all 207 theme-to-edition entries resolved to 229 h
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 48463 | 438 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 37815 | 311 | 0 | 0 | 0 | 0 | 0 |
-| public | 35006 | 274 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 48533 | 438 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 37848 | 311 | 0 | 0 | 0 | 0 | 0 |
+| public | 35048 | 274 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 
@@ -97,3 +97,5 @@ Lexical checks do not determine scientific claim support, citation completeness,
 Use the [claim-to-review assignments](../../evidence/audit/REVIEW_ASSIGNMENTS.md), [reviewer packets](../../evidence/audit/packets/README.md), [source-integrity queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md), [external review protocol](EXTERNAL_REVIEW_PROTOCOL.md) and [release checklist](RELEASE_CHECKLIST.md).
 
 Reviewers should record exact revisions, claims, primary publication identity, retrieval level, population, comparator, endpoint, estimate, uncertainty, limitations, methods appraisal, relevant conflicts, actual correction and remaining review scope. Distinguish proposed designs from supported local decisions. Policy review should assess legal, financing and institutional feasibility; clinical review should assess responsibility and safety; public review should assess accessibility, agency and understandable uncertainty. No reviewer recruitment, independent appraisal or endorsement is established by this map.
+
+9 December source-integrity update: audit-and-feedback comparator paragraphs and word counts refreshed; heading and claim counts unchanged. Native check still required.
