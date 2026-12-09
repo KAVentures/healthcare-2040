@@ -27,7 +27,7 @@ INFANT studied women already selected for continuous monitoring, and the composi
 
 E-MOTIVE combined objective detection, first-response clinical care and implementation support. Eighty hospitals randomized, 78 provided data across baseline and implementation. The reduction in the composite cannot be recast as a 60% reduction in maternal mortality, or attributed to one component. The economic study is a linked analysis from the same trial, not replication. It estimates public health-system value using local resource costs and modelled disability outcomes. The cost interval includes lower and higher expenditure; it is not a claim of cash savings. [^hc-e693][^hc-e694]
 
-The previously registered gestational-age AI study E191 concerns an image-acquisition and measurement task. It does not show improvement in maternal or neonatal morbidity or mortality. See [obstetrics specialty design](../../implementation/specialties/obstetrics.md). An end-to-end clinical evaluation remains necessary.
+E191 and E192 address a specific gestational-age measurement rather than an entire maternity assessment or demonstrated maternal/neonatal benefit. [^hc-e191][^hc-e192] The [9 December transfer and commissioning recheck](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md) adds the primary-window comparison, model adaptation, late-window counterevidence and explicit service evaluation (C059, C583–C585). An end-to-end clinical evaluation remains necessary.
 
 ## Proposed maternity service architecture
 
@@ -112,3 +112,7 @@ Which narrow cognitive tasks produce meaningful incremental benefit over an exce
 [^hc-e694]: Williams EV, Goranitis I, Oppong R, et al. A cost-effectiveness analysis of early detection and bundled treatment of postpartum hemorrhage alongside the E-MOTIVE trial. Nat Med. 2024;30(8):2343–2348. https://doi.org/10.1038/s41591-024-03069-5 ; https://pubmed.ncbi.nlm.nih.gov/38844798/ [Source record E694](../../evidence/SOURCES.md#e694).
 
 [^hc-e695]: World Health Organization. Maternal mortality. Fact sheet, 7 April 2025. https://www.who.int/news-room/fact-sheets/detail/maternal-mortality ; underlying interagency estimates: Trends in maternal mortality 2000 to 2023. https://www.who.int/publications/i/item/9789240108462 [Source record E695](../../evidence/SOURCES.md#e695).
+
+[^hc-e191]: Stringer JSA, Pokaprakarn T, Prieto JC, et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps. JAMA. 2024;332(8):649–657. https://doi.org/10.1001/jama.2024.10770 ; https://pubmed.ncbi.nlm.nih.gov/39088200/ [Source record E191](../../evidence/SOURCES.md#e191).
+
+[^hc-e192]: Willis A, et al. Generalization of AI-Based Gestational Age Assessment Using Blind Sweep Ultrasonography. JAMA Network Open. Published July 9, 2026. https://doi.org/10.1001/jamanetworkopen.2026.22484 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13352126/ [Source record E192](../../evidence/SOURCES.md#e192).

@@ -9365,6 +9365,54 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Heterogeneous settings and ascertainment; historical estimates, not current local risk or matched AI error comparator. Separate pooled proportions cannot be multiplied to infer a reliable severe-harm prevalence. Full text and independent appraisal pending."
+    },
+    {
+      "id": "C583",
+      "type": "observation",
+      "sources": [
+        "E192"
+      ],
+      "design": "Prospective multicenter diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "In the 2026 blind-sweep gestational-age diagnostic study, the primary set comprised 385 participants at 16–36 weeks from a broader cohort of 2,043; adapted model MAE was 4.2 days (95% CI 3.8–4.6) versus 4.5 (4.1–4.9), meeting the study one-day noninferiority criterion.",
+      "locator": "Primary PMC abstract, Methods and Table 2, checked 2026-12-09",
+      "setting": "Chicago and Nairobi; specified hardware and study window",
+      "comparator": "Clinical standard Hadlock estimate",
+      "outcome": "Mean absolute gestational-age estimation error",
+      "limitations": "Diagnostic comparison only; paired difference interval not reconstructed from separate intervals; no completed care, clinical outcome or universal hardware transfer claim. Independent appraisal pending."
+    },
+    {
+      "id": "C584",
+      "type": "observation",
+      "sources": [
+        "E192"
+      ],
+      "design": "Prospective multicenter diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "The same study used a Chicago adaptation set of 180 examinations from 120 participants to fine-tune the model for new hardware and distribution; Nairobi was evaluated without further site-specific fine-tuning.",
+      "locator": "Primary PMC Methods, model fine-tuning, checked 2026-12-09",
+      "setting": "Chicago adaptation, Nairobi external site",
+      "comparator": "Previously trained model and adapted configuration",
+      "outcome": "Study adaptation and evaluation design",
+      "limitations": "Related model lineage, not evidence of unchanged-model generalization across both sites; sponsor involvement and employee interests disclosed. Independent appraisal pending."
+    },
+    {
+      "id": "C585",
+      "type": "observation",
+      "sources": [
+        "E192"
+      ],
+      "design": "Prospective multicenter diagnostic accuracy study",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "In the same study's exploratory beyond-36-weeks Nairobi subset (n=54), model MAE was 12.0 days (95% CI 10.8–13.2), versus 5.0 days (3.0–8.2) for the clinical standard.",
+      "locator": "Primary PMC Results, performance beyond 36 weeks, checked 2026-12-09",
+      "setting": "Nairobi, exploratory late gestation subset",
+      "comparator": "Clinical standard estimate",
+      "outcome": "Gestational-age estimation error outside primary window",
+      "limitations": "Authors note possible comparator unblinding; small exploratory subset, not a causal comparison or independent replication. Supports scope restriction, not a universal error estimate. Independent appraisal pending."
     }
   ]
 }

@@ -942,9 +942,10 @@ Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestati
 Opened JAMA article, Table 2 and abstract. Prospective accuracy study, selected population; not maternal or neonatal outcome evidence.
 
 ## E192
-Generalization of AI-Based Gestational Age Assessment Using Blind Sweep Ultrasonography (2026). https://pubmed.ncbi.nlm.nih.gov/42424080/
+Willis A, et al. Generalization of AI-Based Gestational Age Assessment Using Blind Sweep Ultrasonography. JAMA Network Open. Published July 9, 2026. https://doi.org/10.1001/jamanetworkopen.2026.22484 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13352126/ ; https://pubmed.ncbi.nlm.nih.gov/42424080/
 
-Indexed primary abstract; external diagnostic validation, not clinical outcomes. Check relation to E191.
+Primary PMC full text, Methods, Table 2, Discussion and funding/disclosures checked 2026-12-09; PubMed direct open blocked. Prospective diagnostic comparison, primary set 385 of broader 2,043, Chicago adaptation and Nairobi external evaluation without further site-specific tuning, one-day noninferiority margin. Related model-development lineage; new hardware and clinical settings, not unchanged-model universal transfer. Exploratory >36-week Nairobi result differs from primary-window performance; comparator blinding limitation. Google involvement and employee stock/patent disclosures. Independent appraisal pending; no clinical outcome evidence.
+
 
 ## E193
 An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study (2026). https://doi.org/10.1038/s41746-026-02592-8 ; https://pubmed.ncbi.nlm.nih.gov/42174106/
