@@ -203,6 +203,8 @@ A future healthcare service should offer timely, compassionate support, understa
 
 ### Safer pregnancy and childbirth, wherever you live
 
+Researchers have also tested a specific pregnancy measurement using portable equipment and AI, including in different countries. A later study adapted the software to a new device before testing it; the tool did not work equally well in every situation studied. [^hc-e191][^hc-e192] It is encouraging that some measurements may become easier to obtain close to home, but that is not proof of healthier pregnancies or babies. A good service would offer other appropriate assessment when needed, help people reach the right care and avoid leaving anyone without support when a measurement fails. See the [maternity service example](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md).
+
 Better healthcare should make pregnancy, childbirth and the weeks afterwards safer, including in communities far from specialist services. WHO estimates that hundreds of thousands of women died worldwide from pregnancy-related causes in 2023. [^hc-e695] Better information can help, but it is not a substitute for skilled people, necessary treatment and transport.
 
 Large studies of computerized fetal monitoring and home blood-pressure monitoring did not show improvement on their main outcomes. [^hc-e690][^hc-e691] In a different study in four African countries, a complete service approach combining earlier recognition of bleeding after childbirth with coordinated treatment improved a serious bleeding-related outcome. [^hc-e693] This was not a test of AI. It shows why the whole care pathway matters.
@@ -1512,3 +1514,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e090]: Goh E, Gallo RJ, Strong E, et al. GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial. Nat Med. 2025;31:1233–1238. https://doi.org/10.1038/s41591-024-03456-y ; https://pubmed.ncbi.nlm.nih.gov/39910272/ ; correction https://doi.org/10.1038/s41591-025-03586-x [Source record E090](../../evidence/SOURCES.md#e090).
 
 [^hc-e003]: Rotenstein LS, Holmgren AJ, Thombley R, et al. Changes in Clinician Time Expenditure and Visit Quantity With Adoption of Artificial Intelligence–Powered Scribes: A Multisite Study. JAMA. 2026;335(16):1408–1417. https://doi.org/10.1001/jama.2026.2253 ; https://pubmed.ncbi.nlm.nih.gov/41920565/ [Source record E003](../../evidence/SOURCES.md#e003).
+
+[^hc-e192]: Willis A, et al. Generalization of AI-Based Gestational Age Assessment Using Blind Sweep Ultrasonography. JAMA Network Open. Published July 9, 2026. https://doi.org/10.1001/jamanetworkopen.2026.22484 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13352126/ [Source record E192](../../evidence/SOURCES.md#e192).
