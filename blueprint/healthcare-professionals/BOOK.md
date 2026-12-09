@@ -59,7 +59,7 @@ For an authorized support task, identify the question and relevant context. Unde
 
 When evaluating a reasoning tool, compare different interaction designs. Independent initial assessment may reduce anchoring in some cases. An AI-first draft may be more efficient in others. A second checker may help identify omissions if it can access the underlying information. Whether these architectures improve decisions is an empirical question.
 
-A clinician's review is not inherently independent if the system has already framed the problem, nor is a second model inherently independent because it comes from a different provider. Look at actual conditional error detection and correction. Review should be designed to catch the important mistakes, not just verify that the answer reads well.
+Existing clinical care is not a zero-risk comparator: a 2019 synthesis of observational studies across medical settings estimated preventable patient harm at 6% (95% CI 5–7%), with substantial differences between settings and ascertainment methods. Use that finding to motivate measurement of the actual local comparator, not to justify a fixed acceptable AI error rate (C582). [^hc-e827] A clinician's review is not inherently independent if the system has already framed the problem, nor is a second model inherently independent because it comes from a different provider. Look at actual conditional error detection and correction. Review should be designed to catch the important mistakes, not just verify that the answer reads well.
 
 Keep practical habits that support safe care: distinguish recorded facts from generated interpretations, check patient identity and timing, recognize missing data, use current applicable evidence, and do not confuse a proposed action with an executed one. If a tool does not have appropriate access or authorization, do not provide it with protected information or use it to bypass the clinical process.
 
@@ -365,7 +365,7 @@ The [national implementation playbook](../../implementation/national-programme/R
 
 ### A staffing projection is not a destiny
 
-Healthcare workforce forecasts describe expected needs under particular assumptions. Socialstyrelsen's June 2026 Swedish primary-care estimates are based on 2023 staffing and work organization and explicitly exclude future changes in technology that cannot yet be measured. A new task configuration may change how much work is required per episode, while recruitment, retention, training, physical care and unmet needs change how many professionals are employed.
+Healthcare workforce forecasts describe expected needs under particular assumptions. Socialstyrelsen's 15 June 2026 Swedish primary-care estimates use 2023 staffing and organization; they expressly exclude future changes in work methods, technology and responsibilities that cannot yet be measured in their data (C073, C126). The conditional estimates are headcounts, not automatically full-time-equivalent clinical capacity or an AI-adjusted forecast. [^hc-e219] A new task configuration may change how much work is required per episode, while recruitment, retention, training, physical care and unmet needs change how many professionals are employed.
 
 Do not treat a decrease in projected work per episode as an instruction to cut staffing. Actual demand and available receiving services matter. If people previously unable to access care obtain it, a more productive service may still need more staff. Ask your organization to measure the work that changes, independent competence, patient outcomes and paid time, rather than infer a workforce target from a model score.
 
@@ -1032,6 +1032,10 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e107]: Wolf RM, Channa R, Liu TYA, et al. Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nat Commun. 2024;15:421. https://pubmed.ncbi.nlm.nih.gov/38212308/ ; https://doi.org/10.1038/s41467-023-44676-z ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/ [Canonical E107](../../evidence/SOURCES.md#e107). Primary full text rechecked 2026-12-08; independent appraisal pending.
 
 [^hc-e189]: Heinz MV, Mackin DM, Trudeau BM, et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment. NEJM AI. 2025;2(4):AIoa2400802. https://doi.org/10.1056/AIoa2400802 ; https://pubmed.ncbi.nlm.nih.gov/42932588/ [Source record E189](../../evidence/SOURCES.md#e189).
+
+[^hc-e219]: Socialstyrelsen. Prognosbaserade riktvärden för bemanning i primärvården 2040. Published 15 June 2026; underlying report 2026-5-10277, 29 May 2026. https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/ [Source record E219](../../evidence/SOURCES.md#e219).
+
+[^hc-e827]: Panagioti M, Khan K, Keers RN, et al. Prevalence, severity, and nature of preventable patient harm across medical care settings: systematic review and meta-analysis. BMJ. 2019;366:l4185. https://doi.org/10.1136/bmj.l4185 ; https://pubmed.ncbi.nlm.nih.gov/31315828/ [Source record E827](../../evidence/SOURCES.md#e827).
 
 [^hc-e190]: Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789 [Source record E190](../../evidence/SOURCES.md#e190).
 
