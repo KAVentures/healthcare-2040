@@ -64,7 +64,7 @@ Independent clinical trial and prevention reviewers should inspect original allo
 
 [^hc-e302]: Knowler WC, Doherty L, Edelstein SL, et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13:469–481. https://doi.org/10.1016/S2213-8587(25)00022-1 ; https://pubmed.ncbi.nlm.nih.gov/40311647/ [Source record E302](../../evidence/SOURCES.md#e302).
 
-[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28. https://doi.org/10.1016/S2213-8587(25)00022-1. Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
+[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28 (original article DOI 10.1016/S2213-8587(25)00022-1). Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
 
 [^hc-e833]: Goldberg RB, Orchard TJ, Crandall JP, et al. Effects of Long-term Metformin and Lifestyle Interventions on Cardiovascular Events in the Diabetes Prevention Program and Its Outcome Study. Circulation. 2022;145(22):1632–1641. https://doi.org/10.1161/CIRCULATIONAHA.121.056756 ; https://pubmed.ncbi.nlm.nih.gov/35603600/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9179081/ [Source record E833](../../evidence/SOURCES.md#e833).
 

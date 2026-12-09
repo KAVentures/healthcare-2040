@@ -2085,7 +2085,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e182]: Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26. https://doi.org/10.1186/s12909-026-09320-6 ; https://pubmed.ncbi.nlm.nih.gov/42063033/ [Source record E182](../../evidence/SOURCES.md#e182).
 
-[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28. https://doi.org/10.1016/S2213-8587(25)00022-1. Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
+[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28 (original article DOI 10.1016/S2213-8587(25)00022-1). Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
 
 [^hc-e833]: Goldberg RB, Orchard TJ, Crandall JP, et al. Effects of Long-term Metformin and Lifestyle Interventions on Cardiovascular Events in the Diabetes Prevention Program and Its Outcome Study. Circulation. 2022;145(22):1632–1641. https://doi.org/10.1161/CIRCULATIONAHA.121.056756 ; https://pubmed.ncbi.nlm.nih.gov/35603600/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9179081/ [Source record E833](../../evidence/SOURCES.md#e833).
 

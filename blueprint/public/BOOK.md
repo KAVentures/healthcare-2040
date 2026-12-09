@@ -105,6 +105,8 @@ One study across five US academic medical centers found that clinicians adopting
 
 The future mix of work may change substantially as tools improve. Nobody can reliably predict the exact number of healthcare jobs or appointments from a test of a computer's medical knowledge. Some services may need different skills, and new work may appear in checking systems and managing exceptions.
 
+Some randomized educational studies found better learning scores with AI, including in a few studies that checked knowledge later. In a smaller pathology teaching study, students did better on assessed learning activities, but the later examination result did not clearly establish a difference. [^hc-e182][^hc-e183] That is encouraging without proving that a person can independently care for patients. Training and supervision need to establish the skills people actually use in their work. [Research and training proposal](../editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).
+
 It is important that healthcare workers help design and evaluate changes, rather than simply receive another complicated interface. Patients and staff should be able to report where a technology is not helping. A service that saves time by shifting hidden work onto families or other staff may not be a real improvement.
 
 ## 5. Could AI become safe enough to do more?
@@ -393,7 +395,7 @@ Better technology could make it easier for healthcare professionals to complete 
 
 Intelligent tutors could help future doctors, nurses and other healthcare workers explore more examples and learn at their own pace. But getting an answer with a computer is different from knowing how to recognize a mistake, examine a patient or communicate well. Education needs to test those abilities, too.
 
-Some randomized educational studies found better learning scores with AI, including in a few studies that checked knowledge later. In a smaller pathology teaching study, students did better on assessed learning activities, but the later examination result did not clearly establish a difference. [^hc-e182][^hc-e183] That is encouraging without proving that a person can independently care for patients. Training and supervision need to establish the skills people actually use in their work. [Research and training proposal](../editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).
+The evidence and proposed learning safeguards are summarized in chapter 4. For further detail, see the [research and training proposal](../editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).
 
 As technology changes the work, some old learning requirements may become less important and new skills may matter more. Training institutions should study what works and preserve the practical and personal care patients need. A good test score alone is not permission to provide medical care.
 
@@ -1543,7 +1545,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e183]: Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study. JMIR Med Educ. 2026;12:e102908. https://doi.org/10.2196/102908 ; https://pubmed.ncbi.nlm.nih.gov/42873617/ [Source record E183](../../evidence/SOURCES.md#e183).
 
-[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28. https://doi.org/10.1016/S2213-8587(25)00022-1. Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
+[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28 (original article DOI 10.1016/S2213-8587(25)00022-1). Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
 
 [^hc-e833]: Goldberg RB, Orchard TJ, Crandall JP, et al. Effects of Long-term Metformin and Lifestyle Interventions on Cardiovascular Events in the Diabetes Prevention Program and Its Outcome Study. Circulation. 2022;145(22):1632–1641. https://doi.org/10.1161/CIRCULATIONAHA.121.056756 ; https://pubmed.ncbi.nlm.nih.gov/35603600/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9179081/ [Source record E833](../../evidence/SOURCES.md#e833).
 
