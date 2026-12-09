@@ -391,6 +391,8 @@ Better technology could make it easier for healthcare professionals to complete 
 
 Intelligent tutors could help future doctors, nurses and other healthcare workers explore more examples and learn at their own pace. But getting an answer with a computer is different from knowing how to recognize a mistake, examine a patient or communicate well. Education needs to test those abilities, too.
 
+Some randomized educational studies found better learning scores with AI, including in a few studies that checked knowledge later. In a smaller pathology teaching study, students did better on assessed learning activities, but the later examination result did not clearly establish a difference. [^hc-e182][^hc-e183] That is encouraging without proving that a person can independently care for patients. Training and supervision need to establish the skills people actually use in their work. [Research and training proposal](../editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).
+
 As technology changes the work, some old learning requirements may become less important and new skills may matter more. Training institutions should study what works and preserve the practical and personal care patients need. A good test score alone is not permission to provide medical care.
 
 Using an AI assistant well is not necessarily the same as learning to do a task without it. Studies of colonoscopy have reported both a possible decline in unaided performance and, in a different study, no clear change after AI was removed. Other studies show that trainees can detect more while assistance is available, without telling us what they have learned for later independent work. [^hc-e390][^hc-e521][^hc-e523]
@@ -1534,3 +1536,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e830]: Kent DM, Paulus JK, van Klaveren D, et al. The Predictive Approaches to Treatment effect Heterogeneity (PATH) Statement. Ann Intern Med. 2020;172(1):35–45. https://doi.org/10.7326/M18-3667 ; https://pubmed.ncbi.nlm.nih.gov/31711134/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7531587/ [Source record E830](../../evidence/SOURCES.md#e830).
 
 [^hc-e831]: Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs: A Scoping Review. JAMA Netw Open. 2025;8(7):e2522390. https://doi.org/10.1001/jamanetworkopen.2025.22390 ; https://pubmed.ncbi.nlm.nih.gov/40694348/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12284745/ [Source record E831](../../evidence/SOURCES.md#e831).
+
+[^hc-e182]: Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26. https://doi.org/10.1186/s12909-026-09320-6 ; https://pubmed.ncbi.nlm.nih.gov/42063033/ [Source record E182](../../evidence/SOURCES.md#e182).
+
+[^hc-e183]: Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study. JMIR Med Educ. 2026;12:e102908. https://doi.org/10.2196/102908 ; https://pubmed.ncbi.nlm.nih.gov/42873617/ [Source record E183](../../evidence/SOURCES.md#e183).

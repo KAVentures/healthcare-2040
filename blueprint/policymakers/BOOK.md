@@ -270,6 +270,8 @@ The workforce opportunity is to allocate scarce human time to its highest-value 
 
 Education is a crucial part of the transition. Future professionals need clinical foundations, practical skill, independent reasoning, effective AI collaboration, evidence literacy, verification and team recovery. Test assisted performance and independent competence, including delayed retention and performance during outages. An AI-generated learning score does not confer clinical competence.
 
+A 2026 randomized-trial synthesis reported favorable pooled educational scores, including follow-up knowledge in four studies, but its immediate-knowledge prediction interval included no benefit and uncertainty across settings was substantial. A separate curriculum-aligned pathology pilot reported better immediate assessed work and no statistically significant delayed examination difference; ordinary preparation could include other AI. [^hc-e182][^hc-e183] Fund protected practice and independently assessed transfer, not credentials based on AI-assisted scores. [Comparative evaluation and education contract](../editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).
+
 **Decision:** develop workforce plans with professional and patient participation. Support transition and training rather than assume a fixed number of jobs disappears. Protect necessary physical services and viable human care.
 
 See [institutional design](../../implementation/institutions/README.md), [specialties](../../implementation/specialties/README.md) and [workforce](../../implementation/workforce/README.md).
@@ -2078,3 +2080,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e830]: Kent DM, Paulus JK, van Klaveren D, et al. The Predictive Approaches to Treatment effect Heterogeneity (PATH) Statement. Ann Intern Med. 2020;172(1):35–45. https://doi.org/10.7326/M18-3667 ; https://pubmed.ncbi.nlm.nih.gov/31711134/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7531587/ [Source record E830](../../evidence/SOURCES.md#e830).
 
 [^hc-e831]: Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs: A Scoping Review. JAMA Netw Open. 2025;8(7):e2522390. https://doi.org/10.1001/jamanetworkopen.2025.22390 ; https://pubmed.ncbi.nlm.nih.gov/40694348/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12284745/ [Source record E831](../../evidence/SOURCES.md#e831).
+
+[^hc-e182]: Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26. https://doi.org/10.1186/s12909-026-09320-6 ; https://pubmed.ncbi.nlm.nih.gov/42063033/ [Source record E182](../../evidence/SOURCES.md#e182).

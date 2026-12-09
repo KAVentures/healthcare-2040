@@ -33,3 +33,7 @@ Do not pool a before/after ADR contrast, a sequential PDR-5 contrast and a concu
 [^e521]: Pedersen TA et al. Endoscopy. 2026;58:1003–1014. https://doi.org/10.1055/a-2858-7084 [E521](../../../evidence/SOURCES.md#e521).
 [^e522]: Chang PW et al. Gastrointest Endosc. 2026;103:1043–1051.e3. https://doi.org/10.1016/j.gie.2025.09.045 [E522](../../../evidence/SOURCES.md#e522).
 [^e523]: Altal H et al. Gastroenterol Res. 2026. https://doi.org/10.14740/gr2183 [E523](../../../evidence/SOURCES.md#e523).
+
+## 9 December 2026 — educational transfer evidence
+
+E182 and E183 have been rechecked at primary indexed records; C055 refined and C594–C595 registered. Educational scores and procedural detection are different outcomes; neither should be pooled with clinical care outcomes or used as a licensing standard. See the [dated evidence and proposed training contract](../../../blueprint/editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).

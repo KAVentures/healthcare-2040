@@ -315,6 +315,8 @@ Before a locally authorized transfer, verify the clinical plan, patient agreemen
 
 AI can potentially provide personalized explanations, practice cases, feedback and help finding research. It may make learning more available throughout a career. But an assisted learning score is not independent clinical competence, and immediate performance is not durable retention.
 
+In a 2026 synthesis of 20 randomized studies (1,413 learners), pooled knowledge and skill scores favored generative-AI instruction, but the knowledge prediction interval crossed zero and only four studies contributed follow-up knowledge. In a separate pathology crossover pilot, rubric and discussion scores improved, while the delayed comparison was inconclusive (P=.052); the usual-preparation arm could use general AI. [^hc-e182][^hc-e183] Do not interpret these as proof of retained unaided clinical ability. Define the actual assistance condition, use new cases and independent assessors, and protect supervised practice. [Evaluation contract](../editorial/EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md).
+
 The project proposes an educational design that includes ordinary clinical foundations, source appraisal, model literacy, independent and assisted reasoning, verification, teamwork, practical skills and system failure exercises. Learners should practice recognizing why a recommendation is incorrect or inappropriate, not just obtaining an answer.
 
 Use synthetic cases and approved educational tools rather than putting patient information into an unapproved system. Compare your reasoning with a verified reference. Notice whether assistance changes your learning process, including whether you can explain a decision without the tool afterward. In formal assessment, independent review and professional competency standards remain necessary.
@@ -1665,3 +1667,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e830]: Kent DM, Paulus JK, van Klaveren D, et al. The Predictive Approaches to Treatment effect Heterogeneity (PATH) Statement. Ann Intern Med. 2020;172(1):35–45. https://doi.org/10.7326/M18-3667 ; https://pubmed.ncbi.nlm.nih.gov/31711134/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7531587/ [Source record E830](../../evidence/SOURCES.md#e830).
 
 [^hc-e831]: Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs: A Scoping Review. JAMA Netw Open. 2025;8(7):e2522390. https://doi.org/10.1001/jamanetworkopen.2025.22390 ; https://pubmed.ncbi.nlm.nih.gov/40694348/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12284745/ [Source record E831](../../evidence/SOURCES.md#e831).
+
+[^hc-e182]: Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26. https://doi.org/10.1186/s12909-026-09320-6 ; https://pubmed.ncbi.nlm.nih.gov/42063033/ [Source record E182](../../evidence/SOURCES.md#e182).
+
+[^hc-e183]: Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study. JMIR Med Educ. 2026;12:e102908. https://doi.org/10.2196/102908 ; https://pubmed.ncbi.nlm.nih.gov/42873617/ [Source record E183](../../evidence/SOURCES.md#e183).

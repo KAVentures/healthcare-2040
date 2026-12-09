@@ -214,9 +214,11 @@
         "C214",
         "C215",
         "C216",
-        "C217"
+        "C217",
+        "C594",
+        "C595"
       ],
-      "qualification": "Existing service-model and educational evidence; not proof of proposed AI integration. Backcasting and existing integrated-care frameworks are methodological prior art; the high-capability end state is conditional, not a forecast. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
+      "qualification": "Existing service-model and educational evidence; not proof of proposed AI integration. Backcasting and existing integrated-care frameworks are methodological prior art; the high-capability end state is conditional, not a forecast. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Distinguish immediate scores, delayed learning, independent clinical competence, educational intervention fidelity and patient outcomes.",
       "review_status": "pending"
     },
     {

@@ -529,8 +529,8 @@
       "setting": "Preclinical pathology learners",
       "comparator": "Traditional preparation",
       "outcome": "Learning rubric and retention",
-      "existing_locator": "Official summary or indexed primary record; review 11",
-      "existing_limitations": "Immediate educational performance is not clinical competence; full appraisal pending.",
+      "existing_locator": "Indexed primary JMIR Results and limitations; PubMed 42873617; 2026-12-09",
+      "existing_limitations": "Usual preparation could include general AI; no pure no-AI comparison, two delayed exam items per case, no equivalence or patient outcome; direct publisher opening challenged and independent appraisal pending.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
