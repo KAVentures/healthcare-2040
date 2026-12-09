@@ -47,6 +47,10 @@ Inspect the complete AMALFI report, protocol and eventual longer follow-up; reco
 
 The publisher text now available through search confirms the primary endpoint and identifies 27 recruiting practices. Of 2,520 intervention participants, 2,126 returned a worn patch; 89 had AF detected by the patch. Mean anticoagulant exposure differed by 0.50 months (95% CI 0.24–0.75) over 2.5 years (C616). These are distinct denominators and outcomes. The authors did not formally adjust exploratory intervals for multiplicity. The abstract reports stroke ratio 1.08 (0.76–1.53), while the Results reports an event ratio 1.08 (0.77–1.51); retain both locators pending statistical-plan reconciliation. The manufacturer supplied patches, analysis and technician review in kind; local procurement costs must not be inferred from trial provision. [^hc-e841]
 
+### Protocol-to-results traceability
+
+The published protocol and main report belong to the same randomized trial. The protocol describes five-year follow-up and exploratory clinical outcomes; the main report evaluates the primary 2.5-year endpoint. Do not book future benefits as realized, count the protocol as replication, or infer prospective registration from publication date alone. A reviewer must retrieve the original registry versions and dated amendments, reconcile endpoint hierarchy and analysis populations against the statistical analysis plan, and distinguish missing follow-up from unpublished or not-yet-due outcomes. [^hc-e844][^hc-e841]
+
 ## Proposed comparative service
 
 Three locally eligible configurations: A, well-resourced ordinary care; B, conventional targeted screening with the same receiving team; C, otherwise matched screening with the explicitly versioned AI component. Define one common target population and invitation rules, exclusion criteria and independent clinical governance before allocation. If screening is already mandated locally, compare B and C rather than withhold required care. Symptomatic people remain entitled to appropriate existing evaluation independently of research participation.
@@ -145,3 +149,5 @@ For a hypothetical procurement dashboard, preserve the original assignment denom
 [^hc-e842]: Rakab MS, Shubietah A, Emara A, et al. Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data. Aging Clin Exp Res. 2026;38:234. https://doi.org/10.1007/s40520-026-03478-1 ; https://pubmed.ncbi.nlm.nih.gov/43052606/ [Source record E842](../../evidence/SOURCES.md#e842).
 
 [^hc-e843]: Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/ [Source record E843](../../evidence/SOURCES.md#e843).
+
+[^hc-e844]: Wijesurendra R, Pessoa-Amorim G, Buck G, et al. Active Monitoring for AtriaL FIbrillation (AMALFI): Rationale, protocol, and pilot for a pragmatic, randomized, controlled trial of remote screening for asymptomatic atrial fibrillation. Am Heart J. 2025;290:310–324. https://doi.org/10.1016/j.ahj.2025.07.004 ; https://pubmed.ncbi.nlm.nih.gov/40680808/ [Source record E844](../../evidence/SOURCES.md#e844).

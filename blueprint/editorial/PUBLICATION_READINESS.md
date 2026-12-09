@@ -278,3 +278,5 @@ PR #278 adds three randomized conventional screening trial anchors E838–E840 a
 Rechecked E838–E840 against indexed primary records, corrected E840 author-name format and E839 enrolled/ITT distinction and retrieval wording. Added E841–E843 and C612–C615 across all three books, comparative dossier and professional implementation. Direct Springer version-of-record HTML checked for E842; restricted primary records and E843 remain indexed-only. 1776 structural assertions passed; 0 errors and 0 warnings. Independent appraisal, full-text and supplement retrieval, native CLI and pinned core-queue refresh remain pending.
 
 9 December: AMALFI publisher sections retrieved; C616 registered and routed, author metadata completed, abstract/Results interval discrepancy retained. 1776 structural assertions passed; independent appraisal, supplement reconciliation and native CLI pending.
+
+9 December: AMALFI protocol E844 and C617 linked to all editions and reviewer package B. 1778 structural assertions passed; registry history and independent appraisal pending.

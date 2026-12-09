@@ -8073,6 +8073,36 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C617",
+      "priority": "first-pass",
+      "proposition": "The published AMALFI protocol specifies new AF detection at 2.5 years as primary and longer follow-up including time with known AF at five years; exploratory assessments include anticoagulation exposure and clinical events. These plans are not evidence of realized five-year effects.",
+      "design": "Protocol and corresponding randomized trial report",
+      "setting": "UK primary care",
+      "comparator": "Remote ECG patch versus usual care",
+      "outcome": "Protocol-defined outcomes and follow-up",
+      "existing_locator": "Indexed Oxford protocol PDF abstract and PubMed metadata; JAMA primary report, 2026-12-09",
+      "existing_limitations": "Protocol publication after recruitment; original registration history and amendments not independently reconciled. Same trial family, not replication.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E841",
+          "locator": "https://doi.org/10.1001/jama.2025.15440",
+          "preferred_source_id": "E841"
+        },
+        {
+          "id": "E844",
+          "locator": "https://doi.org/10.1016/j.ahj.2025.07.004",
+          "preferred_source_id": "E844"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

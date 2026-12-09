@@ -4323,3 +4323,8 @@ Direct Springer version-of-record HTML opened 2026-12-09 (published 17 August, v
 Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/
 
 Indexed primary publisher, PubMed and PMC Results/Methods checked 2026-12-09; direct publisher open unavailable. Search 14 October 2024; seven trials including invasive LOOP, pooled stroke/systemic embolism RR 0.932 (0.873–0.996); noninvasive-only sensitivity 0.942 (0.880–1.008). Different scope from E842; overlapping primary evidence, not independent trial replication. Author metadata beyond title not independently extracted; DOI and PMID identify report. Full text, supplement, deposited analysis code and independent appraisal pending.
+
+## E844
+Wijesurendra R, Pessoa-Amorim G, Buck G, et al. Active Monitoring for AtriaL FIbrillation (AMALFI): Rationale, protocol, and pilot for a pragmatic, randomized, controlled trial of remote screening for asymptomatic atrial fibrillation. Am Heart J. 2025;290:310–324. https://doi.org/10.1016/j.ahj.2025.07.004 ; https://pubmed.ncbi.nlm.nih.gov/40680808/
+
+Indexed PubMed bibliographic record and Oxford institutional protocol PDF excerpt checked 2026-12-09. Same trial family as E841 (ISRCTN15544176); protocol published online July 2025, after recruitment and before main report publication. Planned five-year follow-up and exploratory clinical outcomes are not completed results. Full protocol history, amendments, statistical analysis plan and independent appraisal pending.
