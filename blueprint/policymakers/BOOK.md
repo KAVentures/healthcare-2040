@@ -49,7 +49,7 @@ The policy choice is therefore between adding tools to today's processes and red
 
 ### The cost of failing to change
 
-There is a tendency to treat existing service arrangements as the neutral baseline and new technology as the only source of risk. That is not a sound basis for health policy. Waiting, missed diagnoses, incomplete follow-up and professional burden already matter. A new service must be compared with the actual alternative, including a feasible ordinary improvement. If a better configuration is independently established and appropriately authorized, avoiding unnecessary delay in its adoption becomes a legitimate objective.
+There is a tendency to treat existing service arrangements as the neutral baseline and new technology as the only source of risk. That is not a sound basis for health policy. Waiting, missed diagnoses, incomplete follow-up and professional burden already matter. A 2019 systematic review of 70 observational studies involving 337,025 patients estimated pooled preventable patient harm at 6% (95% CI 5–7%); among preventable harm, the pooled proportion classified as severe or leading to death was 12% (9–15%). Most evidence came from general hospitals, and settings and measurement methods differ. These estimates are historical evidence of a burden requiring improvement, not a local risk baseline, a directly comparable AI error rate, or an estimate of harm that AI could prevent (C582). [^hc-e827] A new service must be compared with the actual alternative, including a feasible ordinary improvement. If a better configuration is independently established and appropriately authorized, avoiding unnecessary delay in its adoption becomes a legitimate objective.
 
 This is not a reason to replace clinical evidence with optimism. There are several different costs of waiting. Necessary research can prevent harmful premature deployment. Preparing interoperable interfaces, evaluation and receiving services in parallel may make a later useful capability available sooner. Repeating unrelated work can consume the same clinical and methods capacity that would otherwise investigate consequential questions. Measure these costs separately.
 
@@ -1225,6 +1225,8 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e173]: The impact of hospital command centre on patient flow and data quality: findings from the UK National Health Service (2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/ [Source record E173](../../evidence/SOURCES.md#e173).
 
 [^hc-e189]: Heinz MV, Mackin DM, Trudeau BM, et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment. NEJM AI. 2025;2(4):AIoa2400802. https://doi.org/10.1056/AIoa2400802 ; https://pubmed.ncbi.nlm.nih.gov/42932588/ [Source record E189](../../evidence/SOURCES.md#e189).
+
+[^hc-e827]: Panagioti M, Khan K, Keers RN, et al. Prevalence, severity, and nature of preventable patient harm across medical care settings: systematic review and meta-analysis. BMJ. 2019;366:l4185. https://doi.org/10.1136/bmj.l4185 ; https://pubmed.ncbi.nlm.nih.gov/31315828/ [Source record E827](../../evidence/SOURCES.md#e827).
 
 [^hc-e190]: Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789 [Source record E190](../../evidence/SOURCES.md#e190).
 

@@ -3358,6 +3358,32 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C582",
+      "priority": "first-pass",
+      "proposition": "A 2019 systematic review of 70 observational studies involving 337,025 patients estimated pooled preventable patient harm prevalence of 6% (95% CI 5–7%); the pooled proportion of preventable harm classified as severe or leading to death was 12% (95% CI 9–15%).",
+      "design": "Systematic review and meta-analysis of observational studies",
+      "setting": "Medical care settings, primarily general hospitals, studies searched January 2000 to January 2019",
+      "comparator": "No randomized comparator",
+      "outcome": "Preventable patient harm prevalence and conditional severity proportion",
+      "existing_locator": "Direct PubMed primary abstract, Results, checked 2026-12-09",
+      "existing_limitations": "Heterogeneous settings and ascertainment; historical estimates, not current local risk or matched AI error comparator. Separate pooled proportions cannot be multiplied to infer a reliable severe-harm prevalence. Full text and independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E827",
+          "locator": "https://doi.org/10.1136/bmj.l4185",
+          "preferred_source_id": "E827"
+        }
+      ],
+      "themes": [
+        "T01",
+        "T05"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -21,7 +21,7 @@ You can read the first ten chapters as a complete introduction. The later chapte
 
 Imagine being able to explain your situation once rather than repeating the same information at several appointments. Imagine knowing who is responsible for a test result, whether a referral has been received and what happens next. Imagine a healthcare worker having more time to listen because less of the appointment is spent typing and looking for records.
 
-In some places, people struggle to obtain even basic services. In others, people have access to a healthcare system but spend months waiting for a particular kind of care. Technology cannot solve every problem, but it could change some of the reasons people wait or miss out on help.
+In some places, people struggle to obtain essential services. The WHO and World Bank's 2025 monitoring report estimates that 4.6 billion people lacked full coverage of essential services in 2023. That is not the number of people with no access whatsoever, nor the number a new technology could help. [^hc-e121][^hc-e155] In other settings, the challenge may be waiting for particular kinds of care. Technology cannot solve every problem, but it could change some of the reasons people wait or miss out on help.
 
 Artificial intelligence is becoming better at working with information. It can help organize records, search research, recognize some patterns and prepare explanations. In particular healthcare tasks, systems have already been studied that perform work once requiring a specialized reader or interpreter. Future improvements could make useful medical knowledge much easier to access.
 
@@ -127,7 +127,7 @@ A future service should be able to do more than write a convincing plan. It need
 
 ### How healthcare technology can become safer
 
-Medical AI can improve not only because models learn more, but because they receive better information, check important conclusions and are connected to reliable services. Researchers should test whether these improvements lead to better care for real patients. Existing healthcare also has errors and delays, so the right comparison is with the care people actually receive.
+Medical AI can improve not only because models learn more, but because they receive better information, check important conclusions and are connected to reliable services. Researchers should test whether these improvements lead to better care for real patients. Existing healthcare also has errors and delays, so the right comparison is with the care people actually receive. A 2019 review of studies from different medical settings estimated that about 6% of patients experienced harm considered preventable in the included studies. This is not a prediction of any individual's risk, nor proof that AI would prevent such harm. [^hc-e827]
 
 If a particular new service is shown to be better and can be used responsibly, there is value in making it available without unnecessary delay. If it is not yet reliable, further research or another approach may be better. People whose situation needs additional assessment must still be able to reach it. More automation is not itself the measure of progress.
 
@@ -979,6 +979,8 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e155]: WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025 [Source record E155](../../evidence/SOURCES.md#e155).
 
 [^hc-e189]: Heinz MV, Mackin DM, Trudeau BM, et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment. NEJM AI. 2025;2(4):AIoa2400802. https://doi.org/10.1056/AIoa2400802 ; https://pubmed.ncbi.nlm.nih.gov/42932588/ [Source record E189](../../evidence/SOURCES.md#e189).
+
+[^hc-e827]: Panagioti M, Khan K, Keers RN, et al. Prevalence, severity, and nature of preventable patient harm across medical care settings: systematic review and meta-analysis. BMJ. 2019;366:l4185. https://doi.org/10.1136/bmj.l4185 ; https://pubmed.ncbi.nlm.nih.gov/31315828/ [Source record E827](../../evidence/SOURCES.md#e827).
 
 [^hc-e190]: Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789 [Source record E190](../../evidence/SOURCES.md#e190).
 

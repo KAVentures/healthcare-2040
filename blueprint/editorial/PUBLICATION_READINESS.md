@@ -204,3 +204,7 @@ The three manuscripts were updated using E003 and E090, with secondary observati
 ## 9 December 2026 — mental-health oversight and pooled evidence
 
 All three manuscripts now distinguish symptom improvement from safe autonomous therapy. Rechecked E189 via direct primary PubMed abstract and Dartmouth institutional summary; E190 via direct JMIR Methods, Results and Discussion. C579–C581 registered, review assignments and generated release artifacts synchronized. Exact pure models passed 1742 release and 48 editorial structural assertions, zero errors or warnings; 826 sources, 581 claims, 69 themes, 229 heading references. Primary Therabot safety text and full supplements not accessible/reviewed; independent appraisal, native CLI and final approval pending. [Targeted recheck](MENTAL_HEALTH_RECHECK_2026_12_09.md).
+
+## 9 December 2026 — comparative baseline and workforce citation repair
+
+E827/C582 added after direct primary PubMed abstract check; E219 official announcement rechecked and missing professional-manuscript footnote restored. WHO online coverage summary rechecked. All three manuscripts updated; generated evidence release and reading map synchronized. Exact pure models passed 1744 evidence and 48 editorial structural assertions, zero errors or warnings; 827 sources, 582 claims, 69 themes, 229 heading references. Full patient-harm review, underlying Swedish report and independent appraisal remain pending. [Targeted recheck](BASELINE_HARM_AND_WORKFORCE_RECHECK_2026_12_09.md).
