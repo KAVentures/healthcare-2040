@@ -232,3 +232,7 @@ E039 and E511 rechecked; E829 and C589–C591 registered, routed to T05/T34. Thr
 ## 9 December 2026 — comparative-effect specification
 
 Registered E830–E831 and C592–C593, routed to T30; cited E314 in the professional core. All three manuscripts and informed-choice companion revised. Exact pure models passed 1752 evidence and 48 editorial assertions, no errors or warnings. Primary indexed records checked; direct PMC full-text access challenged, independent methods appraisal and native CLI pending. The [specification](PERSONALIZED_EFFECT_SPECIFICATION_2026_12_09.md) is a proposed design, not clinical authorization.
+
+## 9 December 2026 — refreshed core docket
+
+Pinned at 8c212cd3417ef32bea0336f7fcf8a0712ca69b57: 482 classified units, 161 with canonical footnotes, 321 without, 142 with cues and no canonical footnote. Exact core model re-executed 27 fixture checks; deterministic live compile passed. Native Git CLI execution, independent semantic and mathematical review, audience testing and publication approval remain pending. [Core review package](core-review/README.md).
