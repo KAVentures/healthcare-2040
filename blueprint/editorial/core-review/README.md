@@ -17,3 +17,7 @@ node blueprint/editorial/core-review-cli.mjs generate <40-character-commit-sha>
 ```
 
 The CLI reads pinned Git objects (no network, no shell expansion) and verifies the commit and book blob identity. `check` reconstructs the historical snapshot, not an assessment of unpinned HEAD drift. To create a current candidate after material changes, pin the new revision and regenerate. The pure compiler and fixture tests were run in isolated JavaScript; native filesystem/Git CLI execution and independent review remain pending. The [report](REPORT.md) and [queue](QUEUE.json) are review preparation only.
+
+## 9 December refresh
+
+The current [report](REPORT.md) and [queue](QUEUE.json) are pinned to 8c212cd3417ef32bea0336f7fcf8a0712ca69b57, following PR #268. The preceding 482-unit docket is preserved by [its exact Git revision](https://github.com/KAVentures/healthcare-2040/tree/27e40474c4d55305b75a17ab4162c7cb67b0ec60/blueprint/editorial/core-review). The current queue includes 482 units, all awaiting human review. Scope, cue and inference limitations remain unchanged.
