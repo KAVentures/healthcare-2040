@@ -224,3 +224,7 @@ E581/E582 rechecked; E828 registered; C277–C278 clarified and C586–C588 regi
 ## 9 December 2026 — complete classified core review queue
 
 At pinned revision 3e2716af4ad5f19e464a07b81b95e75c30cc44b7, generated 482 core review units (153 with canonical footnotes, 329 without, 149 without plus lexical cues). All classified core lines reconcile to review units or explicit exclusions; 27 fixture checks and deterministic live pure compilation passed. The [pinned core review package](core-review/README.md) covers the ten opening chapters and policy executive synthesis, not the specialist reference library. Cue-bearing units are review candidates, not proven uncited empirical claims. Native Git CLI execution, semantic citation support, human appraisal, audience testing and approval remain pending.
+
+## 9 December 2026 — core safety passage recheck
+
+E039 and E511 rechecked; E829 and C589–C591 registered, routed to T05/T34. Three manuscripts strengthened with direct source boundaries and qualified screening cost language; duplicate adjacent E038 references removed. Exact pure models passed 1748 evidence and 48 editorial assertions, zero structural errors or warnings. Primary documentation sources opened; Qazi final abstract indexed, full-text unavailable. The [core safety recheck](CORE_SAFETY_EVIDENCE_RECHECK_2026_12_09.md) includes proposed verification design. Independent appraisal and native CLI pending; prior core docket is historical.

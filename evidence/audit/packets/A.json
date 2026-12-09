@@ -3490,6 +3490,84 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C589",
+      "priority": "first-pass",
+      "proposition": "A 2025 cross-sectional held-out comparison of 100 discharged adult ED encounter notes reported 33/100 GPT-4-0613 summaries versus 10/100 GPT-3.5-turbo-0613 summaries free of all assessed error types. Among GPT-4 summaries, 10% had inaccuracies, 42% had unsupported information and 47% had clinically relevant omissions.",
+      "design": "Cross-sectional model comparison",
+      "setting": "Single US academic ED; selected historical discharge notes",
+      "comparator": "Two historical model versions applied to same notes",
+      "outcome": "Summary-level reviewer-classified errors",
+      "existing_locator": "Direct PMC12173386 Methods, Results and Figure 2, rechecked 2026-12-09",
+      "existing_limitations": "Selected note lengths and sections; overlapping error categories, reference note may be incomplete, not patient outcome or current model performance; no ordinary human-summary comparator.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E829",
+          "locator": "https://doi.org/10.1371/journal.pdig.0000899",
+          "preferred_source_id": "E829"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C590",
+      "priority": "first-pass",
+      "proposition": "In a post-hoc assessment of GPT-4 summary errors from the same study, mean potential-harm rating was 0.57/7 (SD 1.11); three individual errors were rated at least 4/7. A separate post-hoc exclusion of some redaction-related and unrecorded follow-up or return-instruction errors increased the error-free summary proportion from 33% to 47%.",
+      "design": "Post-hoc analyses",
+      "setting": "Same historical ED note evaluation",
+      "comparator": "Descriptive potential-harm scoring and post-hoc definition sensitivity",
+      "outcome": "Rated potential harm and error-free summary proportion",
+      "existing_locator": "Direct PMC12173386 Results and Discussion, checked 2026-12-09",
+      "existing_limitations": "Potential harm is not observed injury; ratings by one attending reviewer; excluded categories must not be interpreted as all clinically safe or prespecified.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E829",
+          "locator": "https://doi.org/10.1371/journal.pdig.0000899",
+          "preferred_source_id": "E829"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C591",
+      "priority": "first-pass",
+      "proposition": "A 2026 ambulatory ambient-scribe quality-improvement study reported clinician assessments of 356/7,545 generated drafts; 64 of 356 had omissions, 41 had hallucinations, and 19 of 356 contained errors rated as potentially serious or imminent risk if uncorrected.",
+      "design": "Prospective quality-improvement pilot",
+      "setting": "31 volunteer physicians, two-month 2024 pilot at UC Davis",
+      "comparator": "No randomized comparator; selected clinician-evaluated notes",
+      "outcome": "Draft error types and potential severity",
+      "existing_locator": "Direct JMIR Med Inform 2026 e86474 abstract, Methods and Results, checked 2026-12-09",
+      "existing_limitations": "4.7% evaluated; self-selected clinician review, categories may overlap, no estimate of actual injury or general population prevalence; no causal effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E511",
+          "locator": "https://doi.org/10.2196/86474",
+          "preferred_source_id": "E511"
+        }
+      ],
+      "themes": [
+        "T05",
+        "T34"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

@@ -8475,6 +8475,51 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Independently verify corrected measurement table, missing outcome data, instrument validation/retraction lineage, and intervention receipt versus completed care; separate from primary clinical outcome and avoid causal postallocation comparisons."
+    },
+    {
+      "claim": "C589",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E829"
+      ],
+      "theme_ids": [
+        "T05",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess note-level and error-level denominators, selected samples, historical model versions, severity-rating validity, clinically important omissions and unsupported content; no observed patient harm or authorization."
+    },
+    {
+      "claim": "C590",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E829"
+      ],
+      "theme_ids": [
+        "T05",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess note-level and error-level denominators, selected samples, historical model versions, severity-rating validity, clinically important omissions and unsupported content; no observed patient harm or authorization."
+    },
+    {
+      "claim": "C591",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E511"
+      ],
+      "theme_ids": [
+        "T05",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess note-level and error-level denominators, selected samples, historical model versions, severity-rating validity, clinically important omissions and unsupported content; no observed patient harm or authorization."
     }
   ]
 }
