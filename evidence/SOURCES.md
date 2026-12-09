@@ -927,14 +927,14 @@ Artificial Intelligence-Powered Rapid Identification of ST-Elevation Myocardial 
 Indexed primary abstract; all-cause mortality not significantly different. Full methods and subgroup outcomes pending.
 
 ## E189
-Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802
+Heinz MV, Mackin DM, Trudeau BM, et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment. NEJM AI. 2025;2(4):AIoa2400802. https://doi.org/10.1056/AIoa2400802 ; https://pubmed.ncbi.nlm.nih.gov/42932588/
 
-Opened PubMed abstract PMID 42932588; 210 adults, waitlist comparator, 4-week intervention and 8-week follow-up. No inference of equivalence to therapists or safety in emergencies.
+Direct primary PubMed abstract and Dartmouth CTBH institutional research summary (https://www.c4tbh.org/randomized-trial-of-a-generative-ai-chatbot-for-mental-health-treatment/) opened 2026-12-09; publisher full text and reproduced PDF inaccessible. NCT06013137; 210 adults, waitlist comparator, 4-week intervention and 8-week follow-up. Institutional summary reports 15 staff safety interventions and 13 output corrections; counts are occasions, not unique patients or measured harm. No inference of equivalence to therapists or safety in emergencies. Full protocol, primary safety text and independent appraisal pending.
 
 ## E190
-Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials (2026). https://www.jmir.org/2026/1/e108789/
+Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789
 
-Indexed review published November 2026; methodological limitations reported. Full risk-of-bias appraisal and overlap checks pending.
+Direct publisher HTML Methods, Results, Discussion and bibliographic record checked 2026-12-09; published 27 November 2026; search through 31 March 2026, PROSPERO CRD420251180679. 20 RCTs, 8,252 participants, heterogeneous behavioral settings; six depression and seven GAD-based anxiety trials pooled. 14 high overall risk of bias; pooled certainty very low per review authors. Depression sensitivity interval spans zero, anxiety interval spans zero; comparator subgroup tests inconclusive. Only eight trials documented safety monitoring or adverse-event reporting. Includes E189; no independent replication, full supplement or trial-level appraisal.
 
 ## E191
 Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770
