@@ -4293,3 +4293,18 @@ Direct publisher HTML Abstract, Methods, Results and Discussion opened 2026-12-0
 Adedinsewo DA, et al. Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial. Nat Med. 2024;30:2897–2906. https://doi.org/10.1038/s41591-024-03243-9 ; https://pubmed.ncbi.nlm.nih.gov/39223284/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/
 
 Direct Nature HTML Results, Methods and Discussion opened 2026-12-09. SPEC-AI Nigeria, six centers, 1,232 randomized; 1,195 baseline-assessed mITT, 587/608. Bundled digital stethoscope, asynchronous 12-lead ECG, baseline echo only in intervention. Distinct device-specific detection outcomes; 12 versus 3 deaths, exploratory HR 4.20 (1.18–14.87). Authors propose differential ascertainment as a possible explanation, not established causation or refutation of harm. Review includes this trial; do not infer safety from no reported study-participation-related serious adverse events. Independent appraisal and supplementary/registry review pending.
+
+## E838
+Svennberg E, Friberg L, Frykman V, et al. Clinical outcomes in systematic screening for atrial fibrillation (STROKESTOP): a multicentre, parallel group, unmasked, randomised controlled trial. Lancet. 2021;398:1498–1506. https://doi.org/10.1016/S0140-6736(21)01637-8 ; https://pubmed.ncbi.nlm.nih.gov/34469764/
+
+Indexed primary PubMed abstract and publisher abstract metadata rechecked 2026-12-09; direct opens blocked. Swedish invitation trial; 28,768 allocated, 27,975 analyzed following reported pre-invitation exclusions; 7,165/13,979 invitees participated. Median 6.9 years. Broad composite of stroke, systemic embolism, hospitalized bleeding and all-cause death HR 0.96 (95% CI 0.92–1.00; P=.045). Rounded interval and P value as reported. Not a stroke-specific benefit, participant-only causal effect or AI trial. Industry and public/charitable funding listed. Full report, exclusions, correction status and independent appraisal pending.
+
+## E839
+Lopes RD, Atlas SJ, Go AS, et al. Effect of Screening for Undiagnosed Atrial Fibrillation on Stroke Prevention. J Am Coll Cardiol. 2024;84(21):2073–2084. https://doi.org/10.1016/j.jacc.2024.08.019 ; https://pubmed.ncbi.nlm.nih.gov/39230544/
+
+Direct PubMed primary abstract, trial identifier and disclosures opened 2026-12-09. GUARD-AF, NCT04126486, 149 US primary-care sites, 11,905 randomized ITT participants, premature enrollment termination during COVID-19; median 15.3 months. Stroke hospitalization HR 1.10 (95% CI 0.69–1.75); bleeding hospitalization HR 0.87 (0.60–1.26). Low event rates and wide intervals; no equivalence claim. Funded by Bristol Myers Squibb/Pfizer Alliance; industry affiliations and disclosures listed. Conventional patch-monitor strategy, not incremental AI. Full report and independent appraisal pending.
+
+## E840
+Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/
+
+Indexed primary PubMed abstract and publisher DOI metadata checked 2026-12-09; direct PubMed access challenged. Swedish population-based invitation to biomarker-guided ECG screening; median 5.1 years, stroke/systemic embolism HR 0.96 (95% CI 0.86–1.06). Not a demonstrated superiority effect or equivalence. Do not equate this endpoint with STROKESTOP I's broad composite. Full text, analysis populations, other primary outcome, disclosures and independent appraisal pending.
