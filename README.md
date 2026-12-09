@@ -14,6 +14,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Read the blueprint
 
+[Comparative atrial fibrillation screening evidence and service evaluation](research/evidence-reviews/2026-af-screening-comparators.md): four conventional randomized strategies, distinct clinical outcomes, proposed comparative pathway, capacity worksheet and eighteen acceptance exercises; independent appraisal pending.
+
 [Service commissioning and evaluation dossier](implementation/portfolio/commissioning-dossier/README.md): staged decisions, implementation and clinical outcome measures, specialty examples and a reusable decision record.
 
 [Preventive pathway assurance protocol](implementation/portfolio/commissioning-dossier/PREVENTIVE_PATHWAY_ASSURANCE.md): evaluate detection, decision, delivery, patient benefit, harm and displaced care separately.
