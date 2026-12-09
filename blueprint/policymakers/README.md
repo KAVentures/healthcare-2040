@@ -36,3 +36,8 @@ This is an initial proposed policy framework; legal and empirical details requir
 - [Shared resilience without exporting unmet need](mutual-aid.md)
 
 [Six practical policy decision cards](DECISION_CARDS.md) · [Audience review toolkit](../editorial/audience-review/README.md). Proposed decision and review exercises; use locally verified evidence and authority.
+
+### Bringing a specific maternity measurement closer to patients
+
+A narrow measurement service should be commissioned together with qualified review, receiving appointments, transport and follow-up. The [antenatal transfer and commissioning guide](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md) compares conventional service strengthening against a bounded AI addition. It contains source-checked evidence, a fictional budget/capacity exercise and explicit independent review requirements. Do not equate the number of devices or estimates with completed care.
+

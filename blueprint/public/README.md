@@ -32,3 +32,8 @@ We believe technological progress can be used to strengthen healthcare's human p
 - [Collaboration should make care easier, not leave responsibility unclear](mutual-aid.md)
 
 [Plain-language glossary](GLOSSARY.md) · [Help make the guide accessible](ACCESSIBILITY_REVIEW.md). These are working materials for proposed reader review; no actual participant feedback has been collected.
+
+### Pregnancy care closer to home
+
+One future possibility is that portable equipment helps healthcare staff make a particular pregnancy measurement closer to where people live. That does not replace all examinations or treatment. People should still be able to get appropriate help if the equipment cannot provide a result or they choose a different route. Read the [maternity service example](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md), which explains what researchers have and have not shown.
+
