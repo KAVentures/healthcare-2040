@@ -8676,6 +8676,95 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess allocation and missingness, protocol history, actual exposure, predictive calibration and utility; distinguish aggregate reproduction from patient-level analysis and restricted-variable limitations."
+    },
+    {
+      "claim": "C603",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E716"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
+    },
+    {
+      "claim": "C604",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E836"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
+    },
+    {
+      "claim": "C605",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E836"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
+    },
+    {
+      "claim": "C606",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E837"
+      ],
+      "theme_ids": [
+        "T40",
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
+    },
+    {
+      "claim": "C607",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E837"
+      ],
+      "theme_ids": [
+        "T40",
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
+    },
+    {
+      "claim": "C608",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E717",
+        "E716",
+        "E836",
+        "E837"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
     }
   ]
 }

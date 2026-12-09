@@ -56,3 +56,7 @@ E323, E353 and E524 concern different populations, allocation methods and servic
 ## PRIMA-AI transplant trial
 
 E710 (trial), E711 (protocol) and E835 (public deposit) share NCT06056518. The result abstract has a truncated identifier. Preserve original and amended follow-up, randomized outcome and prospective within-cohort discrimination separately. Public analysis materials omit physician and potentially identifying free-text variables; independent reproduction not completed. See [dated review](../../../blueprint/editorial/TRANSPLANT_PREDICTION_ACTION_RECHECK_2026_12_09.md).
+
+## Cardiovascular detection and outcome trial identities
+
+E717 synthesizes E716 (NCT04000087), E836 (NCT05117970) and E837 (SPEC-AI Nigeria); the review is not an independent trial. E836 differs in registry and primary endpoint from the 90-day mortality trial E187/E718 (NCT05118035); participant overlap has not been independently assessed. E837's multiple device-specific outcomes share randomized groups and are not separate randomized device comparisons. [Primary-study audit](../../../blueprint/editorial/CARDIOVASCULAR_CONSTITUENT_RECHECK_2026_12_09.md).

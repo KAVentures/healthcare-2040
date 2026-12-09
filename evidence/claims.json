@@ -6239,14 +6239,14 @@
       "sources": [
         "E716"
       ],
-      "locator": "Indexed primary abstract",
+      "locator": "Direct Nature publisher abstract, 2026-12-09",
       "setting": "Routine-care ECG, cluster-randomized clinical teams",
       "comparator": "Access to AI result versus usual care",
       "outcome": "New low EF diagnosis",
       "design": "Pragmatic cluster randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Rounded proportions; diagnosis is not patient benefit; cluster analysis and missingness require full report."
+      "limitations": "Rounded proportions; 120 team clusters; subgroup echo use differs from overall use; full article subscription-restricted. No patient-outcome benefit established."
     },
     {
       "id": "C389",
@@ -6255,14 +6255,14 @@
       "sources": [
         "E717"
       ],
-      "locator": "PMC Results 3.2–3.3.1",
+      "locator": "Indexed primary E717 Results 3.2–3.3.1 and Table 1, rechecked 2026-12-09",
       "setting": "US, Taiwan and Nigerian trial settings",
       "comparator": "AI-enabled screening versus usual care",
       "outcome": "New low EF diagnosis",
       "design": "Systematic review of RCTs",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Includes EAGLE and related registered trials; intervention and threshold heterogeneity; other estimates and participant totals in same review differ. Not mortality evidence."
+      "limitations": "E716/E836/E837 constituent trials; 37,467 mixes two randomized counts and Nigeria mITT count (C608). Not an all-randomized denominator or effective sample size. Different devices and thresholds; pooled estimate/certainty inconsistencies remain. No mortality inference."
     },
     {
       "id": "C390",
@@ -6278,7 +6278,7 @@
       "design": "Source-integrity observation",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Do not select a favorable certainty rating or invent reconciliation. Independent appraisal and supplementary analysis required."
+      "limitations": "Prior direct PMC check 2026-12-06; indexed review and constituent primary records rechecked 2026-12-09. Direct review reopening blocked. Denominator reconciliation does not resolve pooled estimates or certainty; no favorable grade selected."
     },
     {
       "id": "C391",
@@ -9689,6 +9689,105 @@
       "outcome": "Reproducibility boundary",
       "design": "Data-availability and metadata observation",
       "limitations": "No patient-level data retrieved or reanalyzed. Not proof of reproduction, equivalent models or independent replication; protect privacy and distinguish analyses requiring restricted variables."
+    },
+    {
+      "id": "C603",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "EAGLE reported overall echocardiography use 19.2% versus 18.2% (P=.17), but among participants with positive AI-ECGs, 49.6% versus 38.1% (P<.001), intervention versus control.",
+      "sources": [
+        "E716"
+      ],
+      "locator": "Direct Nature publisher abstract, 2026-12-09",
+      "setting": "120 randomized primary-care teams; 22,641 patients",
+      "comparator": "Access to AI result versus usual care",
+      "outcome": "Overall and AI-positive-subset echo utilization",
+      "design": "Pragmatic cluster randomized trial",
+      "limitations": "Rounded proportions and conditional subset; not equivalence, proof of no receiving workload or universal referral rule. Full article restricted."
+    },
+    {
+      "id": "C604",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "The Taiwan inpatient low-EF trial NCT05117970 analyzed 13,631 patients (6,840 versus 6,791); reported newly diagnosed EF ≤50% within 30 days in 1.5% versus 1.1%, mixed-effects Cox HR 1.50 (95% CI 1.11–2.03).",
+      "sources": [
+        "E836"
+      ],
+      "locator": "Direct BMC Medicine HTML Abstract, Methods and Results: Primary endpoint, 2026-12-09",
+      "setting": "Noncardiology inpatients at one Taiwan center",
+      "comparator": "AI-ECG result/alert versus usual care",
+      "outcome": "Diagnosis of low EF",
+      "design": "Pragmatic patient-level randomized trial",
+      "limitations": "Medical-record-number allocation, different risk-group index times and censored follow-up require appraisal. HR not RR, detection not treatment benefit. Distinct registry from E187; participant overlap not assessed."
+    },
+    {
+      "id": "C605",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "The same Taiwan trial reported 30-day mortality HR 1.00 (95% CI 0.84–1.17) and echo use HR 1.00 (0.92–1.09); post hoc cardiology consultation proportions among high-risk patients were 29.3% versus 23.5%.",
+      "sources": [
+        "E836"
+      ],
+      "locator": "Direct BMC Medicine HTML Results: Secondary endpoints and Post-hoc analysis, 2026-12-09",
+      "setting": "Same inpatient trial",
+      "comparator": "AI-ECG result/alert versus usual care",
+      "outcome": "Mortality, echo use and exploratory consultation",
+      "design": "Secondary and post hoc trial analyses",
+      "limitations": "Not equivalence or evidence of no increased specialist work; post hoc consultation not causal mediation. Not independent replication of E187; independent appraisal pending."
+    },
+    {
+      "id": "C606",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "In SPEC-AI Nigeria, 1,232 pregnant/postpartum participants were randomized and 1,195 completed baseline (587 intervention, 608 control). The digital-stethoscope endpoint detected LVSD in 24/587 versus 12/608 (OR 2.12, 95% CI 1.05–4.27); the US FDA-cleared 12-lead algorithm endpoint was 20/587 versus 12/608 (OR 1.75, 0.85–3.62).",
+      "sources": [
+        "E837"
+      ],
+      "locator": "Direct Nature HTML Results, Table 2 and Methods, 2026-12-09",
+      "setting": "Six Nigerian obstetric centers",
+      "comparator": "Combined screening configuration versus attention control/usual obstetric care",
+      "outcome": "Device-specific detected LVSD",
+      "design": "Open-label pragmatic randomized trial, mITT",
+      "limitations": "Baseline echo only intervention; different access and timing; device-specific endpoints within same randomized arms are not independent device-versus-device contrasts. Full randomized sensitivity analysis assumes excluded participants have normal EF. Not patient outcome or stand-alone ECG efficacy."
+    },
+    {
+      "id": "C607",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "SPEC-AI Nigeria reported 12/587 versus 3/608 all-cause deaths (exploratory HR 4.20, 95% CI 1.18–14.87), and 5 versus 3 cardiovascular deaths (HR 1.75, 0.42–7.33).",
+      "sources": [
+        "E837"
+      ],
+      "locator": "Direct Nature HTML Results: Other prespecified exploratory outcomes and Discussion, 2026-12-09",
+      "setting": "Same obstetric screening trial, mITT cohort",
+      "comparator": "Combined screening versus control",
+      "outcome": "All-cause and cardiovascular mortality",
+      "design": "Exploratory trial outcomes",
+      "limitations": "Only 15 deaths; wide intervals, limited follow-up, medical-record/telephone ascertainment and possible differential reporting. Authors' hypotheses do not establish cause. Preserve safety signal; no causal claim of device-related death or universal harm. No study-participation-related serious adverse events reported is a different endpoint."
+    },
+    {
+      "id": "C608",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "The E717 review's stated 37,467 participants equals EAGLE 22,641 plus Taiwan 13,631 plus Nigeria 1,195 baseline-assessed mITT participants; summing the three reported randomized counts instead gives 37,504 (Nigeria 1,232).",
+      "sources": [
+        "E717",
+        "E716",
+        "E836",
+        "E837"
+      ],
+      "locator": "E717 indexed Results 3.2/Table 1; directly opened primary trial abstracts and Results, 2026-12-09; aggregate integer arithmetic",
+      "setting": "Three constituent trials",
+      "comparator": "Reported review count versus randomized counts",
+      "outcome": "Analysis denominator reconciliation",
+      "design": "Source-integrity observation",
+      "limitations": "Not a corrected meta-analysis, independently verified pooled outcome denominator or effective sample size. E717's clustering adjustment and GRADE/estimate discrepancies unresolved; no new certainty grading."
     }
   ]
 }

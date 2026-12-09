@@ -6,6 +6,10 @@
 
 C059 (E191): the 2024 prospective study met its specific equivalence margin for gestational-age estimation with novice-acquired sweeps. C583–C585 (E192): a 2026 prospective diagnostic study found noninferiority for an adapted model in a defined primary window, not for every device or pregnancy. Both assess measurement accuracy, not the adequacy of a complete obstetric ultrasound or maternal/neonatal outcomes. [^hc-e191][^hc-e192] See the [transfer and commissioning guide](../workforce/ANTENATAL_MEASUREMENT_TRANSFER.md) for study-specific boundaries and a proposed service evaluation. Independent appraisal remains pending.
 
+### Cardio-obstetric screening evidence and harm ascertainment
+
+SPEC-AI Nigeria tested a combined screening service, not an isolated 12-lead device. Its digital-stethoscope detection outcome improved, but 12-lead detection was inconclusive and exploratory all-cause mortality was higher (12/587 versus 3/608); differential ascertainment is a proposed explanation, not established. [^hc-e837] Independently appraise safety, access and receiving care before any deployment decision. See [the primary-study audit](../../blueprint/editorial/CARDIOVASCULAR_CONSTITUENT_RECHECK_2026_12_09.md).
+
 ## Operating design
 
 Design accessible antenatal routes, reliable image acquisition, defined measurement, source-linked documentation and referral when the task is not applicable. Keep full fetal assessment and maternity emergencies outside a narrow measurement envelope.
@@ -66,3 +70,5 @@ The [maternity complete-pathway companion](../../research/evidence-reviews/2026-
 [^hc-e694]: Williams EV, Goranitis I, Oppong R, et al. A cost-effectiveness analysis of early detection and bundled treatment of postpartum hemorrhage alongside the E-MOTIVE trial. Nat Med. 2024;30(8):2343–2348. https://doi.org/10.1038/s41591-024-03069-5 ; https://pubmed.ncbi.nlm.nih.gov/38844798/ [Source record E694](../../evidence/SOURCES.md#e694).
 
 [^hc-e695]: World Health Organization. Maternal mortality. Fact sheet, 7 April 2025. https://www.who.int/news-room/fact-sheets/detail/maternal-mortality ; underlying interagency estimates: Trends in maternal mortality 2000 to 2023. https://www.who.int/publications/i/item/9789240108462 [Source record E695](../../evidence/SOURCES.md#e695).
+
+[^hc-e837]: Adedinsewo DA, et al. Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial. Nat Med. 2024;30:2897–2906. https://doi.org/10.1038/s41591-024-03243-9 ; https://pubmed.ncbi.nlm.nih.gov/39223284/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/ [Source record E837](../../evidence/SOURCES.md#e837).

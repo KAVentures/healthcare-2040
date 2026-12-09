@@ -968,9 +968,11 @@
         "C059",
         "C583",
         "C584",
-        "C585"
+        "C585",
+        "C606",
+        "C607"
       ],
-      "qualification": "Official population estimate, distinct conventional monitoring trials, cluster/time confounding, beneficial bundle and linked economic analysis. Separate maternal/infant denominators, process, clinical outcomes and AI increment. Distinguish E191 equivalence from adapted E192 noninferiority, device and site scope, and exploratory late-window counterevidence; neither demonstrates clinical outcomes.",
+      "qualification": "Official population estimate, distinct conventional monitoring trials, cluster/time confounding, beneficial bundle and linked economic analysis. Separate maternal/infant denominators, process, clinical outcomes and AI increment. Distinguish E191 equivalence from adapted E192 noninferiority, device and site scope, and exploratory late-window counterevidence; neither demonstrates clinical outcomes. Include SPEC-AI Nigeria device-specific detection and exploratory all-cause mortality signal, with ascertainment limitations and no inferred causal harm.",
       "review_status": "pending"
     },
     {
@@ -1086,9 +1088,15 @@
         "C390",
         "C391",
         "C392",
-        "C393"
+        "C393",
+        "C603",
+        "C604",
+        "C605",
+        "C606",
+        "C607",
+        "C608"
       ],
-      "qualification": "Separate diagnostic yield, patient-level mortality, linked economic report, conventional monitoring counterevidence and review reporting discrepancies. No universal screening or treatment rule.",
+      "qualification": "Separate diagnostic yield, patient-level mortality, linked economic report, conventional monitoring counterevidence and review reporting discrepancies. No universal screening or treatment rule. Distinguish EAGLE subgroup utilization, Taiwan 30-day diagnostic and exploratory mortality outcomes, Nigeria combined-device diagnostic and mortality outcomes, and mixed analysis population in the review.",
       "review_status": "pending"
     },
     {

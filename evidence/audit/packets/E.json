@@ -961,6 +961,46 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C608",
+      "priority": "first-pass",
+      "proposition": "The E717 review's stated 37,467 participants equals EAGLE 22,641 plus Taiwan 13,631 plus Nigeria 1,195 baseline-assessed mITT participants; summing the three reported randomized counts instead gives 37,504 (Nigeria 1,232).",
+      "design": "Source-integrity observation",
+      "setting": "Three constituent trials",
+      "comparator": "Reported review count versus randomized counts",
+      "outcome": "Analysis denominator reconciliation",
+      "existing_locator": "E717 indexed Results 3.2/Table 1; directly opened primary trial abstracts and Results, 2026-12-09; aggregate integer arithmetic",
+      "existing_limitations": "Not a corrected meta-analysis, independently verified pooled outcome denominator or effective sample size. E717's clustering adjustment and GRADE/estimate discrepancies unresolved; no new certainty grading.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E716",
+          "locator": "https://doi.org/10.1038/s41591-021-01335-4",
+          "preferred_source_id": "E716"
+        },
+        {
+          "id": "E717",
+          "locator": "https://doi.org/10.1111/anec.70248",
+          "preferred_source_id": "E717"
+        },
+        {
+          "id": "E836",
+          "locator": "https://doi.org/10.1186/s12916-025-04190-z",
+          "preferred_source_id": "E836"
+        },
+        {
+          "id": "E837",
+          "locator": "https://doi.org/10.1038/s41591-024-03243-9",
+          "preferred_source_id": "E837"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

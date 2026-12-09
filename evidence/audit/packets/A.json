@@ -2073,8 +2073,8 @@
       "setting": "Routine-care ECG, cluster-randomized clinical teams",
       "comparator": "Access to AI result versus usual care",
       "outcome": "New low EF diagnosis",
-      "existing_locator": "Indexed primary abstract",
-      "existing_limitations": "Rounded proportions; diagnosis is not patient benefit; cluster analysis and missingness require full report.",
+      "existing_locator": "Direct Nature publisher abstract, 2026-12-09",
+      "existing_limitations": "Rounded proportions; 120 team clusters; subgroup echo use differs from overall use; full article subscription-restricted. No patient-outcome benefit established.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -2098,8 +2098,8 @@
       "setting": "US, Taiwan and Nigerian trial settings",
       "comparator": "AI-enabled screening versus usual care",
       "outcome": "New low EF diagnosis",
-      "existing_locator": "PMC Results 3.2–3.3.1",
-      "existing_limitations": "Includes EAGLE and related registered trials; intervention and threshold heterogeneity; other estimates and participant totals in same review differ. Not mortality evidence.",
+      "existing_locator": "Indexed primary E717 Results 3.2–3.3.1 and Table 1, rechecked 2026-12-09",
+      "existing_limitations": "E716/E836/E837 constituent trials; 37,467 mixes two randomized counts and Nigeria mITT count (C608). Not an all-randomized denominator or effective sample size. Different devices and thresholds; pooled estimate/certainty inconsistencies remain. No mortality inference.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -2124,7 +2124,7 @@
       "comparator": "Narrative versus table",
       "outcome": "Internal reporting consistency",
       "existing_locator": "PMC Results 3.3, Table 2 and Summary",
-      "existing_limitations": "Do not select a favorable certainty rating or invent reconciliation. Independent appraisal and supplementary analysis required.",
+      "existing_limitations": "Prior direct PMC check 2026-12-06; indexed review and constituent primary records rechecked 2026-12-09. Direct review reopening blocked. Denominator reconciliation does not resolve pooled estimates or certainty; no favorable grade selected.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
