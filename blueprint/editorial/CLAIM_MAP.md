@@ -190,3 +190,7 @@ C029 corrected to analyzed denominators, and C542 added under T02 for the interv
 ## 9 December 2026 — antenatal measurement transfer
 
 T40 now includes C059 and C583–C585 alongside C350–C357. The [commissioning guide](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md) separates the 2024 equivalence and 2026 adapted-model noninferiority designs, retains exploratory late-window counterevidence, and specifies a proposed comparative service evaluation. All three manuscripts contain the qualified evidence. Independent appraisal pending.
+
+## 9 December 2026 — medication measurement and correction lineage
+
+T27 now also includes C586–C588: corrected-table adherence measurement, cited validation-paper retraction and conditional intervention fidelity. C277–C278 clarified. E828 is a retraction notice for a cited validation paper, not a second clinical trial. [Dated recheck](MEDICATION_MEASUREMENT_RECHECK_2026_12_09.md). All three manuscripts include the qualifications; independent appraisal pending.

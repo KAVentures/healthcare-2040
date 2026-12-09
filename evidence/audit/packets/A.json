@@ -3460,6 +3460,36 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C587",
+      "priority": "first-pass",
+      "proposition": "The 2008 adherence-instrument validation paper cited as reference 35 of OPERAM was retracted in 2023; the journal notice identifies misleading statistical results concerning sensitivity and specificity.",
+      "design": "Publisher retraction notice",
+      "setting": "Validation paper, not the OPERAM trial",
+      "comparator": "Not applicable",
+      "outcome": "Bibliographic retraction and measurement validity concern",
+      "existing_locator": "Direct primary PMC8276068 reference 35; direct Wiley retraction notice, checked 2026-12-09",
+      "existing_limitations": "Does not establish that all uses of the instrument are invalid or that adjudicated OPERAM clinical outcomes are affected. Need independent, population-appropriate measurement appraisal; do not reproduce the proprietary questionnaire.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E581",
+          "locator": "https://doi.org/10.1136/bmj.n1585",
+          "preferred_source_id": "E581"
+        },
+        {
+          "id": "E828",
+          "locator": "https://doi.org/10.1111/jch.14718",
+          "preferred_source_id": "E828"
+        }
+      ],
+      "themes": [
+        "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

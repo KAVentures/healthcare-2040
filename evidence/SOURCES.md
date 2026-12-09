@@ -3008,12 +3008,12 @@ Primary PubMed abstract and conflict disclosure inspected 2026-12-04. Three clus
 ## E581
 Blum MR et al. Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM): cluster randomised controlled trial. BMJ. 2021;374:n1585. https://doi.org/10.1136/bmj.n1585 ; https://pubmed.ncbi.nlm.nih.gov/34257088/
 
-Indexed primary abstract and linked correction E582 inspected 2026-12-04. Four countries; competing death and selected adherence analyses; no AI-specific effect.
+Indexed primary abstract and linked correction E582 inspected 2026-12-04. Direct primary PMC HTML (https://pmc.ncbi.nlm.nih.gov/articles/PMC8276068/), Methods, Tables 1, 2, 4 and 5, and references rechecked 2026-12-09. Main mixed-effects Cox cause-specific HR 0.95 (0.77–1.17), with censoring at death; separate competing-risk sensitivity analysis, not a cumulative incidence ratio. The currently displayed adherence rows include varying follow-up denominators; the instrument's cited 2008 validation paper was retracted in 2023 (E828). Do not use this to discredit unrelated adjudicated outcomes. Full supplementary and independent appraisal pending; no AI-specific effect.
 
 ## E582
 Corrections: Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM). BMJ. 2022;379:o2859. https://doi.org/10.1136/bmj.o2859 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9713625/
 
-Full correction text opened 2026-12-04. Error in Morisky adherence score calculation required revision of Tables 1 and 5 and supplementary eTable 7; conclusions unchanged per correction. Same study family as E581.
+Full correction text opened 2026-12-04; indexed primary notice rechecked 2026-12-09, direct correction open challenged. Error in Morisky adherence score calculation required revision of Tables 1 and 5 and supplementary eTable 7; conclusions unchanged per correction. Direct E581 HTML now inspected for displayed adherence rows; original table versions and corrected supplement not compared. Same study family as E581. Distinct from the 2023 retraction of a cited validation study (E828).
 
 ## E583
 O'Mahony D et al. Prevention of adverse drug reactions in hospitalized older patients with multi-morbidity and polypharmacy: the SENATOR randomized controlled clinical trial. Age Ageing. 2020;49:605–614. https://doi.org/10.1093/ageing/afaa072 ; https://pubmed.ncbi.nlm.nih.gov/32484850/
@@ -4243,3 +4243,8 @@ Direct PubMed metadata inspected 2026-12-08; explicitly an erratum for E236/PMID
 Panagioti M, Khan K, Keers RN, et al. Prevalence, severity, and nature of preventable patient harm across medical care settings: systematic review and meta-analysis. BMJ. 2019;366:l4185. https://doi.org/10.1136/bmj.l4185 ; https://pubmed.ncbi.nlm.nih.gov/31315828/
 
 Direct primary PubMed abstract and bibliographic record checked 2026-12-09; PMC and publisher full HTML inaccessible. 70 observational studies, 337,025 patients; pooled preventable harm prevalence 6% (95% CI 5–7%), severe or fatal proportion among preventable harm 12% (9–15%). Most evidence from general hospitals; heterogeneous settings and measurement methods. Historical population synthesis, not matched AI comparison, present local incidence or AI-preventable fraction. Full methods, subgroup estimates and independent appraisal pending.
+
+## E828
+Retraction Statement: Predictive validity of a medication adherence measure in an outpatient setting. J Clin Hypertens (Greenwich). 2023;25(9):889. https://doi.org/10.1111/jch.14718 ; https://pubmed.ncbi.nlm.nih.gov/37594022/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10497024/
+
+Direct publisher HTML notice and PubMed indexed metadata checked 2026-12-09. Published online 18 August 2023. Retracts Morisky DE et al. 2008 (https://doi.org/10.1111/j.1751-7176.2008.07572.x; PMID 18453793) after the journal's independent statistical review of reported sensitivity and specificity. The retracted article is reference 35 of E581, not E581 itself. This is a measurement-validity review trigger, not evidence that all uses of the instrument or the OPERAM primary clinical outcome are invalid. Independent assessment of target-population measurement properties pending.
