@@ -477,6 +477,10 @@ Start at the destination: a patient can reach suitable medical intelligence thro
 
 Early preparation can be valuable even if the strongest clinical capabilities arrive later. Conversely, premature purchases can become obsolete. The project's [end-state programme](../../implementation/end-state/README.md) compares rapid, uneven, constrained and shared-component failure scenarios. Its dependency model illustrates why reducing a noncritical technical delay need not accelerate the overall service. Use these conditional mechanisms to guide local research and preparation, not to promise a date for clinical autonomy.
 
+### Fund the transition from pilot to routine care
+
+A favorable pilot result is not a recurring appropriation. A proposed continuity compact should identify actual payers, recurring cost, receiving-team capacity and funded recovery before expansion. Require time-phased cash stress tests with delayed or absent savings; a positive year-end balance can conceal an earlier inability to meet obligations. Fund useful services explicitly where the clinical value warrants additional expenditure; never treat released time as realized cash. Preserve independent safety and access gates even when economics are favorable. [Continuity compact and synthetic example](../../implementation/portfolio/commissioning-dossier/PILOT_TO_ROUTINE_SERVICE.md).
+
 ### The first budget is a decision about services
 
 A transformation budget should separate common infrastructure and evaluation from candidate implementation, actual receiving capacity, workforce preparation and continuity. A service license is not the complete cost of a healthcare pathway. A budget that buys diagnostic intelligence but omits confirmation and treatment may deliver no meaningful access improvement.

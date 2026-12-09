@@ -18,6 +18,9 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 [Service commissioning and evaluation dossier](implementation/portfolio/commissioning-dossier/README.md): staged decisions, implementation and clinical outcome measures, specialty examples and a reusable decision record.
 
+[Pilot-to-routine service continuity compact](implementation/portfolio/commissioning-dossier/PILOT_TO_ROUTINE_SERVICE.md): explicit transition funding, receiving capacity, protected exit liquidity and synthetic cash stress tests.
+
+
 [Preventive pathway assurance protocol](implementation/portfolio/commissioning-dossier/PREVENTIVE_PATHWAY_ASSURANCE.md): evaluate detection, decision, delivery, patient benefit, harm and displaced care separately.
 
 [Post-infection recovery and accountable monitoring](implementation/workforce/POST_INFECTION_RECOVERY.md) · [Targeted evidence review](research/evidence-reviews/2026-post-infection-recovery.md).

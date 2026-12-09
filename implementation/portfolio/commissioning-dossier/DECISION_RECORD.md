@@ -89,6 +89,10 @@ Record one of the proposed decisions (or a locally appropriate alternative): pre
 | Review date/event and accountable owner | |
 | Version and evidence links | |
 
+### Transition funding annex
+
+Attach the [continuity compact](PILOT_TO_ROUTINE_SERVICE.md) with actual payer and due-date commitments, receiving-service staffing, unrestricted liquidity by period, reserve and recovery requirements, delayed/no-savings scenarios, and the accountable decision if financing or clinical gates fail. Separate projected from realized cash and verify intra-period timing. No annex confers permission to continue an unsafe service.
+
 ## F. After-action record
 
 Retain prior decision evidence; add actual clinical outcomes, implementation results, resource/cash impact, incidents, deviations, unresolved obligations, independent review and next decision. If a concern is identified, act under the approved clinical and incident process rather than waiting for the scheduled investment review.
