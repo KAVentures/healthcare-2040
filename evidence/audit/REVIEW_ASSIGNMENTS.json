@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -888,7 +888,8 @@
         "E191"
       ],
       "theme_ids": [
-        "T02"
+        "T02",
+        "T40"
       ],
       "recommendations": [],
       "status": "independent review pending",
@@ -8388,6 +8389,48 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise harm definitions, heterogeneity, sampling and transportability; no direct AI comparison or estimate of AI-preventable harm."
+    },
+    {
+      "claim": "C583",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E192"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise diagnostic reference, paired methods, participant selection, model adaptation, intended window, sponsor involvement and late-window counterevidence. No clinical outcome or universal transfer claim."
+    },
+    {
+      "claim": "C584",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E192"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise diagnostic reference, paired methods, participant selection, model adaptation, intended window, sponsor involvement and late-window counterevidence. No clinical outcome or universal transfer claim."
+    },
+    {
+      "claim": "C585",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E192"
+      ],
+      "theme_ids": [
+        "T40"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise diagnostic reference, paired methods, participant selection, model adaptation, intended window, sponsor involvement and late-window counterevidence. No clinical outcome or universal transfer claim."
     }
   ]
 }

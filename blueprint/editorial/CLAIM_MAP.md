@@ -186,3 +186,7 @@ T65 routes C535–C541 to all editions. E803 supports C536–C537 as one review;
 ## 8 December 2026 — core ACCESS recheck
 
 C029 corrected to analyzed denominators, and C542 added under T02 for the intervention-positive follow-up subset. E107 is the shared source; no new publication or independent replication. [Detailed recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md).
+
+## 9 December 2026 — antenatal measurement transfer
+
+T40 now includes C059 and C583–C585 alongside C350–C357. The [commissioning guide](../../implementation/workforce/ANTENATAL_MEASUREMENT_TRANSFER.md) separates the 2024 equivalence and 2026 adapted-model noninferiority designs, retains exploratory late-window counterevidence, and specifies a proposed comparative service evaluation. All three manuscripts contain the qualified evidence. Independent appraisal pending.

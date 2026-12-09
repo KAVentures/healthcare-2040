@@ -1,10 +1,10 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 582 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 585 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
-| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 133 |
+| A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 136 |
 | B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 294 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 68 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 54 |
@@ -70,7 +70,7 @@ Generated from the current canonical registers. Editorial triage only. 582 claim
 | C056 | C | standard | E184 | T06 | — |
 | C057 | A | first-pass | E186 | T18 | — |
 | C058 | A | standard | E187 | T18 | — |
-| C059 | A | standard | E191 | T02 | — |
+| C059 | A | standard | E191 | T02, T40 | — |
 | C060 | B | standard | E189 | T02 | — |
 | C061 | A | standard | E193 | T18 | — |
 | C062 | A | standard | E199 | T18 | — |
@@ -594,5 +594,8 @@ Generated from the current canonical registers. Editorial triage only. 582 claim
 | C580 | B | first-pass | E190 | T02 | — |
 | C581 | B | first-pass | E190 | T02 | — |
 | C582 | A | first-pass | E827 | T01, T05 | — |
+| C583 | A | first-pass | E192 | T40 | — |
+| C584 | A | first-pass | E192 | T40 | — |
+| C585 | A | first-pass | E192 | T40 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
