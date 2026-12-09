@@ -228,3 +228,7 @@ At pinned revision 3e2716af4ad5f19e464a07b81b95e75c30cc44b7, generated 482 core 
 ## 9 December 2026 — core safety passage recheck
 
 E039 and E511 rechecked; E829 and C589–C591 registered, routed to T05/T34. Three manuscripts strengthened with direct source boundaries and qualified screening cost language; duplicate adjacent E038 references removed. Exact pure models passed 1748 evidence and 48 editorial assertions, zero structural errors or warnings. Primary documentation sources opened; Qazi final abstract indexed, full-text unavailable. The [core safety recheck](CORE_SAFETY_EVIDENCE_RECHECK_2026_12_09.md) includes proposed verification design. Independent appraisal and native CLI pending; prior core docket is historical.
+
+## 9 December 2026 — comparative-effect specification
+
+Registered E830–E831 and C592–C593, routed to T30; cited E314 in the professional core. All three manuscripts and informed-choice companion revised. Exact pure models passed 1752 evidence and 48 editorial assertions, no errors or warnings. Primary indexed records checked; direct PMC full-text access challenged, independent methods appraisal and native CLI pending. The [specification](PERSONALIZED_EFFECT_SPECIFICATION_2026_12_09.md) is a proposed design, not clinical authorization.

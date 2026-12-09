@@ -8520,6 +8520,34 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Assess note-level and error-level denominators, selected samples, historical model versions, severity-rating validity, clinically important omissions and unsupported content; no observed patient harm or authorization."
+    },
+    {
+      "claim": "C592",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E830"
+      ],
+      "theme_ids": [
+        "T30"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise estimand, comparator, risk/effect modeling distinction, selection, model validation, uncertainty and applicability; do not infer clinical impact or individual causal effects."
+    },
+    {
+      "claim": "C593",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E831"
+      ],
+      "theme_ids": [
+        "T30"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise estimand, comparator, risk/effect modeling distinction, selection, model validation, uncertainty and applicability; do not infer clinical impact or individual causal effects."
     }
   ]
 }

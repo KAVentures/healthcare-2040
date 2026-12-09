@@ -4,13 +4,13 @@ Generated from canonical registries; not a count of clinical effects. Legacy sna
 
 | Quantity | Count |
 |---|---:|
-| nodes | 1501 |
-| edges | 1393 |
-| sources | 829 |
-| distinct registered primary locators | 820 |
+| nodes | 1505 |
+| edges | 1397 |
+| sources | 831 |
+| distinct registered primary locators | 822 |
 | declared source alias groups | 11 |
 | declared alias source records | 11 |
-| claims | 591 |
+| claims | 593 |
 | recommendations | 12 |
 | themes | 69 |
 | sources without registered dependents | 351 |

@@ -3568,6 +3568,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C592",
+      "priority": "first-pass",
+      "proposition": "The 2020 PATH methods statement distinguishes risk modeling that stratifies randomized trial evidence by predicted baseline outcome risk from effect modeling that incorporates treatment assignment and treatment-by-covariate interactions.",
+      "design": "Consensus methodological guidance",
+      "setting": "Predictive heterogeneity of treatment effects in clinical trials",
+      "comparator": "Risk modeling versus effect modeling approaches",
+      "outcome": "Methodological distinction",
+      "existing_locator": "Indexed final PATH statement abstract and PMC excerpts, checked 2026-12-09",
+      "existing_limitations": "Guidance is not a validated clinical model or treatment effect; full statement and explanation document require appraisal.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E830",
+          "locator": "https://doi.org/10.7326/M18-3667",
+          "preferred_source_id": "E830"
+        }
+      ],
+      "themes": [
+        "T30"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C593",
+      "priority": "first-pass",
+      "proposition": "A 2025 scoping review of selected reports citing the PATH Statement identified 65 reports analyzing 162 randomized trials, including 31 risk models and 41 effect models. Review authors judged 24/65 reports (37%) to identify credible, clinically important treatment-effect heterogeneity.",
+      "design": "Scoping review",
+      "setting": "Selected clinical trial-based predictive modeling reports citing PATH",
+      "comparator": "Descriptive review of modeling methods and reported heterogeneity",
+      "outcome": "Review-author credibility judgments at report level",
+      "existing_locator": "Indexed primary publisher and PubMed abstract, checked 2026-12-09",
+      "existing_limitations": "Selection by citation and reporting, not pooled effect or prevalence in all trials; methods and judgments not independently verified; earlier related report not counted separately.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E831",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2025.22390",
+          "preferred_source_id": "E831"
+        }
+      ],
+      "themes": [
+        "T30"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
