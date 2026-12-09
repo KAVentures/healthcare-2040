@@ -288,3 +288,7 @@ Original proposed implementation mechanism, three editions, synthetic liquidity 
 ## 9 December 2026 — continuity and verified recovery
 
 Official WHO publication overviews verified for E845/E846; C618/C619 mapped to T07 and reviewer package D; three editions and continuity dossier updated. 21796 synthetic accounting assertions and 1782 evidence-model assertions executed using pure functions in JS; 0 evidence errors and 0 warnings. Native Node/CI, full WHO documents, independent clinical appraisal and real-world validation pending. No clinical deployment approval.
+
+## 9 December 2026 — standalone quantitative assumptions and updated core docket
+
+PR #287 repaired four synthetic policy examples and corresponding audience explanations; 13 arithmetic checks passed. The current [core docket](core-review/REPORT.md) pins 57213246d46d44d49efd666363339ffe04264f32, including 498 review units (173 cited, 325 without canonical citations, 144 with broad lexical cues), 160 distinct canonical source IDs, 27 fixture checks and deterministic replay. No unregistered explicit claim identifiers or noncanonical footnotes in this scope. All units remain unreviewed; no independent appraisal, native CLI run or final publication approval.
