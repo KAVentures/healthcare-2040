@@ -1,13 +1,13 @@
 {
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
-    "nodes": 1518,
-    "edges": 1417,
-    "sources": 835,
-    "distinct_registered_primary_locators": 826,
+    "nodes": 1526,
+    "edges": 1434,
+    "sources": 837,
+    "distinct_registered_primary_locators": 828,
     "declared_source_alias_groups": 11,
     "declared_alias_source_records": 11,
-    "claims": 602,
+    "claims": 608,
     "recommendations": 12,
     "themes": 69,
     "sources_without_registered_dependents": 351,
@@ -6339,22 +6339,25 @@
     },
     {
       "source": "E716",
-      "claims": 1,
+      "claims": 3,
       "recommendations": 0,
       "themes": 1,
       "affected_ids": [
         "C388",
+        "C603",
+        "C608",
         "T46"
       ]
     },
     {
       "source": "E717",
-      "claims": 2,
+      "claims": 3,
       "recommendations": 0,
       "themes": 1,
       "affected_ids": [
         "C389",
         "C390",
+        "C608",
         "T46"
       ]
     },
@@ -7611,6 +7614,31 @@
       "affected_ids": [
         "C602",
         "T44"
+      ]
+    },
+    {
+      "source": "E836",
+      "claims": 3,
+      "recommendations": 0,
+      "themes": 1,
+      "affected_ids": [
+        "C604",
+        "C605",
+        "C608",
+        "T46"
+      ]
+    },
+    {
+      "source": "E837",
+      "claims": 3,
+      "recommendations": 0,
+      "themes": 2,
+      "affected_ids": [
+        "C606",
+        "C607",
+        "C608",
+        "T40",
+        "T46"
       ]
     }
   ],

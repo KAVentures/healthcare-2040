@@ -260,3 +260,7 @@ Pinned at f940cbcd1e94847591c95a7f7702fa15aba6a9ec: 488 classified units, 167 wi
 ## 9 December 2026 — PRIMA-AI direct full-text recheck
 
 E710 directly opened, E711 indexed protocol rechecked, E835 public deposit metadata registered. C381–C382 refined and C599–C602 routed to T44. All audience manuscripts and kidney-care implementation guide updated. 1760 evidence and 48 editorial assertions passed with no structural errors or warnings. [Prediction-to-action dossier](TRANSPLANT_PREDICTION_ACTION_RECHECK_2026_12_09.md). Registry history, independent appraisal, native CLI and actual data reanalysis pending; none claimed.
+
+## 9 December 2026 — cardiovascular constituent trials and adverse-outcome appraisal boundary
+
+E716 publisher abstract rechecked, E836/E837 full primary publisher HTML opened, and E717 indexed review denominator traced to constituent trials. C388–C390 refined, C603–C608 mapped to T46 and C606–C607 also to T40. All three manuscripts now explicitly preserve the exploratory obstetric mortality signal alongside favorable detection. 1764 evidence and 48 editorial model assertions passed without structural errors or warnings. [Primary-study audit](CARDIOVASCULAR_CONSTITUENT_RECHECK_2026_12_09.md). Full E716, review supplement, independent appraisal and native CLI pending; no pooled reanalysis or causal harm conclusion claimed.

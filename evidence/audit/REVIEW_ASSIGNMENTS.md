@@ -1,14 +1,14 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 602 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 608 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 142 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 302 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 307 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 68 |
 | D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 54 |
-| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 36 |
+| E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 37 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
 |---|---|---|---|---|---|
@@ -614,5 +614,11 @@ Generated from the current canonical registers. Editorial triage only. 602 claim
 | C600 | B | first-pass | E710 | T44 | — |
 | C601 | B | first-pass | E710 | T44 | — |
 | C602 | E | first-pass | E710, E835 | T44 | — |
+| C603 | B | first-pass | E716 | T46 | — |
+| C604 | B | first-pass | E836 | T46 | — |
+| C605 | B | first-pass | E836 | T46 | — |
+| C606 | B | first-pass | E837 | T40, T46 | — |
+| C607 | B | first-pass | E837 | T40, T46 | — |
+| C608 | E | first-pass | E716, E717, E836, E837 | T46 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

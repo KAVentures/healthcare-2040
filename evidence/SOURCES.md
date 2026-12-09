@@ -3687,12 +3687,12 @@ Direct official HTML Key facts, Overview, Treatment and WHO response opened 2026
 ## E716
 Yao X, Rushlow DR, Inselman JW, et al. Artificial intelligence–enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial. Nat Med. 2021;27:815–819. https://doi.org/10.1038/s41591-021-01335-4 ; https://pubmed.ncbi.nlm.nih.gov/33958795/
 
-Indexed primary PubMed abstract and publisher metadata checked 2026-12-06. Direct PubMed/publisher opens blocked. Pragmatic cluster trial; diagnosis of low EF, not patient-outcome evidence. Included in the 2026 review below; do not count twice.
+Primary publisher abstract and data/code availability opened 2026-12-09; full article subscription-restricted. NCT04000087, 120 randomized teams, 22,641 patients. Overall echo use similar statistically, but among positive AI-ECGs higher in intervention; do not equate aggregate utilization with receiving workload. Diagnostic endpoint, not patient-outcome evidence. Constituent of E717; no double counting.
 
 ## E717
 Ahmed AAO, Ahmed OAO, Ahmed RAO, et al. Artificial Intelligence-Enabled Electrocardiogram Screening for Detection of Low Ejection Fraction in Routine Care: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Ann Noninvasive Electrocardiol. 2026;31(6):e70248. https://doi.org/10.1111/anec.70248 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13716939/
 
-Direct PMC HTML metadata, Abstract, Results sections 3.2–3.3, Table 2 and Discussion inspected 2026-12-06. Three constituent trials, includes the Yao trial and the Nigerian study; different thresholds, follow-up, and combined devices. Abstract/results/summary estimates and GRADE table/narrative are inconsistent; preserve explicit locators, no independent certainty assessment or invented correction.
+Direct PMC HTML previously inspected 2026-12-06; indexed primary abstract, Results 3.2–3.3 and Table 1 rechecked 2026-12-09; direct PMC reopening blocked. Constituent trials E716/E836/E837 now individually registered. Reported 37,467 equals 22,641 + 13,631 + 1,195 (Nigeria mITT); all randomized total 37,504. Do not equate reported mixed analysis population with randomized denominator or cluster-adjusted effective size. Different devices, thresholds, time horizons and ascertainment; prior pooled-estimate and GRADE-table/narrative discrepancies remain unresolved. No new meta-analysis or independent certainty assignment.
 
 ## E718
 Hsieh PH, Lin C, Lin CS, et al. Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial. npj Digit Med. 2025;8:348. https://doi.org/10.1038/s41746-025-01735-7 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12152136/
@@ -4283,3 +4283,13 @@ Indexed primary PubMed abstract and publisher/PMC excerpts checked 2026-12-09. S
 Osmanodja B. PRIMA-AI Data Repository. Zenodo, version 1.0, 2026. https://doi.org/10.5281/zenodo.17916527 ; https://zenodo.org/records/17916527
 
 Direct deposit metadata and file manifest opened 2026-12-09. Same PRIMA-AI trial, NCT06056518. Deposit describes deidentified data, dictionary and R analysis code; explicitly notes omitted physician and potentially identifying free-text data, causing some script errors and providing alternative analyses without physician information. No participant-level data downloaded, accessed, reanalyzed or redistributed; exact reproduction of physician-adjusted analyses not established. Not a new clinical cohort.
+
+## E836
+Tsai DJ, Lin C, Liu WT, et al. Artificial intelligence-assisted diagnosis and prognostication in low ejection fraction using electrocardiograms in inpatient department: a pragmatic randomized controlled trial. BMC Med. 2025;23:342. https://doi.org/10.1186/s12916-025-04190-z ; https://pubmed.ncbi.nlm.nih.gov/40484925/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12147261/
+
+Direct publisher HTML Abstract, Methods, Results and Discussion opened 2026-12-09; PubMed/PMC direct challenge. NCT05117970, 13,631 analyzed, single Taiwan inpatient center, patient-level allocation based on medical-record-number scheme, physician random-effects Cox model and differing index definitions. New low EF diagnosis primary; 30-day mortality and echo use exploratory secondary analyses. Different registered trial from E187 (NCT05118035); verify any participant overlap before treating these as independent pooled outcome evidence. Constituent of E717. No generalized safety or mortality benefit, independent appraisal pending.
+
+## E837
+Adedinsewo DA, et al. Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial. Nat Med. 2024;30:2897–2906. https://doi.org/10.1038/s41591-024-03243-9 ; https://pubmed.ncbi.nlm.nih.gov/39223284/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/
+
+Direct Nature HTML Results, Methods and Discussion opened 2026-12-09. SPEC-AI Nigeria, six centers, 1,232 randomized; 1,195 baseline-assessed mITT, 587/608. Bundled digital stethoscope, asynchronous 12-lead ECG, baseline echo only in intervention. Distinct device-specific detection outcomes; 12 versus 3 deaths, exploratory HR 4.20 (1.18–14.87). Authors propose differential ascertainment as a possible explanation, not established causation or refutation of harm. Review includes this trial; do not infer safety from no reported study-participation-related serious adverse events. Independent appraisal and supplementary/registry review pending.

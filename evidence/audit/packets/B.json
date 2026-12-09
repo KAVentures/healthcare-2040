@@ -7741,6 +7741,133 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C603",
+      "priority": "first-pass",
+      "proposition": "EAGLE reported overall echocardiography use 19.2% versus 18.2% (P=.17), but among participants with positive AI-ECGs, 49.6% versus 38.1% (P<.001), intervention versus control.",
+      "design": "Pragmatic cluster randomized trial",
+      "setting": "120 randomized primary-care teams; 22,641 patients",
+      "comparator": "Access to AI result versus usual care",
+      "outcome": "Overall and AI-positive-subset echo utilization",
+      "existing_locator": "Direct Nature publisher abstract, 2026-12-09",
+      "existing_limitations": "Rounded proportions and conditional subset; not equivalence, proof of no receiving workload or universal referral rule. Full article restricted.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E716",
+          "locator": "https://doi.org/10.1038/s41591-021-01335-4",
+          "preferred_source_id": "E716"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C604",
+      "priority": "first-pass",
+      "proposition": "The Taiwan inpatient low-EF trial NCT05117970 analyzed 13,631 patients (6,840 versus 6,791); reported newly diagnosed EF ≤50% within 30 days in 1.5% versus 1.1%, mixed-effects Cox HR 1.50 (95% CI 1.11–2.03).",
+      "design": "Pragmatic patient-level randomized trial",
+      "setting": "Noncardiology inpatients at one Taiwan center",
+      "comparator": "AI-ECG result/alert versus usual care",
+      "outcome": "Diagnosis of low EF",
+      "existing_locator": "Direct BMC Medicine HTML Abstract, Methods and Results: Primary endpoint, 2026-12-09",
+      "existing_limitations": "Medical-record-number allocation, different risk-group index times and censored follow-up require appraisal. HR not RR, detection not treatment benefit. Distinct registry from E187; participant overlap not assessed.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E836",
+          "locator": "https://doi.org/10.1186/s12916-025-04190-z",
+          "preferred_source_id": "E836"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C605",
+      "priority": "first-pass",
+      "proposition": "The same Taiwan trial reported 30-day mortality HR 1.00 (95% CI 0.84–1.17) and echo use HR 1.00 (0.92–1.09); post hoc cardiology consultation proportions among high-risk patients were 29.3% versus 23.5%.",
+      "design": "Secondary and post hoc trial analyses",
+      "setting": "Same inpatient trial",
+      "comparator": "AI-ECG result/alert versus usual care",
+      "outcome": "Mortality, echo use and exploratory consultation",
+      "existing_locator": "Direct BMC Medicine HTML Results: Secondary endpoints and Post-hoc analysis, 2026-12-09",
+      "existing_limitations": "Not equivalence or evidence of no increased specialist work; post hoc consultation not causal mediation. Not independent replication of E187; independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E836",
+          "locator": "https://doi.org/10.1186/s12916-025-04190-z",
+          "preferred_source_id": "E836"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C606",
+      "priority": "first-pass",
+      "proposition": "In SPEC-AI Nigeria, 1,232 pregnant/postpartum participants were randomized and 1,195 completed baseline (587 intervention, 608 control). The digital-stethoscope endpoint detected LVSD in 24/587 versus 12/608 (OR 2.12, 95% CI 1.05–4.27); the US FDA-cleared 12-lead algorithm endpoint was 20/587 versus 12/608 (OR 1.75, 0.85–3.62).",
+      "design": "Open-label pragmatic randomized trial, mITT",
+      "setting": "Six Nigerian obstetric centers",
+      "comparator": "Combined screening configuration versus attention control/usual obstetric care",
+      "outcome": "Device-specific detected LVSD",
+      "existing_locator": "Direct Nature HTML Results, Table 2 and Methods, 2026-12-09",
+      "existing_limitations": "Baseline echo only intervention; different access and timing; device-specific endpoints within same randomized arms are not independent device-versus-device contrasts. Full randomized sensitivity analysis assumes excluded participants have normal EF. Not patient outcome or stand-alone ECG efficacy.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E837",
+          "locator": "https://doi.org/10.1038/s41591-024-03243-9",
+          "preferred_source_id": "E837"
+        }
+      ],
+      "themes": [
+        "T40",
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C607",
+      "priority": "first-pass",
+      "proposition": "SPEC-AI Nigeria reported 12/587 versus 3/608 all-cause deaths (exploratory HR 4.20, 95% CI 1.18–14.87), and 5 versus 3 cardiovascular deaths (HR 1.75, 0.42–7.33).",
+      "design": "Exploratory trial outcomes",
+      "setting": "Same obstetric screening trial, mITT cohort",
+      "comparator": "Combined screening versus control",
+      "outcome": "All-cause and cardiovascular mortality",
+      "existing_locator": "Direct Nature HTML Results: Other prespecified exploratory outcomes and Discussion, 2026-12-09",
+      "existing_limitations": "Only 15 deaths; wide intervals, limited follow-up, medical-record/telephone ascertainment and possible differential reporting. Authors' hypotheses do not establish cause. Preserve safety signal; no causal claim of device-related death or universal harm. No study-participation-related serious adverse events reported is a different endpoint.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E837",
+          "locator": "https://doi.org/10.1038/s41591-024-03243-9",
+          "preferred_source_id": "E837"
+        }
+      ],
+      "themes": [
+        "T40",
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
