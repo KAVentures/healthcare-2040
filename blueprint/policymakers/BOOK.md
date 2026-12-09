@@ -373,6 +373,10 @@ A randomized earlier-versus-delayed whole-genome sequencing trial increased diag
 
 **Proposed policy:** procure pediatric-specific evidence, verified identity and age/weight context, specialist access, protected family and adolescent communication, medication review and physical receiving capacity. Compare against conventional pediatric care and optimized deterministic safeguards. Fund pharmacist and specialist review rather than assuming adult software can replace it. The [pediatric implementation and evidence companion](../../research/evidence-reviews/2026-pediatric-safety-and-development.md) provides architecture, trial design and implementation safeguards.
 
+### Commission essential-service continuity
+
+Require funded independent fallback and measure recovery of actual patient obligations, not just technical uptime. [Proposed continuity stress test](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
+
 ## 7. Infrastructure, procurement and national governance
 
 The useful life of healthcare integration infrastructure should exceed the useful life of an individual AI model. Procuring a separate closed application for every workflow makes model replacement, independent evaluation and cross-service coordination more difficult. Require portable data and configurations where feasible, defined interfaces, version identifiers, lawful access, monitoring and exit arrangements.

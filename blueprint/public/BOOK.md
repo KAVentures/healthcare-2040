@@ -289,6 +289,10 @@ For some illnesses, hospital-level treatment might be delivered safely at home b
 
 A future service should offer an appropriate choice rather than pressure people to leave hospital. People need access to qualified staff, treatment, necessary equipment and a way to return to hospital if the home arrangement is no longer suitable. No one should lose needed care because their housing, internet or family support is inadequate. The goal is good care in more places, not shifting the hospital's responsibilities to the patient.
 
+### Care should continue when technology fails
+
+A restored computer system does not mean everyone has received the care they missed. Health services should have alternative routes and check that outstanding needs are addressed. [Proposed continuity plan](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
+
 ## 8. Will healthcare become cheaper?
 
 Better technology may reduce the resources required for some tasks. That could make it possible to help more people, improve care or reduce costs. But the total amount spent on healthcare does not automatically fall.

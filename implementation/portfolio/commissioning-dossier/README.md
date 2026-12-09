@@ -23,6 +23,8 @@ Use the most capable appropriate AI configurations, not the least ambitious conf
 
 [Pilot-to-routine service continuity compact](PILOT_TO_ROUTINE_SERVICE.md): recurring funding, protected exit liquidity, receiving capacity, cash-delay stress tests, independent clinical gates and twelve tabletop exercises. Proposed, not validated.
 
+[Essential service continuity stress test](SERVICE_CONTINUITY_STRESS_TEST.md): dependency failures, qualified fallback, backlog recovery and eight proposed exercises.
+
 ## How to use this packet
 
 1. Select the affected pathway based on independently measured need.
