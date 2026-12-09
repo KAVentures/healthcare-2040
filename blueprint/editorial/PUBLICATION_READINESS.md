@@ -236,3 +236,7 @@ Registered E830–E831 and C592–C593, routed to T30; cited E314 in the profess
 ## 9 December 2026 — refreshed core docket
 
 Pinned at 8c212cd3417ef32bea0336f7fcf8a0712ca69b57: 482 classified units, 161 with canonical footnotes, 321 without, 142 with cues and no canonical footnote. Exact core model re-executed 27 fixture checks; deterministic live compile passed. Native Git CLI execution, independent semantic and mathematical review, audience testing and publication approval remain pending. [Core review package](core-review/README.md).
+
+## 9 December 2026 — quantitative illustrations
+
+Five fictional arithmetic examples checked at pinned 8c212cd3417ef32bea0336f7fcf8a0712ca69b57 using 21 assertions and 5 adverse mutations. WP001 assumptions and limits recorded. Native CLI and independent mathematical review pending. [Quantitative illustration recheck](core-review/QUANTITATIVE_CHECK.md).

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "revision": "8c212cd3417ef32bea0336f7fcf8a0712ca69b57",
+  "notice": "Synthetic arithmetic checks only; no independent appraisal, clinical authorization or budget estimate.",
+  "assertions": [
+    "Baseline bottleneck",
+    "Single-stage capacity",
+    "Complementary pair",
+    "Strict positive-gain greedy chooses C",
+    "Enumerated feasible optimum",
+    "Incremental gain ratio 1/60",
+    "Baseline variable cost",
+    "New volume and cost",
+    "Variable spending unchanged",
+    "Separate cost",
+    "Shared cost",
+    "Conditional saving",
+    "Residual work can reverse savings",
+    "Completion counts",
+    "Population fractions",
+    "Conditional gain and population decline coexist",
+    "Joint cash balance",
+    "Both actors nonnegative, joint balance invariant at transfer 700000",
+    "Both actors nonnegative, joint balance invariant at transfer 950000",
+    "Both actors nonnegative, joint balance invariant at transfer 1200000",
+    "Outside endpoints fail one actor"
+  ],
+  "cases": [
+    {
+      "id": "Q01",
+      "line": 182,
+      "link": "https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L182",
+      "calculation": "100 baseline, 100 single, 160 joint, 101 strict greedy, incremental ratio 1/60",
+      "limits": "WP001 specifies equal unit costs, demand 180, budget 2. Book needs those premises for a standalone comparison. Fluid bound, not a schedule or patient outcome.",
+      "status": "illustrative arithmetic checked; independent appraisal pending"
+    },
+    {
+      "id": "Q02",
+      "line": 184,
+      "link": "https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L184",
+      "calculation": "100,000×100 = 10,000,000; 125,000×80 = 10,000,000",
+      "limits": "Constant unit variable cost per scenario; no estimate of real cost or outcomes.",
+      "status": "illustrative arithmetic checked; independent appraisal pending"
+    },
+    {
+      "id": "Q03",
+      "line": 374,
+      "link": "https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L374",
+      "calculation": "5×40=200; 40+100+5×10=190; difference 10",
+      "limits": "Equal quality and fully reusable common work; not an observed saving.",
+      "status": "illustrative arithmetic checked; independent appraisal pending"
+    },
+    {
+      "id": "Q04",
+      "line": 414,
+      "link": "https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L414",
+      "calculation": "600/1,000 = 60%; 540/1,000 = 54%; conditional 75% to 90%",
+      "limits": "Equal eligible denominators and one episode per person; not empirical equity or causal evidence.",
+      "status": "illustrative arithmetic checked; independent appraisal pending"
+    },
+    {
+      "id": "Q05",
+      "line": 428,
+      "link": "https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L428",
+      "calculation": "1,200,000−700,000=500,000; balances 1,200,000−t and t−700,000; both ≥0 iff 700,000≤t≤1,200,000",
+      "limits": "Cash only; excludes transaction costs, legal restrictions, quality and distributional effects. No Swedish empirical estimate.",
+      "status": "illustrative arithmetic checked; independent appraisal pending"
+    }
+  ]
+}
