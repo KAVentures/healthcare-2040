@@ -1,0 +1,19 @@
+# Core review coverage and uncited-passage routing
+
+This package complements the [previous core citation docket](../CORE_REVIEW_DOCKET_CURRENT_2026_12_08.md), which remains historical, and the broader [passage impact index](../../../evidence/living/impact/passage-index/README.md). It inventories the actual ten numbered chapters in each edition plus the policymaker executive synthesis. Every classified prose paragraph, list item and table row is a review unit, whether or not a canonical citation is present. It keeps exact Git commit and blob identities, line ranges, chapter, excerpt, canonical and other footnotes, explicit claims, source-related claim candidates, proposed reviewer packages and lexical cues. The full passage, not the excerpt, is the unit of human appraisal.
+
+The `cueUncited` count uses broad numerical-expression and research/decision-language patterns to prioritize manual review. Cues can flag hypothetical calculations, ordinary proposals or appropriately uncited material; they can miss actual empirical claims. A canonical footnote is not proof of support. No automatic citation assignment, certainty grade, removal, scientific sign-off or legal assessment is made. All units remain unreviewed; never copy generated status over an actual independent review. The parser is a bounded ATX Markdown approximation, not a renderer: contiguous prose and list/table boundaries are used, comments and fenced code are excluded and counted, and nested or unusual Markdown may require manual interpretation. Line coverage is not prose support.
+
+## Reproduction
+
+From the repository root, with the exact pinned revision available in local Git history:
+
+```sh
+node blueprint/editorial/test-core-review-model.mjs
+node blueprint/editorial/core-review-cli.mjs check
+node blueprint/editorial/core-review-cli.mjs verify
+# Only this explicit command rewrites the generated queue and report:
+node blueprint/editorial/core-review-cli.mjs generate <40-character-commit-sha>
+```
+
+The CLI reads pinned Git objects (no network, no shell expansion) and verifies the commit and book blob identity. `check` reconstructs the historical snapshot, not an assessment of unpinned HEAD drift. To create a current candidate after material changes, pin the new revision and regenerate. The pure compiler and fixture tests were run in isolated JavaScript; native filesystem/Git CLI execution and independent review remain pending. The [report](REPORT.md) and [queue](QUEUE.json) are review preparation only.

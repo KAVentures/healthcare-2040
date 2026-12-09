@@ -39,3 +39,7 @@ The [post-PR76 workbench](../../evidence/audit/reviewer-workbench/README.md) pro
 ## Claim integration supplement
 
 Use the [current integration supplement](../../evidence/audit/claim-integration/README.md) alongside the historical workbench. It adds 26 unappraised registered observations, four previously unmatched claim pointers, and source-routing and report-family notes. Current canonical assignments supersede the historical queue for new work; the historical freeze remains available. Reviewers must verify the exact current candidate and primary material, not infer approval from a structural link.
+
+## Pinned core review coverage, including passages without footnotes
+
+The [core review package](core-review/README.md) provides exact pinned passage locations, every classified core prose/list/table unit, lexical cue routing for units without canonical footnotes and deterministic reproduction. Reviewers must assess actual assertions, not merely citation presence; all units are unreviewed. Historical citation-only dockets remain available.

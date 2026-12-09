@@ -220,3 +220,7 @@ E242/E525 rechecked via indexed primary Cochrane text, including Results and 202
 ## 9 December 2026 — medication measurement correction and validation lineage
 
 E581/E582 rechecked; E828 registered; C277–C278 clarified and C586–C588 registered and routed to T27. Three audience manuscripts, implementation and evidence companions updated. Exact repository pure models executed 1746 evidence and 48 editorial assertions, with zero structural errors or warnings; 828 sources, 588 claims, 69 themes, 229 resolved heading references. Direct primary HTML and published retraction checked; archived original tables, corrected supplement, independent measurement and trial appraisal, native CLI and publication approval pending. [Dated dossier](MEDICATION_MEASUREMENT_RECHECK_2026_12_09.md).
+
+## 9 December 2026 — complete classified core review queue
+
+At pinned revision 3e2716af4ad5f19e464a07b81b95e75c30cc44b7, generated 482 core review units (153 with canonical footnotes, 329 without, 149 without plus lexical cues). All classified core lines reconcile to review units or explicit exclusions; 27 fixture checks and deterministic live pure compilation passed. The [pinned core review package](core-review/README.md) covers the ten opening chapters and policy executive synthesis, not the specialist reference library. Cue-bearing units are review candidates, not proven uncited empirical claims. Native Git CLI execution, semantic citation support, human appraisal, audience testing and approval remain pending.
