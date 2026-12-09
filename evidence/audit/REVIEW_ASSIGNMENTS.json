@@ -8807,6 +8807,63 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise randomized assignment and postallocation exclusions, invitation uptake, endpoint definitions and ascertainment, composite components, premature recruitment termination where relevant, rare clinical events and bleeding, competing mortality, disclosures and corrections. Do not equate different endpoints or infer AI efficacy."
+    },
+    {
+      "claim": "C612",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E841"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise AMALFI participation and outcome definitions, trial overlap, search scope, noninvasive sensitivity, outcome-specific denominators, GRADE and sequential-analysis assumptions; verify full texts and supplements."
+    },
+    {
+      "claim": "C613",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E842"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise AMALFI participation and outcome definitions, trial overlap, search scope, noninvasive sensitivity, outcome-specific denominators, GRADE and sequential-analysis assumptions; verify full texts and supplements."
+    },
+    {
+      "claim": "C614",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E842"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise AMALFI participation and outcome definitions, trial overlap, search scope, noninvasive sensitivity, outcome-specific denominators, GRADE and sequential-analysis assumptions; verify full texts and supplements."
+    },
+    {
+      "claim": "C615",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E843",
+        "E842"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise AMALFI participation and outcome definitions, trial overlap, search scope, noninvasive sensitivity, outcome-specific denominators, GRADE and sequential-analysis assumptions; verify full texts and supplements."
     }
   ]
 }

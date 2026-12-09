@@ -12,6 +12,8 @@ Conventional decision support provides an active comparator. In Swedish primary 
 
 Screening is a separate commissioning decision. STROKESTOP, GUARD-AF and STROKESTOP II used different conventional invitation/monitoring approaches and did not establish a common stroke-prevention effect. C609–C611 preserve the distinct endpoints, recruitment and participation limitations. [^hc-e838][^hc-e839][^hc-e840] Use the [comparative screening protocol](../../research/evidence-reviews/2026-af-screening-comparators.md) before choosing an upstream acquisition strategy.
 
+AMALFI and overlapping 2025/2026 reviews reinforce the need to distinguish randomized participants from invitees, diagnostic yield from patient outcomes and noninvasive screening from implantable monitoring. [^hc-e841][^hc-e842][^hc-e843] The comparative screening protocol includes economic sensitivity rather than a fixed benefit per additional diagnosis.
+
 The proposal is to improve the quality and timeliness of individualized assessment, not to maximize prescriptions. Stronger medical AI may eventually reduce avoidable omission, unnecessary intervention and administrative work, but those improvements are hypotheses until compared with an adequately resourced service.
 
 ## 2. State and authority model
@@ -169,4 +171,10 @@ The earlier source-limited checkpoint is now linked to E755–E757 and C445–C4
 
 [^hc-e839]: Lopes RD, Atlas SJ, Go AS, et al. Effect of Screening for Undiagnosed Atrial Fibrillation on Stroke Prevention. J Am Coll Cardiol. 2024;84(21):2073–2084. https://doi.org/10.1016/j.jacc.2024.08.019 ; https://pubmed.ncbi.nlm.nih.gov/39230544/ [Source record E839](../../evidence/SOURCES.md#e839).
 
-[^hc-e840]: Gudmundsdottir KK, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
+[^hc-e840]: Kemp Gudmundsdottir K, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
+
+[^hc-e841]: Wijesurendra R, et al. Remote Screening for Asymptomatic Atrial Fibrillation: The AMALFI Randomized Clinical Trial. JAMA. 2025;334(15):1349–1357. https://doi.org/10.1001/jama.2025.15440 ; https://pubmed.ncbi.nlm.nih.gov/40878848/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12397955/ [Source record E841](../../evidence/SOURCES.md#e841).
+
+[^hc-e842]: Rakab MS, Shubietah A, Emara A, et al. Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data. Aging Clin Exp Res. 2026;38:234. https://doi.org/10.1007/s40520-026-03478-1 ; https://pubmed.ncbi.nlm.nih.gov/43052606/ [Source record E842](../../evidence/SOURCES.md#e842).
+
+[^hc-e843]: Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/ [Source record E843](../../evidence/SOURCES.md#e843).

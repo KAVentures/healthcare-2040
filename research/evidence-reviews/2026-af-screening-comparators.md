@@ -8,7 +8,7 @@
 
 Can an AI-enhanced rhythm-screening pathway improve meaningful outcomes beyond an adequately delivered conventional screening strategy, without unacceptable bleeding, burden or displacement? Separate the decision to invite a population from decisions concerning symptomatic assessment, rhythm confirmation and treatment. No universal screening or prescribing rule is proposed.
 
-Targeted searches by trial name (LOOP, STROKESTOP, GUARD-AF, STROKESTOP II), DOI and PubMed identifier identified randomized conventional monitoring strategies. Direct primary PubMed records for LOOP and GUARD-AF opened; STROKESTOP and STROKESTOP II direct access failed, so only indexed primary abstracts/metadata support extraction. No individual data, pooling, exhaustive search or independent appraisal. Additional trials, linked economic analyses, registry histories, corrections and evidence syntheses require separate review.
+Targeted searches by trial name (LOOP, STROKESTOP, GUARD-AF, STROKESTOP II), DOI and PubMed identifier identified randomized conventional monitoring strategies. Earlier LOOP extraction is retained. The 9 December recheck of all three other primary reports used indexed publisher/PubMed Results and metadata; direct PubMed access was challenged. No individual data, pooling, exhaustive search or independent appraisal. Additional trials, linked economic analyses, registry histories, corrections and evidence syntheses require separate review.
 
 ## Comparative extraction
 
@@ -16,10 +16,32 @@ Targeted searches by trial name (LOOP, STROKESTOP, GUARD-AF, STROKESTOP II), DOI
 |---|---|---|---|
 | LOOP (C083) | 6,004 Danish adults aged 70–90 with additional stroke risk, 1,501 vs 4,503; implantable monitoring vs usual care | Stroke/systemic embolism HR 0.80 (95% CI 0.61–1.05); median 64.5 months | More AF and anticoagulation, no demonstrated superiority; major bleeding HR 1.26 (0.95–1.69).[^hc-e236] |
 | STROKESTOP (C609) | 28,768 allocated; 13,979 vs 13,996 analyzed after pre-invitation exclusions; 7,165 attended | Broad clinical composite HR 0.96 (0.92–1.00); P=.045; median 6.9 years | Invitation-level result; rounded interval; cannot substitute stroke alone or an attendee-only effect.[^hc-e838] |
-| GUARD-AF (C610) | 11,905 ITT adults; 149 US primary-care sites; 14-day patch | Stroke hospitalization HR 1.10 (0.69–1.75); bleeding hospitalization HR 0.87 (0.60–1.26); median 15.3 months | Pandemic-related early recruitment stop, low events, no equivalence.[^hc-e839] |
+| GUARD-AF (C610) | 11,957 enrolled; 11,905 ITT adults; 149 US primary-care sites; 14-day patch | Stroke hospitalization HR 1.10 (0.69–1.75); bleeding hospitalization HR 0.87 (0.60–1.26); median 15.3 months | Pandemic-related early recruitment stop, low events, no equivalence.[^hc-e839] |
 | STROKESTOP II (C611) | Swedish biomarker-guided ECG invitation versus control | Stroke/systemic embolism HR 0.96 (0.86–1.06); median 5.1 years | No demonstrated superiority, not a replication of the broad composite endpoint.[^hc-e840] |
 
 The LOOP correction is separately recorded as E826; its text has not been recovered and no correction to the reported endpoints is inferred. All four strategies concern conventional screening rather than the incremental effect of AI. Cross-trial differences in eligibility, monitoring intensity, participation, downstream treatment and ascertainment preclude comparing their HRs as a device ranking. The estimate for the broad composite cannot be treated as stroke prevention alone. Failure to show superiority cannot establish harm, equivalence or futility for another service.
+
+## Review triangulation and the remote-screening comparator
+
+The updated search added AMALFI and two differently scoped reviews. AMALFI randomized 5,040 of 22,044 invitees (22.9%). The 2.5-year primary recorded-AF result was 172/2,520 versus 136/2,520 (ratio of proportions 1.26, 95% CI 1.02–1.57). Exploratory stroke events were 69 versus 64 (rate ratio 1.08, 0.76–1.53). The randomized effect concerns participants who entered the trial; dividing 36 additional recorded diagnoses by all invitation recipients does not estimate an invitation-level causal effect. No demonstrated stroke reduction, harm or equivalence follows. [^hc-e841]
+
+| Synthesis | Scope and endpoint | Reported estimate | Boundary |
+|---|---|---|---|
+| 2025 review | Seven trials, including implantable LOOP; stroke/systemic embolism | RR 0.932 (0.873–0.996) | Modest pooled estimate, sensitive to eligibility. [^hc-e843] |
+| Same review | Exclude implantable LOOP | RR 0.942 (0.880–1.008) | Same evidence family, not a second independent review. [^hc-e843] |
+| 2026 review | Seven noninvasive trials, 77,526 reported participants; stroke/systemic embolism | RR 0.95 (0.89–1.01) | Clinical outcome denominator requires verification; sequential analysis inconclusive. [^hc-e842] |
+
+The 2026 review also reports mortality RR 0.98 (0.95–1.02) and major bleeding RR 0.98 (0.92–1.05). Detection RR 1.76 (1.21–2.56) and anticoagulation initiation RR 1.78 (1.13–2.81) had substantial heterogeneity. Selected leave-one-out analyses crossed the null; sequential analysis supported initiation, not conclusive detection or clinical outcomes. Author-rated moderate certainty is not a project appraisal. [^hc-e842]
+
+No contradiction is established merely by confidence intervals crossing or not crossing one. The two reviews have overlapping constituent trials, different monitoring eligibility and search periods. This is not a statistical test of between-modality effects or a new meta-analysis. The 2026 review's total enrolled population cannot be used as the denominator for every outcome. Its reconstructed participant-level curves are not original patient records. Independent reviewers should reproduce study inclusion, count denominators by endpoint and analyze sensitivity to trial and outcome definitions, not count reviews as independent patient populations.
+
+### Economic uncertainty and evidence gates
+
+Do not assign a fixed number of strokes prevented to every additional diagnosis. Use scenarios with baseline event risk, uncertain relative effect, bleeding and treatment burden as separate inputs. In a purely fictional cohort of 10,000, a 5% baseline event risk and assumed RR 0.95 imply 25 fewer events; RR 0.89 implies 55 fewer and RR 1.01 implies five additional events. These are arithmetic illustrations, not a transportable prediction or a probability distribution over effects. The same assumptions cannot automatically be applied to populations with different eligibility, follow-up, monitoring and treatment. If investment only appears attractive at a favorable edge of uncertainty, commission better local evidence and preserve a credible conventional alternative. Include actual cost of follow-up and displacement of symptomatic care before estimating net value.
+
+### Review work still needed
+
+Inspect the complete AMALFI report, protocol and eventual longer follow-up; recover E843 author metadata, full report and code; verify the E842 supplement and outcome-specific forest-plot denominators; reconcile overlap with the original trials, competing outcomes and outcome definitions. Direct access to the primary records was blocked in this pass; the 2026 Springer HTML was accessible. No patient-level data were downloaded and no independent appraisal is claimed.
 
 ## Proposed comparative service
 
@@ -84,4 +106,10 @@ A Swedish tax-financed region may link invitation and follow-up through regional
 
 [^hc-e839]: Lopes RD, Atlas SJ, Go AS, et al. Effect of Screening for Undiagnosed Atrial Fibrillation on Stroke Prevention. J Am Coll Cardiol. 2024;84(21):2073–2084. https://doi.org/10.1016/j.jacc.2024.08.019 ; https://pubmed.ncbi.nlm.nih.gov/39230544/ [Source record E839](../../evidence/SOURCES.md#e839).
 
-[^hc-e840]: Gudmundsdottir KK, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
+[^hc-e840]: Kemp Gudmundsdottir K, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
+
+[^hc-e841]: Wijesurendra R, et al. Remote Screening for Asymptomatic Atrial Fibrillation: The AMALFI Randomized Clinical Trial. JAMA. 2025;334(15):1349–1357. https://doi.org/10.1001/jama.2025.15440 ; https://pubmed.ncbi.nlm.nih.gov/40878848/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12397955/ [Source record E841](../../evidence/SOURCES.md#e841).
+
+[^hc-e842]: Rakab MS, Shubietah A, Emara A, et al. Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data. Aging Clin Exp Res. 2026;38:234. https://doi.org/10.1007/s40520-026-03478-1 ; https://pubmed.ncbi.nlm.nih.gov/43052606/ [Source record E842](../../evidence/SOURCES.md#e842).
+
+[^hc-e843]: Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/ [Source record E843](../../evidence/SOURCES.md#e843).

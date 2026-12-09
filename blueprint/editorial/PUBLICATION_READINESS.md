@@ -272,3 +272,7 @@ Post-PR276 pin 526e55d51fc7c07372f466db10679af85954575e: 491 core units, 170 cit
 ## 9 December 2026 — comparative AF screening and review routing
 
 PR #278 adds three randomized conventional screening trial anchors E838–E840 and claims C609–C611 to the three books. This checkpoint links them to T46 and package B, completes E840 bibliographic metadata, and regenerates the source/claim/reviewer release outputs using the exact pure release model. 1770 structural assertions passed; 0 errors and 0 warnings. Native CLI execution, full-text appraisal of restricted sources and independent scientific review remain pending. The prior pinned core docket and source-integrity routes are historical until explicitly regenerated. [Evidence and service design](../../research/evidence-reviews/2026-af-screening-comparators.md).
+
+## 9 December 2026 — comparative AF screening synthesis and source recheck
+
+Rechecked E838–E840 against indexed primary records, corrected E840 author-name format and E839 enrolled/ITT distinction and retrieval wording. Added E841–E843 and C612–C615 across all three books, comparative dossier and professional implementation. Direct Springer version-of-record HTML checked for E842; restricted primary records and E843 remain indexed-only. 1776 structural assertions passed; 0 errors and 0 warnings. Independent appraisal, full-text and supplement retrieval, native CLI and pinned core-queue refresh remain pending.

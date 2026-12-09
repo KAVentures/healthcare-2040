@@ -4302,9 +4302,24 @@ Indexed primary PubMed abstract and publisher abstract metadata rechecked 2026-1
 ## E839
 Lopes RD, Atlas SJ, Go AS, et al. Effect of Screening for Undiagnosed Atrial Fibrillation on Stroke Prevention. J Am Coll Cardiol. 2024;84(21):2073–2084. https://doi.org/10.1016/j.jacc.2024.08.019 ; https://pubmed.ncbi.nlm.nih.gov/39230544/
 
-Direct PubMed primary abstract, trial identifier and disclosures opened 2026-12-09. GUARD-AF, NCT04126486, 149 US primary-care sites, 11,905 randomized ITT participants, premature enrollment termination during COVID-19; median 15.3 months. Stroke hospitalization HR 1.10 (95% CI 0.69–1.75); bleeding hospitalization HR 0.87 (0.60–1.26). Low event rates and wide intervals; no equivalence claim. Funded by Bristol Myers Squibb/Pfizer Alliance; industry affiliations and disclosures listed. Conventional patch-monitor strategy, not incremental AI. Full report and independent appraisal pending.
+Indexed primary PubMed and JACC abstract/Results rechecked 2026-12-09; direct PubMed access challenged in this pass. GUARD-AF, NCT04126486, 149 US primary-care sites, 11,957 enrolled; 11,905 in ITT population, premature enrollment termination during COVID-19; median 15.3 months. Stroke hospitalization HR 1.10 (95% CI 0.69–1.75); bleeding hospitalization HR 0.87 (0.60–1.26). Low event rates and wide intervals; no equivalence claim. Funded by Bristol Myers Squibb/Pfizer Alliance; industry affiliations and disclosures listed. Conventional patch-monitor strategy, not incremental AI. Full report and independent appraisal pending.
 
 ## E840
-Gudmundsdottir KK, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/
+Kemp Gudmundsdottir K, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/
 
 Indexed primary PubMed abstract and publisher DOI metadata checked 2026-12-09; direct PubMed access challenged. Swedish population-based invitation to biomarker-guided ECG screening; median 5.1 years, stroke/systemic embolism HR 0.96 (95% CI 0.86–1.06). Not a demonstrated superiority effect or equivalence. Do not equate this endpoint with STROKESTOP I's broad composite. Full text, analysis populations, other primary outcome, disclosures and independent appraisal pending.
+
+## E841
+Wijesurendra R, et al. Remote Screening for Asymptomatic Atrial Fibrillation: The AMALFI Randomized Clinical Trial. JAMA. 2025;334(15):1349–1357. https://doi.org/10.1001/jama.2025.15440 ; https://pubmed.ncbi.nlm.nih.gov/40878848/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12397955/
+
+Indexed primary JAMA, PubMed, PMC and Oxford institutional abstract checked 2026-12-09; direct JAMA/PMC/Oxford access unsuccessful. 22,044 invited, 5,040 randomized; primary recorded AF at 2.5 years, exploratory stroke outcome imprecise. Conventional mailed 14-day patch, not incremental AI; no proven stroke benefit. Full-text, correction, disclosure and independent appraisal pending.
+
+## E842
+Rakab MS, Shubietah A, Emara A, et al. Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data. Aging Clin Exp Res. 2026;38:234. https://doi.org/10.1007/s40520-026-03478-1 ; https://pubmed.ncbi.nlm.nih.gov/43052606/
+
+Direct Springer version-of-record HTML opened 2026-12-09 (published 17 August, version of record 19 November 2026). Seven trials, 77,526 reported participants; noninvasive strategies. Primary pooled detection and initiation measures, secondary clinical outcomes; substantial heterogeneity for process outcomes and inconclusive trial sequential analyses except initiation. Main text reports moderate certainty for outcomes, not independent appraisal. Reconstructed IPD from published curves is not original participant-level data. Includes AMALFI and other previously registered trials; do not sum overlapping populations. Supplement, forest-plot denominator reconciliation, disclosures and independent appraisal pending.
+
+## E843
+Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/
+
+Indexed primary publisher, PubMed and PMC Results/Methods checked 2026-12-09; direct publisher open unavailable. Search 14 October 2024; seven trials including invasive LOOP, pooled stroke/systemic embolism RR 0.932 (0.873–0.996); noninvasive-only sensitivity 0.942 (0.880–1.008). Different scope from E842; overlapping primary evidence, not independent trial replication. Author metadata beyond title not independently extracted; DOI and PMID identify report. Full text, supplement, deposited analysis code and independent appraisal pending.
