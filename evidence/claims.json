@@ -6126,14 +6126,14 @@
       "sources": [
         "E710"
       ],
-      "locator": "Abstract, Results",
+      "locator": "Direct primary Nature HTML Results, Methods and Discussion; 2026-12-09",
       "setting": "Kidney transplant follow-up",
       "comparator": "EHR-embedded AI risk prediction versus control",
       "outcome": "Patient-reported treatment-option conversations",
       "design": "Randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Small sample; reported low or variable tool use; no evidence here of clinical equivalence, improved graft survival or replacement of clinician counseling."
+      "limitations": "Single center, unblinded, patient recall and attrition, tool activated at month 3, self-reported variable uptake; no equivalence or clinical benefit established. PP comparison and prediction metrics are distinct estimands."
     },
     {
       "id": "C382",
@@ -6143,14 +6143,14 @@
         "E710",
         "E711"
       ],
-      "locator": "Protocol planned sample; results abstract and indexed Methods",
+      "locator": "Direct primary Nature HTML Methods, Sample size, Discussion; indexed primary protocol E711; Zenodo E835 metadata, 2026-12-09",
       "setting": "Same transplant study",
       "comparator": "Protocol versus trial report",
       "outcome": "Enrollment and registration concordance",
       "design": "Source-integrity observation",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Same underlying trial; do not count as two efficacy studies. Reason for enrollment shortfall not established by this extraction."
+      "limitations": "Authors attribute early recruitment stop to slower enrollment and funding constraints; follow-up shortened from 24 to 12 months due to funding and attrition. Methods/protocol/deposit agree on NCT06056518; truncated abstract remains. Registry history and independent appraisal pending; no additional efficacy study."
     },
     {
       "id": "C383",
@@ -9623,6 +9623,72 @@
       "locator": "Indexed primary PubMed 34697033 Results, checked 2026-12-09",
       "outcome": "All-cause mortality",
       "limitations": "No demonstrated survival benefit or equivalence; changing post-trial care and exposure; same original cohort as E302 and E833. Not AI or independent replication. Independent appraisal pending."
+    },
+    {
+      "id": "C599",
+      "type": "observation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "PRIMA-AI reported 23/76 dropouts by 12 months, including two deaths, ten graft losses, ten consent withdrawals and one loss to follow-up; authors report slower recruitment and funding restrictions led to early enrollment stop, with funding constraints and attrition leading to cancellation of planned extended observation to 24 months.",
+      "sources": [
+        "E710",
+        "E711"
+      ],
+      "locator": "Direct Nature HTML Results, Discussion and Methods: Sample size; indexed protocol, checked 2026-12-09",
+      "comparator": "Planned versus reported trial",
+      "outcome": "Recruitment, retention and follow-up",
+      "design": "Protocol-to-report reconciliation",
+      "limitations": "Author-reported reasons, not independent registry-history verification; medical events and loss to follow-up differ. Do not equate protocol amendment with proof of bias or assume missing outcomes."
+    },
+    {
+      "id": "C600",
+      "type": "observation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "PRIMA-AI reported prospective discrimination of the baseline graft-loss prediction across its 76 trial participants irrespective of allocation: ROC AUC 0.923 and precision-recall AUC 0.644.",
+      "sources": [
+        "E710"
+      ],
+      "locator": "Direct Nature HTML Results: Validation of prediction model, checked 2026-12-09",
+      "comparator": "Prediction versus observed graft-loss outcome; not randomized intervention contrast",
+      "outcome": "Prediction discrimination",
+      "design": "Prospective within-cohort model validation",
+      "limitations": "Single center also used in model development; small event count, calibration and external transport not established here. Does not demonstrate improved patient communication, health, or net benefit."
+    },
+    {
+      "id": "C601",
+      "type": "observation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "PRIMA-AI investigators report post-study physician self-estimates of use ranging from 100% for one physician to 0–30% for all others (reported physician mean 29%, SD 37%); cited barriers included limited visit time, perceived utility and interface navigation.",
+      "sources": [
+        "E710"
+      ],
+      "locator": "Direct Nature HTML Results: Post-study user survey, Discussion, checked 2026-12-09",
+      "comparator": "Descriptive physician feedback, not randomized exposure",
+      "outcome": "Reported implementation fidelity",
+      "design": "Post-study user survey",
+      "limitations": "Self-reported physician-level estimates, not measured proportion of patients or visits exposed; no causal mediation or effectiveness among users inferred."
+    },
+    {
+      "id": "C602",
+      "type": "observation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "The PRIMA-AI public deposit lists analysis code, deidentified study data and a dictionary; metadata states treating-physician and potentially identifying free-text information were omitted, causing some R-script errors with alternative analyses excluding physician information.",
+      "sources": [
+        "E710",
+        "E835"
+      ],
+      "locator": "Nature HTML Data availability and Zenodo 17916527 version 1.0 metadata and file manifest, checked 2026-12-09",
+      "comparator": "Published analysis versus public reproduction materials",
+      "outcome": "Reproducibility boundary",
+      "design": "Data-availability and metadata observation",
+      "limitations": "No patient-level data retrieved or reanalyzed. Not proof of reproduction, equivalent models or independent replication; protect privacy and distinguish analyses requiring restricted variables."
     }
   ]
 }

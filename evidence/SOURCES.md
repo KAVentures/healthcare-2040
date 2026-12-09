@@ -3657,12 +3657,12 @@ Accessed 2026-12-06. Direct PubMed metadata and abstract inspected. Six-month ph
 ## E710
 Osmanodja B, Spencker JJ, Ömeroğlu ÖE, et al. Randomized trial of electronic health record implemented AI risk prediction in kidney transplant care. npj Digital Medicine. 2026;9(1):373. doi:10.1038/s41746-026-02757-5. https://pubmed.ncbi.nlm.nih.gov/42135463/
 
-Accessed 2026-12-06. Direct PubMed metadata and abstract plus indexed publisher Methods/Discussion inspected; direct publisher full text blocked. Small trial, low/variable tool use; registration identifier in abstract appears truncated relative to Methods and protocol.
+Publisher HTML Results, Discussion, Methods and data-availability section directly opened 2026-12-09; PubMed abstract previously checked. PRIMA-AI, Berlin, 76 randomized (36 intervention, 40 control), 12-month observation, tool enabled from month 3. Reported enrollment shortfall attributed to slow recruitment and funding restrictions; planned 24-month observation shortened due to funding and attrition. Correct identifier NCT06056518 in Methods, protocol E711 and data record E835; truncated NCT0605651 in current HTML abstract retained as discrepancy. Prospective model discrimination within the 76-person single-center study cohort is distinct from randomized patient-reported outcomes. Physician uptake is post-study self-report, not objective visit-level exposure. Individual data, registry history, independent appraisal and recalculation pending.
 
 ## E711
 Study protocol for the kidney transplant AI risk prediction trial. JMIR Research Protocols. 2024. doi:10.2196/54857. https://pubmed.ncbi.nlm.nih.gov/38557315/
 
-Accessed 2026-12-06. Indexed protocol primary publication inspected; same study as E710, not independent efficacy evidence. Protocol registration NCT06056518, planned enrollment 122; report randomized 76.
+Indexed primary protocol and PubMed abstract rechecked 2026-12-09; direct JMIR opening challenged. NCT06056518, planned enrollment 122; E710 Methods explains actual 76 and amended follow-up. Same study, not independent efficacy evidence. Registry version history not retrieved.
 
 ## E712
 Doe G, Banya W, Edwards G, et al. AI-Assisted Spirometry Interpretation in Primary Care: A Randomized Controlled Trial. NEJM AI. 2025;2(8):AIoa2400804. https://doi.org/10.1056/AIoa2400804 ; https://pubmed.ncbi.nlm.nih.gov/42932578/
@@ -4278,3 +4278,8 @@ Indexed primary PubMed abstract, PMC excerpts and author-institution metadata ch
 Effect of Metformin and Lifestyle Interventions on Mortality in the Diabetes Prevention Program and Diabetes Prevention Program Outcomes Study. Diabetes Care. 2021;44(12):2775–2782. https://doi.org/10.2337/dc21-1046 ; https://pubmed.ncbi.nlm.nih.gov/34697033/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8669534/
 
 Indexed primary PubMed abstract and publisher/PMC excerpts checked 2026-12-09. Same original DPP randomized cohort as E302 and E833; 453 deaths over median 21 years. All-cause mortality HRs have intervals crossing 1. No survival benefit established, no equivalence claim, not AI or independent replication. Full-text and independent appraisal pending.
+
+## E835
+Osmanodja B. PRIMA-AI Data Repository. Zenodo, version 1.0, 2026. https://doi.org/10.5281/zenodo.17916527 ; https://zenodo.org/records/17916527
+
+Direct deposit metadata and file manifest opened 2026-12-09. Same PRIMA-AI trial, NCT06056518. Deposit describes deidentified data, dictionary and R analysis code; explicitly notes omitted physician and potentially identifying free-text data, causing some script errors and providing alternative analyses without physician information. No participant-level data downloaded, accessed, reanalyzed or redistributed; exact reproduction of physician-adjusted analyses not established. Not a new clinical cohort.

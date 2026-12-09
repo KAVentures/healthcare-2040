@@ -52,3 +52,7 @@ E323, E353 and E524 concern different populations, allocation methods and servic
 [^e529]: Rodriguez G, Hernández P et al. Comparative Evaluation of Machine Translation Accuracy of Emergency Department Discharge Instructions: A Non-Inferiority Study. Acad Emerg Med. 2026;33:e70289. https://doi.org/10.1111/acem.70289 ; https://pubmed.ncbi.nlm.nih.gov/41989065/ [E529](../../../evidence/SOURCES.md#e529).
 [^e530]: Lion KC et al. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169:1117–1125. https://pubmed.ncbi.nlm.nih.gov/26501862/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5524209/ [E530](../../../evidence/SOURCES.md#e530).
 [^e531]: Flores G et al. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012. https://pubmed.ncbi.nlm.nih.gov/22424655/ [E531](../../../evidence/SOURCES.md#e531).
+
+## PRIMA-AI transplant trial
+
+E710 (trial), E711 (protocol) and E835 (public deposit) share NCT06056518. The result abstract has a truncated identifier. Preserve original and amended follow-up, randomized outcome and prospective within-cohort discrimination separately. Public analysis materials omit physician and potentially identifying free-text variables; independent reproduction not completed. See [dated review](../../../blueprint/editorial/TRANSPLANT_PREDICTION_ACTION_RECHECK_2026_12_09.md).

@@ -256,3 +256,7 @@ Moved the public educational evidence into its mapped core chapter and retained 
 ## 9 December 2026 — refreshed core review queue after education and prevention revisions
 
 Pinned at f940cbcd1e94847591c95a7f7702fa15aba6a9ec: 488 classified units, 167 with canonical footnotes, 321 without, and 142 with cues and no canonical footnote. Exact repository core model passed 27 fixture checks and deterministic live compilation. Prior queue remains historically reproducible. Source-index and editorial model checks passed in preceding PRs; native CLI, independent semantic and mathematical review, audience testing and publication approval pending. [Core review package](core-review/README.md).
+
+## 9 December 2026 — PRIMA-AI direct full-text recheck
+
+E710 directly opened, E711 indexed protocol rechecked, E835 public deposit metadata registered. C381–C382 refined and C599–C602 routed to T44. All audience manuscripts and kidney-care implementation guide updated. 1760 evidence and 48 editorial assertions passed with no structural errors or warnings. [Prediction-to-action dossier](TRANSPLANT_PREDICTION_ACTION_RECHECK_2026_12_09.md). Registry history, independent appraisal, native CLI and actual data reanalysis pending; none claimed.

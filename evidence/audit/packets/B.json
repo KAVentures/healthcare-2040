@@ -4110,8 +4110,8 @@
       "setting": "Kidney transplant follow-up",
       "comparator": "EHR-embedded AI risk prediction versus control",
       "outcome": "Patient-reported treatment-option conversations",
-      "existing_locator": "Abstract, Results",
-      "existing_limitations": "Small sample; reported low or variable tool use; no evidence here of clinical equivalence, improved graft survival or replacement of clinician counseling.",
+      "existing_locator": "Direct primary Nature HTML Results, Methods and Discussion; 2026-12-09",
+      "existing_limitations": "Single center, unblinded, patient recall and attrition, tool activated at month 3, self-reported variable uptake; no equivalence or clinical benefit established. PP comparison and prediction metrics are distinct estimands.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -4135,8 +4135,8 @@
       "setting": "Same transplant study",
       "comparator": "Protocol versus trial report",
       "outcome": "Enrollment and registration concordance",
-      "existing_locator": "Protocol planned sample; results abstract and indexed Methods",
-      "existing_limitations": "Same underlying trial; do not count as two efficacy studies. Reason for enrollment shortfall not established by this extraction.",
+      "existing_locator": "Direct primary Nature HTML Methods, Sample size, Discussion; indexed primary protocol E711; Zenodo E835 metadata, 2026-12-09",
+      "existing_limitations": "Authors attribute early recruitment stop to slower enrollment and funding constraints; follow-up shortened from 24 to 12 months due to funding and attrition. Methods/protocol/deposit agree on NCT06056518; truncated abstract remains. Registry history and independent appraisal pending; no additional efficacy study.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -7658,6 +7658,86 @@
       ],
       "themes": [
         "T02"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C599",
+      "priority": "first-pass",
+      "proposition": "PRIMA-AI reported 23/76 dropouts by 12 months, including two deaths, ten graft losses, ten consent withdrawals and one loss to follow-up; authors report slower recruitment and funding restrictions led to early enrollment stop, with funding constraints and attrition leading to cancellation of planned extended observation to 24 months.",
+      "design": "Protocol-to-report reconciliation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "comparator": "Planned versus reported trial",
+      "outcome": "Recruitment, retention and follow-up",
+      "existing_locator": "Direct Nature HTML Results, Discussion and Methods: Sample size; indexed protocol, checked 2026-12-09",
+      "existing_limitations": "Author-reported reasons, not independent registry-history verification; medical events and loss to follow-up differ. Do not equate protocol amendment with proof of bias or assume missing outcomes.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E710",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42135463/",
+          "preferred_source_id": "E710"
+        },
+        {
+          "id": "E711",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/38557315/",
+          "preferred_source_id": "E711"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C600",
+      "priority": "first-pass",
+      "proposition": "PRIMA-AI reported prospective discrimination of the baseline graft-loss prediction across its 76 trial participants irrespective of allocation: ROC AUC 0.923 and precision-recall AUC 0.644.",
+      "design": "Prospective within-cohort model validation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "comparator": "Prediction versus observed graft-loss outcome; not randomized intervention contrast",
+      "outcome": "Prediction discrimination",
+      "existing_locator": "Direct Nature HTML Results: Validation of prediction model, checked 2026-12-09",
+      "existing_limitations": "Single center also used in model development; small event count, calibration and external transport not established here. Does not demonstrate improved patient communication, health, or net benefit.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E710",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42135463/",
+          "preferred_source_id": "E710"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C601",
+      "priority": "first-pass",
+      "proposition": "PRIMA-AI investigators report post-study physician self-estimates of use ranging from 100% for one physician to 0–30% for all others (reported physician mean 29%, SD 37%); cited barriers included limited visit time, perceived utility and interface navigation.",
+      "design": "Post-study user survey",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "comparator": "Descriptive physician feedback, not randomized exposure",
+      "outcome": "Reported implementation fidelity",
+      "existing_locator": "Direct Nature HTML Results: Post-study user survey, Discussion, checked 2026-12-09",
+      "existing_limitations": "Self-reported physician-level estimates, not measured proportion of patients or visits exposed; no causal mediation or effectiveness among users inferred.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E710",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42135463/",
+          "preferred_source_id": "E710"
+        }
+      ],
+      "themes": [
+        "T44"
       ],
       "recommendations": [],
       "review_status": "pending"

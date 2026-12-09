@@ -1045,9 +1045,13 @@
         "C379",
         "C380",
         "C381",
-        "C382"
+        "C382",
+        "C599",
+        "C600",
+        "C601",
+        "C602"
       ],
-      "qualification": "Separate acute inpatient injury, chronic disease primary care, and transplant follow-up. Conventional alerts, human recommendations, and AI risk prediction are distinct interventions; process and clinical outcomes must not be conflated.",
+      "qualification": "Separate acute inpatient injury, chronic disease primary care, and transplant follow-up. Conventional alerts, human recommendations, and AI risk prediction are distinct interventions; process and clinical outcomes must not be conflated. Distinguish discrimination within a small cohort, randomized communication outcomes, author-reported protocol changes, physician self-reported uptake and reproducibility limits.",
       "review_status": "pending"
     },
     {
