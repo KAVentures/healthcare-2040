@@ -252,3 +252,7 @@ E832 correction identity and E833/E834 same-cohort outcome reports registered; C
 ## 9 December 2026 — cross-edition placement and correction identity
 
 Moved the public educational evidence into its mapped core chapter and retained a specialist cross-reference. Corrected E832's primary locator to its own DOI, rather than the original article DOI contained in its title. Added the original DPP/DPPOS lineage to the report-family register and reconciled the structural review map's historical header and current counts. Pure evidence and editorial models passed 1758 and 48 assertions. Independent appraisal and native CLI pending.
+
+## 9 December 2026 — refreshed core review queue after education and prevention revisions
+
+Pinned at f940cbcd1e94847591c95a7f7702fa15aba6a9ec: 488 classified units, 167 with canonical footnotes, 321 without, and 142 with cues and no canonical footnote. Exact repository core model passed 27 fixture checks and deterministic live compilation. Prior queue remains historically reproducible. Source-index and editorial model checks passed in preceding PRs; native CLI, independent semantic and mathematical review, audience testing and publication approval pending. [Core review package](core-review/README.md).

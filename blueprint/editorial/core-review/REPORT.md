@@ -2,52 +2,52 @@
 
 **Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance.**
 
-Pinned revision [8c212cd3417e](https://github.com/KAVentures/healthcare-2040/tree/8c212cd3417ef32bea0336f7fcf8a0712ca69b57). Lexical review coverage only; no source support, independent appraisal or clinical authorization follows. The [machine-readable queue](QUEUE.json) includes every classified core review unit, even without a canonical footnote.
+Pinned revision [f940cbcd1e94](https://github.com/KAVentures/healthcare-2040/tree/f940cbcd1e94847591c95a7f7702fa15aba6a9ec). Lexical review coverage only; no source support, independent appraisal or clinical authorization follows. The [machine-readable queue](QUEUE.json) includes every classified core review unit, even without a canonical footnote.
 
 | Edition | Core words | Review units | With canonical footnote | Without canonical footnote | Without canonical footnote + lexical cue | Source IDs | Occurrences |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 14746 | 204 | 81 | 123 | 80 | 146 | 155 |
-| healthcare-professionals | 9644 | 148 | 46 | 102 | 45 | 75 | 78 |
-| public | 8171 | 130 | 34 | 96 | 17 | 56 | 61 |
-| Combined | 32561 | 482 | 161 | 321 | 142 | 152 | 294 |
+| policymakers | 14901 | 206 | 83 | 123 | 80 | 151 | 161 |
+| healthcare-professionals | 9813 | 150 | 48 | 102 | 45 | 81 | 84 |
+| public | 8324 | 132 | 36 | 96 | 17 | 61 | 67 |
+| Combined | 33038 | 488 | 167 | 321 | 142 | 157 | 312 |
 
-50 source IDs occur in all three cores. Source IDs are not independent publications or trials. Numerical/research/decision-language cues are deliberately broad and can flag scenarios, proposals and descriptions. Unflagged text still requires human review. Neither a footnote nor its absence alone determines whether a passage is adequately supported.
+56 source IDs occur in all three cores. Source IDs are not independent publications or trials. Numerical/research/decision-language cues are deliberately broad and can flag scenarios, proposals and descriptions. Unflagged text still requires human review. Neither a footnote nor its absence alone determines whether a passage is adequately supported.
 
 ## Chapter work allocation
 
 | Edition | Pinned chapter | Units | Cited units | Uncited units | Uncited + cue |
 |---|---|---:|---:|---:|---:|
-| policymakers | [Executive synthesis](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L20-L37) | 7 | 0 | 7 | 4 |
-| policymakers | [1. Why a new operating model is needed](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L38-L57) | 8 | 2 | 6 | 3 |
-| policymakers | [2. What the evidence tells us about technological progress](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L58-L113) | 23 | 14 | 9 | 4 |
-| policymakers | [3. Design around the patient pathway](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L114-L173) | 25 | 14 | 11 | 7 |
-| policymakers | [4. The economics of cheap medical intelligence](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L174-L240) | 26 | 11 | 15 | 11 |
-| policymakers | [5. Safety and capability should advance together](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L241-L262) | 9 | 4 | 5 | 4 |
-| policymakers | [6. Redesign institutions and professional work](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L263-L369) | 42 | 18 | 24 | 15 |
-| policymakers | [7. Infrastructure, procurement and national governance](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L370-L401) | 13 | 3 | 10 | 6 |
-| policymakers | [8. International adaptation and equity](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L402-L453) | 20 | 8 | 12 | 8 |
-| policymakers | [9. A programme from the first budget to 2040](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L454-L493) | 15 | 1 | 14 | 10 |
-| policymakers | [10. The learning healthcare system](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/policymakers/BOOK.md#L494-L531) | 16 | 6 | 10 | 8 |
-| healthcare-professionals | [1. A better day at work](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L20-L29) | 4 | 0 | 4 | 0 |
-| healthcare-professionals | [2. What AI is already showing us](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L30-L53) | 10 | 6 | 4 | 4 |
-| healthcare-professionals | [3. Work effectively with a capable assistant](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L54-L83) | 12 | 6 | 6 | 5 |
-| healthcare-professionals | [4. What greater delegation could mean](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L84-L109) | 10 | 0 | 10 | 6 |
-| healthcare-professionals | [5. The patient journey is your unit of improvement](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L110-L167) | 23 | 10 | 13 | 4 |
-| healthcare-professionals | [6. Your specialty may change differently from another](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L168-L287) | 47 | 17 | 30 | 10 |
-| healthcare-professionals | [7. Make safety useful rather than burdensome](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L288-L313) | 10 | 2 | 8 | 4 |
-| healthcare-professionals | [8. Learn and maintain independent competence](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L314-L339) | 10 | 2 | 8 | 5 |
-| healthcare-professionals | [9. Participate in redesign](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L340-L389) | 19 | 3 | 16 | 7 |
-| healthcare-professionals | [10. What to hope for by 2040](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/healthcare-professionals/BOOK.md#L390-L397) | 3 | 0 | 3 | 0 |
-| public | [1. Imagine a better healthcare experience](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L20-L43) | 9 | 1 | 8 | 1 |
-| public | [2. What is changing already?](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L44-L73) | 12 | 8 | 4 | 0 |
-| public | [3. Why better information can change healthcare](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L74-L97) | 9 | 1 | 8 | 1 |
-| public | [4. What happens to healthcare workers?](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L98-L109) | 5 | 1 | 4 | 0 |
-| public | [5. Could AI become safe enough to do more?](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L110-L141) | 12 | 3 | 9 | 2 |
-| public | [6. Make useful expertise available to more people](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L142-L223) | 31 | 10 | 21 | 0 |
-| public | [7. What should patients be able to expect?](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L224-L285) | 24 | 9 | 15 | 2 |
-| public | [8. Will healthcare become cheaper?](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L286-L309) | 9 | 0 | 9 | 4 |
-| public | [9. How we could get there](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L310-L337) | 11 | 0 | 11 | 4 |
-| public | [10. How will we know whether the future is better?](https://github.com/KAVentures/healthcare-2040/blob/8c212cd3417ef32bea0336f7fcf8a0712ca69b57/blueprint/public/BOOK.md#L338-L359) | 8 | 1 | 7 | 3 |
+| policymakers | [Executive synthesis](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L20-L37) | 7 | 0 | 7 | 4 |
+| policymakers | [1. Why a new operating model is needed](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L38-L57) | 8 | 2 | 6 | 3 |
+| policymakers | [2. What the evidence tells us about technological progress](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L58-L113) | 23 | 14 | 9 | 4 |
+| policymakers | [3. Design around the patient pathway](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L114-L175) | 26 | 15 | 11 | 7 |
+| policymakers | [4. The economics of cheap medical intelligence](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L176-L242) | 26 | 11 | 15 | 11 |
+| policymakers | [5. Safety and capability should advance together](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L243-L264) | 9 | 4 | 5 | 4 |
+| policymakers | [6. Redesign institutions and professional work](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L265-L373) | 43 | 19 | 24 | 15 |
+| policymakers | [7. Infrastructure, procurement and national governance](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L374-L405) | 13 | 3 | 10 | 6 |
+| policymakers | [8. International adaptation and equity](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L406-L457) | 20 | 8 | 12 | 8 |
+| policymakers | [9. A programme from the first budget to 2040](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L458-L497) | 15 | 1 | 14 | 10 |
+| policymakers | [10. The learning healthcare system](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/policymakers/BOOK.md#L498-L535) | 16 | 6 | 10 | 8 |
+| healthcare-professionals | [1. A better day at work](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L20-L29) | 4 | 0 | 4 | 0 |
+| healthcare-professionals | [2. What AI is already showing us](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L30-L53) | 10 | 6 | 4 | 4 |
+| healthcare-professionals | [3. Work effectively with a capable assistant](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L54-L83) | 12 | 6 | 6 | 5 |
+| healthcare-professionals | [4. What greater delegation could mean](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L84-L109) | 10 | 0 | 10 | 6 |
+| healthcare-professionals | [5. The patient journey is your unit of improvement](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L110-L167) | 23 | 10 | 13 | 4 |
+| healthcare-professionals | [6. Your specialty may change differently from another](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L168-L289) | 48 | 18 | 30 | 10 |
+| healthcare-professionals | [7. Make safety useful rather than burdensome](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L290-L315) | 10 | 2 | 8 | 4 |
+| healthcare-professionals | [8. Learn and maintain independent competence](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L316-L343) | 11 | 3 | 8 | 5 |
+| healthcare-professionals | [9. Participate in redesign](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L344-L393) | 19 | 3 | 16 | 7 |
+| healthcare-professionals | [10. What to hope for by 2040](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/healthcare-professionals/BOOK.md#L394-L401) | 3 | 0 | 3 | 0 |
+| public | [1. Imagine a better healthcare experience](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L20-L43) | 9 | 1 | 8 | 1 |
+| public | [2. What is changing already?](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L44-L73) | 12 | 8 | 4 | 0 |
+| public | [3. Why better information can change healthcare](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L74-L97) | 9 | 1 | 8 | 1 |
+| public | [4. What happens to healthcare workers?](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L98-L111) | 6 | 2 | 4 | 0 |
+| public | [5. Could AI become safe enough to do more?](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L112-L143) | 12 | 3 | 9 | 2 |
+| public | [6. Make useful expertise available to more people](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L144-L225) | 31 | 10 | 21 | 0 |
+| public | [7. What should patients be able to expect?](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L226-L289) | 25 | 10 | 15 | 2 |
+| public | [8. Will healthcare become cheaper?](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L290-L313) | 9 | 0 | 9 | 4 |
+| public | [9. How we could get there](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L314-L341) | 11 | 0 | 11 | 4 |
+| public | [10. How will we know whether the future is better?](https://github.com/KAVentures/healthcare-2040/blob/f940cbcd1e94847591c95a7f7702fa15aba6a9ec/blueprint/public/BOOK.md#L342-L363) | 8 | 1 | 7 | 3 |
 
 ## Review protocol
 
