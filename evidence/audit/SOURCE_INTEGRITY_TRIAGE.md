@@ -171,3 +171,7 @@ Indexed primary Results in the 2025 Cochrane version (E242) gives an internally 
 ## 9 December 2026 — OPERAM measurement integrity and implementation fidelity
 
 C277–C278 rechecked; C586–C588 added. E828 is a publisher retraction notice about E581's reference 35, not a retraction of OPERAM. The current primary HTML displays corrected-table candidates; the original tables and corrected supplementary eTable 7 were not independently compared. The 491/789 implementation statistic is conditional on receiving recommendations, not the assigned denominator or clinical outcome. All three manuscripts now cite the family; [dated recheck](../../blueprint/editorial/MEDICATION_MEASUREMENT_RECHECK_2026_12_09.md). Independent appraisal pending.
+
+## 9 December 2026 — current reviewer routing refresh
+
+The historical direct-downstream table above remains a record of its original pin. For all 22 explicitly numbered issue families at the post-PR276 revision, use the [current route report](SOURCE_INTEGRITY_CURRENT_ROUTES.md) and [machine-readable routes](SOURCE_INTEGRITY_CURRENT_ROUTES.json). The pure routing model and fixture tests distinguish citation occurrences from definitions, map direct source-linked claims to themes and reviewer packages, and retain exact pinned candidate locations. This is not a scientific appraisal or a complete transitive dependency analysis. Related sources not explicitly listed in an issue family (including E826 for LOOP) require additional family-level review. Native CLI execution and independent review remain pending.

@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": 1,
+  "revision": "526e55d51fc7c07372f466db10679af85954575e",
+  "notice": "Direct lexical source-family routing only; no scientific sign-off. Citations are candidate review locations, not proof of support. No transitive dependency coverage.",
+  "issues": [
+    {
+      "id": "SI-001",
+      "sources": [
+        "E242",
+        "E525"
+      ],
+      "claims": [
+        "C087",
+        "C136",
+        "C221"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "packages": [
+        "E"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 3,
+          "locations": [
+            {
+              "line": 502,
+              "sources": [
+                "E525"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 522,
+              "sources": [
+                "E242"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 514,
+              "sources": [
+                "E525"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 549,
+              "sources": [
+                "E525"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-002",
+      "sources": [
+        "E390",
+        "E520",
+        "E523"
+      ],
+      "claims": [
+        "C214",
+        "C217"
+      ],
+      "themes": [
+        "T02",
+        "T06"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 3,
+          "locations": [
+            {
+              "line": 591,
+              "sources": [
+                "E390",
+                "E520"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 593,
+              "sources": [
+                "E523"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 3,
+          "locations": [
+            {
+              "line": 340,
+              "sources": [
+                "E390",
+                "E520"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 342,
+              "sources": [
+                "E523"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 404,
+              "sources": [
+                "E390",
+                "E523"
+              ],
+              "occurrences": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-003",
+      "sources": [
+        "E539",
+        "E540"
+      ],
+      "claims": [
+        "C242"
+      ],
+      "themes": [
+        "T22"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 791,
+              "sources": [
+                "E539",
+                "E540"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 626,
+              "sources": [
+                "E539",
+                "E540"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 571,
+              "sources": [
+                "E539",
+                "E540"
+              ],
+              "occurrences": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-004",
+      "sources": [
+        "E581",
+        "E582",
+        "E828"
+      ],
+      "claims": [
+        "C277",
+        "C278",
+        "C586",
+        "C587",
+        "C588"
+      ],
+      "themes": [
+        "T27"
+      ],
+      "packages": [
+        "A",
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 5,
+          "locations": [
+            {
+              "line": 811,
+              "sources": [
+                "E581",
+                "E582",
+                "E828"
+              ],
+              "occurrences": 3
+            },
+            {
+              "line": 815,
+              "sources": [
+                "E581",
+                "E582"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 3,
+          "locations": [
+            {
+              "line": 646,
+              "sources": [
+                "E581",
+                "E582",
+                "E828"
+              ],
+              "occurrences": 3
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 3,
+          "locations": [
+            {
+              "line": 591,
+              "sources": [
+                "E581",
+                "E582",
+                "E828"
+              ],
+              "occurrences": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-005",
+      "sources": [
+        "E438"
+      ],
+      "claims": [],
+      "themes": [],
+      "packages": [],
+      "citations": {
+        "policymakers": {
+          "occurrences": 0,
+          "locations": []
+        },
+        "healthcare-professionals": {
+          "occurrences": 0,
+          "locations": []
+        },
+        "public": {
+          "occurrences": 0,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "SI-006",
+      "sources": [
+        "E026",
+        "E467",
+        "E468"
+      ],
+      "claims": [
+        "C007",
+        "C569"
+      ],
+      "themes": [
+        "T02",
+        "T69"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1197,
+              "sources": [
+                "E026"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1032,
+              "sources": [
+                "E026"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 979,
+              "sources": [
+                "E026"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-007",
+      "sources": [
+        "E559"
+      ],
+      "claims": [
+        "C258"
+      ],
+      "themes": [
+        "T24"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 0,
+          "locations": []
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 634,
+              "sources": [
+                "E559"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 0,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "SI-008",
+      "sources": [
+        "E678"
+      ],
+      "claims": [
+        "C332",
+        "C333",
+        "C334"
+      ],
+      "themes": [
+        "T37"
+      ],
+      "packages": [
+        "C"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1046,
+              "sources": [
+                "E678"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 874,
+              "sources": [
+                "E678"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 821,
+              "sources": [
+                "E678"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-009",
+      "sources": [
+        "E706"
+      ],
+      "claims": [
+        "C374",
+        "C375"
+      ],
+      "themes": [
+        "T43"
+      ],
+      "packages": [
+        "A"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1066,
+              "sources": [
+                "E706"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 901,
+              "sources": [
+                "E706"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 848,
+              "sources": [
+                "E706"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-010",
+      "sources": [
+        "E710",
+        "E711",
+        "E835"
+      ],
+      "claims": [
+        "C381",
+        "C382",
+        "C599",
+        "C600",
+        "C601",
+        "C602"
+      ],
+      "themes": [
+        "T44"
+      ],
+      "packages": [
+        "B",
+        "E"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 4,
+          "locations": [
+            {
+              "line": 1072,
+              "sources": [
+                "E710"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 1074,
+              "sources": [
+                "E710",
+                "E711",
+                "E835"
+              ],
+              "occurrences": 3
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 5,
+          "locations": [
+            {
+              "line": 907,
+              "sources": [
+                "E710",
+                "E711"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 909,
+              "sources": [
+                "E710",
+                "E711",
+                "E835"
+              ],
+              "occurrences": 3
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 4,
+          "locations": [
+            {
+              "line": 854,
+              "sources": [
+                "E710"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 856,
+              "sources": [
+                "E710",
+                "E711",
+                "E835"
+              ],
+              "occurrences": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-011",
+      "sources": [
+        "E714"
+      ],
+      "claims": [
+        "C386"
+      ],
+      "themes": [
+        "T45"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1078,
+              "sources": [
+                "E714"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 913,
+              "sources": [
+                "E714"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 860,
+              "sources": [
+                "E714"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-012",
+      "sources": [
+        "E716",
+        "E717",
+        "E836",
+        "E837"
+      ],
+      "claims": [
+        "C388",
+        "C389",
+        "C390",
+        "C603",
+        "C604",
+        "C605",
+        "C606",
+        "C607",
+        "C608"
+      ],
+      "themes": [
+        "T40",
+        "T46"
+      ],
+      "packages": [
+        "A",
+        "B",
+        "E"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 7,
+          "locations": [
+            {
+              "line": 354,
+              "sources": [
+                "E837"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 1082,
+              "sources": [
+                "E716",
+                "E717"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 1084,
+              "sources": [
+                "E716",
+                "E717",
+                "E836",
+                "E837"
+              ],
+              "occurrences": 4
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 7,
+          "locations": [
+            {
+              "line": 272,
+              "sources": [
+                "E837"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 917,
+              "sources": [
+                "E716",
+                "E717"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 919,
+              "sources": [
+                "E716",
+                "E717",
+                "E836",
+                "E837"
+              ],
+              "occurrences": 4
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 5,
+          "locations": [
+            {
+              "line": 208,
+              "sources": [
+                "E837"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 864,
+              "sources": [
+                "E716",
+                "E717"
+              ],
+              "occurrences": 2
+            },
+            {
+              "line": 866,
+              "sources": [
+                "E836",
+                "E837"
+              ],
+              "occurrences": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-013",
+      "sources": [
+        "E236"
+      ],
+      "claims": [
+        "C083",
+        "C393"
+      ],
+      "themes": [
+        "T02",
+        "T46"
+      ],
+      "packages": [
+        "A",
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 132,
+              "sources": [
+                "E236"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 1082,
+              "sources": [
+                "E236"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 917,
+              "sources": [
+                "E236"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 864,
+              "sources": [
+                "E236"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-014",
+      "sources": [
+        "E302",
+        "E832",
+        "E833",
+        "E834"
+      ],
+      "claims": [
+        "C128",
+        "C596",
+        "C597",
+        "C598"
+      ],
+      "themes": [
+        "T02"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 5,
+          "locations": [
+            {
+              "line": 142,
+              "sources": [
+                "E302"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 144,
+              "sources": [
+                "E302",
+                "E832",
+                "E833",
+                "E834"
+              ],
+              "occurrences": 4
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 4,
+          "locations": [
+            {
+              "line": 186,
+              "sources": [
+                "E302",
+                "E832",
+                "E833",
+                "E834"
+              ],
+              "occurrences": 4
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 5,
+          "locations": [
+            {
+              "line": 256,
+              "sources": [
+                "E302"
+              ],
+              "occurrences": 1
+            },
+            {
+              "line": 258,
+              "sources": [
+                "E302",
+                "E832",
+                "E833",
+                "E834"
+              ],
+              "occurrences": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-015",
+      "sources": [
+        "E689"
+      ],
+      "claims": [
+        "C349"
+      ],
+      "themes": [
+        "T39"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1052,
+              "sources": [
+                "E689"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 887,
+              "sources": [
+                "E689"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 834,
+              "sources": [
+                "E689"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-016",
+      "sources": [
+        "E607",
+        "E608"
+      ],
+      "claims": [],
+      "themes": [],
+      "packages": [],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 843,
+              "sources": [
+                "E607"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 676,
+              "sources": [
+                "E607"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 621,
+              "sources": [
+                "E607"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-017",
+      "sources": [
+        "E724"
+      ],
+      "claims": [
+        "C402",
+        "C418"
+      ],
+      "themes": [
+        "T48"
+      ],
+      "packages": [
+        "A"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1092,
+              "sources": [
+                "E724"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 927,
+              "sources": [
+                "E724"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 874,
+              "sources": [
+                "E724"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-018",
+      "sources": [
+        "E735",
+        "E737"
+      ],
+      "claims": [
+        "C413",
+        "C414"
+      ],
+      "themes": [
+        "T50"
+      ],
+      "packages": [
+        "A"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 1100,
+              "sources": [
+                "E735",
+                "E737"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 935,
+              "sources": [
+                "E735",
+                "E737"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 882,
+              "sources": [
+                "E735",
+                "E737"
+              ],
+              "occurrences": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-019",
+      "sources": [
+        "E736"
+      ],
+      "claims": [
+        "C415",
+        "C416"
+      ],
+      "themes": [
+        "T50"
+      ],
+      "packages": [
+        "A"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1100,
+              "sources": [
+                "E736"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 935,
+              "sources": [
+                "E736"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 882,
+              "sources": [
+                "E736"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-020",
+      "sources": [
+        "E741",
+        "E742"
+      ],
+      "claims": [
+        "C423"
+      ],
+      "themes": [
+        "T51"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 1104,
+              "sources": [
+                "E741",
+                "E742"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 939,
+              "sources": [
+                "E741",
+                "E742"
+              ],
+              "occurrences": 2
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 2,
+          "locations": [
+            {
+              "line": 886,
+              "sources": [
+                "E741",
+                "E742"
+              ],
+              "occurrences": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-021",
+      "sources": [
+        "E745"
+      ],
+      "claims": [
+        "C426",
+        "C427"
+      ],
+      "themes": [
+        "T52"
+      ],
+      "packages": [
+        "A"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1108,
+              "sources": [
+                "E745"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 943,
+              "sources": [
+                "E745"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 890,
+              "sources": [
+                "E745"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SI-022",
+      "sources": [
+        "E746"
+      ],
+      "claims": [
+        "C428",
+        "C429",
+        "C430"
+      ],
+      "themes": [
+        "T53"
+      ],
+      "packages": [
+        "B"
+      ],
+      "citations": {
+        "policymakers": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 1112,
+              "sources": [
+                "E746"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "healthcare-professionals": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 947,
+              "sources": [
+                "E746"
+              ],
+              "occurrences": 1
+            }
+          ]
+        },
+        "public": {
+          "occurrences": 1,
+          "locations": [
+            {
+              "line": 894,
+              "sources": [
+                "E746"
+              ],
+              "occurrences": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

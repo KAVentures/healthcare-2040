@@ -264,3 +264,7 @@ E710 directly opened, E711 indexed protocol rechecked, E835 public deposit metad
 ## 9 December 2026 — cardiovascular constituent trials and adverse-outcome appraisal boundary
 
 E716 publisher abstract rechecked, E836/E837 full primary publisher HTML opened, and E717 indexed review denominator traced to constituent trials. C388–C390 refined, C603–C608 mapped to T46 and C606–C607 also to T40. All three manuscripts now explicitly preserve the exploratory obstetric mortality signal alongside favorable detection. 1764 evidence and 48 editorial model assertions passed without structural errors or warnings. [Primary-study audit](CARDIOVASCULAR_CONSTITUENT_RECHECK_2026_12_09.md). Full E716, review supplement, independent appraisal and native CLI pending; no pooled reanalysis or causal harm conclusion claimed.
+
+## 9 December 2026 — current core and source-integrity routing
+
+Post-PR276 pin 526e55d51fc7c07372f466db10679af85954575e: 491 core units, 170 cited, 321 without canonical citations (142 with lexical cues). 27 core-model and 18 new integrity-route fixture assertions passed; deterministic live compilation checked. All 22 explicitly numbered issue families now have current direct claim/theme/package routing and exact candidate manuscript citation lines. [Current integrity routes](../../evidence/audit/SOURCE_INTEGRITY_CURRENT_ROUTES.md). Independent semantic review and native execution remain pending; no issue closure or citation-support determination claimed.
