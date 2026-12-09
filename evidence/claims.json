@@ -970,7 +970,7 @@
       "design": "randomized controlled trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety. PubMed abstract rechecked 2026-11-30: 106 versus 104 randomized; symptom outcomes at 4 and 8 weeks, waitlist control without app access during the study. Self-rated alliance is not a randomized comparison with a human therapist. Full safety and attrition appraisal pending."
+      "limitations": "Short follow-up, waitlist comparator, specific tool; not equivalence to human therapy or crisis safety. PubMed abstract rechecked 2026-11-30: 106 versus 104 randomized; symptom outcomes at 4 and 8 weeks, waitlist control without app access during the study. Self-rated alliance is not a randomized comparison with a human therapist. Full safety and attrition appraisal pending. Primary PubMed abstract and institutional summary reopened 2026-12-09; see C579 for oversight occasions, not harm rates."
     },
     {
       "id": "C061",
@@ -9301,6 +9301,54 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Total EHR and documentation time overlap, not additive. Weekly visits use a distinct denominator. No causal inference, proof of no outside-hours effect, realized cash saving or system-level capacity conversion. Full methods and correspondence not directly retrieved."
+    },
+    {
+      "id": "C579",
+      "type": "observation",
+      "text": "The Dartmouth research centre's summary of the Therabot randomized trial E189 (C060) reports 15 staff interventions concerning participant safety and 13 staff corrections of inappropriate chatbot responses.",
+      "sources": [
+        "E189"
+      ],
+      "locator": "Direct Dartmouth CTBH institutional trial summary and primary PubMed identity checked 2026-12-09; primary safety section not directly accessible",
+      "setting": "Therabot intervention; selected adults, research-supported service",
+      "comparator": "No randomized contrast of oversight versus no oversight",
+      "outcome": "Staff intervention and output correction occasions",
+      "design": "Descriptive safety-process observation within randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Institutional summary, not independent review; counts are occasions, not unique people, clinical harms or incidence rates. Full primary safety text, timing, protocol and event ascertainment require appraisal. Same trial as C060."
+    },
+    {
+      "id": "C580",
+      "type": "observation",
+      "text": "A November 2026 review of 20 behavioral-medicine randomized trials (8,252 participants) reported pooled depression Hedges g −0.21 (95% CI −0.41 to −0.02; six trials); Hartung–Knapp sensitivity CI −0.46 to 0.04. Seven GAD-based anxiety trials yielded g −0.14 (95% CI −0.31 to 0.02).",
+      "sources": [
+        "E190"
+      ],
+      "locator": "Direct JMIR HTML Results, depressive and anxiety symptoms and Discussion; checked 2026-12-09",
+      "setting": "Heterogeneous behavioral medicine interventions and populations, searches through 31 March 2026",
+      "comparator": "Mixed waitlist, conventional care, active digital and human comparators",
+      "outcome": "Pooled standardized symptom contrasts",
+      "design": "Systematic review and random-effects meta-analysis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review authors rated pooled outcome certainty very low. Different outcome subsets, heterogeneous interventions and comparators; sensitivity interval crosses zero; formal comparator interaction tests inconclusive. Includes E189, not independent replication. No durable benefit, equivalence or generalized clinical safety established."
+    },
+    {
+      "id": "C581",
+      "type": "observation",
+      "text": "In the same 20-trial review E190 (C580), 14 trials were rated at high overall risk of bias by the reviewers and only eight documented safety monitoring or adverse-event reporting.",
+      "sources": [
+        "E190"
+      ],
+      "locator": "Direct JMIR HTML Results, Risk of Bias and Transparency and Governance; checked 2026-12-09",
+      "setting": "Included behavioral medicine RCTs",
+      "comparator": "Descriptive reporting and appraisal inventory",
+      "outcome": "Review-author risk-of-bias judgments and safety reporting",
+      "design": "Systematic review descriptive synthesis",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Reporting frequency is not event incidence or proof of absent monitoring; review authors' judgments, not independently reassessed by Healthcare 2040. Scope includes nonpsychiatric behavioral settings; no general safety claim."
     }
   ]
 }
