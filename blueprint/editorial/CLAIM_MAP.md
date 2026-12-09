@@ -200,3 +200,5 @@ T27 now also includes C586–C588: corrected-table adherence measurement, cited 
 9 December: C592–C593 routed to T30; methods guidance and selected scoping review are distinct from clinical efficacy evidence. [Personalized effect specification](PERSONALIZED_EFFECT_SPECIFICATION_2026_12_09.md).
 
 9 December: C594–C595 routed to T06 (education scores and assessment conditions); C596–C598 routed to T02 (long-term incidence rates, cardiovascular outcomes and mortality). E832 is a correction to E302, and E833–E834 are distinct outcome reports from the same DPP cohort. See [educational transfer](EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md) and [prevention endpoint transfer](PREVENTION_ENDPOINT_TRANSFER_2026_12_09.md). All three core manuscripts contain the qualified evidence. Independent appraisal pending.
+
+9 December: C381–C382 refined; C599–C602 mapped to T44. E835 is PRIMA-AI analysis-material metadata, not a second cohort. [Prediction-to-action recheck](TRANSPLANT_PREDICTION_ACTION_RECHECK_2026_12_09.md). Independent appraisal pending.

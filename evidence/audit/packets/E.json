@@ -931,6 +931,36 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C602",
+      "priority": "first-pass",
+      "proposition": "The PRIMA-AI public deposit lists analysis code, deidentified study data and a dictionary; metadata states treating-physician and potentially identifying free-text information were omitted, causing some R-script errors with alternative analyses excluding physician information.",
+      "design": "Data-availability and metadata observation",
+      "setting": "Single-center PRIMA-AI kidney transplant trial in Berlin",
+      "comparator": "Published analysis versus public reproduction materials",
+      "outcome": "Reproducibility boundary",
+      "existing_locator": "Nature HTML Data availability and Zenodo 17916527 version 1.0 metadata and file manifest, checked 2026-12-09",
+      "existing_limitations": "No patient-level data retrieved or reanalyzed. Not proof of reproduction, equivalent models or independent replication; protect privacy and distinguish analyses requiring restricted variables.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E710",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/42135463/",
+          "preferred_source_id": "E710"
+        },
+        {
+          "id": "E835",
+          "locator": "https://doi.org/10.5281/zenodo.17916527",
+          "preferred_source_id": "E835"
+        }
+      ],
+      "themes": [
+        "T44"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

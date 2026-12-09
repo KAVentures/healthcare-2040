@@ -8618,6 +8618,64 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise long-term follow-up, post-randomization intervention and care changes, competing events, rate versus risk and survival endpoints; preserve common trial identity and outcome-specific uncertainty."
+    },
+    {
+      "claim": "C599",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E710",
+        "E711"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess allocation and missingness, protocol history, actual exposure, predictive calibration and utility; distinguish aggregate reproduction from patient-level analysis and restricted-variable limitations."
+    },
+    {
+      "claim": "C600",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E710"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess allocation and missingness, protocol history, actual exposure, predictive calibration and utility; distinguish aggregate reproduction from patient-level analysis and restricted-variable limitations."
+    },
+    {
+      "claim": "C601",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E710"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess allocation and missingness, protocol history, actual exposure, predictive calibration and utility; distinguish aggregate reproduction from patient-level analysis and restricted-variable limitations."
+    },
+    {
+      "claim": "C602",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E710",
+        "E835"
+      ],
+      "theme_ids": [
+        "T44"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Assess allocation and missingness, protocol history, actual exposure, predictive calibration and utility; distinguish aggregate reproduction from patient-level analysis and restricted-variable limitations."
     }
   ]
 }
