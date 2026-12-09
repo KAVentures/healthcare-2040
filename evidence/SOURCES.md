@@ -1093,7 +1093,7 @@ Opened official explanatory page for amendments effective 1 July 2026. Consult p
 ## E219
 Socialstyrelsen. Prognosbaserade riktvärden för bemanning i primärvården 2040. https://www.socialstyrelsen.se/aktuellt/prognosbaserade-riktvarden-for-bemanning-i-primarvarden-2040/
 
-Opened official announcement referencing report 2026-5-10277, 29 May 2026. Describes projections under current work patterns; report extraction pending, no AI adjustment asserted.
+Official announcement dated 15 June 2026, referencing report 2026-5-10277, 29 May 2026, rechecked directly 2026-12-09. Conditional 2040 headcounts based on 2023 staffing and organization; excludes unmeasurable future work-method, technology and responsibility changes. Underlying report not independently appraised; no AI-adjusted staffing forecast.
 
 ## E220
 SKR. Svensk vård har goda resultat – och stora skillnader (November 2026). https://skr.se/pressrum/aktuellt/nyhetsarkiv/svenskvardhargodaresultatochstoraskillnader.12411.html
@@ -4237,3 +4237,8 @@ Direct primary PubMed abstract, bibliographic metadata and methods inspected 202
 Department of Error. Lancet. 2021;398(10310):1486. https://doi.org/10.1016/S0140-6736(21)02090-0 ; https://pubmed.ncbi.nlm.nih.gov/34688368/
 
 Direct PubMed metadata inspected 2026-12-08; explicitly an erratum for E236/PMID 34469766, not an independent trial. Publisher correction text blocked and no abstract; exact scope unknown.
+
+## E827
+Panagioti M, Khan K, Keers RN, et al. Prevalence, severity, and nature of preventable patient harm across medical care settings: systematic review and meta-analysis. BMJ. 2019;366:l4185. https://doi.org/10.1136/bmj.l4185 ; https://pubmed.ncbi.nlm.nih.gov/31315828/
+
+Direct primary PubMed abstract and bibliographic record checked 2026-12-09; PMC and publisher full HTML inaccessible. 70 observational studies, 337,025 patients; pooled preventable harm prevalence 6% (95% CI 5–7%), severe or fatal proportion among preventable harm 12% (9–15%). Most evidence from general hospitals; heterogeneous settings and measurement methods. Historical population synthesis, not matched AI comparison, present local incidence or AI-preventable fraction. Full methods, subgroup estimates and independent appraisal pending.
