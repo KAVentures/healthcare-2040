@@ -6,6 +6,10 @@ The following is a selected editorial relationship register, not a systematic de
 
 E239, E240, E518 and E519 refer to NCT05056376. The protocol is a prospective plan, the primary paper compares randomized referral, the preference report describes experience, and the post hoc analysis relates engagement to outcome within the AI arm. The latter is not randomized engagement. Record the analysis population and timing separately. [^e239][^e240][^e518][^e519]
 
+## Original DPP/DPPOS long-term outcomes — separate from the AI referral trial
+
+E302, E833 and E834 report distinct outcomes from the original DPP/DPPOS randomized cohort (NCT00004992 and NCT00038727), while E832 is a published correction to E302. Preserve clinical outcome and time-horizon differences; do not treat these as independent randomized replications. The correction's identity is verified but the contents are inaccessible. The primary locator for E832 must be its own correction DOI, not the original article DOI included in the correction title. C128 and C596–C598 are distinct endpoint claims, not four trials. The 2025 AI referral trial E239 has a different registry, cohort, intervention and shorter composite outcome, and cannot inherit the original cohort's long-term effects. See the [dated evidence-to-outcome contract](../../../blueprint/editorial/PREVENTION_ENDPOINT_TRANSFER_2026_12_09.md) and source records [E302](../../SOURCES.md#e302), [E832](../../SOURCES.md#e832), [E833](../../SOURCES.md#e833), [E834](../../SOURCES.md#e834).
+
 ## Retained competence
 
 E520 corrects supplementary material of E390. Preserve the correction as a linked record, not another trial. The complete corrected supplement remains outstanding. E521 is a different sequential prospective study with a different endpoint and population; do not combine it with the before/after ADR estimate. E522 concerns concurrent trainee performance; E523 synthesizes related randomized studies and may overlap with individual primary evidence. Exact inclusion overlap requires appraisal. [^e390][^e520][^e521][^e522][^e523]

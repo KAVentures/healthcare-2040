@@ -4,7 +4,7 @@ Healthcare 2040 — Koyar Afrasyab, M.D., with AI assistance. 9 December 2026. P
 
 ## How to use this map
 
-The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This map resolves all 69 registered themes to actual headings after the antenatal measurement transfer recheck. The inspected manuscripts and canonical evidence ledger are pinned to [69a55867e84a](https://github.com/KAVentures/healthcare-2040/tree/69a55867e84abb4e21f570300c4660fe039c0000), including C585; the updated theme registry is committed alongside this map. The source-integrity follow-up of 9 December updates C375, E706, E608 and audience footnotes alongside this map; theme and heading coverage is unchanged. Word counts reflect the updated working manuscripts. Links point to the working manuscripts; rerun native mapping before issuing a new review candidate. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
+The ten opening numbered chapters present the core argument. The later topic chapters provide specialized material. This working map resolves all 69 registered themes to actual headings and reflects the evidence and manuscript files committed alongside it. Historical snapshots are preserved in Git; the antenatal checkpoint at [69a55867e84a](https://github.com/KAVentures/healthcare-2040/tree/69a55867e84abb4e21f570300c4660fe039c0000) is not the current manuscript revision. The current counts include C598, E834 and the public core education placement correction. Links point to the working manuscripts; rerun native mapping and pin an exact release candidate before independent review. Legacy chapter numbers and placement annotations are preserved in the underlying registry.
 
 A theme link directs a reviewer to relevant material, not proof that each claim is explicitly stated in all three editions. Source counts are not counts of independent trials. Consult the [source-integrity and correction queue](../../evidence/audit/SOURCE_INTEGRITY_TRIAGE.md) before relying on a flagged value or report.
 
@@ -82,13 +82,13 @@ A theme link directs a reviewer to relevant material, not proof that each claim 
 
 ## Structural validation
 
-At this structural checkpoint all 207 theme-to-edition entries resolved to 229 heading references, including expanded numeric ranges. All 588 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
+At this structural checkpoint all 207 theme-to-edition entries resolved to 229 heading references, including expanded numeric ranges. All 598 canonical claims are represented in at least one theme. Slugs are generated from heading text; rendered anchors were not browser-tested.
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 49294 | 448 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 38742 | 326 | 0 | 0 | 0 | 0 | 0 |
-| public | 35827 | 287 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 49297 | 448 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 38745 | 326 | 0 | 0 | 0 | 0 | 0 |
+| public | 35850 | 287 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
 

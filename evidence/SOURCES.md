@@ -4265,7 +4265,7 @@ Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs:
 Indexed primary publisher and PubMed abstract checked 2026-12-09; PMC direct open challenged. Search through July 5, 2024; 65 reports analyzing 162 RCTs, 31 risk models and 41 effect models; review authors judged 24/65 reports to show credible clinically important HTE. Counts describe selected reports citing PATH, not the prevalence of actionable heterogeneity across all trials, validated clinical deployment, or independent effect estimates. Earlier 2024 scoping report appears related and is not counted separately; version lineage and full appraisal pending.
 
 ## E832
-Correction to Lancet Diabetes Endocrinol 2025; published online April 28. https://doi.org/10.1016/S2213-8587(25)00022-1. Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/
+Correction to Lancet Diabetes Endocrinol 2025; published online April 28 (original article DOI 10.1016/S2213-8587(25)00022-1). Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/
 
 Indexed primary PubMed correction metadata and cross-reference to PMID 40311647 rechecked 2026-12-09; direct PMC and publisher access blocked. Exact identity established, substantive scope unknown. Same publication lineage as E302, not independent evidence. No inferred correction of a clinical endpoint.
 

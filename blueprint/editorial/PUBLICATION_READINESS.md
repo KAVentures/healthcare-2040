@@ -248,3 +248,7 @@ E182/E183 primary indexed results rechecked, C055 refined, C594–C595 assigned 
 ## 9 December 2026 — prevention endpoint transfer and long-term outcomes
 
 E832 correction identity and E833/E834 same-cohort outcome reports registered; C128 refined and C596–C598 added to T02. All three manuscripts distinguish diabetes-free survival from total survival, inconclusive cardiovascular/mortality outcomes and the separate shorter AI referral trial. 1758 evidence and 48 editorial pure-model assertions passed, no structural errors or warnings. [Evidence-to-outcome contract](PREVENTION_ENDPOINT_TRANSFER_2026_12_09.md). Direct correction access, full-text appraisal, independent review and native CLI pending.
+
+## 9 December 2026 — cross-edition placement and correction identity
+
+Moved the public educational evidence into its mapped core chapter and retained a specialist cross-reference. Corrected E832's primary locator to its own DOI, rather than the original article DOI contained in its title. Added the original DPP/DPPOS lineage to the report-family register and reconciled the structural review map's historical header and current counts. Pure evidence and editorial models passed 1758 and 48 assertions. Independent appraisal and native CLI pending.
