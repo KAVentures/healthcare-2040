@@ -8864,6 +8864,20 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise AMALFI participation and outcome definitions, trial overlap, search scope, noninvasive sensitivity, outcome-specific denominators, GRADE and sequential-analysis assumptions; verify full texts and supplements."
+    },
+    {
+      "claim": "C616",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E841"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check conditional denominators, exploratory outcomes, multiplicity, industry in-kind support and economic transfer."
     }
   ]
 }
