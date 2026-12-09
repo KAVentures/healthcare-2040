@@ -9810,11 +9810,11 @@
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed",
-      "text": "GUARD-AF randomized 11,905 adults aged at least 70; median follow-up 15.3 months. Stroke hospitalization HR 1.10 (95% CI 0.69–1.75), bleeding hospitalization HR 0.87 (0.60–1.26). AF diagnosis 5% versus 3.3%, anticoagulation initiation 4.2% versus 2.8%.",
+      "text": "GUARD-AF enrolled 11,957 adults aged at least 70, with 11,905 in the ITT population; median follow-up 15.3 months. Stroke hospitalization HR 1.10 (95% CI 0.69–1.75), bleeding hospitalization HR 0.87 (0.60–1.26). AF diagnosis 5% versus 3.3%, anticoagulation initiation 4.2% versus 2.8%.",
       "sources": [
         "E839"
       ],
-      "locator": "Direct PubMed primary abstract Methods and Results, 2026-12-09",
+      "locator": "Indexed primary JACC and PubMed abstract/Results, 2026-12-09; direct PubMed challenged",
       "setting": "149 US primary-care sites",
       "comparator": "14-day single-lead ECG patch versus usual care",
       "outcome": "Stroke and bleeding hospitalizations, diagnosis and treatment initiation",
@@ -9836,6 +9836,71 @@
       "outcome": "Stroke or systemic embolism",
       "design": "Randomized screening strategy trial",
       "limitations": "Indexed abstract only; no superiority or equivalence demonstrated, not same endpoint as STROKESTOP I composite or incremental AI evidence."
+    },
+    {
+      "id": "C612",
+      "text": "AMALFI invited 22,044 individuals and randomized 5,040 (22.9%); at 2.5 years AF was recorded in 172/2,520 versus 136/2,520 (ratio of proportions 1.26, 95% CI 1.02–1.57). Stroke occurred in 69 versus 64 (rate ratio 1.08, 0.76–1.53).",
+      "sources": [
+        "E841"
+      ],
+      "locator": "Indexed JAMA and PubMed abstract; Oxford institutional abstract, 2026-12-09",
+      "setting": "UK primary care, older adults with elevated stroke risk",
+      "comparator": "Mailed 14-day ECG patch versus usual care",
+      "outcome": "Recorded AF primary; stroke exploratory",
+      "design": "Randomized trial",
+      "limitations": "Selection into participation, primary detection endpoint, imprecise exploratory stroke result, conventional screening not incremental AI.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C613",
+      "text": "The 2026 noninvasive screening meta-analysis reported seven trials and 77,526 participants; pooled detection RR 1.76 (95% CI 1.21–2.56; I² 70%), oral anticoagulation initiation RR 1.78 (1.13–2.81; I² 82.6%). Omission of selected trials made these estimates nonsignificant; trial sequential analysis supported initiation but not conclusive detection.",
+      "sources": [
+        "E842"
+      ],
+      "locator": "Direct Springer HTML Abstract and Results, primary outcomes, 2026-12-09",
+      "setting": "Older adults without known AF",
+      "comparator": "Noninvasive short-term/intermittent ECG screening versus controls",
+      "outcome": "AF detection and initiation",
+      "design": "Systematic review and meta-analysis",
+      "limitations": "Author-rated moderate certainty; different definitions and screening frameworks, sensitivity to omission. Total review count not per-outcome denominator. Not patient outcome benefit.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C614",
+      "text": "The 2026 review reported pooled stroke/systemic embolism RR 0.95 (95% CI 0.89–1.01), all-cause mortality RR 0.98 (0.95–1.02) and major bleeding RR 0.98 (0.92–1.05); sequential analyses were inconclusive for these outcomes.",
+      "sources": [
+        "E842"
+      ],
+      "locator": "Direct Springer HTML secondary outcomes, 2026-12-09",
+      "setting": "Noninvasive screening trial synthesis",
+      "comparator": "Screening versus control",
+      "outcome": "Clinical events",
+      "design": "Systematic review and meta-analysis",
+      "limitations": "No demonstrated superiority or equivalence; author certainty ratings not independent; endpoint-specific denominators and supplementary analyses pending.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C615",
+      "text": "The 2025 seven-trial review reported stroke/systemic embolism RR 0.932 (95% CI 0.873–0.996); excluding implantable LOOP yielded 0.942 (0.880–1.008). The 2026 short-term noninvasive review reported 0.95 (0.89–1.01).",
+      "sources": [
+        "E843",
+        "E842"
+      ],
+      "locator": "Indexed 2025 primary publisher and PMC Results; direct 2026 Springer Results, 2026-12-09",
+      "setting": "Overlapping but differently scoped AF screening review populations",
+      "comparator": "Screening versus control; noninvasive sensitivity",
+      "outcome": "Stroke or systemic embolism",
+      "design": "Comparative source synthesis",
+      "limitations": "Not a formal comparison of estimates, independent replications or new pooled analysis; differing modalities, eligibility and search dates. Do not select by statistical significance or infer interaction.",
+      "type": "synthesis",
+      "status": "extracted",
+      "certainty": "not assessed"
     }
   ]
 }

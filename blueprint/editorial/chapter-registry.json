@@ -1097,9 +1097,13 @@
         "C608",
         "C609",
         "C610",
-        "C611"
+        "C611",
+        "C612",
+        "C613",
+        "C614",
+        "C615"
       ],
-      "qualification": "Separate diagnostic yield, patient-level mortality, linked economic report, conventional monitoring counterevidence and review reporting discrepancies. No universal screening or treatment rule. Distinguish EAGLE subgroup utilization, Taiwan 30-day diagnostic and exploratory mortality outcomes, Nigeria combined-device diagnostic and mortality outcomes, and mixed analysis population in the review. C609–C611 distinguish invitation-level broad composite, stroke/systemic embolism and stroke hospitalization; no cross-trial device ranking, equivalence or incremental AI benefit.",
+      "qualification": "Separate diagnostic yield, patient-level mortality, linked economic report, conventional monitoring counterevidence and review reporting discrepancies. No universal screening or treatment rule. Distinguish EAGLE subgroup utilization, Taiwan 30-day diagnostic and exploratory mortality outcomes, Nigeria combined-device diagnostic and mortality outcomes, and mixed analysis population in the review. C609–C611 distinguish invitation-level broad composite, stroke/systemic embolism and stroke hospitalization; no cross-trial device ranking, equivalence or incremental AI benefit. C612–C615 preserve participation selection, outcome-specific denominators and sensitivity to monitoring modality; overlapping reviews are not independent replications.",
       "review_status": "pending"
     },
     {

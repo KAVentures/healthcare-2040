@@ -206,3 +206,5 @@ T27 now also includes C586–C588: corrected-table adherence measurement, cited 
 9 December: C603–C608 mapped to T46, with C606–C607 also mapped to T40. E836/E837 are E717 constituent studies, not new independent evidence beyond the review; C608 reconciles one reported denominator, not pooled estimates. The exploratory mortality signal remains explicit. [Primary-study audit](CARDIOVASCULAR_CONSTITUENT_RECHECK_2026_12_09.md).
 
 9 December: C609–C611 mapped to T46 and proposed reviewer package B. These separate conventional AF screening strategies from any incremental AI intervention. [Comparative evidence and pilot design](../../research/evidence-reviews/2026-af-screening-comparators.md). Independent appraisal pending.
+
+9 December: C612–C615 mapped to T46 and proposed reviewer package B. AMALFI, overlapping meta-analyses and modality sensitivity strengthen the screening outcome comparison. Independent appraisal pending.
