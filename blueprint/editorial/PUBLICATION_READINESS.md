@@ -268,3 +268,7 @@ E716 publisher abstract rechecked, E836/E837 full primary publisher HTML opened,
 ## 9 December 2026 — current core and source-integrity routing
 
 Post-PR276 pin 526e55d51fc7c07372f466db10679af85954575e: 491 core units, 170 cited, 321 without canonical citations (142 with lexical cues). 27 core-model and 18 new integrity-route fixture assertions passed; deterministic live compilation checked. All 22 explicitly numbered issue families now have current direct claim/theme/package routing and exact candidate manuscript citation lines. [Current integrity routes](../../evidence/audit/SOURCE_INTEGRITY_CURRENT_ROUTES.md). Independent semantic review and native execution remain pending; no issue closure or citation-support determination claimed.
+
+## 9 December 2026 — comparative AF screening and review routing
+
+PR #278 adds three randomized conventional screening trial anchors E838–E840 and claims C609–C611 to the three books. This checkpoint links them to T46 and package B, completes E840 bibliographic metadata, and regenerates the source/claim/reviewer release outputs using the exact pure release model. 1770 structural assertions passed; 0 errors and 0 warnings. Native CLI execution, full-text appraisal of restricted sources and independent scientific review remain pending. The prior pinned core docket and source-integrity routes are historical until explicitly regenerated. [Evidence and service design](../../research/evidence-reviews/2026-af-screening-comparators.md).

@@ -7868,6 +7868,81 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C609",
+      "priority": "first-pass",
+      "proposition": "STROKESTOP randomized 28,768 individuals to invitation or control, analyzed 13,979 versus 13,996 after pre-invitation exclusions; 7,165 invitees participated. Broad composite events 4,456/13,979 versus 4,616/13,996; HR 0.96 (95% CI 0.92–1.00; P=.045) at median 6.9 years.",
+      "design": "Randomized screening strategy trial",
+      "setting": "Swedish population invitation, ages 75–76",
+      "comparator": "Invitation to intermittent ECG screening versus control",
+      "outcome": "Composite of stroke, systemic embolism, hospitalized bleeding and death",
+      "existing_locator": "Indexed primary abstract Findings, 2026-12-09",
+      "existing_limitations": "Rounded interval; not stroke-specific efficacy, a per-attendee causal estimate or AI evidence. Direct full text blocked.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E838",
+          "locator": "https://doi.org/10.1016/S0140-6736(21)01637-8",
+          "preferred_source_id": "E838"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C610",
+      "priority": "first-pass",
+      "proposition": "GUARD-AF randomized 11,905 adults aged at least 70; median follow-up 15.3 months. Stroke hospitalization HR 1.10 (95% CI 0.69–1.75), bleeding hospitalization HR 0.87 (0.60–1.26). AF diagnosis 5% versus 3.3%, anticoagulation initiation 4.2% versus 2.8%.",
+      "design": "Randomized screening strategy trial",
+      "setting": "149 US primary-care sites",
+      "comparator": "14-day single-lead ECG patch versus usual care",
+      "outcome": "Stroke and bleeding hospitalizations, diagnosis and treatment initiation",
+      "existing_locator": "Direct PubMed primary abstract Methods and Results, 2026-12-09",
+      "existing_limitations": "Premature enrollment termination, low event rates, short follow-up, industry funding; neither equivalence nor AI efficacy.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E839",
+          "locator": "https://doi.org/10.1016/j.jacc.2024.08.019",
+          "preferred_source_id": "E839"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C611",
+      "priority": "first-pass",
+      "proposition": "STROKESTOP II reported stroke or systemic embolism HR 0.96 (95% CI 0.86–1.06) for biomarker-enhanced screening invitation versus control after median 5.1 years.",
+      "design": "Randomized screening strategy trial",
+      "setting": "Swedish population screening invitation",
+      "comparator": "NT-proBNP-guided ECG screening versus control",
+      "outcome": "Stroke or systemic embolism",
+      "existing_locator": "Indexed primary abstract Results, 2026-12-09",
+      "existing_limitations": "Indexed abstract only; no superiority or equivalence demonstrated, not same endpoint as STROKESTOP I composite or incremental AI evidence.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E840",
+          "locator": "https://doi.org/10.1161/CIRCULATIONAHA.124.071176",
+          "preferred_source_id": "E840"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
