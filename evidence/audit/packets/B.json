@@ -7952,8 +7952,8 @@
       "setting": "UK primary care, older adults with elevated stroke risk",
       "comparator": "Mailed 14-day ECG patch versus usual care",
       "outcome": "Recorded AF primary; stroke exploratory",
-      "existing_locator": "Indexed JAMA and PubMed abstract; Oxford institutional abstract, 2026-12-09",
-      "existing_limitations": "Selection into participation, primary detection endpoint, imprecise exploratory stroke result, conventional screening not incremental AI.",
+      "existing_locator": "JAMA primary publisher text, Abstract and Results, and PubMed abstract retrieved 2026-12-09",
+      "existing_limitations": "Selection into participation, primary detection endpoint, imprecise exploratory stroke result, conventional screening not incremental AI. Abstract stroke rate ratio interval 0.76–1.53 differs from Results event ratio interval 0.77–1.51; preserve both as reported, not independently reconciled.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -8041,6 +8041,31 @@
           "id": "E843",
           "locator": "https://doi.org/10.1080/07853890.2025.2457522",
           "preferred_source_id": "E843"
+        }
+      ],
+      "themes": [
+        "T46"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C616",
+      "priority": "first-pass",
+      "proposition": "AMALFI reports 2,126 of 2,520 intervention participants returned a worn patch; 89 had patch-detected AF. The exploratory mean anticoagulation exposure difference was 0.50 months (95% CI 0.24–0.75) over 2.5 years.",
+      "design": "Randomized trial; process and exploratory outcomes",
+      "setting": "27 UK primary care practices",
+      "comparator": "Mailed patch versus usual care",
+      "outcome": "Patch completion, detection and anticoagulation exposure",
+      "existing_locator": "JAMA primary publisher text Abstract, Methods and funding disclosures retrieved 2026-12-09",
+      "existing_limitations": "Patch return and detection are conditional process measures; exploratory intervals not multiplicity adjusted. Device manufacturer provided equipment and analysis without charge; economic transfer requires local prices. Not evidence of stroke prevention.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E841",
+          "locator": "https://doi.org/10.1001/jama.2025.15440",
+          "preferred_source_id": "E841"
         }
       ],
       "themes": [

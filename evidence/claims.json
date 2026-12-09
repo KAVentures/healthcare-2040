@@ -9843,12 +9843,12 @@
       "sources": [
         "E841"
       ],
-      "locator": "Indexed JAMA and PubMed abstract; Oxford institutional abstract, 2026-12-09",
+      "locator": "JAMA primary publisher text, Abstract and Results, and PubMed abstract retrieved 2026-12-09",
       "setting": "UK primary care, older adults with elevated stroke risk",
       "comparator": "Mailed 14-day ECG patch versus usual care",
       "outcome": "Recorded AF primary; stroke exploratory",
       "design": "Randomized trial",
-      "limitations": "Selection into participation, primary detection endpoint, imprecise exploratory stroke result, conventional screening not incremental AI.",
+      "limitations": "Selection into participation, primary detection endpoint, imprecise exploratory stroke result, conventional screening not incremental AI. Abstract stroke rate ratio interval 0.76–1.53 differs from Results event ratio interval 0.77–1.51; preserve both as reported, not independently reconciled.",
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed"
@@ -9901,6 +9901,22 @@
       "type": "synthesis",
       "status": "extracted",
       "certainty": "not assessed"
+    },
+    {
+      "id": "C616",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "AMALFI reports 2,126 of 2,520 intervention participants returned a worn patch; 89 had patch-detected AF. The exploratory mean anticoagulation exposure difference was 0.50 months (95% CI 0.24–0.75) over 2.5 years.",
+      "sources": [
+        "E841"
+      ],
+      "locator": "JAMA primary publisher text Abstract, Methods and funding disclosures retrieved 2026-12-09",
+      "setting": "27 UK primary care practices",
+      "comparator": "Mailed patch versus usual care",
+      "outcome": "Patch completion, detection and anticoagulation exposure",
+      "design": "Randomized trial; process and exploratory outcomes",
+      "limitations": "Patch return and detection are conditional process measures; exploratory intervals not multiplicity adjusted. Device manufacturer provided equipment and analysis without charge; economic transfer requires local prices. Not evidence of stroke prevention."
     }
   ]
 }

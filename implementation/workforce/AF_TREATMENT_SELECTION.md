@@ -173,7 +173,7 @@ The earlier source-limited checkpoint is now linked to E755–E757 and C445–C4
 
 [^hc-e840]: Kemp Gudmundsdottir K, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
 
-[^hc-e841]: Wijesurendra R, et al. Remote Screening for Asymptomatic Atrial Fibrillation: The AMALFI Randomized Clinical Trial. JAMA. 2025;334(15):1349–1357. https://doi.org/10.1001/jama.2025.15440 ; https://pubmed.ncbi.nlm.nih.gov/40878848/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12397955/ [Source record E841](../../evidence/SOURCES.md#e841).
+[^hc-e841]: Wijesurendra R, Pessoa-Amorim G, Buck G, et al. Remote Screening for Asymptomatic Atrial Fibrillation: The AMALFI Randomized Clinical Trial. JAMA. 2025;334(15):1349–1357. https://doi.org/10.1001/jama.2025.15440 ; https://pubmed.ncbi.nlm.nih.gov/40878848/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12397955/ [Source record E841](../../evidence/SOURCES.md#e841).
 
 [^hc-e842]: Rakab MS, Shubietah A, Emara A, et al. Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data. Aging Clin Exp Res. 2026;38:234. https://doi.org/10.1007/s40520-026-03478-1 ; https://pubmed.ncbi.nlm.nih.gov/43052606/ [Source record E842](../../evidence/SOURCES.md#e842).
 
