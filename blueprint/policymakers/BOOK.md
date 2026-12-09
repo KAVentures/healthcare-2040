@@ -87,7 +87,9 @@ The literature on AI-assisted colonoscopy provides a useful policy example. Earl
 
 The policy response is to evaluate clinically meaningful endpoints and the consequences of downstream work. If a detection aid increases the number of findings, determine what kinds of findings are detected, what assessment and treatment follows, what burdens arise, and whether relevant patient outcomes improve. The result is not an argument against all detection assistance; it is an argument against purchasing a technology on an intermediate performance measure alone.
 
-The evidence also includes direct patient symptom outcomes in a 210-person randomized mental-health intervention (C060), with greater improvement at four and eight weeks against waitlist. Such findings are relevant to the ambition of expanding access to appropriate support. They do not establish equality to active human therapy, durability beyond the observed follow-up or safety of arbitrary chatbots. Design comparative trials that test actual access and clinical outcomes, with meaningful alternatives and appropriate response. [^hc-e189]
+The evidence also includes direct patient symptom outcomes in a 210-person randomized mental-health intervention (C060), with greater improvement at four and eight weeks against waitlist. Such findings are relevant to the ambition of expanding access to appropriate support. They do not establish equality to active human therapy, durability beyond the observed follow-up or safety of arbitrary chatbots. Design comparative trials that test actual access and clinical outcomes, with meaningful alternatives and appropriate response. The Therabot study's research centre reports 15 staff interventions for safety concerns and 13 interventions correcting inappropriate chatbot responses; these are intervention counts, not counts of distinct harmed people. Its clinical benefit cannot be attributed to an unmonitored chatbot (C579). [^hc-e189]
+
+The 27 November 2026 systematic review by Xiao and colleagues provides a useful counterweight to promising individual trials. Across 20 heterogeneous behavioral-medicine RCTs, 14 were rated at high overall risk of bias. The pooled depression estimate from six studies was Hedges g −0.21 (95% CI −0.41 to −0.02), but a Hartung–Knapp sensitivity analysis included zero (−0.46 to 0.04); seven anxiety studies yielded g −0.14 (−0.31 to 0.02). The review rated pooled outcome certainty very low; only eight trials documented safety monitoring or adverse-event reporting. Comparator subgroup tests did not establish effect modification (C580–C581). This review includes Therabot and is not an independent replication of that trial. Fund comparative studies of complete, staffed services rather than inferring a general therapeutic effect or labor savings. [^hc-e190]
 
 ### A portfolio of clinical opportunities, not a universal deployment ladder
 
@@ -1222,7 +1224,9 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e173]: The impact of hospital command centre on patient flow and data quality: findings from the UK National Health Service (2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC10566538/ [Source record E173](../../evidence/SOURCES.md#e173).
 
-[^hc-e189]: Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802 [Source record E189](../../evidence/SOURCES.md#e189).
+[^hc-e189]: Heinz MV, Mackin DM, Trudeau BM, et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment. NEJM AI. 2025;2(4):AIoa2400802. https://doi.org/10.1056/AIoa2400802 ; https://pubmed.ncbi.nlm.nih.gov/42932588/ [Source record E189](../../evidence/SOURCES.md#e189).
+
+[^hc-e190]: Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789 [Source record E190](../../evidence/SOURCES.md#e190).
 
 [^hc-e191]: Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770 [Source record E191](../../evidence/SOURCES.md#e191).
 

@@ -8331,6 +8331,48 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise causal assumptions, utilization selection, nonadditive time measures and actual resource conversion."
+    },
+    {
+      "claim": "C579",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E189"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise symptom effects, oversight, safety reporting and active comparators; do not infer autonomous service safety."
+    },
+    {
+      "claim": "C580",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E190"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise symptom effects, oversight, safety reporting and active comparators; do not infer autonomous service safety."
+    },
+    {
+      "claim": "C581",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E190"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise symptom effects, oversight, safety reporting and active comparators; do not infer autonomous service safety."
     }
   ]
 }

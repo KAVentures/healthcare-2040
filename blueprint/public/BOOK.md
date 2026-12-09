@@ -59,7 +59,7 @@ Suppose a new computer helps doctors notice more findings during an examination.
 
 This is not a reason to dismiss better detection. It is a reason to focus on what happens next. The best future technologies should be judged by whether they help people receive appropriate care and avoid unnecessary burden, not by whether they generate more alerts or identify more abnormalities.
 
-There are also promising studies that measure symptoms directly. A trial of one carefully developed mental-health chatbot reported greater improvement in certain symptoms over a short period than waiting for access. It does not show that general chatbots replace therapists or provide safe crisis care. A future service might offer more people appropriate support, while preserving access to human professionals and testing longer-term results. [^hc-e189]
+There are also promising studies that measure symptoms directly. A trial of one carefully developed mental-health chatbot reported greater improvement in certain symptoms over a short period than waiting for access. It does not show that general chatbots replace therapists or provide safe crisis care. A future service might offer more people appropriate support, while preserving access to human professionals and testing longer-term results. The research team had staff available to respond to safety concerns and correct inappropriate replies; they did so on multiple occasions. The study did not test a chatbot without this safety support. [^hc-e189] A review published in November 2026 examined 20 studies of generative AI in behavioral medicine. Some results were encouraging, but the combined evidence for improvement in depression and anxiety remained uncertain, and many studies had important limitations or did not report safety monitoring. We should develop better support without assuming that any chatbot is a replacement for appropriate professional care. [^hc-e190]
 
 ### Better diagnosis means more than a longer list of possibilities
 
@@ -978,7 +978,9 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e155]: WHO, Tracking Universal Health Coverage: 2025 Global Monitoring Report, online summary. https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025 [Source record E155](../../evidence/SOURCES.md#e155).
 
-[^hc-e189]: Heinz et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment (2025). https://doi.org/10.1056/AIoa2400802 [Source record E189](../../evidence/SOURCES.md#e189).
+[^hc-e189]: Heinz MV, Mackin DM, Trudeau BM, et al. Randomized Trial of a Generative AI Chatbot for Mental Health Treatment. NEJM AI. 2025;2(4):AIoa2400802. https://doi.org/10.1056/AIoa2400802 ; https://pubmed.ncbi.nlm.nih.gov/42932588/ [Source record E189](../../evidence/SOURCES.md#e189).
+
+[^hc-e190]: Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789 [Source record E190](../../evidence/SOURCES.md#e190).
 
 [^hc-e191]: Stringer et al. Diagnostic Accuracy of an Integrated AI Tool to Estimate Gestational Age From Blind Ultrasound Sweeps (2024). https://doi.org/10.1001/jama.2024.10770 [Source record E191](../../evidence/SOURCES.md#e191).
 
