@@ -12,6 +12,10 @@ URGEIM's targeted communication after medication-related ED presentations was as
 
 The proposal is to resolve actual medication-related risks, not maximize changes, minimize prescriptions or prevent every hospital visit. A necessary emergency visit is appropriate care. Protect necessary medications, appropriate non-treatment, patient choices and access.
 
+### Measurement and fidelity safeguards
+
+OPERAM reported an inconclusive primary drug-related admission contrast, a corrected adherence score, and conditional implementation denominators. A validation paper cited by the trial was later retracted (not the trial itself). [^hc-e581][^hc-e582][^hc-e828] In this proposed service, separate actual receipt, qualified recommendation, documented implementation, access to medicines, patient-reported experience and independently measured outcomes. Verify the measurement instrument's validity for the intended population and retain missingness. No algorithm should classify a patient as unwilling to follow treatment solely from a score or incomplete data. See the [dated evidence and comparator dossier](../../blueprint/editorial/MEDICATION_MEASUREMENT_RECHECK_2026_12_09.md).
+
 ## 2. Compare the service and its incremental components
 
 | Arm | Service | Evaluation question |
@@ -187,3 +191,9 @@ A patient should receive an accessible explanation of current intended treatment
 [^hc-e764]: Villiet M, Laureau M, Perier D, et al. Emergency Department Visits for Medication-Related Events With vs Without Pharmacist Intervention: The URGEIM Randomized Clinical Trial. JAMA Intern Med. 2025;185(6):669–678. https://doi.org/10.1001/jamainternmed.2025.0640 ; https://pubmed.ncbi.nlm.nih.gov/40293767/ [Canonical E764](../../evidence/SOURCES.md#e764). Primary PubMed metadata and indexed abstract plus publisher-indexed primary text checked 2026-12-06. Direct PubMed and PMC opening blocked by browser challenge. Single French ED, open-label intervention, blinded outcome assessment, selected patients presenting with medication-related events, six-month horizon. No independent appraisal or exhaustive correction check.
 
 [^hc-e765]: Pevnick JM, Kennelty K, Nguyen AT, et al. Pharmacist-Led Discharge Care to Reduce Postdischarge Health Care Utilization: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(3):e260719. https://doi.org/10.1001/jamanetworkopen.2026.0719 ; https://pubmed.ncbi.nlm.nih.gov/41842899/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13446754/ [Canonical E765](../../evidence/SOURCES.md#e765). Primary PMC HTML abstract, methods, Table 2, subgroup results and limitations directly inspected 2026-12-06. PHARM-DC pragmatic two-site US trial; repeated encounters, underenrollment, incomplete external claims coverage, active admission reconciliation, imperfect fidelity and contamination. Prespecified literacy/adherence subgroup with same-hospital endpoint and multiplicity adjustment; differential missingness and assessment changes limit interpretation. Full supplement and independent appraisal pending.
+
+[^hc-e581]: Blum MR et al. Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM): cluster randomised controlled trial. BMJ. 2021;374:n1585. https://doi.org/10.1136/bmj.n1585 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8276068/ [Source record E581](../../evidence/SOURCES.md#e581).
+
+[^hc-e582]: Corrections: Optimizing Therapy to Prevent Avoidable Hospital Admissions in Multimorbid Older Adults (OPERAM). BMJ. 2022;379:o2859. https://doi.org/10.1136/bmj.o2859 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9713625/ [Source record E582](../../evidence/SOURCES.md#e582).
+
+[^hc-e828]: Retraction Statement: Predictive validity of a medication adherence measure in an outpatient setting. J Clin Hypertens (Greenwich). 2023;25(9):889. https://doi.org/10.1111/jch.14718 ; https://pubmed.ncbi.nlm.nih.gov/37594022/ [Source record E828](../../evidence/SOURCES.md#e828).

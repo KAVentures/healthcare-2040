@@ -8431,6 +8431,50 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise diagnostic reference, paired methods, participant selection, model adaptation, intended window, sponsor involvement and late-window counterevidence. No clinical outcome or universal transfer claim."
+    },
+    {
+      "claim": "C586",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E581",
+        "E582"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Independently verify corrected measurement table, missing outcome data, instrument validation/retraction lineage, and intervention receipt versus completed care; separate from primary clinical outcome and avoid causal postallocation comparisons."
+    },
+    {
+      "claim": "C587",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E581",
+        "E828"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Independently verify corrected measurement table, missing outcome data, instrument validation/retraction lineage, and intervention receipt versus completed care; separate from primary clinical outcome and avoid causal postallocation comparisons."
+    },
+    {
+      "claim": "C588",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E581"
+      ],
+      "theme_ids": [
+        "T27"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Independently verify corrected measurement table, missing outcome data, instrument validation/retraction lineage, and intervention receipt versus completed care; separate from primary clinical outcome and avoid causal postallocation comparisons."
     }
   ]
 }

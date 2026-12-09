@@ -216,3 +216,7 @@ E192 rechecked using primary PMC HTML, E191 using direct primary PubMed abstract
 ## 9 December 2026 — audit-and-feedback comparator reconciliation
 
 E242/E525 rechecked via indexed primary Cochrane text, including Results and 2026 Table A/Summary of findings. A prescribing-specific version discrepancy is retained, no new independent study or clinical claim added; C221 limitations and packet updated. All three manuscripts now link the [implementation comparator dossier](AUDIT_FEEDBACK_RECHECK_2026_12_09.md). Direct version-history and native CLI validation remain pending.
+
+## 9 December 2026 — medication measurement correction and validation lineage
+
+E581/E582 rechecked; E828 registered; C277–C278 clarified and C586–C588 registered and routed to T27. Three audience manuscripts, implementation and evidence companions updated. Exact repository pure models executed 1746 evidence and 48 editorial assertions, with zero structural errors or warnings; 828 sources, 588 claims, 69 themes, 229 resolved heading references. Direct primary HTML and published retraction checked; archived original tables, corrected supplement, independent measurement and trial appraisal, native CLI and publication approval pending. [Dated dossier](MEDICATION_MEASUREMENT_RECHECK_2026_12_09.md).

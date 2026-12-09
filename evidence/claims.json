@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -4461,14 +4461,14 @@
         "E581",
         "E582"
       ],
-      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; primary abstract Results",
+      "locator": "Direct primary PMC8276068 Methods and Table 4 rechecked 2026-12-09; research/evidence-pilots/medication-continuity/EVIDENCE.md",
       "setting": "Four European countries, older adults with multimorbidity and polypharmacy",
       "comparator": "Joint physician/pharmacist software-assisted optimization versus usual care",
       "outcome": "First drug-related hospital admission within 12 months",
       "design": "cluster randomized trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Death treated as competing event in reported primary analysis; correction concerns adherence scores, not a new trial; no equivalence."
+      "limitations": "Main mixed-effects cause-specific Cox model censored at death, separate Fine–Gray sensitivity analysis; not a cumulative incidence risk ratio. Correction concerns adherence scores, not a new trial; no equivalence or isolated AI effect."
     },
     {
       "id": "C278",
@@ -4478,14 +4478,14 @@
         "E581",
         "E582"
       ],
-      "locator": "research/evidence-pilots/medication-continuity/EVIDENCE.md; PMC correction body",
+      "locator": "Indexed PMC9713625 correction rechecked 2026-12-09; direct primary PMC8276068 Tables 1 and 5",
       "setting": "Same OPERAM study family",
       "comparator": "Correction versus original report",
       "outcome": "Corrected reporting",
       "design": "published erratum",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "No corrected adherence values extracted; not independent evidence."
+      "limitations": "Currently displayed adherence rows now inspected (C586); original table version and corrected supplementary eTable 7 not compared. Authors' statement about unchanged conclusions is not independent appraisal; not independent evidence."
     },
     {
       "id": "C279",
@@ -9413,6 +9413,56 @@
       "comparator": "Clinical standard estimate",
       "outcome": "Gestational-age estimation error outside primary window",
       "limitations": "Authors note possible comparator unblinding; small exploratory subset, not a causal comparison or independent replication. Supports scope restriction, not a universal error estimate. Independent appraisal pending."
+    },
+    {
+      "id": "C586",
+      "type": "observation",
+      "text": "The currently displayed OPERAM Table 5 reports mean 12-month drug-compliance scores of 7.52 (SD 0.903; 707 controls) and 7.56 (SD 0.842; 666 intervention participants), adjusted difference 0.04 (95% CI −0.05 to 0.13).",
+      "sources": [
+        "E581",
+        "E582"
+      ],
+      "locator": "Direct PMC8276068 Table 5 and indexed correction PMC9713625, checked 2026-12-09",
+      "setting": "Same cluster randomized OPERAM study; participants with available 12-month score",
+      "comparator": "Usual care versus software-supported medication optimization",
+      "outcome": "Patient-reported adherence score",
+      "design": "Secondary outcome in cluster randomized trial, after published correction",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Follow-up denominator differs from assigned participants; original row and corrected supplement not independently compared. Not equivalence, actual ingestion, or validated patient outcome; see E828."
+    },
+    {
+      "id": "C587",
+      "type": "observation",
+      "text": "The 2008 adherence-instrument validation paper cited as reference 35 of OPERAM was retracted in 2023; the journal notice identifies misleading statistical results concerning sensitivity and specificity.",
+      "sources": [
+        "E581",
+        "E828"
+      ],
+      "locator": "Direct primary PMC8276068 reference 35; direct Wiley retraction notice, checked 2026-12-09",
+      "setting": "Validation paper, not the OPERAM trial",
+      "comparator": "Not applicable",
+      "outcome": "Bibliographic retraction and measurement validity concern",
+      "design": "Publisher retraction notice",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Does not establish that all uses of the instrument are invalid or that adjudicated OPERAM clinical outcomes are affected. Need independent, population-appropriate measurement appraisal; do not reproduce the proprietary questionnaire."
+    },
+    {
+      "id": "C588",
+      "type": "observation",
+      "text": "Among 963 allocated intervention participants in OPERAM, 916 received the intervention; 789 of those 916 had at least one STOPP/START recommendation, and 491 of the 789 had at least one recommendation implemented at two months (62.2%).",
+      "sources": [
+        "E581"
+      ],
+      "locator": "Direct primary PMC8276068 Results and Table 2, checked 2026-12-09",
+      "setting": "Same medication-optimization trial; postallocation intervention process",
+      "comparator": "Descriptive intervention-arm flow; no causal subgroup comparator",
+      "outcome": "Receipt, recommendation and documented implementation",
+      "design": "Intervention fidelity description in cluster randomized trial",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Different conditional denominators; receipt and implementation are not clinical outcomes. Missing implementation observations and postallocation selection preclude causal comparison of compliers; no isolated AI effect."
     }
   ]
 }

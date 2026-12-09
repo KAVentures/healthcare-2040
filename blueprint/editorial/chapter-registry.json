@@ -702,9 +702,12 @@
         "C472",
         "C473",
         "C474",
-        "C475"
+        "C475",
+        "C586",
+        "C587",
+        "C588"
       ],
-      "qualification": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Targeted medication-related ED transitions and broad discharge interventions have different populations, endpoints and comparators; preserve null primary findings and subgroup ascertainment limitations.",
+      "qualification": "Separate process improvements from drug-related clinical outcomes; retain null findings, trial corrections and estimates with uncertainty. Targeted medication-related ED transitions and broad discharge interventions have different populations, endpoints and comparators; preserve null primary findings and subgroup ascertainment limitations. Distinguish cause-specific hazards, conditional implementation, corrected adherence measurements and later validation-paper retraction from adjudicated clinical outcomes.",
       "review_status": "pending"
     },
     {
