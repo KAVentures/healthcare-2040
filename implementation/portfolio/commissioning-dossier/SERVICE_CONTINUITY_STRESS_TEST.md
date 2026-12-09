@@ -35,6 +35,28 @@ Let backlog B start at 30 obligations. For each of six periods assume 20 new obl
 
 The system remains behind even after capacity returns above demand. A technical recovery timestamp is not a clinical recovery timestamp. The model assumes all obligations interchangeable and immediately available; it cannot establish safe waiting, individual priority, clinical appropriateness or staff feasibility. Real services need separate queues, deadlines, qualified roles and patient-specific reassessment.
 
+## Distinguish restored capacity, verified care and deadline failures
+
+A recovery dashboard must not infer clinical completion from a technically successful submission. The original eligible obligation, clinically assigned deadline, role required, receipt and independent verification must remain separate. The proposed synthetic accounting contract records cohort counts (not actual patients), arrival period, deadline period and noninterchangeable role group. An independently verified receipt consumes a slot from that group's observed completion capacity and reduces unresolved obligations; an unverified receipt is counted separately and cannot close the cohort. This is an arithmetic exercise, not a workflow scheduler, clinical prioritization algorithm or evidence that receipts are valid.
+
+For each period report the cumulative arrived cohort, independently verified completions, unresolved obligations, deadlines unmet at period close, late verified completions and unverified receipt counts. Deadline convention: an obligation with deadline t must be completed by the end of period t; completion after t is late. A late completion resolves an obligation but does not erase the historical missed deadline. In the aggregate model, unverified counts are receipt attempts, not unique patients or necessarily distinct obligations. Role-group unused slots cannot automatically be reassigned to another role.
+
+### Fictional role-constrained exercise
+
+| Period | Cumulative arrived | Cumulative verified | Open | Deadline unmet at close | Cumulative verified late | Unverified receipt counts in period |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 14 | 10 | 4 | 4 | 0 | 4 |
+| 1 | 18 | 13 | 5 | 1 | 3 | 0 |
+| 2 | 18 | 18 | 0 | 0 | 4 | 0 |
+
+Six role-A obligations are due in period zero; two are verified, four have unverified receipts. Eight role-B obligations are verified in the same period. Four new role-A obligations arrive in period one. Ten unused role-B slots in period one cannot satisfy role-A's shortage. By period two all 18 obligations have verified completions but four were completed late; this distinguishes backlog clearance from timely clinical care. All numbers are invented.
+
+The [synthetic accounting function](recovery-assurance-model.mjs) and [fixture and generated checks](recovery-assurance-model.test.mjs) check conservation, role capacity, deadline boundaries, duplicate receipt identifiers, over-completion and malformed input. Run from repository root with `node implementation/portfolio/commissioning-dossier/recovery-assurance-model.test.mjs`. Real implementation additionally requires individual identities, distinct action-level records, authorization, deduplication across source systems, clinical outcome and harm assessment, staffing and independent validation. A unique receipt identifier alone cannot prove the underlying action occurred or that two different identifiers describe distinct actions. The model accepts asserted verified counts; it does not perform verification.
+
+### Recovery acceptance decision
+
+Do not close the incident just because no obligations remain in the technical worklist. Report cumulative late completions, missed access, ongoing clinical reassessment and incident harm separately. If an obligation cannot be independently reconciled, retain it as unresolved under a named qualified owner; do not make a negative clinical finding from missing data. Compare the affected cohort with ordinary care, including people who were unable to contact the service.
+
 ## Recovery decision record
 
 Before resuming ordinary intake, reconcile the original eligible roster, outstanding obligations, duplicates, independently verified completed actions, patients unreachable and unknown status. Assign each unresolved obligation to an accountable receiving team. Document whether ordinary care was displaced and whether the alternative pathway actually worked for patients needing language or accessibility support. Retain the incident version and evidence. Do not equate an empty application queue with no outstanding clinical need.
@@ -54,5 +76,5 @@ Each exercise requires a locally approved scenario, observable clinical-service 
 
 ## References
 
-[^who1]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337 . Official publication overview checked 2026-12-09; full handbook appraisal pending.
-[^who2]: World Health Organization. Health systems resilience toolkit. 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751 . Official publication overview checked 2026-12-09; normative guidance, not AI intervention evidence.
+[^who1]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337 . Official publication overview checked 2026-12-09; full handbook appraisal pending. [Canonical E845](../../../evidence/SOURCES.md#e845).
+[^who2]: World Health Organization. Health systems resilience toolkit. 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751 . Official publication overview checked 2026-12-09; normative guidance, not AI intervention evidence. [Canonical E846](../../../evidence/SOURCES.md#e846).

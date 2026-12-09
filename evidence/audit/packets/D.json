@@ -1425,6 +1425,56 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C618",
+      "priority": "first-pass",
+      "proposition": "WHO's 2021 interim facility handbook provides procedures and a template for health-service continuity planning in public health emergencies.",
+      "design": "Normative technical guidance",
+      "setting": "Health facilities and coordinating health authorities",
+      "comparator": "None",
+      "outcome": "Scope of published guidance",
+      "existing_locator": "Official WHO publication overview retrieved 2026-12-09",
+      "existing_limitations": "Overview only; full document appraisal pending. Not causal clinical evidence, not AI-specific guidance and not validation of the proposed model.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E845",
+          "locator": "https://www.who.int/publications/i/item/9789240033337",
+          "preferred_source_id": "E845"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C619",
+      "priority": "first-pass",
+      "proposition": "WHO's 2022 resilience toolkit is a technical resource for national and subnational health-system resilience spanning planning, delivery, monitoring and evaluation.",
+      "design": "Normative technical guidance",
+      "setting": "National and subnational health systems",
+      "comparator": "None",
+      "outcome": "Scope of published guidance",
+      "existing_locator": "Official WHO publication overview retrieved 2026-12-09",
+      "existing_limitations": "Overview only; full document appraisal pending. Not causal clinical evidence, not AI-specific guidance and not validation of the proposed model.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E846",
+          "locator": "https://www.who.int/publications/i/item/9789240048751",
+          "preferred_source_id": "E846"
+        }
+      ],
+      "themes": [
+        "T07"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

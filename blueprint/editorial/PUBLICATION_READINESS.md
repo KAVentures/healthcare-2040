@@ -284,3 +284,7 @@ Rechecked E838–E840 against indexed primary records, corrected E840 author-nam
 ## 9 December 2026 — pilot-to-routine service continuity compact
 
 Original proposed implementation mechanism, three editions, synthetic liquidity model and twelve tabletop exercises. 4060 synthetic assertions executed using the pure function and fixture body in JS; native Node execution, independent review and clinical/financial evaluation remain pending. No new empirical claims added. E632/E652 indexed records rechecked.
+
+## 9 December 2026 — continuity and verified recovery
+
+Official WHO publication overviews verified for E845/E846; C618/C619 mapped to T07 and reviewer package D; three editions and continuity dossier updated. 21796 synthetic accounting assertions and 1782 evidence-model assertions executed using pure functions in JS; 0 evidence errors and 0 warnings. Native Node/CI, full WHO documents, independent clinical appraisal and real-world validation pending. No clinical deployment approval.

@@ -4328,3 +4328,13 @@ Indexed primary publisher, PubMed and PMC Results/Methods checked 2026-12-09; di
 Wijesurendra R, Pessoa-Amorim G, Buck G, et al. Active Monitoring for AtriaL FIbrillation (AMALFI): Rationale, protocol, and pilot for a pragmatic, randomized, controlled trial of remote screening for asymptomatic atrial fibrillation. Am Heart J. 2025;290:310–324. https://doi.org/10.1016/j.ahj.2025.07.004 ; https://pubmed.ncbi.nlm.nih.gov/40680808/
 
 Indexed PubMed bibliographic record and Oxford institutional protocol PDF excerpt checked 2026-12-09. Same trial family as E841 (ISRCTN15544176); protocol published online July 2025, after recruitment and before main report publication. Planned five-year follow-up and exploratory clinical outcomes are not completed results. Full protocol history, amendments, statistical analysis plan and independent appraisal pending.
+
+## E845
+World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 3 September 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337
+
+Official WHO publication overview retrieved 2026-12-09; interim facility-level handbook, developed through desk review and expert consultation, includes guidance and a planning template. General emergency preparedness, not AI-specific efficacy or validation of the proposed recovery model.
+
+## E846
+World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751
+
+Official WHO publication overview retrieved 2026-12-09; consolidated normative technical resource for national and subnational planning, delivery, monitoring and evaluation. Not an intervention effectiveness study or validation of proposed AI safeguards.

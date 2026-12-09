@@ -291,7 +291,7 @@ A future service should offer an appropriate choice rather than pressure people 
 
 ### Care should continue when technology fails
 
-A restored computer system does not mean everyone has received the care they missed. Health services should have alternative routes and check that outstanding needs are addressed. [Proposed continuity plan](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
+The World Health Organization has published general guidance on keeping health services available during emergencies and strengthening resilience. [^hc-e845][^hc-e846] A restored computer system does not mean everyone has received the care they missed. Health services should check whether care really happened, whether it was late, and whether people still need help. [Proposed continuity plan](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
 
 ## 8. Will healthcare become cheaper?
 
@@ -1596,3 +1596,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e843]: Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/ [Source record E843](../../evidence/SOURCES.md#e843).
 
 [^hc-e844]: Wijesurendra R, Pessoa-Amorim G, Buck G, et al. Active Monitoring for AtriaL FIbrillation (AMALFI): Rationale, protocol, and pilot for a pragmatic, randomized, controlled trial of remote screening for asymptomatic atrial fibrillation. Am Heart J. 2025;290:310–324. https://doi.org/10.1016/j.ahj.2025.07.004 ; https://pubmed.ncbi.nlm.nih.gov/40680808/ [Source record E844](../../evidence/SOURCES.md#e844).
+
+[^hc-e845]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 3 September 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337. [Source record E845](../../evidence/SOURCES.md#e845).
+
+[^hc-e846]: World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751. [Source record E846](../../evidence/SOURCES.md#e846).
