@@ -883,14 +883,14 @@
       "sources": [
         "E183"
       ],
-      "locator": "Official summary or indexed primary record; review 11",
+      "locator": "Indexed primary JMIR Results and limitations; PubMed 42873617; 2026-12-09",
       "setting": "Preclinical pathology learners",
       "comparator": "Traditional preparation",
       "outcome": "Learning rubric and retention",
       "design": "randomized crossover pilot",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Immediate educational performance is not clinical competence; full appraisal pending."
+      "limitations": "Usual preparation could include general AI; no pure no-AI comparison, two delayed exam items per case, no equivalence or patient outcome; direct publisher opening challenged and independent appraisal pending."
     },
     {
       "id": "C056",
@@ -9543,6 +9543,38 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Selection by citation and reporting, not pooled effect or prevalence in all trials; methods and judgments not independently verified; earlier related report not counted separately."
+    },
+    {
+      "id": "C594",
+      "type": "observation",
+      "text": "A 2026 review of 20 randomized medical-education studies (1,413 learners) reported pooled post-intervention knowledge SMD 0.99 (95% CI 0.49–1.49; 11 studies; prediction interval −0.57 to 2.56), clinical skill score SMD 1.09 (0.81–1.38; eight studies), and follow-up knowledge SMD 0.51 (0.24–0.78; four studies).",
+      "sources": [
+        "E182"
+      ],
+      "locator": "Indexed primary PubMed 42063033 abstract Results and Conclusion, 2026-12-09",
+      "setting": "Medical students, interns and residents; heterogeneous education interventions",
+      "comparator": "Conventional or non-generative-AI digital teaching",
+      "outcome": "Standardized educational scores, not patient health",
+      "design": "Systematic review and meta-analysis of randomized trials",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Review-rated certainty low for immediate knowledge and moderate for skills and follow-up; high knowledge heterogeneity and prediction interval crossing zero. Assessment conditions, duration, overlap with other reviews and independent risk-of-bias appraisal pending. SMD not a percentage-point gain or clinical competence threshold."
+    },
+    {
+      "id": "C595",
+      "type": "observation",
+      "text": "The 2026 curriculum-aligned pathology tutoring crossover pilot reported a 0.9-point self-directed learning rubric difference out of 12 (95% CI 0.5–1.3) and 1.2-point discussion score difference out of 16 (0.7–1.7); delayed examination comparison P=.052.",
+      "sources": [
+        "E183"
+      ],
+      "locator": "Indexed primary JMIR e102908 Results and limitations and PubMed 42873617, 2026-12-09",
+      "setting": "Preclinical pathology learners at one medical school",
+      "comparator": "Usual self-directed preparation, which could include general AI",
+      "outcome": "Faculty-assessed rubric, discussion and delayed examination items",
+      "design": "Randomized crossover pilot",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Only two delayed exam items per case; no equivalence, durable transfer, clinical practice or patient outcome claim. Direct publisher opening challenged; carryover, assessment blinding and independent appraisal pending."
     }
   ]
 }

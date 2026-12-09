@@ -890,12 +890,12 @@ Official consensus framework; not trial evidence for a specific curriculum.
 ## E182
 The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials (2026). https://doi.org/10.1186/s12909-026-09320-6
 
-Indexed primary article; short-term outcomes, heterogeneous interventions. Full effect and bias extraction pending.
+Indexed primary PubMed abstract (https://pubmed.ncbi.nlm.nih.gov/42063033/) rechecked 2026-12-09. 20 randomized studies, 1,413 learners; immediate knowledge SMD 0.99 (95% CI 0.49–1.49; 11 studies; I² 86.7%; prediction interval −0.57 to 2.56), clinical skill score SMD 1.09 (0.81–1.38; eight studies), follow-up knowledge SMD 0.51 (0.24–0.78; four studies). Review-rated certainty low, moderate and moderate respectively; not independently assessed. Full included-study list, assessment assistance conditions, bias, time horizons and overlap with other reviews not appraised. Not a patient-outcome or credentialing study.
 
 ## E183
 Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study (2026). https://mededu.jmir.org/2026/1/e102908/
 
-Indexed primary results; improved immediate rubric scores, no significant delayed retention difference in primary analysis. Pilot, not clinical competence evidence.
+Indexed primary publisher Results and PubMed abstract (https://pubmed.ncbi.nlm.nih.gov/42873617/) rechecked 2026-12-09; direct publisher opening challenged. Crossover pilot of preclinical pathology learners. Mean rubric difference 0.9/12 (95% CI 0.5–1.3); discussion difference 1.2/16 (0.7–1.7); delayed exam comparison P=.052. Indexed publisher limitations indicate usual preparation could include general-purpose AI, and delayed retention used only two exam items per case. Not equivalence or clinical competence evidence. Independent full-text appraisal pending.
 
 ## E184
 Integrating Large Language Models Into Trauma Education for Medical Students: Randomized Controlled Pilot Trial (2026). https://pubmed.ncbi.nlm.nih.gov/41843765/

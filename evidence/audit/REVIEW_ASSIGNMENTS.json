@@ -8548,6 +8548,34 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise estimand, comparator, risk/effect modeling distinction, selection, model validation, uncertainty and applicability; do not infer clinical impact or individual causal effects."
+    },
+    {
+      "claim": "C594",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E182"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Independent educational-methods appraisal: assessment condition, construct validity, bias, heterogeneity, retention interval, crossover effects, comparator contamination and transfer to new cases."
+    },
+    {
+      "claim": "C595",
+      "package": "E",
+      "priority": "first-pass",
+      "sources": [
+        "E183"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Independent educational-methods appraisal: assessment condition, construct validity, bias, heterogeneity, retention interval, crossover effects, comparator contamination and transfer to new cases."
     }
   ]
 }
