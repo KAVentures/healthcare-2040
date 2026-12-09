@@ -315,6 +315,10 @@ Home-based acute treatment can be appropriate for selected people, but it is not
 
 Before a locally authorized transfer, verify the clinical plan, patient agreement, home conditions, medicines and equipment, visiting team availability, communication, pending results, reassessment arrangements, and a functioning return route. Transfer acceptance must be explicit. If indispensable capacity is missing, the usual appropriate care remains available. Do not treat a remote signal as proof that a patient is safe or a home visit has occurred. The [implementation companion](../../research/evidence-reviews/2026-home-monitoring-and-hospital-alternatives.md) includes failure tests.
 
+### Recover the care, not just the software
+
+Reconcile outstanding clinical obligations after restoration and confirm receiving-team capacity. [Proposed continuity stress test](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
+
 ## 8. Learn and maintain independent competence
 
 AI can potentially provide personalized explanations, practice cases, feedback and help finding research. It may make learning more available throughout a career. But an assisted learning score is not independent clinical competence, and immediate performance is not durable retention.
