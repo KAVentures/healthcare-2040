@@ -70,3 +70,7 @@ The [implementation guide](TUBERCULOSIS_SCREENING_AND_TREATMENT.md) connects pro
 ## Malaria diagnostic pathways
 
 [Malaria diagnosis, prevention and treatment](MALARIA_DIAGNOSTIC_PATHWAYS.md) connects locally validated testing to actual clinical care, specimen quality, conventional alternatives and downstream workload. See the [evidence review](../../research/evidence-reviews/2026-malaria-diagnostic-pathways.md).
+
+## Antenatal measurement and maternity service commissioning
+
+The [antenatal measurement transfer guide](ANTENATAL_MEASUREMENT_TRANSFER.md) distinguishes narrow diagnostic measurement from a complete assessment and specifies local evidence, qualified review, receiving capacity, ordinary-care alternatives and a prospective service evaluation. See also the [maternity evidence companion](../../research/evidence-reviews/2026-maternity-complete-pathway.md). Independent appraisal pending; no clinical authorization.
