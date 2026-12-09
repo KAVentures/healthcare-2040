@@ -8765,6 +8765,48 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise allocation, outcome ascertainment, device and time-horizon differences, subgroup and post hoc analyses, mortality safety signal, review denominators and clustering; do not pool distinct outcomes or double count."
+    },
+    {
+      "claim": "C609",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E838"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise randomized assignment and postallocation exclusions, invitation uptake, endpoint definitions and ascertainment, composite components, premature recruitment termination where relevant, rare clinical events and bleeding, competing mortality, disclosures and corrections. Do not equate different endpoints or infer AI efficacy."
+    },
+    {
+      "claim": "C610",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E839"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise randomized assignment and postallocation exclusions, invitation uptake, endpoint definitions and ascertainment, composite components, premature recruitment termination where relevant, rare clinical events and bleeding, competing mortality, disclosures and corrections. Do not equate different endpoints or infer AI efficacy."
+    },
+    {
+      "claim": "C611",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E840"
+      ],
+      "theme_ids": [
+        "T46"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise randomized assignment and postallocation exclusions, invitation uptake, endpoint definitions and ascertainment, composite components, premature recruitment termination where relevant, rare clinical events and bleeding, competing mortality, disclosures and corrections. Do not equate different endpoints or infer AI efficacy."
     }
   ]
 }

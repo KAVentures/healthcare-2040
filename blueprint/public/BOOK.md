@@ -1571,4 +1571,4 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e839]: Lopes RD, Atlas SJ, Go AS, et al. Effect of Screening for Undiagnosed Atrial Fibrillation on Stroke Prevention. J Am Coll Cardiol. 2024;84(21):2073–2084. https://doi.org/10.1016/j.jacc.2024.08.019 ; https://pubmed.ncbi.nlm.nih.gov/39230544/ [Source record E839](../../evidence/SOURCES.md#e839).
 
-[^hc-e840]: Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
+[^hc-e840]: Gudmundsdottir KK, Svennberg E, Friberg L, et al. Randomized Invitation to Systematic NT-proBNP and ECG Screening in 75-Year-Olds to Detect Atrial Fibrillation: STROKESTOP II. Circulation. 2024;150:1837–1846. https://doi.org/10.1161/CIRCULATIONAHA.124.071176 ; https://pubmed.ncbi.nlm.nih.gov/39217615/ [Source record E840](../../evidence/SOURCES.md#e840).
