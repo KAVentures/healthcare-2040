@@ -335,6 +335,10 @@ They can also prepare for much more capable technology without committing to a p
 
 Each year, the public should be able to learn what changed, what outcomes improved, what problems remained and how much the service actually cost. A good result could mean more people obtain the care they need, fewer avoidable journeys, more time with healthcare workers or better health. The future should be measured in those terms.
 
+### Make improvements last beyond the pilot
+
+A promising new service should not disappear without a plan for the people who depend on it. Health systems should decide who will pay for continuing care, ensure that staff can handle the extra work, and arrange another safe route if a new service stops. Money saved in one department may not pay for the work in another unless the organizations make an actual agreement. This is a proposed way to plan the transition, not a promise of cheaper care. [How a continuity plan could work](../../implementation/portfolio/commissioning-dossier/PILOT_TO_ROUTINE_SERVICE.md).
+
 ### How fast should change happen?
 
 There are good reasons to be careful when a technology could affect someone's health. There are also good reasons not to make people wait unnecessarily for services that have been shown to help. The solution is to improve the way evidence is gathered, independently checked and acted upon. It is possible to prepare reliable computer systems, train teams and organize follow-up before the next major technological advance arrives.

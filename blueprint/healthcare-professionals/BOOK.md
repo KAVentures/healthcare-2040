@@ -520,6 +520,10 @@ Useful national infrastructure and independent research can reduce unnecessary d
 The [rollout companion](../../implementation/national-programme/rollout/README.md) distinguishes annual new investment from the cost of operating and supporting existing services. Report actual care and patient outcomes rather than installation counts. A blocked candidate should remain outside the affected scope until the appropriate independent decision is made; use ordinary alternatives where needed.
 
 
+### Before pilot support ends
+
+Ask who funds the continuing clinical work, who receives new obligations, and how existing patients will be supported if funding or technology fails. A clinically useful pilot may still be impossible to maintain at scale with current staffing. Report uncompleted work and actual receiving capacity separately from financial projections. Do not allow the expiration of a grant or trial contract to close unresolved patient needs. [Continuity compact](../../implementation/portfolio/commissioning-dossier/PILOT_TO_ROUTINE_SERVICE.md).
+
 ### Distinguish implementing a tool from improving clinical care
 
 When a service introduces AI, assess whether the intended workflow is actually delivered and whether it improves care. Implementation-science methodology distinguishes implementation outcomes from clinical and service outcomes.[^hc-e670] A tool that is easy to use can still generate inaccurate information or shift workload; low uptake may reflect appropriate clinical judgment, unavailable resources, or an unsuitable workflow. Measure actual review, correction, coordination, unresolved needs and independent outcomes, not only activation or clinician acceptance.

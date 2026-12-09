@@ -280,3 +280,7 @@ Rechecked E838–E840 against indexed primary records, corrected E840 author-nam
 9 December: AMALFI publisher sections retrieved; C616 registered and routed, author metadata completed, abstract/Results interval discrepancy retained. 1776 structural assertions passed; independent appraisal, supplement reconciliation and native CLI pending.
 
 9 December: AMALFI protocol E844 and C617 linked to all editions and reviewer package B. 1778 structural assertions passed; registry history and independent appraisal pending.
+
+## 9 December 2026 — pilot-to-routine service continuity compact
+
+Original proposed implementation mechanism, three editions, synthetic liquidity model and twelve tabletop exercises. 4060 synthetic assertions executed using the pure function and fixture body in JS; native Node execution, independent review and clinical/financial evaluation remain pending. No new empirical claims added. E632/E652 indexed records rechecked.
