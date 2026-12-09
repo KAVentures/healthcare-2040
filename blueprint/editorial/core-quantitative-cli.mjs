@@ -1,0 +1,13 @@
+import {execFileSync} from "node:child_process";
+import {readFileSync,writeFileSync} from "node:fs";
+import {resolve} from "node:path";
+import {checkQuantitative,verifyMutations} from "./core-quantitative-check.mjs";
+const root=resolve(process.argv[4]??"."),mode=process.argv[2]??"check",target=resolve(root,"blueprint/editorial/core-review/QUANTITATIVE_CHECK.json");
+if(!["check","generate"].includes(mode))throw Error("Expected check or generate");
+const revision=process.argv[3]??JSON.parse(readFileSync(target,"utf8")).revision;
+const git=args=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
+if(!/^[a-f0-9]{40}$/.test(revision)||git(["rev-parse","--verify",revision+"^{commit}"]).trim()!==revision)throw Error("Exact commit required");
+const input={revision,body:git(["show",revision+":blueprint/policymakers/BOOK.md"]),note:git(["show",revision+":research/working-papers/001-investment-complementarity.md"])};
+const result=checkQuantitative(input),expected=JSON.stringify(result,null,2)+"\n",n=verifyMutations(input);
+if(mode==="generate")writeFileSync(target,expected);else if(readFileSync(target,"utf8")!==expected)throw Error("Pinned quantitative audit differs");
+console.log(result.assertions.length+" illustrative arithmetic and "+n+" mutation checks passed; no independent appraisal.");
