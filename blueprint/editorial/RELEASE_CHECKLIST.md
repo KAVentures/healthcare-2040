@@ -25,3 +25,7 @@ The [audience review toolkit](audience-review/README.md) provides 18 fictional c
 ## Core-first review gate
 
 Use the [Core manuscript review docket](CORE_REVIEW_DOCKET_2026_12_08.md) to route the central narrative for independent review. The core-only scope must be declared explicitly; it is not permission to promote the full reference library. Require passage-level appraisal, review of uncited factual statements, correction reconciliation, audience testing and human release approval. A source occurrence is not an appraisal.
+
+## Pinned core review coverage, including passages without footnotes
+
+The [core review package](core-review/README.md) provides exact pinned passage locations, every classified core prose/list/table unit, lexical cue routing for units without canonical footnotes and deterministic reproduction. Reviewers must assess actual assertions, not merely citation presence; all units are unreviewed. Historical citation-only dockets remain available.

@@ -91,3 +91,7 @@ The read-only checker validates the actual theme references, canonical manuscrip
 [Core mental-health evidence recheck](MENTAL_HEALTH_RECHECK_2026_12_09.md): human safety-layer requirements, uncertain pooled effects, comparator choice and accountable service commissioning. C579–C581; independent appraisal remains pending.
 
 [Existing-care harm and workforce recheck](BASELINE_HARM_AND_WORKFORCE_RECHECK_2026_12_09.md): C582/E827 and the missing E219 professional footnote; proposes matched service evaluation without treating historical harm as AI-preventable.
+
+## Pinned core review coverage, including passages without footnotes
+
+The [core review package](core-review/README.md) provides exact pinned passage locations, every classified core prose/list/table unit, lexical cue routing for units without canonical footnotes and deterministic reproduction. Reviewers must assess actual assertions, not merely citation presence; all units are unreviewed. Historical citation-only dockets remain available.
