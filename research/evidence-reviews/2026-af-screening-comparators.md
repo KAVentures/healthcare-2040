@@ -102,6 +102,34 @@ For each, record expected safe state, responsible owner, actual evidence, except
 
 A Swedish tax-financed region may link invitation and follow-up through regional services; fragmented multipayer settings must explicitly assign who pays for confirmation and treatment. Lower-resource systems should compare against community and conventional ECG capacity without assuming continuous connectivity. These are proposed adaptations, not descriptions of legal entitlements or a prediction of cost savings. Advance only after independent appraisal, local authority, demonstrated receiving capacity and comparative evidence appropriate to the risk. An unfavorable result should redirect investment to ordinary access, better targeting or a different service rather than simply expand detection.
 
+## Commissioning decision gates: from detection to sustained benefit
+
+This is a proposed governance design, not an established clinical guideline. Before procurement, the accountable clinical service and patient representatives should agree on the target population, comparator, minimum worthwhile patient benefit, maximum acceptable harm, uncertainty tolerance, budget ceiling and follow-up horizon. Register these before observing comparative results.
+
+| Gate | Required evidence | Decision if unmet |
+|---|---|---|
+| Eligibility and access | Auditable invitation denominator, exclusions, nonresponse and accessible alternatives | Repair access before expanding |
+| Diagnostic pathway | Confirmation, unresolved findings, time to clinical review and incidental finding ownership | Pause new invitations if follow-up capacity is unsafe |
+| Treatment pathway | Documented indication, informed choice, contraindications and continuity | Correct pathway; do not reward prescription volume alone |
+| Comparative benefit | Prespecified patient outcomes and uncertainty against ordinary care and credible non-AI screening | Continue bounded evaluation only if equipoise and safety permit |
+| Economic value | Incremental costs including downstream work, opportunity costs and sensitivity to uncertain benefit | Renegotiate, redesign or discontinue |
+| Sustained operation | Version-specific monitoring, incident response, subgroup access and outcomes, accountable clinical owner | Suspend affected pathway or revert to validated alternative |
+
+### Worked denominator audit
+
+AMALFI randomized 5,040 of 22,044 invitees; 2,126 of 2,520 intervention participants completed patch return. The 89 patch-detected cases represent approximately 4.19% of completers or 3.53% of intervention assignments. The randomized difference in recorded AF was 36/2,520, or 1.43 percentage points. These are three distinct estimands; none measures prevented stroke. The reciprocal of the latter difference is approximately 70 randomized participants per additional recorded diagnosis over 2.5 years, a descriptive point estimate, not a number needed to treat for patient benefit. [^hc-e841]
+
+For a hypothetical procurement dashboard, preserve the original assignment denominator even when a device fails, a patient declines or follow-up is incomplete. Report conditional diagnostic yield separately. Missing outcomes must be explicitly classified and handled by a prespecified analysis, not counted as absence of harm. A service should never improve its apparent performance by removing difficult cases from its denominator.
+
+### Operational acceptance exercises
+
+1. A vendor reports yield only among successful recordings: reject the dashboard until assigned, invited and completed denominators are distinguishable.
+2. Diagnostic yield rises while clinical review backlog grows: invoke the prespecified capacity limit and investigate before further invitations.
+3. Patient outcomes remain uncertain despite more diagnoses: do not convert the detection estimate into avoided strokes or guaranteed savings.
+4. A software update changes the referral threshold: identify the affected cohort, revalidate the pathway and preserve the ability to revert.
+5. The conventional comparator improves during rollout: retain concurrent comparison and reassess incremental benefit rather than compare only with historical baseline.
+6. A patient declines monitoring: preserve ordinary access and document the choice without treating it as a clinical failure.
+
 ## References
 
 [^hc-e236]: Svendsen JH, Diederichsen SZ, Højberg S, et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial. Lancet. 2021;398:1507–1516. https://doi.org/10.1016/S0140-6736(21)01698-6 ; https://pubmed.ncbi.nlm.nih.gov/34469766/ [Source record E236](../../evidence/SOURCES.md#e236). Direct primary abstract rechecked 2026-12-09.
