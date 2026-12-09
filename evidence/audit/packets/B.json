@@ -478,8 +478,8 @@
       "setting": "US DPP cohort, 3195 participants in analysis",
       "comparator": "Original placebo assignment",
       "outcome": "Diabetes incidence",
-      "existing_locator": "Published primary abstract or indexed publisher results; consulted 2026-11-30",
-      "existing_limitations": "Interventions changed during follow-up, all groups offered lifestyle classes; not an AI trial or constant annual effect. Erratum listed; independent appraisal pending.",
+      "existing_locator": "Indexed primary PubMed 40311647 Methods/Findings rechecked 2026-12-09",
+      "existing_limitations": "Interventions changed during follow-up, all groups offered lifestyle classes; not an AI trial or constant annual effect. E832 correction identity confirmed, text inaccessible. E833/E834 same original randomized cohort with distinct cardiovascular/mortality outcomes; no survival or generalized prevention effect inferred. Independent appraisal pending.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -7583,6 +7583,81 @@
       ],
       "themes": [
         "T27"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C596",
+      "priority": "first-pass",
+      "proposition": "Over approximately 21 years the 2025 DPP/DPPOS report found diabetes incidence rate differences of −1.59 (95% CI −2.25 to −0.93) and −1.17 (−1.85 to −0.49) cases per 100 person-years for original lifestyle and metformin assignment versus placebo respectively; reported mean diabetes-free survival increases were 2.0 (1.2–2.8) and 1.2 (0.4–2.0) years.",
+      "design": "Randomized trial and extended follow-up",
+      "setting": "Original US DPP randomized cohort with long-term DPPOS follow-up",
+      "comparator": "Original placebo assignment",
+      "outcome": "Diabetes incidence rates and diabetes-free survival",
+      "existing_locator": "Indexed primary PubMed 40311647 Findings, checked 2026-12-09",
+      "existing_limitations": "Rate differences not cumulative risk differences; mean diabetes-free survival not total survival. Changing intervention exposure and finite observation horizon; correction E832 content inaccessible. Not AI or independent replication. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E302",
+          "locator": "https://pubmed.ncbi.nlm.nih.gov/40311647/",
+          "preferred_source_id": "E302"
+        }
+      ],
+      "themes": [
+        "T02"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C597",
+      "priority": "first-pass",
+      "proposition": "The same DPP/DPPOS trial family's cardiovascular report over median 21-year follow-up found major cardiovascular event HRs of 1.14 (95% CI 0.87–1.50) for original lifestyle assignment and 1.03 (0.78–1.37) for original metformin assignment versus placebo.",
+      "design": "Randomized trial and extended follow-up",
+      "setting": "Original US DPP randomized cohort with long-term DPPOS follow-up",
+      "comparator": "Original placebo assignment",
+      "outcome": "Major cardiovascular events",
+      "existing_locator": "Indexed primary PubMed 35603600 Results, checked 2026-12-09",
+      "existing_limitations": "No demonstrated superiority or equivalence; intervals allow meaningful effects in either direction. Changes in treatment and prevention during follow-up; same original cohort as E302 and E834. Not AI; independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E833",
+          "locator": "https://doi.org/10.1161/CIRCULATIONAHA.121.056756",
+          "preferred_source_id": "E833"
+        }
+      ],
+      "themes": [
+        "T02"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
+    },
+    {
+      "claim": "C598",
+      "priority": "first-pass",
+      "proposition": "The mortality analysis of DPP/DPPOS reported 453 deaths over median 21-year follow-up; all-cause mortality HRs were 1.02 (95% CI 0.81–1.28) for original lifestyle assignment and 0.99 (0.79–1.25) for original metformin assignment versus placebo.",
+      "design": "Randomized trial and extended follow-up",
+      "setting": "Original US DPP randomized cohort with long-term DPPOS follow-up",
+      "comparator": "Original placebo assignment",
+      "outcome": "All-cause mortality",
+      "existing_locator": "Indexed primary PubMed 34697033 Results, checked 2026-12-09",
+      "existing_limitations": "No demonstrated survival benefit or equivalence; changing post-trial care and exposure; same original cohort as E302 and E833. Not AI or independent replication. Independent appraisal pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E834",
+          "locator": "https://doi.org/10.2337/dc21-1046",
+          "preferred_source_id": "E834"
+        }
+      ],
+      "themes": [
+        "T02"
       ],
       "recommendations": [],
       "review_status": "pending"
