@@ -867,6 +867,8 @@ Different heart-rhythm screening studies have had different results. One Swedish
 
 A more recent British trial found that mailed heart monitors increased recorded diagnoses modestly, without establishing fewer strokes. Reviews combining screening studies suggest that a small benefit might be possible, but the result depends in part on which monitoring studies are included; a newer review focused on noninvasive monitoring did not establish fewer strokes or deaths. More diagnoses can be useful, but a successful service must also improve health and respect informed choices. These studies do not establish that adding AI improves outcomes. [^hc-e841][^hc-e842][^hc-e843]
 
+A screening programme should have clear rules for when to expand, change or stop. More diagnoses alone are not sufficient: the service must be able to follow up findings, respect choices and demonstrate worthwhile benefit.
+
 Not everyone who received a monitor completed the recording, and a diagnosis did not necessarily mean long-term treatment. These distinctions matter when judging whether a service actually helps people. [^hc-e841]
 
 One hospital study found that AI helped staff identify more people with impaired heart pumping function but did not show a clear improvement in survival within a month. Another study in pregnancy found more heart problems through one screening method, while a different method did not establish the same benefit; more deaths were recorded in the screened group. [^hc-e836][^hc-e837] These results do not prove that AI caused harm or that finding disease earlier is unimportant. They show why each service needs actual clinical follow-up and reliable safety evaluation. [Primary-study audit](../editorial/CARDIOVASCULAR_CONSTITUENT_RECHECK_2026_12_09.md).
