@@ -9934,6 +9934,38 @@
       "outcome": "Protocol-defined outcomes and follow-up",
       "design": "Protocol and corresponding randomized trial report",
       "limitations": "Protocol publication after recruitment; original registration history and amendments not independently reconciled. Same trial family, not replication."
+    },
+    {
+      "id": "C618",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "WHO's 2021 interim facility handbook provides procedures and a template for health-service continuity planning in public health emergencies.",
+      "sources": [
+        "E845"
+      ],
+      "locator": "Official WHO publication overview retrieved 2026-12-09",
+      "setting": "Health facilities and coordinating health authorities",
+      "comparator": "None",
+      "outcome": "Scope of published guidance",
+      "design": "Normative technical guidance",
+      "limitations": "Overview only; full document appraisal pending. Not causal clinical evidence, not AI-specific guidance and not validation of the proposed model."
+    },
+    {
+      "id": "C619",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "text": "WHO's 2022 resilience toolkit is a technical resource for national and subnational health-system resilience spanning planning, delivery, monitoring and evaluation.",
+      "sources": [
+        "E846"
+      ],
+      "locator": "Official WHO publication overview retrieved 2026-12-09",
+      "setting": "National and subnational health systems",
+      "comparator": "None",
+      "outcome": "Scope of published guidance",
+      "design": "Normative technical guidance",
+      "limitations": "Overview only; full document appraisal pending. Not causal clinical evidence, not AI-specific guidance and not validation of the proposed model."
     }
   ]
 }

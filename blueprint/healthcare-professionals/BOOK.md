@@ -317,7 +317,7 @@ Before a locally authorized transfer, verify the clinical plan, patient agreemen
 
 ### Recover the care, not just the software
 
-Reconcile outstanding clinical obligations after restoration and confirm receiving-team capacity. [Proposed continuity stress test](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
+WHO's general continuity and resilience publications describe preparedness and monitoring, not a validated clinical AI recovery method. [^hc-e845][^hc-e846] Reconcile outstanding clinical obligations after restoration and confirm receiving-team capacity. Distinguish a verified completed action from an unverified receipt and preserve missed deadlines after a late completion. [Proposed continuity stress test](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
 
 ## 8. Learn and maintain independent competence
 
@@ -1725,3 +1725,7 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e843]: Clinical outcomes of atrial fibrillation screening: a meta-analysis of randomized controlled trials. Ann Med. 2025;57(1):2457522. https://doi.org/10.1080/07853890.2025.2457522 ; https://pubmed.ncbi.nlm.nih.gov/39862317/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12161479/ [Source record E843](../../evidence/SOURCES.md#e843).
 
 [^hc-e844]: Wijesurendra R, Pessoa-Amorim G, Buck G, et al. Active Monitoring for AtriaL FIbrillation (AMALFI): Rationale, protocol, and pilot for a pragmatic, randomized, controlled trial of remote screening for asymptomatic atrial fibrillation. Am Heart J. 2025;290:310–324. https://doi.org/10.1016/j.ahj.2025.07.004 ; https://pubmed.ncbi.nlm.nih.gov/40680808/ [Source record E844](../../evidence/SOURCES.md#e844).
+
+[^hc-e845]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 3 September 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337. [Source record E845](../../evidence/SOURCES.md#e845).
+
+[^hc-e846]: World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751. [Source record E846](../../evidence/SOURCES.md#e846).

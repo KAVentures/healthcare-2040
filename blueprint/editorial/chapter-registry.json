@@ -238,7 +238,9 @@
         "C066",
         "C114",
         "C115",
-        "C211"
+        "C211",
+        "C618",
+        "C619"
       ],
       "qualification": "Official guidance and survey, not intervention efficacy. Legal scope requires local review. OECD national-readiness findings are survey descriptions, not effective deployment or individual competence. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries.",
       "review_status": "pending"

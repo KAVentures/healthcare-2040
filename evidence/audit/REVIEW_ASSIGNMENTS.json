@@ -8893,6 +8893,34 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Reconcile original registry history, protocol amendments, statistical analysis plan, endpoint hierarchy and follow-up publications."
+    },
+    {
+      "claim": "C618",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E845"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check official publication scope, document contents and transfer limitations; review proposed continuity mechanism separately."
+    },
+    {
+      "claim": "C619",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E846"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check official publication scope, document contents and transfer limitations; review proposed continuity mechanism separately."
     }
   ]
 }
