@@ -6026,18 +6026,18 @@
     {
       "id": "C375",
       "type": "observation",
-      "text": "The same abstract gives standalone specificity 98.4% with an interval of 76.0–82.4%, identical to the stated sensitivity interval; the specificity interval cannot contain the point estimate and is not used in project decision calculations.",
+      "text": "The E706 abstract gives standalone tooth-level specificity 98.4% with an incompatible interval of 76.0–82.4%, duplicating the sensitivity interval; the indexed primary article Results reports specificity 98.4% (95% CI 98.1–98.7%). The conflicting abstract interval is excluded from project calculations.",
       "sources": [
         "E706"
       ],
-      "locator": "Direct PubMed abstract Results",
+      "locator": "Direct PubMed abstract Results; indexed PMC13579388 primary article Results, rechecked 2026-12-09",
       "setting": "Same panoramic reader study",
       "comparator": "Standalone model",
       "outcome": "Reported specificity uncertainty",
       "design": "Publication reporting discrepancy",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Do not infer corrected interval or error in underlying data. Check full text, supplement and any correction; direct PMC access blocked."
+      "limitations": "Indexed article Results reconciles the reported value by section, not by independent calculation or formal publisher correction. Direct PMC opening challenged; denominator, clustering, full methods, supplement and independent appraisal pending. Do not infer underlying data error or clinical outcome."
     },
     {
       "id": "C376",
