@@ -20,6 +20,6 @@ The CLI reads pinned Git objects (no network, no shell expansion) and verifies t
 
 ## 9 December refresh
 
-The current [report](REPORT.md) and [queue](QUEUE.json) are pinned to f940cbcd1e94847591c95a7f7702fa15aba6a9ec, following PR #273. The preceding 8c212cd3417ef32bea0336f7fcf8a0712ca69b57 checkpoint is historical. The preceding 482-unit docket is preserved by [its exact Git revision](https://github.com/KAVentures/healthcare-2040/tree/27e40474c4d55305b75a17ab4162c7cb67b0ec60/blueprint/editorial/core-review). The current queue includes 488 units, all awaiting human review. Scope, cue and inference limitations remain unchanged.
+The current [report](REPORT.md) and [queue](QUEUE.json) are pinned to 526e55d51fc7c07372f466db10679af85954575e, following PR #276. The preceding f940cbcd1e94847591c95a7f7702fa15aba6a9ec checkpoint is historical. The preceding 8c212cd3417ef32bea0336f7fcf8a0712ca69b57 checkpoint is historical. The preceding 482-unit docket is preserved by [its exact Git revision](https://github.com/KAVentures/healthcare-2040/tree/27e40474c4d55305b75a17ab4162c7cb67b0ec60/blueprint/editorial/core-review). The current queue includes 491 units, all awaiting human review. Scope, cue and inference limitations remain unchanged.
 
 The [quantitative illustration recheck](QUANTITATIVE_CHECK.md) verifies five fictional core examples and records assumptions requiring reviewer attention. It does not establish empirical validity.
