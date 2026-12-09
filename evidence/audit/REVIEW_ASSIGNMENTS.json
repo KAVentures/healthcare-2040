@@ -8373,6 +8373,21 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise symptom effects, oversight, safety reporting and active comparators; do not infer autonomous service safety."
+    },
+    {
+      "claim": "C582",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E827"
+      ],
+      "theme_ids": [
+        "T01",
+        "T05"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise harm definitions, heterogeneity, sampling and transportability; no direct AI comparison or estimate of AI-preventable harm."
     }
   ]
 }
