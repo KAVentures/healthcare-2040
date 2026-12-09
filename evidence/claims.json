@@ -9349,6 +9349,22 @@
       "status": "extracted",
       "certainty": "not assessed",
       "limitations": "Reporting frequency is not event incidence or proof of absent monitoring; review authors' judgments, not independently reassessed by Healthcare 2040. Scope includes nonpsychiatric behavioral settings; no general safety claim."
+    },
+    {
+      "id": "C582",
+      "type": "observation",
+      "text": "A 2019 systematic review of 70 observational studies involving 337,025 patients estimated pooled preventable patient harm prevalence of 6% (95% CI 5–7%); the pooled proportion of preventable harm classified as severe or leading to death was 12% (95% CI 9–15%).",
+      "sources": [
+        "E827"
+      ],
+      "locator": "Direct PubMed primary abstract, Results, checked 2026-12-09",
+      "setting": "Medical care settings, primarily general hospitals, studies searched January 2000 to January 2019",
+      "comparator": "No randomized comparator",
+      "outcome": "Preventable patient harm prevalence and conditional severity proportion",
+      "design": "Systematic review and meta-analysis of observational studies",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Heterogeneous settings and ascertainment; historical estimates, not current local risk or matched AI error comparator. Separate pooled proportions cannot be multiplied to infer a reliable severe-harm prevalence. Full text and independent appraisal pending."
     }
   ]
 }
