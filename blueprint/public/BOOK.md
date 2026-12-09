@@ -251,6 +251,8 @@ Imagine being able to access useful preventive support in a way that fits your l
 
 Researchers already know that some preventive programmes can delay disease over many years. New digital ways of delivering such programmes need to demonstrate that their benefits last, and that people who cannot or do not want to use them still receive appropriate care. An early improvement is encouraging, but not a promise of lifelong benefit. [^hc-e302]
 
+In one long-running study, the original lifestyle and medicine groups experienced a later onset of diabetes on average, but other reports from the same participants did not establish fewer major cardiovascular events or deaths. [^hc-e302][^hc-e833][^hc-e834] A correction to the later diabetes report exists and its precise content still needs checking. [^hc-e832] Delaying disease is valuable, but it does not establish every other hoped-for benefit. A new AI-assisted programme needs its own evaluation and an accessible alternative. [Research example](../editorial/PREVENTION_ENDPOINT_TRANSFER_2026_12_09.md).
+
 A device may detect a change before a person notices it. That is valuable only if it leads to appropriate assessment and care. More notifications do not necessarily mean better health. The future we should work toward is one where unnecessary investigations and worry are reduced, important care is not missed, and you retain meaningful choice about optional monitoring. Healthcare organizations must measure those outcomes rather than count how often people use an app.
 
 ### Seeing a test result should not mean being left on your own
@@ -1540,3 +1542,9 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e182]: Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26. https://doi.org/10.1186/s12909-026-09320-6 ; https://pubmed.ncbi.nlm.nih.gov/42063033/ [Source record E182](../../evidence/SOURCES.md#e182).
 
 [^hc-e183]: Curriculum-Aligned Conversational AI to Support Pathology Self-Directed Learning in Preclinical Medical Students: Crossover Randomized Pilot Study. JMIR Med Educ. 2026;12:e102908. https://doi.org/10.2196/102908 ; https://pubmed.ncbi.nlm.nih.gov/42873617/ [Source record E183](../../evidence/SOURCES.md#e183).
+
+[^hc-e832]: Correction to Lancet Diabetes Endocrinol 2025; published online April 28. https://doi.org/10.1016/S2213-8587(25)00022-1. Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/ [Source record E832](../../evidence/SOURCES.md#e832).
+
+[^hc-e833]: Goldberg RB, Orchard TJ, Crandall JP, et al. Effects of Long-term Metformin and Lifestyle Interventions on Cardiovascular Events in the Diabetes Prevention Program and Its Outcome Study. Circulation. 2022;145(22):1632–1641. https://doi.org/10.1161/CIRCULATIONAHA.121.056756 ; https://pubmed.ncbi.nlm.nih.gov/35603600/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9179081/ [Source record E833](../../evidence/SOURCES.md#e833).
+
+[^hc-e834]: Effect of Metformin and Lifestyle Interventions on Mortality in the Diabetes Prevention Program and Diabetes Prevention Program Outcomes Study. Diabetes Care. 2021;44(12):2775–2782. https://doi.org/10.2337/dc21-1046 ; https://pubmed.ncbi.nlm.nih.gov/34697033/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8669534/ [Source record E834](../../evidence/SOURCES.md#e834).

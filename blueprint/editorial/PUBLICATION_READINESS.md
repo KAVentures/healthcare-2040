@@ -244,3 +244,7 @@ Five fictional arithmetic examples checked at pinned 8c212cd3417ef32bea0336f7fcf
 ## 9 December 2026 — educational transfer and independent competence
 
 E182/E183 primary indexed results rechecked, C055 refined, C594–C595 assigned to T06. All three manuscripts now distinguish immediate educational scores, delayed outcomes and clinical competence. Exact pure models passed 1752 evidence and 48 editorial assertions, no structural errors or warnings. The [evaluation contract](EDUCATIONAL_TRANSFER_RECHECK_2026_12_09.md) includes proposed assessment and coverage design. Direct JMIR access, study-level review extraction, independent appraisal and native CLI pending; earlier core docket historical.
+
+## 9 December 2026 — prevention endpoint transfer and long-term outcomes
+
+E832 correction identity and E833/E834 same-cohort outcome reports registered; C128 refined and C596–C598 added to T02. All three manuscripts distinguish diabetes-free survival from total survival, inconclusive cardiovascular/mortality outcomes and the separate shorter AI referral trial. 1758 evidence and 48 editorial pure-model assertions passed, no structural errors or warnings. [Evidence-to-outcome contract](PREVENTION_ENDPOINT_TRANSFER_2026_12_09.md). Direct correction access, full-text appraisal, independent review and native CLI pending.

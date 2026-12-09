@@ -1543,7 +1543,7 @@ Official HTML chapter, including definitions and Figure 8.16 discussion, opened.
 ## E302
 Knowler et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13:469–481. https://pubmed.ncbi.nlm.nih.gov/40311647/
 
-Primary PubMed abstract opened; 3195 analyzed, extended follow-up with changed interventions and crossover access to lifestyle classes. Erratum listed; consult corrected article before formal appraisal. Not an AI trial.
+Primary PubMed abstract previously opened; indexed primary abstract rechecked 2026-12-09. 3195 analyzed, extended follow-up with changed interventions and crossover access to lifestyle classes. Distinguish rate differences per 100 person-years from cumulative risk differences. E832 identifies the published correction; exact correction contents remain inaccessible. E833 and E834 report major cardiovascular events and mortality from the same original randomized cohort, not replication. Not an AI trial.
 
 ## E303
 McManus et al. TASMINH4: Efficacy of self-monitored blood pressure, with or without telemonitoring, for titration of antihypertensive medication. Lancet 2018. https://pubmed.ncbi.nlm.nih.gov/29499873/
@@ -4263,3 +4263,18 @@ Indexed primary abstract and PMC article excerpts checked 2026-12-09; direct PMC
 Selby JV, et al. Predictive Modeling of Heterogeneous Treatment Effects in RCTs: A Scoping Review. JAMA Netw Open. 2025;8(7):e2522390. https://doi.org/10.1001/jamanetworkopen.2025.22390 ; https://pubmed.ncbi.nlm.nih.gov/40694348/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12284745/
 
 Indexed primary publisher and PubMed abstract checked 2026-12-09; PMC direct open challenged. Search through July 5, 2024; 65 reports analyzing 162 RCTs, 31 risk models and 41 effect models; review authors judged 24/65 reports to show credible clinically important HTE. Counts describe selected reports citing PATH, not the prevalence of actionable heterogeneity across all trials, validated clinical deployment, or independent effect estimates. Earlier 2024 scoping report appears related and is not counted separately; version lineage and full appraisal pending.
+
+## E832
+Correction to Lancet Diabetes Endocrinol 2025; published online April 28. https://doi.org/10.1016/S2213-8587(25)00022-1. Lancet Diabetes Endocrinol. 2025;13(6):e9. https://doi.org/10.1016/S2213-8587(25)00132-9 ; https://pubmed.ncbi.nlm.nih.gov/40319894/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12439098/
+
+Indexed primary PubMed correction metadata and cross-reference to PMID 40311647 rechecked 2026-12-09; direct PMC and publisher access blocked. Exact identity established, substantive scope unknown. Same publication lineage as E302, not independent evidence. No inferred correction of a clinical endpoint.
+
+## E833
+Goldberg RB, Orchard TJ, Crandall JP, et al. Effects of Long-term Metformin and Lifestyle Interventions on Cardiovascular Events in the Diabetes Prevention Program and Its Outcome Study. Circulation. 2022;145(22):1632–1641. https://doi.org/10.1161/CIRCULATIONAHA.121.056756 ; https://pubmed.ncbi.nlm.nih.gov/35603600/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9179081/
+
+Indexed primary PubMed abstract, PMC excerpts and author-institution metadata checked 2026-12-09. Same original DPP randomized cohort as E302; median 21 years of follow-up with changed exposures, care and interventions. Primary major cardiovascular event HRs do not establish superiority or equivalence. Not AI evidence or separate randomized replication. Full-text and independent appraisal pending.
+
+## E834
+Effect of Metformin and Lifestyle Interventions on Mortality in the Diabetes Prevention Program and Diabetes Prevention Program Outcomes Study. Diabetes Care. 2021;44(12):2775–2782. https://doi.org/10.2337/dc21-1046 ; https://pubmed.ncbi.nlm.nih.gov/34697033/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8669534/
+
+Indexed primary PubMed abstract and publisher/PMC excerpts checked 2026-12-09. Same original DPP randomized cohort as E302 and E833; 453 deaths over median 21 years. All-cause mortality HRs have intervals crossing 1. No survival benefit established, no equivalence claim, not AI or independent replication. Full-text and independent appraisal pending.

@@ -8576,6 +8576,48 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Independent educational-methods appraisal: assessment condition, construct validity, bias, heterogeneity, retention interval, crossover effects, comparator contamination and transfer to new cases."
+    },
+    {
+      "claim": "C596",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E302"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise long-term follow-up, post-randomization intervention and care changes, competing events, rate versus risk and survival endpoints; preserve common trial identity and outcome-specific uncertainty."
+    },
+    {
+      "claim": "C597",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E833"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise long-term follow-up, post-randomization intervention and care changes, competing events, rate versus risk and survival endpoints; preserve common trial identity and outcome-specific uncertainty."
+    },
+    {
+      "claim": "C598",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E834"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise long-term follow-up, post-randomization intervention and care changes, competing events, rate versus risk and survival endpoints; preserve common trial identity and outcome-specific uncertainty."
     }
   ]
 }
