@@ -538,7 +538,7 @@ The proposed approach is to test improvements using meaningful outcomes for all 
 
 ### Learning from new evidence, safely
 
-Healthcare can improve when teams examine how care is delivered and act on reliable feedback. A large review of this approach found improvements in professional practice, with considerable variation between studies. That does not show that an AI assistant produces the same benefit or that patients always recover faster. [^hc-e525]
+Healthcare can improve when teams examine how care is delivered and act on reliable feedback. A large review of this approach found improvements in professional practice, with considerable variation between studies. That does not show that an AI assistant produces the same benefit or that patients always recover faster. [^hc-e525] Better feedback and practical support are useful alternatives to test alongside AI, not services to remove just because a computer produces more recommendations. People should have a way to challenge inappropriate decisions and obtain care when needed. See the [service comparison example](../editorial/AUDIT_FEEDBACK_RECHECK_2026_12_09.md).
 
 New research can help professionals improve care, but it can also reveal that an earlier decision needs reconsideration. A trustworthy service should evaluate new findings carefully, explain significant changes and check whether improvements actually reach patients. An alert about a new paper is not itself a treatment decision.
 

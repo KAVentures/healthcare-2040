@@ -21,3 +21,7 @@ The synthesis offers organizational guidance, not a comparative estimate of impl
 [^e242]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2025;3:CD000259. https://doi.org/10.1002/14651858.CD000259.pub4 [E242](../../../evidence/SOURCES.md#e242).
 [^e525]: Ivers N et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6:CD000259. https://doi.org/10.1002/14651858.CD000259.pub5 [E525](../../../evidence/SOURCES.md#e525).
 [^e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [E128](../../../evidence/SOURCES.md#e128).
+
+### 9 December 2026: version recheck
+
+See the [audit-and-feedback comparator dossier](../../../blueprint/editorial/AUDIT_FEEDBACK_RECHECK_2026_12_09.md) for the prescribing interval discrepancy, specific source-access limits, and proposed conventional-versus-AI implementation evaluation. No new independent review or clinical outcome inference.

@@ -733,8 +733,8 @@
       "setting": "Professional-practice audit and feedback",
       "comparator": "2025 and 2026 versions of one review",
       "outcome": "Review headline counts and practice effect",
-      "existing_locator": "Dated registered extraction; research/evidence-pilots/evidence-translation/EVIDENCE.md",
-      "existing_limitations": "Do not sum versions; full version diff unavailable. Not an AI-specific or patient-health effect; review-rated certainty not independently assessed.",
+      "existing_locator": "Indexed 2025 and 2026 Cochrane primary publisher Results and 2026 Table A/Summary of findings, rechecked 2026-12-09; research/evidence-pilots/evidence-translation/EVIDENCE.md",
+      "existing_limitations": "Do not sum versions; historical prescribing interval incompatible with point estimate, later version has a consistent different interval, not independently recomputed. Direct full version diff unavailable. Not an AI-specific or patient-health effect; review-rated certainty not independently assessed.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
