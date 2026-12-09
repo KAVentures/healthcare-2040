@@ -154,3 +154,7 @@ E090/C026/C577: separate randomized management-vignette trial from diagnostic-vi
 ## 9 December 2026 — mental-health oversight and sensitivity analyses
 
 E189/C060/C579: Dartmouth institutional summary reports 15 staff intervention occasions for safety concerns and 13 output corrections; not unique harmed people, harm incidence or autonomous-service evidence. Direct primary abstract checked; primary full safety section unavailable. E190/C580–C581: direct JMIR full HTML checked; depression confidence interval includes zero under HKSJ sensitivity, anxiety interval crosses zero, formal comparator subgroup differences inconclusive. The review includes E189 and is not an independent trial. Safety-reporting count is not safety incidence. See [targeted recheck](../../blueprint/editorial/MENTAL_HEALTH_RECHECK_2026_12_09.md).
+
+## 9 December 2026 — historical safety baseline and Swedish workforce
+
+E827/C582: 6% pooled preventable-harm prevalence and separate 12% severe-or-fatal proportion among preventable harm; different denominators, no multiplication into severe-harm incidence or inference of AI-preventable fraction. Full text unavailable. E219: official 15 June 2026 announcement, underlying 29 May report; conditional headcounts under 2023 work patterns, not AI-adjusted FTE estimates. [Targeted recheck](../../blueprint/editorial/BASELINE_HARM_AND_WORKFORCE_RECHECK_2026_12_09.md).
