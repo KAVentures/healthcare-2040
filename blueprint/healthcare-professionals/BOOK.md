@@ -289,6 +289,14 @@ In selected acutely ill infants, earlier return of WGS findings increased record
 
 In a locally approved service, preserve a child's opportunity to communicate, a reachable human route, age-appropriate explanations, caregiver role and confidentiality according to applicable local rules. Do not infer consent, guardianship, capacity or safety from a family member's portal access. Evaluate errors and benefit separately by age, setting and clinical task. See the [pediatric implementation and evidence companion](../../research/evidence-reviews/2026-pediatric-safety-and-development.md); it is not a clinical guideline or prescribing protocol.
 
+### Protect bedside assessment and prevention of acute cognitive change
+
+When an AI system recognizes possible delirium risk, check that the clinical context and authorized prevention plan are current. Distinguish a risk prediction from an actual assessment, diagnosis or completed prevention task. New concerning changes require appropriate bedside assessment regardless of the risk score. Use the locally approved approach; NICE CG103 is one setting-specific reference.[^hc-e850]
+
+Conventional multicomponent prevention has supporting evidence outside intensive care; a separate ICU nursing trial did not demonstrate improvement on its delirium/coma-free survival endpoint.[^hc-e847][^hc-e848] A 2026 perioperative AI trial documented outcome assessments in only 17.2% of those randomized and did not demonstrate improvement among assessed patients. It did not establish equivalence or ineffectiveness across the full population.[^hc-e849] Record why assessments were unavailable, including refusal or transfer; do not mark a missing observation as normal.
+
+The [proposed service guide](../../implementation/workforce/DELIRIUM_PREVENTION_ASSURANCE.md) assigns responsibility for prevention, escalation, follow-up and handoff, distinguishes suggestions from delivered care and protects ordinary bedside work during outages. AI cannot cancel observations, authorize medicines or replace clinical evaluation in the proposed pilot. Do not extrapolate efficacy from non-ICU studies to critical care.
+
 ## 7. Make safety useful rather than burdensome
 
 Safety is not a feature added at the end of a tool purchase. It is part of how information, decisions and actions move through a service. Good safety design can make helpful technology easier to use by reducing uncertainty about responsibility, errors and recovery.
@@ -1731,3 +1739,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e845]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 3 September 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337. [Source record E845](../../evidence/SOURCES.md#e845).
 
 [^hc-e846]: World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751. [Source record E846](../../evidence/SOURCES.md#e846).
+
+[^hc-e847]: Burton JK, Craig L, Yong SQ, et al. Non-pharmacological interventions for preventing delirium in hospitalised non-ICU patients. Cochrane Database Syst Rev. 2021;11:CD013307. https://doi.org/10.1002/14651858.CD013307.pub3 ; https://pubmed.ncbi.nlm.nih.gov/34826144/. [Canonical E847](../../evidence/SOURCES.md#e847).
+
+[^hc-e848]: Rood PJT, Zegers M, Ramnarain D, et al. The Impact of Nursing Delirium Preventive Interventions in the ICU: A Multicenter Cluster-randomized Controlled Clinical Trial. Am J Respir Crit Care Med. 2021;204(6):682–691. https://doi.org/10.1164/rccm.202101-0082OC ; https://pubmed.ncbi.nlm.nih.gov/34170798/. [Canonical E848](../../evidence/SOURCES.md#e848).
+
+[^hc-e849]: Scharp D, Meyers K, Nadkarni G, et al. Artificial Intelligence-Driven Clinical Decision Support for Postoperative Delirium Prevention: A Pragmatic Randomized Controlled Trial. Anesth Analg. Online 9 October 2026. https://doi.org/10.1213/ANE.0000000000008318 ; https://pubmed.ncbi.nlm.nih.gov/42854247/. [Canonical E849](../../evidence/SOURCES.md#e849).
+
+[^hc-e850]: National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103. Published 2010; updated 18 January 2023. https://www.nice.org.uk/guidance/cg103/chapter/Recommendations. [Canonical E850](../../evidence/SOURCES.md#e850).
