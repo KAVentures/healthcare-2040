@@ -377,6 +377,14 @@ A randomized earlier-versus-delayed whole-genome sequencing trial increased diag
 
 WHO's facility continuity handbook and national resilience toolkit provide general planning context, not evidence of AI effectiveness (C618–C619). [^hc-e845][^hc-e846] Require funded independent fallback and measure recovery of actual patient obligations, not just technical uptime. Report unmet deadlines and late verified completions separately even after the backlog reaches zero. [Proposed continuity stress test](../../implementation/portfolio/commissioning-dossier/SERVICE_CONTINUITY_STRESS_TEST.md).
 
+### Commission prevention and ascertainment as one service
+
+Delirium prevention illustrates why a capable model cannot compensate for a missing bedside service. In a conventional non-ICU prevention review, multicomponent interventions reduced incident delirium relative to usual care (RR 0.57, 95% CI 0.46–0.71; author-rated moderate certainty); a separate critical-care trial did not demonstrate improvement in days alive without delirium or coma. These are different settings and outcomes, not competing estimates of AI effectiveness.[^hc-e847][^hc-e848]
+
+A 2026 randomized perioperative AI decision-support study recorded postoperative assessments for 1,255 of 7,294 allocated participants. It found no significant difference among assessed participants or in reported adherence outcomes, but cannot establish no clinical effect in the full allocated population.[^hc-e849] Fund the outcome measurement and receiving team as part of the intervention. A contract should pay for appropriately completed prevention and assessment, not generated tasks or risk alerts; ascertainment, clinical benefit, harms, workload and displacement must remain separate measures.
+
+The proposed [delirium service design](../../implementation/workforce/DELIRIUM_PREVENTION_ASSURANCE.md) compares a strengthened conventional pathway with otherwise matched AI assistance, provides role-specific capacity accounting, independent outcome assessment and an explicit manual fallback. The [evidence review](../../research/evidence-reviews/2026-delirium-ascertainment.md) makes the missing-outcome problem mathematically explicit. Local clinical guidance and law govern care; no universal deployment threshold is proposed.[^hc-e850]
+
 ## 7. Infrastructure, procurement and national governance
 
 The useful life of healthcare integration infrastructure should exceed the useful life of an individual AI model. Procuring a separate closed application for every workflow makes model replacement, independent evaluation and cross-service coordination more difficult. Require portable data and configurations where feasible, defined interfaces, version identifiers, lawful access, monitoring and exit arrangements.
@@ -2140,3 +2148,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e845]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 3 September 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337. [Source record E845](../../evidence/SOURCES.md#e845).
 
 [^hc-e846]: World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751. [Source record E846](../../evidence/SOURCES.md#e846).
+
+[^hc-e847]: Burton JK, Craig L, Yong SQ, et al. Non-pharmacological interventions for preventing delirium in hospitalised non-ICU patients. Cochrane Database Syst Rev. 2021;11:CD013307. https://doi.org/10.1002/14651858.CD013307.pub3 ; https://pubmed.ncbi.nlm.nih.gov/34826144/. [Canonical E847](../../evidence/SOURCES.md#e847).
+
+[^hc-e848]: Rood PJT, Zegers M, Ramnarain D, et al. The Impact of Nursing Delirium Preventive Interventions in the ICU: A Multicenter Cluster-randomized Controlled Clinical Trial. Am J Respir Crit Care Med. 2021;204(6):682–691. https://doi.org/10.1164/rccm.202101-0082OC ; https://pubmed.ncbi.nlm.nih.gov/34170798/. [Canonical E848](../../evidence/SOURCES.md#e848).
+
+[^hc-e849]: Scharp D, Meyers K, Nadkarni G, et al. Artificial Intelligence-Driven Clinical Decision Support for Postoperative Delirium Prevention: A Pragmatic Randomized Controlled Trial. Anesth Analg. Online 9 October 2026. https://doi.org/10.1213/ANE.0000000000008318 ; https://pubmed.ncbi.nlm.nih.gov/42854247/. [Canonical E849](../../evidence/SOURCES.md#e849).
+
+[^hc-e850]: National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103. Published 2010; updated 18 January 2023. https://www.nice.org.uk/guidance/cg103/chapter/Recommendations. [Canonical E850](../../evidence/SOURCES.md#e850).

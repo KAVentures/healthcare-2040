@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -9966,6 +9966,70 @@
       "outcome": "Scope of published guidance",
       "design": "Normative technical guidance",
       "limitations": "Overview only; full document appraisal pending. Not causal clinical evidence, not AI-specific guidance and not validation of the proposed model."
+    },
+    {
+      "id": "C620",
+      "text": "A November 2021 Cochrane review of non-ICU multicomponent nonpharmacological delirium prevention reported incident delirium RR 0.57 (95% CI 0.46–0.71), 14 trials and 3693 participants; author-rated moderate certainty. Mortality evidence was uncertain.",
+      "sources": [
+        "E847"
+      ],
+      "locator": "Cochrane updated summary and indexed abstract, 2026-12-10",
+      "setting": "Hospitalized adults outside ICU",
+      "comparator": "Usual care",
+      "outcome": "Incident delirium; inpatient mortality separately",
+      "design": "Systematic review of randomized trials",
+      "limitations": "Author-rated certainty, full revision history and independent appraisal pending; no AI effect or direct ICU transfer.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C621",
+      "text": "UNDERPIN-ICU reported a mean difference of −1.21 days alive without delirium or coma by day 28 (95% CI −2.84 to 0.42); only limited increase in nursing intervention delivery. No demonstrated improvement.",
+      "sources": [
+        "E848"
+      ],
+      "locator": "Indexed primary abstract and institutional metadata, 2026-12-10",
+      "setting": "Adult ICU",
+      "comparator": "Control period",
+      "outcome": "28-day days alive without delirium or coma",
+      "design": "Multicenter cluster-randomized trial",
+      "limitations": "Not equivalence; different setting and outcome from C620; full report and independent appraisal pending.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C622",
+      "text": "Scharp et al. randomized 7294 surgical patients with identified cognitive impairment; 1255 (17.2%) had documented postoperative delirium assessments. Observed events among assessed participants were 225/641 vs 201/614 (P=.37). Reported adherence outcomes did not significantly differ. Missing assessment limits inference about full-population effect.",
+      "sources": [
+        "E849"
+      ],
+      "locator": "Direct PubMed primary abstract, 2026-12-10",
+      "setting": "Single US hospital perioperative care",
+      "comparator": "Routine perioperative care",
+      "outcome": "Postoperative delirium within seven days; adherence to best practices",
+      "design": "Pragmatic randomized controlled trial",
+      "limitations": "Full article, trial registry and competing outcomes not reconciled; observed assessed-group contrast not full-population causal effect; not equivalence.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C623",
+      "text": "NICE CG103 provides recommendations on delirium prevention and assessment, including setting-specific tools, in hospital and long-term care; assessment and diagnosis recommendations updated in January 2023.",
+      "sources": [
+        "E850"
+      ],
+      "locator": "Indexed official guideline recommendations and NCBI guideline listing, 2026-12-10",
+      "setting": "Hospital and long-term care",
+      "comparator": "None",
+      "outcome": "Scope of normative recommendations",
+      "design": "Clinical guideline",
+      "limitations": "Not AI effectiveness evidence, universal legal requirement or independently appraised local clinical advice.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
     }
   ]
 }

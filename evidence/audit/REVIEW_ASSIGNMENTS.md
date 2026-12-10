@@ -1,13 +1,13 @@
 # Complete claim-to-review assignment
 
-Generated from the current canonical registers. Editorial triage only. 619 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
+Generated from the current canonical registers. Editorial triage only. 623 claims assigned once each; 0 have no chapter-theme link. Independent appraisal pending.
 
 | Package | Proposed reviewers | Claims |
 |---|---|---:|
 | A: Clinical capability, diagnosis and verification | Independent clinical specialists, diagnostic methods and clinical trial statisticians | 142 |
-| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 316 |
+| B: Pathway outcomes, prevention and access | Clinical service, public health, patient and trial methods reviewers | 319 |
 | C: Economics, workforce and operations | Health economists, operations researchers, service managers and workforce representatives | 68 |
-| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 56 |
+| D: Institutions, jurisdiction and infrastructure | Local health-system experts, legal/regulatory experts and informatics reviewers | 57 |
 | E: Learning, programme and publication accountability | Independent methods, editorial, research-access and service governance reviewers | 37 |
 
 | Claim | Package | Priority | Source IDs | Themes | Recommendations |
@@ -631,5 +631,9 @@ Generated from the current canonical registers. Editorial triage only. 619 claim
 | C617 | B | first-pass | E841, E844 | T46 | — |
 | C618 | D | first-pass | E845 | T07 | — |
 | C619 | D | first-pass | E846 | T07 | — |
+| C620 | B | first-pass | E847 | T70 | — |
+| C621 | B | first-pass | E848 | T70 | — |
+| C622 | B | first-pass | E849 | T70 | — |
+| C623 | D | first-pass | E850 | T70 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.

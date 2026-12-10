@@ -225,6 +225,14 @@ New diagnostic methods offer other possibilities. One trial found that earlier g
 
 A better future should help families understand what is happening, enable children to participate according to their needs and maturity, and protect confidential communication where appropriate. People should be able to ask for human help without going through a computer first. A child's concerns should not be dismissed because a digital tool appears reassuring. The goal is safer and more appropriate care, not more technology.
 
+### Help prevent sudden confusion during hospital care
+
+A person in hospital may develop a sudden change in attention or thinking, called delirium. Sometimes they become unusually quiet rather than visibly confused. Staff should take a new change seriously, assess it appropriately and look for causes. Prevention and assessment depend on the individual and the setting.[^hc-e850]
+
+Research outside intensive care suggests that a combination of non-drug prevention measures can reduce delirium, although other outcomes are less certain. An intensive-care study did not show improvement on its different main outcome.[^hc-e847][^hc-e848] In one 2026 study of AI support around surgery, fewer than one in five participants had a recorded assessment for delirium afterward. The researchers could not reliably conclude that the AI had no effect on everyone in the study.[^hc-e849]
+
+Technology could help the team organize care and notice changes, but a computer's risk estimate must not be a substitute for appropriate examination. A missed assessment is not evidence that someone is well. The proposed [hospital service](../../implementation/workforce/DELIRIUM_PREVENTION_ASSURANCE.md) keeps clinical responsibility with the care team, respects the person's choices, supports accessible communication and keeps help available even if the technology stops working.
+
 ## 7. What should patients be able to expect?
 
 ### Information in a form you can understand
@@ -1602,3 +1610,11 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e845]: World Health Organization. Health service continuity planning for public health emergencies: a handbook for health facilities. 3 September 2021. ISBN 9789240033337. https://www.who.int/publications/i/item/9789240033337. [Source record E845](../../evidence/SOURCES.md#e845).
 
 [^hc-e846]: World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751. [Source record E846](../../evidence/SOURCES.md#e846).
+
+[^hc-e847]: Burton JK, Craig L, Yong SQ, et al. Non-pharmacological interventions for preventing delirium in hospitalised non-ICU patients. Cochrane Database Syst Rev. 2021;11:CD013307. https://doi.org/10.1002/14651858.CD013307.pub3 ; https://pubmed.ncbi.nlm.nih.gov/34826144/. [Canonical E847](../../evidence/SOURCES.md#e847).
+
+[^hc-e848]: Rood PJT, Zegers M, Ramnarain D, et al. The Impact of Nursing Delirium Preventive Interventions in the ICU: A Multicenter Cluster-randomized Controlled Clinical Trial. Am J Respir Crit Care Med. 2021;204(6):682–691. https://doi.org/10.1164/rccm.202101-0082OC ; https://pubmed.ncbi.nlm.nih.gov/34170798/. [Canonical E848](../../evidence/SOURCES.md#e848).
+
+[^hc-e849]: Scharp D, Meyers K, Nadkarni G, et al. Artificial Intelligence-Driven Clinical Decision Support for Postoperative Delirium Prevention: A Pragmatic Randomized Controlled Trial. Anesth Analg. Online 9 October 2026. https://doi.org/10.1213/ANE.0000000000008318 ; https://pubmed.ncbi.nlm.nih.gov/42854247/. [Canonical E849](../../evidence/SOURCES.md#e849).
+
+[^hc-e850]: National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103. Published 2010; updated 18 January 2023. https://www.nice.org.uk/guidance/cg103/chapter/Recommendations. [Canonical E850](../../evidence/SOURCES.md#e850).
