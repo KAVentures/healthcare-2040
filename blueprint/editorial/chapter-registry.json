@@ -1,6 +1,6 @@
 {
   "version": "0.3-draft.2",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
@@ -1574,6 +1574,23 @@
         "C574"
       ],
       "qualification": "MASAI noninferiority and secondary outcomes; ScreenTrustMRI randomized supplemental MRI within AI-selected subgroup, not selection rule; postallocation exclusions and uptake; DENSE conventional comparator; no survival or mortality effect established.",
+      "review_status": "pending"
+    },
+    {
+      "id": "T70",
+      "title": "Delirium prevention and independent clinical outcome ascertainment",
+      "chapters": {
+        "policymakers": "6: Commission prevention and ascertainment as one service",
+        "healthcare-professionals": "6: Protect bedside assessment and prevention of acute cognitive change",
+        "public": "6: Help prevent sudden confusion during hospital care"
+      },
+      "claims": [
+        "C620",
+        "C621",
+        "C622",
+        "C623"
+      ],
+      "qualification": "Separate conventional non-ICU prevention, ICU outcome and implementation, perioperative AI trial with extensive outcome missingness, and setting-specific guidance; no generalized AI efficacy or equivalence.",
       "review_status": "pending"
     }
   ]
