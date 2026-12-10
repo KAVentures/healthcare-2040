@@ -1475,6 +1475,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C623",
+      "priority": "first-pass",
+      "proposition": "NICE CG103 provides recommendations on delirium prevention and assessment, including setting-specific tools, in hospital and long-term care; assessment and diagnosis recommendations updated in January 2023.",
+      "design": "Clinical guideline",
+      "setting": "Hospital and long-term care",
+      "comparator": "None",
+      "outcome": "Scope of normative recommendations",
+      "existing_locator": "Indexed official guideline recommendations and NCBI guideline listing, 2026-12-10",
+      "existing_limitations": "Not AI effectiveness evidence, universal legal requirement or independently appraised local clinical advice.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E850",
+          "locator": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+          "preferred_source_id": "E850"
+        }
+      ],
+      "themes": [
+        "T70"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
