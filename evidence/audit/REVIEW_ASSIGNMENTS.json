@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -8921,6 +8921,62 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check official publication scope, document contents and transfer limitations; review proposed continuity mechanism separately."
+    },
+    {
+      "claim": "C620",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E847"
+      ],
+      "theme_ids": [
+        "T70"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source version and access, setting and endpoint, ascertainment and intervention delivery; no independent approval."
+    },
+    {
+      "claim": "C621",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E848"
+      ],
+      "theme_ids": [
+        "T70"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source version and access, setting and endpoint, ascertainment and intervention delivery; no independent approval."
+    },
+    {
+      "claim": "C622",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E849"
+      ],
+      "theme_ids": [
+        "T70"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source version and access, setting and endpoint, ascertainment and intervention delivery; no independent approval."
+    },
+    {
+      "claim": "C623",
+      "package": "D",
+      "priority": "first-pass",
+      "sources": [
+        "E850"
+      ],
+      "theme_ids": [
+        "T70"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check source version and access, setting and endpoint, ascertainment and intervention delivery; no independent approval."
     }
   ]
 }
