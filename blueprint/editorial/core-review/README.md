@@ -27,3 +27,7 @@ The [quantitative illustration recheck](QUANTITATIVE_CHECK.md) verifies five fic
 ## Current pinned core review — after PR #287
 
 The regenerated queue and report pin [57213246d46d](https://github.com/KAVentures/healthcare-2040/tree/57213246d46d44d49efd666363339ffe04264f32) and supersede the earlier snapshot. 498 classified review units; 173 with canonical citations, 325 without, including 144 with broad lexical cues. 27 core fixture assertions and deterministic replay passed. See [standalone assumptions repair](STANDALONE_ASSUMPTIONS_2026_12_09.md). The counts do not measure scientific accuracy or publication readiness.
+
+## 10 December refresh — after PR #289
+
+The current queue and report pin [8f6d6129d7d6](https://github.com/KAVentures/healthcare-2040/tree/8f6d6129d7d61ab160bc0600c4f6819856befe39). 507 review units; 180 with canonical footnotes, 327 without (146 with broad lexical cues); 164 distinct source IDs. All units remain unreviewed. Exact pure compiler replay and 27 fixture assertions passed; native Git CLI and independent appraisal pending. The 498-unit snapshot is historical.
