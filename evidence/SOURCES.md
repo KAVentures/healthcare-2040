@@ -4338,3 +4338,23 @@ Official WHO publication overview retrieved 2026-12-09; interim facility-level h
 World Health Organization. Health systems resilience toolkit: a WHO global public health good to support building and strengthening of sustainable health systems resilience in countries with various contexts. 10 May 2022. ISBN 9789240048751. https://www.who.int/publications/i/item/9789240048751
 
 Official WHO publication overview retrieved 2026-12-09; consolidated normative technical resource for national and subnational planning, delivery, monitoring and evaluation. Not an intervention effectiveness study or validation of proposed AI safeguards.
+
+## E847
+Burton JK, Craig L, Yong SQ, et al. Non-pharmacological interventions for preventing delirium in hospitalised non-ICU patients. Cochrane Database Syst Rev. 2021;11:CD013307. https://doi.org/10.1002/14651858.CD013307.pub3 ; https://pubmed.ncbi.nlm.nih.gov/34826144/
+
+Cochrane summary and indexed updated PubMed abstract checked 2026-12-10. Conventional non-ICU multicomponent prevention, 14 trials/3693 participants for incident delirium; RR 0.57 (0.46–0.71), author-rated moderate certainty. July 2021 pub2 is an earlier version of this review, not independent evidence. Full revision history, individual studies and independent appraisal pending.
+
+## E848
+Rood PJT, Zegers M, Ramnarain D, et al. The Impact of Nursing Delirium Preventive Interventions in the ICU: A Multicenter Cluster-randomized Controlled Clinical Trial. Am J Respir Crit Care Med. 2021;204(6):682–691. https://doi.org/10.1164/rccm.202101-0082OC ; https://pubmed.ncbi.nlm.nih.gov/34170798/
+
+Indexed primary abstract and institutional metadata checked 2026-12-10; direct publisher/PubMed open unavailable. No demonstrated improvement in 28-day days alive without delirium or coma; mean difference −1.21 (−2.84 to 0.42), limited intervention uptake. Distinct from non-ICU prevention. Full cluster analysis, protocol and independent appraisal pending.
+
+## E849
+Scharp D, Meyers K, Nadkarni G, et al. Artificial Intelligence-Driven Clinical Decision Support for Postoperative Delirium Prevention: A Pragmatic Randomized Controlled Trial. Anesth Analg. Online 9 October 2026. https://doi.org/10.1213/ANE.0000000000008318 ; https://pubmed.ncbi.nlm.nih.gov/42854247/
+
+Direct indexed primary abstract and metadata opened 2026-12-10. 7294 randomized, 1255 with documented postoperative assessments; observed events 225/641 vs 201/614, P=.37. Twelve best-practice adherence outcomes did not significantly differ. Assessment missingness precludes concluding no randomized-population effect. Full text, protocol, disclosures and independent appraisal pending.
+
+## E850
+National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103. Published 2010; updated 18 January 2023. https://www.nice.org.uk/guidance/cg103/chapter/Recommendations
+
+Indexed official recommendation excerpts and NCBI guideline listing checked 2026-12-10; direct NICE open unavailable. Normative guidance for risk, prevention and assessment; not AI efficacy evidence, independent project appraisal or universal legal requirement.
