@@ -1580,9 +1580,9 @@
       "id": "T70",
       "title": "Delirium prevention and independent clinical outcome ascertainment",
       "chapters": {
-        "policymakers": "6: Commission prevention and ascertainment as one service",
-        "healthcare-professionals": "6: Protect bedside assessment and prevention of acute cognitive change",
-        "public": "6: Help prevent sudden confusion during hospital care"
+        "policymakers": "Commission prevention and ascertainment as one service",
+        "healthcare-professionals": "Protect bedside assessment and prevention of acute cognitive change",
+        "public": "Help prevent sudden confusion during hospital care"
       },
       "claims": [
         "C620",
