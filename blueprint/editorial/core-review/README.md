@@ -31,3 +31,7 @@ The regenerated queue and report pin [57213246d46d](https://github.com/KAVenture
 ## 10 December refresh — after PR #289
 
 The current queue and report pin [8f6d6129d7d6](https://github.com/KAVentures/healthcare-2040/tree/8f6d6129d7d61ab160bc0600c4f6819856befe39). 507 review units; 180 with canonical footnotes, 327 without (146 with broad lexical cues); 164 distinct source IDs. All units remain unreviewed. Exact pure compiler replay and 27 fixture assertions passed; native Git CLI and independent appraisal pending. The 498-unit snapshot is historical.
+
+## 11 December refresh — after PR #293
+
+The current queue and report pin [c3634de6aeb4](https://github.com/KAVentures/healthcare-2040/tree/c3634de6aeb436505bd9bcc0432b99ca6dee9178). 516 classified units, 188 with canonical footnotes, 328 without (146 with broad lexical cues), 167 distinct source IDs. All units remain unreviewed. Exact pure compiler replay and 27 fixture assertions passed. The previous delirium snapshot is historical. No native CLI execution, independent semantic review, audience testing or publication approval claimed.
