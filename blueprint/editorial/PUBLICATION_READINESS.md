@@ -304,3 +304,7 @@ Corrected T70 heading references to exact manuscript headings and regenerated th
 ## 11 December 2026 — randomized documentation and workforce evidence
 
 E007 final identity and earlier report linkage refined; E037 primary abstract directly rechecked and E851 registered; C012 qualification strengthened and C626–C628 assigned to T04/T34, reviewer package C. Three core manuscripts updated and [comparative documentation evidence and evaluation contract](../../research/evidence-reviews/2026-ambient-documentation-randomized-evidence.md) added. Concurrent ACCESS2 work preserved, including structured review routing aligned with existing markdown assignments. 1792 structural evidence assertions passed; cross-edition map regenerated and check passed. Six synthetic workload arithmetic checks passed. Final E007 and E851 full texts, independent scientific appraisal and native CLI execution remain pending. The previous core pin predates these changes; refresh before circulating the new candidate.
+
+## 11 December 2026 — current core review freeze
+
+The current queue and report pin [c3634de6aeb4](https://github.com/KAVentures/healthcare-2040/tree/c3634de6aeb436505bd9bcc0432b99ca6dee9178). 516 classified units, 188 with canonical footnotes, 328 without (146 with broad lexical cues), 167 distinct source IDs. All units remain unreviewed. Exact pure compiler replay and 27 fixture assertions passed. The previous delirium snapshot is historical. No native CLI execution, independent semantic review, audience testing or publication approval claimed.
