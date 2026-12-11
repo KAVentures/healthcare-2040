@@ -10,11 +10,11 @@ Healthcare 2040 is an independent research and policy initiative exploring how h
 
 ## Read the blueprint
 
-| Audience | Edition |
-|---|---|
-| Policymakers and health-system leaders | [Policy blueprint](blueprint/policymakers/CORE.md) |
-| Physicians, nurses and healthcare professionals | [Professional guide](blueprint/healthcare-professionals/CORE.md) |
-| Patients and the public | [Better healthcare for everyone](blueprint/public/CORE.md) |
+| Audience | Core edition | Extended edition |
+|---|---|---|
+| Policymakers and health-system leaders | [Policy blueprint](blueprint/policymakers/CORE.md) | [Detailed policy and implementation book](blueprint/policymakers/BOOK.md) |
+| Physicians, nurses and healthcare professionals | [Professional guide](blueprint/healthcare-professionals/CORE.md) | [Detailed clinical and workforce book](blueprint/healthcare-professionals/BOOK.md) |
+| Patients and the public | [Better healthcare for everyone](blueprint/public/CORE.md) | [Extended public book](blueprint/public/BOOK.md) |
 
 [Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
 
@@ -34,7 +34,7 @@ Healthcare 2040 is an independent research and policy initiative exploring how h
 
 [Claim ledger](evidence/claims.json) · [Source register](evidence/SOURCES.md) · [Research and implementation library](RESEARCH_INDEX.md)
 
-The [extended policy](blueprint/policymakers/BOOK.md), [professional](blueprint/healthcare-professionals/BOOK.md) and [public](blueprint/public/BOOK.md) manuscripts contain additional specialty material and technical proposals.
+Each core edition presents the central argument for its audience. The optional extended editions contain detailed specialty research, technical proposals and implementation examples; the research library provides the supporting evidence and methods. All are working manuscripts, with scope-specific appraisal needed.
 
 ## Publication status
 
