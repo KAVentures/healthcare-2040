@@ -81,6 +81,8 @@ A proposed bounded workflow is to capture a source-linked problem representation
 
 Measure missed opportunities for diagnosis, avoidable delay and actual consequences alongside overtesting, incidental findings, workload, escalation and patient experience. Use clinical review that considers the original decision context and samples unflagged cases. See the [diagnostic safety companion](../../research/evidence-reviews/2026-diagnostic-assistance-and-outcomes.md).
 
+Before evaluating a new screening workflow, establish who remains responsible for invalid results and indicated follow-up. A referral acknowledgement is not proof of assessment or treatment; an unknown outcome should remain visible until proportionately reconciled. The [screening-to-care decision instrument](../../implementation/portfolio/SCREENING_COMPLETION_DECISION.md) includes proposed tabletop exercises for rejected referrals, full receiving queues and outside care. Evaluate such arrangements against improved conventional care, not just the previous unmodified process.
+
 ## 4. What greater delegation could mean
 
 The ultimate opportunity is not limited to drafting. As capability and assurance improve, some defined tasks may become suitable for more extensive delegation. A service might no longer require a professional to manually duplicate every routine action if a validated alternative produces better outcomes. This should be evaluated rather than assumed.
