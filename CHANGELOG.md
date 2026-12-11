@@ -10,7 +10,7 @@ Added national rollout companion, policy source orientation, H112–H114, WP041,
 
 ## Research increment — transition financing and contingent affordability — 2026-11-30
 
-Added transition-finance programme, targeted official source orientation, H109–H111, WP040, exact two-account liquidity and finite-tree nonanticipative financing laboratories, and all three manuscript updates. Executed 8,974 liquidity assertions and 9,898 scenario-tree assertions, including independent small-instance enumeration. Published 1,728 liquidity and 7,776 uncertain-financing sensitivity combinations. All financial amounts are invented. No empirical calibration, clinical authority, fiscal commitment, independent appraisal or Node filesystem reproduction claimed.
+Added transition-finance programme, targeted official source orientation, H109–H111, WP040, exact two-account liquidity and finite-tree nonanticipative financing laboratories, and all three manuscript updates. The model's liquidity verifier declares 8,974 assertions; the original standalone liquidity test file contained a syntax error and could not have completed. Historical execution of those assertions is unconfirmed. The syntax has been corrected; full filesystem reproduction remains to be demonstrated. The original entry reported 9,898 scenario-tree assertions, including small-instance enumeration. Published 1,728 liquidity and 7,776 uncertain-financing sensitivity combinations. All financial amounts are invented. No empirical calibration, clinical authority, fiscal commitment, independent appraisal or Node filesystem reproduction claimed.
 
 ## Research increment — representative surveillance and intervention evaluation — 2026-11-30
 
