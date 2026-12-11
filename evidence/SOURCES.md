@@ -506,9 +506,9 @@ Wolf RM, Channa R, Liu TYA, et al. Autonomous artificial intelligence increases 
 Primary full PMC HTML retrieved 2026-12-08, including Table 3, Methods, limitations and competing interests; supersedes earlier access restriction. 164 randomized, 163 analyzed; one control participant inadvertently enrolled in another screening study was excluded, and three unreachable controls counted as incomplete. 16/25 AI-positive participants completed an eye-care-provider visit, not necessarily treatment. The secondary between-arm comparison uses differently conditioned denominators. At publication the tested device was not FDA-cleared for age 21 and under. Manufacturer-related conflicts declared; the manufacturer-linked author was reported not to have underlying data access. Independent appraisal pending.
 
 ## E108
-ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth (2026). https://pubmed.ncbi.nlm.nih.gov/43069285/
+Wolf RM, Channa R, Liu TYA, et al. ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth. Nat Commun. 2026; published online 23 October 2026 (publisher indexed accepted version). https://doi.org/10.1038/s41467-026-78842-w ; https://pubmed.ncbi.nlm.nih.gov/43069285/ ; NCT05463289.
 
-Indexed abstract; full methods and subgroup estimates require appraisal.
+Publisher-indexed primary abstract and funding statement rechecked 2026-12-11; direct publisher and PMC HTML access blocked. Prospective study of 397 youth; reported equivalence of screening completion across White/non-White cohorts, not randomized between delivery routes. Diagnostic accuracy separately reported; equivalence margin, reference standard analysis denominators, subgroup accuracy, full version of record and independent appraisal pending. Digital Diagnostics provided AI interpretations in kind; inspect complete disclosures. No proof of population-wide equity, downstream treatment or visual benefit.
 
 ## E109
 Artificial Intelligence improves follow-up appointment uptake for diabetic retinal assessment: a systematic review and meta-analysis (2025). https://pubmed.ncbi.nlm.nih.gov/40447778/
