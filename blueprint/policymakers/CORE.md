@@ -11,7 +11,7 @@ The next generation of healthcare policy should be organized around a possibilit
 
 Healthcare 2040 proposes a new operating model: intelligence available throughout the care system, interoperable infrastructure, accountable decisions, and the capacity to execute them. Adoption should advance when it improves actual services compared with feasible alternatives. The state should retain the ability to replace technologies and change course as evidence evolves.
 
-Six decisions follow. Commission for patient pathways; fund receiving capacity; evaluate clinical impact against real comparators; build reusable infrastructure; redesign professional work and finance; and learn continuously from outcomes. These are complementary investments, not a prescription to buy a single platform.
+The [six policy decisions](POLICY_AGENDA.md) are: make independent evaluation a shared service; invest in complete pathways; procure for replacement and verified completion; make progressive delegation a clinical research question; invest in workforce and receiving capacity together; and make patients and taxpayers the ultimate accountability audience. They support a common goal: converting useful intelligence into measurable care.
 
 The intended end state is a healthcare system that combines abundant useful intelligence with the people, facilities, medicines and relationships that patients need. Its success is measured by health, access, quality, equity, resilience, workforce experience and total cost.
 
@@ -35,7 +35,7 @@ AI is an increasingly capable class of tools, not a uniform intervention. Image 
 
 Three categories of evidence illustrate why.
 
-**Clinical reasoning.** A randomized diagnostic-vignette trial of 50 physicians reported an adjusted reasoning-score difference of two percentage points with language-model access (95% CI −4 to 8). A separate randomized management-reasoning study of 92 physicians reported a 6.5-point improvement (95% CI 2.7–10.2). These experiments assess tasks; they do not establish clinical outcome improvement. Another vignette trial among AI-literacy-trained physicians reported worse diagnostic reasoning with the tested assistance. [^hc-e038][^hc-e090][^hc-e039] Workflow and error behavior matter as much as standalone capability.
+**Clinical reasoning.** A randomized diagnostic-vignette trial of 50 physicians reported an adjusted reasoning-score difference of two percentage points with language-model access (95% CI −4 to 8). A separate randomized management-reasoning study of 92 physicians reported a 6.5-point improvement (95% CI 2.7–10.2). These experiments assess tasks; they do not establish clinical outcome improvement. In a separate vignette trial of AI-literacy-trained physicians, the group exposed to deliberately erroneous suggestions in three of six cases had an adjusted composite reasoning score 14.0 percentage points lower (95% CI −18.9 to −9.1) than the group receiving error-free AI suggestions. This tests susceptibility to erroneous advice, not AI assistance versus usual care. [^hc-e038][^hc-e090][^hc-e039] Workflow and error behavior matter as much as standalone capability.
 
 **Service delivery.** In the ACCESS randomized trial of diabetic eye screening in youth, point-of-care screening was completed by 81 of 81 intervention participants versus 18 of 82 analyzed controls. Among 25 intervention participants with positive results, 16 attended an eye-care-provider visit within six months. Screening and referral completion are distinct outcomes; long-term vision benefit was not established. [^hc-e107] AI-enabled access can be valuable, but the result makes the remaining service obligation visible.
 
@@ -89,6 +89,8 @@ The first budget should protect existing necessary care, establish the resources
 
 Safety should enable worthwhile adoption rather than remain a last-minute obstacle. A system that prepares a draft carries different risks from one that places an order or independently changes treatment. Specify the permitted action, its recipient, necessary information, authority, verification and the ability to reverse or correct it.
 
+Evidence supports taking the human–AI interaction seriously: the erroneous-suggestion trial described in chapter 2 shows that literacy training does not eliminate automation bias. [^hc-e039] In the PhysicianBench simulated EHR benchmark, 62% of GPT-5.5 and 73% of Claude Opus 4.6 action-execution failures consisted of documenting the correct action without placing the corresponding order. These percentages refer to action failures, not all cases; the benchmark does not establish real-world failure rates. [^hc-e259] Verification should therefore examine the authoritative state of the intended action, not merely the generated explanation.
+
 Design assurance around consequences. Low-risk administrative tools may be assessed with proportionate safeguards. High-consequence clinical actions require evidence appropriate to the exact workflow and patient population, reliable execution, monitoring and recovery. Human supervision should be evaluated as an actual interaction, not assumed effective simply because a clinician is nominally present.
 
 Use independent checks where the consequence warrants them. Consider shared failure modes, including common information sources and correlated model errors. Define who receives alerts, what workload they create, and how the organization recognizes a failed check. Maintain fallback paths that workers can actually use.
@@ -111,6 +113,8 @@ Hospital-at-home programmes illustrate why service design matters beyond the tec
 
 ### A workforce that can adapt
 
+Existing evidence offers a practical starting point. The ambulatory scribe cohort and randomized wellbeing research discussed in chapter 4 motivate measuring documentation burden and worker experience, alongside the quantity and quality of care. [^hc-e003][^hc-e037] The evidence does not establish that the same effects apply to hospital nursing or every specialty.
+
 Plan workforce requirements from expected tasks and actual workload. Involve clinicians, nurses, allied professionals and administrative workers in redesign. Remove work that has no useful function before automating it. Provide training in evaluating sources, recognizing errors, exercising independent judgment, and handling downtime. Ensure workers can report problems without pressure to meet adoption targets.
 
 Allocate responsibility by capability, consequences and lawful scope. Some tasks may shift to other professionals or automated services; others will continue to require hands-on expertise or a personal relationship. Avoid forecasting staffing reductions from benchmark results alone. Protect continuity when roles, interfaces or staffing models change.
@@ -126,6 +130,8 @@ A health system should own the ability to evaluate and replace its technologies.
 Procurement should specify the data and interoperability requirements, authorized use, independent validation, service continuity, data portability, change control, liability arrangements and exit conditions. Require practical evidence of migration and fallback rather than a promise of compatibility. A contract should make clear which organization remains responsible for clinical action and how problems are escalated.
 
 Governance belongs at multiple levels. National institutions can set data and evaluation standards, coordinate reusable evidence and establish baseline safeguards. Local teams must verify suitability for their own population, operational capacity and workforce. Regulators and professional bodies define the permitted scope of clinical practice. Patients and their representatives should influence accessible design, privacy, consent and remedies.
+
+The US FDA's August 2025 final guidance for predetermined change control plans illustrates one jurisdiction-specific mechanism for planning and validating modifications to AI-enabled device software. [^hc-e288] It should inform thinking about version changes, not be treated as permission to deploy outside its applicable regulatory scope. For health-system implementation, a version record should also identify changes to workflow, clinical population, receiving capacity and monitoring.
 
 Create an evaluation function that can examine comparative evidence and commission additional work where necessary. Separate procurement incentives from appraisal, disclose conflicts and avoid dependence on a supplier for all evidence about its own product.
 
@@ -150,7 +156,20 @@ The transition should be designed to remain useful under different technology tr
 | Next several years | Expand interventions with credible evidence, reuse evaluation and infrastructure, revise contracts and training | Demonstrated benefit across settings and preserved continuity |
 | Through 2040 | Reassess capabilities, redesign roles and institutions as evidence warrants | Sustained improvements in health, equity, resilience and total resource use |
 
-Choose an initial portfolio that includes both low-risk efficiency improvements and carefully evaluated patient-facing opportunities. Each should have a named owner, a reason for selection, clear conditions for proceeding and a way to reverse course. Evaluate clinical and operational results before extending scope.
+Choose an initial portfolio that includes both low-risk efficiency improvements and carefully evaluated patient-facing opportunities. Each should have a named owner, a reason for selection, clear conditions for proceeding and a way to reverse course.
+
+### From decisions to deliverables
+
+| Policy decision | First-year deliverable | Accountable function |
+|---|---|---|
+| Shared evaluation | Common comparison protocol and scoped evidence dossiers | Independent clinical and methods network |
+| Complete pathways | Funded service portfolio with named receiving owners | Commissioners and service managers |
+| Replacement and completion | Version, portability, execution and recovery requirements | Procurement and clinical informatics |
+| Progressive delegation | Register of permitted uses and evidence gaps | Clinical governance and relevant authorities |
+| Workforce and capacity | Workload baseline, training and receiving-capacity agreement | Workforce and finance leadership |
+| Public accountability | Accessible report of outcomes, cost, failures and next decisions | Accountable health-system leadership |
+
+These roles are proposed functions rather than a universal institutional structure. Local authorities decide the mandates, budgets and legal responsibilities. Evaluate clinical and operational results before extending scope.
 
 The budget should cover ordinary service capacity, implementation, independent evaluation and continuity, rather than only licenses. Where responsibilities cross institutional boundaries, agree on who pays, who benefits and how unresolved obligations are transferred.
 
@@ -168,7 +187,7 @@ Healthcare 2040 ultimately asks governments to build the ability to translate im
 
 ## References
 
-Source records reproduced from the project evidence register. Independent appraisal remains pending.
+Source records are shared with the other editions. Independent appraisal remains pending.
 
 [^hc-e121]: WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ [Source record E121](../../evidence/SOURCES.md#e121).
 
@@ -186,11 +205,11 @@ Source records reproduced from the project evidence register. Independent apprai
 
 [^hc-e006]: Agweyu A, Mwaniki P, Menon V, et al. Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial. Nat Med. 2026;32(8):3032–3039. https://doi.org/10.1038/s41591-026-04503-6 ; https://pubmed.ncbi.nlm.nih.gov/42362867/ [Canonical E006](../../evidence/SOURCES.md#e006). Direct primary PubMed abstract, figures and competing-interest statement opened 2026-12-08; publisher and PMC HTML blocked. 103 clinician clusters, 16 facilities; 9,691 enrolled and 9,347 analyzed, with post-enrollment exclusions. Raw counts differ in direction from adjusted OR. No demonstrated superiority, equivalence or rare-event safety. Penda Health stock options disclosed by two authors; OpenAI supplied in-kind support, no reported role in trial analysis or publication.
 
-[^hc-e234]: AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial (2026). https://doi.org/10.1038/s41591-026-04253-5 [Source record E234](../../evidence/SOURCES.md#e234).
+[^hc-e234]: Woznitza N, et al. AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial. Nat Med. 2026;32:1737–1744. https://doi.org/10.1038/s41591-026-04253-5 [Source record E234](../../evidence/SOURCES.md#e234).
 
 [^hc-e236]: Svendsen et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial (2021). https://pubmed.ncbi.nlm.nih.gov/34469766/ [Source record E236](../../evidence/SOURCES.md#e236).
 
-[^hc-e265]: Schmidt J et al. A systematic review of economic evidence of artificial intelligence in healthcare. Health Policy 2026;172:105715. https://doi.org/10.1016/j.healthpol.2026.105715 [Source record E265](../../evidence/SOURCES.md#e265).
+[^hc-e265]: Schmidt J, Carter AW, McGuire A, Mossialos E, van Kessel R. A systematic review of economic evidence of artificial intelligence in healthcare. Health Policy. 2026;172:105715. https://doi.org/10.1016/j.healthpol.2026.105715 ; https://pubmed.ncbi.nlm.nih.gov/42501469/ [Source record E265](../../evidence/SOURCES.md#e265). Publisher-indexed author order and abstract cross-checked 11 December 2026; independent appraisal pending.
 
 [^hc-e266]: Technological Maturity and Cost-Effectiveness of Medical Artificial Intelligence: A Systematic Review of Health Economic Evaluations. Value in Health (2026). https://doi.org/10.1016/j.jval.2026.01.014 [Source record E266](../../evidence/SOURCES.md#e266).
 
@@ -198,6 +217,10 @@ Source records reproduced from the project evidence register. Independent apprai
 
 [^hc-e037]: Afshar M, Baumann MR, Resnik F, et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Source record E037](../../evidence/SOURCES.md#e037).
 
+[^hc-e259]: Stanford HAI. Measuring What Medical AI Can Actually Do (2026). https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do [Source record E259](../../evidence/SOURCES.md#e259).
+
 [^hc-e177]: Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev. 2024;3:CD007491. https://doi.org/10.1002/14651858.CD007491.pub3 [Source record E177](../../evidence/SOURCES.md#e177).
+
+[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (August 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Source record E288](../../evidence/SOURCES.md#e288).
 
 [^hc-e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).
