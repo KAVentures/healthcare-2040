@@ -49,6 +49,8 @@ In mental healthcare, a randomized study of a particular generative AI intervent
 
 In documentation, a stepped-wedge randomized study reported less exhaustion and time spent on notes (C012). Not all wellbeing outcomes improved. If a local programme releases time, your organization should ask whether it actually reduces burden, improves continuity or supports more appropriate care. None of those destinations can be inferred from the number of generated notes. [^hc-e037] In a five-center observational scribe study, adoption was associated with 16 fewer documentation minutes per eight scheduled patient hours and approximately half an extra visit per week. The two metrics have different denominators, and the study did not demonstrate a significant change in EHR time outside working hours. Ask whether editing, corrections and downstream work have moved to another person or time of day. [^hc-e003]
 
+Randomized results vary even between two ambient scribes in the same 238-physician trial: −9.5% (95% CI −17.2 to −1.8) versus usual care for one tool and −1.7% (−9.4 to +5.9) for the other (C626). A separate stepped-wedge trial found less exhaustion and note time, but the apparent reduction in work outside work was sensitive to extreme observations and professional fulfillment did not significantly improve as reported (C012, C627). A single-surgeon 2026 trial found faster processing alongside 19 versus nine identified medical documentation errors (C628), not a proven difference in patient harm. Evaluate all work, including corrections, signing, communicating changes and staff receiving the note. Preserve patient choice about recording under applicable local rules, and do not assume a generated note is accurate or an action has been performed. [^hc-e007][^hc-e037][^hc-e851] [Comparative evidence and evaluation contract](../../research/evidence-reviews/2026-ambient-documentation-randomized-evidence.md).
+
 The skill is not to become an expert on every model benchmark. It is to identify the clinical question the evidence actually answers, and what additional evidence your service needs.
 
 ## 3. Work effectively with a capable assistant
@@ -437,9 +439,13 @@ Source records reproduced from the extended draft. Independent appraisal and cit
 
 [^hc-e190]: Xiao Y, Zhu M, Liu T, et al. Effectiveness of Generative AI–Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Med Internet Res. 2026;28:e108789. https://www.jmir.org/2026/1/e108789/ ; https://doi.org/10.2196/108789 [Source record E190](../../evidence/SOURCES.md#e190).
 
-[^hc-e037]: Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Source record E037](../../evidence/SOURCES.md#e037).
+[^hc-e037]: Afshar M, Baumann MR, Resnik F, et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Source record E037](../../evidence/SOURCES.md#e037).
 
 [^hc-e003]: Rotenstein LS, Holmgren AJ, Thombley R, et al. Changes in Clinician Time Expenditure and Visit Quantity With Adoption of Artificial Intelligence–Powered Scribes: A Multisite Study. JAMA. 2026;335(16):1408–1417. https://doi.org/10.1001/jama.2026.2253 ; https://pubmed.ncbi.nlm.nih.gov/41920565/ [Source record E003](../../evidence/SOURCES.md#e003).
+
+[^hc-e007]: Lukac PJ, Turner W, Vangala S, et al. Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2501000 ; https://pubmed.ncbi.nlm.nih.gov/41497288/ [Source record E007](../../evidence/SOURCES.md#e007).
+
+[^hc-e851]: Etagiuri A, Chaudhry D, van der Merwe J, Nickol M, van der Merwe JM. Evaluating the Impact of Artificial Intelligence Scribes on Clinical Workflow and Documentation Quality: A Randomized Controlled Trial. J Arthroplasty. 2026;41(12):3586–3592. https://doi.org/10.1016/j.arth.2026.03.069 ; https://pubmed.ncbi.nlm.nih.gov/41935758/ [Source record E851](../../evidence/SOURCES.md#e851).
 
 [^hc-e829]: Williams CYK, Bains J, Tang T, et al. Evaluating large language models for drafting emergency department encounter summaries. PLOS Digit Health. 2025;4(6):e0000899. https://doi.org/10.1371/journal.pdig.0000899 ; https://pubmed.ncbi.nlm.nih.gov/40526634/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12173386/ [Source record E829](../../evidence/SOURCES.md#e829).
 

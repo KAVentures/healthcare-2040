@@ -8977,6 +8977,79 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check source version and access, setting and endpoint, ascertainment and intervention delivery; no independent approval."
+    },
+    {
+      "claim": "C624",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E108"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Preserve concurrent manuscript review routing; source access, comparison, endpoint and uncertainty require independent appraisal."
+    },
+    {
+      "claim": "C625",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E108"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Preserve concurrent manuscript review routing; source access, comparison, endpoint and uncertainty require independent appraisal."
+    },
+    {
+      "claim": "C626",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E007"
+      ],
+      "theme_ids": [
+        "T04",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check final report, registration, analysis populations, time, workforce well-being, documentation error counts, patient outcomes and cost; appraise outcome hierarchy, multiplicity, assessor independence and applicability."
+    },
+    {
+      "claim": "C627",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E037"
+      ],
+      "theme_ids": [
+        "T04",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check final report, registration, analysis populations, time, workforce well-being, documentation error counts, patient outcomes and cost; appraise outcome hierarchy, multiplicity, assessor independence and applicability."
+    },
+    {
+      "claim": "C628",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E851"
+      ],
+      "theme_ids": [
+        "T04",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check final report, registration, analysis populations, time, workforce well-being, documentation error counts, patient outcomes and cost; appraise outcome hierarchy, multiplicity, assessor independence and applicability."
     }
   ]
 }

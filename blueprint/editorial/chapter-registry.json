@@ -158,9 +158,12 @@
         "C127",
         "C202",
         "C229",
-        "C578"
+        "C578",
+        "C626",
+        "C627",
+        "C628"
       ],
-      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. C125–C127 are conditional official projections with distinct perimeters, not AI effect estimates. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending.",
+      "qualification": "Observation and theory; synthetic capacity and cost examples are not measured effects. Economic review classifications and benchmark prices do not estimate national AI savings; historical insurance evidence is not an AI effect. C125–C127 are conditional official projections with distinct perimeters, not AI effect estimates. The added pilot observations are unappraised and context-specific; see evidence/audit/claim-integration/PASSAGES.md for exact boundaries. Endpoint-transfer observations distinguish intermediate measures and actual patient outcomes; independent appraisal pending. C626–C628 distinguish randomized tool-specific note-time estimates, co-primary and tail-sensitive workforce outcomes, and documentation error counts from actual clinical harm or cash savings.",
       "review_status": "pending"
     },
     {
@@ -844,9 +847,12 @@
         "C323",
         "C589",
         "C590",
-        "C591"
+        "C591",
+        "C626",
+        "C627",
+        "C628"
       ],
-      "qualification": "Separate quality-checked patient-facing summaries, documentation access and actual use. Distinguish randomized communication outcomes, modeled workload estimates, financial productivity and observational ED returns. No clinical deployment or staffing recommendation.",
+      "qualification": "Separate quality-checked patient-facing summaries, documentation access and actual use. Distinguish randomized communication outcomes, modeled workload estimates, financial productivity and observational ED returns. No clinical deployment or staffing recommendation. C626–C628 distinguish randomized tool-specific note-time estimates, co-primary and tail-sensitive workforce outcomes, and documentation error counts from actual clinical harm or cash savings.",
       "review_status": "pending"
     },
     {

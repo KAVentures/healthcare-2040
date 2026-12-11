@@ -16,6 +16,8 @@ Healthcare 2040 is a living, independent research and implementation project. It
 
 ## Read the blueprint
 
+[Randomized documentation evidence and evaluation contract](research/evidence-reviews/2026-ambient-documentation-randomized-evidence.md): tool-specific effects, clinical record quality, workload transfer and patient choice. Independent appraisal pending.
+
 [Delirium prevention and reliable bedside assessment](implementation/workforce/DELIRIUM_PREVENTION_ASSURANCE.md) · [Targeted evidence review](research/evidence-reviews/2026-delirium-ascertainment.md): comparative conventional and AI evidence, missing-outcome stress test, independent assessment, capacity accounting and eighteen proposed acceptance exercises. Independent appraisal pending.
 
 [Comparative atrial fibrillation screening evidence and service evaluation](research/evidence-reviews/2026-af-screening-comparators.md): four conventional randomized strategies, distinct clinical outcomes, proposed comparative pathway, capacity worksheet and eighteen acceptance exercises; independent appraisal pending.
