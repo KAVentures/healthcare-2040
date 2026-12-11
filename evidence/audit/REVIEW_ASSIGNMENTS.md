@@ -635,5 +635,7 @@ Generated from the current canonical registers. Editorial triage only. 623 claim
 | C621 | B | first-pass | E848 | T70 | — |
 | C622 | B | first-pass | E849 | T70 | — |
 | C623 | D | first-pass | E850 | T70 | — |
+| C624 | B | first-pass | E108 | T02 | — |
+| C625 | A | first-pass | E108 | T02 | — |
 
 [Review packets](packets/README.md). Assignment is not completed review.
