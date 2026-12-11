@@ -3618,6 +3618,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C625",
+      "priority": "first-pass",
+      "proposition": "ACCESS2 reported sensitivity 100% (95% CI 67.6–100%) and specificity 76% (95% CI 71.4–79.9%) against standard grading for more-than-mild diabetic retinopathy.",
+      "design": "Prospective diagnostic accuracy assessment within ACCESS2",
+      "setting": "Youth with diabetes in ACCESS2",
+      "comparator": "Standard grading",
+      "outcome": "Diagnostic sensitivity and specificity",
+      "existing_locator": "Publisher-indexed primary abstract, 2026-12-11",
+      "existing_limitations": "Same cohort as C624; imprecise sensitivity, no perfect population performance; subgroup accuracy, reference denominators, clustering and handling of ungradable inputs require full-text appraisal; no clinical outcome effect.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E108",
+          "locator": "https://doi.org/10.1038/s41467-026-78842-w",
+          "preferred_source_id": "E108"
+        }
+      ],
+      "themes": [
+        "T02"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

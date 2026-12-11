@@ -187,14 +187,14 @@
       "sources": [
         "E037"
       ],
-      "locator": "Primary abstract; see targeted reviews 02–03",
+      "locator": "Direct primary PubMed abstract, 2026-12-11; NCT06517082",
       "setting": "Ambulatory clinics in two US states",
       "comparator": "Usual documentation",
       "outcome": "Work exhaustion, note time",
       "design": "randomized stepped-wedge trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not all wellbeing outcomes improved; work-outside-work result sensitive to extreme observations; not throughput or clinical outcome evidence."
+      "limitations": "Professional fulfillment not significant as characterized by trial authors, despite nominal P=.04. Work outside work sensitivity to extreme observations; not throughput, actual cash savings or clinical outcome evidence."
     },
     {
       "id": "C013",
@@ -10059,6 +10059,54 @@
       "outcome": "Diagnostic sensitivity and specificity",
       "design": "Prospective diagnostic accuracy assessment within ACCESS2",
       "limitations": "Same cohort as C624; imprecise sensitivity, no perfect population performance; subgroup accuracy, reference denominators, clustering and handling of ungradable inputs require full-text appraisal; no clinical outcome effect.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C626",
+      "text": "A three-arm pragmatic randomized trial of 238 outpatient physicians in 14 specialties reported time-in-note differences relative to usual care of −9.5% (95% CI −17.2 to −1.8; P=.02) for one ambient scribe and −1.7% (−9.4 to +5.9; P=.66) for the other.",
+      "sources": [
+        "E007"
+      ],
+      "locator": "Indexed final report, earlier primary preprint Results and institutional final-report summary, 2026-12-11",
+      "setting": "Single US academic health system outpatient practice",
+      "comparator": "Two specific ambient documentation configurations versus usual care",
+      "outcome": "Change in log time-in-note",
+      "design": "Three-arm pragmatic randomized trial",
+      "limitations": "Short exposure, intervention-specific effects; not a statistical interaction merely because one interval excludes zero. Assignment is not uniform encounter-level use. Final full text not directly opened; no clinical outcome or staffing estimate.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C627",
+      "text": "In the 66-practitioner randomized stepped-wedge trial, professional fulfillment changed by +0.14 points (95% CI 0.004 to 0.28; nominal P=.04), described as nonsignificant by the authors. Work outside work changed by −0.50 hours/day (95% CI −0.90 to −0.09) but was no longer significant excluding the top 3% of daily observations.",
+      "sources": [
+        "E037"
+      ],
+      "locator": "Direct primary PubMed abstract Results and Conclusions, 2026-12-11",
+      "setting": "Ambulatory clinics in two US states",
+      "comparator": "Ambient documentation versus usual workflow",
+      "outcome": "Coprimary professional fulfillment and secondary work outside work",
+      "design": "Individually randomized stepped-wedge trial",
+      "limitations": "Retain author characterization and nominal interval without independently adjudicating multiplicity. Tail-sensitive estimate; note time, work outside work and exhaustion cannot be added or converted directly into staffing savings.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C628",
+      "text": "A 2026 single-surgeon randomized documentation study reported allocation of 139 patients to an AI scribe and 140 to conventional documentation, shorter physician and administrative processing time (reported P<.0001), and 19 versus nine medical errors identified in reviewed documentation.",
+      "sources": [
+        "E851"
+      ],
+      "locator": "Indexed final primary PubMed abstract and publisher Methods and limitations excerpts, 2026-12-11",
+      "setting": "Canadian single-surgeon adult reconstruction practice",
+      "comparator": "Ambient AI scribe versus conventional dictation-transcription/templates",
+      "outcome": "Processing time and medical documentation error counts",
+      "design": "Randomized trial",
+      "limitations": "Counts of errors, not patients harmed or necessarily distinct records. Surgeon aware of origin; letter quality partly assessed with ChatGPT. No patient safety equivalence or generalized efficiency effect. Participant-flow and complete analyses pending.",
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed"

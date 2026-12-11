@@ -8178,6 +8178,31 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C624",
+      "priority": "first-pass",
+      "proposition": "ACCESS2 prospectively enrolled 397 youth with diabetes at care visits; previous diabetic eye exam proportions were 79.8% in White and 61.8% in non-White participants, while study screening completion was 99.5% and 98%, respectively. Authors reported equivalence in completion after point-of-care implementation.",
+      "design": "Prospective cohort comparison",
+      "setting": "Youth with diabetes attending care visits in the study",
+      "comparator": "White versus non-White participant cohorts; historical prior-exam proportions, not randomized service arms",
+      "outcome": "Screening completion",
+      "existing_locator": "Publisher-indexed primary abstract, 2026-12-11",
+      "existing_limitations": "No randomized incremental effect; aggregated categories obscure heterogeneity; equivalence margin and denominator details not retrieved; no population-wide coverage, treatment or visual outcome claim.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E108",
+          "locator": "https://doi.org/10.1038/s41467-026-78842-w",
+          "preferred_source_id": "E108"
+        }
+      ],
+      "themes": [
+        "T02"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }

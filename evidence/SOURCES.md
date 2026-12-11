@@ -29,8 +29,9 @@ Agweyu A, Mwaniki P, Menon V, et al. Generative AI-enabled clinical decision sup
 Direct primary PubMed abstract, figures and competing-interest statement opened 2026-12-08; publisher and PMC HTML blocked. 103 clinician clusters, 16 facilities; 9,691 enrolled and 9,347 analyzed, with post-enrollment exclusions. Raw counts differ in direction from adjusted OR. No demonstrated superiority, equivalence or rare-event safety. Penda Health stock options disclosed by two authors; OpenAI supplied in-kind support, no reported role in trial analysis or publication.
 
 ## E007
-Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI (2025). https://doi.org/10.1056/AIoa2501000  
-Candidate; extract intervention-specific effects and safety.
+Lukac PJ, Turner W, Vangala S, et al. Ambient AI Scribes in Clinical Practice: A Randomized Trial. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2501000 ; https://pubmed.ncbi.nlm.nih.gov/41497288/
+
+Final-report bibliographic record and indexed results cross-checked 2026-12-11 with the earlier July 2025 primary preprint (PMID 40672471, same trial NCT06792890) and UCLA institutional report. Three randomized arms, 238 outpatient physicians, 14 specialties; intervention-specific differences in time-in-note versus usual care, −9.5% (95% CI −17.2 to −1.8) and −1.7% (−9.4 to +5.9). Final full-text and PubMed direct access challenged; preprint is not an independent trial. No clinical safety or workforce displacement conclusion.
 
 ## E008
 Pan J, Jian B, Hager P et al. Addressing benchmarking gaps in large language models for health and medicine with dynamic red-teaming. Nat Health. 2026;1:1254–1270. https://doi.org/10.1038/s44360-026-00152-8 ; https://pubmed.ncbi.nlm.nih.gov/42978863/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13727685/
@@ -142,8 +143,9 @@ NHS England. Model discharge pathway. https://www.england.nhs.uk/long-read/model
 Official implementation guidance; indexed page checked, not causal evidence.
 
 ## E037
-Afshar et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI (2025). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/  
-Primary abstract checked; 66 practitioners, stepped-wedge design, task/workforce outcomes.
+Afshar M, Baumann MR, Resnik F, et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/
+
+Direct PubMed primary abstract, metadata, funding and trial identifier checked 2026-12-11; NCT06517082, 66 practitioners, 24-week individually randomized stepped-wedge trial. Work exhaustion/interpersonal disengagement decreased; professional fulfillment reported as nonsignificant by the authors despite nominal P=.04. Note-time reduction, sensitivity of work outside work to extreme observations, documentation quality instrument. No patient-outcome equivalence. Full text, multiplicity details and independent appraisal pending.
 
 ## E038
 Goh E, et al. Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Netw Open. 2024;7(10):e2440969. https://doi.org/10.1001/jamanetworkopen.2024.40969 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/ ; https://pubmed.ncbi.nlm.nih.gov/39466245/
@@ -4358,3 +4360,8 @@ Direct indexed primary abstract and metadata opened 2026-12-10. 7294 randomized,
 National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103. Published 2010; updated 18 January 2023. https://www.nice.org.uk/guidance/cg103/chapter/Recommendations
 
 Indexed official recommendation excerpts and NCBI guideline listing checked 2026-12-10; direct NICE open unavailable. Normative guidance for risk, prevention and assessment; not AI efficacy evidence, independent project appraisal or universal legal requirement.
+
+## E851
+Etagiuri A, Chaudhry D, van der Merwe J, Nickol M, van der Merwe JM. Evaluating the Impact of Artificial Intelligence Scribes on Clinical Workflow and Documentation Quality: A Randomized Controlled Trial. J Arthroplasty. 2026;41(12):3586–3592. https://doi.org/10.1016/j.arth.2026.03.069 ; https://pubmed.ncbi.nlm.nih.gov/41935758/
+
+Indexed final primary PubMed abstract and bibliographic record, plus publisher excerpts, checked 2026-12-11; published online 2 April 2026, issue December 2026. Single-surgeon adult reconstruction practice; 304 initially considered as reported, 279 allocated in reported groups (139 vs 140). Both physician and administrative processing time decreased (reported P<.0001); 19 vs 9 medical errors identified by surgeon, not necessarily distinct patients or harms. Letter quality partly assessed by ChatGPT; surgeon knew note origin per publisher limitation. No safety equivalence inferred. Direct publisher and PubMed opens challenged; flow, severity, multiplicity, disclosures and full-text appraisal pending.
