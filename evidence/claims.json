@@ -10030,6 +10030,38 @@
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed"
+    },
+    {
+      "id": "C624",
+      "text": "ACCESS2 prospectively enrolled 397 youth with diabetes at care visits; previous diabetic eye exam proportions were 79.8% in White and 61.8% in non-White participants, while study screening completion was 99.5% and 98%, respectively. Authors reported equivalence in completion after point-of-care implementation.",
+      "sources": [
+        "E108"
+      ],
+      "locator": "Publisher-indexed primary abstract, 2026-12-11",
+      "setting": "Youth with diabetes attending care visits in the study",
+      "comparator": "White versus non-White participant cohorts; historical prior-exam proportions, not randomized service arms",
+      "outcome": "Screening completion",
+      "design": "Prospective cohort comparison",
+      "limitations": "No randomized incremental effect; aggregated categories obscure heterogeneity; equivalence margin and denominator details not retrieved; no population-wide coverage, treatment or visual outcome claim.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C625",
+      "text": "ACCESS2 reported sensitivity 100% (95% CI 67.6–100%) and specificity 76% (95% CI 71.4–79.9%) against standard grading for more-than-mild diabetic retinopathy.",
+      "sources": [
+        "E108"
+      ],
+      "locator": "Publisher-indexed primary abstract, 2026-12-11",
+      "setting": "Youth with diabetes in ACCESS2",
+      "comparator": "Standard grading",
+      "outcome": "Diagnostic sensitivity and specificity",
+      "design": "Prospective diagnostic accuracy assessment within ACCESS2",
+      "limitations": "Same cohort as C624; imprecise sensitivity, no perfect population performance; subgroup accuracy, reference denominators, clustering and handling of ungradable inputs require full-text appraisal; no clinical outcome effect.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
     }
   ]
 }
