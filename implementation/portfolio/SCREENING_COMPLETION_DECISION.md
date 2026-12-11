@@ -8,6 +8,12 @@ The ACCESS randomized trial enrolled youth aged 8–21 with diabetes in an acade
 
 The primary report is already represented by E107/C029/C542 in the shared evidence base. This note does not add another independent trial. Source check: indexed primary publisher and PubMed/PMC results confirm the population, comparator and follow-through. Direct publisher retrieval was unavailable in this pass; prior extraction is retained, full-text critical appraisal remains pending.
 
+## Equity and referral workload: ACCESS2 update
+
+The later prospective ACCESS2 study reports high screening completion across its two aggregated racial cohorts, with separate diagnostic accuracy estimates: sensitivity 100% (95% CI 67.6–100%) and specificity 76% (71.4–79.9%) against standard grading.[^access2] The source's equivalence claim concerns completion among participants, not diagnostic equivalence or population-level access. Report invitation, attendance, valid results, reference-standard ascertainment and completed indicated care separately, including uncertainty and missingness by locally meaningful groups. Use voluntary, lawful data collection; do not infer identity from appearance or clinical records.
+
+For an explicitly fictional workload illustration, suppose 1,000 screened people include 30 with the target condition and 970 without, with stipulated sensitivity 90% and specificity 80%. Expected true positives = 27, false negatives = 3, false positives = 194 and true negatives = 776. The 221 positive classifications would include many people without the target condition. This is not a forecast of ACCESS2 or a referral rule. Different thresholds, case mix, ungradable inputs and clinically justified additional diagnoses may change the actual workload. Test the receiving pathway rather than assume that increased access removes the need for specialist capacity. Protect those with negative results but independently established indications for further care.
+
 ## Operational decision specification
 
 The commissioning unit is the eligible population and subsequent indicated care, not scans completed. Pre-register eligibility, intervention version, active comparator, index date, clinically appropriate observation window, intended clinical endpoint, competing events, and the authority responsible for each transfer.
@@ -63,3 +69,5 @@ Specify commissioning authority, clinical owner, receiving owner, patient repres
 
 [^access]: Wolf RM et al. Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nature Communications. 2024;15:421. [DOI](https://doi.org/10.1038/s41467-023-44676-z); [PMID 38212308](https://pubmed.ncbi.nlm.nih.gov/38212308/). Existing project source E107.
 [^decide]: Vasey B et al. Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI. Nature Medicine. 2022;28:924–933. [DOI](https://doi.org/10.1038/s41591-022-01772-9); [PMID 35585198](https://pubmed.ncbi.nlm.nih.gov/35585198/). Consensus reporting guidance, not outcome evidence.
+
+[^access2]: Wolf RM, Channa R, Liu TYA, et al. ACCESS2 study: the potential for autonomous AI to mitigate disparities in diabetic retinopathy screening in youth. Nat Commun. 2026. [DOI](https://doi.org/10.1038/s41467-026-78842-w); [PMID 43069285](https://pubmed.ncbi.nlm.nih.gov/43069285/). [E108](../../evidence/SOURCES.md#e108). Indexed primary abstract; full methods appraisal pending.
