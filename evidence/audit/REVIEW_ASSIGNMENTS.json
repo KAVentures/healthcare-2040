@@ -8977,6 +8977,51 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check source version and access, setting and endpoint, ascertainment and intervention delivery; no independent approval."
+    },
+    {
+      "claim": "C624",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E007"
+      ],
+      "theme_ids": [
+        "T04",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check final report, trial registration and analysis populations; distinguish task-level time, workforce well-being, documentation error counts, patient outcomes and actual cost. Appraise outcome hierarchy, multiplicity, unblinded assessment, implementation and applicability."
+    },
+    {
+      "claim": "C625",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E037"
+      ],
+      "theme_ids": [
+        "T04",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check final report, trial registration and analysis populations; distinguish task-level time, workforce well-being, documentation error counts, patient outcomes and actual cost. Appraise outcome hierarchy, multiplicity, unblinded assessment, implementation and applicability."
+    },
+    {
+      "claim": "C626",
+      "package": "C",
+      "priority": "first-pass",
+      "sources": [
+        "E851"
+      ],
+      "theme_ids": [
+        "T04",
+        "T34"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Check final report, trial registration and analysis populations; distinguish task-level time, workforce well-being, documentation error counts, patient outcomes and actual cost. Appraise outcome hierarchy, multiplicity, unblinded assessment, implementation and applicability."
     }
   ]
 }
