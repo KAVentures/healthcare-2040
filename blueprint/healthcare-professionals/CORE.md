@@ -33,6 +33,12 @@ Consumer AI is part of the clinical encounter even where the institution has pur
 
 Invite the patient to explain what prompted the consultation, what the tool suggested, what they did or delayed, and what concerns remain. With their permission review relevant portions or a patient-selected summary; distinguish symptom history, source documents and model hypotheses. Do not demand private chats, automatically dismiss a person's concerns or import unverified AI conclusions into the record as facts. Assess the patient's clinical situation independently and discuss the next appropriate step. If an AI interaction may have caused harm, use the relevant local incident or product-reporting route.
 
+### What effects to expect in practice
+
+In a multisite observational study, ambulatory scribe adopters used the EHR about 13 minutes less and spent about 16 minutes less on documentation per eight scheduled patient hours, with roughly half an additional weekly visit. These are overlapping time measures, not additive, and the magnitude may differ locally. [^hc-e003] Expect modest relief initially, not a transformed staffing requirement. Selected imaging workflows may offer larger task-specific gains: MASAI reported 44.2% fewer screen readings in the AI-supported workflow, and its later analysis met interval-cancer noninferiority versus standard double reading ([screening analysis](https://pubmed.ncbi.nlm.nih.gov/39904652/); [interval-cancer trial](https://pubmed.ncbi.nlm.nih.gov/41620232/)). This is a reading workload result, not a 44% reduction in radiologist staffing.
+
+For reasoning, triage and consumer services, do not plan for patient-outcome improvement until the actual workflow demonstrates it. The [expected-effects chapter](../policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) includes evidence, year-one assumptions and a conditional 2030/2040 physician-time model. Its scenario numbers are planning sensitivities, not staffing targets. Measure time across the complete episode and protect receiving services, patient choice and independent competence.
+
 ## 3. Use assistants to improve clinical work
 
 A useful assistant should help you perform a defined task with reliable information and appropriate safeguards. Potential examples include assembling relevant history, organizing a draft note, locating evidence or preparing an explanation for a patient. A draft can be checked and revised. An order or treatment change can have immediate consequences and needs a different level of assurance.
