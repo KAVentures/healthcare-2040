@@ -27,6 +27,8 @@ There are also promising service results. In the ACCESS trial, 81 of 81 young pa
 
 Read these outcomes on their own terms. A technically correct output, a completed service, and a health outcome are different achievements.
 
+In Pakistan, 60 physicians were randomized and 58 completed a vignette trial after a 20-hour AI-literacy curriculum: mean diagnostic reasoning scores were 71.4% with GPT-4o access versus 42.6% with conventional resources, adjusted difference +27.5 percentage points (95% CI 22.8–32.2). [^hc-e089] A published multicountry randomized vignette trial of 249 physicians found clinical-performance differences of +18.0 points in Kenya (95% CI 12.7–23.2), +10.7 in Indonesia (5.7–15.7) and +7.2 in the Netherlands (3.7–10.7) with GPT-4o access ([primary publication](https://doi.org/10.1038/s41746-026-03111-5)). These studies test access to assistance in specific simulated tasks, not the causal benefit of training itself, actual patient outcomes or a universal ranking by country income. The deliberate-error trial uses a different comparator; training does not eliminate automation bias.
+
 ### When the patient has already used AI
 
 Consumer AI is part of the clinical encounter even where the institution has purchased nothing. In a US survey of 2,480 adults in May 2026, 29% reported using AI for health information at least monthly ([KFF, US Health Information and Trust tracking poll, May 7–31, 2026](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-social-media-and-ai-for-health-information-and-advice/)); this is not a global prevalence estimate. A randomized UK scenario study of 1,298 people found no decision-making improvement with the tested LLMs compared with conventional resources ([Bean et al., Nature Medicine 2026;32:609–615](https://doi.org/10.1038/s41591-025-04074-y); [publisher correction](https://doi.org/10.1038/s41591-026-04404-8)).
@@ -159,3 +161,4 @@ Source records are shared with the other editions. Independent appraisal remains
 
 [^hc-e177]: Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev. 2024;3:CD007491. https://doi.org/10.1002/14651858.CD007491.pub3 [Source record E177](../../evidence/SOURCES.md#e177).
 
+[^hc-e089]: Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial. https://doi.org/10.1038/s44360-025-00007-8 [Source record E089](../../evidence/SOURCES.md#e089).
