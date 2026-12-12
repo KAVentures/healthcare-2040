@@ -10110,6 +10110,218 @@
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed"
+    },
+    {
+      "id": "C629",
+      "text": "245,643 specialist referral requests across 23 specialties were evaluated in a Rio Grande do Sul observational comparison of RegulaSUS with usual regulation.",
+      "sources": [
+        "E852"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "Rio Grande do Sul, 2017–19",
+      "comparator": "RegulaSUS teleconsultation and regulation versus usual regulation",
+      "outcome": "In-person specialist need and waitlist time",
+      "design": "Retrospective cohort",
+      "limitations": "Selection, case mix, unobserved follow-up. No AI or randomized causal effect.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C630",
+      "text": "Thai national programme cohort at nine sites analyzed 7,651 patients; AI sensitivity was 91.4% (95% CI 87.1–95.0) and specificity 95.4% (94.1–96.7) for vision-threatening diabetic retinopathy.",
+      "sources": [
+        "E853"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "Thai primary care",
+      "comparator": "AI grading with specialist over-reading; adjudicated reference",
+      "outcome": "Diagnostic accuracy for vision-threatening disease",
+      "design": "Prospective interventional cohort",
+      "limitations": "Eligibility restrictions and developer involvement; no blindness or treatment effect established.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C631",
+      "text": "The offline Mumbai retinopathy study analyzed 213 participants; referable-disease sensitivity was 100% (95% CI 78.2–100) and specificity 88.4% (83.2–92.5) against ophthalmologist grading.",
+      "sources": [
+        "E854"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "Mumbai community screening",
+      "comparator": "Offline AI versus ophthalmologist grading of same images",
+      "outcome": "Diagnostic accuracy for referable disease",
+      "design": "Diagnostic accuracy study",
+      "limitations": "Small positive sample; ungradable images excluded; no treatment effect.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C632",
+      "text": "Four Zambian public facilities implemented clinical AI-enabled obstetric point-of-care ultrasound; 859 of 1,068 ultrasound recipients had both menstrual and ultrasound dates documented.",
+      "sources": [
+        "E855"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "Lusaka Province",
+      "comparator": "Menstrual dating versus AI-supported ultrasound date",
+      "outcome": "Dating discrepancy and implementation feasibility",
+      "design": "Observational implementation series",
+      "limitations": "Not a gold-standard comparison, unselected population denominator or maternal outcome estimate.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C633",
+      "text": "In a staggered VA nurse-line rollout covering more than one million calls (2019–22), subsequent ED use was 36% with access to an emergency clinician versus 38% with usual line access.",
+      "sources": [
+        "E856"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "United States, Veterans Affairs",
+      "comparator": "Nurse advice line with on-demand emergency clinician option versus standard line",
+      "outcome": "Subsequent ED use",
+      "design": "Observational staggered rollout",
+      "limitations": "No AI; healthcare utilization does not establish appropriate resolution or general diagnostic safety.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C634",
+      "text": "CMS reports 2024 US national health expenditure of $5.3 trillion, $15,474 per resident and 18.0% of GDP.",
+      "sources": [
+        "E858"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "US national accounts, 2024",
+      "comparator": "Not applicable",
+      "outcome": "Spending",
+      "design": "Official national accounts",
+      "limitations": "Amounts rounded. Not addressable or recoverable AI spending.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C635",
+      "text": "HHS OIG estimated from a historical sample that 13% of Medicare Advantage prior authorization denials met Medicare coverage rules.",
+      "sources": [
+        "E863"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "Selected US MA organizations in a historical audit",
+      "comparator": "Denied sampled requests assessed against Medicare coverage rules",
+      "outcome": "Prior authorization denials meeting Medicare coverage criteria",
+      "design": "Official retrospective audit",
+      "limitations": "Denominator is denials, not all requests; not evidence of AI authorship or causation.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C636",
+      "text": "CMS guidance for Medicare Advantage allows algorithms to assist within coverage rules and individual circumstances and notes that AI alone cannot be the basis for specified post-acute adverse decisions.",
+      "sources": [
+        "E862"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "US Medicare Advantage",
+      "comparator": "Not applicable",
+      "outcome": "Coverage and utilization management obligations",
+      "design": "Official CMS interpretation",
+      "limitations": "Not generalized to every payer or state, or an exhaustive litigation survey.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C637",
+      "text": "HTI-5 finalizes revisions to §170.315(b)(11), removing specified source attribute and predictive intervention risk management provisions; relevant provisions are scheduled to take effect December 28, 2026.",
+      "sources": [
+        "E055",
+        "E864"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "US federal certification",
+      "comparator": "HTI-1 versus finalized HTI-5",
+      "outcome": "Status of decision-support certification",
+      "design": "Final rules",
+      "limitations": "Certification scope; not all AI. Future effective date as of December 12.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C638",
+      "text": "45 CFR §92.210 includes a nondiscrimination requirement and reasonable-efforts duties for identified patient care decision support tools. HHS's June 2026 notice describes a specific partial vacatur.",
+      "sources": [
+        "E865"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "US covered health programs and activities",
+      "comparator": "Not applicable",
+      "outcome": "Nondiscrimination and regulatory scope",
+      "design": "Regulation and official notice",
+      "limitations": "Check particular entity and relevant court orders before relying on obligations. Not an exhaustive litigation check.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C639",
+      "text": "California's AB 3030 has a scoped AI-generated patient communications disclosure requirement including a licensed/certified human review exception; SB 1120 constrains specified use in utilization review and reserves specified determinations to qualified licensed reviewers.",
+      "sources": [
+        "E869",
+        "E870",
+        "E871"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "California covered communications and utilization review",
+      "comparator": "Not applicable",
+      "outcome": "State AI-related duties",
+      "design": "Official regulator implementation guidance",
+      "limitations": "Distinct coverage and responsible entities; review federal/state interaction, applicable plan and current orders.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C640",
+      "text": "CMS-0057-F begins applicable non-drug operational provisions primarily in 2026, with payer-dependent API compliance generally starting 2027; CMS-0062-P addresses drugs separately as a proposal.",
+      "sources": [
+        "E054",
+        "E868"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "US impacted payer products",
+      "comparator": "Not applicable",
+      "outcome": "Prior authorization operations and electronic exchange",
+      "design": "Official rule and proposal",
+      "limitations": "Exact requirements depend on payer, item/service and clock. Do not treat proposals as in force.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
+    },
+    {
+      "id": "C641",
+      "text": "The Census Bureau estimated 26.7 million US residents (7.9%) had no health insurance throughout 2025.",
+      "sources": [
+        "E875"
+      ],
+      "locator": "Dated primary-source check 2026-12-12; see source register for locator and access scope",
+      "setting": "United States calendar 2025",
+      "comparator": "Not applicable",
+      "outcome": "Full-year lack of coverage",
+      "design": "Official population survey",
+      "limitations": "CPS ASEC estimate; does not measure short-term gaps or Medicaid renewal churn.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
     }
   ]
 }
