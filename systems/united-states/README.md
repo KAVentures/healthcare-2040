@@ -62,3 +62,8 @@ See [comparison and transportability](../transportability.md), [financing](../..
 ## Expanded implementation companion
 
 [Administrative simplification and accountable care](IMPLEMENTATION_2040.md), including the April 2026 proposed rule E224 as a proposal rather than final law.
+
+
+## US policy and executive companion
+
+Read the [United States policy and executive companion](../../blueprint/policymakers/US_COMPANION.md), applying the global blueprint to US payment, administrative AI, coverage, regulation, safety-net capacity, consumer protection and a worked 1,000-physician budget. The existing pilot files remain the detailed implementation examples.
