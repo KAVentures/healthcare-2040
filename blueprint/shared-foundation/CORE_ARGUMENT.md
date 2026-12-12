@@ -8,13 +8,13 @@ Much of healthcare depends on scarce expertise: interpreting information, coordi
 
 The goal is not to maximize AI use. It is to make appropriate healthcare easier to obtain, more reliable, more equitable and more affordable. We propose three principles for the transition.
 
-## 1. Commission for completed care
+## 1. Organize and fund completed care
 
 A diagnostic system can perform well while patients still fail to receive necessary care. The unit of improvement should be the patient pathway: identification of need, appropriate decision, completed action and subsequent outcomes. Completion means appropriate care or an informed decision not to proceed, not mandatory treatment.
 
 A concrete example is the ACCESS randomized trial of diabetic eye screening in youth. Screening completion was 81/81 in the point-of-care group versus 18/82 in the analyzed conventional-referral group. Of 25 participants in the intervention group with a positive result, 16 attended an eye-care-provider visit within six months. The two endpoints are different. The trial does not establish improved long-term vision or treatment completion. [Source E107; claims C029 and C542](../../evidence/SOURCES.md#e107).
 
-Commissioners should therefore specify the eligible population, access and completion endpoints, reasons for non-completion, patient-relevant outcomes, adverse effects and costs. Preserve the denominator when patients are lost to follow-up.
+Purchasers, provider networks, ministries, district programmes and relevant consumer-facing operators should therefore specify the eligible population, access and completion endpoints, reasons for non-completion, patient-relevant outcomes, adverse effects and costs. Preserve the denominator when patients are lost to follow-up.
 
 ## 2. Make capacity to act part of the intervention
 
@@ -29,6 +29,14 @@ This is a commissioning proposal, not a demonstrated universal law or a claim th
 The proper comparator is actual current care, including errors, waiting and unmet need. The risks of adopting an intervention should be compared with the risks of delaying it, but not used to waive clinical evidence, consent or applicable law.
 
 Promising task results do not settle this comparison. For example, a randomized study of generative-AI clinical decision support in Kenyan primary care reported an adjusted odds ratio for treatment failure of 0.77 (95% CI 0.55–1.08); the result did not demonstrate superiority. The underlying trial and its analysis require independent appraisal before strong recommendations. [Source E006; claim C006](../../evidence/SOURCES.md#e006).
+
+## Two consequences of abundant intelligence
+
+Under a conditional high-capability 2040 scenario, affordable, evaluated medical reasoning could support first contact directly, reduce the need for routine gatekeeping, and shift generalist work toward complexity, examination and continuity. Local teams could draw on specialist reasoning before referral; physical care and specialist interventions remain scarce. Staffing must respond to measured residual work and demand rather than a universal automation fraction.
+
+Consumer AI already reaches patients outside institutional procurement. An optional evaluated public-interest front door, informed patient choice, accessible alternatives and safe clinical handoffs should therefore be part of the blueprint. See the [policy edition](../policymakers/CORE.md) for evidence, consumer standards and different institutional actors.
+
+The downstream-capacity proposition is a hypothesis, not a result established by the trial illustrations above. A comparative study should vary access to a feasible capacity package as well as AI support and measure actual appropriate outcomes, alternative mechanisms and harms. The [comparative study plan](../../systems/COMPARATIVE_PILOT_MATRIX.md) proposes this test.
 
 ## A practical transition
 

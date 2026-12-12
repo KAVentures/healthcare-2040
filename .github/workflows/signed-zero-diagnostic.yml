@@ -12,6 +12,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify the two repaired test files
+        run: |
+          node research/evidence-pilots/deimplementation/comparative-safety/test_model.mjs
+          node research/evidence-pilots/time-conversion/test_model.mjs
       - name: Run each JavaScript test separately
         shell: bash
         run: |

@@ -27,7 +27,7 @@ export function compare(before,after) {
     if(b[role].shifts!==a[role].shifts||b[role].minutes!==a[role].minutes)throw new Error("unmatched exposure");
     const delta=Object.fromEntries(categories.map(k=>[k,a[role].time[k]-b[role].time[k]]));
     const uncertain=b[role].time.unobserved>0||a[role].time.unobserved>0;
-    return [role,{delta,uncertain,documentationReduction:-delta.documentation,reviewIncrease:delta.review,netDocumentationAndReviewReduction:uncertain?null:-delta.documentation-delta.review}];
+    return [role,{delta,uncertain,documentationReduction:0-delta.documentation,reviewIncrease:delta.review,netDocumentationAndReviewReduction:uncertain?null:-delta.documentation-delta.review}];
   }));
 }
 export function ledgerGrid(){

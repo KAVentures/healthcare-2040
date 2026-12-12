@@ -27,6 +27,12 @@ There are also promising service results. In the ACCESS trial, 81 of 81 young pa
 
 Read these outcomes on their own terms. A technically correct output, a completed service, and a health outcome are different achievements.
 
+### When the patient has already used AI
+
+Consumer AI is part of the clinical encounter even where the institution has purchased nothing. In a US survey of 2,480 adults in May 2026, 29% reported using AI for health information at least monthly ([KFF, US Health Information and Trust tracking poll, May 7–31, 2026](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-social-media-and-ai-for-health-information-and-advice/)); this is not a global prevalence estimate. A randomized UK scenario study of 1,298 people found no decision-making improvement with the tested LLMs compared with conventional resources ([Bean et al., Nature Medicine 2026;32:609–615](https://doi.org/10.1038/s41591-025-04074-y); [publisher correction](https://doi.org/10.1038/s41591-026-04404-8)).
+
+Invite the patient to explain what prompted the consultation, what the tool suggested, what they did or delayed, and what concerns remain. With their permission review relevant portions or a patient-selected summary; distinguish symptom history, source documents and model hypotheses. Do not demand private chats, automatically dismiss a person's concerns or import unverified AI conclusions into the record as facts. Assess the patient's clinical situation independently and discuss the next appropriate step. If an AI interaction may have caused harm, use the relevant local incident or product-reporting route.
+
 ## 3. Use assistants to improve clinical work
 
 A useful assistant should help you perform a defined task with reliable information and appropriate safeguards. Potential examples include assembling relevant history, organizing a draft note, locating evidence or preparing an explanation for a patient. A draft can be checked and revised. An order or treatment change can have immediate consequences and needs a different level of assurance.
@@ -79,6 +85,12 @@ Before adopting a new workflow, agree on what the system is allowed to do, who i
 
 Collect adverse events and near misses as well as examples of success. Look for differences across language, disability and other relevant patient circumstances. Keep confidential records within approved systems. Safety evaluation should be proportionate to clinical consequence and designed with the people who actually do the work.
 
+### Different systems, different responsibilities
+
+In a tax-funded service the regional authority and service leaders can fund receiving capacity. In insurance-based systems the insurer and provider network must address coverage and access; in private clinics the provider owner can make prices, access and clinical scope clear. In a district or NGO programme, managers and community health teams can arrange supplies, transport and referral acceptance. Consumer-facing platforms are responsible for the safety of their own product even without a provider contract. Patients are participants, not the sole owners of system failures.
+
+Use local rules and professional standards, informed where appropriate by [WHO regulatory considerations for AI in health (2023)](https://www.who.int/publications-detail-redirect/9789240078871) and [IMDRF Good Machine Learning Practice, N88 FINAL:2025](https://www.imdrf.org/documents/good-machine-learning-practice-medical-device-development-guiding-principles); where oversight resources are limited, choose a narrower task scope with real escalation and correction.
+
 ## 8. Develop and retain professional competence
 
 Medical education should prepare practitioners to use new tools critically, assess evidence, understand uncertainty and work across changing systems. Foundational clinical skills remain important when a tool is wrong, unavailable or inappropriate for the patient.
@@ -94,6 +106,16 @@ A local improvement programme can begin with a small service: describe the curre
 Measure access, quality, workload and actual completed care. Include people who did not use the technology or whose outcomes are missing. Review results with patients and staff, and publish what changed within appropriate confidentiality limits. Expand, modify or stop according to the evidence.
 
 The six policy decisions in the [policy blueprint](../policymakers/CORE.md) support shared evaluation, complete pathways, replaceable technologies, evidence-based delegation, workforce capacity and public accountability. Clinicians should help determine whether those commitments are realized in daily work.
+
+### What clinical work could look like
+
+If validated interactive medical reasoning becomes widely available at very low marginal cost, initial histories and routine navigation could be undertaken by an evaluated AI-supported service rather than occupying a GP appointment for every question. The GP's role could shift toward longitudinal integration, examination, complex decisions and exceptions. Specialist knowledge could be available to local teams before a referral, while specialists concentrate on difficult cases, interventions and consultations requiring their judgment.
+
+An emergency department could receive a patient-selected symptom summary and verified records before assessment; the urgency decision still needs safe escalation, physical triage when required, and enough staffed care capacity. The aim is faster appropriate assessment, not autonomous exclusion from emergency services.
+
+In ageing Japan, a home-care team might gain continuous cognitive support and spend more time on in-person complex care. In an Indian district, community health officers and district clinicians could use multilingual intake and specialist support. In a rural Kenyan county, offline-capable or assisted tools might help community health promoters connect people with real supplies and transport. All are conditional scenarios, not descriptions of systems currently operating this way.
+
+Measure physician minutes per appropriately resolved episode, escalation workload, time for complex patients, safety, travel burden and unmet need before altering staffing. If saved minutes are consumed by increased demand, review or downstream work, additional staff may still be necessary. The [global comparison](../policymakers/CORE.md) explains the corresponding policy hypotheses.
 
 ## 10. What to hope for by 2040
 
