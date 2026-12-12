@@ -111,6 +111,8 @@ The longer-term potential is larger if reliable medical intelligence can handle 
 
 There is also direct evidence of better health outcomes in a particular hospital service: in a randomized Taiwanese study, 3.6% of patients receiving an AI-supported ECG alert service died within 90 days, compared with 4.3% receiving usual care ([trial](https://pubmed.ncbi.nlm.nih.gov/38684860/)). Other hospital alerts have performed poorly when tested outside their development setting ([sepsis study](https://pubmed.ncbi.nlm.nih.gov/34152373/)). This is why a good service matters more than a promising alert alone. Existing telephone and online advice services also show that recommendations for self-care are not necessarily proof that a person has safely avoided a doctor visit. The policy edition discusses these real-world benchmarks and costs.
 
+In settings where the nearest doctor is far away, the most useful change might be a community health worker who can arrange a TB chest X-ray, eye screening or a pregnancy-dating scan near home. These services still need tests, treatment and people who can respond when needed. Measure hours of travel and household expenses as well as health-worker time. Studies in [Thailand](https://pubmed.ncbi.nlm.nih.gov/35272972/), [India](https://pubmed.ncbi.nlm.nih.gov/41857844/) and [Zambia and the US](https://pubmed.ncbi.nlm.nih.gov/39088200/) illustrate possible applications, not a guarantee of better health outcomes.
+
 ## 9. How we could get there
 
 We do not have to wait for 2040 to improve healthcare. Health systems can begin with problems they understand and test whether a change helps.
