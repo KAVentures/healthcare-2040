@@ -2,6 +2,8 @@
 
 Proposed companion to the [country roadmap](README.md). Not legal advice, a national mandate or endorsement of automated coverage decisions.
 
+See the [United States companion](COMPANION.md) for the policy argument, dated regulatory checks and a worked 1,000-physician budget. This page remains the detailed implementation proposal.
+
 ## Starting point
 
 Payer and provider boundaries create administrative transactions that can consume work and delay treatment. CMS-0057-F establishes specific interoperability and prior authorization obligations for impacted payers and defined services (E054/E076). [^hc-e054][^hc-e076] The April 2026 drug-related proposal (E224) must be distinguished from final rules; check current applicability, dates, amendments and state requirements before implementation. [^hc-e224]

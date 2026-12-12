@@ -18,6 +18,8 @@ Healthcare 2040 is an independent research and policy initiative exploring a con
 
 [Expected effects and 2030–2040 scenarios](blueprint/policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) · [Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
 
+For US health-system leaders, payers and policymakers: [United States companion](systems/united-states/COMPANION.md). It applies the global framework to US payment, prior authorization, regulation and receiving capacity without replacing the three global editions.
+
 ## Principles
 
 - Organize and fund appropriate completed care and meaningful patient outcomes, whatever the financing system.

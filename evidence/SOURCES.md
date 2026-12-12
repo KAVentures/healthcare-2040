@@ -4367,3 +4367,128 @@ Indexed official recommendation excerpts and NCBI guideline listing checked 2026
 Etagiuri A, Chaudhry D, van der Merwe J, Nickol M, van der Merwe JM. Evaluating the Impact of Artificial Intelligence Scribes on Clinical Workflow and Documentation Quality: A Randomized Controlled Trial. J Arthroplasty. 2026;41(12):3586–3592. https://doi.org/10.1016/j.arth.2026.03.069 ; https://pubmed.ncbi.nlm.nih.gov/41935758/
 
 Indexed final primary PubMed abstract and bibliographic record, plus publisher excerpts, checked 2026-12-11; published online 2 April 2026, issue December 2026. Single-surgeon adult reconstruction practice; 304 initially considered as reported, 279 allocated in reported groups (139 vs 140). Both physician and administrative processing time decreased (reported P<.0001); 19 vs 9 medical errors identified by surgeon, not necessarily distinct patients or harms. Letter quality partly assessed by ChatGPT; surgeon knew note origin per publisher limitation. No safety equivalence inferred. Direct publisher and PubMed opens challenged; flow, severity, multiplicity, disclosures and full-text appraisal pending.
+
+## E852
+Pfeil JN, Katz N, Rados DRV, et al. Teleconsultations’ impact on referral streamlining and waitlist reduction. Telemed J E Health. 2025;31:1003–1009. https://doi.org/10.1089/tmj.2025.0023
+
+Primary PubMed abstract Methods/Results inspected 2026-12-12. Retrospective Regulation/RegulaSUS comparison in Rio Grande do Sul, 2017–19; 245,643 referral requests in 23 specialties. Potential confounding and incomplete capture of clinical completion.
+
+## E853
+Ruamviboonsuk P, Tiwari R, Sayres R, et al. Real-time diabetic retinopathy screening by deep learning in a multisite national screening programme. Lancet Digit Health. 2022;4:e235–e244. https://doi.org/10.1016/S2589-7500(22)00017-6
+
+Primary abstract Methods/Findings inspected 2026-12-12. Prospective, nine Thai sites, specialist over-reading and adjudicated reference; developer participation; not a treatment outcomes study.
+
+## E854
+Natarajan S, Jain A, Krishnan R, Rogye A, Sivaprasad S. Diagnostic accuracy of community-based diabetic retinopathy screening with an offline artificial intelligence system on a smartphone. JAMA Ophthalmol. 2019;137:1182–1188. https://doi.org/10.1001/jamaophthalmol.2019.2923
+
+Primary article and indexed abstract checked 2026-12-12. Mumbai single-community study, small positive sample, non-gradable images excluded from the analyzed set. Use referable-disease estimates only; abstract has an anomalous CI for the distinct any-retinopathy specificity.
+
+## E855
+Implementation of artificial intelligence-enabled, obstetric point-of-care ultrasounds into routine antenatal care in Lusaka Province of Zambia. https://pubmed.ncbi.nlm.nih.gov/43001627/
+
+Primary PubMed abstract checked 2026-12-12. Four public facilities, 1,068 ultrasound recipients, 859 with both dating measures, menstrual vs ultrasound date discrepancy; not a clinical outcome comparison.
+
+## E856
+Tran LD, Rose L, et al. Medical advice lines offering on-demand access to providers reduced emergency department visits. Health Aff Sch. 2023;1:qxad079. https://doi.org/10.1093/haschl/qxad079
+
+Primary article abstract/design checked 2026-12-12. Staggered observational VA rollout; utilization not proof of appropriate resolution or isolated AI effect.
+
+## E857
+World Bank indicator SH.XPD.CHEX.PC.CD, derived from WHO Global Health Expenditure Database. https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD
+
+Indicator metadata checked 2026-12-12; context for normalizing synthetic costs, not a local expenditure input.
+
+## E858
+CMS. National Health Expenditure data fact sheet. https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+
+Official 2024 historical totals checked 2026-12-12; national spending is not addressable savings.
+
+## E859
+US Department of Veterans Affairs. VA AI Use Case Inventory. https://department.va.gov/ai/ai-use-case-inventory/
+
+Published inventory checked 2026-12-12; not evidence of clinical effectiveness or permission for a particular site.
+
+## E860
+CMS. Calendar Year 2027 Medicare Physician Fee Schedule Final Rule. https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-final-rule ; related service guidance: https://www.cms.gov/medicare/payment/fee-schedules/physician-fee-schedule/advanced-primary-care-management-services
+
+Official final-rule fact sheet and APCM service guidance indexed 2026-12-12. Check effective year, payer-specific coverage and claim details separately.
+
+## E861
+CMS. Medicare Shared Savings Program: About the Program. https://www.cms.gov/medicare/payment/fee-for-service-providers/shared-savings-program-ssp-acos/about
+
+Official program scope checked 2026-12-12; not a payout formula for the illustrative US companion budget.
+
+## E862
+CMS. FAQs Related to Coverage Criteria and Utilization Management Requirements in CMS-4201-F. February 6, 2024, pp. 2–3. https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-cms-4201-f-02-6-2024-pdf.pdf
+
+Primary CMS memo checked 2026-12-12. Clarifies MA algorithm use and individual circumstances, not applicable to all payers.
+
+## E863
+HHS OIG. Some Medicare Advantage Organization Denials of Prior Authorization Requests Raise Concerns About Beneficiary Access to Medically Necessary Care. OEI-09-18-00260, April 2022. https://oig.hhs.gov/oei/reports/OEI-09-18-00260.pdf
+
+Official audit result checked 2026-12-12. Selected organizations and historical sample; proportion among denied requests, not all requests or evidence of an AI-caused effect.
+
+## E864
+HHS ASTP/ONC. Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity (HTI-5). Final rule, October 28, 2026. https://www.govinfo.gov/content/pkg/FR-2026-10-28/html/2026-21943.htm
+
+Federal Register DATES and §170.315(b)(11) discussion checked 2026-12-12. Relevant DSI revisions scheduled for final-rule effective date 2026-12-28.
+
+## E865
+HHS. 45 CFR §92.210, Nondiscrimination in the use of patient care decision support tools. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/subpart-C/section-92.210 ; HHS. Notice of Vacatur Regarding Certain Provisions of the 2024 Nondiscrimination in Health Programs and Activities Final Rule. June 2, 2026. https://www.govinfo.gov/content/pkg/FR-2026-06-02/html/2026-11015.htm
+
+Current eCFR text and specific partial vacatur notice checked 2026-12-12; not an exhaustive litigation survey or advice for a covered entity.
+
+## E866
+HHS Office for Civil Rights. Guidance on HIPAA and Cloud Computing. https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html
+
+Official guidance checked 2026-12-12; distinguish a business associate acting on behalf of a covered entity from an independent consumer business.
+
+## E867
+FTC. Health Breach Notification Rule. https://www.ftc.gov/legal-library/browse/rules/health-breach-notification-rule
+
+Official rule entry checked 2026-12-12; applicability depends on the scope of the product and entity.
+
+## E868
+CMS. 2026 CMS Interoperability Standards and Prior Authorization for Drugs Proposed Rule (CMS-0062-P). https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule
+
+CMS rules index and proposed-rule fact sheet checked 2026-12-12. Distinct from the 2024 non-drug final rule; not relied on as a final requirement.
+
+## E869
+Medical Board of California. AB 3030: Using Generative Artificial Intelligence (GenAI) to Communicate Patient Clinical Information. https://www.mbc.ca.gov/Resources/Medical-Resources/GenAI-Notification.aspx
+
+Official regulator guidance and licensed/certified human review exception checked 2026-12-12.
+
+## E870
+California Department of Insurance. SB 1120:1, Use of Artificial Intelligence, Algorithms and Other Software Tools in Utilization Management. https://www.insurance.ca.gov/0250-insurers/0500-legal-info/0200-regulations/HealthGuidance/upload/SB-1120-1-Guidance-Use-of-Artificial-Intelligence-Algorithms-and-Other-Software-Tools-in-Utilization-Management.pdf
+
+Official implementation guidance, including qualified licensed reviewers, checked 2026-12-12. Applicability depends on plan and regulator.
+
+## E871
+Executive Order 14365, Ensuring a National Policy Framework for Artificial Intelligence. December 11, 2025. https://www.govinfo.gov/app/details/DCPD-202501186 ; White House. National AI Legislative Framework announcement, March 20, 2026. https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/
+
+Official order and legislative recommendations checked 2026-12-12. Neither alone resolves preemption of a specific state provision.
+
+## E872
+CMS. CY 2026 OPPS and ASC final rule: Hospital Price Transparency policy changes. https://www.cms.gov/newsroom/fact-sheets/cy-2026-opps-ambulatory-surgical-center-final-rule-hospital-price-transparency-policy-changes
+
+Official fact sheet and updated CMS FAQ located 2026-12-12; standard charges are not an individualized guarantee.
+
+## E873
+US GAO. Rural Hospital Closures: Affected Residents Had Reduced Access to Health Care Services. GAO-21-93, December 2020. https://www.gao.gov/products/gao-21-93
+
+Official historical access analysis checked 2026-12-12; not a current closure tally.
+
+## E874
+HRSA. National Health Center Program UDS awardee data. https://data.hrsa.gov/topics/healthcenters/uds/overview/national
+
+Official reporting data located 2026-12-12; not a live availability measure.
+
+## E875
+US Census Bureau. Health Insurance Coverage in the United States: 2025. September 15, 2026. https://www.census.gov/library/publications/2026/demo/p60-291.html
+
+Official CPS ASEC report highlights checked 2026-12-12. Estimates calendar-year uninsured status, not short coverage gaps.
+
+## E876
+CMS. Medicaid and CHIP Renewal Compliance. https://www.medicaid.gov/resources-for-states/eligibility-enrollment-and-renewal-tools-and-resources/medicaid-and-chip-renewal-compliance
+
+Official program guidance located 2026-12-12; state and enrollee-level renewal outcomes require separate records.

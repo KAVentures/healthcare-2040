@@ -2,6 +2,8 @@
 
 Proposed companion to the [country roadmap](README.md). Based on the existing ten-year plan and neighbourhood health framework (E222–E223). [^hc-e222][^hc-e223] Not an NHS-endorsed plan or policy forecast. Devolved UK systems require separate treatment.
 
+See the [England worked case](EXPECTED_EFFECTS_CASE.md) for the original first-contact sensitivities and sterling budget, separated from the global policy chapter.
+
 ## Opportunity
 
 The government's existing policy shifts toward community care, digital delivery and prevention provide a natural foundation for testing AI-enabled service redesign. The programme should help deliver appropriate care rather than add another digital front door that creates demand without receiving services.
