@@ -109,6 +109,8 @@ Some changes may be modest at first. One large study associated AI documentation
 
 The longer-term potential is larger if reliable medical intelligence can handle routine information and help people reach appropriate care. The [policy edition's expected-effects chapter](../policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) explores slow, uneven and high-capability futures. These are examples of what health services might plan for, not predictions of when particular care will be available. In some places, people may gain easier access while demand for human care grows. We should judge the change by better health and appropriate access, not by whether fewer people see a clinician.
 
+There is also direct evidence of better health outcomes in a particular hospital service: in a randomized Taiwanese study, 3.6% of patients receiving an AI-supported ECG alert service died within 90 days, compared with 4.3% receiving usual care ([trial](https://pubmed.ncbi.nlm.nih.gov/38684860/)). Other hospital alerts have performed poorly when tested outside their development setting ([sepsis study](https://pubmed.ncbi.nlm.nih.gov/34152373/)). This is why a good service matters more than a promising alert alone. Existing telephone and online advice services also show that recommendations for self-care are not necessarily proof that a person has safely avoided a doctor visit. The policy edition discusses these real-world benchmarks and costs.
+
 ## 9. How we could get there
 
 We do not have to wait for 2040 to improve healthcare. Health systems can begin with problems they understand and test whether a change helps.
