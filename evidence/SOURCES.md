@@ -461,7 +461,7 @@ METR. AI R&D-relevant model capabilities are improving rapidly and are getting h
 Research organization report; task-set and extrapolation limitations. No clinical timeline inferred.
 
 ## E099
-FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance August 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
+FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance originally issued December 4, 2024; revised August 18, 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
 
 Official US device guidance, scope-specific. Not blanket approval of updates.
 
@@ -1307,7 +1307,9 @@ MedAgentBench v2: Improving Medical LLM Agent Design (2026). https://pubmed.ncbi
 Indexed proceedings abstract; prompts, tools and memory change together. No clinical deployment inferred.
 
 ## E258
-PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments (2026). https://arxiv.org/abs/2605.02240
+Liu R, Mohiuddin IQ, Schoeffler AJ, et al. PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments (2026). https://arxiv.org/abs/2605.02240
+
+Primary preprint v1, section 5.3, Figure 4 (p. 10), checked 2026-12-12: output gap accounts for 10/16 (figure label 62%) and 16/22 (73%) of classified action-execution failures for GPT-5.5 and Claude Opus 4.6 respectively. https://arxiv.org/html/2605.02240v1#S5.SS3. Benchmark failure subtypes, not patient incident rates; independent appraisal pending. C096's earlier institutional-summary wording is historical extraction provenance.
 
 Indexed preprint abstract, 100 multistep tasks adapted from consultations. Check publication status, exact version and scoring before extracting model ranks.
 
@@ -1463,7 +1465,7 @@ Development of a Framework for Evaluating Large Language Model Safety and Reliab
 Indexed abstract: 54 challenging emergency cases, error taxonomy and repeatability. Selected cases, not population harm incidence.
 
 ## E288
-FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (August 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
+FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance originally issued December 4, 2024; revised August 18, 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
 
 Opened official HTML summary; applies within specified US device submission pathways. Does not confer automatic permission for arbitrary upgrades. Locator already appears in the register; same underlying source.
 
