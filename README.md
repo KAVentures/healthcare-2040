@@ -18,6 +18,14 @@ Healthcare 2040 is an independent research and policy initiative exploring a con
 
 [Expected effects and 2030–2040 scenarios](blueprint/policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) · [Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
 
+### Country and financing-system companions
+
+- [United States: policy and executive companion](blueprint/policymakers/US_COMPANION.md) — payment, administrative AI, coverage, regulation, receiving capacity and a dollar-denominated portfolio.
+- [England: worked expected-effects example](systems/england/EXPECTED_EFFECTS_EXAMPLE.md) — existing first-contact services and historical price anchors.
+- [Constrained Indian district: worked example](systems/india/CONSTRAINED_DISTRICT_EXAMPLE.md) — community workforce, connectivity, transport and medicines.
+
+The country companions apply the same global evidence and six decisions; they are not separate versions of the clinical evidence.
+
 ## Principles
 
 - Organize and fund appropriate completed care and meaningful patient outcomes, whatever the financing system.
