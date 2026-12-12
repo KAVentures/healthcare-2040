@@ -25,6 +25,16 @@ Other research has produced less encouraging results. A trial of AI that priorit
 
 We should learn from successes and disappointing results alike. Better technology does not guarantee better healthcare, but careful evaluation can help identify where it really makes a difference.
 
+### People already ask AI about their health
+
+You may already have used a chatbot to understand a symptom or prepare for an appointment. A 2026 US survey found that about three in ten adults reported using AI for health information at least monthly ([KFF, US Health Information and Trust tracking poll, May 7–31, 2026](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-social-media-and-ai-for-health-information-and-advice/)). That number describes the United States, not every country.
+
+In a study involving 1,298 UK participants answering medical scenarios, the tested chatbots did not help people make better choices about what care to seek than the resources people could choose themselves ([Bean et al., Nature Medicine 2026;32:609–615](https://doi.org/10.1038/s41591-025-04074-y); [publisher correction](https://doi.org/10.1038/s41591-026-04404-8)). A knowledgeable-sounding answer is therefore not enough to establish that a service is safe.
+
+Healthcare services should make it easy to discuss what an AI told you without embarrassment. You can choose which information to share; an AI's suggested diagnosis is not a confirmed finding. A clinician can assess the problem and help decide what comes next.
+
+We propose an optional, independently evaluated public AI service that could help people understand information and reach appropriate care. It would need clear emergency guidance, accurate information about services actually available, privacy protections and human alternatives. No one should be forced to use it before seeing a person.
+
 ## 3. Why better information can change healthcare
 
 Many health problems require several steps. A person notices something unusual, seeks advice, receives an assessment, and sometimes needs a test or treatment. The steps may happen in different places and involve different teams.
@@ -65,6 +75,10 @@ But advice is only one part of healthcare. Some communities need more clinics, s
 
 People who cannot use an app, do not speak the main local language or need extra support should be included in the design. Access should improve for those who need help most, not only for those who find digital services easiest to use.
 
+### Who helps you depends on where you live
+
+In a public health system, a government or regional service may fund and organize care. Elsewhere, insurance companies, clinics and hospitals make many of those decisions. Where people pay themselves, clear prices, trustworthy information and protection from misleading treatment claims matter especially. In rural places, community health workers and charities may help people reach a clinic. Every system needs someone responsible for what happens after an AI recommendation; a patient should not have to solve the entire problem alone.
+
 ## 7. What should patients be able to expect?
 
 In the healthcare system we want to build, patients should be able to understand how a service works and what choices are available. They should know who to contact if something is wrong and receive help when an important next step has been missed.
@@ -98,6 +112,14 @@ Consider a clinic where patients often miss follow-up appointments. The clinic c
 The clinic should measure whether people receive appropriate care, whether they are satisfied, whether any harm occurs and whether the service is affordable. If a change works, it may be worth offering more widely. If it does not, the clinic should learn why and try something better.
 
 Governments can help by supporting independent evaluation, investing in complete services, making systems easier to replace, studying which tasks can safely be delegated, supporting the workforce and reporting results to the public. Those are the six decisions described in the [policy edition](../policymakers/CORE.md).
+
+### Imagine 2040 in three places
+
+If medical AI becomes reliably capable and inexpensive, advice might be available much sooner. A general practitioner could spend less time on routine questions and more on difficult decisions, examinations and long-term relationships. A specialist's knowledge might help your local team without requiring every person to travel. These changes could make more care possible with the same workforce, but they might also reveal unmet needs that require more healthcare workers.
+
+In Japan, an older person could receive support at home from a local care team with access to reliable medical intelligence. In an Indian district, a community clinic could use a multilingual service to connect people with a doctor or specialist when needed. In a remote Kenyan community, a health worker could use an affordable tool to help arrange appropriate care, but only if medicine, transport and a receiving clinic are available.
+
+These are possibilities to work toward, not promises. Success would mean fewer unnecessary journeys and delays, better care for people who need it, safe access for people who prefer human support, and no increase in harmful missed care. People living in these settings should help decide what success means.
 
 ## 10. How will we know whether the future is better?
 

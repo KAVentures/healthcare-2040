@@ -1,4 +1,4 @@
-# From AI performance to completed care: commissioning the clinical pathway
+# From AI performance to completed care: designing and commissioning the clinical pathway
 
 **Candidate viewpoint — Koyar Afrasyab, M.D., with AI assistance.** Working draft for author and independent review, 11 December 2026. Not submitted. No new empirical study, systematic review or quantitative model is presented.
 
@@ -66,6 +66,12 @@ Delay has an opportunity cost when an effective service is withheld. Premature a
 
 Evaluate outcomes in a way that permits a decision rather than merely reports activity. Estimate incremental patient benefit, safety, burden, equity, cost and uncertainty. When outcomes cannot be measured directly within the evaluation horizon, justify the intermediate endpoint and state the uncertainty in its link to later benefit. Use established health-economic methods rather than inventing a universal conversion between detection and health.
 
+### Beyond the single purchaser and the institutional tool
+
+The framework applies to a public purchasing authority, an insurer and contracted network, a private facility, a district or NGO programme, and the developer of a direct-to-patient service. Each controls different resources and has different duties; a person paying out of pocket can choose among services but cannot be made responsible for the safety of the system. The commissioning record can become a service specification, grant condition, coverage agreement or public-interest consumer safety assessment.
+
+The initial exposure may be a consumer conversation outside any contract. A US survey provides evidence of self-reported regular use, while a randomized scenario study of 1,298 people found that the tested AI-assisted users did not make better condition or disposition decisions than controls. [11,12] The latter concerns scenarios and tested models rather than live outcomes. The proposed pathway should include user comprehension, urgency recognition, affordability, nonusers, and consent-based handoffs when an AI recommendation leads someone to seek formal care. Public or community services should evaluate alternatives to unregulated or unevaluated advice, not mandate AI as the sole entry.
+
 ## A practical commissioning record
 
 A purchasing authority could require a short record before a service is expanded:
@@ -93,6 +99,10 @@ A second question is whether decisions change when procurement panels receive fu
 A third question is whether actual service capacity predicts the realized effect of an intervention. Prospectively measure capacity, demand, workflow fidelity and outcomes across sites. Predefine plausible mechanisms and effect modifiers. An observational association alone would not demonstrate that adding capacity causes benefit. Where a capacity intervention can be compared ethically, evaluate it directly.
 
 All three investigations need safeguards against selection bias, incomplete records, correlated errors, inappropriate interventions and reliance on self-reported completion. Prespecify how patients who decline, receive care elsewhere or have unresolved needs will be handled. Make adverse and null results visible. Assess the cost and administrative burden of the framework itself.
+
+### Identify the causal mechanism
+
+The empirical illustrations do not establish that downstream capacity explains the difference between model performance and patient outcomes. A direct test would compare an AI-enabled pathway and a conventional alternative, each with usual receiving arrangements versus an additional feasible capacity package. Random allocation at the service or catchment level is preferable where feasible. Prespecify the interaction between AI and capacity on the same appropriately completed-care endpoint, account for spillover and displaced care, and include patient outcomes, costs and missingness. Replicate in a high-resource and resource-constrained context using locally appropriate standard care and a harmonized outcome construct. Baseline capacity and geography alone are not randomized; a cross-context difference does not identify a causal capacity effect. A null interaction or evidence that other barriers explain the effect must narrow the proposed thesis. The [comparative study plan](../../systems/COMPARATIVE_PILOT_MATRIX.md) outlines a prospective design.
 
 ## Risks and counterarguments
 
@@ -124,3 +134,5 @@ AI assisted drafting, synthesis and source discovery. The named author has not y
 8. Wolf RM, et al. Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial. Nat Commun. 2024;15:421. https://doi.org/10.1038/s41467-023-44676-z
 9. Woznitza N, et al. AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial. Nat Med. 2026;32:1737–1744. https://doi.org/10.1038/s41591-026-04253-5
 10. Svendsen JH, et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial. Lancet. 2021. https://pubmed.ncbi.nlm.nih.gov/34469766/
+11. Sparks G, Montalvo J III, Montero A, Kirzinger A. KFF Tracking Poll on Health Information and Trust: Use of Social Media and AI For Health Information and Advice. June 17, 2026. https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-social-media-and-ai-for-health-information-and-advice/
+12. Bean AM, Payne RE, Parsons G, et al. Reliability of LLMs as medical assistants for the general public: a randomized preregistered study. Nat Med. 2026;32:609–615. https://doi.org/10.1038/s41591-025-04074-y ; correction https://doi.org/10.1038/s41591-026-04404-8

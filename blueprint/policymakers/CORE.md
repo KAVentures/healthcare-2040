@@ -9,11 +9,22 @@
 
 The next generation of healthcare policy should be organized around a possibility: increasingly capable artificial intelligence could make useful medical knowledge much easier to access. The challenge is to turn that capability into appropriate care. An accurate answer, a completed note or an alert has little value if the person still cannot obtain the necessary examination, treatment or follow-up.
 
-Healthcare 2040 proposes a new operating model: intelligence available throughout the care system, interoperable infrastructure, accountable decisions, and the capacity to execute them. Adoption should advance when it improves actual services compared with feasible alternatives. The state should retain the ability to replace technologies and change course as evidence evolves.
+Healthcare 2040 proposes a new operating model: intelligence available throughout the care system, interoperable infrastructure, accountable decisions, and the capacity to execute them. Adoption should advance when it improves actual services compared with feasible alternatives. Public agencies, insurers, provider networks and other operators should retain the ability to replace technologies and change course as evidence evolves. In markets where patients pay directly, consumer protection, affordability, access and provider responsibilities matter even without a single purchasing authority.
 
 The [six policy decisions](POLICY_AGENDA.md) are: make independent evaluation a shared service; invest in complete pathways; procure for replacement and verified completion; make progressive delegation a clinical research question; invest in workforce and receiving capacity together; and make patients and taxpayers the ultimate accountability audience. They support a common goal: converting useful intelligence into measurable care.
 
 The intended end state is a healthcare system that combines abundant useful intelligence with the people, facilities, medicines and relationships that patients need. Its success is measured by health, access, quality, equity, resilience, workforce experience and total cost.
+
+### The 2040 proposition: make expertise abundant, not every service free
+
+Consider a conditional high-capability future: by 2040, interactive medical reasoning is reliable across specified tasks and populations, available in local languages and inexpensive relative to scarce professional time. Assume it can integrate verified information and act within a tested scope. These are scenario conditions, not claims about present models or a dated forecast. In that future the first contact need not be a scarce doctor appointment.
+
+- **Triage:** an evaluated service gathers history, estimates urgency, checks for uncertainty, helps patients reach the right level of care and confirms urgent handoffs. People can bypass it. The scarce resource becomes timely examination, diagnostic testing and emergency response rather than asking a professional to hear every initial question.
+- **General practice:** routine low-risk information and follow-up can shift to validated AI-supported teams. The GP becomes a longitudinal clinical integrator for ambiguity, multimorbidity, treatment decisions, relationships and complex risk, rather than a mandatory gateway for every question. Independent judgment and physical examination remain available.
+- **Specialist care:** reusable expertise supports local teams before referral; verified referral pathways can route cases needing procedures, rare-disease judgment or examination directly to appropriate services where lawful. Measure unnecessary and missed referrals, not referral reduction alone.
+- **Workforce:** physician staffing should be calculated from observed task hours, demand, residual review and escalation, training, minimum emergency coverage and distribution by specialty and geography. If fewer physician minutes are needed for a comparable episode, the same staff could deliver more care, or fewer physician hours might be required for a fixed workload. Pent-up demand, ageing and extra follow-up could reverse that result. The hypothesis is a shift in the composition of physician work, not a universal headcount reduction.
+
+In a slow-capability future, retain clinician-led intake and decision-making while improving ordinary access and documentation. In an uneven future, allow validated delegation in specific tasks while maintaining conventional capacity elsewhere. The objective is to change clinical institutions when evidence supports a different allocation of expertise, not simply procure today's tools more carefully.
 
 ## 1. Why a new operating model is needed
 
@@ -42,6 +53,16 @@ Three categories of evidence illustrate why.
 **Patient outcomes and comparative uncertainty.** A pragmatic cluster-randomized study in Kenyan primary care reported an adjusted odds ratio for treatment failure of 0.77 (95% CI 0.55–1.08) for generative-AI clinical decision support. The result did not demonstrate superiority; raw and adjusted comparisons differ. [^hc-e006] LungIMPACT found median time to CT of 53 days in both arms of a trial of AI chest X-ray prioritization (ratio of geometric means 0.97, 95% CI 0.93–1.02). [^hc-e234] A null or uncertain result is information for investment, not evidence that the whole technology class is ineffective.
 
 The policy response is to make rapid evaluation a standing capability. Match the study design to the question: bench tests for technical failure modes, prospective observation for usability and workflow, and comparative clinical evaluation for health effects. Keep interventions versioned, and publish unfavorable results alongside successes. Require greater assurance as permitted actions and consequences expand.
+
+### The first contact may already be outside the health system
+
+In the May 2026 [KFF, US Health Information and Trust tracking poll, May 7–31, 2026](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-social-media-and-ai-for-health-information-and-advice/), 29% of 2,480 surveyed US adults reported at least monthly use of AI for health information, compared with 17% in June 2024. The estimates are self-reported and US-specific. A randomized scenario study of 1,298 UK participants compared three LLMs with sources of the user's choice; access to the tested LLMs did not improve condition identification or disposition accuracy. This is a result about the tested interactions, not actual clinical outcomes or all future models. [Bean et al., Nature Medicine 2026;32:609–615](https://doi.org/10.1038/s41591-025-04074-y); [publisher correction](https://doi.org/10.1038/s41591-026-04404-8). These sources justify evaluating consumer use now, not assuming it is safe or extrapolating global uptake.
+
+Public authorities and insurers should evaluate an optional, accessible AI front door as a public-interest alternative to unaccountable advice. The service should offer plain-language information, structured intake, supported navigation, emergency escalation and—with permission—handoff to a receiving provider. It must not be a mandatory gate or a mechanism to deny necessary care. The comparator should include telephone access, existing websites, ordinary search and community-led navigation, as appropriate.
+
+A minimum consumer standard should cover actual-user testing (including urgency recognition, false reassurance, overtriage, comprehension and accessibility), reliable local service availability, privacy and data minimization, conflict disclosure and separation from sponsored treatment, version identification, complaint routes and independent incident evaluation. A generic disclaimer cannot substitute for evaluation. Different intended uses require different assurance, and regulated diagnosis or treatment must meet applicable local requirements.
+
+Patients who have consulted AI should be welcomed into ordinary care. With consent, a clinician may review a short patient-selected summary identifying the patient's reported symptoms separately from AI-generated hypotheses. Do not require the entire private conversation or treat its output as a verified diagnosis. The receiving team must perform the assessment warranted by the patient. The pathway owner should test whether this arrangement helps people communicate, reduces harmful delay or creates additional unnecessary work.
 
 ## 3. Design around the patient pathway
 
@@ -123,6 +144,12 @@ Allocate responsibility by capability, consequences and lawful scope. Some tasks
 
 Clinical areas have distinct endpoints, populations and risks. For example, screening, acute care and chronic disease management need different response arrangements. National programmes should establish common infrastructure and evaluation principles while allowing specialty experts and patient representatives to define appropriate outcomes and limits. Children, people with complex needs and those receiving palliative care require particular attention to choice, burden and continuity.
 
+### Plan physician capacity from work, not today's professional ratios
+
+For planning, estimate annual clinical hours by task and multiply each by the projected eligible volume and residual physician time per episode, adding supervision, exception handling, nonclinical duties and resilient coverage. Divide the resulting hours by realistic annual productive hours per full-time physician, while respecting specialty, locality, shifts and minimum staffing. A model trained to answer questions cannot be counted as an available clinician for examinations or emergencies.
+
+A region should publish baseline values and a range for demand, case complexity and review burden, and update it from real service data. Report physician time per appropriately resolved episode, time available for complex patients, vacancies and unmet need. Do not remove posts on the strength of a projected cognitive saving. This is a testable planning method, not a numerical forecast.
+
 ## 7. Infrastructure, procurement and national governance
 
 A health system should own the ability to evaluate and replace its technologies. Shared infrastructure can support authorized access to trustworthy information, versioned clinical reasoning services, verification, workflow execution and outcome measurement. Separate these capabilities where useful, so that a change in one component does not require replacing the entire care service.
@@ -131,7 +158,7 @@ Procurement should specify the data and interoperability requirements, authorize
 
 Governance belongs at multiple levels. National institutions can set data and evaluation standards, coordinate reusable evidence and establish baseline safeguards. Local teams must verify suitability for their own population, operational capacity and workforce. Regulators and professional bodies define the permitted scope of clinical practice. Patients and their representatives should influence accessible design, privacy, consent and remedies.
 
-The US FDA's final guidance for predetermined change control plans, first issued December 4, 2024 and revised August 18, 2025, illustrates one jurisdiction-specific mechanism for planning and validating modifications to AI-enabled device software. [^hc-e288] It should inform thinking about version changes, not be treated as permission to deploy outside its applicable regulatory scope. For health-system implementation, a version record should also identify changes to workflow, clinical population, receiving capacity and monitoring.
+Use [WHO regulatory considerations for AI in health (2023)](https://www.who.int/publications-detail-redirect/9789240078871), [WHO guidance on large multimodal models](https://www.who.int/publications/i/item/9789240084759) and [IMDRF Good Machine Learning Practice, N88 FINAL:2025](https://www.imdrf.org/documents/good-machine-learning-practice-medical-device-development-guiding-principles) as cross-jurisdiction reference points for risk, human accountability and device lifecycle practice. These are guidance and principles rather than universally binding law. National or regional requirements, including US FDA change-control guidance and applicable EU rules, belong in jurisdiction-specific assessments. Where regulatory staffing is limited, ministries can pool independent evaluation regionally, require basic version and incident reporting from suppliers, and fund local-language user tests and adverse-event escalation. Limit high-risk deployment to the scope that can be supervised, corrected and withdrawn in practice.
 
 Create an evaluation function that can examine comparative evidence and commission additional work where necessary. Separate procurement incentives from appraisal, disclose conflicts and avoid dependence on a supplier for all evidence about its own product.
 
@@ -144,6 +171,30 @@ Begin with locally measured unmet need and available alternatives. In resource-c
 Sweden offers one starting point for the framework: region–municipality cooperation, primary-care access and interoperable services are suitable areas for local appraisal. The [Sweden implementation programme](../../systems/sweden/IMPLEMENTATION_2040.md) contains proposals requiring review by Swedish legal, clinical and financial experts. It should be judged against regional baselines and patient outcomes, not a national technology-adoption target.
 
 Report access and outcomes for meaningful subgroups, with appropriate privacy and uncertainty. Investigate who is missing from outcome data. Avoid rewarding a service for an apparent gain caused by excluding harder-to-reach patients.
+
+### Who can act when there is no single commissioner?
+
+These institutional types overlap; a single country may contain all of them. The framework is a responsibility map, not an assumption of public purchasing.
+
+| Setting | Decision-maker and lever | Receiving-service responsibility |
+|---|---|---|
+| Tax-funded regional or national service | Ministry, region or public purchaser; budget, service contract and access standards | Provider network and named clinical team |
+| Social insurance or fragmented private insurance | Statutory or commercial insurer and provider network; coverage, reimbursement and contracted quality measures | Contracted providers; payer must address coverage and network adequacy |
+| Private, out-of-pocket market | Provider owner, platform, ministry or consumer-protection authority; posted prices, quality, safety and disclosure | Treating provider and platform for its own claims; patient chooses and pays, not sole guarantor of safety |
+| Public/NGO or district service with scarce formal care | Ministry, county/district, NGO, community health programme; grants, supplies, workforce and referral arrangements | Facility and community teams with actual transport, medicines and referral capacity |
+| Direct consumer AI without provider purchase | Developer/platform and relevant authorities; intended-use limits, safety evidence and accessible referral information | Platform for product behavior; named providers for accepted clinical handoffs |
+
+The practical contract may be a public budget, an insurer agreement, a facility protocol, a grant or a provider's published service commitments. Where none exists, consumer protection, public information and referral coordination are still needed. The obligation to provide safe access cannot simply be delegated to a person paying out of pocket.
+
+### Three contrasting 2040 futures
+
+**Japan:** ageing and a shrinking working-age population make home and community care especially important. A conditional future links remote reasoning, home visits, pharmacies and multidisciplinary care so that more routine decisions happen close to home and professionals visit for complex or physical needs. Relevant actors include municipalities, insurers, home-care providers and the ministry. The official integrated-care programme provides context ([Japan Ministry of Health, Labour and Welfare: community-based integrated care](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/index.html)); this proposed AI extension is not government policy. Test whether more appropriate episodes are resolved at home, physician travel/administration time falls and avoidable acute transfers do not increase, with caregiver burden and function also measured.
+
+**India:** in a district with primary care spokes and district hospital hubs, a multilingual AI-supported intake and decision service could connect people and community health officers to a clinician when needed; specialists could spend more time on complex cases and procedures. Maharashtra's telemedicine programme illustrates an existing hub-and-spoke structure ([Maharashtra National Health Mission: telemedicine](https://nhm.maharashtra.gov.in/en/scheme/telemedicine/)), not evidence of AI effectiveness. State/district authorities, public and private providers, insurers and patients purchasing care have different levers. Test travel and waiting burden, appropriate referrals completed, out-of-pocket spending and urgent cases missed, stratified by language and income.
+
+**A constrained rural county in Kenya:** an optional low-bandwidth or assisted AI service could support community health promoters and local facilities, while routing urgent or uncertain problems to staffed services. Kenya's community health promoter programme provides an institutional starting point ([Kenya Ministry of Health: community health promoter capacity building](https://health.go.ke/nationwide-capacity-building-community-health-promoters)). County and ministry teams, facility managers and NGOs would need to fund transport, supply and connectivity, not simply an app. Test appropriate first-contact resolution and timely referral completion against ordinary community-led care; measure days without essential medicines or transport, connectivity failures and household costs. No village is assumed to have a functioning referral network.
+
+Each case is a conditional, falsifiable design hypothesis, not a verified national forecast. The [comparative study plan](../../systems/COMPARATIVE_PILOT_MATRIX.md) sets out how to compare high-resource and constrained settings. Local practitioners and patient representatives must define thresholds and revise the scenarios before they become country recommendations.
 
 ## 9. A programme from the first budget to 2040
 
@@ -174,6 +225,10 @@ These roles are proposed functions rather than a universal institutional structu
 The budget should cover ordinary service capacity, implementation, independent evaluation and continuity, rather than only licenses. Where responsibilities cross institutional boundaries, agree on who pays, who benefits and how unresolved obligations are transferred.
 
 Publish a concise annual report: who gained access, whether care was appropriate and completed, what happened to health outcomes and waiting, what harms occurred, and how resources were used. Include unsuccessful projects and revisions to policy. The [six-decision agenda](POLICY_AGENDA.md) and [implementation roadmap](../../implementation/ROADMAP.md) provide additional operational detail.
+
+### Test the capacity hypothesis rather than assume it
+
+ACCESS illustrates that screening and subsequent follow-up differ, and LungIMPACT reports no improvement in the diagnostic timing endpoint. Neither establishes that receiving capacity caused a shortfall. In the proposed comparative study, select a common clinically meaningful pathway, measure baseline receiving capacity independently of outcomes, and compare AI-supported access with a conventional alternative with and without a feasible additional capacity package. Use randomized or otherwise credible allocation, maintain ordinary clinical care, and examine the interaction between AI and capacity. Report alternatives such as model errors, inappropriate recommendations, affordability, patient preferences and missing outcomes. The proposal should be rejected or revised if capacity does not modify realized benefit under the conditions tested. [Study design](../../systems/COMPARATIVE_PILOT_MATRIX.md).
 
 ## 10. The learning healthcare system
 
@@ -220,7 +275,5 @@ Source records are shared with the other editions. Independent appraisal remains
 [^hc-e258]: Liu R, Mohiuddin IQ, Schoeffler AJ, et al. PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments. arXiv:2605.02240v1 (4 May 2026), preprint, section 5.3 and Figure 4 (p. 10). https://arxiv.org/abs/2605.02240v1 [Source record E258](../../evidence/SOURCES.md#e258).
 
 [^hc-e177]: Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev. 2024;3:CD007491. https://doi.org/10.1002/14651858.CD007491.pub3 [Source record E177](../../evidence/SOURCES.md#e177).
-
-[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance originally issued December 4, 2024; revised August 18, 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Source record E288](../../evidence/SOURCES.md#e288).
 
 [^hc-e128]: Lane C et al. Learning health system for implementation, scale-up, and sustainment: a systematic review to consolidate guidance for improvement. Implement Sci. 2026;21:13. https://doi.org/10.1186/s13012-025-01482-z [Source record E128](../../evidence/SOURCES.md#e128).
