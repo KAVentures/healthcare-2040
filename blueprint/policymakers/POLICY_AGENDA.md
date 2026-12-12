@@ -44,7 +44,7 @@ An action generated in text is not necessarily executed. Require independently v
 
 **First-year output:** a standard candidate specification and comparative procurement dossier. Establish a practical exit and recovery exercise, using synthetic or otherwise appropriately governed environments. No contract condition itself establishes clinical effectiveness.
 
-**Evidence:** C095, C096, C099, C112, C114. Recommendation R009. [^hc-e258][^hc-e259][^hc-e260][^hc-e266][^hc-e288][^hc-e291]
+**Evidence:** C095, C096, C099, C112, C114. Recommendation R009. [^hc-e258][^hc-e260][^hc-e266][^hc-e288][^hc-e291]
 
 ## 4. Make progressive delegation a clinical research question
 
@@ -128,9 +128,7 @@ Source identities are reproduced from the canonical evidence register. Existing 
 
 [^hc-e248]: Nori et al. Sequential diagnosis with language models. Science (22 October 2026). https://doi.org/10.1126/science.aeh7930 [Source record E248](../../evidence/SOURCES.md#e248).
 
-[^hc-e258]: PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments (2026). https://arxiv.org/abs/2605.02240 [Source record E258](../../evidence/SOURCES.md#e258).
-
-[^hc-e259]: Stanford HAI. Measuring What Medical AI Can Actually Do (2026). https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do [Source record E259](../../evidence/SOURCES.md#e259).
+[^hc-e258]: Liu R, Mohiuddin IQ, Schoeffler AJ, et al. PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments. arXiv:2605.02240v1 (4 May 2026), preprint, section 5.3 and Figure 4 (p. 10). https://arxiv.org/abs/2605.02240v1 [Source record E258](../../evidence/SOURCES.md#e258).
 
 [^hc-e260]: HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks (2026). https://arxiv.org/abs/2604.09937 [Source record E260](../../evidence/SOURCES.md#e260).
 
@@ -146,6 +144,6 @@ Source identities are reproduced from the canonical evidence register. Existing 
 
 [^hc-e286]: Vaccaro, Almaatouq and Malone. When combinations of humans and AI are useful: A systematic review and meta-analysis. Nature Human Behaviour (2024). https://doi.org/10.1038/s41562-024-02024-1 [Source record E286](../../evidence/SOURCES.md#e286).
 
-[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (August 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Source record E288](../../evidence/SOURCES.md#e288).
+[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance originally issued December 4, 2024; revised August 18, 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Source record E288](../../evidence/SOURCES.md#e288).
 
 [^hc-e291]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Source record E291](../../evidence/SOURCES.md#e291).

@@ -43,7 +43,7 @@ As systems become more capable, some tasks may be performed with less direct hum
 
 Human review should be purposeful. A clinician repeatedly approving outputs without adequate time, reliable evidence or meaningful ability to challenge them may provide weak protection. Conversely, automated checks may share errors with the system they assess. Evaluate the entire arrangement rather than assuming either humans or machines are infallible.
 
-Consider the execution gap. Stanford's account of PhysicianBench reports that 62% and 73% of action-execution failures for two tested models involved writing the correct action in a note without placing the order. [^hc-e259] These were benchmark failures, not clinical incident rates. In a real service, require a reliable way to distinguish intention, execution and completion.
+Consider the execution gap. In PhysicianBench, Figure 4 reports that 62% (10/16) of GPT-5.5 and 73% (16/22) of Claude Opus 4.6 classified action-execution failures involved writing the correct action in a note without placing the order. [^hc-e258] These were benchmark failures, not clinical incident rates. In a real service, require a reliable way to distinguish intention, execution and completion.
 
 Escalation needs a named recipient, a realistic response interval and a plan for unavailable capacity. The pathway must continue when technology fails or a patient prefers human contact. Greater delegation should follow evidence and authorization, never a forecast about a model release.
 
@@ -123,7 +123,7 @@ Source records are shared with the other editions. Independent appraisal remains
 
 [^hc-e037]: Afshar M, Baumann MR, Resnik F, et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Source record E037](../../evidence/SOURCES.md#e037).
 
-[^hc-e259]: Stanford HAI. Measuring What Medical AI Can Actually Do (2026). https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do [Source record E259](../../evidence/SOURCES.md#e259).
+[^hc-e258]: Liu R, Mohiuddin IQ, Schoeffler AJ, et al. PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments. arXiv:2605.02240v1 (4 May 2026), preprint, section 5.3 and Figure 4 (p. 10). https://arxiv.org/abs/2605.02240v1 [Source record E258](../../evidence/SOURCES.md#e258).
 
 [^hc-e236]: Svendsen et al. Implantable loop recorder detection of atrial fibrillation to prevent stroke (The LOOP Study): a randomised controlled trial (2021). https://pubmed.ncbi.nlm.nih.gov/34469766/ [Source record E236](../../evidence/SOURCES.md#e236).
 

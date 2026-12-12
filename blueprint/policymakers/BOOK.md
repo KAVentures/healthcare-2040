@@ -81,7 +81,7 @@ We should take seriously both the strength of emerging models and their errors. 
 
 The October 2026 Science publication on sequential diagnosis reports 83.2% and 80.3% diagnostic accuracy for an AI orchestrator on complex case conference and emergency-department benchmarks, compared with 36.1% and 46.8% for participating generalist physicians (C090). These are controlled tasks, not prospective patient outcomes. They nevertheless motivate evaluating AI as an information-seeking reasoning system, not just a question-answering assistant. MIRA and AMIE research extends simulation into EHR and longitudinal encounters (C091–C093). [^hc-e248][^hc-e250][^hc-e252][^hc-e253]
 
-The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation. [^hc-e258][^hc-e259][^hc-e260]
+The technical capability to complete an action remains distinct. HealthAdminBench reports much lower end-to-end success in simulated administrative work than such diagnostic scores (C095); these are different tasks and models, not comparable performance rankings. PhysicianBench reporting identifies actions documented but not actually performed (C096). The national investment priority should include verifiable action interfaces, independent verification, accountable receiving services and realistic comparative evaluation. [^hc-e258][^hc-e260]
 
 An advanced model may eventually justify much less routine review for a defined task. Evaluate the errors corrected and newly introduced by review, the severity and downstream consequences. Reassess as models improve. The [clinical-agent architecture](../../implementation/clinical-agents/README.md) sets out a reusable infrastructure, not an autonomous-care authorization.
 
@@ -1034,7 +1034,7 @@ The [random audit research package](../../research/simulations/audit-uncertain-o
 
 The promise of increasingly capable AI is not limited to a single software release. Health systems should be able to improve the service as better methods become available. To do so responsibly, commission a versioned evidence infrastructure that records the actual model, information sources, permissions, workflow, human review and receiving services exposed to each population.
 
-International medical-device development principles address monitoring deployed models and managing retraining risks.[^hc-e289] FDA's August 2025 guidance discusses planned modifications, validation methodology and impact assessment in predetermined change-control plans for specified US device submission pathways.[^hc-e288] These sources inform the proposed lifecycle design, not a regulatory determination for every healthcare AI tool or authorization under Swedish or EU law.
+International medical-device development principles address monitoring deployed models and managing retraining risks.[^hc-e289] FDA's final guidance, first issued December 4, 2024 and revised August 18, 2025, discusses planned modifications, validation methodology and impact assessment in predetermined change-control plans for specified US device submission pathways.[^hc-e288] These sources inform the proposed lifecycle design, not a regulatory determination for every healthcare AI tool or authorization under Swedish or EU law.
 
 An earlier favorable outcome can be diluted or strengthened by later exposure when data are pooled. The combined rate describes the mixture, not the current version. The project's [versioned monitoring research](../../research/simulations/versioned-monitoring-assurance/README.md) shows this using fictional complete outcome counts. It also examines simultaneous finite-population confidence sets when independent audits occur at multiple registered looks, with explicit uncertainty about observed ratings. Established confidence-sequence methodology addresses sequential uncertainty in sampling without replacement.[^hc-e611] The project's construction is a separate elementary illustration, not a validation of a real monitoring programme.
 
@@ -1324,9 +1324,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e253]: Advancing conversational diagnostic AI with multimodal reasoning. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04371-0 [Source record E253](../../evidence/SOURCES.md#e253).
 
-[^hc-e258]: PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments (2026). https://arxiv.org/abs/2605.02240 [Source record E258](../../evidence/SOURCES.md#e258).
-
-[^hc-e259]: Stanford HAI. Measuring What Medical AI Can Actually Do (2026). https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do [Source record E259](../../evidence/SOURCES.md#e259).
+[^hc-e258]: Liu R, Mohiuddin IQ, Schoeffler AJ, et al. PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments. arXiv:2605.02240v1 (4 May 2026), preprint, section 5.3 and Figure 4 (p. 10). https://arxiv.org/abs/2605.02240v1 [Source record E258](../../evidence/SOURCES.md#e258).
 
 [^hc-e260]: HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks (2026). https://arxiv.org/abs/2604.09937 [Source record E260](../../evidence/SOURCES.md#e260).
 
@@ -1356,7 +1354,7 @@ These footnotes reproduce the project's registered source records for the cited 
 
 [^hc-e285]: AHRQ. Diagnostic Errors in the Emergency Department: A Systematic Review (2022). https://pubmed.ncbi.nlm.nih.gov/36574484/ [Source record E285](../../evidence/SOURCES.md#e285).
 
-[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (August 2025). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Source record E288](../../evidence/SOURCES.md#e288).
+[^hc-e288]: FDA. Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance originally issued December 4, 2024; revised August 18, 2025. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence [Source record E288](../../evidence/SOURCES.md#e288).
 
 [^hc-e291]: OECD/European Commission. From infrastructure to impact: Closing Europe's digital health implementation gap. Health at a Glance: Europe 2026, 25 November 2026. https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html [Source record E291](../../evidence/SOURCES.md#e291).
 
