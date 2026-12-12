@@ -25,6 +25,8 @@ Other research has produced less encouraging results. A trial of AI that priorit
 
 We should learn from successes and disappointing results alike. Better technology does not guarantee better healthcare, but careful evaluation can help identify where it really makes a difference.
 
+Some studies of physicians solving medical cases have also found substantial improvements, especially in settings where ordinary resources are more limited. A [Pakistan randomized study](https://doi.org/10.1038/s44360-025-00007-8) found higher reasoning scores among doctors who had received structured AI training and were given access to a chatbot. A [study in Kenya, Indonesia and the Netherlands](https://doi.org/10.1038/s41746-026-03111-5) found improvements in all three groups of doctors. These studies used simulated cases; they do not prove that patients fare better. A separate experiment showed that trained doctors could still be misled by incorrect suggestions.
+
 ### People already ask AI about their health
 
 You may already have used a chatbot to understand a symptom or prepare for an appointment. A 2026 US survey found that about three in ten adults reported using AI for health information at least monthly ([KFF, US Health Information and Trust tracking poll, May 7–31, 2026](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-social-media-and-ai-for-health-information-and-advice/)). That number describes the United States, not every country.

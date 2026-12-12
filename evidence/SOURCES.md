@@ -4,6 +4,9 @@ Status: targeted discovery, 29 November 2026; not a systematic review. E001–E0
 
 ## E001
 Vishwanath et al. General-purpose large language models outperform specialized clinical AI tools on medical benchmarks. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04431-5  
+
+Primary paper describes browser versus API access asymmetry; potential prompt/retrieval/output differences and sample-size limits. Recheck 2026-12-12.
+
 Design: comparative benchmark and clinician-rated queries, not a clinical outcomes trial. Relevant to capability and the danger of extrapolating to autonomy.
 
 ## E002
@@ -411,6 +414,9 @@ Indexed article checked; observational deployment follow-up, causal limitations 
 ## E089
 Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial (2026). https://doi.org/10.1038/s44360-025-00007-8
 
+Publisher abstract/methods rechecked 2026-12-12: Pakistan, 60 randomized/58 completed, 20-hour AI-literacy curriculum, adjusted +27.5 points (95% CI 22.8–32.2). No patient outcomes or isolated training-effect comparison.
+
+
 Indexed primary abstract: 58 completers, vignette reasoning; full-text access blocked in this pass.
 
 ## E090
@@ -539,6 +545,9 @@ Indexed primary abstract; context-specific comparator and results need full extr
 
 ## E114
 Opportunities and risks of artificial intelligence in patient portal messaging in primary care (2025). https://doi.org/10.1038/s41746-025-01586-2
+
+Primary PMC text https://pmc.ncbi.nlm.nih.gov/articles/PMC12022076/ rechecked 2026-12-12. Published mean 2.67/4; Table 2 counts imply 2.80/4 if all 20 reviewed all four. Author clarification pending.
+
 
 Indexed article reports missed deliberately erroneous drafts; simulation, not natural-error prevalence.
 
@@ -1013,6 +1022,9 @@ Indexed primary record; simulation, not observed medication harm or evidence for
 ## E204
 Use of Synchronous, Interruptive Electronic Health Record–Embedded Medication Alerts to Improve Evidence-Based Medication Prescribing: Randomized Comparative Effectiveness Trial of Two Prescriber Alerts (2026). https://www.jmir.org/2026/1/e101057/
 
+Full primary Results, Reasons for Alerts and Alert Fidelity: 14/385 referral-link alerts (3.6%), checked 2026-12-12.
+
+
 Indexed article, published 19 November 2026; evaluates alert workflow, not necessarily AI. Pharmacy referral uptake low in the studied arm.
 
 ## E205
@@ -1073,6 +1085,9 @@ Published correspondence concerning E001. Indexed publisher record checked; dire
 
 ## E215
 Vishwanath et al. Reply to: Limited benchmarks constrain the conclusions of a general-purpose versus clinical AI comparison. Nature Medicine (2026). https://doi.org/10.1038/s41591-026-04637-7
+
+Indexed primary reply acknowledges potential MedQA contamination and HealthBench evaluator affinity and maintains RCQ conclusion under studied conditions. Full HTML retrieval unsuccessful; 2026-12-12.
+
 
 Indexed author reply checked; direct article retrieval blocked on this pass. Authors recognize potential contamination and evaluator-affinity limitations in benchmark results while maintaining their conclusion within the real-query comparison and deployment conditions. Not an independent replication.
 
@@ -1436,6 +1451,9 @@ Indexed primary text rechecked 2026-12-03. Proposes earned delegation and predep
 
 ## E282
 Safety and accuracy diverge across deployment conditions in clinical large language models. npj Digital Medicine, 27 November 2026. https://doi.org/10.1038/s41746-026-03455-y
+
+Clean evidence is authored with knowledge of the correct answer, an oracle upper-bound; standard and agentic retrieval did not reproduce the same joint profile. Primary abstract and indexed condition definition checked 2026-12-12.
+
 
 Indexed publisher abstract; direct HTML retrieval blocked. RadSaFE-200, a text-based multiple-choice radiology benchmark; clinician-written evidence is an idealized condition.
 

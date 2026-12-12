@@ -291,8 +291,8 @@
       "setting": "Specified prescribing alert workflow",
       "comparator": "Alert without link",
       "outcome": "Referral link uptake",
-      "existing_locator": "Indexed primary record; review 12",
-      "existing_limitations": "One process measure; not clinical AI efficacy or pharmacist effect.",
+      "existing_locator": "E204, Results: Reasons for Alerts and Alert Fidelity, directly rechecked 2026-12-12",
+      "existing_limitations": "One process measure; not clinical AI efficacy or pharmacist effect. Primary full text confirms 14/385 (3.6%); 385 is the alert count, not unique patients, and link uptake does not establish a prescription or patient outcome effect.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
