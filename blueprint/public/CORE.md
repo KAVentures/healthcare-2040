@@ -25,7 +25,7 @@ Other research has produced less encouraging results. A trial of AI that priorit
 
 We should learn from successes and disappointing results alike. Better technology does not guarantee better healthcare, but careful evaluation can help identify where it really makes a difference.
 
-Some studies of physicians solving medical cases have also found substantial improvements, especially in settings where ordinary resources are more limited. A [Pakistan randomized study](https://doi.org/10.1038/s44360-025-00007-8) found higher reasoning scores among doctors who had received structured AI training and were given access to a chatbot. A [study in Kenya, Indonesia and the Netherlands](https://doi.org/10.1038/s41746-026-03111-5) found improvements in all three groups of doctors. These studies used simulated cases; they do not prove that patients fare better. A separate experiment showed that trained doctors could still be misled by incorrect suggestions.
+Some studies of physicians solving medical cases have also found substantial improvements, especially in settings where ordinary resources are more limited. A [Pakistan randomized study](https://doi.org/10.1038/s44360-025-00007-8) found higher reasoning scores among doctors who had received structured AI training and were given access to a chatbot. A study in Kenya, Indonesia and the Netherlands found improvements in all three groups of doctors compared with doctors who could use only their own knowledge, not the internet or clinical guidelines. [^hc-e852] These studies used simulated cases; they do not prove that patients fare better. A separate experiment showed that trained doctors could still be misled by incorrect suggestions.
 
 ### People already ask AI about their health
 
@@ -162,3 +162,5 @@ Source records are shared with the other editions. Independent appraisal remains
 [^hc-e121]: WHO and World Bank, Tracking universal health coverage: 2025 global monitoring report. https://www.who.int/publications/i/item/9789240117808/ [Source record E121](../../evidence/SOURCES.md#e121).
 
 [^hc-e265]: Schmidt J, Carter AW, McGuire A, Mossialos E, van Kessel R. A systematic review of economic evidence of artificial intelligence in healthcare. Health Policy. 2026;172:105715. https://doi.org/10.1016/j.healthpol.2026.105715 ; https://pubmed.ncbi.nlm.nih.gov/42501469/ [Source record E265](../../evidence/SOURCES.md#e265). Publisher-indexed author order and abstract cross-checked 11 December 2026; independent appraisal pending.
+
+[^hc-e852]: Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03111-5 ; https://clinicaltrials.gov/study/NCT07374926 [Source E852; claim C629](../../evidence/SOURCES.md#e852).

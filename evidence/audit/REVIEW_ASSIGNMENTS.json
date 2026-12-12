@@ -9049,6 +9049,20 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Check final report, registration, analysis populations, time, workforce well-being, documentation error counts, patient outcomes and cost; appraise outcome hierarchy, multiplicity, assessor independence and applicability."
+    },
+    {
+      "claim": "C629",
+      "package": "A",
+      "priority": "first-pass",
+      "sources": [
+        "E852"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise restricted control condition, country-specific sample sizes and scoring, registration chronology, heterogeneity, missingness and applicability to clinical outcomes."
     }
   ]
 }

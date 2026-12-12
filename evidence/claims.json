@@ -10109,6 +10109,22 @@
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed"
+    },
+    {
+      "id": "C629",
+      "text": "In a randomized multicountry vignette trial of 249 physicians, GPT-4o access versus unaided own knowledge (controls had no internet or clinical guidelines) improved country-specific clinical-performance scores by 18.0 percentage points in Kenya (95% CI 12.7–23.2), 10.7 in Indonesia (5.7–15.7) and 7.2 in the Netherlands (3.7–10.7).",
+      "sources": [
+        "E852"
+      ],
+      "locator": "Published primary abstract, comparator and country-specific estimates; university publication record, checked 2026-12-12; NCT07374926",
+      "setting": "Controlled physician vignettes in Kenya, Indonesia and the Netherlands",
+      "comparator": "Unaided own knowledge; no access to conventional online resources or clinical guidelines",
+      "outcome": "Clinical-performance vignette score, country-specific differences",
+      "design": "Parallel-group randomized vignette trial",
+      "limitations": "The comparator is more restrictive than conventional-resources comparators in C013, C025 and C026. No patient outcomes or routine workflow measured; cannot infer superiority to accessible guidelines or a causal effect of country income. ClinicalTrials.gov registration retrospective as reported; original AEA registration AEARCTR-0013399. Publisher abstract and institutional record accessible through indexing; full text, analysis details, protocol and independent appraisal pending.",
+      "type": "observation",
+      "status": "extracted",
+      "certainty": "not assessed"
     }
   ]
 }
