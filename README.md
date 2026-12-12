@@ -16,7 +16,7 @@ Healthcare 2040 is an independent research and policy initiative exploring a con
 | Physicians, nurses and healthcare professionals | [Professional guide](blueprint/healthcare-professionals/CORE.md) | [Detailed clinical and workforce book](blueprint/healthcare-professionals/BOOK.md) |
 | Patients and the public | [Better healthcare for everyone](blueprint/public/CORE.md) | [Extended public book](blueprint/public/BOOK.md) |
 
-[Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
+[Expected effects and 2030–2040 scenarios](blueprint/policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) · [Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
 
 ## Principles
 

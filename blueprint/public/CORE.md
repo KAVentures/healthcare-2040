@@ -103,6 +103,12 @@ The right question is whether resources are used to improve health and access. A
 
 Governments should look at what the whole service costs, who benefits and what other care could be provided with the same resources. Patients should see the benefits in their experience of care, not only in a technology company's performance report.
 
+### How much better might healthcare become?
+
+Some changes may be modest at first. One large study associated AI documentation assistants with about 13 fewer minutes using electronic records per eight hours of scheduled patient care and roughly half an additional appointment per week for each clinician. [^hc-e003] A Swedish breast-screening trial found substantially fewer image readings in its AI-supported workflow while meeting a predefined safety comparison for cancers detected between screening rounds ([workload study](https://pubmed.ncbi.nlm.nih.gov/39904652/); [interval-cancer study](https://pubmed.ncbi.nlm.nih.gov/41620232/)). This does not mean every screening service will achieve the same result or that fewer doctors are needed.
+
+The longer-term potential is larger if reliable medical intelligence can handle routine information and help people reach appropriate care. The [policy edition's expected-effects chapter](../policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) explores slow, uneven and high-capability futures. These are examples of what health services might plan for, not predictions of when particular care will be available. In some places, people may gain easier access while demand for human care grows. We should judge the change by better health and appropriate access, not by whether fewer people see a clinician.
+
 ## 9. How we could get there
 
 We do not have to wait for 2040 to improve healthcare. Health systems can begin with problems they understand and test whether a change helps.
