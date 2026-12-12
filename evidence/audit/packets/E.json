@@ -170,13 +170,13 @@
     {
       "claim": "C096",
       "priority": "first-pass",
-      "proposition": "Stanford's account of PhysicianBench reports that 62% of GPT-5.5 and 73% of Claude Opus 4.6 action-execution failures involved recording the intended action in a note without executing it in the EHR.",
-      "design": "institutional report of benchmark",
+      "proposition": "The PhysicianBench preprint (Figure 4, section 5.3) reports that 62% (10/16) of GPT-5.5 and 73% (16/22) of Claude Opus 4.6 classified action-execution failures involved recording the intended action in a note without executing it in the EHR.",
+      "design": "simulated EHR benchmark (preprint)",
       "setting": "Long-horizon EHR benchmark",
       "comparator": "Specified model configurations",
       "outcome": "Failure subtype among action-execution failures",
-      "existing_locator": "Indexed primary or institutional records, review 18",
-      "existing_limitations": "Subset denominator; not percentage of all tasks. Primary detailed extraction outstanding.",
+      "existing_locator": "E258, arXiv:2605.02240v1, section 5.3, Figure 4 (p. 10); primary figure rechecked 2026-12-12",
+      "existing_limitations": "Subset denominator; not percentage of all tasks or real-world clinical errors. Figure labels are reported as published (10/16 = 62.5%, 16/22 = 72.7%). E259 is retained in the source register as secondary historical extraction provenance, not primary evidence.",
       "evidence_status": "extracted",
       "certainty": "not assessed",
       "sources": [
@@ -184,11 +184,6 @@
           "id": "E258",
           "locator": "https://arxiv.org/abs/2605.02240",
           "preferred_source_id": "E258"
-        },
-        {
-          "id": "E259",
-          "locator": "https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do",
-          "preferred_source_id": "E259"
         }
       ],
       "themes": [

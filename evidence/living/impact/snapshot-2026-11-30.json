@@ -2,7 +2,7 @@
   "notice": "Registered graph; no scientific appraisal. Generated from canonical registers.",
   "inventory": {
     "nodes": 1561,
-    "edges": 1479,
+    "edges": 1478,
     "sources": 851,
     "distinct_registered_primary_locators": 842,
     "declared_source_alias_groups": 11,
@@ -2305,13 +2305,11 @@
     },
     {
       "source": "E259",
-      "claims": 1,
+      "claims": 0,
       "recommendations": 1,
-      "themes": 1,
+      "themes": 0,
       "affected_ids": [
-        "C096",
-        "R009",
-        "T05"
+        "R009"
       ]
     },
     {

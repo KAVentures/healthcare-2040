@@ -107,7 +107,7 @@ Generated from the current canonical registers. Editorial triage only. 628 claim
 | C093 | A | standard | E253 | T02 | — |
 | C094 | A | standard | E254 | T02 | — |
 | C095 | E | first-pass | E260 | T05 | R009 |
-| C096 | E | first-pass | E258, E259 | T05 | R009 |
+| C096 | E | first-pass | E258 | T05 | R009 |
 | C097 | A | standard | E255 | T02 | — |
 | C098 | C | first-pass | E265 | T04 | R012 |
 | C099 | C | first-pass | E266 | T04 | R009, R012 |

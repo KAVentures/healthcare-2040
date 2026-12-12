@@ -1432,8 +1432,7 @@
       "package": "E",
       "priority": "first-pass",
       "sources": [
-        "E258",
-        "E259"
+        "E258"
       ],
       "theme_ids": [
         "T05"

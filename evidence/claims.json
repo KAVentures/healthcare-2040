@@ -17,7 +17,7 @@
       "design": "benchmark",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter. Published methodological correspondence E214 and reply E215 raise benchmark contamination and evaluator-affinity concerns; rechecked indexed records only. The authors maintain their conclusion for the real-query evaluation under their study conditions. No procurement-wide superiority or clinical outcome inference."
+      "limitations": "Not a prospective clinical deployment or patient outcome study; model versions and task selection matter. Published methodological correspondence E214 and reply E215 raise benchmark contamination and evaluator-affinity concerns; rechecked indexed records only. The authors maintain their conclusion for the real-query evaluation under their study conditions. No procurement-wide superiority or clinical outcome inference. The paper reports browser-based access for specialized clinical tools lacking public APIs and API-based access for general models; hidden prompts, retrieval behavior, formatting and sample-size differences limit like-for-like attribution. The asymmetry is also a peer-review concern. Primary paper methods/limitations rechecked 2026-12-12."
     },
     {
       "id": "C002",
@@ -393,18 +393,18 @@
     {
       "id": "C025",
       "type": "observation",
-      "text": "A randomized clinical reasoning study in a lower-middle-income setting reported 58 completing physicians, adjusted score difference 27.5 percentage points (95% CI 22.8–32.2) with GPT-4o access versus conventional resources.",
+      "text": "In a Pakistan randomized clinical-vignette trial, 60 physicians were randomized and 58 completed; participants completed a 20-hour AI-literacy curriculum. GPT-4o access plus conventional resources yielded mean diagnostic reasoning scores of 71.4% versus 42.6% with conventional resources alone (adjusted difference +27.5 percentage points, 95% CI 22.8–32.2; p<.001).",
       "sources": [
         "E089"
       ],
-      "locator": "Primary abstract or indexed official guidance; review 05",
-      "setting": "Controlled physician reasoning tasks",
+      "locator": "E089, publisher abstract and methods, AI literacy training and primary outcome; rechecked 2026-12-12",
+      "setting": "Controlled physician reasoning tasks in Pakistan",
       "comparator": "Conventional resources",
       "outcome": "Diagnostic reasoning score",
       "design": "randomized task trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed abstract only; not routine patient outcomes or transportable effect."
+      "limitations": "Vignette performance after structured training, not routine patient outcomes, causal effect of training itself or a transportable effect size. The separate error-exposure trial C014 has a different comparator and cannot estimate the net effect of training."
     },
     {
       "id": "C026",
@@ -489,18 +489,18 @@
     {
       "id": "C031",
       "type": "observation",
-      "text": "A controlled patient-portal message evaluation reported participants missed an average 2.67 of four deliberately erroneous AI drafts.",
+      "text": "A controlled patient-portal message evaluation reported a mean of 2.67 missed drafts out of four deliberately erroneous AI drafts; its Table 2 reports 14, 14, 13 and 15 misses among 20 physicians, implying 56/20 = 2.80 if all four counts share that denominator.",
       "sources": [
         "E114"
       ],
-      "locator": "Indexed primary abstract; review 06",
+      "locator": "E114, Results and Table 2, PMC12022076, rechecked 2026-12-12",
       "setting": "Controlled clinical message evaluation",
       "comparator": "Draft review",
       "outcome": "Detection of seeded errors",
       "design": "simulation",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Not an estimate of naturally occurring error prevalence or prospective patient outcomes."
+      "limitations": "Not an estimate of naturally occurring error prevalence or prospective patient outcomes. The published mean is reproduced, but it does not reconcile with the table counts on a common denominator of 20; clarification from authors or participant-level data is needed. Do not treat either aggregate as independently validated."
     },
     {
       "id": "C032",
@@ -1027,14 +1027,14 @@
       "sources": [
         "E204"
       ],
-      "locator": "Indexed primary record; review 12",
+      "locator": "E204, Results: Reasons for Alerts and Alert Fidelity, directly rechecked 2026-12-12",
       "setting": "Specified prescribing alert workflow",
       "comparator": "Alert without link",
       "outcome": "Referral link uptake",
       "design": "randomized comparative effectiveness trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "One process measure; not clinical AI efficacy or pharmacist effect."
+      "limitations": "One process measure; not clinical AI efficacy or pharmacist effect. Primary full text confirms 14/385 (3.6%); 385 is the alert count, not unique patients, and link uptake does not establish a prescription or patient outcome effect."
     },
     {
       "id": "C065",
@@ -1110,14 +1110,14 @@
         "E215",
         "E001"
       ],
-      "locator": "Indexed publisher records, direct full-text retrieval blocked; rechecked 2026-11-30",
+      "locator": "E214/E215, publisher-indexed reply excerpts rechecked 2026-12-12; full HTML not retrieved",
       "setting": "Published debate concerning a comparative clinical AI evaluation",
       "comparator": "Original study and methodological critique",
       "outcome": "Interpretation and generalizability",
       "design": "published correspondence and author reply",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Neither letter is a new empirical validation; full texts and independent appraisal pending."
+      "limitations": "Neither letter is a new empirical validation; full texts and independent appraisal pending. The indexed text of the primary reply explicitly acknowledges possible MedQA contamination and HealthBench evaluator affinity, treats those benchmarks as supplementary and maintains the real-clinical-query conclusion under study/deployment conditions. Full correspondence appraisal remains pending."
     },
     {
       "id": "C070",
@@ -1542,19 +1542,18 @@
     {
       "id": "C096",
       "type": "observation",
-      "text": "Stanford's account of PhysicianBench reports that 62% of GPT-5.5 and 73% of Claude Opus 4.6 action-execution failures involved recording the intended action in a note without executing it in the EHR.",
+      "text": "The PhysicianBench preprint (Figure 4, section 5.3) reports that 62% (10/16) of GPT-5.5 and 73% (16/22) of Claude Opus 4.6 classified action-execution failures involved recording the intended action in a note without executing it in the EHR.",
       "sources": [
-        "E258",
-        "E259"
+        "E258"
       ],
-      "locator": "Indexed primary or institutional records, review 18",
+      "locator": "E258, arXiv:2605.02240v1, section 5.3, Figure 4 (p. 10); primary figure rechecked 2026-12-12",
       "setting": "Long-horizon EHR benchmark",
       "comparator": "Specified model configurations",
       "outcome": "Failure subtype among action-execution failures",
-      "design": "institutional report of benchmark",
+      "design": "simulated EHR benchmark (preprint)",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Subset denominator; not percentage of all tasks. Primary detailed extraction outstanding."
+      "limitations": "Subset denominator; not percentage of all tasks or real-world clinical errors. Figure labels are reported as published (10/16 = 62.5%, 16/22 = 72.7%). E259 is retained in the source register as secondary historical extraction provenance, not primary evidence."
     },
     {
       "id": "C097",
@@ -1727,14 +1726,14 @@
       "sources": [
         "E282"
       ],
-      "locator": "Publisher abstract, HTML or official summary as documented; 2026-11-30",
+      "locator": "E282, publisher abstract and clean-evidence condition definition; indexed primary text rechecked 2026-12-12",
       "setting": "200-question radiology text benchmark",
       "comparator": "Baseline and idealized clean evidence",
       "outcome": "Accuracy, option-level risk and overconfidence",
       "design": "comparative benchmark",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Indexed publisher abstract only; not routine retrieval, observed clinical harms or a longitudinal safety trend. A fresh retrieval attempt on 30 November 2026 found the indexed primary record but did not recover the numerical result from the direct HTML page. Earlier extraction is retained, not newly verified; full-source recheck remains a publication priority."
+      "limitations": "Clinicians authored the clean evidence knowing the correct answer: an oracle upper-bound condition, not a deployable retrieval baseline. Standard and agentic retrieval did not reproduce the same joint accuracy/safety profile. Text benchmark and option-level labels are not observed clinical harms or routine retrieval effectiveness. Full independent appraisal pending."
     },
     {
       "id": "C108",
