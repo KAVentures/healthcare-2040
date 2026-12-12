@@ -20,7 +20,7 @@ Healthcare 2040 is an independent research and policy initiative exploring a con
 
 ### Country and financing-system companions
 
-- [United States: policy and executive companion](blueprint/policymakers/US_COMPANION.md) — payment, administrative AI, coverage, regulation, receiving capacity and a dollar-denominated portfolio.
+- [United States: policy and executive companion](blueprint/policymakers/US_COMPANION.md) · [Extended US companion](blueprint/policymakers/US_COMPANION_EXTENDED.md) — payment, administrative AI, coverage, regulation, receiving capacity and a dollar-denominated portfolio.
 - [England: worked expected-effects example](systems/england/EXPECTED_EFFECTS_EXAMPLE.md) — existing first-contact services and historical price anchors.
 - [Constrained Indian district: worked example](systems/india/CONSTRAINED_DISTRICT_EXAMPLE.md) — community workforce, connectivity, transport and medicines.
 
