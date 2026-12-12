@@ -96,6 +96,7 @@ function clusterLogZero(k,m,r,share){
   integer(m,"size",1);
   prob(r,"marginal risk");
   prob(share,"shared fraction");
+  if(r===0)return 0;
   if(r===1)return -Infinity;
   const q=r*share;
   // q is probability of an all-member failure, conditional individual risk is p.
