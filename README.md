@@ -6,7 +6,7 @@
 
 Healthcare can become more accessible, effective and humane as useful medical intelligence becomes easier to obtain. The challenge is to turn that intelligence into appropriate care: to connect knowledge, clinical decisions, people, resources and actual patient outcomes.
 
-Healthcare 2040 is an independent research and policy initiative exploring how health systems can prepare for that future and realize its benefits responsibly.
+Healthcare 2040 is an independent research and policy initiative exploring a conditional future in which useful medical reasoning becomes widely accessible and inexpensive. It examines how first contact, general practice, specialist care, workforce and direct-to-patient AI could change across public, insurance-based, private and resource-constrained systems.
 
 ## Read the blueprint
 
@@ -20,7 +20,8 @@ Healthcare 2040 is an independent research and policy initiative exploring how h
 
 ## Principles
 
-- Commission for appropriate completed care and meaningful patient outcomes.
+- Organize and fund appropriate completed care and meaningful patient outcomes, whatever the financing system.
+- Include consumer-facing AI and accessible alternatives in care pathways.
 - Fund the capacity and responsibility to act on clinical findings.
 - Compare benefits, risks, costs and delays against actual care and feasible alternatives.
 - Expand AI's role when evidence supports it, preserving choice, accountability and continuity.
@@ -28,7 +29,7 @@ Healthcare 2040 is an independent research and policy initiative exploring how h
 
 ## Implementation
 
-[Vision](VISION.md) · [Six policy decisions](blueprint/policymakers/POLICY_AGENDA.md) · [Implementation roadmap](implementation/ROADMAP.md) · [Sweden programme](systems/sweden/IMPLEMENTATION_2040.md)
+[Vision](VISION.md) · [Six policy decisions](blueprint/policymakers/POLICY_AGENDA.md) · [Implementation roadmap](implementation/ROADMAP.md) · [Sweden programme](systems/sweden/IMPLEMENTATION_2040.md) · [Comparative futures and study design](systems/COMPARATIVE_PILOT_MATRIX.md)
 
 ## Research and evidence
 
@@ -40,4 +41,4 @@ Each core edition presents the central argument for its audience. The optional e
 
 The blueprint and viewpoint are AI-assisted working drafts awaiting independent scientific appraisal and final author approval. They do not constitute clinical guidance, adopted government policy or verified forecasts. See [authorship and AI disclosure](AUTHORSHIP.md), [editorial review priorities](blueprint/editorial/CORE_FIRST.md) and [publication gates](blueprint/editorial/REVIEW_GATES.md).
 
-Corrections, methodological criticism and independent expert appraisal are welcome.
+The country material is a set of proposals for local adaptation, not an internationally reviewed consensus. Independent contributors from different health systems, community and patient representatives, and methodological criticism are particularly welcome.
