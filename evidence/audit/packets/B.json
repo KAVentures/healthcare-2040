@@ -8203,6 +8203,32 @@
       ],
       "recommendations": [],
       "review_status": "pending"
+    },
+    {
+      "claim": "C630",
+      "priority": "first-pass",
+      "proposition": "In a 2026 prospective multicenter prognostic study of locally fine-tuned Epic Sepsis Model v2 (227,091 inpatient encounters at four US health systems; 7,401 Sepsis-3 encounters), encounter-level AUROC ranged from 0.82 to 0.92 and exceeded v1 within the study; at site-specific thresholds matching 60% encounter-level sensitivity, positive predictive value ranged from 0.13 to 0.26. Twelve-hour prediction-level PPV was 0.03–0.05, with 21–35 alerts to evaluate per true prediction. No mortality effect was assessed.",
+      "design": "Prospective multicenter observational prognostic validation",
+      "setting": "Four US health systems with locally fine-tuned model v2, inpatient encounters",
+      "comparator": "Earlier model v1 scores calculated in background; same sepsis definition and exclusions for within-study comparison",
+      "outcome": "Discrimination, predictive values and alert burden at distinct horizons",
+      "existing_locator": "Direct PMC primary Methods, Results, Table 2 and Discussion, checked 2026-12-15",
+      "existing_limitations": "Sites already used v1; v2 was implemented with site-specific fine-tuning, and v1 scored silently, not randomized allocation. First-hour sepsis encounters without CBC excluded (9.8–30.1% of baseline sepsis-positive encounters by site), limiting applicability. Encounter-level and prediction-level endpoints differ; do not directly compare historical E441 AUROC with v2 as a causal effect. No measured impact on mortality or clinical utility; alert threshold not recommended for deployment. Supplement, independent appraisal and local validation pending.",
+      "evidence_status": "extracted",
+      "certainty": "not assessed",
+      "sources": [
+        {
+          "id": "E853",
+          "locator": "https://doi.org/10.1001/jamanetworkopen.2026.0181",
+          "preferred_source_id": "E853"
+        }
+      ],
+      "themes": [
+        "T23",
+        "T26"
+      ],
+      "recommendations": [],
+      "review_status": "pending"
     }
   ]
 }
