@@ -125,7 +125,7 @@ An emergency department could receive a patient-selected symptom summary and ver
 
 In ageing Japan, a home-care team might gain continuous cognitive support and spend more time on in-person complex care. In an Indian district, community health officers and district clinicians could use multilingual intake and specialist support. In a rural Kenyan county, offline-capable or assisted tools might help community health promoters connect people with real supplies and transport. All are conditional scenarios, not descriptions of systems currently operating this way.
 
-Measure time per appropriately resolved episode for the locally limiting qualified worker and for each affected cadre, alongside escalation workload, time for complex patients, safety, travel burden and unmet need before altering staffing. If saved minutes are consumed by increased demand, review or downstream work, additional staff may still be necessary. The [global comparison](../policymakers/CORE.md) explains the corresponding policy hypotheses.
+Measure time per appropriately resolved episode for the locally limiting qualified worker and for each affected cadre, alongside escalation workload, time for complex patients, safety, travel burden and unmet need before altering staffing. If saved minutes are consumed by increased demand, review or downstream work, additional staff may still be necessary. Measure time avoided in the particular encounters that are safely resolved without a routine visit; if these are mainly short, simple encounters, applying the average duration of all encounters will overstate the dividend. The [global comparison](../policymakers/CORE.md) explains the corresponding policy hypotheses.
 
 ## 10. What to hope for by 2040
 
