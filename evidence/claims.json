@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-15",
   "note": "Preliminary discovery/extraction records; not independently reviewed or GRADE-assessed.",
   "claims": [
     {
@@ -409,18 +409,18 @@
     {
       "id": "C026",
       "type": "observation",
-      "text": "A randomized simulated management-reasoning trial of 92 physicians reported a 6.5-point mean improvement (95% CI 2.7–10.2) with GPT-4 assistance.",
+      "text": "The original report of a randomized simulated management-reasoning trial of 92 physicians estimated a 6.5-point mean improvement (95% CI 2.7–10.2) with GPT-4 assistance; a 12 December 2026 author correction remains unreconciled.",
       "sources": [
         "E090"
       ],
-      "locator": "Publisher-indexed primary abstract and direct institutional reproduction, checked 2026-12-08",
+      "locator": "Original author manuscript PMC12380382; new author correction PMID 43180403 identified 2026-12-15; correction text inaccessible",
       "setting": "Clinical vignettes",
       "comparator": "Conventional resources",
       "outcome": "Management reasoning score",
       "design": "randomized task trial",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Simulated vignette rubric; no patient outcomes or clinical autonomy inference. C577 records secondary time and standalone-model contrast from same trial; full methods and publisher correction text require appraisal."
+      "limitations": "Simulated vignette rubric; no patient outcomes or clinical autonomy inference. C577 records secondary time and standalone-model contrast from same trial; full methods and publisher correction text require appraisal. Results versus Table 2 contain different per-arm case counts; do not infer the correction scope or treat original estimates as corrected effects. Withheld from quantitative core planning pending reconciliation."
     },
     {
       "id": "C027",
@@ -8106,14 +8106,14 @@
         "E781",
         "E782"
       ],
-      "locator": "Primary abstract and figure descriptions; correction notice",
+      "locator": "Corrected primary PMC12920132, Results and abstract; full publisher correction PMC13190294, checked 2026-12-15",
       "setting": "Public participants responding to simulated cases",
       "comparator": "Three model-assisted arms versus own resources",
       "outcome": "Condition identification and appropriate disposition",
       "design": "Randomized task study",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Ten hypothetical cases; repeated cases and participants; not clinical outcomes. Correction to Fig. 2a tick labels, not a second study."
+      "limitations": "Ten hypothetical cases; repeated cases and participants; not clinical outcomes. Correction to Fig. 2a tick labels, not a second study. Full correction describes Fig. 2a tick labels only. The standalone experiment was added after preregistration; clinical outcomes remain unmeasured."
     },
     {
       "id": "C505",
@@ -8123,14 +8123,14 @@
         "E781",
         "E782"
       ],
-      "locator": "Primary abstract and figures; linked correction",
+      "locator": "Corrected primary PMC12920132, Results and abstract; full publisher correction PMC13190294, checked 2026-12-15",
       "setting": "Same study",
       "comparator": "Standalone model versus model-assisted public users",
       "outcome": "Condition and disposition task performance",
       "design": "Randomized task study with standalone comparison",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Different interaction and scoring contexts; contrast not causal effect of autonomous care. No clinical safety or present-product estimate."
+      "limitations": "Different interaction and scoring contexts; contrast not causal effect of autonomous care. No clinical safety or present-product estimate. Full correction describes Fig. 2a tick labels only. The standalone experiment was added after preregistration; clinical outcomes remain unmeasured."
     },
     {
       "id": "C506",
@@ -9272,18 +9272,18 @@
     {
       "id": "C577",
       "type": "observation",
-      "text": "In the same randomized 92-physician simulated management-reasoning trial as C026, GPT-4-assisted physicians spent an estimated 119.3 additional seconds per case (95% CI 17.4–221.2); the assisted-versus-standalone-model rubric contrast was −0.9 points (95% CI −9.0 to 7.2).",
+      "text": "The original report of the same randomized 92-physician simulated management-reasoning trial as C026 estimated 119.3 additional seconds per case (95% CI 17.4–221.2) for GPT-4-assisted physicians and an assisted-versus-standalone rubric contrast of −0.9 points (95% CI −9.0 to 7.2); a 12 December 2026 author correction remains unreconciled.",
       "sources": [
         "E090"
       ],
-      "locator": "Publisher-indexed primary abstract and direct institutional reproduction, checked 2026-12-08",
+      "locator": "Original author manuscript PMC12380382; new author correction PMID 43180403 identified 2026-12-15; correction text inaccessible",
       "setting": "Five sequential clinical management vignettes; NCT06208423",
       "comparator": "GPT-4 with conventional resources vs conventional resources; separate standalone-model comparison",
       "outcome": "Secondary task time and assisted-versus-standalone rubric contrast",
       "design": "randomized simulated-task study and separate model comparison",
       "status": "extracted",
       "certainty": "not assessed",
-      "limitations": "Task time is not clinical productivity; standalone comparison not equivalence or independent patient care. Full methods and correction text not accessible; correction indexed as contribution footnotes. Same trial family as C026."
+      "limitations": "Task time is not clinical productivity; standalone comparison not equivalence or independent patient care. Full methods and correction text not accessible; correction indexed as contribution footnotes. Same trial family as C026. Results versus Table 2 contain different per-arm case counts; do not infer the correction scope or treat original estimates as corrected effects. Withheld from quantitative core planning pending reconciliation."
     },
     {
       "id": "C578",
@@ -10125,6 +10125,22 @@
       "type": "observation",
       "status": "extracted",
       "certainty": "not assessed"
+    },
+    {
+      "id": "C630",
+      "type": "observation",
+      "text": "In a 2026 prospective multicenter prognostic study of locally fine-tuned Epic Sepsis Model v2 (227,091 inpatient encounters at four US health systems; 7,401 Sepsis-3 encounters), encounter-level AUROC ranged from 0.82 to 0.92 and exceeded v1 within the study; at site-specific thresholds matching 60% encounter-level sensitivity, positive predictive value ranged from 0.13 to 0.26. Twelve-hour prediction-level PPV was 0.03–0.05, with 21–35 alerts to evaluate per true prediction. No mortality effect was assessed.",
+      "sources": [
+        "E853"
+      ],
+      "locator": "Direct PMC primary Methods, Results, Table 2 and Discussion, checked 2026-12-15",
+      "setting": "Four US health systems with locally fine-tuned model v2, inpatient encounters",
+      "comparator": "Earlier model v1 scores calculated in background; same sepsis definition and exclusions for within-study comparison",
+      "outcome": "Discrimination, predictive values and alert burden at distinct horizons",
+      "design": "Prospective multicenter observational prognostic validation",
+      "status": "extracted",
+      "certainty": "not assessed",
+      "limitations": "Sites already used v1; v2 was implemented with site-specific fine-tuning, and v1 scored silently, not randomized allocation. First-hour sepsis encounters without CBC excluded (9.8–30.1% of baseline sepsis-positive encounters by site), limiting applicability. Encounter-level and prediction-level endpoints differ; do not directly compare historical E441 AUROC with v2 as a causal effect. No measured impact on mortality or clinical utility; alert threshold not recommended for deployment. Supplement, independent appraisal and local validation pending."
     }
   ]
 }
