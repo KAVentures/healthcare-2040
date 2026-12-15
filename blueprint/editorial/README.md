@@ -1,10 +1,12 @@
 # Editorial programme: one evidence base, three books
 
-Version 0.3-draft, 30 November 2026. AI-assisted consolidation, not independent review. This directory establishes a publication workflow around three continuous manuscripts:
+Current editorial direction, 15 December 2026. AI-assisted consolidation, not independent review. The default publication scope is three short core manuscripts; extended books remain optional supporting material.
 
-- [Policymaker blueprint](../policymakers/BOOK.md)
-- [Healthcare professionals guide](../healthcare-professionals/BOOK.md)
-- [Public edition](../public/BOOK.md)
+- [Policymaker core](../policymakers/CORE.md) · [Extended book](../policymakers/BOOK.md)
+- [Healthcare professionals core](../healthcare-professionals/CORE.md) · [Extended book](../healthcare-professionals/BOOK.md)
+- [Public core](../public/CORE.md) · [Extended book](../public/BOOK.md)
+
+[Current candidate and remaining release dependencies](PUBLICATION_READINESS.md) · [Core passage review dossier](core-review/CORE_REPORT.md).
 
 These manuscripts synthesize existing evidence and research rather than replace the detailed technical chapters. The original briefs, evidence reviews, protocols, mathematical working notes, implementation templates and country profiles are preserved.
 
@@ -26,7 +28,7 @@ The project favors rapid realization of benefits. It should test ambitious desig
 
 ## Release status
 
-0.2-draft is a coherent first manuscript set for internal review and iteration. It is not a finished book, a peer-reviewed publication or an externally endorsed guide. The detailed source register includes multiple reports of the same study and candidate discoveries; the count is not a count of independent studies. The mathematical prototypes are uncalibrated unless separately documented.
+The core-first candidate supersedes the earlier 0.2-draft reader path and is a coherent working manuscript set for internal review and iteration. It is not a finished book, a peer-reviewed publication or an externally endorsed guide. The detailed source register includes multiple reports of the same study and candidate discoveries; the count is not a count of independent studies. The mathematical prototypes are uncalibrated unless separately documented.
 
 See [claim map](CLAIM_MAP.md), [editorial review gates](REVIEW_GATES.md), [chapter registry](chapter-registry.json) and [autonomy terminology](AUTONOMY_TERMINOLOGY.md).
 
