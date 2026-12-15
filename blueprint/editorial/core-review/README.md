@@ -35,3 +35,14 @@ The current queue and report pin [8f6d6129d7d6](https://github.com/KAVentures/he
 ## 11 December refresh — after PR #293
 
 The current queue and report pin [c3634de6aeb4](https://github.com/KAVentures/healthcare-2040/tree/c3634de6aeb436505bd9bcc0432b99ca6dee9178). 516 classified units, 188 with canonical footnotes, 328 without (146 with broad lexical cues), 167 distinct source IDs. All units remain unreviewed. Exact pure compiler replay and 27 fixture assertions passed. The previous delirium snapshot is historical. No native CLI execution, independent semantic review, audience testing or publication approval claimed.
+
+## 15 December 2026 — separate the release core from extended books
+
+The historical `QUEUE.json` and `REPORT.md` index the numbered chapters of `BOOK.md`, not the shorter public-facing `CORE.md` manuscripts. Do not use their unit counts as release-core coverage. The CLI now supports an explicit `CORE` scope, including the policy chapter 4A; its independent output paths preserve existing historical book snapshots. Run from the repository root after selecting an exact candidate commit:
+
+```sh
+node blueprint/editorial/core-review-cli.mjs generate <40-character-commit-sha> . CORE
+node blueprint/editorial/core-review-cli.mjs verify <40-character-commit-sha> . CORE
+```
+
+The short-core files must be generated and verified against the actual candidate before circulation. No independent review or publication approval follows from this correction. The optional extended editions retain their separate review obligations.

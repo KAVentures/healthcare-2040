@@ -29,3 +29,7 @@ Use the [Core manuscript review docket](CORE_REVIEW_DOCKET_2026_12_08.md) to rou
 ## Pinned core review coverage, including passages without footnotes
 
 The [core review package](core-review/README.md) provides exact pinned passage locations, every classified core prose/list/table unit, lexical cue routing for units without canonical footnotes and deterministic reproduction. Reviewers must assess actual assertions, not merely citation presence; all units are unreviewed. Historical citation-only dockets remain available.
+
+## Release scope correction — 15 December 2026
+
+The default reader path is the three `CORE.md` editions, including the policy expected-effects chapter 4A. The historical pinned dossier indexes `BOOK.md` rather than these files. Freeze the intended release revision and generate the explicit `CORE` scope using the [existing review CLI](core-review/README.md) before assigning passage-level review. The previous extended-book dossier remains useful but does not establish coverage of the proposed release. Include the linked country companions in the stated review scope if distributing them with the core editions. Retain all independent appraisal, audience and author-approval gates.

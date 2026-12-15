@@ -16,6 +16,8 @@ export function verifyCore(){
  ck(d.units.filter(u=>u.canonicalSourceIds.length).every(u=>u.proposedPackages[0]==="A"&&u.sourceRelatedClaimCandidates[0]==="C001"),"candidate routing");
  ck(d.units.every(u=>u.link.includes(sha)&&u.start<=u.end),"pinned locations");
  ck(d.totals.cited+d.totals.uncited===d.totals.units,"unit reconciliation");
+ const coreInput=clone(input);coreInput.scope="CORE";coreInput.books.policymakers=coreInput.books.policymakers.replace("## 5. Test","## 4A. Expected effects\n\nA trial enrolled 30 patients.[^hc-e001]\n\n## 5. Test");const core=compileCore(coreInput);
+ ck(core.scope==="CORE"&&core.summary.policymakers.chapters.length===12,"short core includes chapter 4A");ck(core.units.every(u=>u.link.includes("/CORE.md#L")),"short core exact links");ck(renderReport(core).includes("CORE_QUEUE.json")&&renderReport(core).includes("/CORE.md#L"),"short core report routing");ck(d.scope===undefined&&d.units.every(u=>u.link.includes("/BOOK.md#L")),"legacy book output preserved");
  ck(d.totals.cueUncited===3,"exact uncited cue fixture");
  ck(JSON.stringify(compileCore(input))===JSON.stringify(d),"determinism");ck(renderReport(d).includes("No independent reviews are recorded"),"report boundary");
  for(const [name,mutate] of [
