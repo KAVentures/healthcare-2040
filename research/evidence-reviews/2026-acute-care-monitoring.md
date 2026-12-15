@@ -18,6 +18,10 @@ Continuous vs intermittent postoperative vital sign monitoring, cluster randomiz
 
 Continuous versus intermittent ward monitoring, 2026 systematic review and narrative synthesis, https://pubmed.ncbi.nlm.nih.gov/42892884/ : heterogeneous studies precluded pooling; evidence did not establish superiority for clinical outcomes. Potential overlap with the individual trials must be reviewed. Not equivalence. [^hc-e445]
 
+## Updated-model prospective evidence (2026)
+
+A 2026 prospective study of the locally fine-tuned updated Epic Sepsis Model across four US health systems (227,091 encounters) found better discrimination than v1 within the study (v2 encounter-level AUROC 0.82–0.92), but positive predictive value was only 13–26% at site-specific thresholds targeting 60% sensitivity. At a 12-hour prediction horizon, 21–35 alerts needed evaluation per true prediction. Early sepsis without an available first-hour CBC was excluded (9.8–30.1% of baseline sepsis cases across sites); no clinical outcome effect was evaluated. [^hc-e853] The older model was scored silently during the prospective comparison. Site-specific tuning, exclusion of some early sepsis cases and different operating thresholds limit transportability. The study does not demonstrate mortality benefit or justify a universal threshold.
+
 ## Interpretation
 
 Distinguish model validity, data available at the time, repeated notifications, actual assessment, receiving care and meaningful outcomes. Existing E320 and the supplemental COMPOSER study are different implementation cohorts; neither is independent randomized confirmation of mortality benefit. No model-specific clinical advice, pooled effect, threshold, treatment recommendation or clinical authorization. Supplemental records await canonical deduplication and formal extraction. [^hc-e320]
@@ -61,3 +65,5 @@ Registered source identities and supplemental locators are reproduced from the e
 [^hc-e444]: Continuous vs Intermittent Postoperative Vital Sign Monitoring: A Cluster Randomized Crossover Trial. 2026. https://pubmed.ncbi.nlm.nih.gov/41885865/ [Source record E444](../../evidence/SOURCES.md#e444).
 
 [^hc-e445]: Continuous versus intermittent, non-invasive monitoring of vital signs in hospitalised, ward based adult patients: A systematic review and narrative synthesis. 2026. https://pubmed.ncbi.nlm.nih.gov/42892884/ [Source record E445](../../evidence/SOURCES.md#e445).
+
+[^hc-e853]: Wong A, Currey D, Schwinne M, et al. Multicenter Prospective Validation of an Updated Proprietary Sepsis Prediction Model. JAMA Netw Open. 2026;9(2):e260181. https://doi.org/10.1001/jamanetworkopen.2026.0181 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12949446/ [Source record E853](../../evidence/SOURCES.md#e853).

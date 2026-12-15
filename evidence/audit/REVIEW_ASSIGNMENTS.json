@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-15",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -408,7 +408,7 @@
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. Obtain 12 Dec 2026 author correction, reconcile case counts and original score/time estimates before release."
     },
     {
       "claim": "C027",
@@ -8316,7 +8316,7 @@
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Appraise secondary time and standalone contrast, full methods, correction and limits on clinical transfer."
+      "scope": "Appraise secondary time and standalone contrast, full methods, correction and limits on clinical transfer. Obtain 12 Dec 2026 author correction, reconcile case counts and original score/time estimates before release."
     },
     {
       "claim": "C578",
@@ -9063,6 +9063,21 @@
       "recommendations": [],
       "status": "independent review pending",
       "scope": "Appraise restricted control condition, country-specific sample sizes and scoring, registration chronology, heterogeneity, missingness and applicability to clinical outcomes."
+    },
+    {
+      "claim": "C630",
+      "package": "B",
+      "priority": "first-pass",
+      "sources": [
+        "E853"
+      ],
+      "theme_ids": [
+        "T23",
+        "T26"
+      ],
+      "recommendations": [],
+      "status": "independent review pending",
+      "scope": "Appraise model fine-tuning, early-CBC exclusions, threshold, encounter vs prediction-level endpoints, alert burden, calibration, clinical-recognition proxy, absence of randomized outcome evaluation and local transportability."
     }
   ]
 }

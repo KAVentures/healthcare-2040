@@ -1,6 +1,6 @@
 {
   "version": "0.3-draft.2",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-15",
   "status": "AI-assisted integrated publication draft; independent review pending",
   "editions": {
     "policymakers": "blueprint/policymakers/BOOK.md",
@@ -624,9 +624,10 @@
         "C246",
         "C247",
         "C248",
-        "C249"
+        "C249",
+        "C630"
       ],
-      "qualification": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect.",
+      "qualification": "Alert acceptance, clinical outcomes and treatment delay differ; preserve stopped-trial safety signal, no pooled effect. Distinguish locally tuned model versions, early-CBC exclusions and encounter/prediction-level discrimination from measured clinical outcomes and actual alert burden.",
       "review_status": "pending"
     },
     {
@@ -689,9 +690,10 @@
         "C271",
         "C272",
         "C273",
-        "C274"
+        "C274",
+        "C630"
       ],
-      "qualification": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold.",
+      "qualification": "Calibration, discrimination, label shift, infrastructure and subgroup effects differ; no model update authorization or universal drift threshold. Distinguish locally tuned model versions, early-CBC exclusions and encounter/prediction-level discrimination from measured clinical outcomes and actual alert burden.",
       "review_status": "pending"
     },
     {
