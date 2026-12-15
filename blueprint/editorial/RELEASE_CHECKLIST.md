@@ -1,12 +1,12 @@
 # Release checklist
 
-Status: working draft. No final publication or independent review completed.
+Status: working draft. No final publication or independent review completed. Current scoped candidate: [15 December short cores](https://github.com/KAVentures/healthcare-2040/tree/c957bed5dc2ce7eba62f3bf167d99ab5d0838480), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--15-december-2026).
 
 | Gate | Required evidence | Current status |
 |---|---|---|
-| Canonical register integrity | Reproducible structural validation; no stale generated outputs | Structural generator and executed function checks available; independent reproduction pending |
-| Primary evidence | Exact locators, extraction and contrary evidence | Selected rechecks; full appraisal pending |
-| Review coverage | Every claim assigned, reviewer scope and completed appraisals | Assignments prepared; reviewers not recruited |
+| Canonical register integrity | Reproducible structural validation; no stale generated outputs | 1,796 release-model, 48 map and 31 core fixture assertions passed in isolated JavaScript; native and independent reproduction pending |
+| Primary evidence | Exact locators, extraction and contrary evidence | Selected rechecks and verified consumer-AI correction; E090 December correction text and full appraisal pending |
+| Review coverage | Every claim assigned, reviewer scope and completed appraisals | 630 claim assignments and 324 core passage units prepared; reviewers not recruited |
 | Scientific certainty | Outcome-specific appraisal and applicability | Not established by structural checks |
 | Mathematical research | Independent proof review, executable model and replication | Independent review pending |
 | Editorial consistency | Material claims and qualifications matched across editions | Passage-level review pending |

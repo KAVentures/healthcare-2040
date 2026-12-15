@@ -1,5 +1,7 @@
 # Shared foundation — v0.1 working draft
 
+Start with the [central argument](CORE_ARGUMENT.md) for the current core-first narrative, or the [candidate scientific viewpoint](VIEWPOINT.md) for its proposed contribution and limits. The overview below is retained as supporting background.
+
 ## The change in design assumptions
 
 Healthcare systems developed under a scarcity of trained cognitive labor and fragmented information. AI may substantially reduce the marginal cost of selected knowledge work. Physical examinations, procedures, nursing capacity, treatment facilities, trust, and accountable high-consequence decisions remain constraints. A good strategy therefore redesigns the pathway around these changing constraints, rather than extrapolating benchmark performance into a claim of autonomous medicine.

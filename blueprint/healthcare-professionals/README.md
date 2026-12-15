@@ -1,6 +1,6 @@
 # Healthcare professionals edition — initial working guide
 
-**[Read the complete first working manuscript → BOOK.md](BOOK.md)**. The original short brief below is retained as a quick introduction; the book is the primary continuous reading path. See the [editorial programme](../editorial/README.md) for review status.
+**[Start with the core edition](CORE.md)** · [Optional extended book](BOOK.md). The original brief below is retained as background; the core is now the primary reading path. Both remain working drafts. See the [current review candidate and release status](../editorial/PUBLICATION_READINESS.md).
 
 The future of healthcare need not mean spending less time with patients. It can mean spending less time copying information and searching through disconnected systems, and more time providing the care that needs you.
 

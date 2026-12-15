@@ -2,7 +2,21 @@
 
 30 November 2026 | 0.3-draft. AI-assisted integration, not peer review. The project is suitable for public discussion as a labeled working draft, not as a scientifically verified final book or endorsed national strategy.
 
-## What this edition changes
+## Current candidate — 15 December 2026
+
+The primary publication scope is the three short core manuscripts, including policy chapter 4A, at [exact review revision c957bed5dc2c](https://github.com/KAVentures/healthcare-2040/tree/c957bed5dc2ce7eba62f3bf167d99ab5d0838480). The extended books, country companions and research library are retained as separately reviewable supporting material; the core review does not certify their contents.
+
+| Current reader manuscript | Narrative words (mechanical count) | Read |
+|---|---:|---|
+| Policy | 10,304 | [Core](../policymakers/CORE.md) |
+| Professional | 2,883 | [Core](../healthcare-professionals/CORE.md) |
+| Public | 2,785 | [Core](../public/CORE.md) |
+
+The [pinned core dossier](core-review/CORE_REPORT.md) identifies 324 passage units, including 134 cue-bearing units without a canonical footnote. These are review-routing counts, not counts of unsupported claims or completed appraisals. The latest policy layout replaces a wide table with fourteen sections. The shared ledger has 853 source records and 630 claims, not 853 independent studies. All proposed independent review remains outstanding.
+
+**Immediate release dependencies:** retrieve and reconcile the E090 December correction before relying on its original numerical results; independently appraise the core empirical anchors and compare economic assumptions against local service data; test comprehension/accessibility with actual readers; reproduce the native checks; verify rendered exports; obtain author approval. Keep the 2030–2040 scenarios conditional and do not claim independent endorsement. The current [release checklist](RELEASE_CHECKLIST.md) is the decision record. Historical snapshots below are retained for provenance, not current scope or counts.
+
+## What this edition changes (historical 30 November snapshot)
 
 Research additions previously clustered near the ends of the books are relocated into their relevant chapters. The policy edition now connects institutional readiness to a six-decision policy agenda, the first budget, first 100 days and public outcome reporting. Professional and public editions explain the corresponding responsibilities and access commitments. Existing technical research remains available rather than being repeated in full.
 

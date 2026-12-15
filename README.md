@@ -10,6 +10,8 @@ Healthcare 2040 is an independent research and policy initiative exploring a con
 
 ## Read the blueprint
 
+Start with the [central argument](blueprint/shared-foundation/CORE_ARGUMENT.md), then choose the short core edition for your audience. The extended books are optional research-rich companions.
+
 | Audience | Core edition | Extended edition |
 |---|---|---|
 | Policymakers and health-system leaders | [Policy blueprint](blueprint/policymakers/CORE.md) | [Detailed policy and implementation book](blueprint/policymakers/BOOK.md) |
@@ -47,6 +49,6 @@ Each core edition presents the central argument for its audience. The optional e
 
 ## Publication status
 
-The blueprint and viewpoint are AI-assisted working drafts awaiting independent scientific appraisal and final author approval. They do not constitute clinical guidance, adopted government policy or verified forecasts. See [authorship and AI disclosure](AUTHORSHIP.md), [editorial review priorities](blueprint/editorial/CORE_FIRST.md) and [publication gates](blueprint/editorial/REVIEW_GATES.md).
+The blueprint and viewpoint are AI-assisted working drafts awaiting independent scientific appraisal and final author approval. They do not constitute clinical guidance, adopted government policy or verified forecasts. See [authorship and AI disclosure](AUTHORSHIP.md), [current review candidate and remaining decisions](blueprint/editorial/PUBLICATION_READINESS.md) and [release checklist](blueprint/editorial/RELEASE_CHECKLIST.md). The [15 December pinned manuscripts](https://github.com/KAVentures/healthcare-2040/tree/c957bed5dc2ce7eba62f3bf167d99ab5d0838480) and [passage-level core review dossier](blueprint/editorial/core-review/CORE_REPORT.md) identify the exact text to be independently appraised.
 
 The country material is a set of proposals for local adaptation, not an internationally reviewed consensus. Independent contributors from different health systems, community and patient representatives, and methodological criticism are particularly welcome.
