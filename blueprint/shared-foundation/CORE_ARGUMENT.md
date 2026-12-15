@@ -12,7 +12,7 @@ The goal is not to maximize AI use. It is to make appropriate healthcare easier 
 
 A diagnostic system can perform well while patients still fail to receive necessary care. The unit of improvement should be the patient pathway: identification of need, appropriate decision, completed action and subsequent outcomes. Completion means appropriate care or an informed decision not to proceed, not mandatory treatment.
 
-A concrete example is the ACCESS randomized trial of diabetic eye screening in youth. Screening completion was 81/81 in the point-of-care group versus 18/82 in the analyzed conventional-referral group. Of 25 participants in the intervention group with a positive result, 16 attended an eye-care-provider visit within six months. The two endpoints are different. The trial does not establish improved long-term vision or treatment completion. [Source E107; claims C029 and C542](../../evidence/SOURCES.md#e107).
+A concrete example is the ACCESS randomized trial of diabetic eye screening in youth. Screening completion was 81/81 in the point-of-care group versus 18/82 in the analyzed conventional-referral group. Of 25 participants in the intervention group with an abnormal result, 16 attended an eye-care-provider visit within six months. The two endpoints are different. The trial does not establish improved long-term vision or treatment completion. [Source E107; claims C029 and C542](../../evidence/SOURCES.md#e107).
 
 Purchasers, provider networks, ministries, district programmes and relevant consumer-facing operators should therefore specify the eligible population, access and completion endpoints, reasons for non-completion, patient-relevant outcomes, adverse effects and costs. Preserve the denominator when patients are lost to follow-up.
 

@@ -17,11 +17,11 @@ That is the future Healthcare 2040 wants to help build. Artificial intelligence 
 
 Computers can help with tasks such as interpreting some medical images, organizing records and preparing explanations. Newer AI systems can also work with language and help people consider possible answers. Researchers are investigating when these tools actually improve care.
 
-One study of young people with diabetes is a good illustration. All 81 participants offered an automated eye examination at their diabetes clinic completed screening. In the comparison group, 18 out of 82 analyzed participants completed it. But of the 25 young people whose examination showed a problem in the first group, only 16 attended a follow-up visit within six months. [^hc-e107]
+One study of young people with diabetes is a good illustration. All 81 participants offered an automated eye examination at their diabetes clinic completed screening. In the comparison group, 18 out of 82 analyzed participants completed it. But of the 25 young people with an abnormal result in the first group, only 16 attended a follow-up visit with an eye-care provider within six months. [^hc-e107]
 
 Making an examination easier to obtain was useful. The next step was still important, and the study did not establish better long-term vision. Both facts deserve attention.
 
-Other research has produced less encouraging results. A trial of AI that prioritized chest X-rays for possible lung cancer found that the median time to a CT scan was 53 days in both groups. [^hc-e234] A trial of generative-AI decision support in Kenyan primary care did not establish that it reduced treatment failure compared with the control group. [^hc-e006]
+Other research has produced less encouraging results. A trial of AI that prioritized chest X-rays for possible lung cancer found that the median time to a CT scan was 53 days in both groups. [^hc-e234] A trial of generative-AI decision support in Kenyan primary care did not establish that it reduced treatment failure within 14 days compared with usual care. [^hc-e006]
 
 We should learn from successes and disappointing results alike. Better technology does not guarantee better healthcare, but careful evaluation can help identify where it really makes a difference.
 
