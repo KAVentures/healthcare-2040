@@ -608,6 +608,8 @@ Patients should have accessible ways to raise concerns and ask for human review,
 
 ## Healthcare technology should improve without losing reliability
 
+A later study of an updated hospital sepsis alert found better risk discrimination after local tuning, but many alerts still did not correspond to sepsis. Some early cases without blood-count data were excluded, and the study did not test whether patients had better outcomes. [^hc-e853]
+
 A proposed healthcare service should check changes before and after releasing new technology and retain an accessible human alternative. One study found that differences in the data pipeline contributed to a gap between earlier and prospective model performance; another found stable monitored performance over a year.[^hc-e572][^hc-e573] These are not guarantees about individual care. Patients should be able to raise concerns and obtain appropriate follow-up when technology changes. [Research programme](../../research/evidence-pilots/lifecycle-assurance/README.md).
 
 ## Medication review should support your health and choices
@@ -1631,3 +1633,5 @@ These footnotes reproduce the project's registered source records for the cited 
 [^hc-e037]: Afshar M, Baumann MR, Resnik F, et al. A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being. NEJM AI. 2025;2(12). https://doi.org/10.1056/aioa2500945 ; https://pubmed.ncbi.nlm.nih.gov/41625485/ [Source record E037](../../evidence/SOURCES.md#e037).
 
 [^hc-e851]: Etagiuri A, Chaudhry D, van der Merwe J, Nickol M, van der Merwe JM. Evaluating the Impact of Artificial Intelligence Scribes on Clinical Workflow and Documentation Quality: A Randomized Controlled Trial. J Arthroplasty. 2026;41(12):3586–3592. https://doi.org/10.1016/j.arth.2026.03.069 ; https://pubmed.ncbi.nlm.nih.gov/41935758/ [Source record E851](../../evidence/SOURCES.md#e851).
+
+[^hc-e853]: Wong A, Currey D, Schwinne M, et al. Multicenter Prospective Validation of an Updated Proprietary Sepsis Prediction Model. JAMA Netw Open. 2026;9(2):e260181. https://doi.org/10.1001/jamanetworkopen.2026.0181 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12949446/ [Source record E853](../../evidence/SOURCES.md#e853).
