@@ -308,3 +308,7 @@ E007 final identity and earlier report linkage refined; E037 primary abstract di
 ## 11 December 2026 — current core review freeze
 
 The current queue and report pin [c3634de6aeb4](https://github.com/KAVentures/healthcare-2040/tree/c3634de6aeb436505bd9bcc0432b99ca6dee9178). 516 classified units, 188 with canonical footnotes, 328 without (146 with broad lexical cues), 167 distinct source IDs. All units remain unreviewed. Exact pure compiler replay and 27 fixture assertions passed. The previous delirium snapshot is historical. No native CLI execution, independent semantic review, audience testing or publication approval claimed.
+
+## 15 December 2026 — actual short-core freeze
+
+The [release-core dossier](core-review/CORE_REPORT.md) now pins d15a0c26bf841ba26d6885972e1b9cfd4bbc3241, covering 269 units across the three CORE.md manuscripts, including 4A. The earlier 516-unit dossier covered BOOK.md, not the public-facing cores. 31 fixture assertions and deterministic replay passed using actual repository source and retrieved pinned Git blobs in isolated JS; native CLI execution remains pending. All review units remain unreviewed. A [targeted correction sweep](CORE_FIRST.md#15-december-2026--targeted-release-core-evidence-and-correction-sweep) identified the new 12 December E090 correction, whose full text remains unavailable; reconcile before release. No independent review, final author approval or public final release claimed.
