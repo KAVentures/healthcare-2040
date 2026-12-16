@@ -87,8 +87,8 @@ At this structural checkpoint all 210 theme-to-edition entries resolved to 232 h
 
 | Edition | Approximate whitespace-delimited words | Footnote definitions | Unresolved | Duplicate | Unused | Unknown source IDs | Missing canonical link fragment |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| policymakers | 51708 | 469 | 0 | 0 | 0 | 0 | 0 |
-| healthcare-professionals | 40814 | 346 | 0 | 0 | 0 | 0 | 0 |
+| policymakers | 51701 | 469 | 0 | 0 | 0 | 0 | 0 |
+| healthcare-professionals | 40836 | 346 | 0 | 0 | 0 | 0 | 0 |
 | public | 37975 | 309 | 0 | 0 | 0 | 0 | 0 |
 
 Lexical checks do not determine scientific claim support, citation completeness, actual accessibility or editorial quality. Counts include bibliographies.
