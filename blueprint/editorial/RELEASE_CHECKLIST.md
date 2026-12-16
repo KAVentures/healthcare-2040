@@ -1,6 +1,6 @@
 # Release checklist
 
-Status: working draft. No final publication or independent review completed. Current scoped candidate: [15 December short cores](https://github.com/KAVentures/healthcare-2040/tree/c957bed5dc2ce7eba62f3bf167d99ab5d0838480), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--15-december-2026).
+Status: working draft. No final publication or independent review completed. Current scoped candidate: [16 December short cores](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--16-december-2026).
 
 | Gate | Required evidence | Current status |
 |---|---|---|
