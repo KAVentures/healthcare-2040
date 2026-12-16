@@ -2,19 +2,19 @@
 
 30 November 2026 | 0.3-draft. AI-assisted integration, not peer review. The project is suitable for public discussion as a labeled working draft, not as a scientifically verified final book or endorsed national strategy.
 
-## Current candidate — 15 December 2026
+## Current candidate — 16 December 2026
 
-The primary publication scope is the three short core manuscripts, including policy chapter 4A, at [exact review revision c957bed5dc2c](https://github.com/KAVentures/healthcare-2040/tree/c957bed5dc2ce7eba62f3bf167d99ab5d0838480). The extended books, country companions and research library are retained as separately reviewable supporting material; the core review does not certify their contents.
+The primary publication scope is the three short core manuscripts, including policy chapter 4A, at [exact review revision 2f8fdd5e6e7b](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1). The extended books, country companions and research library are retained as separately reviewable supporting material; the core review does not certify their contents.
 
 | Current reader manuscript | Narrative words (mechanical count) | Read |
 |---|---:|---|
-| Policy | 10,304 | [Core](../policymakers/CORE.md) |
-| Professional | 2,883 | [Core](../healthcare-professionals/CORE.md) |
-| Public | 2,785 | [Core](../public/CORE.md) |
+| Policy | 10347 | [Core](../policymakers/CORE.md) |
+| Professional | 2897 | [Core](../healthcare-professionals/CORE.md) |
+| Public | 2785 | [Core](../public/CORE.md) |
 
 The [pinned core dossier](core-review/CORE_REPORT.md) identifies 324 passage units, including 134 cue-bearing units without a canonical footnote. These are review-routing counts, not counts of unsupported claims or completed appraisals. The latest policy layout replaces a wide table with fourteen sections. The shared ledger has 853 source records and 630 claims, not 853 independent studies. All proposed independent review remains outstanding.
 
-**Immediate release dependencies:** retrieve and reconcile the E090 December correction before relying on its original numerical results; independently appraise the core empirical anchors and compare economic assumptions against local service data; test comprehension/accessibility with actual readers; reproduce the native checks; verify rendered exports; obtain author approval. Keep the 2030–2040 scenarios conditional and do not claim independent endorsement. The current [release checklist](RELEASE_CHECKLIST.md) is the decision record. Historical snapshots below are retained for provenance, not current scope or counts.
+**Immediate release dependencies:** E090 December correction is now reconciled (see [record](CORE_FIRST.md#16-december-2026--e090-correction-reconciled)); independently appraise the core empirical anchors and compare economic assumptions against local service data; test comprehension/accessibility with actual readers; reproduce the native checks; verify rendered exports; obtain author approval. Keep the 2030–2040 scenarios conditional and do not claim independent endorsement. The current [release checklist](RELEASE_CHECKLIST.md) is the decision record. Historical snapshots below are retained for provenance, not current scope or counts.
 
 ## What this edition changes (historical 30 November snapshot)
 
@@ -337,4 +337,9 @@ The revised short-core dossier pins [14c95fc3337f](https://github.com/KAVentures
 
 ## 15 December 2026 — reader layout and balanced version-specific evidence
 
-The short-core review candidate is pinned at [c957bed5dc2c](https://github.com/KAVentures/healthcare-2040/tree/c957bed5dc2ce7eba62f3bf167d99ab5d0838480). The policy application matrix has been converted into fourteen readable sections, preserving all 84 cells after evidence corrections. Consumer AI references now distinguish 1,298 recruited adults from 2,400 simulated responses and the verified April publisher correction (figure-axis labels only); the 2026 prospective sepsis model evaluation is included alongside the older external validation, with explicit exclusions, local tuning, predictive values and absence of an outcome evaluation. E090's December correction remains inaccessible; its original estimates remain flagged in the registry. The exact release-model checks passed 1,796 assertions without errors or warnings; cross-edition review-map checks passed 48 assertions; core fixture checks passed 31 assertions and deterministic replay. These are isolated JavaScript executions of repository models using Git blobs, not native filesystem/CI runs or independent scientific appraisal. All review units remain unreviewed. Actual rendering, independent clinical and economic review, audience feedback and final author approval remain outstanding.
+The short-core review candidate is pinned at [c957bed5dc2c](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1). The policy application matrix has been converted into fourteen readable sections, preserving all 84 cells after evidence corrections. Consumer AI references now distinguish 1,298 recruited adults from 2,400 simulated responses and the verified April publisher correction (figure-axis labels only); the 2026 prospective sepsis model evaluation is included alongside the older external validation, with explicit exclusions, local tuning, predictive values and absence of an outcome evaluation. E090's December correction remains inaccessible; its original estimates remain flagged in the registry. The exact release-model checks passed 1,796 assertions without errors or warnings; cross-edition review-map checks passed 48 assertions; core fixture checks passed 31 assertions and deterministic replay. These are isolated JavaScript executions of repository models using Git blobs, not native filesystem/CI runs or independent scientific appraisal. All review units remain unreviewed. Actual rendering, independent clinical and economic review, audience feedback and final author approval remain outstanding.
+
+
+## 16 December 2026 — E090 correction reconciled
+
+Current review candidate: [2f8fdd5e6e7b](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1). The 12 December author correction text was retrieved and reconciled with Table 2: 178 AI-assisted and 197 conventional-resource physician cases, 375 total. No effect-estimate revision is described. The original effect estimates are restored with explicit simulated-task and independent appraisal limits. The registry and packets were regenerated: 1,796 structural assertions, 48 map assertions and 31 core fixtures passed; deterministic core replay passed. Publisher PDF visual rendering remained unavailable. The historical 15 December correction access blocker is superseded; independent scientific appraisal, native execution, actual reader feedback, rendered exports and author approval remain outstanding.

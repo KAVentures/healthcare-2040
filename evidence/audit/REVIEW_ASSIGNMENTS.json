@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "notice": "All registered claims at this revision have one proposed primary review assignment. No reviewers appointed; no independent appraisal completed.",
   "packages": [
     {
@@ -408,7 +408,7 @@
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. Obtain 12 Dec 2026 author correction, reconcile case counts and original score/time estimates before release."
+      "scope": "Review assignment only; not a claim that the proposition is used in each edition or verified. December correction retrieved; confirm corrected case counts and reported estimates in final publisher version; independently appraise allocation, repeated cases, rubric, uncertainty, time and transfer."
     },
     {
       "claim": "C027",
@@ -8316,7 +8316,7 @@
       ],
       "recommendations": [],
       "status": "independent review pending",
-      "scope": "Appraise secondary time and standalone contrast, full methods, correction and limits on clinical transfer. Obtain 12 Dec 2026 author correction, reconcile case counts and original score/time estimates before release."
+      "scope": "Appraise secondary time and standalone contrast, full methods, correction and limits on clinical transfer. December correction retrieved; confirm corrected case counts and reported estimates in final publisher version; independently appraise allocation, repeated cases, rubric, uncertainty, time and transfer."
     },
     {
       "claim": "C578",
