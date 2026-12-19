@@ -2,6 +2,12 @@
 
 30 November 2026 | 0.3-draft. AI-assisted integration, not peer review. The project is suitable for public discussion as a labeled working draft, not as a scientifically verified final book or endorsed national strategy.
 
+## Editorial update — 19 December 2026
+
+The [accelerated AI futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) and its integrations into the three core and extended editions are proposed editorial changes after the pinned 16 December candidate. The earlier review revision, passage counts and word counts below remain historical; they do not describe or certify this revision. The additional discontinuous-acceleration stress case is conditional, not a forecast or additional numeric effect estimate. It is motivated by industry commentary, not new clinical evidence. The empirical ledger and existing quantitative assumptions have not changed.
+
+Before a new publication freeze, review the new passages for scope, consistency with the existing scenarios, scientific uncertainty, patient safety, international feasibility, source attribution and accessibility; regenerate the passage-level review dossier and manuscript exports using the native release workflow. The new material has not undergone independent appraisal or final author approval. Do not silently substitute the updated manuscripts for the previously pinned review version.
+
 ## Current candidate — 16 December 2026
 
 The primary publication scope is the three short core manuscripts, including policy chapter 4A, at [exact review revision 2f8fdd5e6e7b](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1). The extended books, country companions and research library are retained as separately reviewable supporting material; the core review does not certify their contents.
