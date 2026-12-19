@@ -9,6 +9,10 @@
 
 This is a vision of what healthcare could become, based on a developing research project. It is not a promise of future services or advice about your own health. The same evidence supports the editions for healthcare professionals and policymakers. Independent scientific review is still needed.
 
+### The future could arrive sooner than we expect
+
+2040 is a horizon, not a waiting period. AI could become much more useful at several important tasks within a few years, or progress unevenly. Health services should be ready to test useful advances and make them accessible fairly. You should still have a choice of human care and be able to discuss AI-generated information or experimental treatment claims with a professional. Faster discovery is promising, but new treatments still need trustworthy testing and safe delivery. Read the [core edition](CORE.md) and our [conditional futures proposal](../shared-foundation/ACCELERATED_AI_FUTURES.md).
+
 ## How to read this draft
 
 You can read the first ten chapters as a complete introduction. The later chapters explore individual services, evidence methods and detailed implementation questions; they are optional for understanding the main vision.
