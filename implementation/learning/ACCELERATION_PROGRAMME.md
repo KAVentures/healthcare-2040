@@ -54,6 +54,12 @@ Measure incoming evidence work, available review time, rework, unresolved items 
 
 These are planning horizons, not predicted capability or authorization dates. An improved method can be investigated earlier; a deficient one remains deficient.
 
+## When evidence and model updates arrive in bursts
+
+AI-assisted research and model development could accelerate the arrival of candidates without accelerating the generation of trustworthy clinical evidence to the same degree. Maintain a risk- and value-prioritized appraisal queue, versioned comparators and surge capacity for material changes. Use AI to assist evidence discovery and reproducibility checks, but retain independent authority and record negative results. Clinical agents must not grant themselves wider scope or approve their own successors.
+
+The [accelerated AI futures framework](../../blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) separates understanding, deployment and benefit gaps, and proposes a release-burst exercise and measures for appraisal backlog and time to actual benefit.
+
 ## Programme indicators
 
 Report time from question to justified decision and actual benefit; recall of consequential evidence, extraction and applicability errors, review corrections and introduced errors; actual clinical outcome and harms; negative and rejected decisions; complete costs and access; and time to correct affected workflows. Distinguish retrospective case evaluations from prospective effects. Avoid incentives to select easy questions, exaggerate effect sizes or suppress negative findings.
