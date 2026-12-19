@@ -18,6 +18,12 @@ Use synthetic patients and fake credentials in isolated environments. Test wrong
 
 Detection of suspicious language is only one possible layer. Positive authorization should be enforced regardless of whether a detector identifies malicious intent. A tool call that looks ordinary may still be outside its purpose. A generated explanation of why it is necessary does not establish authority.
 
+## Accelerating capability and accumulated security risk
+
+Assume neither stable model behavior nor a fixed external threat environment. A more capable agent may amplify the consequences of excessive permissions, a compromised dependency or inaccurate state. Inventory critical clinical dependencies and legacy systems, assign remediation and continuity owners, isolate authority, and exercise safe degraded operation. Prioritize defensive testing and mitigation by clinical consequence rather than a count of alerts. The exercise should verify actual care continuity, unresolved patient obligations and restoration, not merely service uptime.
+
+Re-evaluate material changes in model, tool, infrastructure and policy, including their interactions. Keep defensive and development environments separate from live clinical authority. Rapid releases must not cause unreviewed privilege expansion, unbounded resource consumption or silent loss of audit records. Independently check privacy and downstream disclosure risk as agent-assisted information aggregation becomes more capable. See [discontinuous AI progress](../../blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md). These are proposed defensive controls, not evidence that the risks have been eliminated.
+
 ## Resilience
 
 Model-provider failover can change behavior and must be pre-evaluated. A fallback model is not automatically suitable. Clinical service downtime planning must include actual alternative routes, trained staff, state preservation and reconciliation. Record the impact of partial outages and queue peaks rather than just API uptime.
