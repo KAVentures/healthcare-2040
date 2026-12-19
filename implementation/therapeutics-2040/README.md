@@ -23,6 +23,12 @@ The objective is to increase meaningful health improvement per unit of scarce re
 
 See [supplemental evidence](../../research/evidence-reviews/2026-therapeutic-innovation.md). No actual research subjects, interventions, clinical advice or biological experimental protocols.
 
+## Prepare for rapidly compounding discovery
+
+If AI substantially accelerates hypothesis generation and candidate design, experimental validation, recruitment, manufacturing, independent evidence review and equitable access may become relatively more limiting. Compare integrated discovery-to-delivery organizations with alternative arrangements, including their conflicts of interest, reproducibility, opportunity costs and failure rates. Do not equate in silico results with proven therapies or transfer software productivity rates into clinical development forecasts.
+
+Plan for patients encountering AI-generated experimental-treatment claims. Provide nonjudgmental assessment, adverse-event reporting, reliable trial navigation and lawful access where appropriate, while retaining independent assessment, product quality and consent. The [accelerated AI futures framework](../../blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) describes the stress case; it provides no experimental procedures or authorization.
+
 ## Quantitative and research companion
 
 [Stage capacity laboratory](../../research/simulations/therapeutic-translation/README.md) · [WP032](../../research/working-papers/032-therapeutic-translation.md) · [Comparative protocol](../../research/protocols/therapeutic-translation.md) (H85–H87). Fictional resource accounting only, not a drug-development or treatment forecast.
