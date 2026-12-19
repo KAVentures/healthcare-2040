@@ -13,6 +13,16 @@ Imagine also that the people caring for you have more time to listen. They spend
 
 That is the future Healthcare 2040 wants to help build. Artificial intelligence may make useful medical knowledge much easier to access. But the technology is only part of the solution. A person still needs a suitable examination, medicine, treatment or someone to talk to. The healthcare system has to provide those things.
 
+### What if the future arrives sooner?
+
+We chose 2040 as a horizon, not a date when change has to begin. AI could become much more useful at several important tasks within a few years. It could also progress more slowly than enthusiasts expect, or work well in one setting but not another. Better results on a computer test do not automatically mean better care for you.
+
+Imagine being able to ask a trustworthy service about your health at any time, with different computer tools working together to check information, help you understand choices and connect you with real care. Your healthcare team would still be responsible for the care it provides. You should be able to speak to a person, choose what information you share and obtain examinations and treatments when needed.
+
+AI may also help scientists investigate diseases and develop new treatments faster. Those discoveries still need reliable testing, safe manufacturing and fair access. If an AI suggests an experimental treatment, that does not show that it is safe or effective; you should be able to discuss it openly with a qualified professional and learn about legitimate options.
+
+We want health services to prepare now, so that useful advances can reach people promptly and not only those who can pay for the newest technology. See our [conditional futures and preparedness proposal](../shared-foundation/ACCELERATED_AI_FUTURES.md).
+
 ## 2. What is changing already?
 
 Computers can help with tasks such as interpreting some medical images, organizing records and preparing explanations. Newer AI systems can also work with language and help people consider possible answers. Researchers are investigating when these tools actually improve care.
