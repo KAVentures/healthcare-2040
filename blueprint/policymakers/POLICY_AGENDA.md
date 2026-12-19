@@ -10,6 +10,10 @@ Three choices are urgent. First, identify where better cognition can remove a re
 
 The policy programme should be judged by appropriate care completed, clinical outcomes, avoidable burden, financial protection and equity. It should not be judged by model adoption, licenses purchased or the number of autonomous actions.
 
+## Preparedness for rapid capability changes
+
+These six decisions should be resilient to discontinuous progress. Maintain a capability watch, independently evaluated candidate configurations, modular integration, supported fallback versions, and a risk-prioritized appraisal queue. Exercise a scenario in which multiple useful capabilities improve before existing evaluations finish. Reallocate appraisal and receiving capacity without relaxing prospective evidence, local authority or patient rights. Publish delays from independently reproduced capability to decision, from decision to service, and from service to appropriate care. The [conditional futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) supplies triggers and proposed measures. This is a preparedness provision across the six decisions, not a seventh evidence-backed recommendation.
+
 ## 1. Make independent evaluation a shared service
 
 **Decision:** assign an existing or appropriately constituted independent clinical and methods network to evaluate defined AI-enabled services. Fund a common method, versioned evidence packages, and local applicability assessment. Prioritize task envelopes where better performance could substantially improve care.
