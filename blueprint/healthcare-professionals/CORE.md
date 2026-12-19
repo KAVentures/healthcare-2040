@@ -13,6 +13,16 @@ That is the objective of Healthcare 2040. The aim is better care and a better wo
 
 Start with a real clinical or operational problem. Describe the affected patients, the work involved, and how the service currently performs. Ask which part could be simplified, which part needs specialist judgment, and which part depends on resources elsewhere. Some solutions will involve AI; others will be conventional service improvement.
 
+### When clinical AI improves faster than institutions
+
+Healthcare 2040 is not a proposal to wait until 2040. Several major AI capabilities could improve in a short period, even before 2030, although that does not establish that safe clinical autonomy will arrive on the same schedule. Your service should be able to test a new configuration promptly, learn from its failures and change practice only when evidence and lawful responsibility support it.
+
+Instead of a single chatbot, future teams may work with coordinated reasoning, evidence appraisal, independent verification, authorized execution and follow-up services. A clinician may need to supervise an exception or assess a patient in person rather than repeat every cognitive step. Compare that workflow with a single model and ordinary clinical work; more agents or more review steps do not automatically improve safety. Confirm actual orders, results and handoffs, preserve competence and know how to recover care during an outage.
+
+Patients may bring useful information from more capable external services, or ask about experimental treatments suggested by AI. Discuss the evidence without judgment, identify uncertainty, offer lawful trial or specialist pathways when appropriate, and avoid confusing computational plausibility with proven treatment. Faster discovery and patient access make professional assessment, physical care, independent verification and continuity more important, not less.
+
+See the [accelerated AI futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) for conditional scenarios and practical preparedness exercises.
+
 ## 2. What the evidence tells us
 
 Medical AI covers different kinds of tools. An image detector, a language model that supports reasoning, and a system that executes orders have different failure modes. Assess the exact tool, patient group, task and workflow.

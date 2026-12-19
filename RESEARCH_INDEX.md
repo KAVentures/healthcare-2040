@@ -298,6 +298,10 @@ Existing license: [MIT](LICENSE). Third-party works and datasets retain their ow
 
 [Responsibility 2040 programme](implementation/responsibility-2040/README.md) · [Official legal source orientation](research/evidence-reviews/2026-clinical-authority.md) · [Comparative research protocol](research/protocols/clinical-authority.md) · [Synthetic scope audit](implementation/responsibility-2040/scope-audit/README.md). Proposals and structural research only, not legal advice or clinical authority.
 
+## Discontinuous AI progress and institutional preparedness
+
+[Conditional futures and operational framework](blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md): four futures, distinct understanding/deployment/benefit gaps, event-triggered decisions, coordinated clinical services, rapid model succession, scientific translation, equity and eight preparedness exercises. Editorial stress scenario; no new empirical effect estimates, forecast or clinical authorization.
+
 ## AI-accelerated therapeutic innovation and translation
 
 [Therapeutic programme](implementation/therapeutics-2040/README.md) · [Evidence note](research/evidence-reviews/2026-therapeutic-innovation.md) · [Research protocol](research/protocols/therapeutic-translation.md) · [Quantitative laboratory](research/simulations/therapeutic-translation/README.md) · [WP032](research/working-papers/032-therapeutic-translation.md). Supplemental sources pending canonical extraction; no clinical authority or forecast.

@@ -35,6 +35,10 @@ A minister does not need to approve a prediction about future AI in order to inv
 
 The comparison is not innovation against a perfect status quo. It is one actual, eligible service against feasible alternatives, including ordinary care improvement. This is the principle that should guide the entire programme.
 
+### A contingency for faster-than-expected progress
+
+2040 is the planning horizon, not the earliest date for transformation. The [accelerated AI futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) considers several useful capability thresholds being crossed within a short period, potentially as early as 2028–2030. It is an additional preparedness stress case, not an empirical forecast or another quantitative effect estimate. Institutional understanding, deployment and benefit may lag at different rates; fund independent evaluation, modular integration, receiving capacity and a rapid review mechanism now. Prepare for coordinated virtual teams, rapid successor models and accelerated discovery, while retaining independent approval, actual care completion, equitable access and security. Advance, pause or reverse on evidence, not calendar dates. See also the [updated core edition](CORE.md).
+
 ## 1. Why a new operating model is needed
 
 The healthcare problem is not only the price of treatment. It is also whether appropriate care can be reached, whether information follows the patient and whether the system has sufficient resources to complete its responsibilities. WHO's 2025 monitoring report estimates that 4.6 billion people were not fully covered by essential health services in 2023 and 2.1 billion faced financial hardship from out-of-pocket spending in 2022. These are separate measures with potentially overlapping populations, not a count of people for whom a particular technology would work ([C046–C047](../../evidence/claims.json), [E121](../../evidence/SOURCES.md#e121), [WHO summary](https://www.who.int/teams/health-financing-and-economics/global-monitoring-report/2025)). [^hc-e121][^hc-e155]

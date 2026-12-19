@@ -37,6 +37,10 @@ The country companions apply the same global evidence and six decisions; they ar
 - Expand AI's role when evidence supports it, preserving choice, accountability and continuity.
 - Build interoperable services that can learn, adapt and replace technologies.
 
+## Preparing for faster-than-expected progress
+
+[Discontinuous AI progress and institutional preparedness](blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) adds a conditional stress scenario to the existing futures, with evidence-triggered decisions, coordinated AI teams, scientific translation, patient choice and equitable access. 2040 is the planning horizon, not a deadline or an assumption that transformation cannot occur sooner.
+
 ## Implementation
 
 [Vision](VISION.md) · [Six policy decisions](blueprint/policymakers/POLICY_AGENDA.md) · [Implementation roadmap](implementation/ROADMAP.md) · [Sweden programme](systems/sweden/IMPLEMENTATION_2040.md) · [Comparative futures and study design](systems/COMPARATIVE_PILOT_MATRIX.md)

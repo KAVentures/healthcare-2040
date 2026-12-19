@@ -28,6 +28,16 @@ In a slow-capability future, retain clinician-led intake and decision-making whi
 
 **Expected effects:** the [evidence and planning chapter](#4a-expected-effects-what-health-systems-should-plan-for) distinguishes today's measured results, first-year operational assumptions and quantitative 2030/2040 scenarios. Early benefits are likely to be application-specific rather than universal: modest documentation relief, potentially large changes to reading workload in selected validated screening programmes, and still-uncertain outcomes from clinical reasoning and consumer AI.
 
+### Prepare for discontinuous acceleration
+
+The year 2040 is a strategic horizon, not a calendar gate. In addition to slow, uneven and high-capability futures, consider a fourth preparedness stress case: multiple major cognitive and execution capabilities cross useful thresholds in a short period, potentially as early as 2028–2030. Such progress is not a forecast of safe clinical autonomy. The existing numerical planning ranges remain unchanged; no probability or staffing estimate is assigned to this additional case.
+
+Distinguish the gap between available capability and institutional understanding, the gap between understanding and deployment, and the gap between deployment and patient benefit. A ministry or provider should maintain a versioned capability and evidence watch, reusable independent evaluation, modular procurement, receiving capacity and a funded rapid-assessment mechanism. Move through appropriate evidence and authority gates as soon as justified, not according to fixed dates; keep the ability to pause, revert or retain an older version. Publish actual decision delays and unresolved risks, not merely numbers of deployed agents.
+
+A more radical future may involve virtual teams of reasoning, verification, execution, coordination and learning services, coupled to physical care and accountable professionals. Compare these architectures with simpler alternatives on clinical outcomes, correlated errors, cost and resilience. Faster scientific discovery could move the limiting constraint into experiments, trials, manufacturing or access. Prepare shared validation and trial capacity, lawful personalized-therapy pathways and independent surveillance without relaxing evidence or product quality.
+
+Avoid an acceleration divide between well-resourced institutions and those unable to evaluate or afford useful technologies. Support pooled evaluation, local-language access, open and portable interfaces, and proportionate security and biosafety governance. The [discontinuous-progress framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) provides concrete triggers, design options, cross-system priorities and first-year exercises.
+
 ## 1. Why a new operating model is needed
 
 Healthcare systems ration scarce resources through appointments, referral pathways, geography, budgets and professional time. The WHO–World Bank 2025 monitoring report estimates that 4.6 billion people lacked full coverage of essential services in 2023. [^hc-e121] This describes an important access gap; it does not identify a population that AI alone can serve.

@@ -38,6 +38,12 @@ Consumer AI already reaches patients outside institutional procurement. An optio
 
 The downstream-capacity proposition is a hypothesis, not a result established by the trial illustrations above. A comparative study should vary access to a feasible capacity package as well as AI support and measure actual appropriate outcomes, alternative mechanisms and harms. The [comparative study plan](../../systems/COMPARATIVE_PILOT_MATRIX.md) proposes this test.
 
+## Prepare for abrupt progress, not only gradual adoption
+
+2040 is the planning horizon, not the earliest plausible date for transformation. In a discontinuous-acceleration stress scenario, several important capabilities could cross useful thresholds within a short period, potentially as early as 2028–2030. This is not a forecast of clinical autonomy. The gap between capability, institutional understanding, deployment and actual patient benefit could widen markedly. Institutions should be ready to evaluate and integrate useful improvements quickly, without skipping independent clinical evidence or assuming that scientific and physical constraints disappear.
+
+The future may involve coordinated teams of AI services rather than individual assistants, continuously accessible patient information and much faster scientific discovery. The central obligation remains the same: translate trustworthy intelligence into appropriate care. Protect against concentration of access, security and privacy failures, and uncontrolled changes in clinical authority. The [accelerated AI futures framework](ACCELERATED_AI_FUTURES.md) sets out four conditional futures, event-triggered decisions, organizational design and preparedness measures.
+
 ## A practical transition
 
 Begin with one pathway and a named service owner. Establish the baseline and a realistic conventional comparator. Specify the AI role, permitted actions, handoffs, accessible alternatives, clinical responsibility and fallback. Budget receiving capacity and define how outcomes will be collected. Evaluate prospectively when warranted, monitor harms and unequal access, and expand only when the evidence and local authority support doing so. Stop or redesign an intervention if its intended benefit fails to materialize or it creates unacceptable harm.

@@ -28,6 +28,12 @@ These functions may use different software, models or people. A deterministic ru
 
 2037–2040: expand proven configurations and retire inferior ones. The horizon is aspirational; evidence may permit much earlier progression or require restriction.
 
+## Coordinated virtual teams and rapid model succession
+
+Prepare for capability gains that arrive outside the four planning periods. When several agent functions become feasible simultaneously, compare composed teams with simpler architectures rather than assuming that coordination improves outcomes. Assign a named owner to each clinical obligation, enforce permissions independently of model output, bound resources and termination, check actual execution and reconcile incomplete work after failure. Measure correlated errors, latency, correction value and full-service costs.
+
+Evaluate successor versions in isolation, record material changes and test the combined pathway before modifying live scope. No deployed agent may authorize itself, silently change policy or approve its own successor. See the [discontinuous-progress framework](../../blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) for release triggers and stress cases.
+
 ## Design modules
 
 - [Reasoning and verification](REASONING_AND_VERIFICATION.md)

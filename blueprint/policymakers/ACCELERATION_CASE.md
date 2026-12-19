@@ -20,6 +20,12 @@ The same evidence register includes a pragmatic primary-care study without signi
 
 A serious acceleration strategy distinguishes the three. It invests in trustworthy evaluation, makes lawful decisions promptly, and examines the value of repeated work. It does not impose a calendar date for safe autonomy.
 
+## Prepare for capability discontinuities
+
+Rapid model improvement may create separate understanding, deployment and patient-benefit gaps. Multiple useful thresholds could be crossed in a short period, without a corresponding acceleration in clinical evidence or physical capacity. A discontinuous-progress stress case, potentially as early as 2028–2030, tests whether the institution can respond without either unnecessary delay or unsafe approval. Treat the dates as illustrative, not predictive.
+
+The [accelerated AI futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) proposes evidence-triggered review, coordinated clinical-agent teams, scientific translation capacity, protection against unequal access, and separate measurement of decision and deployment delays. A faster model-development loop is not permission for clinical agents to update themselves or their authority.
+
 ## Five investable capabilities
 
 1. **Evaluation capacity.** A shared method for comparing actual care, ordinary improvement and strong current AI configurations; prospective patient outcomes where needed; independent review and visible negative findings.

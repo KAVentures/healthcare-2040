@@ -25,7 +25,7 @@ AI-native healthcare is organized from the outset around the availability of mac
 
 ## The central research proposition
 
-A rapid decrease in the cost of cognitive work may enable a structural redesign of healthcare. Whether and how far this is possible depends on model performance, reliable deployment, physical and human capacity, incentives and social acceptance. Explore accelerated, uneven and slow trajectories; no calendar date grants clinical permission.
+A rapid decrease in the cost of cognitive work may enable a structural redesign of healthcare. Whether and how far this is possible depends on model performance, reliable deployment, physical and human capacity, incentives and social acceptance. Explore slow, uneven and high-capability trajectories, including the additional stress case of discontinuous acceleration. Several important capability thresholds could be crossed in a short period, potentially before 2030, without clinical evidence or physical capacity improving at the same pace. The [preparedness framework](blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) distinguishes understanding, deployment and benefit gaps. No calendar date or technical threshold grants clinical permission.
 
 The design target for 2040 is an adaptable learning healthcare system in which tasks are assigned to the resources that can deliver safe, effective, equitable and humane care. Some tasks may become substantially autonomous. Others may remain human-led because of clinical risk, physical requirements or the value of the relationship itself.
 
