@@ -9,6 +9,14 @@
 | 2033–2036 | Redesign complete care pathways | Longitudinal navigation, closed-loop care coordination, cross-provider information exchange, capacity optimization and learning systems | Pathway-level outcomes, resilience, interoperability, economics, patient choice and equity; compare combined and non-AI alternatives |
 | 2037–2040 | Mature AI-native care under evidence gates | Broader task-specific autonomy if validated; continuous evaluation; highly accessible care and redesigned workforce | Independent review, evidence of net benefit, post-deployment monitoring, accountable ownership and reversion capability; retain human and non-digital routes |
 
+## Discontinuous-progress contingency
+
+A fourth planning stress case complements slow, uneven and high-capability progress: several relevant capabilities cross useful thresholds within a short period, potentially as early as 2028–2030. This is not a dated forecast, permission for clinical autonomy, or an additional quantitative staffing scenario.
+
+Activate additional evaluation and integration capacity when a material capability change is independently reproduced. Review task-level evidence, actual action execution, subgroup results, lawful scope, receiving capacity, costs and fallback before expanding deployment. Prioritize versions by consequential change, keep supported rollback versions and publish unresolved appraisal delays. Advance or restrict each pathway on evidence rather than its calendar phase.
+
+The [accelerated AI futures framework](../blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) specifies decision triggers, accountable owners, cross-system preparedness and eight stress exercises. Include a rapid-release and service-outage exercise in the first-year programme; no exercise result constitutes clinical approval.
+
 ## First 100 days for a health system (proposed)
 
 | Days | Owner | Deliverable |
