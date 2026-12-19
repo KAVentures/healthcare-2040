@@ -27,6 +27,10 @@ For many healthcare workers, a tool that saves time may be valuable even if the 
 
 Start by asking what gets in the way of good care in your service. Is it repeated data entry, a poor interface, lack of available beds, unowned results, insufficient interpreter access, or something else? A useful AI proposal should address the real problem. Sometimes the answer is not AI at all.
 
+### Preparing for a rapid change in clinical work
+
+Several major AI capabilities may cross useful thresholds in a short time rather than develop gradually until 2040. A service should be able to evaluate coordinated clinical reasoning, verification, execution and follow-up teams promptly, without assuming that more agents are safer or that a successful benchmark authorizes clinical practice. Patients may bring strong external AI assessments or experimental-treatment questions. Respond to the evidence, explain uncertainty and facilitate lawful care and trial access when appropriate. Keep competence, independent review, action verification and real recovery routes. The [conditional futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) and [core edition](CORE.md) discuss this preparedness stress case.
+
 ## 2. What AI is already showing us
 
 The technology is developing across several different classes. Some systems identify a particular feature in an image. Some prepare information from authorized records. Others retrieve evidence and offer reasoning assistance. Increasingly capable models may combine these functions. A device, a general-purpose chatbot and an integrated clinical workflow are not interchangeable.
