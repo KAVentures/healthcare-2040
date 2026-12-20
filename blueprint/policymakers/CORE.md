@@ -353,10 +353,6 @@ Source records are shared with the other editions. Independent appraisal remains
 
 [^hc-e441]: Wong A, Otles E, Donnelly JP, et al. External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients. JAMA Intern Med. 2021;181:1065–1070. https://doi.org/10.1001/jamainternmed.2021.2626 [Source record E441](../../evidence/SOURCES.md#e441).
 
-[^hc-e718]: Hsieh PH, Lin C, Lin CS, et al. Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial. npj Digit Med. 2025;8:348. https://doi.org/10.1038/s41746-025-01735-7 [Source record E718](../../evidence/SOURCES.md#e718).
-
-[^hc-e089]: Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial. https://doi.org/10.1038/s44360-025-00007-8 [Source record E089](../../evidence/SOURCES.md#e089).
-
 [^hc-e852]: Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03111-5 ; https://clinicaltrials.gov/study/NCT07374926 [Source E852; claim C629](../../evidence/SOURCES.md#e852).
 
 [^hc-e781]: Bean AM, Payne RE, Parsons G, et al. Reliability of LLMs as medical assistants for the general public: a randomized preregistered study. Nat Med. 2026;32:609–615. https://doi.org/10.1038/s41591-025-04074-y [Source record E781](../../evidence/SOURCES.md#e781).
