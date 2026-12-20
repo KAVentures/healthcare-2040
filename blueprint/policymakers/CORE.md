@@ -127,17 +127,17 @@ The table is a targeted synthesis, not a systematic review or a formal GRADE app
 | Application | Best current evidence | First-year budget base case |
 |---|---|---|
 | Ambient scribes | Observational cohort of 8,581 clinicians: 16.0 fewer documentation minutes per eight scheduled patient hours; a randomized stepped-wedge study found 0.36 fewer note hours per day [^hc-e003][^hc-e037] | 0–15 net minutes saved per eight patient hours; zero cash savings |
-| AI mammography | MASAI randomized trial: interval cancers noninferior (ratio 0.88, 95% CI 0.65–1.18) with 44.2% fewer readings [^hc-e026][^hc-e468] | 20–40% fewer readings in comparable double-reading services after staged validation; unchanged outcomes |
+| AI mammography | MASAI randomized trial: interval cancers noninferior (ratio 0.88, 95% CI 0.65–1.18) with 44.2% fewer readings [^hc-e026][^hc-e468] | 20–40% fewer readings in comparable double-reading services after staged validation; assume unchanged interval-cancer outcomes for budgeting |
 | AI colonoscopy | Overall adenoma detection RR 1.16–1.19 across trial syntheses; advanced adenoma detection RR 1.03 (0.97–1.10) [^hc-e110][^hc-e292] | 0–6 percentage points of detection gain; monitor extra resections and pathology work |
 | Clinician reasoning support | Randomized vignette trials ranging from no significant gain (+2 points, 95% CI −4 to 8) to large gains; erroneous suggestions reduced scores by 14 points [^hc-e038][^hc-e090][^hc-e039][^hc-e852] | No outcome gain or physician substitution |
 | Imaging prioritization | LungIMPACT randomized trial: median time to CT 53 days in both arms [^hc-e234] | Zero timing improvement until measured locally |
-| Primary-care decision support | Kenyan trial of 9,691 patients: 14-day treatment failure 2.2% with AI vs 2.0% without; adjusted OR 0.77 (95% CI 0.55–1.08); crude and adjusted results point in different directions [^hc-e006] | Zero reduction in treatment failure |
-| Consumer AI front door | Randomized simulated-case study of 1,298 UK adults: worse condition identification and no better disposition than participants' own sources [^hc-e781][^hc-e782] | Optional navigation only; no fall in admissions or clinician demand |
+| Primary-care decision support | Kenyan trial: 9,691 enrolled, 9,347 analyzed; 14-day treatment failure 2.2% with AI vs 2.0% without; adjusted OR 0.77 (95% CI 0.55–1.08); crude and adjusted results point in different directions [^hc-e006] | Zero reduction in treatment failure |
+| Consumer AI front door | Randomized simulated-case study of 1,298 UK adults: worse condition identification and no statistically demonstrated improvement in disposition accuracy versus participants' own sources [^hc-e781][^hc-e782] | Optional navigation only; no fall in admissions or clinician demand |
 | Point-of-care screening | ACCESS trial: screening completed by 81/81 vs 18/82; 16 of 25 with abnormal results reached eye care within six months [^hc-e107] | Gains largest where conventional completion is low; protect follow-up slots |
 | Hospital AI-ECG alert | Taiwanese pragmatic trial of 15,965 patients: 90-day mortality 3.6% vs 4.3%, HR 0.83 (0.70–0.99) [^hc-e187] | Zero mortality gain in the base case; replicate locally |
-| Sepsis alerts | Original Epic model missed 67% of sepsis cases; the updated model discriminates better but needed 21–35 alerts per true prediction; no outcome effect shown [^hc-e441][^hc-e853] | No mortality or staffing gains; silent local validation first |
+| Sepsis alerts | Original Epic model missed 67% of sepsis cases; the locally fine-tuned updated model discriminated better but needed evaluation of 21–35 alerts per true prediction at a 12-hour prediction horizon; no clinical outcome effect was evaluated [^hc-e441][^hc-e853] | No mortality or staffing gains; silent local validation first |
 | TB chest X-ray CAD | WHO-recognized products ([WHO](https://www.who.int/publications/i/item/9789240110373)); specificity at 90% sensitivity ranged from 72.9–74.3% in Bangladesh ([study](https://pubmed.ncbi.nlm.nih.gov/34446265/)) to 44.9% in a South African evaluation ([study](https://pubmed.ncbi.nlm.nih.gov/40021309/)) | Plan confirmatory-test demand from local prevalence and accuracy |
-| Retinopathy screening | Prospective accuracy studies in Thailand ([study](https://pubmed.ncbi.nlm.nih.gov/35272972/)) and India ([study](https://pubmed.ncbi.nlm.nih.gov/41857844/)) with high sensitivity for gradable images; 44% of initially acquired community eye images were ungradable in the Indian study | Budget repeat imaging and examination, not avoided specialist jobs |
+| Retinopathy screening | Prospective accuracy studies in Thailand ([study](https://pubmed.ncbi.nlm.nih.gov/35272972/)) and India ([study](https://pubmed.ncbi.nlm.nih.gov/41857844/)) with high sensitivity for gradable images; 44% of 400 initially acquired community-arm eye images (not patients) were ungradable in the Indian study | Budget repeat imaging and examination, not avoided specialist jobs |
 | Maternity ultrasound | Novice AI-guided sweeps dated pregnancy within the equivalence margin of sonographers in a selected Zambian and US cohort ([study](https://pubmed.ncbi.nlm.nih.gov/39088200/)) | Budget equipment and supervision; measure changes to care |
 | Administrative agents | Best end-to-end success 36.3% on 135 simulated tasks in a preprint ([paper](https://arxiv.org/abs/2604.09937); [E260](../../evidence/SOURCES.md#e260)) | Zero autonomous savings |
 
@@ -149,7 +149,15 @@ Report reads, qualified-worker minutes by cadre, tests, completed appropriate ep
 
 ### 2030 and 2040: a scenario envelope
 
-For one limiting first-contact worker with an illustrative 20-minute baseline episode, the [scenario model](EXPECTED_EFFECTS.md#2030-and-2040-a-scenario-envelope-for-first-contact-and-the-limiting-qualified-worker) yields 19.5–20.5 minutes per comparable episode in a slow 2040, 17.5–20.0 in an uneven 2040 and 13.2–19.1 in a high-capability 2040. These are planning sensitivities conditional on stated assumptions, not forecasts or staffing targets. Demand growth can erase them: at 15 minutes instead of 20 and twice the volume, total time rises by 50%.
+For one limiting first-contact worker, the [scenario model](EXPECTED_EFFECTS.md#2030-and-2040-a-scenario-envelope-for-first-contact-and-the-limiting-qualified-worker) starts with an illustrative 20-minute baseline. Under the same assumptions, limiting-worker minutes per comparable episode are:
+
+| Scenario | 2030 | 2040 |
+|---|---:|---:|
+| Slow | 19.8–20.3 | 19.5–20.5 |
+| Uneven | 19.1–20.5 | 17.5–20.0 |
+| High capability | 18.6–20.0 | 13.2–19.1 |
+
+These are planning sensitivities, not forecasts or staffing targets. Measure appropriate resolution and additional work by other cadres separately; do not reward unmet need. Demand growth can erase the time dividend: at 15 minutes instead of 20 and twice the volume, total time rises by 50%.
 
 ### What not to expect
 
@@ -344,10 +352,6 @@ Source records are shared with the other editions. Independent appraisal remains
 [^hc-e187]: Lin CS, Liu WT, Tsai DJ, et al. AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial. Nat Med. 2024;30:1461–1470. https://doi.org/10.1038/s41591-024-02961-4 [Source record E187](../../evidence/SOURCES.md#e187).
 
 [^hc-e441]: Wong A, Otles E, Donnelly JP, et al. External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients. JAMA Intern Med. 2021;181:1065–1070. https://doi.org/10.1001/jamainternmed.2021.2626 [Source record E441](../../evidence/SOURCES.md#e441).
-
-[^hc-e718]: Hsieh PH, Lin C, Lin CS, et al. Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial. npj Digit Med. 2025;8:348. https://doi.org/10.1038/s41746-025-01735-7 [Source record E718](../../evidence/SOURCES.md#e718).
-
-[^hc-e089]: Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial. https://doi.org/10.1038/s44360-025-00007-8 [Source record E089](../../evidence/SOURCES.md#e089).
 
 [^hc-e852]: Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial. npj Digital Medicine (2026). https://doi.org/10.1038/s41746-026-03111-5 ; https://clinicaltrials.gov/study/NCT07374926 [Source E852; claim C629](../../evidence/SOURCES.md#e852).
 

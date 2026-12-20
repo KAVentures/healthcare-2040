@@ -2,7 +2,7 @@
 
 **Koyar Afrasyab, M.D. — project founder and lead author; developed with AI assistance.** Working position statement, revised 20 December 2026.
 
-> **Status and limits, stated once.** This is a position statement, not clinical guidance, adopted policy or a forecast. It has not yet been independently appraised. The three principles below are proposals, and the testable programme at the end states them as hypotheses. The two trial examples are illustrations, not proof of the principles. Their headline figures were rechecked against the published papers on 20 December 2026 (an AI-assisted check, not independent human review). The 2040 scenarios are conditional planning cases. Everything else in this statement should be read within these limits.
+> **Status and limits, stated once.** This is a position statement, not clinical guidance, adopted policy or a forecast. It has not yet been independently appraised. The three principles below are proposals, and the testable programme at the end states them as hypotheses. The two trial examples are illustrations, not proof of the principles. Their headline figures were rechecked against published abstracts on 20 December 2026; the analyzed ACCESS denominator relies on the earlier full-text recheck (an AI-assisted check, not independent human review). The 2040 scenarios are conditional planning cases. Everything else in this statement should be read within these limits.
 
 ## The opportunity
 
@@ -14,13 +14,13 @@ The goal is not to maximize AI use. It is to make appropriate care easier to obt
 
 A diagnostic system can perform well while patients still fail to receive the care they need. The unit of improvement should be the patient pathway: need identified, appropriate decision made, action completed and outcome measured. "Completed" means appropriate care or an informed decision not to proceed. It does not mean mandatory treatment.
 
-The ACCESS randomized trial of diabetic eye screening in youth shows why. Point-of-care AI screening was completed by 81 of 81 intervention participants versus 18 of 82 analyzed controls. Yet of the 25 intervention participants with an abnormal result, only 16 reached an eye-care provider within six months. Screening success did not translate into completed follow-up, and the trial did not measure long-term vision. [Source E107; claims C029 and C542](../../evidence/SOURCES.md#e107).
+The ACCESS randomized trial of diabetic eye screening in youth shows why. Point-of-care AI screening was completed by 81 of 81 intervention participants versus 18 of 82 analyzed controls. Yet of the 25 intervention participants with an abnormal result, only 16 reached an eye-care provider within six months. Screening success did not guarantee completion of follow-up, and the trial did not measure long-term vision. [Source E107; claims C029 and C542](../../evidence/SOURCES.md#e107).
 
 Purchasers, provider networks, ministries, district programmes and consumer-facing operators should therefore contract on completed care. That means specifying the eligible population, access and completion endpoints, reasons for non-completion, patient-relevant outcomes, adverse effects and costs. Patients lost to follow-up stay in the denominator.
 
 ## 2. Make capacity to act part of the intervention
 
-A useful finding creates new clinical work. If appointments, specialists, equipment or follow-up staff are not available, more detection moves the bottleneck rather than removing it. The receiving service, and the budget for it, belong in the design of any AI pathway.
+A useful finding can create new clinical work. If appointments, specialists, equipment or follow-up staff are not available, more detection may move the bottleneck rather than remove it. The receiving service, and the budget for it, belong in the design of any AI pathway.
 
 Measure available capacity, clinically justified demand, waiting time, inappropriate referrals, work displaced elsewhere and completed actions. Test the AI-enabled pathway against real alternatives: active conventional follow-up, better staffing or a simpler workflow. Sometimes ordinary service redesign will be the better investment.
 
@@ -30,7 +30,7 @@ This is a commissioning proposal, not a universal law; not every AI intervention
 
 The right comparator is actual current care, including its errors, waits and unmet need. Not adopting a useful intervention has costs too. Weigh the risks of delay against the risks of adoption, but never use that comparison to waive clinical evidence, consent or law.
 
-Promising task results do not settle the comparison. In a pragmatic randomized trial of generative-AI decision support across 16 Kenyan primary-care facilities, 14-day treatment failure occurred in 2.2% of patients with AI support and 2.0% without. The adjusted odds ratio was 0.77 (95% CI 0.55–1.08): no demonstrated benefit, and the crude and adjusted comparisons point in different directions. [Source E006; claim C006](../../evidence/SOURCES.md#e006).
+Promising task results do not settle the comparison. In a pragmatic randomized trial of generative-AI decision support across 16 Kenyan primary-care facilities, 14-day treatment failure occurred in 2.2% of patients with AI support and 2.0% without. The adjusted odds ratio was 0.77 (95% CI 0.55–1.08): superiority was not demonstrated, and the crude and adjusted comparisons point in different directions. [Source E006; claim C006](../../evidence/SOURCES.md#e006).
 
 ## Our position on 2040
 
@@ -50,7 +50,7 @@ Governments can invest now in portable data, shared evaluation infrastructure an
 
 ## A testable programme
 
-The framework makes three testable claims:
+The framework makes three testable hypotheses:
 
 1. Evaluating at the pathway level changes which technologies get selected.
 2. Funding receiving capacity improves realized benefit compared with procuring detection alone.

@@ -1,12 +1,12 @@
 # Release checklist
 
-Status: working draft. No final publication or independent review completed. Current scoped candidate: [16 December short cores](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--16-december-2026).
+Status: working draft. No final publication or independent review completed. Current scoped candidate: [20 December short cores](https://github.com/KAVentures/healthcare-2040/tree/8fda1b934e6d70e4d9d26019aea3c35f200c74a3), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--20-december-2026).
 
 | Gate | Required evidence | Current status |
 |---|---|---|
-| Canonical register integrity | Reproducible structural validation; no stale generated outputs | 1,796 release-model, 48 map and 31 core fixture assertions passed in isolated JavaScript; native and independent reproduction pending |
+| Canonical register integrity | Reproducible structural validation; no stale generated outputs | Earlier release-model and map results historical; current 31 core fixtures and deterministic compiler replay passed in Node; native Git-history and full release checks pending |
 | Primary evidence | Exact locators, extraction and contrary evidence | Selected rechecks; consumer-AI and E090 December corrections reconciled; independent full appraisal pending |
-| Review coverage | Every claim assigned, reviewer scope and completed appraisals | 630 claim assignments and 324 core passage units prepared; reviewers not recruited |
+| Review coverage | Every claim assigned, reviewer scope and completed appraisals | 630 claim assignments, 257 current core passage units and pinned companion scope prepared; reviewers not recruited |
 | Scientific certainty | Outcome-specific appraisal and applicability | Not established by structural checks |
 | Mathematical research | Independent proof review, executable model and replication | Independent review pending |
 | Editorial consistency | Material claims and qualifications matched across editions | Passage-level review pending |
@@ -37,3 +37,7 @@ The default reader path is the three `CORE.md` editions, including the policy ex
 The [15 December release-core dossier](core-review/CORE_REPORT.md) is now available for the exact pinned manuscript revision. The corresponding queue is structural, not an appraisal. The [targeted source and correction sweep](CORE_FIRST.md#15-december-2026--targeted-release-core-evidence-and-correction-sweep) flags a new E090 correction whose effect must be checked before promotion. Re-freeze after material manuscript changes; keep this record as a historical checkpoint.
 
 16 December update: E090 correction retrieval and case-count reconciliation completed; see [correction record](CORE_FIRST.md#16-december-2026--e090-correction-reconciled). Retain independent appraisal and native/rendering gates. Historical 15 December correction warnings above are superseded.
+
+## 20 December 2026 — consolidated reader path
+
+The full planning chapter moved out of the shorter policy narrative but remains subject to independent review together with the central position and acceleration framework. See [pinned companion scope](core-review/COMPANION_SCOPE.md). The regenerated core queue is lexical routing, not scientific appraisal; no release or independent approval follows. Rendered publication exports and native full release checks remain pending.

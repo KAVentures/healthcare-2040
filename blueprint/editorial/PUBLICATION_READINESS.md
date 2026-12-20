@@ -2,11 +2,23 @@
 
 30 November 2026 | 0.3-draft. AI-assisted integration, not peer review. The project is suitable for public discussion as a labeled working draft, not as a scientifically verified final book or endorsed national strategy.
 
+## Current candidate — 20 December 2026
+
+The revised candidate is pinned at [8fda1b934e6d](https://github.com/KAVentures/healthcare-2040/tree/8fda1b934e6d70e4d9d26019aea3c35f200c74a3). The three core editions and the central argument constitute the short reader path. Independent review additionally includes the entire relocated expected-effects chapter and acceleration framework; see [companion scope](core-review/COMPANION_SCOPE.md). The split is editorial, not a reduction in scientific review obligations.
+
+| Core manuscript | Narrative words (mechanical count) | Passage units |
+|---|---:|---:|
+| Policymakers | 6566 | 139 |
+| Healthcare professionals | 3140 | 57 |
+| Public | 3008 | 61 |
+
+The [new core dossier](core-review/CORE_REPORT.md) contains 257 unreviewed passage units, including 85 units without canonical footnotes with lexical cues. The full planning chapter has separate pinned section routing. The repository's pure compiler, all 31 fixture assertions and deterministic replay passed in Node on retrieved exact manuscript and ledger blobs; all three cores and the full planning chapter passed the manuscript footnote check. Native Git-history CLI verification, rendering, independent appraisal and author approval remain outstanding. Both 2030 and 2040 ranges are displayed in the core; additional clinical and endpoint qualifications were restored without changing the model.
+
 ## Editorial update — 20 December 2026
 
 Consolidation of the reader path (AI-assisted; not independent review):
 
-- **Policy chapter 4A moved out of the core edition.** The full chapter, with its text, numbers and citations unchanged, is now [EXPECTED_EFFECTS.md](../policymakers/EXPECTED_EFFECTS.md). The core edition keeps the 4A heading and anchor, with a one-table summary of every application, including the null and uncertain results (LungIMPACT, the Kenyan trial and the consumer study), the budgeting rules, the scenario ranges and "What not to expect". The policy core falls from about 11,700 to about 7,600 whitespace-delimited words, references included. The independent review scope should now cover the 4A summary in the core edition and treat EXPECTED_EFFECTS.md as supporting material, or else review both explicitly.
+- **Policy chapter 4A moved out of the core edition.** The full chapter, with its text, numbers and citations unchanged, is now [EXPECTED_EFFECTS.md](../policymakers/EXPECTED_EFFECTS.md). The core edition keeps the 4A heading and anchor, with a one-table summary of every application, including the null and uncertain results (LungIMPACT, the Kenyan trial and the consumer study), the budgeting rules, the scenario ranges and "What not to expect". The policy core falls from about 11,700 to about 7,600 whitespace-delimited words, references included. The independent review scope now explicitly covers both the core summary and the full planning chapter.
 - **Central argument revised.** The caveats are consolidated into one status box, and the 2040 positions (ending routine gatekeeping, a public-interest AI front door, readiness for faster progress) are stated as explicit positions. The three principles and the three testable hypotheses are unchanged in substance.
 - **Kenyan trial (E006, C006).** Wherever a core edition quoted only the adjusted odds ratio, the raw rates (2.2% vs 2.0%) are now shown too, because the two point in different directions. Figures rechecked against the published abstract (102/4,693 vs 94/4,654; adjusted OR 0.77, 95% CI 0.55–1.08).
 - **ACCESS (E107, C029, C542).** 81/81 vs 22% completion and 16/25 follow-up rechecked against the published abstract; the 18/82 analyzed denominator relies on the earlier [full-text recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md).
@@ -22,7 +34,7 @@ Before a new publication freeze, review the new passages for scope, consistency 
 
 ## Current candidate — 16 December 2026
 
-The primary publication scope is the three short core manuscripts, including policy chapter 4A, at [exact review revision 2f8fdd5e6e7b](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1). The extended books, country companions and research library are retained as separately reviewable supporting material; the core review does not certify their contents.
+Historical candidate, superseded by the 20 December freeze above. The primary publication scope is the three short core manuscripts, including policy chapter 4A, at [exact review revision 2f8fdd5e6e7b](https://github.com/KAVentures/healthcare-2040/tree/2f8fdd5e6e7bbed318323cf553903b6fb1f4fde1). The extended books, country companions and research library are retained as separately reviewable supporting material; the core review does not certify their contents.
 
 | Current reader manuscript | Narrative words (mechanical count) | Read |
 |---|---:|---|
