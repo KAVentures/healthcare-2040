@@ -67,3 +67,7 @@ AI-assisted check of the sources cited in the reader path: the central argument,
 ## Remaining blockers
 
 Independent human source review of the scoped candidate is still required, including full-text checks of the items above that could not be reached.
+
+## Merge review — 20 December 2026
+
+A separate AI-assisted editorial pass confirmed the new CMS 2025 figures directly against the [CMS fact sheet](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet), and the Makar et al. overall adenoma detection RR 1.20 (95% CI 1.14–1.27) against the [published article](https://doi.org/10.1016/j.gie.2024.08.033), whose supplementary figure 8 gives an advanced adenoma detection RR of 1.08 (95% CI 0.95–1.22). The direct, more readable voice is retained, with selected material qualifications restored (noninferiority vs identical outcomes, uncertain vs no benefit, erroneous vs error-free advice, scenario vs forecast, and plausible rather than demonstrated novelty). Overlapping meta-analyses are not independent replications. No independent review or clinical authorization follows.
