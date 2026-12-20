@@ -36,7 +36,7 @@ The following is a targeted synthesis of existing evidence, not a systematic rev
 
 ### AI colonoscopy
 
-**Current evidence:** Meta-analysis of 38 RCTs: adenoma detection RR 1.19 (95% CI 1.14–1.25). Later synthesis: overall RR 1.16 (1.12–1.20; 63 trials) but advanced adenoma detection RR 1.03 (0.97–1.10; 25 trials). [^hc-e110][^hc-e292]
+**Current evidence:** Meta-analysis of 38 RCTs: adenoma detection RR 1.19 (95% CI 1.14–1.25); this record appears to be a conference abstract rather than a full peer-reviewed paper (see the [20 December source check](../editorial/READER_PATH_SOURCE_CHECK_2026_12_20.md)). A peer-reviewed meta-analysis reported RR 1.20 (1.14–1.27) with no significant difference in advanced adenoma detection ([study](https://pubmed.ncbi.nlm.nih.gov/39216648/)). Later synthesis: overall RR 1.16 (1.12–1.20; 63 trials) but advanced adenoma detection RR 1.03 (0.97–1.10; 25 trials). [^hc-e110][^hc-e292]
 
 **Confidence and limits:** Consistent randomized evidence for overall detection; no clear advanced adenoma gain in the latter synthesis; cancer incidence/mortality benefit remains uncertain. Overlapping syntheses are not independent replications.
 

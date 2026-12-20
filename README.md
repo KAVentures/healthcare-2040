@@ -49,7 +49,7 @@ The country companions apply the same global evidence and six decisions; they ar
 
 Most readers need only three documents: this page, the [central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) and the core edition for their audience. Together they are the scoped publication candidate.
 
-The full [planning chapter](blueprint/policymakers/EXPECTED_EFFECTS.md), the central argument and the [accelerated AI futures framework](blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) remain inside the [independent review scope](blueprint/editorial/core-review/COMPANION_SCOPE.md), even when a reader skips the detail.
+The full [planning chapter](blueprint/policymakers/EXPECTED_EFFECTS.md), the central argument and the [accelerated AI futures framework](blueprint/shared-foundation/ACCELERATED_AI_FUTURES.md) and updated [US companion](blueprint/policymakers/US_COMPANION.md) remain inside the [independent review scope](blueprint/editorial/core-review/COMPANION_SCOPE.md), even when a reader skips the detail.
 
 The remaining material forms a supporting research archive: the extended books, `research/`, `implementation/`, `systems/`, `evidence/`, `interventions/` and `governance/`. It holds working papers, protocols, country material and implementation detail. It is kept for traceability and for contributors, is not uniformly edited to publication standard, and is outside the default reader path. Separately appraise any additional material selected for distribution.
 
@@ -61,6 +61,6 @@ Each core edition presents the central argument for its audience. The optional e
 
 ## Publication status
 
-The blueprint and viewpoint are AI-assisted working drafts awaiting independent scientific appraisal and final author approval. They do not constitute clinical guidance, adopted government policy or verified forecasts. See [authorship and AI disclosure](AUTHORSHIP.md), [current review candidate and remaining decisions](blueprint/editorial/PUBLICATION_READINESS.md) and [release checklist](blueprint/editorial/RELEASE_CHECKLIST.md). The [20 December pinned manuscripts](https://github.com/KAVentures/healthcare-2040/tree/8fda1b934e6d70e4d9d26019aea3c35f200c74a3) and [passage-level core review dossier](blueprint/editorial/core-review/CORE_REPORT.md) identify the exact text to be independently appraised.
+The blueprint and viewpoint are AI-assisted working drafts awaiting independent scientific appraisal and final author approval. They do not constitute clinical guidance, adopted government policy or verified forecasts. See [authorship and AI disclosure](AUTHORSHIP.md), [current review candidate and remaining decisions](blueprint/editorial/PUBLICATION_READINESS.md) and [release checklist](blueprint/editorial/RELEASE_CHECKLIST.md). The [20 December pinned manuscripts](https://github.com/KAVentures/healthcare-2040/tree/a954793ee9c309eff091c1fd27ef958e7031e220) and [passage-level core review dossier](blueprint/editorial/core-review/CORE_REPORT.md) identify the exact text to be independently appraised.
 
 The country material is a set of proposals for local adaptation, not an internationally reviewed consensus. Independent contributors from different health systems, community and patient representatives, and methodological criticism are particularly welcome.

@@ -1,6 +1,6 @@
 # Healthcare 2040 — United States policy and executive companion
 
-**Koyar Afrasyab, M.D. — project founder and lead author; developed with AI assistance.** Working manuscript, 12 December 2026. For health-system executives, payer leaders, federal and state policymakers, and clinical governance leaders. Not an adopted US strategy, legal opinion, billing instruction or independently appraised economic forecast. Regulatory links are a dated reference snapshot; verify current text, applicability, enforcement, court orders and local counsel before acting.
+**Koyar Afrasyab, M.D. — project founder and lead author; developed with AI assistance.** 12 December 2026, figures updated 20 December. For health-system executives, payer leaders, federal and state policymakers, and clinical governance leaders. This is a policy proposal, not legal advice or a billing instruction, and it has not been independently appraised. US rules change fast: confirm current text, court orders and enforcement with counsel before acting.
 
 This companion applies the [global policy blueprint](CORE.md), [six policy decisions](POLICY_AGENDA.md), [expected-effects synthesis](CORE.md#4a-expected-effects-what-health-systems-should-plan-for) and [shared evidence ledger](../../evidence/claims.json). Clinical effect estimates remain in the global synthesis, with source records linked here where relevant. It does not duplicate the professional or public manuscripts. The [US implementation files](../../systems/united-states/IMPLEMENTATION_2040.md) and [England–US pilot protocol](../../systems/england-us-pilots/PROTOCOL.md) contain additional operational detail. No US partner has adopted or reviewed this companion.
 
@@ -8,9 +8,9 @@ This companion applies the [global policy blueprint](CORE.md), [six policy decis
 
 ## 1. Why the United States is different
 
-AI can reduce friction between clinical care and fragmented financing: network checks, referrals, authorization, scheduling, payment and claims. A technically excellent medical answer does not complete these transactions.
+The biggest near-term US opportunity is reducing friction between clinical care and fragmented financing: network checks, referrals, authorization, scheduling, payment and claims. A technically excellent medical answer does not complete these transactions.
 
-Scale makes this a consequential market. CMS reports that 2024 national health expenditures were $5.3 trillion, $15,474 per resident and 18% of GDP; private insurance accounted for approximately 31%, Medicare 21%, Medicaid 18% and out-of-pocket spending 11%. These expenditure categories describe sources of payment, not mutually exclusive patient populations. [CMS national health expenditure data](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet). A small improvement in a major service could have large aggregate value, but spending volume is not an addressable AI revenue estimate.
+Scale makes this a consequential market. CMS reports that 2025 national health expenditures were $5.7 trillion, $16,667 per resident and 18.5% of GDP; private insurance accounted for approximately 31%, Medicare 21%, Medicaid 18% and out-of-pocket spending 10%. These expenditure categories describe sources of payment, not mutually exclusive patient populations. [CMS national health expenditure data](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet). A small improvement in a major service is worth a great deal in aggregate, though spending volume is not a measure of the AI market.
 
 The US tests whether the global framework works without a unified purchaser. The same clinical improvement can increase an integrated risk-bearing network's margin while reducing revenue for a hospital paid per admission. Payment incentives determine who funds receiving capacity and captures value.
 

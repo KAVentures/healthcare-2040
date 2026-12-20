@@ -1,11 +1,11 @@
 # Release checklist
 
-Status: working draft. No final publication or independent review completed. Current scoped candidate: [20 December short cores](https://github.com/KAVentures/healthcare-2040/tree/8fda1b934e6d70e4d9d26019aea3c35f200c74a3), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--20-december-2026).
+Status: working draft. No final publication or independent review completed. Current scoped candidate: [20 December short cores](https://github.com/KAVentures/healthcare-2040/tree/a954793ee9c309eff091c1fd27ef958e7031e220), indexed by the [pinned passage dossier](core-review/CORE_REPORT.md). See [current readiness and review dependencies](PUBLICATION_READINESS.md#current-candidate--20-december-2026).
 
 | Gate | Required evidence | Current status |
 |---|---|---|
 | Canonical register integrity | Reproducible structural validation; no stale generated outputs | Earlier release-model and map results historical; current 31 core fixtures and deterministic compiler replay passed in Node; native Git-history and full release checks pending |
-| Primary evidence | Exact locators, extraction and contrary evidence | Selected rechecks; consumer-AI and E090 December corrections reconciled; independent full appraisal pending |
+| Primary evidence | Exact locators, extraction and contrary evidence | Selected rechecks; consumer-AI and E090 December corrections reconciled; CMS 2025 and colonoscopy source update rechecked; Ohio decision and independent full appraisal pending |
 | Review coverage | Every claim assigned, reviewer scope and completed appraisals | 630 claim assignments, 257 current core passage units and pinned companion scope prepared; reviewers not recruited |
 | Scientific certainty | Outcome-specific appraisal and applicability | Not established by structural checks |
 | Mathematical research | Independent proof review, executable model and replication | Independent review pending |
