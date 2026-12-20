@@ -18,7 +18,7 @@ Start with the [central argument](blueprint/shared-foundation/CORE_ARGUMENT.md),
 | Physicians, nurses and healthcare professionals | [Professional guide](blueprint/healthcare-professionals/CORE.md) | [Detailed clinical and workforce book](blueprint/healthcare-professionals/BOOK.md) |
 | Patients and the public | [Better healthcare for everyone](blueprint/public/CORE.md) | [Extended public book](blueprint/public/BOOK.md) |
 
-[Expected effects and 2030–2040 scenarios](blueprint/policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) · [Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
+[Expected effects and 2030–2040 scenarios](blueprint/policymakers/CORE.md#4a-expected-effects-what-health-systems-should-plan-for) ([full planning chapter](blueprint/policymakers/EXPECTED_EFFECTS.md)) · [Central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) · [Scientific viewpoint](blueprint/shared-foundation/VIEWPOINT.md)
 
 ### Country and financing-system companions
 
@@ -44,6 +44,12 @@ The country companions apply the same global evidence and six decisions; they ar
 ## Implementation
 
 [Vision](VISION.md) · [Six policy decisions](blueprint/policymakers/POLICY_AGENDA.md) · [Implementation roadmap](implementation/ROADMAP.md) · [Sweden programme](systems/sweden/IMPLEMENTATION_2040.md) · [Comparative futures and study design](systems/COMPARATIVE_PILOT_MATRIX.md)
+
+## How to read this repository
+
+Most readers need only three documents: this page, the [central argument](blueprint/shared-foundation/CORE_ARGUMENT.md) and the core edition for their audience. Together they are the scoped publication candidate.
+
+Everything else is a supporting research archive: the extended books, `research/`, `implementation/`, `systems/`, `evidence/`, `interventions/` and `governance/`. It holds working papers, protocols, country material and implementation detail. It is kept for traceability and for contributors, is not edited to publication standard, and is not part of the reader path or the current review scope.
 
 ## Research and evidence
 

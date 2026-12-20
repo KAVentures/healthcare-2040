@@ -2,6 +2,18 @@
 
 30 November 2026 | 0.3-draft. AI-assisted integration, not peer review. The project is suitable for public discussion as a labeled working draft, not as a scientifically verified final book or endorsed national strategy.
 
+## Editorial update — 20 December 2026
+
+Consolidation of the reader path (AI-assisted; not independent review):
+
+- **Policy chapter 4A moved out of the core edition.** The full chapter, with its text, numbers and citations unchanged, is now [EXPECTED_EFFECTS.md](../policymakers/EXPECTED_EFFECTS.md). The core edition keeps the 4A heading and anchor, with a one-table summary of every application, including the null and uncertain results (LungIMPACT, the Kenyan trial and the consumer study), the budgeting rules, the scenario ranges and "What not to expect". The policy core falls from about 11,700 to about 7,600 whitespace-delimited words, references included. The independent review scope should now cover the 4A summary in the core edition and treat EXPECTED_EFFECTS.md as supporting material, or else review both explicitly.
+- **Central argument revised.** The caveats are consolidated into one status box, and the 2040 positions (ending routine gatekeeping, a public-interest AI front door, readiness for faster progress) are stated as explicit positions. The three principles and the three testable hypotheses are unchanged in substance.
+- **Kenyan trial (E006, C006).** Wherever a core edition quoted only the adjusted odds ratio, the raw rates (2.2% vs 2.0%) are now shown too, because the two point in different directions. Figures rechecked against the published abstract (102/4,693 vs 94/4,654; adjusted OR 0.77, 95% CI 0.55–1.08).
+- **ACCESS (E107, C029, C542).** 81/81 vs 22% completion and 16/25 follow-up rechecked against the published abstract; the 18/82 analyzed denominator relies on the earlier [full-text recheck](ACCESS_FULL_TEXT_RECHECK_2026_12_08.md).
+- **README** now names the scoped reader path and labels the other folders as a supporting research archive. No files or paths were moved.
+
+Remaining blockers are unchanged: independent source, clinical/methods, audience and author review of the scoped candidate.
+
 ## Editorial update — 19 December 2026
 
 The [accelerated AI futures framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) and its integrations into the three core and extended editions are proposed editorial changes after the pinned 16 December candidate. The earlier review revision, passage counts and word counts below remain historical; they do not describe or certify this revision. The additional discontinuous-acceleration stress case is conditional, not a forecast or additional numeric effect estimate. It is motivated by industry commentary, not new clinical evidence. The empirical ledger and existing quantitative assumptions have not changed.
