@@ -13,7 +13,7 @@ Healthcare 2040 proposes a new operating model: intelligence available throughou
 
 The [six policy decisions](POLICY_AGENDA.md) are: make independent evaluation a shared service; invest in complete pathways; procure for replacement and verified completion; make progressive delegation a clinical research question; invest in workforce and receiving capacity together; and make patients and taxpayers the ultimate accountability audience. They support a common goal: converting useful intelligence into measurable care.
 
-The intended end state is a healthcare system that combines widely available, reliable medical intelligence with the people, facilities, medicines and relationships that patients need. The distinctive policy proposition is to commission and evaluate appropriate completed care, fund the capacity to act on findings and compare adoption with feasible alternatives including the harms of delay. These principles draw on integrated care, strategic purchasing and operations research; what is new is applying them together to AI, and section 9 sets out how to test that. Success is measured by health, access, quality, equity, resilience, workforce experience and total cost.
+The intended end state is a healthcare system that combines widely available, reliable medical intelligence with the people, facilities, medicines and relationships that patients need. The distinctive policy proposition is to commission and evaluate appropriate completed care, fund the capacity to act on findings and compare adoption with feasible alternatives including the harms of delay. These principles draw on integrated care, strategic purchasing and operations research; our hypothesis is that applying them together to AI improves deployment decisions, and section 9 sets out how to test that. Success is measured by health, access, quality, equity, resilience, workforce experience and total cost.
 
 ### The 2040 proposition: make expertise abundant, not every service free
 
@@ -34,7 +34,7 @@ In a slow-capability future, retain clinician-led intake and decision-making whi
 
 Distinguish the gap between available capability and institutional understanding, the gap between understanding and deployment, and the gap between deployment and patient benefit. A ministry or provider should maintain a versioned capability and evidence watch, reusable independent evaluation, modular procurement, receiving capacity and a funded rapid-assessment mechanism. Move through appropriate evidence and authority gates as soon as justified, not according to fixed dates; keep the ability to pause, revert or retain an older version. Publish actual decision delays and unresolved risks, not merely numbers of deployed agents.
 
-The more radical future is virtual teams of reasoning, verification, execution, coordination and learning services, coupled to physical care and accountable professionals. Compare these architectures with simpler alternatives on clinical outcomes, correlated errors, cost and resilience. Faster scientific discovery will move the limiting constraint into experiments, trials, manufacturing and access. Prepare shared validation and trial capacity, lawful personalized-therapy pathways and independent surveillance without relaxing evidence or product quality.
+A more radical future involves virtual teams of reasoning, verification, execution, coordination and learning services, coupled to physical care and accountable professionals. Compare these architectures with simpler alternatives on clinical outcomes, correlated errors, cost and resilience. Faster scientific discovery could move the limiting constraint into experiments, trials, manufacturing or access. Prepare shared validation and trial capacity, lawful personalized-therapy pathways and independent surveillance without relaxing evidence or product quality.
 
 Avoid an acceleration divide between well-resourced institutions and those unable to evaluate or afford useful technologies. Support pooled evaluation, local-language access, open and portable interfaces, and proportionate security and biosafety governance. The [discontinuous-progress framework](../shared-foundation/ACCELERATED_AI_FUTURES.md) provides concrete triggers, design options, cross-system priorities and first-year exercises.
 
@@ -58,7 +58,7 @@ AI is an increasingly capable class of tools, not a uniform intervention. Image 
 
 Three categories of evidence illustrate why.
 
-**Clinical reasoning.** A randomized diagnostic-vignette trial of 50 physicians reported an adjusted reasoning-score difference of two percentage points with language-model access (95% CI −4 to 8). A separate randomized management-vignette trial of 92 physicians reported a 6.5-percentage-point improvement (95% CI 2.7–10.2), with 119.3 additional seconds per case (95% CI 17.4–221.2). Its [12 December 2026 author correction](https://doi.org/10.1038/s41591-026-04848-y) aligns the Results case counts with Table 2; no effect-estimate change is described. These are task experiments, not patient outcomes. In a separate vignette trial of AI-literacy-trained physicians, the group exposed to deliberately erroneous suggestions in three of six cases had an adjusted composite reasoning score 14.0 percentage points lower (95% CI −18.9 to −9.1) than the group receiving error-free AI suggestions. Trained clinicians follow wrong advice. [^hc-e038][^hc-e090][^hc-e039] Workflow and error handling matter as much as standalone capability.
+**Clinical reasoning.** A randomized diagnostic-vignette trial of 50 physicians reported an adjusted reasoning-score difference of two percentage points with language-model access (95% CI −4 to 8). A separate randomized management-vignette trial of 92 physicians reported a 6.5-percentage-point improvement (95% CI 2.7–10.2), with 119.3 additional seconds per case (95% CI 17.4–221.2). Its [12 December 2026 author correction](https://doi.org/10.1038/s41591-026-04848-y) aligns the Results case counts with Table 2; no effect-estimate change is described. These are task experiments, not patient outcomes. In a separate vignette trial of AI-literacy-trained physicians, the group exposed to deliberately erroneous suggestions in three of six cases had an adjusted composite reasoning score 14.0 percentage points lower (95% CI −18.9 to −9.1) than the group receiving error-free AI suggestions. Even trained clinicians can be misled; this comparison tests erroneous versus error-free suggestions, not AI versus usual care. [^hc-e038][^hc-e090][^hc-e039] Workflow and error handling matter as much as standalone capability.
 
 **Service delivery.** In the ACCESS randomized trial of diabetic eye screening in youth, point-of-care screening was completed by 81 of 81 intervention participants versus 18 of 82 analyzed controls. Among 25 intervention participants with abnormal results, 16 attended an eye-care-provider visit within six months. Screening and referral completion are distinct outcomes; long-term vision benefit was not established. [^hc-e107] AI-enabled access can be valuable, but the result makes the remaining service obligation visible.
 
@@ -106,7 +106,7 @@ Economic evaluation should account for integration, validation, governance, supe
 
 ### Make released time real
 
-Documentation assistance benefits workers even when it does not increase throughput. In an observational study of 8,581 ambulatory clinicians, scribe adoption was associated with less documentation time and a small increase in visit quantity. [^hc-e003] A randomized trial found less work exhaustion. [^hc-e037] A service should determine how time is used after a change: more patient contact, fewer after-hours tasks, better teaching, reduced waiting, or some combination.
+Documentation assistance can benefit workers even when throughput does not increase. In an observational study of 8,581 ambulatory clinicians, scribe adoption was associated with less documentation time and a small increase in visit quantity. [^hc-e003] A randomized trial found less work exhaustion. [^hc-e037] A service should determine how time is used after a change: more patient contact, fewer after-hours tasks, better teaching, reduced waiting, or some combination.
 
 A forecast should not count every minute saved as an immediate reduction in salary expenditure. There are fixed costs, minimum safe staffing, shift patterns and competing obligations. Evaluate whether the released time is usable where demand exists. Monitor new verification tasks and the quality of documentation.
 
@@ -227,7 +227,7 @@ Create an evaluation function that can examine comparative evidence and commissi
 
 ## 8. International adaptation and equity
 
-Healthcare 2040 is one design framework for very different systems. Financing, referral systems, infrastructure, professional scope, geography and access to ordinary care all differ. An intervention that improves a well-resourced service fails where basic equipment, medicines or electricity are missing, and one that transforms a constrained setting adds little to an already effective pathway.
+Healthcare 2040 is one design framework for very different systems. Financing, referral systems, infrastructure, professional scope, geography and access to ordinary care all differ. An intervention that improves a well-resourced service can fail where basic equipment, medicines or electricity are missing; one that transforms a constrained setting may add little to an already effective pathway.
 
 Begin with locally measured unmet need and available alternatives. In resource-constrained systems, invest in essential services and receiving capacity alongside appropriately evaluated decision support. In digitally mature systems, concentrate on coordination, interoperability, unnecessary work and safe delegation. Within either setting, assess language, disability, connectivity, affordability and the possibility that a digital entry point excludes people who need care.
 
@@ -237,7 +237,7 @@ Report access and outcomes for meaningful subgroups, with appropriate privacy an
 
 ### Who can act when there is no single commissioner?
 
-Most countries contain all of these settings. The table maps who is responsible; it does not assume a public purchaser.
+These settings overlap, and a country may contain several. The table maps who is responsible; it does not assume a public purchaser.
 
 | Setting | Decision-maker and lever | Receiving-service responsibility |
 |---|---|---|
